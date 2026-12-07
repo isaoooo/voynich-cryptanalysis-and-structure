@@ -1,0 +1,142 @@
+{
+  "experiment": "Exp878_Closed72_K4_Functional_Clusters_vs_2x2_Plane_and_Diagrams",
+  "tests": {
+    "section_chi2": 1692.86,
+    "section_v": 0.137,
+    "section_p": 0.0,
+    "label_prose_chi2": 135.53,
+    "label_prose_v": 0.0691,
+    "label_prose_p": 3.4788581858872996e-29,
+    "d1_chi2": 807.96,
+    "d1_v": 0.2153,
+    "d1_p": 8.111162298094242e-175,
+    "d2_chi2": 18.92,
+    "d2_v": 0.0681,
+    "d2_p": 0.00028405945354742886
+  },
+  "clusters": {
+    "C1": {
+      "n_stems": 2,
+      "n_tokens": 374,
+      "dominant_section": "Stars",
+      "section_pcts": {
+        "Herbal_A": 27.8,
+        "Herbal_B": 15.8,
+        "Pharma": 6.4,
+        "Balneo": 5.6,
+        "Stars": 30.7,
+        "AstroZod": 13.6
+      },
+      "label_pct": 3.39,
+      "mean_line_pos": 0.878,
+      "w0_pct": 0.9,
+      "wlast_pct": 70.2,
+      "d1_va_pct": 100.0,
+      "d2_ok_pct": 41.2,
+      "sample_stems": [
+        "am",
+        "m"
+      ]
+    },
+    "C2": {
+      "n_stems": 39,
+      "n_tokens": 23536,
+      "dominant_section": "Stars",
+      "section_pcts": {
+        "Herbal_A": 23.7,
+        "Herbal_B": 9.7,
+        "Pharma": 5.5,
+        "Balneo": 21.0,
+        "Stars": 32.2,
+        "AstroZod": 8.0
+      },
+      "label_pct": 1.54,
+      "mean_line_pos": 0.514,
+      "w0_pct": 7.4,
+      "wlast_pct": 9.9,
+      "d1_va_pct": 57.1,
+      "d2_ok_pct": 53.2,
+      "sample_stems": [
+        "a",
+        "ai",
+        "ck",
+        "ckh",
+        "ct",
+        "cth",
+        "d",
+        "da",
+        "e",
+        "ed",
+        "eed",
+        "ek"
+      ]
+    },
+    "C3": {
+      "n_stems": 12,
+      "n_tokens": 2213,
+      "dominant_section": "Herbal_A",
+      "section_pcts": {
+        "Herbal_A": 49.9,
+        "Herbal_B": 8.4,
+        "Pharma": 3.6,
+        "Balneo": 9.6,
+        "Stars": 20.6,
+        "AstroZod": 8.0
+      },
+      "label_pct": 1.42,
+      "mean_line_pos": 0.396,
+      "w0_pct": 27.5,
+      "wlast_pct": 6.0,
+      "d1_va_pct": 18.0,
+      "d2_ok_pct": 43.3,
+      "sample_stems": [
+        "c",
+        "ch",
+        "che",
+        "cho",
+        "kc",
+        "kch",
+        "oda",
+        "sh",
+        "tc",
+        "tch",
+        "th",
+        "to"
+      ]
+    },
+    "C4": {
+      "n_stems": 19,
+      "n_tokens": 3962,
+      "dominant_section": "Herbal_A",
+      "section_pcts": {
+        "Herbal_A": 31.2,
+        "Herbal_B": 7.3,
+        "Pharma": 13.7,
+        "Balneo": 9.4,
+        "Stars": 23.9,
+        "AstroZod": 14.6
+      },
+      "label_pct": 4.34,
+      "mean_line_pos": 0.441,
+      "w0_pct": 12.8,
+      "wlast_pct": 6.0,
+      "d1_va_pct": 46.3,
+      "d2_ok_pct": 50.1,
+      "sample_stems": [
+        "al",
+        "ar",
+        "ee",
+        "eeo",
+        "ees",
+        "eo",
+        "eod",
+        "eos",
+        "f",
+        "kee",
+        "keeo",
+        "keo"
+      ]
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

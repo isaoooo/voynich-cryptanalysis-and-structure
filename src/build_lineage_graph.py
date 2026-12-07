@@ -497,6 +497,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (872, 875, "derived_from", "875-Exp Milestone codex-wide anatomy of R1:s: universal Line-Initial (W_0 OR=6.84, p=2.1e-144) & Same-Stem Dry-Pole (86.4% vs 51.8%, OR=5.92, p=2.0e-56) opener while prose Bot==Baln+St (p=0.89 NULL)"),
     (873, 876, "derived_from", "Closed-72 Ring-2 stem functional cluster sweep (K=2..12): peaks sharply at K*=4 (Silhouette=0.2685 = 2.18x Celsus Latin 0.1232, blind Odd->Even ARI=+0.2594, p=0.0020)"),
     (874, 877, "synthesizes", "875-Exp Milestone blind rotational-cost audit on reconstructed 108-slot concentric volvelle: Odd-trained wheel saves -11.08 deg on 15,983 blind Even transitions (78.85 vs 89.93 deg null, z=-2.73, p=0.0005, 0/2000 beat; 60.0% <=90 deg)"),
+    (876, 878, "derived_from", "Functional & 2x2-plane anatomy of K*=4 closed-72 stem clusters (Sec p<1e-300, D1 p=8.1e-175, Lab/Prs p=3.5e-29): C1 Closer (WL=70.2%), C2 Core (39 stems), C3 Opener (W0=27.5% Herbal_A), C4 LabelHub (Lab=4.34% = 3x Core)"),
+    (877, 879, "derived_from", "5/5 LOSO Davis scribe & non-EVA FG2a-FSG replication of blind wheel rotation saving: ALL 5/5 scribes pass (H1 -8.2 deg p=0.026 .. H2 -15.7 deg p=0.001) & non-EVA FSG beats EVA (-15.37 deg, z=-4.00, p=0.0010, <=90d=62.5%)"),
+    (879, 880, "synthesizes", "880-Exp Grand Milestone 10/10 master falsification & confirmation audit (4/4 alternatives refuted + 6/6 Track A+B core pillars confirmed; 0 plaintext words claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

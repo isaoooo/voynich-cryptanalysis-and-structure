@@ -893,6 +893,9 @@ from exp874_108slot_volvelle_circular_ring_ordering_and_physical_layout_test imp
 from exp875_875exp_milestone_r1_s_prefix_noncircular_botanical_anatomy import run_exp875
 from exp876_closed_72_stem_inventory_functional_cluster_structure import run_exp876
 from exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit import run_exp877
+from exp878_closed72_k4_functional_clusters_vs_2x2_plane_and_diagrams import run_exp878
+from exp879_blind_volvelle_rotation_cost_5scribes_and_non_eva_fsg import run_exp879
+from exp880_880exp_grand_milestone_10_falsifications_and_108slot_master_summary import run_exp880
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1797,6 +1800,9 @@ def main():
     r875 = run_exp875()
     r876 = run_exp876()
     r877 = run_exp877()
+    r878 = run_exp878()
+    r879 = run_exp879()
+    r880 = run_exp880()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2884,6 +2890,9 @@ def main():
             "exp875_r1_s_w0_or": r875["line_position"]["w0_or"],
             "exp876_closed72_opt_k": r876["optimal_k"],
             "exp877_blind_rotation_saving_deg": r877["rotation_saving_deg"],
+            "exp878_k4_d1_chi2": r878["tests"]["d1_chi2"],
+            "exp879_loso_5scribes_sig": r879["n_scribes_sig_p005"],
+            "exp880_master_audit_pass_of_10": r880["n_items_verified"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

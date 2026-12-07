@@ -24792,6 +24792,77 @@ def build_fig278_exp875_877(r875: dict, r876: dict, r877: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig279_exp878_880(r878: dict, r879: dict, r880: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 279 (880-Experiment Grand Milestone): K*=4 Closed-72 Functional Guilds (Exp878), 5/5 LOSO & Non-EVA FSG Blind Wheel Rotation (Exp879) & 10/10 Falsification/Confirmation Audit (Exp880)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 279 (880-Exp Grand Milestone) — K*=4 Stem Guilds (Exp878), 5/5 LOSO+FSG Rotation (Exp879) &amp; 10/10 Audit (Exp880)</text>')
+    lines.append('  <text x="28" y="53" class="note">ALL 5/5 scribes (p&lt;=0.026) &amp; non-EVA FSG (-15.4 deg, z=-4.0, p=0.001) pass blind wheel rotation; 72 stems split into 4 sharp guilds (p=8e-175); 10/10 PASS!</text>')
+
+    # Panel A (Top-Left): Exp878 K*=4 Closed-72 Functional Guilds
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp878: K*=4 Closed-72 Stem Guilds (D1 p=8e-175, Sec p&lt;1e-300)</text>')
+    ax0 = 144.0
+    cl = r878["clusters"]
+    a_rows = [
+        ("C1 Closer (2)", cl["C1"]["wlast_pct"], f"WL=70.2% pos=0.878 D1=100% Dry (Stars 30.7%)", "#dc2626"),
+        ("C2 Core (39)", cl["C2"]["d1_va_pct"], f"23.5k tok | pos=0.514 D1=57.1% (Stars 32.2%)", "#0284c7"),
+        ("C3 Opener (12)", cl["C3"]["w0_pct"] * 2.5, f"W0=27.5% pos=0.396 D1=18.0% Wet (Herbal_A 49.9%)", "#7c3aed"),
+        ("C4 LabelHub (19)", cl["C4"]["d1_va_pct"], f"Lab=4.34% (3x Core!) pos=0.441 (Herbal_A 31.2%)", "#059669"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 31
+        bw = min(max((rv / 100.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#0284c7">72 closed stems partition cleanly into Closer, Core, Opener &amp; LabelHub guilds!</text>')
+
+    # Panel B (Bottom-Left): Exp879 5/5 LOSO & Non-EVA FSG Blind Wheel Rotation
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp879: 5/5 LOSO Scribes &amp; Non-EVA FSG Wheel Rotation Saving</text>')
+    bx0 = 148.0
+    lo = r879["loso_by_scribe"]
+    fsg = r879["non_eva_fsg"]
+    b_rows = [
+        ("LOSO H1", lo["H1"], "#059669"),
+        ("LOSO H2", lo["H2"], "#059669"),
+        ("LOSO H3", lo["H3"], "#059669"),
+        ("LOSO H4", lo["H4"], "#059669"),
+        ("LOSO H5", lo["H5"], "#059669"),
+        ("Non-EVA FSG", fsg, "#0284c7"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 320 + idx * 22
+        bw = min(max((d["saving_deg"] / 18.0) * 76.0, 10.0), 76.0)
+        txt = f"-{d['saving_deg']:.2f} deg (z={d['z']:+.2f}, p={d['p']:.4f}) | &lt;=90d={d['arc90_pct']:.1f}%"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 4}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px">{txt}</text>')
+    lines.append('  <text x="40" y="464" class="axis" style="font-size:6.5px;fill:#059669">ALL 5/5 scribes &amp; non-EVA FSG independently confirm low-cost wheel turns!</text>')
+
+    # Panel C (Right): Exp880 10-Item Falsification & Confirmation Audit
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp880 (880-Exp Grand Milestone): 10/10 Master Audit</text>')
+    for idx, it in enumerate(r880["items"]):
+        yc = 114 + idx * 25
+        col = "#dc2626" if it["kind"] == "REFUTED" else "#059669"
+        lines.append(f'  <rect x="480" y="{yc - 8}" width="28" height="13" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="494" y="{yc + 1}" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">{it["id"]}</text>')
+        lines.append(f'  <text x="514" y="{yc + 2}" class="axis" style="font-size:5.8px;fill:#1e293b">{escape(it["statement"][:44])} [{it["kind"][:4]}]</text>')
+
+    lines.append('  <line x1="480" y1="366" x2="882" y2="366" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="388" class="subtitle" style="font-size:8.6px">880-Experiment Grand Milestone Verdict:</text>')
+    lines.append('  <text x="482" y="410" class="val" style="font-size:7.0px;fill:#059669">• 4/4 Alternatives Refuted &amp; 6/6 Track A+B Core Pillars Verified</text>')
+    lines.append('  <text x="482" y="430" class="axis" style="font-size:7.0px;fill:#1e293b">• Scribe-Invariant (5/5) &amp; Alphabet-Invariant (FSG -15.4 deg)</text>')
+    lines.append('  <text x="482" y="454" class="val" style="font-size:7.0px;fill:#b91c1c">• Layer 4 Epistemic Cap: 0% (0 Historical Plaintext Words).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.159.0 (880-Exp Grand Milestone, Exp878-880): K*=4 Stem Guilds, 5/5 LOSO+FSG Blind Rotation &amp; 10/10 Master Falsification Audit.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -25658,6 +25729,9 @@ def generate_figures() -> list[Path]:
     r875 = json.loads((RESULTS_DIR / "exp875_875exp_milestone_r1_s_prefix_noncircular_botanical_anatomy.json").read_text(encoding="utf-8"))
     r876 = json.loads((RESULTS_DIR / "exp876_closed_72_stem_inventory_functional_cluster_structure.json").read_text(encoding="utf-8"))
     r877 = json.loads((RESULTS_DIR / "exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit.json").read_text(encoding="utf-8"))
+    r878 = json.loads((RESULTS_DIR / "exp878_closed72_k4_functional_clusters_vs_2x2_plane_and_diagrams.json").read_text(encoding="utf-8"))
+    r879 = json.loads((RESULTS_DIR / "exp879_blind_volvelle_rotation_cost_5scribes_and_non_eva_fsg.json").read_text(encoding="utf-8"))
+    r880 = json.loads((RESULTS_DIR / "exp880_880exp_grand_milestone_10_falsifications_and_108slot_master_summary.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -25938,6 +26012,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig276_exp869_871_870exp_milestone_ciphers_5d_label_sectors_and_checkpoint.svg", build_fig276_exp869_871(r869, r870, r871)),
         (FIGURES_DIR / "fig277_exp872_874_6label_15slots_closed72_ablation_and_ring_circle.svg", build_fig277_exp872_874(r872, r873, r874)),
         (FIGURES_DIR / "fig278_exp875_877_875exp_milestone_r1s_closed72_k4_and_wheel_rotation.svg", build_fig278_exp875_877(r875, r876, r877)),
+        (FIGURES_DIR / "fig279_exp878_880_880exp_grand_milestone_k4_guilds_5scribe_rotation_and_10audit.svg", build_fig279_exp878_880(r878, r879, r880)),
     ]
     written = []
     for path, content in outputs:

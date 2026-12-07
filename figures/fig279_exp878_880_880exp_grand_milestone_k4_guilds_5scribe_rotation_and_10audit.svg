@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 279 (880-Experiment Grand Milestone): K*=4 Closed-72 Functional Guilds (Exp878), 5/5 LOSO &amp; Non-EVA FSG Blind Wheel Rotation (Exp879) &amp; 10/10 Falsification/Confirmation Audit (Exp880)">
+  <title>Figure 279 (880-Experiment Grand Milestone): K*=4 Closed-72 Functional Guilds (Exp878), 5/5 LOSO &amp; Non-EVA FSG Blind Wheel Rotation (Exp879) &amp; 10/10 Falsification/Confirmation Audit (Exp880)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 279 (880-Exp Grand Milestone) — K*=4 Stem Guilds (Exp878), 5/5 LOSO+FSG Rotation (Exp879) &amp; 10/10 Audit (Exp880)</text>
+  <text x="28" y="53" class="note">ALL 5/5 scribes (p&lt;=0.026) &amp; non-EVA FSG (-15.4 deg, z=-4.0, p=0.001) pass blind wheel rotation; 72 stems split into 4 sharp guilds (p=8e-175); 10/10 PASS!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp878: K*=4 Closed-72 Stem Guilds (D1 p=8e-175, Sec p&lt;1e-300)</text>
+  <text x="136.0" y="120" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">C1 Closer (2)</text>
+  <rect x="144.0" y="111" width="53.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="202.4" y="120" class="val" style="font-size:5.5px">WL=70.2% pos=0.878 D1=100% Dry (Stars 30.7%)</text>
+  <text x="136.0" y="151" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">C2 Core (39)</text>
+  <rect x="144.0" y="142" width="43.4" height="10" rx="2" fill="#0284c7"/>
+  <text x="192.4" y="151" class="val" style="font-size:5.5px">23.5k tok | pos=0.514 D1=57.1% (Stars 32.2%)</text>
+  <text x="136.0" y="182" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">C3 Opener (12)</text>
+  <rect x="144.0" y="173" width="52.2" height="10" rx="2" fill="#7c3aed"/>
+  <text x="201.2" y="182" class="val" style="font-size:5.5px">W0=27.5% pos=0.396 D1=18.0% Wet (Herbal_A 49.9%)</text>
+  <text x="136.0" y="213" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">C4 LabelHub (19)</text>
+  <rect x="144.0" y="204" width="35.2" height="10" rx="2" fill="#059669"/>
+  <text x="184.2" y="213" class="val" style="font-size:5.5px">Lab=4.34% (3x Core!) pos=0.441 (Herbal_A 31.2%)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#0284c7">72 closed stems partition cleanly into Closer, Core, Opener &amp; LabelHub guilds!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp879: 5/5 LOSO Scribes &amp; Non-EVA FSG Wheel Rotation Saving</text>
+  <text x="140.0" y="324" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">LOSO H1</text>
+  <rect x="148.0" y="316" width="34.6" height="8" rx="2" fill="#059669"/>
+  <text x="187.6" y="324" class="val" style="font-size:5.4px">-8.20 deg (z=-2.04, p=0.0260) | &lt;=90d=57.1%</text>
+  <text x="140.0" y="346" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">LOSO H2</text>
+  <rect x="148.0" y="338" width="66.2" height="8" rx="2" fill="#059669"/>
+  <text x="219.2" y="346" class="val" style="font-size:5.4px">-15.69 deg (z=-3.34, p=0.0010) | &lt;=90d=65.2%</text>
+  <text x="140.0" y="368" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">LOSO H3</text>
+  <rect x="148.0" y="360" width="53.3" height="8" rx="2" fill="#059669"/>
+  <text x="206.3" y="368" class="val" style="font-size:5.4px">-12.62 deg (z=-2.68, p=0.0040) | &lt;=90d=59.5%</text>
+  <text x="140.0" y="390" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">LOSO H4</text>
+  <rect x="148.0" y="382" width="45.3" height="8" rx="2" fill="#059669"/>
+  <text x="198.3" y="390" class="val" style="font-size:5.4px">-10.73 deg (z=-2.11, p=0.0100) | &lt;=90d=58.5%</text>
+  <text x="140.0" y="412" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">LOSO H5</text>
+  <rect x="148.0" y="404" width="48.3" height="8" rx="2" fill="#059669"/>
+  <text x="201.3" y="412" class="val" style="font-size:5.4px">-11.44 deg (z=-2.95, p=0.0020) | &lt;=90d=60.7%</text>
+  <text x="140.0" y="434" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Non-EVA FSG</text>
+  <rect x="148.0" y="426" width="64.9" height="8" rx="2" fill="#0284c7"/>
+  <text x="217.9" y="434" class="val" style="font-size:5.4px">-15.37 deg (z=-4.00, p=0.0010) | &lt;=90d=62.5%</text>
+  <text x="40" y="464" class="axis" style="font-size:6.5px;fill:#059669">ALL 5/5 scribes &amp; non-EVA FSG independently confirm low-cost wheel turns!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp880 (880-Exp Grand Milestone): 10/10 Master Audit</text>
+  <rect x="480" y="106" width="28" height="13" rx="3" fill="#dc2626"/>
+  <text x="494" y="115" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">F1</text>
+  <text x="514" y="116" class="axis" style="font-size:5.8px;fill:#1e293b">Classic 15c-16c Ciphers (Alberti/Vigenere/Ho [REFU]</text>
+  <rect x="480" y="131" width="28" height="13" rx="3" fill="#dc2626"/>
+  <text x="494" y="140" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">F2</text>
+  <text x="514" y="141" class="axis" style="font-size:5.8px;fill:#1e293b">Open-Class Latin Mapped onto MS 408 18x72x18 [REFU]</text>
+  <rect x="480" y="156" width="28" height="13" rx="3" fill="#dc2626"/>
+  <text x="494" y="165" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">F3</text>
+  <text x="514" y="166" class="axis" style="font-size:5.8px;fill:#1e293b">EVA Transcription Alphabet Artifact [REFU]</text>
+  <rect x="480" y="181" width="28" height="13" rx="3" fill="#dc2626"/>
+  <text x="494" y="190" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">F4</text>
+  <text x="514" y="191" class="axis" style="font-size:5.8px;fill:#1e293b">Unordered / Random Physical Ring Layout [REFU]</text>
+  <rect x="480" y="206" width="28" height="13" rx="3" fill="#059669"/>
+  <text x="494" y="215" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">C1</text>
+  <text x="514" y="216" class="axis" style="font-size:5.8px;fill:#1e293b">Zodiac 84.3 deg Harmonic Solstice Lock [CONF]</text>
+  <rect x="480" y="231" width="28" height="13" rx="3" fill="#059669"/>
+  <text x="494" y="240" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">C2</text>
+  <text x="514" y="241" class="axis" style="font-size:5.8px;fill:#1e293b">ALL Physical Diagram Labels Sit on Dry Pole [CONF]</text>
+  <rect x="480" y="256" width="28" height="13" rx="3" fill="#059669"/>
+  <text x="494" y="265" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">C3</text>
+  <text x="514" y="266" class="axis" style="font-size:5.8px;fill:#1e293b">Universal Physical Label Register (14/15 Sha [CONF]</text>
+  <rect x="480" y="281" width="28" height="13" rx="3" fill="#059669"/>
+  <text x="494" y="290" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">C4</text>
+  <text x="514" y="291" class="axis" style="font-size:5.8px;fill:#1e293b">Closed-72 Stems Form K*=4 Functional Cluster [CONF]</text>
+  <rect x="480" y="306" width="28" height="13" rx="3" fill="#059669"/>
+  <text x="494" y="315" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">C5</text>
+  <text x="514" y="316" class="axis" style="font-size:5.8px;fill:#1e293b">5/5 LOSO Single-Wheel Zero-Shot Transfer [CONF]</text>
+  <rect x="480" y="331" width="28" height="13" rx="3" fill="#059669"/>
+  <text x="494" y="340" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">C6</text>
+  <text x="514" y="341" class="axis" style="font-size:5.8px;fill:#1e293b">Constructive V5+Seam Concentric Volvelle Clo [CONF]</text>
+  <line x1="480" y1="366" x2="882" y2="366" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="388" class="subtitle" style="font-size:8.6px">880-Experiment Grand Milestone Verdict:</text>
+  <text x="482" y="410" class="val" style="font-size:7.0px;fill:#059669">• 4/4 Alternatives Refuted &amp; 6/6 Track A+B Core Pillars Verified</text>
+  <text x="482" y="430" class="axis" style="font-size:7.0px;fill:#1e293b">• Scribe-Invariant (5/5) &amp; Alphabet-Invariant (FSG -15.4 deg)</text>
+  <text x="482" y="454" class="val" style="font-size:7.0px;fill:#b91c1c">• Layer 4 Epistemic Cap: 0% (0 Historical Plaintext Words).</text>
+  <text x="28" y="498" class="note">v15.159.0 (880-Exp Grand Milestone, Exp878-880): K*=4 Stem Guilds, 5/5 LOSO+FSG Blind Rotation &amp; 10/10 Master Falsification Audit.</text>
+</svg>

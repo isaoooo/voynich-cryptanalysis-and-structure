@@ -1,0 +1,89 @@
+{
+  "experiment": "Exp880_880Exp_Grand_Milestone_10_Falsifications_and_108Slot_Master_Summary",
+  "n_items_verified": 10,
+  "n_items_total": 10,
+  "all_verified": true,
+  "items": [
+    {
+      "id": "F1",
+      "kind": "REFUTED",
+      "exp": "Exp869",
+      "statement": "Classic 15c-16c Ciphers (Alberti/Vigenere/Homophonic)",
+      "evidence": "MS408 5/5 vs Ciphers/Latin 0/4 (max 2/5)",
+      "passed": true
+    },
+    {
+      "id": "F2",
+      "kind": "REFUTED",
+      "exp": "Exp873",
+      "statement": "Open-Class Latin Mapped onto MS 408 18x72x18 Glyphs",
+      "evidence": "OpenLatin 0/5 vs Closed72+Reset 5/5",
+      "passed": true
+    },
+    {
+      "id": "F3",
+      "kind": "REFUTED",
+      "exp": "Exp866",
+      "statement": "EVA Transcription Alphabet Artifact",
+      "evidence": "4/4 hit exact K*=108 (ZL/IT/FSG/Currier)",
+      "passed": true
+    },
+    {
+      "id": "F4",
+      "kind": "REFUTED",
+      "exp": "Exp877/879",
+      "statement": "Unordered / Random Physical Ring Layout",
+      "evidence": "Blind -11.08 deg (p=0.0005); 5/5 LOSO + FSG -15.37 deg",
+      "passed": true
+    },
+    {
+      "id": "C1",
+      "kind": "CONFIRMED",
+      "exp": "Exp797",
+      "statement": "Zodiac 84.3 deg Harmonic Solstice Lock",
+      "evidence": "peak=84.3 deg, R2=0.778",
+      "passed": true
+    },
+    {
+      "id": "C2",
+      "kind": "CONFIRMED",
+      "exp": "Exp849",
+      "statement": "ALL Physical Diagram Labels Sit on Dry Pole",
+      "evidence": "Labels 80.6% vs Prose 56.4% (OR=3.21)",
+      "passed": true
+    },
+    {
+      "id": "C3",
+      "kind": "CONFIRMED",
+      "exp": "Exp872",
+      "statement": "Universal Physical Label Register (14/15 Shared)",
+      "evidence": "6x15 chi2=119.24 (p=2.23e-04), only 1/15 Circ-split",
+      "passed": true
+    },
+    {
+      "id": "C4",
+      "kind": "CONFIRMED",
+      "exp": "Exp876",
+      "statement": "Closed-72 Stems Form K*=4 Functional Clusters",
+      "evidence": "K*=4 Sil=0.269 vs Latin 0.123 (ARI p=0.002)",
+      "passed": true
+    },
+    {
+      "id": "C5",
+      "kind": "CONFIRMED",
+      "exp": "Exp840",
+      "statement": "5/5 LOSO Single-Wheel Zero-Shot Transfer",
+      "evidence": "Mean <=L1=93.84%, +2P=97.49%",
+      "passed": true
+    },
+    {
+      "id": "C6",
+      "kind": "CONFIRMED",
+      "exp": "Exp860",
+      "statement": "Constructive V5+Seam Concentric Volvelle Closure",
+      "evidence": "5/5 Joint Within+Between Gates",
+      "passed": true
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

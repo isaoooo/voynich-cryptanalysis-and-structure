@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 877,
+  "n_experiments_indexed": 880,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -701,7 +701,7 @@
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877/880が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
     }
   ],
   "experiments": [
@@ -24841,6 +24841,99 @@
           "survives_fdr_005": true
         }
       ]
+    },
+    {
+      "exp_num": 878,
+      "exp_id": "Exp878",
+      "script": "src/exp878_closed72_k4_functional_clusters_vs_2x2_plane_and_diagrams.py",
+      "result_json": "results/exp878_closed72_k4_functional_clusters_vs_2x2_plane_and_diagrams.json",
+      "figure": "Fig. 279",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "title": "Exp878_Closed72_K4_Functional_Clusters_vs_2x2_Plane_and_Diagrams",
+      "headline": "Exp878 (Solid 1 — Track A): Functional & 2x2-Plane Anatomy of the K*=4 Closed-72 Ring-2 Stem Clusters (C1..C4) Across Sections, Diagrams & D1/D2",
+      "fdr_tests": [
+        {
+          "test_id": "exp878_k4_clusters_x_6sections_chi2",
+          "role": "positive_claim",
+          "raw_p": 1e-300,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp878_k4_clusters_x_label_prose_chi2",
+          "role": "positive_claim",
+          "raw_p": 3.4788581858872996e-29,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp878_k4_clusters_x_d1_chi2",
+          "role": "positive_claim",
+          "raw_p": 8.111162298094242e-175,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp878_k4_clusters_x_d2_chi2",
+          "role": "positive_claim",
+          "raw_p": 0.00028405945354742886,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 879,
+      "exp_id": "Exp879",
+      "script": "src/exp879_blind_volvelle_rotation_cost_5scribes_and_non_eva_fsg.py",
+      "result_json": "results/exp879_blind_volvelle_rotation_cost_5scribes_and_non_eva_fsg.json",
+      "figure": "Fig. 279",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp879_Blind_Volvelle_Rotation_Cost_5Scribes_and_NonEVA_FSG",
+      "headline": "Exp879 (Solid 2 — Track B): Leave-One-Scribe-Out (5/5 Scribes) & Non-EVA FG2a-FSG Replication of Blind Concentric Volvelle Rotational-Cost Saving",
+      "fdr_tests": [
+        {
+          "test_id": "exp879_loso_h2_blind_rotation_perm",
+          "role": "positive_claim",
+          "raw_p": 0.001,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp879_loso_h3_blind_rotation_perm",
+          "role": "positive_claim",
+          "raw_p": 0.004,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp879_non_eva_fsg_blind_rotation_perm",
+          "role": "positive_claim",
+          "raw_p": 0.001,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 880,
+      "exp_id": "Exp880",
+      "script": "src/exp880_880exp_grand_milestone_10_falsifications_and_108slot_master_summary.py",
+      "result_json": "results/exp880_880exp_grand_milestone_10_falsifications_and_108slot_master_summary.json",
+      "figure": "Fig. 279",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "refuted",
+      "status_reason": "Falsification / elimination test",
+      "title": "Exp880_880Exp_Grand_Milestone_10_Falsifications_and_108Slot_Master_Summary",
+      "headline": "Exp880 (Core Bet — 880-Experiment Grand Milestone, Track A + Track B) Master 10-Item Empirical Falsification & Confirmation Audit of MS 408's",
+      "fdr_tests": []
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 877,
-  "n_edges": 1304,
+  "n_nodes": 880,
+  "n_edges": 1313,
   "status_counts": {
-    "refuted": 44,
-    "supported": 733,
+    "refuted": 45,
+    "supported": 735,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1017,
+    "derived_from": 1019,
     "refutes": 19,
-    "synthesizes": 229,
+    "synthesizes": 236,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -29439,6 +29439,11 @@
           "exp_id": "Exp869",
           "exp_num": 869,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp880",
+          "exp_num": 880,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -29562,6 +29567,11 @@
           "exp_id": "Exp873",
           "exp_num": 873,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp880",
+          "exp_num": 880,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -29658,6 +29668,11 @@
           "exp_id": "Exp875",
           "exp_num": 875,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp880",
+          "exp_num": 880,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -29687,6 +29702,11 @@
           "exp_id": "Exp876",
           "exp_num": 876,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp880",
+          "exp_num": 880,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -29769,7 +29789,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp878",
+          "exp_num": 878,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp880",
+          "exp_num": 880,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp877",
@@ -29794,6 +29825,123 @@
         {
           "exp_id": "Exp874",
           "exp_num": 874,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp879",
+          "exp_num": 879,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp880",
+          "exp_num": 880,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp878",
+      "exp_num": 878,
+      "title": "Exp878_Closed72_K4_Functional_Clusters_vs_2x2_Plane_and_Diagrams",
+      "headline": "Exp878 (Solid 1 — Track A): Functional & 2x2-Plane Anatomy of the K*=4 Closed-72 Ring-2 Stem Clusters (C1..C4) Across Sections, Diagrams & D1/D2",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "figure": "Fig. 279",
+      "script": "src/exp878_closed72_k4_functional_clusters_vs_2x2_plane_and_diagrams.py",
+      "parents": [
+        {
+          "exp_id": "Exp876",
+          "exp_num": 876,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp879",
+      "exp_num": 879,
+      "title": "Exp879_Blind_Volvelle_Rotation_Cost_5Scribes_and_NonEVA_FSG",
+      "headline": "Exp879 (Solid 2 — Track B): Leave-One-Scribe-Out (5/5 Scribes) & Non-EVA FG2a-FSG Replication of Blind Concentric Volvelle Rotational-Cost Saving",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 279",
+      "script": "src/exp879_blind_volvelle_rotation_cost_5scribes_and_non_eva_fsg.py",
+      "parents": [
+        {
+          "exp_id": "Exp877",
+          "exp_num": 877,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp880",
+          "exp_num": 880,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp880",
+      "exp_num": 880,
+      "title": "Exp880_880Exp_Grand_Milestone_10_Falsifications_and_108Slot_Master_Summary",
+      "headline": "Exp880 (Core Bet — 880-Experiment Grand Milestone, Track A + Track B) Master 10-Item Empirical Falsification & Confirmation Audit of MS 408's",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "refuted",
+      "status_reason": "Falsification / elimination test",
+      "figure": "Fig. 279",
+      "script": "src/exp880_880exp_grand_milestone_10_falsifications_and_108slot_master_summary.py",
+      "parents": [
+        {
+          "exp_id": "Exp866",
+          "exp_num": 866,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp869",
+          "exp_num": 869,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp872",
+          "exp_num": 872,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp873",
+          "exp_num": 873,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp876",
+          "exp_num": 876,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp877",
+          "exp_num": 877,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp879",
+          "exp_num": 879,
           "relation": "synthesizes"
         }
       ],
@@ -41439,6 +41587,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp866",
+      "target": "Exp880",
+      "source_num": 866,
+      "target_num": 880,
+      "relation": "synthesizes",
+      "note": "Cited in Exp880 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp867",
       "target": "Exp868",
       "source_num": 867,
@@ -41484,6 +41641,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp869",
+      "target": "Exp880",
+      "source_num": 869,
+      "target_num": 880,
+      "relation": "synthesizes",
+      "note": "Cited in Exp880 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp870",
       "target": "Exp872",
       "source_num": 870,
@@ -41520,6 +41686,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp872",
+      "target": "Exp880",
+      "source_num": 872,
+      "target_num": 880,
+      "relation": "synthesizes",
+      "note": "Cited in Exp880 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp873",
       "target": "Exp876",
       "source_num": 873,
@@ -41529,12 +41704,66 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp873",
+      "target": "Exp880",
+      "source_num": 873,
+      "target_num": 880,
+      "relation": "synthesizes",
+      "note": "Cited in Exp880 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp874",
       "target": "Exp877",
       "source_num": 874,
       "target_num": 877,
       "relation": "synthesizes",
       "note": "875-Exp Milestone blind rotational-cost audit on reconstructed 108-slot concentric volvelle: Odd-trained wheel saves -11.08 deg on 15,983 blind Even transitions (78.85 vs 89.93 deg null, z=-2.73, p=0.0005, 0/2000 beat; 60.0% <=90 deg)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp876",
+      "target": "Exp878",
+      "source_num": 876,
+      "target_num": 878,
+      "relation": "derived_from",
+      "note": "Functional & 2x2-plane anatomy of K*=4 closed-72 stem clusters (Sec p<1e-300, D1 p=8.1e-175, Lab/Prs p=3.5e-29): C1 Closer (WL=70.2%), C2 Core (39 stems), C3 Opener (W0=27.5% Herbal_A), C4 LabelHub (Lab=4.34% = 3x Core)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp876",
+      "target": "Exp880",
+      "source_num": 876,
+      "target_num": 880,
+      "relation": "synthesizes",
+      "note": "Cited in Exp880 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp877",
+      "target": "Exp879",
+      "source_num": 877,
+      "target_num": 879,
+      "relation": "derived_from",
+      "note": "5/5 LOSO Davis scribe & non-EVA FG2a-FSG replication of blind wheel rotation saving: ALL 5/5 scribes pass (H1 -8.2 deg p=0.026 .. H2 -15.7 deg p=0.001) & non-EVA FSG beats EVA (-15.37 deg, z=-4.00, p=0.0010, <=90d=62.5%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp877",
+      "target": "Exp880",
+      "source_num": 877,
+      "target_num": 880,
+      "relation": "synthesizes",
+      "note": "Cited in Exp880 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp879",
+      "target": "Exp880",
+      "source_num": 879,
+      "target_num": 880,
+      "relation": "synthesizes",
+      "note": "880-Exp Grand Milestone 10/10 master falsification & confirmation audit (4/4 alternatives refuted + 6/6 Track A+B core pillars confirmed; 0 plaintext words claimed)",
       "evidence_source": "curated"
     }
   ]

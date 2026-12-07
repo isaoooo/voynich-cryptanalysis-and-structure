@@ -805,6 +805,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r875 = load("exp875_875exp_milestone_r1_s_prefix_noncircular_botanical_anatomy.json")
     r876 = load("exp876_closed_72_stem_inventory_functional_cluster_structure.json")
     r877 = load("exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit.json")
+    r878 = load("exp878_closed72_k4_functional_clusters_vs_2x2_plane_and_diagrams.json")
+    r879 = load("exp879_blind_volvelle_rotation_cost_5scribes_and_non_eva_fsg.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2335,6 +2337,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp875_r1_s_same_stem_dry_pole_fisher", "positive_claim", float(r875["same_stem_d1"]["p"])),
         ("exp876_closed72_k4_odd_even_ari_perm", "positive_claim", float(r876["optimal_ari_p"])),
         ("exp877_blind_even_volvelle_rotation_cost_perm", "positive_claim", float(r877["rotation_p"])),
+        ("exp878_k4_clusters_x_6sections_chi2", "positive_claim", max(float(r878["tests"]["section_p"]), 1e-300)),
+        ("exp878_k4_clusters_x_label_prose_chi2", "positive_claim", float(r878["tests"]["label_prose_p"])),
+        ("exp878_k4_clusters_x_d1_chi2", "positive_claim", float(r878["tests"]["d1_p"])),
+        ("exp878_k4_clusters_x_d2_chi2", "positive_claim", float(r878["tests"]["d2_p"])),
+        ("exp879_loso_h2_blind_rotation_perm", "positive_claim", float(r879["loso_by_scribe"]["H2"]["p"])),
+        ("exp879_loso_h3_blind_rotation_perm", "positive_claim", float(r879["loso_by_scribe"]["H3"]["p"])),
+        ("exp879_non_eva_fsg_blind_rotation_perm", "positive_claim", float(r879["non_eva_fsg"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

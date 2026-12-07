@@ -1,5 +1,5 @@
 {
-  "version": "15.158.0",
+  "version": "15.159.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1065,6 +1065,9 @@
     "exp874_r1_odd_even_mantel_r": 0.7809,
     "exp875_r1_s_w0_or": 6.84,
     "exp876_closed72_opt_k": 4,
-    "exp877_blind_rotation_saving_deg": 11.08
+    "exp877_blind_rotation_saving_deg": 11.08,
+    "exp878_k4_d1_chi2": 808.0,
+    "exp879_loso_5scribes_sig": 5,
+    "exp880_master_audit_pass_of_10": 10
   }
 }

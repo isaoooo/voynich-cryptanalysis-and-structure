@@ -1,0 +1,63 @@
+{
+  "experiment": "Exp879_Blind_Volvelle_Rotation_Cost_5Scribes_and_NonEVA_FSG",
+  "loso_by_scribe": {
+    "H1": {
+      "n_test_transitions": 9004,
+      "blind_mean_deg": 81.87,
+      "null_mean_deg": 90.07,
+      "saving_deg": 8.2,
+      "z": -2.04,
+      "p": 0.02597,
+      "arc90_pct": 57.06
+    },
+    "H2": {
+      "n_test_transitions": 9578,
+      "blind_mean_deg": 74.2,
+      "null_mean_deg": 89.88,
+      "saving_deg": 15.69,
+      "z": -3.34,
+      "p": 0.001,
+      "arc90_pct": 65.25
+    },
+    "H3": {
+      "n_test_transitions": 10517,
+      "blind_mean_deg": 77.42,
+      "null_mean_deg": 90.04,
+      "saving_deg": 12.62,
+      "z": -2.68,
+      "p": 0.004,
+      "arc90_pct": 59.51
+    },
+    "H4": {
+      "n_test_transitions": 414,
+      "blind_mean_deg": 79.37,
+      "null_mean_deg": 90.1,
+      "saving_deg": 10.73,
+      "z": -2.11,
+      "p": 0.00999,
+      "arc90_pct": 58.45
+    },
+    "H5": {
+      "n_test_transitions": 779,
+      "blind_mean_deg": 78.43,
+      "null_mean_deg": 89.87,
+      "saving_deg": 11.44,
+      "z": -2.95,
+      "p": 0.002,
+      "arc90_pct": 60.72
+    }
+  },
+  "n_scribes_positive_saving": 5,
+  "n_scribes_sig_p005": 5,
+  "mean_loso_saving_deg": 11.74,
+  "non_eva_fsg": {
+    "n_test_transitions": 14195,
+    "blind_mean_deg": 74.65,
+    "null_mean_deg": 90.02,
+    "saving_deg": 15.37,
+    "z": -4.0,
+    "p": 0.001,
+    "arc90_pct": 62.5
+  },
+  "historical_plaintext_words_claimed": 0
+}

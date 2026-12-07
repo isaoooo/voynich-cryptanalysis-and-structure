@@ -755,6 +755,9 @@ def sync_paper_numbers() -> Path:
     r875 = load("exp875_875exp_milestone_r1_s_prefix_noncircular_botanical_anatomy.json")
     r876 = load("exp876_closed_72_stem_inventory_functional_cluster_structure.json")
     r877 = load("exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit.json")
+    r878 = load("exp878_closed72_k4_functional_clusters_vs_2x2_plane_and_diagrams.json")
+    r879 = load("exp879_blind_volvelle_rotation_cost_5scribes_and_non_eva_fsg.json")
+    r880 = load("exp880_880exp_grand_milestone_10_falsifications_and_108slot_master_summary.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1677,6 +1680,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightSevenFiveWZero}}{{{r875['line_position']['w0_or']:.2f}}}",
         f"\\newcommand{{\\ExpEightSevenSixOptK}}{{{r876['optimal_k']}}}",
         f"\\newcommand{{\\ExpEightSevenSevenSaveDeg}}{{{r877['rotation_saving_deg']:.2f}}}",
+        f"\\newcommand{{\\ExpEightSevenEightDChi}}{{{r878['tests']['d1_chi2']:.1f}}}",
+        f"\\newcommand{{\\ExpEightSevenNineFsgDeg}}{{{r879['non_eva_fsg']['saving_deg']:.2f}}}",
+        f"\\newcommand{{\\ExpEightEightZeroPass}}{{{r880['n_items_verified']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)
