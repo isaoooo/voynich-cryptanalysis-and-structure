@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 826,
+  "n_experiments_indexed": 829,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Anatomy_of_Final_4_6pct_Lev2Plus_Residual_and_Lc_Compounds",
-      "title_ja": "疑問1：【堅実1・方針A】108項目円盤＋1文字拡張で未知偶数散文の **`95.42%`** を覆った後に残る最終残差 **`4.58%`（`755` 語）** と `@Lc` 薬瓶ラベルの `61.1%` が、円盤の「2語幹結合・複合接頭辞（`p/f + Pre`）」で説明できるのか、それとも円盤外の真の固有名詞・借用語層が残っているのかを直接解剖する。（W3）",
-      "why_new_ja": "残り4.58%の中に円盤外の真の固有語（植物名・薬品名候補）が潜んでいるか否かを完全に切り分けられる。"
+      "id": "Q1_830Exp_Milestone_Last_1_56pct_Residual_Beyond_Wheel_1Edit_2Part",
+      "title_ja": "疑問1：【堅実1・830実験節目・方針A】1枚108項目円盤＋1文字拡張＋2部複合語で未知偶数散文の **`98.44%`** を覆った後に残る最後の **`1.56%`（`257` 語）** が、`2部複合語の1文字変形` や `p/f` 見出し装飾で説明できるか（`~99.5%` 到達か）、それとも真に異質な語が残るのかを完全解剖する。（W3）",
+      "why_new_ja": "写本語彙の最後の1.56%まで徹底解剖することで、1枚108項目円盤の生成範囲の上限を完全に確定できる。"
     },
     {
-      "id": "Q2_72_Ring2_Stem_Operational_Catalog_on_2x2_Botanical_Compounding_Plane",
-      "title_ja": "疑問2：【堅実2・方針A】`Exp817` の中核72語幹（Ring 2）を直交 `2×2` 薬草採取×調合加工平面（`D1 V:a/V:e` × `D2 ok-/ot-`）上に1語幹ずつ配置し、4象限（乾・調合 / 乾・未加工 / 湿・調合 / 湿・未加工）のそれぞれに特異的に固定される語幹群を網羅抽出し、中世薬学・植物学の操作語彙体系と比較可能な72語幹カタログを構築する。（W3）",
-      "why_new_ja": "72個の中核語幹それぞれの「図版・操作象限」を確定することで、外部の中世薬学クリブと照合すべき最優先ターゲットを絞り込める。"
+      "id": "Q2_Astro_f67_f70_and_Rosettes_on_Orthogonal_2x2_Botanical_Compounding_Plane",
+      "title_ja": "疑問2：【堅実2・方針A】`Exp829` で15世紀医療暦の定数群（`12, 12, 23, 28`）と一致した天文図版 `f67`〜`f70` およびロゼッタ折込図（`fRos`）を、直交 `2×2` 平面（`D1 V:a/V:e` × `D2 ok-/ot-`）へ投影し、黄道夏/冬・`f58r/v`・薬草/薬学との位置関係を確定する。（W3）",
+      "why_new_ja": "黄道以外の天文・宇宙論図版が直交2ダイヤル体系の中でどの象限・役割を担うのかを明らかにできる。"
     },
     {
-      "id": "Q3_15c_European_Folding_Medical_Almanac_Astronomical_Count_Confrontation",
-      "title_ja": "疑問3：【本丸・方針A＋B】MS 408 の天文図版群（`f57v` の `52/30`、`f67`〜`f70` 天体図の星・放射数、黄道12葉のニンフ数 `29.3 vs 19.7` と夏至 `84.5°`）を、14〜15世紀欧州の実在折りたたみ医療暦（*Vademecum*／ニコラス・オブ・リン／ジョン・ソーマーの28〜30日太陰暦・24時間・12星座・52週構造）と定量照合する。（W2/W3）",
-      "why_new_ja": "テキスト構造だけでなく天文図版の数値設計そのものが15世紀医療アルマナックの仕様と一致するかを直接検証できる。"
+      "id": "Q3_14_15c_European_Medical_Astronomical_Manuscript_8Feature_Matrix",
+      "title_ja": "疑問3：【本丸・方針A＋B】MS 408 の確定8特徴（`18×72×18` 3重円盤・`98.4%` 単一円盤語彙・`f57v` 52/30・`18/19` 暦定数・回帰夏至 `84.5°`・直交 `2×2` 薬草採取×調合・改行リセット・`0%` S3反復）を、14〜15世紀欧州の実在5系統写本（ニコラス・オブ・リン暦・ジョン・ソーマー暦・ヨーク理髪外科医ギルド本・リュル『小術』・中世薬草書）と直接定量比較する。（W2/W3）",
+      "why_new_ja": "15世紀欧州の実在写本群の中で、MS 408 の「図版設計＋言語機械」の両面を最も忠実に説明する歴史的系譜を厳密に特定できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -23473,6 +23473,106 @@
           "role": "positive_claim",
           "raw_p": 0.00014954772373236447,
           "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 827,
+      "exp_id": "Exp827",
+      "script": "src/exp827_final_4_6pct_lev2plus_residual_and_lc_compound_dissection.py",
+      "result_json": "results/exp827_final_4_6pct_lev2plus_residual_and_lc_compound_dissection.json",
+      "figure": "Fig. 262",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp827_Final_4_6pct_Lev2Plus_Residual_and_Lc_Compound_Dissection",
+      "headline": "Exp827 (Solid 1 — Track A): Dissecting the Final 4.58% (Lev>=2) Residual Tail Beyond the 108-Entry Volvelle + 1-Edit Extension & @Lc Jar Compounds",
+      "fdr_tests": [
+        {
+          "test_id": "exp827_lev2_2part_wheel_compound_perm",
+          "role": "positive_claim",
+          "raw_p": 0.004975124378109453,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp827_lev2_line0_enrichment_fisher",
+          "role": "positive_claim",
+          "raw_p": 5.7404558510656765e-16,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 828,
+      "exp_id": "Exp828",
+      "script": "src/exp828_72_ring2_stem_operational_catalog_on_2x2_botanical_plane.py",
+      "result_json": "results/exp828_72_ring2_stem_operational_catalog_on_2x2_botanical_plane.json",
+      "figure": "Fig. 262",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp828_72_Ring2_Stem_Operational_Catalog_on_2x2_Botanical_Plane",
+      "headline": "Exp828 (Solid 2 — Track A): Operational 2x2 Botanical-Compounding Catalog of the 72 Core Ring-2 Stems (Blind Odd->Even Replication)",
+      "fdr_tests": [
+        {
+          "test_id": "exp828_72stem_d1_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 3.497694668964575e-26,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp828_72stem_pharma_hb_odd_even_spearman",
+          "role": "positive_claim",
+          "raw_p": 6.047465560029546e-10,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp828_72stem_d1_d2_orthogonality_null",
+          "role": "null_control",
+          "raw_p": 0.7759113317434343,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 829,
+      "exp_id": "Exp829",
+      "script": "src/exp829_15c_folding_medical_almanac_astronomical_count_confrontation.py",
+      "result_json": "results/exp829_15c_folding_medical_almanac_astronomical_count_confrontation.json",
+      "figure": "Fig. 262",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp829_15c_Folding_Medical_Almanac_Astronomical_Count_Confrontation",
+      "headline": "Exp829 (Core Bet — Track A + Track B): Quantitative Confrontation of MS 408's Astronomical Diagram Counts (f57v, f67-f70, Zodiac 12 Folios) Against",
+      "fdr_tests": [
+        {
+          "test_id": "exp829_19_astro_counts_15c_almanac_canon_perm",
+          "role": "positive_claim",
+          "raw_p": 9.999000099990002e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp829_zodiac_12_nymphs_15_30_canon_perm",
+          "role": "positive_claim",
+          "raw_p": 9.999000099990002e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp829_zodiac_nymph_count_vs_decl_null",
+          "role": "null_control",
+          "raw_p": 0.07892660125711697,
+          "survives_fdr_005": false
         }
       ]
     }

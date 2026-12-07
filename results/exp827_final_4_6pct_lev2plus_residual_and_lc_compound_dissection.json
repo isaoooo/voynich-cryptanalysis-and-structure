@@ -1,0 +1,54 @@
+{
+  "experiment": "Exp827_Final_4_6pct_Lev2Plus_Residual_and_Lc_Compound_Dissection",
+  "even_prose_lev2_residual": {
+    "n_even_total": 16491,
+    "n_lev2_tok": 755,
+    "lev2_pct": 4.58,
+    "n_unique_types": 736,
+    "n_2part_compounds": 498,
+    "compound_pct": 66.0,
+    "null_compound_pct": 5.7,
+    "compound_z": 75.97,
+    "compound_perm_p": 0.004975124378109453,
+    "cumulative_cov_with_2part_pct": 98.44,
+    "line0_pct": 14.0,
+    "non_lev2_line0_pct": 5.7,
+    "line0_or": 2.683,
+    "line0_p": 5.7404558510656765e-16,
+    "codex_hapax_pct": 94.0,
+    "within_folio_repeat_pct": 0.27
+  },
+  "lc_pharma_jars_lev2": {
+    "n_lc_total": 36,
+    "n_lc_lev2": 22,
+    "n_2part_compounds": 12,
+    "compound_pct": 54.5,
+    "total_lc_explained_pct": 72.2,
+    "examples_compound": [
+      "otorchety",
+      "daramdal",
+      "okoraldy",
+      "oparal",
+      "yteoldy",
+      "okoldody",
+      "darolaly",
+      "oralas",
+      "okolaly",
+      "ddardsh",
+      "porshols",
+      "keoraiiin"
+    ],
+    "examples_non_compound": [
+      "ofyskydal",
+      "ykocfhy",
+      "korainy",
+      "choeesy",
+      "opaloiiry",
+      "koeeorain",
+      "okaradag",
+      "okaramy",
+      "loeekadag",
+      "soaimy"
+    ]
+  }
+}

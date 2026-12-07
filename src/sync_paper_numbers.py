@@ -704,6 +704,9 @@ def sync_paper_numbers() -> Path:
     r824 = load("exp824_1edit_extension_grammar_of_outside_volvelle_tail_and_line0.json")
     r825 = load("exp825_825exp_milestone_folio_level_2x2_botanical_compounding_map.json")
     r826 = load("exp826_constructive_simulation_v5_hybrid_llullian_computus_volvelle.json")
+    r827 = load("exp827_final_4_6pct_lev2plus_residual_and_lc_compound_dissection.json")
+    r828 = load("exp828_72_ring2_stem_operational_catalog_on_2x2_botanical_plane.json")
+    r829 = load("exp829_15c_folding_medical_almanac_astronomical_count_confrontation.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1575,6 +1578,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightTwoFourLineZeroOr}}{{{r824['line0_vs_body_pf_edit']['or']:.2f}}}",
         f"\\newcommand{{\\ExpEightTwoFivePhDTwo}}{{{r825['within_scribe_folio_contrasts']['H1_Pharma_vs_HerbalA']['d2_a_mean']:.1f}\\%}}",
         f"\\newcommand{{\\ExpEightTwoSixSimPass}}{{{r826['v5_pass_of_8']}}}",
+        f"\\newcommand{{\\ExpEightTwoSevenCumCov}}{{{r827['even_prose_lev2_residual']['cumulative_cov_with_2part_pct']:.2f}\\%}}",
+        f"\\newcommand{{\\ExpEightTwoEightStemR}}{{{r828['blind_odd_even_replication']['d1_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpEightTwoNineAlmHit}}{{{r829['monte_carlo_canon_match']['obs_within_pm1_pct']:.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

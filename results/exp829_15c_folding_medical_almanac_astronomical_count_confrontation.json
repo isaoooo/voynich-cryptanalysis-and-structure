@@ -1,0 +1,149 @@
+{
+  "experiment": "Exp829_15c_Folding_Medical_Almanac_Astronomical_Count_Confrontation",
+  "canonical_15c_almanac_integers": [
+    12,
+    15,
+    24,
+    28,
+    29,
+    30,
+    52
+  ],
+  "zodiac_12_nymph_counts": [
+    {
+      "folio": "f70v2",
+      "sign": "Pisces",
+      "n_nymphs": 29,
+      "decl": -7.0
+    },
+    {
+      "folio": "f70v1",
+      "sign": "Aries1",
+      "n_nymphs": 15,
+      "decl": 7.0
+    },
+    {
+      "folio": "f71r",
+      "sign": "Aries2",
+      "n_nymphs": 15,
+      "decl": 15.0
+    },
+    {
+      "folio": "f71v",
+      "sign": "Taurus1",
+      "n_nymphs": 15,
+      "decl": 20.0
+    },
+    {
+      "folio": "f72r1",
+      "sign": "Taurus2",
+      "n_nymphs": 15,
+      "decl": 23.4
+    },
+    {
+      "folio": "f72r2",
+      "sign": "Gemini",
+      "n_nymphs": 29,
+      "decl": 20.0
+    },
+    {
+      "folio": "f72r3",
+      "sign": "Cancer",
+      "n_nymphs": 29,
+      "decl": 15.0
+    },
+    {
+      "folio": "f72v3",
+      "sign": "Leo",
+      "n_nymphs": 30,
+      "decl": 7.0
+    },
+    {
+      "folio": "f72v2",
+      "sign": "Virgo",
+      "n_nymphs": 30,
+      "decl": -7.0
+    },
+    {
+      "folio": "f72v1",
+      "sign": "Libra",
+      "n_nymphs": 28,
+      "decl": -15.0
+    },
+    {
+      "folio": "f73r",
+      "sign": "Scorpio",
+      "n_nymphs": 30,
+      "decl": -20.0
+    },
+    {
+      "folio": "f73v",
+      "sign": "Sagittarius",
+      "n_nymphs": 29,
+      "decl": -23.4
+    }
+  ],
+  "astro_diagram_counts": [
+    {
+      "folio": "f67r2",
+      "n_labels": 39
+    },
+    {
+      "folio": "f67v1",
+      "n_labels": 12
+    },
+    {
+      "folio": "f68r1",
+      "n_labels": 28
+    },
+    {
+      "folio": "f68r2",
+      "n_labels": 23
+    },
+    {
+      "folio": "f68r3",
+      "n_labels": 12
+    }
+  ],
+  "pooled_astronomical_counts": [
+    52,
+    30,
+    29,
+    15,
+    15,
+    15,
+    15,
+    29,
+    29,
+    30,
+    30,
+    28,
+    30,
+    29,
+    39,
+    12,
+    28,
+    23,
+    12
+  ],
+  "monte_carlo_canon_match": {
+    "n_counts": 19,
+    "range": [
+      12,
+      52
+    ],
+    "obs_mean_min_dist": 0.526,
+    "null_mean_min_dist": 3.588,
+    "dist_perm_p": 9.999000099990002e-05,
+    "obs_within_pm1_pct": 94.7,
+    "null_within_pm1_pct": 36.5,
+    "pm1_perm_p": 9.999000099990002e-05
+  },
+  "zodiac_15_30_match": {
+    "obs_within_pm1_pct": 100.0,
+    "null_within_pm1_pct": 28.2,
+    "perm_p": 9.999000099990002e-05,
+    "nymph_count_vs_decl_r": -0.5261,
+    "nymph_count_vs_decl_p": 0.07892660125711697
+  }
+}

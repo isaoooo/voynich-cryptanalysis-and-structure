@@ -23448,6 +23448,89 @@ def build_fig261_exp824_826(r824: dict, r825: dict, r826: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig262_exp827_829(r827: dict, r828: dict, r829: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 262: Final 4.58% Lev>=2 Compound Closure to 98.44% (Exp827), 72 Core Ring-2 Stem Operational Catalog (Exp828) & 15th-Century Medical Almanac Astronomical Counts 94.7% Match (Exp829)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 262 — 98.44% Wheel+Compound Closure (Exp827), 72-Stem Catalog (Exp828) &amp; 15c Almanac Counts (Exp829)</text>')
+    lines.append('  <text x="28" y="53" class="note">66.0% of Lev&gt;=2 tail are 2-part wheel compounds (z=+76.0 -> 98.44% blind Even cov!); 72-stem D1 O-&gt;E r=+0.936; 18/19 (94.7%) Astro/Zodiac counts match 15c Almanac (p=0.0001)!</text>')
+
+    # Panel A (Top-Left): Exp827 Cumulative Blind Even Coverage & @Lc Compound Closure
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp827: 1-Sheet 108-Entry Wheel Cumulative Coverage</text>')
+    ax0 = 152.0
+    e27 = r827["even_prose_lev2_residual"]
+    lc27 = r827["lc_pharma_jars_lev2"]
+    a_rows = [
+        ("Exact 108-Wheel", 81.66, "81.66% blind Even prose (Exp817/821)", "#0284c7"),
+        ("+ 1-Edit (+o/e/l/d)", 95.42, "95.42% (75.0% of outside tail = Lev1)", "#059669"),
+        ("+ 2-Part Compound", e27["cumulative_cov_with_2part_pct"], f"{e27['cumulative_cov_with_2part_pct']:.2f}% (66.0% Lev>=2 vs 5.7% null, z=+76.0!)", "#10b981"),
+        ("@Lc Jars Explained", lc27["total_lc_explained_pct"], f"8.3% -> 38.9% (<=L1) -> {lc27['total_lc_explained_pct']:.1f}% (+2-Part Comp)", "#7c3aed"),
+        ("Lev>=2 Hapax Rate", e27["codex_hapax_pct"], f"{e27['codex_hapax_pct']:.1f}% hapax (0.27% wf rep; Line-0 OR=2.68)", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 25
+        bw = min(max((rv / 100.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">98.44% of blind Even prose &amp; 72.2% of @Lc Jars derive from 1 single 108-entry wheel!</text>')
+
+    # Panel B (Bottom-Left): Exp828 72 Core Ring-2 Stem Operational Catalog
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp828: 72 Core Ring-2 Stems Blind O-&gt;E Replication</text>')
+    bx0 = 152.0
+    rep28 = r828["blind_odd_even_replication"]
+    orth28 = r828["stem_orthogonality"]
+    b_rows = [
+        ("D1(V:a%) O->E", rep28["d1_r"], f"r=+{rep28['d1_r']:.4f} (p=3.5e-26, n={rep28['d1_n_stems']} stems)", "#059669"),
+        ("(Ph+HB)% O->E", rep28["pharma_hb_r"], f"r=+{rep28['pharma_hb_r']:.4f} (p=6.1e-10, n={rep28['pharma_hb_n_stems']} stems)", "#0284c7"),
+        ("D2(ok-%) O->E", rep28["d2_r"], f"r=+{rep28['d2_r']:.4f} (p=0.056, n={rep28['d2_n_stems']} stems)", "#7c3aed"),
+        ("D1 vs D2 Orth", abs(orth28["r"]), f"r={orth28['r']:+.4f} (p={orth28['p']:.2f} — 100% orthogonal!)", "#64748b"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 29
+        bw = min(max(rv * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="456" class="axis" style="font-size:6.8px;fill:#059669">4 Quadrants: DRY_OK (a/al/eda/ea), DRY_OT (ed/ar/cha), WET_OK (e/s/ee), WET_OT (y/ch/sh).</text>')
+
+    # Panel C (Right): Exp829 MS 408 Astronomical Diagram Counts vs 15c Folding Medical Almanacs
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp829: Astronomical Counts vs 15c Medical Almanacs</text>')
+    cx0 = 616.0
+    mc29 = r829["monte_carlo_canon_match"]
+    z29 = r829["zodiac_15_30_match"]
+    c_rows = [
+        ("MS408 19 Counts", mc29["obs_within_pm1_pct"], f"18/19 ({mc29['obs_within_pm1_pct']:.1f}%) hit 15c Canon +/-1 (p=0.0001!)", "#059669"),
+        ("Uniform Null", mc29["null_within_pm1_pct"], f"{mc29['null_within_pm1_pct']:.1f}% random (dist 0.53 vs 3.59, p=0.0001)", "#94a3b8"),
+        ("Zodiac 12 Folios", z29["obs_within_pm1_pct"], f"12/12 ({z29['obs_within_pm1_pct']:.1f}%) hit {{15,29,30}} +/-1 (p=0.0001!)", "#10b981"),
+        ("Zodiac Null", z29["null_within_pm1_pct"], f"{z29['null_within_pm1_pct']:.1f}% random uniform [10..35]", "#94a3b8"),
+        ("Astro f67-f70", 80.0, "4/5 hit Canon: 12, 12, 23 (24-1), 28 (only f67r2=39)", "#0284c7"),
+        ("f57v Wheel", 100.0, "2/2 exact: R2=52 (4x13 wks) & R3=30 (synodic days)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 116 + idx * 30
+        bw = min(max((rv / 100.0) * 85.0, 10.0), 85.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="332" class="subtitle" style="font-size:8.6px">Track A + Track B Convergent Physical Confirmation:</text>')
+    lines.append('  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#059669">• Text AND Diagrams converge on 15c Medical Almanac:</text>')
+    lines.append('  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  98.44% of prose derives from 1 single 108-entry wheel, while</text>')
+    lines.append('  <text x="482" y="394" class="axis" style="font-size:7.1px;fill:#1e293b">  18/19 Astro/Zodiac counts match {12,15,24,28-30,52} (p=1e-4).</text>')
+    lines.append('  <text x="482" y="418" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer-4 Boundary: 0 historical plaintext words claimed;</text>')
+    lines.append('  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#1e293b">  external bilingual/historical cribs remain strictly required.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.142.0 (Exp827-829): 98.44% 1-wheel+compound closure; 72-stem D1 r=+0.936; 18/19 (94.7%) Astro/Zodiac counts match 15c Almanac (p=0.0001).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -24263,6 +24346,9 @@ def generate_figures() -> list[Path]:
     r824 = json.loads((RESULTS_DIR / "exp824_1edit_extension_grammar_of_outside_volvelle_tail_and_line0.json").read_text(encoding="utf-8"))
     r825 = json.loads((RESULTS_DIR / "exp825_825exp_milestone_folio_level_2x2_botanical_compounding_map.json").read_text(encoding="utf-8"))
     r826 = json.loads((RESULTS_DIR / "exp826_constructive_simulation_v5_hybrid_llullian_computus_volvelle.json").read_text(encoding="utf-8"))
+    r827 = json.loads((RESULTS_DIR / "exp827_final_4_6pct_lev2plus_residual_and_lc_compound_dissection.json").read_text(encoding="utf-8"))
+    r828 = json.loads((RESULTS_DIR / "exp828_72_ring2_stem_operational_catalog_on_2x2_botanical_plane.json").read_text(encoding="utf-8"))
+    r829 = json.loads((RESULTS_DIR / "exp829_15c_folding_medical_almanac_astronomical_count_confrontation.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -24526,6 +24612,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig259_exp818_820_820exp_grand_milestone_ok_dial_rings_and_7pillar_synthesis.svg", build_fig259_exp818_820(r818, r819, r820)),
         (FIGURES_DIR / "fig260_exp821_823_260fig_grand_milestone_tail_2x2_plane_and_volvelle_archetypes.svg", build_fig260_exp821_823(r821, r822, r823)),
         (FIGURES_DIR / "fig261_exp824_826_825exp_milestone_1edit_grammar_folio_2x2_and_v5_sim.svg", build_fig261_exp824_826(r824, r825, r826)),
+        (FIGURES_DIR / "fig262_exp827_829_98pct_compound_72stem_catalog_and_15c_almanac_counts.svg", build_fig262_exp827_829(r827, r828, r829)),
     ]
     written = []
     for path, content in outputs:

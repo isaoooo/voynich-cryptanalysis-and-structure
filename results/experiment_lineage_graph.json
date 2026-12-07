@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 826,
-  "n_edges": 1215,
+  "n_nodes": 829,
+  "n_edges": 1221,
   "status_counts": {
     "refuted": 43,
-    "supported": 683,
+    "supported": 686,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 958,
+    "derived_from": 963,
     "refutes": 19,
-    "synthesizes": 199,
+    "synthesizes": 200,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -27595,6 +27595,11 @@
           "exp_id": "Exp826",
           "exp_num": 826,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp828",
+          "exp_num": 828,
+          "relation": "derived_from"
         }
       ]
     },
@@ -27758,6 +27763,11 @@
           "exp_id": "Exp824",
           "exp_num": 824,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp827",
+          "exp_num": 827,
+          "relation": "derived_from"
         }
       ]
     },
@@ -27796,6 +27806,11 @@
         {
           "exp_id": "Exp825",
           "exp_num": 825,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp828",
+          "exp_num": 828,
           "relation": "derived_from"
         }
       ]
@@ -27857,6 +27872,11 @@
           "exp_id": "Exp826",
           "exp_num": 826,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp829",
+          "exp_num": 829,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -27886,7 +27906,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp827",
+          "exp_num": 827,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp825",
@@ -27914,7 +27940,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp828",
+          "exp_num": 828,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp826",
@@ -27936,6 +27968,91 @@
           "exp_num": 817,
           "relation": "derived_from"
         },
+        {
+          "exp_id": "Exp823",
+          "exp_num": 823,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp827",
+      "exp_num": 827,
+      "title": "Exp827_Final_4_6pct_Lev2Plus_Residual_and_Lc_Compound_Dissection",
+      "headline": "Exp827 (Solid 1 — Track A): Dissecting the Final 4.58% (Lev>=2) Residual Tail Beyond the 108-Entry Volvelle + 1-Edit Extension & @Lc Jar Compounds",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 262",
+      "script": "src/exp827_final_4_6pct_lev2plus_residual_and_lc_compound_dissection.py",
+      "parents": [
+        {
+          "exp_id": "Exp821",
+          "exp_num": 821,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp824",
+          "exp_num": 824,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp828",
+      "exp_num": 828,
+      "title": "Exp828_72_Ring2_Stem_Operational_Catalog_on_2x2_Botanical_Plane",
+      "headline": "Exp828 (Solid 2 — Track A): Operational 2x2 Botanical-Compounding Catalog of the 72 Core Ring-2 Stems (Blind Odd->Even Replication)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 262",
+      "script": "src/exp828_72_ring2_stem_operational_catalog_on_2x2_botanical_plane.py",
+      "parents": [
+        {
+          "exp_id": "Exp817",
+          "exp_num": 817,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp822",
+          "exp_num": 822,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp825",
+          "exp_num": 825,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp829",
+      "exp_num": 829,
+      "title": "Exp829_15c_Folding_Medical_Almanac_Astronomical_Count_Confrontation",
+      "headline": "Exp829 (Core Bet — Track A + Track B): Quantitative Confrontation of MS 408's Astronomical Diagram Counts (f57v, f67-f70, Zodiac 12 Folios) Against",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 262",
+      "script": "src/exp829_15c_folding_medical_almanac_astronomical_count_confrontation.py",
+      "parents": [
         {
           "exp_id": "Exp823",
           "exp_num": 823,
@@ -38810,6 +38927,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp817",
+      "target": "Exp828",
+      "source_num": 817,
+      "target_num": 828,
+      "relation": "derived_from",
+      "note": "Cited in Exp828 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp818",
       "target": "Exp822",
       "source_num": 818,
@@ -38864,6 +38990,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp821",
+      "target": "Exp827",
+      "source_num": 821,
+      "target_num": 827,
+      "relation": "derived_from",
+      "note": "Cited in Exp827 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp822",
       "target": "Exp825",
       "source_num": 822,
@@ -38873,12 +39008,48 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp822",
+      "target": "Exp828",
+      "source_num": 822,
+      "target_num": 828,
+      "relation": "derived_from",
+      "note": "Cited in Exp828 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp823",
       "target": "Exp826",
       "source_num": 823,
       "target_num": 826,
       "relation": "synthesizes",
       "note": "Constructive pen-and-paper simulation of V5 Hybrid Llullian-Computus Medical Volvelle (1 sheet: 18x72x18 + 1-edit extension + D1/D2 dials generating 174 synthetic folios) passes ALL 8/8 blind quantitative gates (L5 OOV 71.6%, L6 OOV 58.1%, <=L1 100%, Zod r=+0.882, 2x2 Joint r=+0.941, CMH OR=5.43, Wrap 0%, S3 0%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp823",
+      "target": "Exp829",
+      "source_num": 823,
+      "target_num": 829,
+      "relation": "synthesizes",
+      "note": "Direct physical astronomical diagram count confrontation vs 15th-century European Folding Medical Almanacs: 18/19 (94.7%) counts across f57v (52/30), Astro f67-f70 (12/12/23/28) & Zodiac 12/12 (100% {15,28-30}) hit canonical 15c integers {12,15,24,28-30,52} within +/-1 (vs 36.5% null, p=0.0001)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp824",
+      "target": "Exp827",
+      "source_num": 824,
+      "target_num": 827,
+      "relation": "derived_from",
+      "note": "Final 4.58% Lev>=2 residual & @Lc compound dissection: 66.0% (498/755) are 2-part wheel compounds from the exact same 108-entry wheel (vs 5.7% char-null, z=+75.97, p=0.0050), lifting blind Even coverage to 98.44% and @Lc Jars to 72.2% (94.0% codex hapax, 0.27% wf repeat, Line-0 OR=2.68)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp825",
+      "target": "Exp828",
+      "source_num": 825,
+      "target_num": 828,
+      "relation": "derived_from",
+      "note": "72 core Ring-2 stem operational catalog on orthogonal 2x2 plane: blind Odd->Even D1(V:a%) r=+0.9362 (p=3.5e-26) and (Pharma+HB)% r=+0.6616 (p=6.1e-10) with 100% stem-level D1/D2 orthogonality (r=+0.075, p=0.78)",
       "evidence_source": "curated"
     }
   ]

@@ -842,6 +842,9 @@ from exp823_260fig_grand_milestone_14_15c_european_volvelle_archetype_showdown i
 from exp824_1edit_extension_grammar_of_outside_volvelle_tail_and_line0 import run_exp824
 from exp825_825exp_milestone_folio_level_2x2_botanical_compounding_map import run_exp825
 from exp826_constructive_simulation_v5_hybrid_llullian_computus_volvelle import run_exp826
+from exp827_final_4_6pct_lev2plus_residual_and_lc_compound_dissection import run_exp827
+from exp828_72_ring2_stem_operational_catalog_on_2x2_botanical_plane import run_exp828
+from exp829_15c_folding_medical_almanac_astronomical_count_confrontation import run_exp829
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -851,7 +854,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.141.0 — 826 Experiments, 261 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.142.0 — 829 Experiments, 262 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1695,6 +1698,9 @@ def main():
     r824 = run_exp824()
     r825 = run_exp825()
     r826 = run_exp826()
+    r827 = run_exp827()
+    r828 = run_exp828()
+    r829 = run_exp829()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2731,6 +2737,9 @@ def main():
             "exp824_line0_pf_1edit_or": r824["line0_vs_body_pf_edit"]["or"],
             "exp825_h1_pharma_d2_mean": r825["within_scribe_folio_contrasts"]["H1_Pharma_vs_HerbalA"]["d2_a_mean"],
             "exp826_v5_live_sim_pass_of_8": r826["v5_pass_of_8"],
+            "exp827_even_cum_cov_with_2part": r827["even_prose_lev2_residual"]["cumulative_cov_with_2part_pct"],
+            "exp828_72stem_d1_odd_even_r": r828["blind_odd_even_replication"]["d1_r"],
+            "exp829_astro_15c_almanac_hit_pct": r829["monte_carlo_canon_match"]["obs_within_pm1_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

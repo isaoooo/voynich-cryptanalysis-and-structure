@@ -773,6 +773,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r824 = load("exp824_1edit_extension_grammar_of_outside_volvelle_tail_and_line0.json")
     r825 = load("exp825_825exp_milestone_folio_level_2x2_botanical_compounding_map.json")
     r826 = load("exp826_constructive_simulation_v5_hybrid_llullian_computus_volvelle.json")
+    r827 = load("exp827_final_4_6pct_lev2plus_residual_and_lc_compound_dissection.json")
+    r828 = load("exp828_72_ring2_stem_operational_catalog_on_2x2_botanical_plane.json")
+    r829 = load("exp829_15c_folding_medical_almanac_astronomical_count_confrontation.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2218,6 +2221,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp825_hand2_hb_vs_balneo_folio_d2_mw", "positive_claim", float(r825["within_scribe_folio_contrasts"]["H2_HerbalB_vs_Balneo"]["d2_mw_p"])),
         ("exp825_within_balneo_d1_d2_orthogonality_null", "null_control", float(r825["within_balneo_20"]["d1_vs_d2_p"])),
         ("exp826_v5_live_sim_zodiac_spearman", "positive_claim", float(r826["metrics"]["g3_zodiac_p"])),
+        ("exp827_lev2_2part_wheel_compound_perm", "positive_claim", float(r827["even_prose_lev2_residual"]["compound_perm_p"])),
+        ("exp827_lev2_line0_enrichment_fisher", "positive_claim", float(r827["even_prose_lev2_residual"]["line0_p"])),
+        ("exp828_72stem_d1_odd_even_spearman", "positive_claim", float(r828["blind_odd_even_replication"]["d1_p"])),
+        ("exp828_72stem_pharma_hb_odd_even_spearman", "positive_claim", float(r828["blind_odd_even_replication"]["pharma_hb_p"])),
+        ("exp828_72stem_d1_d2_orthogonality_null", "null_control", float(r828["stem_orthogonality"]["p"])),
+        ("exp829_19_astro_counts_15c_almanac_canon_perm", "positive_claim", float(r829["monte_carlo_canon_match"]["pm1_perm_p"])),
+        ("exp829_zodiac_12_nymphs_15_30_canon_perm", "positive_claim", float(r829["zodiac_15_30_match"]["perm_p"])),
+        ("exp829_zodiac_nymph_count_vs_decl_null", "null_control", float(r829["zodiac_15_30_match"]["nymph_count_vs_decl_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
