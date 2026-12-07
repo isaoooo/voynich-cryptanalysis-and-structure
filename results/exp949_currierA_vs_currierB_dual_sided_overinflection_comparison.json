@@ -1,0 +1,186 @@
+{
+  "experiment": "Exp949_CurrierA_vs_CurrierB_Dual_Sided_OverInflection_Audit",
+  "results": {
+    "NonDest_Min2": {
+      "Currier_A": {
+        "n_instances": 130,
+        "prefix_varies_n": 20,
+        "prefix_varies_pct": 15.4,
+        "suffix_varies_n": 75,
+        "suffix_varies_pct": 57.7,
+        "both_vary_pct": 7.7,
+        "prefix_only_pct": 7.7,
+        "suffix_only_pct": 50.0,
+        "neither_varies_pct": 34.6,
+        "total_inflected_pct": 65.4
+      },
+      "Currier_B": {
+        "n_instances": 623,
+        "prefix_varies_n": 114,
+        "prefix_varies_pct": 18.3,
+        "suffix_varies_n": 383,
+        "suffix_varies_pct": 61.5,
+        "both_vary_pct": 10.1,
+        "prefix_only_pct": 8.2,
+        "suffix_only_pct": 51.4,
+        "neither_varies_pct": 30.3,
+        "total_inflected_pct": 69.7
+      },
+      "Herbal_A": {
+        "n_instances": 61,
+        "prefix_varies_n": 9,
+        "prefix_varies_pct": 14.8,
+        "suffix_varies_n": 31,
+        "suffix_varies_pct": 50.8,
+        "both_vary_pct": 6.6,
+        "prefix_only_pct": 8.2,
+        "suffix_only_pct": 44.3,
+        "neither_varies_pct": 41.0,
+        "total_inflected_pct": 59.0
+      },
+      "Pharma": {
+        "n_instances": 22,
+        "prefix_varies_n": 2,
+        "prefix_varies_pct": 9.1,
+        "suffix_varies_n": 15,
+        "suffix_varies_pct": 68.2,
+        "both_vary_pct": 9.1,
+        "prefix_only_pct": 0.0,
+        "suffix_only_pct": 59.1,
+        "neither_varies_pct": 31.8,
+        "total_inflected_pct": 68.2
+      },
+      "Herbal_B": {
+        "n_instances": 20,
+        "prefix_varies_n": 4,
+        "prefix_varies_pct": 20.0,
+        "suffix_varies_n": 14,
+        "suffix_varies_pct": 70.0,
+        "both_vary_pct": 15.0,
+        "prefix_only_pct": 5.0,
+        "suffix_only_pct": 55.0,
+        "neither_varies_pct": 25.0,
+        "total_inflected_pct": 75.0
+      },
+      "Balneo": {
+        "n_instances": 79,
+        "prefix_varies_n": 13,
+        "prefix_varies_pct": 16.5,
+        "suffix_varies_n": 36,
+        "suffix_varies_pct": 45.6,
+        "both_vary_pct": 5.1,
+        "prefix_only_pct": 11.4,
+        "suffix_only_pct": 40.5,
+        "neither_varies_pct": 43.0,
+        "total_inflected_pct": 57.0
+      },
+      "Stars": {
+        "n_instances": 413,
+        "prefix_varies_n": 74,
+        "prefix_varies_pct": 17.9,
+        "suffix_varies_n": 260,
+        "suffix_varies_pct": 63.0,
+        "both_vary_pct": 10.4,
+        "prefix_only_pct": 7.5,
+        "suffix_only_pct": 52.5,
+        "neither_varies_pct": 29.5,
+        "total_inflected_pct": 70.5
+      }
+    },
+    "Core18": {
+      "Currier_A": {
+        "n_instances": 71,
+        "prefix_varies_n": 44,
+        "prefix_varies_pct": 62.0,
+        "suffix_varies_n": 39,
+        "suffix_varies_pct": 54.9,
+        "both_vary_pct": 36.6,
+        "prefix_only_pct": 25.4,
+        "suffix_only_pct": 18.3,
+        "neither_varies_pct": 19.7,
+        "total_inflected_pct": 80.3
+      },
+      "Currier_B": {
+        "n_instances": 359,
+        "prefix_varies_n": 239,
+        "prefix_varies_pct": 66.6,
+        "suffix_varies_n": 203,
+        "suffix_varies_pct": 56.5,
+        "both_vary_pct": 37.9,
+        "prefix_only_pct": 28.7,
+        "suffix_only_pct": 18.7,
+        "neither_varies_pct": 14.8,
+        "total_inflected_pct": 85.2
+      },
+      "Herbal_A": {
+        "n_instances": 24,
+        "prefix_varies_n": 13,
+        "prefix_varies_pct": 54.2,
+        "suffix_varies_n": 13,
+        "suffix_varies_pct": 54.2,
+        "both_vary_pct": 29.2,
+        "prefix_only_pct": 25.0,
+        "suffix_only_pct": 25.0,
+        "neither_varies_pct": 20.8,
+        "total_inflected_pct": 79.2
+      },
+      "Pharma": {
+        "n_instances": 11,
+        "prefix_varies_n": 9,
+        "prefix_varies_pct": 81.8,
+        "suffix_varies_n": 5,
+        "suffix_varies_pct": 45.5,
+        "both_vary_pct": 27.3,
+        "prefix_only_pct": 54.5,
+        "suffix_only_pct": 18.2,
+        "neither_varies_pct": 0.0,
+        "total_inflected_pct": 100.0
+      },
+      "Herbal_B": {
+        "n_instances": 7,
+        "prefix_varies_n": 5,
+        "prefix_varies_pct": 71.4,
+        "suffix_varies_n": 5,
+        "suffix_varies_pct": 71.4,
+        "both_vary_pct": 42.9,
+        "prefix_only_pct": 28.6,
+        "suffix_only_pct": 28.6,
+        "neither_varies_pct": 0.0,
+        "total_inflected_pct": 100.0
+      },
+      "Balneo": {
+        "n_instances": 39,
+        "prefix_varies_n": 27,
+        "prefix_varies_pct": 69.2,
+        "suffix_varies_n": 17,
+        "suffix_varies_pct": 43.6,
+        "both_vary_pct": 35.9,
+        "prefix_only_pct": 33.3,
+        "suffix_only_pct": 7.7,
+        "neither_varies_pct": 23.1,
+        "total_inflected_pct": 76.9
+      },
+      "Stars": {
+        "n_instances": 264,
+        "prefix_varies_n": 165,
+        "prefix_varies_pct": 62.5,
+        "suffix_varies_n": 149,
+        "suffix_varies_pct": 56.4,
+        "both_vary_pct": 35.2,
+        "prefix_only_pct": 27.3,
+        "suffix_only_pct": 21.2,
+        "neither_varies_pct": 16.3,
+        "total_inflected_pct": 83.7
+      }
+    }
+  },
+  "curA_vs_curB_core18_prefix": {
+    "or": 0.82,
+    "p": 0.49424245753894414
+  },
+  "curA_vs_curB_core18_suffix": {
+    "or": 0.94,
+    "p": 0.8959210326934757
+  },
+  "historical_plaintext_words_claimed": 0
+}

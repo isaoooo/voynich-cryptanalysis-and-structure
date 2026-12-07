@@ -26623,6 +26623,83 @@ def build_fig301_exp944_946(r944: dict, r945: dict, r946: dict) -> str:
     lines.append('  <text x="482" y="464" class="axis" style="font-size:6.8px;fill:#0f172a">• 15/21 (71.4%) behave like universal cross-manual hubs (0 plaintext words).</text>')
     lines.append('  <text x="28" y="504" class="note">v15.181.0 (Exp944-946): Dual-Sided Over-Inflection, 7/7 Calibrated 3-Layer Probe &amp; 21 Anchor Stem Role Atlas.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig302_exp947_949(r947: dict, r948: dict, r949: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 302: Untuned OOS Over-Inflection 63.7% vs 62.5% (Exp947), 15 Hubs Match Latin Ingredients (Exp948) & Currier A==B Codex Invariance (Exp949)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 302 — Untuned OOS Over-Inflection (Exp947), Bursty 15 Hubs vs Latin (Exp948) &amp; Currier A==B Invariance (Exp949)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">Zero-Tuning 3L-Probe Predicts LeftPre 63.7% (MS 408 62.5%); 15 Hubs Beat Latin Operators (p=0.0028) &amp; Match Ingredients; CurA==CurB (p=0.49/0.90)</text>'
+    )
+
+    # Panel A (Left Top): Exp947 Untuned Out-of-Sample Over-Inflection
+    lines.append('  <rect x="24" y="70" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp947: Untuned Out-of-Sample Prediction of Over-Inflection</text>')
+    rows_a = [
+        ("MS408 Core18", r947["ms408_core18"]["total_inflected_pct"], r947["ms408_core18"]["prefix_varies_pct"], "#dc2626"),
+        ("3L-Probe (Untuned)", r947["probe_truesplit_oos"]["total_inflected_pct"], r947["probe_truesplit_oos"]["prefix_varies_pct"], "#16a34a"),
+        ("MS408 NonDest", r947["ms408_nondest"]["total_inflected_pct"], r947["ms408_nondest"]["prefix_varies_pct"], "#ea580c"),
+        ("Celsus Latin", r947["celsus_latin"]["total_inflected_pct"], r947["celsus_latin"]["prefix_varies_pct"], "#64748b"),
+    ]
+    for idx, (lbl, tot, pre, col) in enumerate(rows_a):
+        yb = 110 + idx * 32
+        bw = max(6, min(155, int(tot / 95.0 * 155)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="162" y="{yb}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{168+bw}" y="{yb+10}" class="val" style="font-size:6.5px;fill:{col}">Tot={tot:.1f}% (LeftPre={pre:.1f}%)</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:6.5px">Untuned 3L-probe predicts LeftPre=63.7% vs MS408 62.5% (1.2pp match out-of-sample)!</text>')
+
+    # Panel B (Left Bottom): Exp948 15 Universal Hubs vs Latin Base Ingredients & Operators (Fano)
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="302" class="subtitle" style="font-size:9.2px">B. Exp948: Across-Folio Burstiness (Median Fano) vs Latin Classes</text>')
+    bars_b = [
+        ("Latin Base Ingredients", r948["latin_base_ingredients"]["median_fano"], r948["latin_base_ingredients"]["median_gini"], "#16a34a"),
+        ("MS408 15 Universal Hubs", r948["ms408_15_hubs"]["median_fano"], r948["ms408_15_hubs"]["median_gini"], "#2563eb"),
+        ("Latin Discourse Ops", r948["latin_discourse_operators"]["median_fano"], r948["latin_discourse_operators"]["median_gini"], "#64748b"),
+    ]
+    for idx, (lbl, fano, gn, col) in enumerate(bars_b):
+        yb = 324 + idx * 40
+        bw = max(6, min(155, int(fano / 1.8 * 155)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="182" y="{yb}" width="{bw}" height="16" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{188+bw}" y="{yb+12}" class="val" style="font-size:6.6px;fill:{col}">Fano={fano:.3f} (Gini={gn:.2f})</text>')
+    mw = r948["fano_mw_tests"]
+    lines.append(f'  <text x="38" y="454" class="axis" style="font-size:6.7px;fill:#0f172a">• MS408 Hubs vs Latin Operators p={mw["ms408_vs_latin_op_p"]:.4f} | vs Ingredients p={mw["ms408_vs_latin_ing_p"]:.4f} (Match!)</text>')
+    lines.append('  <text x="38" y="474" class="note" style="font-size:6.5px">MS 408 universal hubs are bursty like medical ingredients, NOT flat function words.</text>')
+
+    # Panel C (Right): Exp949 Currier A vs Currier B & 5-Section Codex-Wide Invariance
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp949: Codex-Wide Currier A == Currier B Circumfix Invariance</text>')
+    c18 = r949["results"]["Core18"]
+    order_c = [
+        ("Currier A (Pooled)", "Currier_A", "#2563eb"),
+        ("Currier B (Pooled)", "Currier_B", "#dc2626"),
+        ("Herbal A (CurA)", "Herbal_A", "#0284c7"),
+        ("Pharma (CurA)", "Pharma", "#0891b2"),
+        ("Herbal B (CurB)", "Herbal_B", "#ea580c"),
+        ("Balneo (CurB)", "Balneo", "#7c3aed"),
+        ("Stars (CurB)", "Stars", "#be123c"),
+    ]
+    for idx, (lbl, k, col) in enumerate(order_c):
+        d = c18[k]
+        yb = 112 + idx * 40
+        bw_p = max(4, min(135, int(d["prefix_varies_pct"] / 90.0 * 135)))
+        bw_s = max(4, min(135, int(d["suffix_varies_pct"] / 90.0 * 135)))
+        lines.append(f'  <text x="482" y="{yb+14}" class="axis" style="font-size:6.8px">{escape(lbl)} (n={d["n_instances"]})</text>')
+        lines.append(f'  <rect x="620" y="{yb}" width="{bw_p}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{626+bw_p}" y="{yb+9}" class="val" style="font-size:6.2px;fill:{col}">L-Pre {d["prefix_varies_pct"]:.1f}%</text>')
+        lines.append(f'  <rect x="620" y="{yb+12}" width="{bw_s}" height="10" rx="2" fill="#64748b"/>')
+        lines.append(f'  <text x="{626+bw_s}" y="{yb+21}" class="val" style="font-size:6.2px;fill:#64748b">R-Suf {d["suffix_varies_pct"]:.1f}%</text>')
+
+    lines.append('  <line x1="482" y1="402" x2="882" y2="402" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="424" class="subtitle" style="font-size:8.2px">CurA vs CurB: LeftPre p={r949["curA_vs_curB_core18_prefix"]["p"]:.3f} | RightSuf p={r949["curA_vs_curB_core18_suffix"]["p"]:.3f} (INVARIANT)</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.8px;fill:#1e293b">• All 5/5 prose sections show 77-100% circumfixal re-wrapping (0 words).</text>')
+    lines.append('  <text x="28" y="504" class="note">v15.182.0 (Exp947-949): Untuned OOS 63.7% LeftPre, Bursty 15 Hubs Match Latin Ingredients &amp; CurA==CurB Invariance.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -27561,6 +27638,9 @@ def generate_figures() -> list[Path]:
     r944 = json.loads((RESULTS_DIR / "exp944_stars_70pct_overinflection_left_prefix_vs_right_suffix_decomposition.json").read_text(encoding="utf-8"))
     r945 = json.loads((RESULTS_DIR / "exp945_calibrated_3layer_probe_exact_slot13_local11_topic139_match.json").read_text(encoding="utf-8"))
     r946 = json.loads((RESULTS_DIR / "exp946_21_highest_confidence_anchor_stems_cross_section_semantic_profile.json").read_text(encoding="utf-8"))
+    r947 = json.loads((RESULTS_DIR / "exp947_calibrated_3layer_probe_untuned_out_of_sample_overinflection_test.json").read_text(encoding="utf-8"))
+    r948 = json.loads((RESULTS_DIR / "exp948_15_universal_hub_anchors_vs_celsus_latin_base_ingredients_and_operators.json").read_text(encoding="utf-8"))
+    r949 = json.loads((RESULTS_DIR / "exp949_currierA_vs_currierB_dual_sided_overinflection_comparison.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -27864,6 +27944,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig299_exp938_940_940exp_milestone_nondest_strip_slot_locked_and_3layer_blueprint.svg", build_fig299_exp938_940(r938, r939, r940)),
         (FIGURES_DIR / "fig300_exp941_943_300fig_grand_milestone_overinflection_6of6_probe_and_audit.svg", build_fig300_exp941_943(r941, r942, r943)),
         (FIGURES_DIR / "fig301_exp944_946_circumfix_overinflection_7of7_calibrated_and_21anchors.svg", build_fig301_exp944_946(r944, r945, r946)),
+        (FIGURES_DIR / "fig302_exp947_949_oos_overinflection_bursty_hubs_and_curAB_invariance.svg", build_fig302_exp947_949(r947, r948, r949)),
     ]
     written = []
     for path, content in outputs:

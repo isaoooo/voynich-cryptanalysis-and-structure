@@ -853,6 +853,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r942 = load("exp942_3layer_blueprint_constructive_sufficiency_6fingerprint_test.json")
     r944 = load("exp944_stars_70pct_overinflection_left_prefix_vs_right_suffix_decomposition.json")
     r945 = load("exp945_calibrated_3layer_probe_exact_slot13_local11_topic139_match.json")
+    r948 = load("exp948_15_universal_hub_anchors_vs_celsus_latin_base_ingredients_and_operators.json")
+    r949 = load("exp949_currierA_vs_currierB_dual_sided_overinflection_comparison.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2470,6 +2472,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp944_ms408_left_prefix_overinflection_vs_latin", "positive_claim", float(r944["ms408_nondest_vs_latin_prefix"]["p"])),
         ("exp944_ms408_right_suffix_overinflection_vs_latin", "positive_claim", float(r944["ms408_nondest_vs_latin_suffix"]["p"])),
         ("exp945_calibrated_3layer_probe_topic_perm", "positive_claim", float(r945["probe_stars_cohesion"]["perm_p"])),
+        ("exp948_ms408_hubs_burstier_than_latin_ops_mw", "positive_claim", float(r948["fano_mw_tests"]["ms408_vs_latin_op_p"])),
+        ("exp948_ms408_hubs_match_latin_ingredients_null", "null_control", float(r948["fano_mw_tests"]["ms408_vs_latin_ing_p"])),
+        ("exp949_curA_vs_curB_left_prefix_invariant_null", "null_control", float(r949["curA_vs_curB_core18_prefix"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

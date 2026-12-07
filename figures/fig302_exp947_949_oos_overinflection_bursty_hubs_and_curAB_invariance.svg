@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 302: Untuned OOS Over-Inflection 63.7% vs 62.5% (Exp947), 15 Hubs Match Latin Ingredients (Exp948) &amp; Currier A==B Codex Invariance (Exp949)">
+  <title>Fig. 302: Untuned OOS Over-Inflection 63.7% vs 62.5% (Exp947), 15 Hubs Match Latin Ingredients (Exp948) &amp; Currier A==B Codex Invariance (Exp949)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 302 — Untuned OOS Over-Inflection (Exp947), Bursty 15 Hubs vs Latin (Exp948) &amp; Currier A==B Invariance (Exp949)</text>
+  <text x="28" y="54" class="subtitle">Zero-Tuning 3L-Probe Predicts LeftPre 63.7% (MS 408 62.5%); 15 Hubs Beat Latin Operators (p=0.0028) &amp; Match Ingredients; CurA==CurB (p=0.49/0.90)</text>
+  <rect x="24" y="70" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp947: Untuned Out-of-Sample Prediction of Over-Inflection</text>
+  <text x="38" y="121" class="axis" style="font-size:6.9px">MS408 Core18</text>
+  <rect x="162" y="110" width="136" height="14" rx="2" fill="#dc2626"/>
+  <text x="304" y="120" class="val" style="font-size:6.5px;fill:#dc2626">Tot=83.7% (LeftPre=62.5%)</text>
+  <text x="38" y="153" class="axis" style="font-size:6.9px">3L-Probe (Untuned)</text>
+  <rect x="162" y="142" width="123" height="14" rx="2" fill="#16a34a"/>
+  <text x="291" y="152" class="val" style="font-size:6.5px;fill:#16a34a">Tot=75.6% (LeftPre=63.7%)</text>
+  <text x="38" y="185" class="axis" style="font-size:6.9px">MS408 NonDest</text>
+  <rect x="162" y="174" width="115" height="14" rx="2" fill="#ea580c"/>
+  <text x="283" y="184" class="val" style="font-size:6.5px;fill:#ea580c">Tot=70.5% (LeftPre=17.9%)</text>
+  <text x="38" y="217" class="axis" style="font-size:6.9px">Celsus Latin</text>
+  <rect x="162" y="206" width="62" height="14" rx="2" fill="#64748b"/>
+  <text x="230" y="216" class="val" style="font-size:6.5px;fill:#64748b">Tot=38.4% (LeftPre=3.0%)</text>
+  <text x="38" y="256" class="note" style="font-size:6.5px">Untuned 3L-probe predicts LeftPre=63.7% vs MS408 62.5% (1.2pp match out-of-sample)!</text>
+  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="302" class="subtitle" style="font-size:9.2px">B. Exp948: Across-Folio Burstiness (Median Fano) vs Latin Classes</text>
+  <text x="38" y="336" class="axis" style="font-size:6.9px">Latin Base Ingredients</text>
+  <rect x="182" y="324" width="130" height="16" rx="2" fill="#16a34a"/>
+  <text x="318" y="336" class="val" style="font-size:6.6px;fill:#16a34a">Fano=1.516 (Gini=0.86)</text>
+  <text x="38" y="376" class="axis" style="font-size:6.9px">MS408 15 Universal Hubs</text>
+  <rect x="182" y="364" width="112" height="16" rx="2" fill="#2563eb"/>
+  <text x="300" y="376" class="val" style="font-size:6.6px;fill:#2563eb">Fano=1.310 (Gini=0.91)</text>
+  <text x="38" y="416" class="axis" style="font-size:6.9px">Latin Discourse Ops</text>
+  <rect x="182" y="404" width="89" height="16" rx="2" fill="#64748b"/>
+  <text x="277" y="416" class="val" style="font-size:6.6px;fill:#64748b">Fano=1.035 (Gini=0.73)</text>
+  <text x="38" y="454" class="axis" style="font-size:6.7px;fill:#0f172a">• MS408 Hubs vs Latin Operators p=0.0028 | vs Ingredients p=0.1173 (Match!)</text>
+  <text x="38" y="474" class="note" style="font-size:6.5px">MS 408 universal hubs are bursty like medical ingredients, NOT flat function words.</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp949: Codex-Wide Currier A == Currier B Circumfix Invariance</text>
+  <text x="482" y="126" class="axis" style="font-size:6.8px">Currier A (Pooled) (n=71)</text>
+  <rect x="620" y="112" width="93" height="10" rx="2" fill="#2563eb"/>
+  <text x="719" y="121" class="val" style="font-size:6.2px;fill:#2563eb">L-Pre 62.0%</text>
+  <rect x="620" y="124" width="82" height="10" rx="2" fill="#64748b"/>
+  <text x="708" y="133" class="val" style="font-size:6.2px;fill:#64748b">R-Suf 54.9%</text>
+  <text x="482" y="166" class="axis" style="font-size:6.8px">Currier B (Pooled) (n=359)</text>
+  <rect x="620" y="152" width="99" height="10" rx="2" fill="#dc2626"/>
+  <text x="725" y="161" class="val" style="font-size:6.2px;fill:#dc2626">L-Pre 66.6%</text>
+  <rect x="620" y="164" width="84" height="10" rx="2" fill="#64748b"/>
+  <text x="710" y="173" class="val" style="font-size:6.2px;fill:#64748b">R-Suf 56.5%</text>
+  <text x="482" y="206" class="axis" style="font-size:6.8px">Herbal A (CurA) (n=24)</text>
+  <rect x="620" y="192" width="81" height="10" rx="2" fill="#0284c7"/>
+  <text x="707" y="201" class="val" style="font-size:6.2px;fill:#0284c7">L-Pre 54.2%</text>
+  <rect x="620" y="204" width="81" height="10" rx="2" fill="#64748b"/>
+  <text x="707" y="213" class="val" style="font-size:6.2px;fill:#64748b">R-Suf 54.2%</text>
+  <text x="482" y="246" class="axis" style="font-size:6.8px">Pharma (CurA) (n=11)</text>
+  <rect x="620" y="232" width="122" height="10" rx="2" fill="#0891b2"/>
+  <text x="748" y="241" class="val" style="font-size:6.2px;fill:#0891b2">L-Pre 81.8%</text>
+  <rect x="620" y="244" width="68" height="10" rx="2" fill="#64748b"/>
+  <text x="694" y="253" class="val" style="font-size:6.2px;fill:#64748b">R-Suf 45.5%</text>
+  <text x="482" y="286" class="axis" style="font-size:6.8px">Herbal B (CurB) (n=7)</text>
+  <rect x="620" y="272" width="107" height="10" rx="2" fill="#ea580c"/>
+  <text x="733" y="281" class="val" style="font-size:6.2px;fill:#ea580c">L-Pre 71.4%</text>
+  <rect x="620" y="284" width="107" height="10" rx="2" fill="#64748b"/>
+  <text x="733" y="293" class="val" style="font-size:6.2px;fill:#64748b">R-Suf 71.4%</text>
+  <text x="482" y="326" class="axis" style="font-size:6.8px">Balneo (CurB) (n=39)</text>
+  <rect x="620" y="312" width="103" height="10" rx="2" fill="#7c3aed"/>
+  <text x="729" y="321" class="val" style="font-size:6.2px;fill:#7c3aed">L-Pre 69.2%</text>
+  <rect x="620" y="324" width="65" height="10" rx="2" fill="#64748b"/>
+  <text x="691" y="333" class="val" style="font-size:6.2px;fill:#64748b">R-Suf 43.6%</text>
+  <text x="482" y="366" class="axis" style="font-size:6.8px">Stars (CurB) (n=264)</text>
+  <rect x="620" y="352" width="93" height="10" rx="2" fill="#be123c"/>
+  <text x="719" y="361" class="val" style="font-size:6.2px;fill:#be123c">L-Pre 62.5%</text>
+  <rect x="620" y="364" width="84" height="10" rx="2" fill="#64748b"/>
+  <text x="710" y="373" class="val" style="font-size:6.2px;fill:#64748b">R-Suf 56.4%</text>
+  <line x1="482" y1="402" x2="882" y2="402" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="424" class="subtitle" style="font-size:8.2px">CurA vs CurB: LeftPre p=0.494 | RightSuf p=0.896 (INVARIANT)</text>
+  <text x="482" y="446" class="axis" style="font-size:6.8px;fill:#1e293b">• All 5/5 prose sections show 77-100% circumfixal re-wrapping (0 words).</text>
+  <text x="28" y="504" class="note">v15.182.0 (Exp947-949): Untuned OOS 63.7% LeftPre, Bursty 15 Hubs Match Latin Ingredients &amp; CurA==CurB Invariance.</text>
+</svg>

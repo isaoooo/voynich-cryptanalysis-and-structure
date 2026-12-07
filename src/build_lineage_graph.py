@@ -567,6 +567,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (941, 944, "derived_from", "[Hole L4-1/L4-2] Dual-sided over-inflection: MS 408 varies BOTH Left Prefix (NonDest 17.9% OR=7.01; Core18 62.5% = 20.8x Latin 3.0%) & Right Suffix (63.0% vs Latin 37.3%, OR=2.85)"),
     (942, 945, "derived_from", "[Hole L3-1/L4-2] Adding 1 weak local carrier transition (p=0.13) to the 3-Layer probe hits all 7/7 tight quantitative targets (Top-50 65.08%, Zipf 1.40, Topic 1.37x, Pure Local +10.51pp, Wrap -0.16%)"),
     (929, 946, "derived_from", "[Hole L4-1/L4-2] Profiles all 21 highest-confidence anchor stems (9 Stars Atomic + 12 Pharma Bridges): 15/21 (71.4%) are universal cross-codex hubs (>=4 sections; 0 plaintext words claimed)"),
+    (945, 947, "derived_from", "[Hole L3-1/L4-2] Untuned out-of-sample generalization of Exp945 3-Layer probe predicts Left-Prefix over-inflection 63.7% (vs MS 408 62.5%, 1.2pp gap) & Total 75.6% (vs 83.7%)"),
+    (946, 948, "derived_from", "[Hole L4-1/L4-2] MS 408 15 universal cross-codex hubs (Median Fano=1.310, Gini=0.911) are significantly burstier than Latin discourse operators (1.035, p=0.0028) & match Latin base medical ingredients (1.516, p=0.117)"),
+    (944, 949, "derived_from", "[Hole L4-1/L4-2] Dual-sided circumfix over-inflection is codex-wide and dialect-invariant across Currier A==B (LeftPre 62.0% vs 66.6%, p=0.494; RightSuf 54.9% vs 56.5%, p=0.896; 5/5 sections 77-100%)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

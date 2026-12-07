@@ -1,0 +1,338 @@
+{
+  "experiment": "Exp948_15_Universal_Hub_Anchors_vs_Latin_Ingredients_and_Operators",
+  "n_folios_matched": 206,
+  "ms408_15_hubs": {
+    "n_valid": 15,
+    "median_fano": 1.31,
+    "mean_fano": 1.341,
+    "median_gini": 0.911,
+    "median_total_freq": 25.0,
+    "items": [
+      {
+        "stem": "iin",
+        "total": 14,
+        "n_folios": 11,
+        "fano": 1.503,
+        "gini": 0.956
+      },
+      {
+        "stem": "pol",
+        "total": 11,
+        "n_folios": 9,
+        "fano": 1.31,
+        "gini": 0.962
+      },
+      {
+        "stem": "polch",
+        "total": 11,
+        "n_folios": 9,
+        "fano": 1.31,
+        "gini": 0.962
+      },
+      {
+        "stem": "pola",
+        "total": 9,
+        "n_folios": 6,
+        "fano": 2.29,
+        "gini": 0.979
+      },
+      {
+        "stem": "ees",
+        "total": 43,
+        "n_folios": 33,
+        "fano": 1.349,
+        "gini": 0.869
+      },
+      {
+        "stem": "eod",
+        "total": 27,
+        "n_folios": 22,
+        "fano": 1.462,
+        "gini": 0.911
+      },
+      {
+        "stem": "eol",
+        "total": 11,
+        "n_folios": 10,
+        "fano": 1.128,
+        "gini": 0.955
+      },
+      {
+        "stem": "eos",
+        "total": 25,
+        "n_folios": 21,
+        "fano": 1.199,
+        "gini": 0.911
+      },
+      {
+        "stem": "kam",
+        "total": 19,
+        "n_folios": 18,
+        "fano": 1.013,
+        "gini": 0.917
+      },
+      {
+        "stem": "kee",
+        "total": 53,
+        "n_folios": 36,
+        "fano": 1.497,
+        "gini": 0.863
+      },
+      {
+        "stem": "ld",
+        "total": 46,
+        "n_folios": 36,
+        "fano": 1.298,
+        "gini": 0.856
+      },
+      {
+        "stem": "ock",
+        "total": 25,
+        "n_folios": 21,
+        "fano": 1.199,
+        "gini": 0.911
+      },
+      {
+        "stem": "ols",
+        "total": 17,
+        "n_folios": 17,
+        "fano": 0.917,
+        "gini": 0.917
+      },
+      {
+        "stem": "or",
+        "total": 28,
+        "n_folios": 24,
+        "fano": 1.15,
+        "gini": 0.897
+      },
+      {
+        "stem": "pche",
+        "total": 41,
+        "n_folios": 30,
+        "fano": 1.484,
+        "gini": 0.885
+      }
+    ]
+  },
+  "latin_base_ingredients": {
+    "n_valid": 13,
+    "median_fano": 1.516,
+    "mean_fano": 1.571,
+    "median_gini": 0.858,
+    "median_total_freq": 47.0,
+    "items": [
+      {
+        "stem": "aqu",
+        "total": 156,
+        "n_folios": 81,
+        "fano": 1.832,
+        "gini": 0.725
+      },
+      {
+        "stem": "ole",
+        "total": 47,
+        "n_folios": 37,
+        "fano": 1.197,
+        "gini": 0.848
+      },
+      {
+        "stem": "mel",
+        "total": 54,
+        "n_folios": 39,
+        "fano": 1.516,
+        "gini": 0.85
+      },
+      {
+        "stem": "vin",
+        "total": 110,
+        "n_folios": 58,
+        "fano": 1.902,
+        "gini": 0.795
+      },
+      {
+        "stem": "radic",
+        "total": 11,
+        "n_folios": 9,
+        "fano": 1.31,
+        "gini": 0.962
+      },
+      {
+        "stem": "foli",
+        "total": 10,
+        "n_folios": 6,
+        "fano": 2.951,
+        "gini": 0.981
+      },
+      {
+        "stem": "acet",
+        "total": 23,
+        "n_folios": 19,
+        "fano": 1.323,
+        "gini": 0.922
+      },
+      {
+        "stem": "sal",
+        "total": 77,
+        "n_folios": 51,
+        "fano": 1.639,
+        "gini": 0.816
+      },
+      {
+        "stem": "lact",
+        "total": 16,
+        "n_folios": 11,
+        "fano": 1.547,
+        "gini": 0.956
+      },
+      {
+        "stem": "cer",
+        "total": 60,
+        "n_folios": 50,
+        "fano": 1.075,
+        "gini": 0.791
+      },
+      {
+        "stem": "sanguin",
+        "total": 59,
+        "n_folios": 39,
+        "fano": 1.764,
+        "gini": 0.86
+      },
+      {
+        "stem": "oss",
+        "total": 4,
+        "n_folios": 4,
+        "fano": 0.981,
+        "gini": 0.981
+      },
+      {
+        "stem": "capit",
+        "total": 46,
+        "n_folios": 36,
+        "fano": 1.385,
+        "gini": 0.858
+      }
+    ]
+  },
+  "latin_discourse_operators": {
+    "n_valid": 15,
+    "median_fano": 1.035,
+    "mean_fano": 1.057,
+    "median_gini": 0.731,
+    "median_total_freq": 87.0,
+    "items": [
+      {
+        "stem": "autem",
+        "total": 141,
+        "n_folios": 108,
+        "fano": 0.855,
+        "gini": 0.569
+      },
+      {
+        "stem": "etiam",
+        "total": 242,
+        "n_folios": 144,
+        "fano": 0.875,
+        "gini": 0.469
+      },
+      {
+        "stem": "tamen",
+        "total": 181,
+        "n_folios": 124,
+        "fano": 0.939,
+        "gini": 0.536
+      },
+      {
+        "stem": "quoque",
+        "total": 217,
+        "n_folios": 135,
+        "fano": 1.007,
+        "gini": 0.512
+      },
+      {
+        "stem": "igitur",
+        "total": 21,
+        "n_folios": 21,
+        "fano": 0.898,
+        "gini": 0.898
+      },
+      {
+        "stem": "ergo",
+        "total": 29,
+        "n_folios": 27,
+        "fano": 0.997,
+        "gini": 0.877
+      },
+      {
+        "stem": "enim",
+        "total": 87,
+        "n_folios": 69,
+        "fano": 1.014,
+        "gini": 0.718
+      },
+      {
+        "stem": "vero",
+        "total": 182,
+        "n_folios": 123,
+        "fano": 1.051,
+        "gini": 0.544
+      },
+      {
+        "stem": "quidem",
+        "total": 113,
+        "n_folios": 83,
+        "fano": 1.071,
+        "gini": 0.676
+      },
+      {
+        "stem": "inter",
+        "total": 87,
+        "n_folios": 67,
+        "fano": 1.106,
+        "gini": 0.731
+      },
+      {
+        "stem": "supra",
+        "total": 27,
+        "n_folios": 24,
+        "fano": 1.091,
+        "gini": 0.895
+      },
+      {
+        "stem": "infra",
+        "total": 5,
+        "n_folios": 4,
+        "fano": 1.376,
+        "gini": 0.983
+      },
+      {
+        "stem": "contra",
+        "total": 17,
+        "n_folios": 16,
+        "fano": 1.035,
+        "gini": 0.927
+      },
+      {
+        "stem": "propter",
+        "total": 8,
+        "n_folios": 7,
+        "fano": 1.211,
+        "gini": 0.97
+      },
+      {
+        "stem": "simul",
+        "total": 19,
+        "n_folios": 15,
+        "fano": 1.329,
+        "gini": 0.938
+      }
+    ]
+  },
+  "fano_mw_tests": {
+    "latin_ing_vs_op_p": 0.00065,
+    "ms408_vs_latin_ing_p": 0.1173,
+    "ms408_vs_latin_op_p": 0.00282
+  },
+  "historical_plaintext_words_claimed": 0
+}

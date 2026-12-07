@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 946,
+  "n_experiments_indexed": 949,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -26535,6 +26535,74 @@
       "title": "Exp946_21_Highest_Confidence_Anchor_Stems_CrossSection_Profile",
       "headline": "Exp946 ([Hole L4-1 / L4-2]): Cross-Section Structural Profile of MS 408's 21 Highest-Confidence Rare Anchor Stems (9 Stars Atomic + 12 Pharma Bridges)",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 947,
+      "exp_id": "Exp947",
+      "script": "src/exp947_calibrated_3layer_probe_untuned_out_of_sample_overinflection_test.py",
+      "result_json": "results/exp947_calibrated_3layer_probe_untuned_out_of_sample_overinflection_test.json",
+      "figure": "Fig. 302",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp947_Calibrated_3Layer_Probe_Untuned_OOS_OverInflection",
+      "headline": "Exp947 ([Hole L3-1 / L4-2]): Untuned Out-of-Sample Generalization Test of Exp945's 7/7 Calibrated 3-Layer Probe on Dual-Sided Over-Inflection (Exp944)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 948,
+      "exp_id": "Exp948",
+      "script": "src/exp948_15_universal_hub_anchors_vs_celsus_latin_base_ingredients_and_operators.py",
+      "result_json": "results/exp948_15_universal_hub_anchors_vs_celsus_latin_base_ingredients_and_operators.json",
+      "figure": "Fig. 302",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp948_15_Universal_Hub_Anchors_vs_Latin_Ingredients_and_Operators",
+      "headline": "Exp948 ([Hole L4-1 / L4-2]): Do MS 408's 15 Universal Cross-Codex Hub Anchors Behave Like Medieval Latin Base Ingredients (Bursty) or Discourse Operators (Flat)?",
+      "fdr_tests": [
+        {
+          "test_id": "exp948_ms408_hubs_burstier_than_latin_ops_mw",
+          "role": "positive_claim",
+          "raw_p": 0.00282,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp948_ms408_hubs_match_latin_ingredients_null",
+          "role": "null_control",
+          "raw_p": 0.1173,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 949,
+      "exp_id": "Exp949",
+      "script": "src/exp949_currierA_vs_currierB_dual_sided_overinflection_comparison.py",
+      "result_json": "results/exp949_currierA_vs_currierB_dual_sided_overinflection_comparison.json",
+      "figure": "Fig. 302",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp949_CurrierA_vs_CurrierB_Dual_Sided_OverInflection_Audit",
+      "headline": "Exp949 ([Hole L4-1 / L4-2]): Currier A vs Currier B & 5-Section Audit of Dual-Sided Circumfix Over-Inflection (Exp944 Replication Across Codex)",
+      "fdr_tests": [
+        {
+          "test_id": "exp949_curA_vs_curB_left_prefix_invariant_null",
+          "role": "null_control",
+          "raw_p": 0.49424245753894414,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }

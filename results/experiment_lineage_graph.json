@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 946,
-  "n_edges": 1402,
+  "n_nodes": 949,
+  "n_edges": 1407,
   "status_counts": {
     "refuted": 47,
-    "supported": 798,
+    "supported": 801,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1091,
+    "derived_from": 1096,
     "refutes": 22,
     "synthesizes": 246,
     "narrows": 43
@@ -31945,6 +31945,11 @@
           "exp_id": "Exp944",
           "exp_num": 944,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp947",
+          "exp_num": 947,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32036,7 +32041,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp947",
+          "exp_num": 947,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp949",
+          "exp_num": 949,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp945",
@@ -32059,7 +32075,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp947",
+          "exp_num": 947,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp946",
@@ -32084,6 +32106,91 @@
         {
           "exp_id": "Exp929",
           "exp_num": 929,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp948",
+          "exp_num": 948,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp947",
+      "exp_num": 947,
+      "title": "Exp947_Calibrated_3Layer_Probe_Untuned_OOS_OverInflection",
+      "headline": "Exp947 ([Hole L3-1 / L4-2]): Untuned Out-of-Sample Generalization Test of Exp945's 7/7 Calibrated 3-Layer Probe on Dual-Sided Over-Inflection (Exp944)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 302",
+      "script": "src/exp947_calibrated_3layer_probe_untuned_out_of_sample_overinflection_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp941",
+          "exp_num": 941,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp944",
+          "exp_num": 944,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp945",
+          "exp_num": 945,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp948",
+      "exp_num": 948,
+      "title": "Exp948_15_Universal_Hub_Anchors_vs_Latin_Ingredients_and_Operators",
+      "headline": "Exp948 ([Hole L4-1 / L4-2]): Do MS 408's 15 Universal Cross-Codex Hub Anchors Behave Like Medieval Latin Base Ingredients (Bursty) or Discourse Operators (Flat)?",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 302",
+      "script": "src/exp948_15_universal_hub_anchors_vs_celsus_latin_base_ingredients_and_operators.py",
+      "parents": [
+        {
+          "exp_id": "Exp946",
+          "exp_num": 946,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp949",
+      "exp_num": 949,
+      "title": "Exp949_CurrierA_vs_CurrierB_Dual_Sided_OverInflection_Audit",
+      "headline": "Exp949 ([Hole L4-1 / L4-2]): Currier A vs Currier B & 5-Section Audit of Dual-Sided Circumfix Over-Inflection (Exp944 Replication Across Codex)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 302",
+      "script": "src/exp949_currierA_vs_currierB_dual_sided_overinflection_comparison.py",
+      "parents": [
+        {
+          "exp_id": "Exp944",
+          "exp_num": 944,
           "relation": "derived_from"
         }
       ],
@@ -44692,6 +44799,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp941",
+      "target": "Exp947",
+      "source_num": 941,
+      "target_num": 947,
+      "relation": "derived_from",
+      "note": "Cited in Exp947 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp942",
       "target": "Exp943",
       "source_num": 942,
@@ -44707,6 +44823,42 @@
       "target_num": 945,
       "relation": "derived_from",
       "note": "[Hole L3-1/L4-2] Adding 1 weak local carrier transition (p=0.13) to the 3-Layer probe hits all 7/7 tight quantitative targets (Top-50 65.08%, Zipf 1.40, Topic 1.37x, Pure Local +10.51pp, Wrap -0.16%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp944",
+      "target": "Exp947",
+      "source_num": 944,
+      "target_num": 947,
+      "relation": "derived_from",
+      "note": "Cited in Exp947 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp944",
+      "target": "Exp949",
+      "source_num": 944,
+      "target_num": 949,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] Dual-sided circumfix over-inflection is codex-wide and dialect-invariant across Currier A==B (LeftPre 62.0% vs 66.6%, p=0.494; RightSuf 54.9% vs 56.5%, p=0.896; 5/5 sections 77-100%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp945",
+      "target": "Exp947",
+      "source_num": 945,
+      "target_num": 947,
+      "relation": "derived_from",
+      "note": "[Hole L3-1/L4-2] Untuned out-of-sample generalization of Exp945 3-Layer probe predicts Left-Prefix over-inflection 63.7% (vs MS 408 62.5%, 1.2pp gap) & Total 75.6% (vs 83.7%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp946",
+      "target": "Exp948",
+      "source_num": 946,
+      "target_num": 948,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] MS 408 15 universal cross-codex hubs (Median Fano=1.310, Gini=0.911) are significantly burstier than Latin discourse operators (1.035, p=0.0028) & match Latin base medical ingredients (1.516, p=0.117)",
       "evidence_source": "curated"
     }
   ]
