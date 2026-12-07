@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1042,
+  "n_experiments_indexed": 1045,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -28922,6 +28922,106 @@
           "role": "null_control",
           "raw_p": 0.51365,
           "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1043,
+      "exp_id": "Exp1043",
+      "script": "src/exp1043_balneo_line_decay_boundary_and_latin_word_clock_control.py",
+      "result_json": "results/exp1043_balneo_line_decay_boundary_and_latin_word_clock_control.json",
+      "figure": "Fig. 334",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Balneo Line-by-Line Decay vs Paragraph Boundary & Authentic Latin Variable-Length Word-Count Clock Control",
+      "headline": "Exp1043 (Layer-4 Pivot — Balneo Line-by-Line Decay vs Paragraph Boundary & Authentic Latin Prose Celsus/Apicius Variable-Length Word-Count Clock Control)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1043_balneo_86d_line_decay_mw",
+          "role": "positive_claim",
+          "raw_p": 0.00045893,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1043_balneo_86d_para_boundary_null",
+          "role": "null_control",
+          "raw_p": 0.66683,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1043_celsus_starslen_word_clock_partial",
+          "role": "positive_claim",
+          "raw_p": 0.0014578,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1043_apicius_starslen_word_clock_partial",
+          "role": "positive_claim",
+          "raw_p": 0.001563,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1044,
+      "exp_id": "Exp1044",
+      "script": "src/exp1044_stars_left18_within_para_line_decay_pos_and_echo_ablation.py",
+      "result_json": "results/exp1044_stars_left18_within_para_line_decay_pos_and_echo_ablation.json",
+      "figure": "Fig. 334",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Stars Within-Paragraph Left-18 Line Decay Dissection: Line-Position Fixed Effects vs Vertical Lev<=1 Echo",
+      "headline": "Exp1044 (Layer-4 Pivot — Causal Dissection of Stars Within-Paragraph Left-18 Line Decay Line-Position Fixed Effects vs Vertical Copy / Lev<=1 Echo Ablation)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1044_stars_l18_joint_pos_noecho_line_decay_mw",
+          "role": "positive_claim",
+          "raw_p": 0.021104,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1044_stars_l18_joint_cross_boundary_null",
+          "role": "null_control",
+          "raw_p": 0.39561,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1045,
+      "exp_id": "Exp1045",
+      "script": "src/exp1045_update_rule_showdown_stars_vs_balneo_celsus_and_apicius.py",
+      "result_json": "results/exp1045_update_rule_showdown_stars_vs_balneo_celsus_and_apicius.json",
+      "figure": "Fig. 334",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Paragraph Update-Rule Showdown: Stars vs Balneo vs Authentic Latin Celsus & Apicius",
+      "headline": "Exp1045 (Layer-4 Pivot — Paragraph Update-Rule Showdown Stars vs Balneo vs Authentic Latin Recipes Celsus & Apicius on Time-Reversibility & Jump vs Walk)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1045_celsus_content12_top10_jump_perm",
+          "role": "positive_claim",
+          "raw_p": 0.01329,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1045_apicius_content12_exkurt_jump_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0101,
+          "survives_fdr_005": true
         }
       ]
     }

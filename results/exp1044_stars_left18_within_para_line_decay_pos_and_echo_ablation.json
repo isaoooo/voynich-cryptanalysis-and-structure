@@ -1,0 +1,46 @@
+{
+  "experiment": "Exp1044",
+  "title": "Stars Within-Paragraph Left-18 Line Decay Dissection: Line-Position Fixed Effects vs Vertical Lev<=1 Echo",
+  "vertical_echo_removed_pct": {
+    "wp_lag1_pct": 26.86,
+    "wp_lag2plus_pct": 28.1
+  },
+  "ablation_regimes": {
+    "R0_Raw_Baseline": {
+      "wp_lag1_mean": 0.0938,
+      "wp_lag2plus_mean": 0.0412,
+      "wp1_minus_wp2p": 0.0526,
+      "p_wp1_vs_wp2p": 0.00031008,
+      "cross_para_lag1_mean": 0.0075,
+      "wp1_minus_xp1": 0.0863,
+      "p_wp1_vs_xp1": 4.5423e-05
+    },
+    "R1_LinePos_Residual": {
+      "wp_lag1_mean": 0.0975,
+      "wp_lag2plus_mean": 0.0505,
+      "wp1_minus_wp2p": 0.0469,
+      "p_wp1_vs_wp2p": 0.0010793,
+      "cross_para_lag1_mean": 0.0572,
+      "wp1_minus_xp1": 0.0402,
+      "p_wp1_vs_xp1": 0.040006
+    },
+    "R2_No_Vertical_Echo": {
+      "wp_lag1_mean": -0.0279,
+      "wp_lag2plus_mean": -0.075,
+      "wp1_minus_wp2p": 0.0471,
+      "p_wp1_vs_wp2p": 0.001424,
+      "cross_para_lag1_mean": -0.0597,
+      "wp1_minus_xp1": 0.0318,
+      "p_wp1_vs_xp1": 0.11547
+    },
+    "R3_Joint_Pos_and_NoEcho": {
+      "wp_lag1_mean": -0.0271,
+      "wp_lag2plus_mean": -0.063,
+      "wp1_minus_wp2p": 0.0359,
+      "p_wp1_vs_wp2p": 0.021104,
+      "cross_para_lag1_mean": -0.0078,
+      "wp1_minus_xp1": -0.0192,
+      "p_wp1_vs_xp1": 0.39561
+    }
+  }
+}

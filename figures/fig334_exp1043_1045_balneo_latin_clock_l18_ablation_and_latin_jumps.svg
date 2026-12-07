@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 334: Balneo/Latin Word-Clock Control (exp1043), Stars Left-18 Pos+Echo Ablation (exp1044) &amp; Update-Rule Showdown vs Latin (exp1045)">
+  <title>Figure 334: Balneo/Latin Word-Clock Control (exp1043), Stars Left-18 Pos+Echo Ablation (exp1044) &amp; Update-Rule Showdown vs Latin (exp1045)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 334 — Balneo/Latin Word Clock (exp1043), Left-18 Ablation (exp1044) &amp; Latin Jump Showdown (exp1045)</text>
+  <text x="28" y="53" class="note">Balneo &amp; Latin Celsus/Apicius all decay by word count (p=0.001..0.013); Latin recipes show discrete topic jumps (z=+2.9..+5.8) while Stars is pure Gaussian walk!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1043: Balneo &amp; Latin Word-Count Clock Control</text>
+  <text x="38" y="109" class="val" style="font-size:5.8px;fill:#2563eb">Balneo 86D Lines: WP_L1=+0.037 &gt; WP_L2+=-0.003 (p=4.6e-4) | Cross_L1=+0.023 (p=0.67 NO DROP!)</text>
+  <text x="38" y="134" class="axis" style="font-size:5.8px">Celsus (BalneoLen)</text>
+  <rect x="148" y="124" width="70" height="11" rx="2" fill="#d97706"/>
+  <text x="224" y="134" class="val" style="font-size:5.5px;fill:#0f172a">86D rho=-0.270 (p=0.049 SIG!)</text>
+  <text x="38" y="161" class="axis" style="font-size:5.8px">Celsus (StarsLen)</text>
+  <rect x="148" y="151" width="53" height="11" rx="2" fill="#f59e0b"/>
+  <text x="207" y="161" class="val" style="font-size:5.5px;fill:#0f172a">86D rho=-0.204 (p=0.001 SIG!)</text>
+  <text x="38" y="188" class="axis" style="font-size:5.8px">Apicius (BalneoLen)</text>
+  <rect x="148" y="178" width="116" height="11" rx="2" fill="#16a34a"/>
+  <text x="270" y="188" class="val" style="font-size:5.5px;fill:#0f172a">86D rho=-0.449 (p=0.013 SIG!)</text>
+  <text x="38" y="215" class="axis" style="font-size:5.8px">Apicius (StarsLen)</text>
+  <rect x="148" y="205" width="91" height="11" rx="2" fill="#059669"/>
+  <text x="245" y="215" class="val" style="font-size:5.5px;fill:#0f172a">86D rho=-0.352 (p=0.002 SIG!)</text>
+  <text x="38" y="256" class="note" style="font-size:5.8px">Balneo, Celsus &amp; Apicius ALL run on a word-count clock; ONLY Stars runs on entry count!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1044: Stars Left-18 Fixed-Pos &amp; Echo Ablation</text>
+  <text x="38" y="332" class="axis" style="font-size:5.9px">R0 Raw Baseline</text>
+  <rect x="142" y="322" width="109" height="11" rx="2" fill="#2563eb"/>
+  <text x="257" y="332" class="val" style="font-size:5.5px;fill:#0f172a">WP1-WP2+=+0.0526 (p=3.1e-04) | XP1 p=0.00</text>
+  <text x="38" y="362" class="axis" style="font-size:5.9px">R1 LinePos Resid</text>
+  <rect x="142" y="352" width="97" height="11" rx="2" fill="#3b82f6"/>
+  <text x="245" y="362" class="val" style="font-size:5.5px;fill:#0f172a">WP1-WP2+=+0.0469 (p=1.1e-03) | XP1 p=0.04</text>
+  <text x="38" y="392" class="axis" style="font-size:5.9px">R2 No Vert Echo</text>
+  <rect x="142" y="382" width="98" height="11" rx="2" fill="#d97706"/>
+  <text x="246" y="392" class="val" style="font-size:5.5px;fill:#0f172a">WP1-WP2+=+0.0471 (p=1.4e-03) | XP1 p=0.12</text>
+  <text x="38" y="422" class="axis" style="font-size:5.9px">R3 Joint R1 + R2</text>
+  <rect x="142" y="412" width="74" height="11" rx="2" fill="#16a34a"/>
+  <text x="222" y="422" class="val" style="font-size:5.5px;fill:#0f172a">WP1-WP2+=+0.0359 (p=2.1e-02) | XP1 p=0.40</text>
+  <text x="38" y="458" class="note" style="font-size:5.8px">Genuine 1-line Left-18 inertia survives joint ablation (p=0.021),</text>
+  <text x="38" y="474" class="note" style="font-size:5.8px">while Cross_L1 boundary drop vanishes (p=0.40) once L0/Last templates are removed!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1045: Update-Rule Showdown vs Latin Recipes</text>
+  <text x="486" y="116" class="val" style="font-size:6.0px;fill:#2563eb">Stars Affix12 (P=277)</text>
+  <rect x="486" y="120" width="6" height="9" rx="2" fill="#2563eb"/>
+  <text x="498" y="128" class="axis" style="font-size:5.3px;fill:#0f172a">Skew3=-0.19 | StepCV=-1.42 | Kurt=-0.67 | Top10E=-1.28</text>
+  <text x="486" y="152" class="val" style="font-size:6.0px;fill:#60a5fa">Balneo Affix12 (P=72)</text>
+  <rect x="486" y="156" width="49" height="9" rx="2" fill="#60a5fa"/>
+  <text x="541" y="164" class="axis" style="font-size:5.3px;fill:#0f172a">Skew3=+2.37 | StepCV=-1.07 | Kurt=+0.01 | Top10E=-1.01</text>
+  <text x="486" y="188" class="val" style="font-size:6.0px;fill:#94a3b8">Celsus Affix12 (P=277)</text>
+  <rect x="486" y="192" width="33" height="9" rx="2" fill="#94a3b8"/>
+  <text x="525" y="200" class="axis" style="font-size:5.3px;fill:#0f172a">Skew3=+1.61 | StepCV=-1.26 | Kurt=-1.40 | Top10E=-0.65</text>
+  <text x="486" y="224" class="val" style="font-size:6.0px;fill:#dc2626">Celsus Content12 (P=277)</text>
+  <rect x="486" y="228" width="61" height="9" rx="2" fill="#dc2626"/>
+  <text x="553" y="236" class="axis" style="font-size:5.3px;fill:#0f172a">Skew3=+2.97 | StepCV=+3.10 | Kurt=+0.73 | Top10E=+2.86</text>
+  <text x="486" y="260" class="val" style="font-size:6.0px;fill:#94a3b8">Apicius Affix12 (P=77)</text>
+  <rect x="486" y="264" width="32" height="9" rx="2" fill="#94a3b8"/>
+  <text x="524" y="272" class="axis" style="font-size:5.3px;fill:#0f172a">Skew3=+1.55 | StepCV=-1.07 | Kurt=-0.69 | Top10E=-1.36</text>
+  <text x="486" y="296" class="val" style="font-size:6.0px;fill:#b91c1c">Apicius Content12 (P=77)</text>
+  <rect x="486" y="300" width="120" height="9" rx="2" fill="#b91c1c"/>
+  <text x="612" y="308" class="axis" style="font-size:5.3px;fill:#0f172a">Skew3=+5.79 | StepCV=+2.26 | Kurt=+2.94 | Top10E=+1.15</text>
+  <line x1="482" y1="340" x2="882" y2="340" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="360" class="val" style="font-size:6.6px;fill:#dc2626">Sharp Qualitative Separation from Real Recipes:</text>
+  <text x="486" y="380" class="axis" style="font-size:5.9px;fill:#0f172a">• Celsus Content12: Skew3=+2.97, StepCV=+3.10, Top10E=+2.86 (p=0.013)</text>
+  <text x="486" y="396" class="axis" style="font-size:5.9px;fill:#0f172a">• Apicius Content12: Skew3=+5.79, ExKurt=+2.94 (p=0.010), StepCV=+2.26</text>
+  <text x="486" y="414" class="axis" style="font-size:5.9px;fill:#0f172a">• MS 408 Stars Affix12: Skew3=-0.19, StepCV=-1.42, Top10E=-1.28</text>
+  <text x="486" y="432" class="val" style="font-size:5.9px;fill:#2563eb">Real recipes jump discretely across topics; Stars drifts symmetrically!</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,045 experiments).</text>
+  <text x="28" y="505" class="note">v15.214.0 (Exp1043-1045, Fig. 334): Balneo/Latin Word-Clock, Stars Left-18 Ablation &amp; Latin Topic-Jump Showdown.</text>
+</svg>

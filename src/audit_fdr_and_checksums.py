@@ -910,6 +910,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1040 = load("exp1040_persistent_12affix_paragraph_update_rule_asymmetry_and_jump_vs_walk.json")
     r1041 = load("exp1041_within_para_vs_cross_para_line_decay_and_balneo_entry_clock.json")
     r1042 = load("exp1042_cross_section_persistent_12affix_and_entry_clock_audit.json")
+    r1043 = load("exp1043_balneo_line_decay_boundary_and_latin_word_clock_control.json")
+    r1044 = load("exp1044_stars_left18_within_para_line_decay_pos_and_echo_ablation.json")
+    r1045 = load("exp1045_update_rule_showdown_stars_vs_balneo_celsus_and_apicius.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2655,6 +2658,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1041_balneo_86d_word_clock_partial", "positive_claim", float(r1041["balneo_entry_clock"]["C86"]["partial_p_tokens"])),
         ("exp1042_pharma_p12_lag1_null", "null_control", float(r1042["section_persistent12_chaining"]["Pharma"]["persistent12_lag1_p"])),
         ("exp1042_stars_vs_balneo_36affix_profile_null", "null_control", float(r1042["cross_section_36affix_profile_corr"]["Stars_vs_Balneo"]["p"])),
+        ("exp1043_balneo_86d_line_decay_mw", "positive_claim", float(r1043["balneo_line_level_decay"]["C86"]["p_wp1_vs_wp2p"])),
+        ("exp1043_balneo_86d_para_boundary_null", "null_control", float(r1043["balneo_line_level_decay"]["C86"]["p_wp1_vs_xp1"])),
+        ("exp1043_celsus_starslen_word_clock_partial", "positive_claim", float(r1043["latin_variable_length_clock_controls"]["Latin_Celsus_StarsLen"]["C86"]["partial_p_tokens"])),
+        ("exp1043_apicius_starslen_word_clock_partial", "positive_claim", float(r1043["latin_variable_length_clock_controls"]["Latin_Apicius_StarsLen"]["C86"]["partial_p_tokens"])),
+        ("exp1044_stars_l18_joint_pos_noecho_line_decay_mw", "positive_claim", float(r1044["ablation_regimes"]["R3_Joint_Pos_and_NoEcho"]["p_wp1_vs_wp2p"])),
+        ("exp1044_stars_l18_joint_cross_boundary_null", "null_control", float(r1044["ablation_regimes"]["R3_Joint_Pos_and_NoEcho"]["p_wp1_vs_xp1"])),
+        ("exp1045_celsus_content12_top10_jump_perm", "positive_claim", float(r1045["systems"]["Latin_Celsus_Content12"]["top10_jump_vs_ar1"]["p_2s"])),
+        ("exp1045_apicius_content12_exkurt_jump_perm", "positive_claim", float(r1045["systems"]["Latin_Apicius_Content12"]["ex_kurt_vs_ar1"]["p_2s"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

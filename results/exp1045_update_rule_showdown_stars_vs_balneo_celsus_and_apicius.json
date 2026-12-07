@@ -1,0 +1,246 @@
+{
+  "experiment": "Exp1045",
+  "title": "Paragraph Update-Rule Showdown: Stars vs Balneo vs Authentic Latin Celsus & Apicius",
+  "systems": {
+    "MS408_Stars_Affix12": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "phi_surrogate": 0.397,
+      "asym_vs_flip": {
+        "obs": 0.3128,
+        "null": 0.3753,
+        "z": -1.06,
+        "p_ge": 0.8541,
+        "p_2s": 0.3017
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.1382,
+        "null": 0.1446,
+        "z": -0.19,
+        "p_ge": 0.5548,
+        "p_2s": 0.8571
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 1.3555,
+        "null": 1.6192,
+        "z": -0.67,
+        "p_ge": 0.7508,
+        "p_2s": 0.4684
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.2818,
+        "null": 0.3062,
+        "z": -1.42,
+        "p_ge": 0.9402,
+        "p_2s": 0.1595
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.2269,
+        "null": 0.2446,
+        "z": -1.28,
+        "p_ge": 0.9236,
+        "p_2s": 0.1728
+      }
+    },
+    "MS408_Balneo_Affix12": {
+      "n_blocks": 11,
+      "n_paras": 72,
+      "phi_surrogate": 0.35,
+      "asym_vs_flip": {
+        "obs": 0.9925,
+        "null": 0.8752,
+        "z": 1.14,
+        "p_ge": 0.1369,
+        "p_2s": 0.2847
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.8495,
+        "null": 0.4975,
+        "z": 2.37,
+        "p_ge": 0.01993,
+        "p_2s": 0.01993
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 2.8023,
+        "null": 2.7964,
+        "z": 0.01,
+        "p_ge": 0.4419,
+        "p_2s": 1.0
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.3705,
+        "null": 0.4286,
+        "z": -1.07,
+        "p_ge": 0.8804,
+        "p_2s": 0.2691
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.2756,
+        "null": 0.3254,
+        "z": -1.01,
+        "p_ge": 0.8339,
+        "p_2s": 0.3256
+      }
+    },
+    "Latin_Celsus_Affix12": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "phi_surrogate": 0.35,
+      "asym_vs_flip": {
+        "obs": 0.7709,
+        "null": 0.7132,
+        "z": 0.6,
+        "p_ge": 0.3067,
+        "p_2s": 0.5774
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.1893,
+        "null": 0.1364,
+        "z": 1.61,
+        "p_ge": 0.08638,
+        "p_2s": 0.1296
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 1.0111,
+        "null": 1.5893,
+        "z": -1.4,
+        "p_ge": 0.9635,
+        "p_2s": 0.1262
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.2788,
+        "null": 0.2989,
+        "z": -1.26,
+        "p_ge": 0.9003,
+        "p_2s": 0.1993
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.231,
+        "null": 0.2401,
+        "z": -0.65,
+        "p_ge": 0.7542,
+        "p_2s": 0.495
+      }
+    },
+    "Latin_Celsus_Content12": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "phi_surrogate": 0.35,
+      "asym_vs_flip": {
+        "obs": 0.8615,
+        "null": 0.9044,
+        "z": -0.34,
+        "p_ge": 0.6464,
+        "p_2s": 0.7532
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.4352,
+        "null": 0.2175,
+        "z": 2.97,
+        "p_ge": 0.01329,
+        "p_2s": 0.01329
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 9.7373,
+        "null": 8.688,
+        "z": 0.73,
+        "p_ge": 0.2159,
+        "p_2s": 0.4917
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.5761,
+        "null": 0.4817,
+        "z": 3.1,
+        "p_ge": 0.003322,
+        "p_2s": 0.003322
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.3811,
+        "null": 0.3165,
+        "z": 2.86,
+        "p_ge": 0.01329,
+        "p_2s": 0.01329
+      }
+    },
+    "Latin_Apicius_Affix12": {
+      "n_blocks": 3,
+      "n_paras": 77,
+      "phi_surrogate": 0.485,
+      "asym_vs_flip": {
+        "obs": 0.3185,
+        "null": 0.3494,
+        "z": -1.26,
+        "p_ge": 1.0,
+        "p_2s": 0.2468
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.3038,
+        "null": 0.2168,
+        "z": 1.55,
+        "p_ge": 0.08306,
+        "p_2s": 0.1329
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 0.6172,
+        "null": 0.8858,
+        "z": -0.69,
+        "p_ge": 0.7475,
+        "p_2s": 0.4884
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.2562,
+        "null": 0.2892,
+        "z": -1.07,
+        "p_ge": 0.8638,
+        "p_2s": 0.2625
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.19,
+        "null": 0.2227,
+        "z": -1.36,
+        "p_ge": 0.9169,
+        "p_2s": 0.1728
+      }
+    },
+    "Latin_Apicius_Content12": {
+      "n_blocks": 3,
+      "n_paras": 77,
+      "phi_surrogate": 0.563,
+      "asym_vs_flip": {
+        "obs": 0.5009,
+        "null": 0.5173,
+        "z": -1.59,
+        "p_ge": 1.0,
+        "p_2s": 0.1129
+      },
+      "skew3_vs_ar1": {
+        "obs": 1.0839,
+        "null": 0.3408,
+        "z": 5.79,
+        "p_ge": 0.003322,
+        "p_2s": 0.003322
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 10.8289,
+        "null": 7.253,
+        "z": 2.94,
+        "p_ge": 0.0101,
+        "p_2s": 0.0101
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.7091,
+        "null": 0.5585,
+        "z": 2.26,
+        "p_ge": 0.01993,
+        "p_2s": 0.02326
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.3728,
+        "null": 0.3198,
+        "z": 1.15,
+        "p_ge": 0.1296,
+        "p_2s": 0.2359
+      }
+    }
+  }
+}

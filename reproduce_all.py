@@ -1058,6 +1058,9 @@ from exp1039_calibrated_m5b_leaf_reset_ar1_3dial_10d_closure_and_residuals impor
 from exp1040_persistent_12affix_paragraph_update_rule_asymmetry_and_jump_vs_walk import run_exp1040
 from exp1041_within_para_vs_cross_para_line_decay_and_balneo_entry_clock import run_exp1041
 from exp1042_cross_section_persistent_12affix_and_entry_clock_audit import run_exp1042
+from exp1043_balneo_line_decay_boundary_and_latin_word_clock_control import run_exp1043
+from exp1044_stars_left18_within_para_line_decay_pos_and_echo_ablation import run_exp1044
+from exp1045_update_rule_showdown_stars_vs_balneo_celsus_and_apicius import run_exp1045
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2127,6 +2130,9 @@ def main():
     r1040 = run_exp1040()
     r1041 = run_exp1041()
     r1042 = run_exp1042()
+    r1043 = run_exp1043()
+    r1044 = run_exp1044()
+    r1045 = run_exp1045()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3379,6 +3385,9 @@ def main():
             "exp1040_12affix_exkurt_p": r1040["continuous_walk_vs_discrete_jump"]["mean_excess_kurtosis_vs_ar1"]["p_two"],
             "exp1041_balneo_word_clock_rho": r1041["balneo_entry_clock"]["C86"]["partial_rho_tokens"],
             "exp1042_pharma_p12_z": r1042["section_persistent12_chaining"]["Pharma"]["persistent12_lag1_z"],
+            "exp1043_apicius_starslen_rho": r1043["latin_variable_length_clock_controls"]["Latin_Apicius_StarsLen"]["C86"]["partial_rho_tokens"],
+            "exp1044_stars_l18_joint_p": r1044["ablation_regimes"]["R3_Joint_Pos_and_NoEcho"]["p_wp1_vs_wp2p"],
+            "exp1045_celsus_content12_stepcv_z": r1045["systems"]["Latin_Celsus_Content12"]["step_cv_vs_ar1"]["z"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

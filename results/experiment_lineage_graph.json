@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1042,
-  "n_edges": 1572,
+  "n_nodes": 1045,
+  "n_edges": 1576,
   "status_counts": {
     "refuted": 48,
-    "supported": 891,
+    "supported": 894,
     "null": 84,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1211,
+    "derived_from": 1215,
     "refutes": 22,
     "synthesizes": 281,
     "narrows": 58
@@ -35521,6 +35521,11 @@
           "exp_id": "Exp1041",
           "exp_num": 1041,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1043",
+          "exp_num": 1043,
+          "relation": "derived_from"
         }
       ]
     },
@@ -35569,7 +35574,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1045",
+          "exp_num": 1045,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1041",
@@ -35592,7 +35603,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1043",
+          "exp_num": 1043,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1044",
+          "exp_num": 1044,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1042",
@@ -35613,6 +35635,81 @@
         {
           "exp_id": "Exp1037",
           "exp_num": 1037,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1043",
+      "exp_num": 1043,
+      "title": "Balneo Line-by-Line Decay vs Paragraph Boundary & Authentic Latin Variable-Length Word-Count Clock Control",
+      "headline": "Exp1043 (Layer-4 Pivot — Balneo Line-by-Line Decay vs Paragraph Boundary & Authentic Latin Prose Celsus/Apicius Variable-Length Word-Count Clock Control)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 334",
+      "script": "src/exp1043_balneo_line_decay_boundary_and_latin_word_clock_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp1038",
+          "exp_num": 1038,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1041",
+          "exp_num": 1041,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1044",
+      "exp_num": 1044,
+      "title": "Stars Within-Paragraph Left-18 Line Decay Dissection: Line-Position Fixed Effects vs Vertical Lev<=1 Echo",
+      "headline": "Exp1044 (Layer-4 Pivot — Causal Dissection of Stars Within-Paragraph Left-18 Line Decay Line-Position Fixed Effects vs Vertical Copy / Lev<=1 Echo Ablation)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 334",
+      "script": "src/exp1044_stars_left18_within_para_line_decay_pos_and_echo_ablation.py",
+      "parents": [
+        {
+          "exp_id": "Exp1041",
+          "exp_num": 1041,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1045",
+      "exp_num": 1045,
+      "title": "Paragraph Update-Rule Showdown: Stars vs Balneo vs Authentic Latin Celsus & Apicius",
+      "headline": "Exp1045 (Layer-4 Pivot — Paragraph Update-Rule Showdown Stars vs Balneo vs Authentic Latin Recipes Celsus & Apicius on Time-Reversibility & Jump vs Walk)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 334",
+      "script": "src/exp1045_update_rule_showdown_stars_vs_balneo_celsus_and_apicius.py",
+      "parents": [
+        {
+          "exp_id": "Exp1040",
+          "exp_num": 1040,
           "relation": "derived_from"
         }
       ],
@@ -49766,6 +49863,42 @@
       "target_num": 1041,
       "relation": "derived_from",
       "note": "[Stars vs Balneo Double Dissociation] Inside Stars paras, R18/T50 are flat (p=0.60/0.96) while L18 decays line-by-line (p=3.1e-4) & drops at para boundary (p=4.5e-5); crucially, Balneo runs on a WORD-COUNT CLOCK (4/4 partial rho=-0.31..-0.44, p=0.001..0.023) opposite to Stars' ENTRY CLOCK",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1038",
+      "target": "Exp1043",
+      "source_num": 1038,
+      "target_num": 1043,
+      "relation": "derived_from",
+      "note": "Cited in Exp1043 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1040",
+      "target": "Exp1045",
+      "source_num": 1040,
+      "target_num": 1045,
+      "relation": "derived_from",
+      "note": "[Latin Topic-Jump Showdown] Authentic Latin Celsus (Skew3 z=+2.97, StepCV +3.10, Top10E +2.86 p=0.013) & Apicius (Skew3 +5.79, ExKurt +2.94 p=0.010, StepCV +2.26) exhibit massive time-irreversibility & discrete topic jumps, whereas MS 408 Stars is pure symmetric Gaussian walk (Skew3 -0.19, StepCV -1.42)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1041",
+      "target": "Exp1043",
+      "source_num": 1041,
+      "target_num": 1043,
+      "relation": "derived_from",
+      "note": "[Balneo & Latin Word-Clock Control] Balneo decays line-by-line (p=4.6e-4) with ZERO drop at paragraph boundaries (p=0.67 NULL), and authentic Latin Celsus (p=0.001) & Apicius (p=0.002) BOTH follow the same word-count clock even on Stars lengths -> ONLY Stars uses an entry clock",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1041",
+      "target": "Exp1044",
+      "source_num": 1041,
+      "target_num": 1044,
+      "relation": "derived_from",
+      "note": "[Left-18 Ablation] Genuine 1-line Left-18 inertia inside Stars paras survives BOTH line-position fixed-effect removal AND vertical Lev<=1 echo deletion (joint diff=+0.0359, p=0.021), while the Cross_L1 boundary drop vanishes (p=0.40 NULL)",
       "evidence_source": "curated"
     }
   ]

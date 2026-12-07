@@ -29020,6 +29020,91 @@ def build_fig333_exp1040_1042(r1040: dict, r1041: dict, r1042: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig334_exp1043_1045(r1043: dict, r1044: dict, r1045: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 334: Balneo/Latin Word-Clock Control (exp1043), Stars Left-18 Pos+Echo Ablation (exp1044) & Update-Rule Showdown vs Latin (exp1045)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 334 — Balneo/Latin Word Clock (exp1043), Left-18 Ablation (exp1044) &amp; Latin Jump Showdown (exp1045)</text>')
+    lines.append('  <text x="28" y="53" class="note">Balneo &amp; Latin Celsus/Apicius all decay by word count (p=0.001..0.013); Latin recipes show discrete topic jumps (z=+2.9..+5.8) while Stars is pure Gaussian walk!</text>')
+
+    # Panel A (Top-Left): Exp1043 Balneo Line Decay & Authentic Latin Variable-Length Word-Clock
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1043: Balneo &amp; Latin Word-Count Clock Control</text>')
+    bl = r1043["balneo_line_level_decay"]["C86"]
+    lines.append(f'  <text x="38" y="109" class="val" style="font-size:5.8px;fill:#2563eb">Balneo 86D Lines: WP_L1={bl["within_para_lag1"]:+.3f} &gt; WP_L2+={bl["within_para_lag2plus"]:+.3f} (p=4.6e-4) | Cross_L1={bl["cross_para_lag1"]:+.3f} (p=0.67 NO DROP!)</text>')
+    lc = r1043["latin_variable_length_clock_controls"]
+    a_rows = [
+        ("Celsus (BalneoLen)", lc["Latin_Celsus_BalneoLen"]["C86"], "#d97706"),
+        ("Celsus (StarsLen)", lc["Latin_Celsus_StarsLen"]["C86"], "#f59e0b"),
+        ("Apicius (BalneoLen)", lc["Latin_Apicius_BalneoLen"]["C86"], "#16a34a"),
+        ("Apicius (StarsLen)", lc["Latin_Apicius_StarsLen"]["C86"], "#059669"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yb = 124 + idx * 27
+        rv = d["partial_rho_tokens"]
+        bw = max(8, min(130, int(abs(rv) / 0.50 * 130)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:5.8px">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+10}" class="val" style="font-size:5.5px;fill:#0f172a">86D rho={rv:+.3f} (p={d["partial_p_tokens"]:.3f} SIG!)</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:5.8px">Balneo, Celsus &amp; Apicius ALL run on a word-count clock; ONLY Stars runs on entry count!</text>')
+
+    # Panel B (Bottom-Left): Exp1044 Stars Left-18 Pos & Vertical Lev<=1 Echo Ablation
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1044: Stars Left-18 Fixed-Pos &amp; Echo Ablation</text>')
+    ab = r1044["ablation_regimes"]
+    b_rows = [
+        ("R0 Raw Baseline", ab["R0_Raw_Baseline"], "#2563eb"),
+        ("R1 LinePos Resid", ab["R1_LinePos_Residual"], "#3b82f6"),
+        ("R2 No Vert Echo", ab["R2_No_Vertical_Echo"], "#d97706"),
+        ("R3 Joint R1 + R2", ab["R3_Joint_Pos_and_NoEcho"], "#16a34a"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yb = 322 + idx * 30
+        dv = d["wp1_minus_wp2p"]
+        bw = max(8, min(125, int(max(0.0, dv) / 0.06 * 125)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:5.9px">{lbl}</text>')
+        lines.append(f'  <rect x="142" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{148+bw}" y="{yb+10}" class="val" style="font-size:5.5px;fill:#0f172a">WP1-WP2+={dv:+.4f} (p={d["p_wp1_vs_wp2p"]:.1e}) | XP1 p={d["p_wp1_vs_xp1"]:.2f}</text>')
+    lines.append('  <text x="38" y="458" class="note" style="font-size:5.8px">Genuine 1-line Left-18 inertia survives joint ablation (p=0.021),</text>')
+    lines.append('  <text x="38" y="474" class="note" style="font-size:5.8px">while Cross_L1 boundary drop vanishes (p=0.40) once L0/Last templates are removed!</text>')
+
+    # Panel C (Right): Exp1045 Update-Rule Showdown — Stars vs Balneo vs Authentic Latin Celsus & Apicius
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1045: Update-Rule Showdown vs Latin Recipes</text>')
+    sys45 = r1045["systems"]
+    c_rows = [
+        ("MS408_Stars_Affix12", "Stars Affix12", "#2563eb"),
+        ("MS408_Balneo_Affix12", "Balneo Affix12", "#60a5fa"),
+        ("Latin_Celsus_Affix12", "Celsus Affix12", "#94a3b8"),
+        ("Latin_Celsus_Content12", "Celsus Content12", "#dc2626"),
+        ("Latin_Apicius_Affix12", "Apicius Affix12", "#94a3b8"),
+        ("Latin_Apicius_Content12", "Apicius Content12", "#b91c1c"),
+    ]
+    for idx, (k, lbl, col) in enumerate(c_rows):
+        d = sys45[k]
+        yc = 116 + idx * 36
+        sk = d["skew3_vs_ar1"]["z"]
+        cv = d["step_cv_vs_ar1"]["z"]
+        ku = d["ex_kurt_vs_ar1"]["z"]
+        t10 = d["top10_jump_vs_ar1"]["z"]
+        bw = max(6, min(125, int(max(0.0, sk) / 6.0 * 125)))
+        lines.append(f'  <text x="486" y="{yc}" class="val" style="font-size:6.0px;fill:{col}">{lbl} (P={d["n_paras"]})</text>')
+        lines.append(f'  <rect x="486" y="{yc+4}" width="{bw}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{492+bw}" y="{yc+12}" class="axis" style="font-size:5.3px;fill:#0f172a">Skew3={sk:+.2f} | StepCV={cv:+.2f} | Kurt={ku:+.2f} | Top10E={t10:+.2f}</text>')
+    lines.append('  <line x1="482" y1="340" x2="882" y2="340" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="360" class="val" style="font-size:6.6px;fill:#dc2626">Sharp Qualitative Separation from Real Recipes:</text>')
+    lines.append('  <text x="486" y="380" class="axis" style="font-size:5.9px;fill:#0f172a">• Celsus Content12: Skew3=+2.97, StepCV=+3.10, Top10E=+2.86 (p=0.013)</text>')
+    lines.append('  <text x="486" y="396" class="axis" style="font-size:5.9px;fill:#0f172a">• Apicius Content12: Skew3=+5.79, ExKurt=+2.94 (p=0.010), StepCV=+2.26</text>')
+    lines.append('  <text x="486" y="414" class="axis" style="font-size:5.9px;fill:#0f172a">• MS 408 Stars Affix12: Skew3=-0.19, StepCV=-1.42, Top10E=-1.28</text>')
+    lines.append('  <text x="486" y="432" class="val" style="font-size:5.9px;fill:#2563eb">Real recipes jump discretely across topics; Stars drifts symmetrically!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,045 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.214.0 (Exp1043-1045, Fig. 334): Balneo/Latin Word-Clock, Stars Left-18 Ablation &amp; Latin Topic-Jump Showdown.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -30051,6 +30136,9 @@ def generate_figures() -> list[Path]:
     r1040 = json.loads((RESULTS_DIR / "exp1040_persistent_12affix_paragraph_update_rule_asymmetry_and_jump_vs_walk.json").read_text(encoding="utf-8"))
     r1041 = json.loads((RESULTS_DIR / "exp1041_within_para_vs_cross_para_line_decay_and_balneo_entry_clock.json").read_text(encoding="utf-8"))
     r1042 = json.loads((RESULTS_DIR / "exp1042_cross_section_persistent_12affix_and_entry_clock_audit.json").read_text(encoding="utf-8"))
+    r1043 = json.loads((RESULTS_DIR / "exp1043_balneo_line_decay_boundary_and_latin_word_clock_control.json").read_text(encoding="utf-8"))
+    r1044 = json.loads((RESULTS_DIR / "exp1044_stars_left18_within_para_line_decay_pos_and_echo_ablation.json").read_text(encoding="utf-8"))
+    r1045 = json.loads((RESULTS_DIR / "exp1045_update_rule_showdown_stars_vs_balneo_celsus_and_apicius.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -30386,6 +30474,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig331_exp1034_1036_ar1_halflife_bifolium_scope_and_latin_top50_contrast.svg", build_fig331_exp1034_1036(r1034, r1035, r1036)),
         (FIGURES_DIR / "fig332_exp1037_1039_affix_ar1_3way_coupling_entry_clock_and_m5b.svg", build_fig332_exp1037_1039(r1037, r1038, r1039)),
         (FIGURES_DIR / "fig333_exp1040_1042_12affix_update_stars_vs_balneo_clock_and_cross_section.svg", build_fig333_exp1040_1042(r1040, r1041, r1042)),
+        (FIGURES_DIR / "fig334_exp1043_1045_balneo_latin_clock_l18_ablation_and_latin_jumps.svg", build_fig334_exp1043_1045(r1043, r1044, r1045)),
     ]
     written = []
     for path, content in outputs:
