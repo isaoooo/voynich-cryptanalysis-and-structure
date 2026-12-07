@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 853,
+  "n_experiments_indexed": 856,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Adjacent_Word_3Ring_Transition_Domino_Mapping",
-      "title_ja": "疑問1：【堅実1・方針B】`Exp851` で3重円盤の全3リングが行内位置勾配を持つことが実証された。隣接2語間のリング遷移相互情報量（`R3_t -> R1_{t+1}` 対 `R2_t -> R2_{t+1}`）を行内と改行跨ぎで直接比較し、MS 408 の改行リセット・ドミノ結合が物理円盤のどのリング間動作から生まれるかを特定する。（W2/W3）",
-      "why_new_ja": "語内3リング構造と語間ドミノ結合・改行リセットを1つの物理操作モデルへ完全統合できる。"
+      "id": "Q1_SameLeaf_RV_vs_FacingSpread_D1_D2_Dial_Lock_Audit",
+      "title_ja": "疑問1：【堅実1・方針A】`Exp855` の4象限極端葉に同一葉の表裏ペア（`f40r/v`・`f102r2/v2`）が揃って現れた。全葉ペアで「同一葉の表裏（`R↔V`）」対「見開き（`Nv↔(N+1)r`）」の `D1`・`D2` ダイヤル相関を直接比較し、ダイヤル設定が「1枚の葉単位」で固定されているかを検証する。（W3）",
+      "why_new_ja": "書記が1枚の羊皮紙の表裏を仕上げる間、物理ダイヤルを固定していたかを全写本レベルで直接検証できる。"
     },
     {
-      "id": "Q2_222Folio_4Quadrant_D1_D2_Extreme_Outlier_Codicology_Audit",
-      "title_ja": "疑問2：【堅実2・方針A】`Exp852` の全222葉 `D1 × D2` 軌跡から、4象限（乾×生・乾×調合・湿×生・湿×調合）それぞれの最極端フォリオを抽出し、折丁・書記・二つ折り相方・図版種別を照合して「鍵／指示葉」候補や異常葉がないか全写本スキャンする。（W3）",
-      "why_new_ja": "`f57v`・`f58r/v`・`f66r`・`f86v6` 以外に、ダイヤル極端設定を持つ未発見の特殊葉がないか網羅確認できる。"
+      "id": "Q2_18x18_R3_to_R1_Seam_Domino_Matrix_CrossScribe_Universality",
+      "title_ja": "疑問2：【堅実2・方針B】`Exp854` で特定した最大ドミノ経路 `R3(t) → R1(t+1)`（`z = +275`, 改行保持 `8.7%`）の `18×18` 遷移PMI行列が、書記1・書記2・書記3のあいだでどれほど一致するかを直接検証し、書記共通の円盤送り規則を抽出する。（W2/W3）",
+      "why_new_ja": "全書記が同じ108項目円盤だけでなく、同じ「語間リング送り規則」も共有していたかを定量検証できる。"
     },
     {
-      "id": "Q3_855Exp_Milestone_Layer4_Bilingual_Crib_Power_Curve_on_41_Core_Stems",
-      "title_ja": "疑問3：【本丸・855実験節目・方針A＋B】層1〜3が収束した現在、41個の不変コア Ring-2 語幹に対して外部の対訳図版クリブが何個（`k = 3, 5, 10, 20`）揃えば層4の平文同定が統計的に確定（`p < 1e-4`）するかを厳密な偽陽性制御つき検出力曲線として定量化する。（W3）",
-      "why_new_ja": "将来の歴史的クリブ発見時に即座に反証可能・再現可能な検証基準（層3→層4の橋渡しプロトコル）を確立できる。"
+      "id": "Q3_108Slot_Volvelle_Parse_of_Top4_Extreme_Quadrant_Exemplar_Folios",
+      "title_ja": "疑問3：【本丸・方針A＋B】`Exp855` で特定した4象限の代表極端葉（`f40r`・`f22v`・`f102r2`・`f85r2`）の実本文を `108` 項目同心円盤で全語分解し、リング使用率・`D1/D2` ダイヤル設定・`R3→R1` 継ぎ目遵守率・残余孤立語の実態を対比監査する。（W2/W3）",
+      "why_new_ja": "統計要約ではなく実際の4葉のテキスト上で、1枚物理円盤と2ダイヤルがどう動作しているかを具体的に検証できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
     }
   ],
   "experiments": [
@@ -24194,6 +24194,81 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp853_270Fig_Grand_Milestone_Concentric_Volvelle_Operating_Spec",
       "headline": "Exp853 (Core Bet — 270-Figure Grand Milestone, Track A + Track B) Physical 15th-Century Concentric 108-Slot Volvelle Operating Specification &",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 854,
+      "exp_id": "Exp854",
+      "script": "src/exp854_adjacent_word_3ring_transition_domino_mapping.py",
+      "result_json": "results/exp854_adjacent_word_3ring_transition_domino_mapping.json",
+      "figure": "Fig. 271",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp854_Adjacent_Word_3Ring_Transition_Domino_Mapping",
+      "headline": "Exp854 (Solid 1 — Track B): Adjacent-Word 3x3 Ring-Transition Domino & Line-Wrap Reset Audit on the 108-Slot (18 x 72 x 18) Volvelle",
+      "fdr_tests": [
+        {
+          "test_id": "exp854_seam_r3_to_r1_within_line_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0099,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp854_stem_r2_to_r2_within_line_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0099,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 855,
+      "exp_id": "Exp855",
+      "script": "src/exp855_222folio_4quadrant_d1_d2_extreme_outlier_codicology_audit.py",
+      "result_json": "results/exp855_222folio_4quadrant_d1_d2_extreme_outlier_codicology_audit.json",
+      "figure": "Fig. 271",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp855_222Folio_4Quadrant_D1_D2_Extreme_Outlier_Codicology_Audit",
+      "headline": "Exp855 (Solid 2 — Track A): Full-Codex 4-Quadrant D1 x D2 Extreme Outlier & Codicological Scan Across All Powered Folios",
+      "fdr_tests": [
+        {
+          "test_id": "exp855_6section_x_4quadrant_chi2",
+          "role": "positive_claim",
+          "raw_p": 4.986025662861641e-11,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp855_160folio_d1_d2_orthogonality_null",
+          "role": "null_control",
+          "raw_p": 0.2639221855590434,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 856,
+      "exp_id": "Exp856",
+      "script": "src/exp856_855exp_milestone_layer4_bilingual_crib_power_curve_on_41_core_stems.py",
+      "result_json": "results/exp856_855exp_milestone_layer4_bilingual_crib_power_curve_on_41_core_stems.json",
+      "figure": "Fig. 271",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "refuted",
+      "status_reason": "Falsification / elimination test",
+      "title": "Exp856_855Exp_Milestone_Layer4_Bilingual_Crib_Power_Curve_on_41_Core_Stems",
+      "headline": "Exp856 (Core Bet — 855-Experiment Milestone, Track A + Track B) Layer-3 -> Layer-4 Bilingual Crib Power Curve & Falsifiability Protocol",
       "fdr_tests": []
     }
   ]

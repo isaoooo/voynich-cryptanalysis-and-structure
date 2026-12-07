@@ -789,6 +789,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r849 = load("exp849_complete_codex_wide_physical_diagram_d1_d2_atlas.json")
     r851 = load("exp851_108slot_blueprint_left_to_right_line_position_mapping.json")
     r852 = load("exp852_codex_quire_order_q1_to_q20_d1_d2_dial_reset_trajectory.json")
+    r854 = load("exp854_adjacent_word_3ring_transition_domino_mapping.json")
+    r855 = load("exp855_222folio_4quadrant_d1_d2_extreme_outlier_codicology_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2279,6 +2281,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp852_d1_cross_section_vs_within_q_mw", "positive_claim", float(r852["d1_trajectory"]["sec_vs_within_q_mw_p"])),
         ("exp852_d2_cross_section_vs_within_q_mw", "positive_claim", float(r852["d2_trajectory"]["sec_vs_within_q_mw_p"])),
         ("exp852_d1_cross_quire_same_sec_null", "null_control", float(r852["d1_trajectory"]["cross_q_vs_within_q_mw_p"])),
+        ("exp854_seam_r3_to_r1_within_line_perm", "positive_claim", float(r854["matrix_3x3"]["R3_to_R1"]["within_line"]["p"])),
+        ("exp854_stem_r2_to_r2_within_line_perm", "positive_claim", float(r854["matrix_3x3"]["R2_to_R2"]["within_line"]["p"])),
+        ("exp855_6section_x_4quadrant_chi2", "positive_claim", float(r855["section_x_4quadrant_chi2"]["p"])),
+        ("exp855_160folio_d1_d2_orthogonality_null", "null_control", float(r855["orthogonality"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

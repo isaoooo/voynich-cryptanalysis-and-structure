@@ -1,0 +1,407 @@
+{
+  "experiment": "Exp855_222Folio_4Quadrant_D1_D2_Extreme_Outlier_Codicology_Audit",
+  "n_powered_folios": 160,
+  "global_means": {
+    "d1_mean": 62.23,
+    "d1_sd": 17.64,
+    "d2_mean": 52.87,
+    "d2_sd": 18.25
+  },
+  "orthogonality": {
+    "spearman_r": -0.0888,
+    "p": 0.2639221855590434
+  },
+  "section_x_4quadrant_chi2": {
+    "n_sections": 6,
+    "n_folios": 160,
+    "chi2": 80.8,
+    "p": 4.986025662861641e-11,
+    "cramers_v": 0.41,
+    "counts_by_section": {
+      "Balneo": {
+        "Q4_Wet_Raw": 11,
+        "Q3_Wet_Compound": 8
+      },
+      "Herbal_A": {
+        "Q1_Dry_Compound": 12,
+        "Q2_Dry_Raw": 20,
+        "Q3_Wet_Compound": 5,
+        "Q4_Wet_Raw": 2
+      },
+      "Herbal_B": {
+        "Q3_Wet_Compound": 6,
+        "Q1_Dry_Compound": 14,
+        "Q4_Wet_Raw": 5,
+        "Q2_Dry_Raw": 1
+      },
+      "Other": {
+        "Q1_Dry_Compound": 4,
+        "Q2_Dry_Raw": 12,
+        "Q3_Wet_Compound": 6,
+        "Q4_Wet_Raw": 14
+      },
+      "Pharma": {
+        "Q4_Wet_Raw": 1,
+        "Q3_Wet_Compound": 10,
+        "Q2_Dry_Raw": 2,
+        "Q1_Dry_Compound": 2
+      },
+      "Stars": {
+        "Q3_Wet_Compound": 5,
+        "Q4_Wet_Raw": 11,
+        "Q2_Dry_Raw": 7,
+        "Q1_Dry_Compound": 2
+      }
+    }
+  },
+  "top4_by_quadrant": {
+    "Q1_Dry_Compound": [
+      {
+        "folio": "f40r",
+        "quire": "E",
+        "scribe": "H2",
+        "section": "Herbal_B",
+        "n_tok": 102,
+        "d1_pct": 78.9,
+        "d2_pct": 95.0,
+        "z_d1": 0.94,
+        "z_d2": 2.31,
+        "radial_z": 2.49,
+        "quadrant": "Q1_Dry_Compound"
+      },
+      {
+        "folio": "f40v",
+        "quire": "E",
+        "scribe": "H2",
+        "section": "Herbal_B",
+        "n_tok": 105,
+        "d1_pct": 65.2,
+        "d2_pct": 93.3,
+        "z_d1": 0.17,
+        "z_d2": 2.22,
+        "radial_z": 2.22,
+        "quadrant": "Q1_Dry_Compound"
+      },
+      {
+        "folio": "f67v2",
+        "quire": "I",
+        "scribe": "H4",
+        "section": "Other",
+        "n_tok": 59,
+        "d1_pct": 89.7,
+        "d2_pct": 76.9,
+        "z_d1": 1.56,
+        "z_d2": 1.32,
+        "radial_z": 2.04,
+        "quadrant": "Q1_Dry_Compound"
+      },
+      {
+        "folio": "f33v",
+        "quire": "E",
+        "scribe": "H2",
+        "section": "Herbal_B",
+        "n_tok": 114,
+        "d1_pct": 83.1,
+        "d2_pct": 82.4,
+        "z_d1": 1.18,
+        "z_d2": 1.62,
+        "radial_z": 2.0,
+        "quadrant": "Q1_Dry_Compound"
+      }
+    ],
+    "Q2_Dry_Raw": [
+      {
+        "folio": "f22v",
+        "quire": "C",
+        "scribe": "H1",
+        "section": "Herbal_A",
+        "n_tok": 77,
+        "d1_pct": 100.0,
+        "d2_pct": 25.0,
+        "z_d1": 2.14,
+        "z_d2": -1.53,
+        "radial_z": 2.63,
+        "quadrant": "Q2_Dry_Raw"
+      },
+      {
+        "folio": "f36v",
+        "quire": "E",
+        "scribe": "H1",
+        "section": "Herbal_A",
+        "n_tok": 76,
+        "d1_pct": 95.5,
+        "d2_pct": 27.3,
+        "z_d1": 1.89,
+        "z_d2": -1.4,
+        "radial_z": 2.35,
+        "quadrant": "Q2_Dry_Raw"
+      },
+      {
+        "folio": "f42r",
+        "quire": "F",
+        "scribe": "H1",
+        "section": "Herbal_A",
+        "n_tok": 138,
+        "d1_pct": 87.5,
+        "d2_pct": 22.2,
+        "z_d1": 1.43,
+        "z_d2": -1.68,
+        "radial_z": 2.21,
+        "quadrant": "Q2_Dry_Raw"
+      },
+      {
+        "folio": "f14v",
+        "quire": "B",
+        "scribe": "H1",
+        "section": "Herbal_A",
+        "n_tok": 75,
+        "d1_pct": 100.0,
+        "d2_pct": 44.4,
+        "z_d1": 2.14,
+        "z_d2": -0.46,
+        "radial_z": 2.19,
+        "quadrant": "Q2_Dry_Raw"
+      }
+    ],
+    "Q3_Wet_Compound": [
+      {
+        "folio": "f102r2",
+        "quire": "S",
+        "scribe": "H1",
+        "section": "Pharma",
+        "n_tok": 139,
+        "d1_pct": 28.6,
+        "d2_pct": 87.5,
+        "z_d1": -1.91,
+        "z_d2": 1.9,
+        "radial_z": 2.69,
+        "quadrant": "Q3_Wet_Compound"
+      },
+      {
+        "folio": "f102v2",
+        "quire": "S",
+        "scribe": "H1",
+        "section": "Pharma",
+        "n_tok": 185,
+        "d1_pct": 31.0,
+        "d2_pct": 88.9,
+        "z_d1": -1.77,
+        "z_d2": 1.97,
+        "radial_z": 2.65,
+        "quadrant": "Q3_Wet_Compound"
+      },
+      {
+        "folio": "f31r",
+        "quire": "D",
+        "scribe": "H2",
+        "section": "Herbal_B",
+        "n_tok": 101,
+        "d1_pct": 33.3,
+        "d2_pct": 80.0,
+        "z_d1": -1.64,
+        "z_d2": 1.49,
+        "radial_z": 2.21,
+        "quadrant": "Q3_Wet_Compound"
+      },
+      {
+        "folio": "f84v",
+        "quire": "M",
+        "scribe": "H2",
+        "section": "Balneo",
+        "n_tok": 341,
+        "d1_pct": 29.1,
+        "d2_pct": 72.4,
+        "z_d1": -1.88,
+        "z_d2": 1.07,
+        "radial_z": 2.16,
+        "quadrant": "Q3_Wet_Compound"
+      }
+    ],
+    "Q4_Wet_Raw": [
+      {
+        "folio": "f85r2",
+        "quire": "N",
+        "scribe": "H2",
+        "section": "Other",
+        "n_tok": 155,
+        "d1_pct": 59.4,
+        "d2_pct": 9.1,
+        "z_d1": -0.16,
+        "z_d2": -2.4,
+        "radial_z": 2.4,
+        "quadrant": "Q4_Wet_Raw"
+      },
+      {
+        "folio": "f86v4",
+        "quire": "N",
+        "scribe": "H2",
+        "section": "Other",
+        "n_tok": 187,
+        "d1_pct": 56.2,
+        "d2_pct": 13.6,
+        "z_d1": -0.34,
+        "z_d2": -2.15,
+        "radial_z": 2.18,
+        "quadrant": "Q4_Wet_Raw"
+      },
+      {
+        "folio": "f76v",
+        "quire": "M",
+        "scribe": "H2",
+        "section": "Balneo",
+        "n_tok": 398,
+        "d1_pct": 29.4,
+        "d2_pct": 39.1,
+        "z_d1": -1.86,
+        "z_d2": -0.75,
+        "radial_z": 2.01,
+        "quadrant": "Q4_Wet_Raw"
+      },
+      {
+        "folio": "f86v3",
+        "quire": "N",
+        "scribe": "H2",
+        "section": "Other",
+        "n_tok": 278,
+        "d1_pct": 53.2,
+        "d2_pct": 17.9,
+        "z_d1": -0.51,
+        "z_d2": -1.92,
+        "radial_z": 1.98,
+        "quadrant": "Q4_Wet_Raw"
+      }
+    ]
+  },
+  "top10_radial_outliers": [
+    {
+      "folio": "f102r2",
+      "quire": "S",
+      "scribe": "H1",
+      "section": "Pharma",
+      "n_tok": 139,
+      "d1_pct": 28.6,
+      "d2_pct": 87.5,
+      "z_d1": -1.91,
+      "z_d2": 1.9,
+      "radial_z": 2.69,
+      "quadrant": "Q3_Wet_Compound"
+    },
+    {
+      "folio": "f102v2",
+      "quire": "S",
+      "scribe": "H1",
+      "section": "Pharma",
+      "n_tok": 185,
+      "d1_pct": 31.0,
+      "d2_pct": 88.9,
+      "z_d1": -1.77,
+      "z_d2": 1.97,
+      "radial_z": 2.65,
+      "quadrant": "Q3_Wet_Compound"
+    },
+    {
+      "folio": "f22v",
+      "quire": "C",
+      "scribe": "H1",
+      "section": "Herbal_A",
+      "n_tok": 77,
+      "d1_pct": 100.0,
+      "d2_pct": 25.0,
+      "z_d1": 2.14,
+      "z_d2": -1.53,
+      "radial_z": 2.63,
+      "quadrant": "Q2_Dry_Raw"
+    },
+    {
+      "folio": "f40r",
+      "quire": "E",
+      "scribe": "H2",
+      "section": "Herbal_B",
+      "n_tok": 102,
+      "d1_pct": 78.9,
+      "d2_pct": 95.0,
+      "z_d1": 0.94,
+      "z_d2": 2.31,
+      "radial_z": 2.49,
+      "quadrant": "Q1_Dry_Compound"
+    },
+    {
+      "folio": "f85r2",
+      "quire": "N",
+      "scribe": "H2",
+      "section": "Other",
+      "n_tok": 155,
+      "d1_pct": 59.4,
+      "d2_pct": 9.1,
+      "z_d1": -0.16,
+      "z_d2": -2.4,
+      "radial_z": 2.4,
+      "quadrant": "Q4_Wet_Raw"
+    },
+    {
+      "folio": "f36v",
+      "quire": "E",
+      "scribe": "H1",
+      "section": "Herbal_A",
+      "n_tok": 76,
+      "d1_pct": 95.5,
+      "d2_pct": 27.3,
+      "z_d1": 1.89,
+      "z_d2": -1.4,
+      "radial_z": 2.35,
+      "quadrant": "Q2_Dry_Raw"
+    },
+    {
+      "folio": "f40v",
+      "quire": "E",
+      "scribe": "H2",
+      "section": "Herbal_B",
+      "n_tok": 105,
+      "d1_pct": 65.2,
+      "d2_pct": 93.3,
+      "z_d1": 0.17,
+      "z_d2": 2.22,
+      "radial_z": 2.22,
+      "quadrant": "Q1_Dry_Compound"
+    },
+    {
+      "folio": "f31r",
+      "quire": "D",
+      "scribe": "H2",
+      "section": "Herbal_B",
+      "n_tok": 101,
+      "d1_pct": 33.3,
+      "d2_pct": 80.0,
+      "z_d1": -1.64,
+      "z_d2": 1.49,
+      "radial_z": 2.21,
+      "quadrant": "Q3_Wet_Compound"
+    },
+    {
+      "folio": "f42r",
+      "quire": "F",
+      "scribe": "H1",
+      "section": "Herbal_A",
+      "n_tok": 138,
+      "d1_pct": 87.5,
+      "d2_pct": 22.2,
+      "z_d1": 1.43,
+      "z_d2": -1.68,
+      "radial_z": 2.21,
+      "quadrant": "Q2_Dry_Raw"
+    },
+    {
+      "folio": "f14v",
+      "quire": "B",
+      "scribe": "H1",
+      "section": "Herbal_A",
+      "n_tok": 75,
+      "d1_pct": 100.0,
+      "d2_pct": 44.4,
+      "z_d1": 2.14,
+      "z_d2": -0.46,
+      "radial_z": 2.19,
+      "quadrant": "Q2_Dry_Raw"
+    }
+  ]
+}

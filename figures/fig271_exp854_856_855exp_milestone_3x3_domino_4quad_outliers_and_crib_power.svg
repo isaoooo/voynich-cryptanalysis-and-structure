@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 271 (855-Experiment Milestone): 3x3 Adjacent-Word Ring-Transition Domino Audit (Exp854), 160-Folio 4-Quadrant Extreme Outliers (Exp855) &amp; Layer-4 Bilingual Crib Power Curve on 41 Core Stems (Exp856)">
+  <title>Figure 271 (855-Experiment Milestone): 3x3 Adjacent-Word Ring-Transition Domino Audit (Exp854), 160-Folio 4-Quadrant Extreme Outliers (Exp855) &amp; Layer-4 Bilingual Crib Power Curve on 41 Core Stems (Exp856)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 271 (855-Exp Milestone) — 3x3 Ring Domino (Exp854), 4-Quadrant Outliers (Exp855) &amp; Layer-4 Crib Power Curve (Exp856)</text>
+  <text x="28" y="53" class="note">#1 Domino = R3-&gt;R1 (+0.154b, z=+275, wrap 8.7%); 6-Sec x 4-Quad chi2=80.8 (p=5e-11, f40r/v &amp; f102r2/v2 lock!); Layer-4 requires k*=10..20 cribs (k=3 has 16.3% FPR)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp854: 3x3 Ring-Transition Domino &amp; Line-Wrap Reset</text>
+  <text x="144.0" y="116" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">#1 R3 -&gt; R1 Seam</text>
+  <rect x="152.0" y="107" width="78.9" height="9" rx="2" fill="#059669"/>
+  <text x="235.9" y="116" class="val" style="font-size:5.7px">+0.1540b (z=+275) | Wrap Ret=8.7%!</text>
+  <text x="144.0" y="143" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">#2 R2 -&gt; R1</text>
+  <rect x="152.0" y="134" width="75.7" height="9" rx="2" fill="#0284c7"/>
+  <text x="232.7" y="143" class="val" style="font-size:5.7px">+0.1476b (z=+125) | Wrap Ret=10.9%</text>
+  <text x="144.0" y="170" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">#3 R1 -&gt; R1</text>
+  <rect x="152.0" y="161" width="43.4" height="9" rx="2" fill="#7c3aed"/>
+  <text x="200.4" y="170" class="val" style="font-size:5.7px">+0.0848b (z=+148) | Wrap Ret=33.4%</text>
+  <text x="144.0" y="197" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">#4 R2 -&gt; R2 Stem</text>
+  <rect x="152.0" y="188" width="42.2" height="9" rx="2" fill="#d97706"/>
+  <text x="199.2" y="197" class="val" style="font-size:5.7px">+0.0824b (z=+44, 1.87x weaker) | Ret=31.6%</text>
+  <text x="144.0" y="224" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">#9 R1 -&gt; R3</text>
+  <rect x="152.0" y="215" width="12.2" height="9" rx="2" fill="#64748b"/>
+  <text x="169.2" y="224" class="val" style="font-size:5.7px">+0.0239b (folio dial baseline) | Ret=107.4%</text>
+  <text x="40" y="256" class="axis" style="font-size:6.7px;fill:#059669">Domino coupling &amp; line-break reset live directly in the R3(t)-&gt;R1(t+1) ring seam!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp855: 160-Folio 4-Quadrant Extreme Outliers (V=0.41)</text>
+  <text x="144.0" y="330" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Q1 Dry+Comp (34)</text>
+  <rect x="152.0" y="321" width="61.2" height="10" rx="2" fill="#059669"/>
+  <text x="218.2" y="330" class="val" style="font-size:5.7px">f40r &amp; f40v (HB/H2 D2=95%/93% same leaf!), f67v2</text>
+  <text x="144.0" y="360" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Q2 Dry+Raw (42)</text>
+  <rect x="152.0" y="351" width="68.4" height="10" rx="2" fill="#0284c7"/>
+  <text x="225.4" y="360" class="val" style="font-size:5.7px">f22v (HA 100% D1), f36v (95.5%), f42r (87.5%)</text>
+  <text x="144.0" y="390" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Q3 Wet+Comp (40)</text>
+  <rect x="152.0" y="381" width="63.4" height="10" rx="2" fill="#7c3aed"/>
+  <text x="220.4" y="390" class="val" style="font-size:5.7px">f102r2 &amp; f102v2 (Ph/H1 D2=88%/89% same leaf!), f31r</text>
+  <text x="144.0" y="420" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">Q4 Wet+Raw (44)</text>
+  <rect x="152.0" y="411" width="56.2" height="10" rx="2" fill="#d97706"/>
+  <text x="213.2" y="420" class="val" style="font-size:5.7px">f85r2 &amp; f86v4 (Q14/H2 D2=9%/14%), f76v (Balneo)</text>
+  <text x="40" y="462" class="axis" style="font-size:6.7px;fill:#0284c7">6-Sec x 4-Quad chi2=80.8 (p=5.0e-11); D1 vs D2 orth r=-0.089 (p=0.26)!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp856 (855-Exp Milestone): Layer-4 Crib Power Curve</text>
+  <text x="566.0" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">k = 3 Cribs</text>
+  <rect x="574.0" y="109" width="50.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="629.4" y="118" class="val" style="font-size:5.7px">AUROC=0.793 | FPR(1e-4)=16.3% (UNRELIABLE!)</text>
+  <text x="566.0" y="150" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">k = 5 Cribs</text>
+  <rect x="574.0" y="141" width="15.3" height="10" rx="2" fill="#d97706"/>
+  <text x="594.3" y="150" class="val" style="font-size:5.7px">AUROC=0.911 | Pow(0.01)=17.8% | FPR=1.25%</text>
+  <text x="566.0" y="182" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">k = 8 Cribs</text>
+  <rect x="574.0" y="173" width="52.4" height="10" rx="2" fill="#0284c7"/>
+  <text x="631.4" y="182" class="val" style="font-size:5.7px">AUROC=0.974 | Pow(0.01)=60.9% | FPR=0.00%</text>
+  <text x="566.0" y="214" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">k = 10 Cribs</text>
+  <rect x="574.0" y="205" width="70.3" height="10" rx="2" fill="#059669"/>
+  <text x="649.3" y="214" class="val" style="font-size:5.7px">AUROC=0.991 | Pow(0.01)=81.8% (k* p&lt;0.01!)</text>
+  <text x="566.0" y="246" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">k = 15 Cribs</text>
+  <rect x="574.0" y="237" width="55.3" height="10" rx="2" fill="#059669"/>
+  <text x="634.3" y="246" class="val" style="font-size:5.7px">AUROC=1.000 | Pow(0.01)=98.6% | Pow(1e-4)=64.3%</text>
+  <text x="566.0" y="278" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">k = 20 Cribs</text>
+  <rect x="574.0" y="269" width="78.5" height="10" rx="2" fill="#059669"/>
+  <text x="657.5" y="278" class="val" style="font-size:5.7px">AUROC=1.000 | Pow(1e-4)=91.3% (k* DECISIVE!)</text>
+  <line x1="480" y1="316" x2="882" y2="316" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="340" class="subtitle" style="font-size:8.6px">Layer-3 -&gt; Layer-4 Falsifiability Gate (41 Core Stems):</text>
+  <text x="482" y="366" class="val" style="font-size:7.1px;fill:#dc2626">• k=3 word guesses fail: 16.3% chance of false p&lt;1e-4!</text>
+  <text x="482" y="388" class="val" style="font-size:7.1px;fill:#059669">• k*=10 clean bilingual cribs: 81.8% power (p&lt;0.01, AUROC 0.991)</text>
+  <text x="482" y="410" class="val" style="font-size:7.1px;fill:#0284c7">• k*=20 clean bilingual cribs: 91.3% power (p&lt;1e-4, AUROC 1.000)</text>
+  <text x="482" y="438" class="val" style="font-size:7.1px;fill:#b91c1c">• Current Layer-4 Status: 0% (0 Historical Plaintext Words Claimed).</text>
+  <text x="28" y="498" class="note">v15.151.0 (855-Exp Milestone, Exp854-856): R3-&gt;R1 domino seam (z=+275), 4-quadrant outliers (p=5e-11) &amp; Layer-4 crib threshold k*=10..20.</text>
+</svg>

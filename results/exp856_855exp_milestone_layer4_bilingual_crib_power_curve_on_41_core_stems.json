@@ -1,0 +1,76 @@
+{
+  "experiment": "Exp856_855Exp_Milestone_Layer4_Bilingual_Crib_Power_Curve_on_41_Core_Stems",
+  "n_core_stems": 41,
+  "n_mc_trials_per_k": 2000,
+  "power_curve": {
+    "k=3": {
+      "k_cribs": 3,
+      "auroc_clean_085": 0.793,
+      "auroc_noisy_065": 0.708,
+      "power_clean_p001_pct": 58.6,
+      "power_clean_p1e4_pct": 58.6,
+      "power_noisy_p001_pct": 41.1,
+      "power_noisy_p1e4_pct": 41.1,
+      "fpr_p001_pct": 16.3,
+      "fpr_p1e4_pct": 16.3
+    },
+    "k=5": {
+      "k_cribs": 5,
+      "auroc_clean_085": 0.9115,
+      "auroc_noisy_065": 0.8243,
+      "power_clean_p001_pct": 17.8,
+      "power_clean_p1e4_pct": 17.8,
+      "power_noisy_p001_pct": 6.2,
+      "power_noisy_p1e4_pct": 6.2,
+      "fpr_p001_pct": 1.25,
+      "fpr_p1e4_pct": 1.25
+    },
+    "k=8": {
+      "k_cribs": 8,
+      "auroc_clean_085": 0.9745,
+      "auroc_noisy_065": 0.8998,
+      "power_clean_p001_pct": 60.9,
+      "power_clean_p1e4_pct": 5.8,
+      "power_noisy_p001_pct": 24.1,
+      "power_noisy_p1e4_pct": 1.5,
+      "fpr_p001_pct": 1.35,
+      "fpr_p1e4_pct": 0.0
+    },
+    "k=10": {
+      "k_cribs": 10,
+      "auroc_clean_085": 0.9915,
+      "auroc_noisy_065": 0.934,
+      "power_clean_p001_pct": 81.8,
+      "power_clean_p1e4_pct": 15.0,
+      "power_noisy_p001_pct": 35.4,
+      "power_noisy_p1e4_pct": 1.9,
+      "fpr_p001_pct": 1.0,
+      "fpr_p1e4_pct": 0.0
+    },
+    "k=15": {
+      "k_cribs": 15,
+      "auroc_clean_085": 0.9995,
+      "auroc_noisy_065": 0.9762,
+      "power_clean_p001_pct": 98.6,
+      "power_clean_p1e4_pct": 64.3,
+      "power_noisy_p001_pct": 63.0,
+      "power_noisy_p1e4_pct": 9.8,
+      "fpr_p001_pct": 1.65,
+      "fpr_p1e4_pct": 0.05
+    },
+    "k=20": {
+      "k_cribs": 20,
+      "auroc_clean_085": 1.0,
+      "auroc_noisy_065": 0.9925,
+      "power_clean_p001_pct": 99.9,
+      "power_clean_p1e4_pct": 91.3,
+      "power_noisy_p001_pct": 83.3,
+      "power_noisy_p1e4_pct": 24.6,
+      "fpr_p001_pct": 1.05,
+      "fpr_p1e4_pct": 0.05
+    }
+  },
+  "k_star_clean_80pct_p001": 10,
+  "k_star_clean_80pct_p1e4": 20,
+  "historical_plaintext_words_claimed": 0
+}

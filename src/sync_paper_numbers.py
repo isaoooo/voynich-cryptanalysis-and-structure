@@ -731,6 +731,9 @@ def sync_paper_numbers() -> Path:
     r851 = load("exp851_108slot_blueprint_left_to_right_line_position_mapping.json")
     r852 = load("exp852_codex_quire_order_q1_to_q20_d1_d2_dial_reset_trajectory.json")
     r853 = load("exp853_270fig_grand_milestone_concentric_volvelle_operating_spec.json")
+    r854 = load("exp854_adjacent_word_3ring_transition_domino_mapping.json")
+    r855 = load("exp855_222folio_4quadrant_d1_d2_extreme_outlier_codicology_audit.json")
+    r856 = load("exp856_855exp_milestone_layer4_bilingual_crib_power_curve_on_41_core_stems.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1629,6 +1632,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightFiveOneRThreeR}}{{{r851['rings']['R3']['odd_even_r']:+.4f}}}",
         f"\\newcommand{{\\ExpEightFiveTwoDTwoRatio}}{{{r852['d2_trajectory']['sec_vs_within_q_ratio']:.2f}x}}",
         f"\\newcommand{{\\ExpEightFiveThreeSlots}}{{{r853['physical_device']['total_engraved_slots']}}}",
+        f"\\newcommand{{\\ExpEightFiveFourSeamZ}}{{{r854['seam_r3_to_r1_z']:+.1f}}}",
+        f"\\newcommand{{\\ExpEightFiveFiveQuadV}}{{{r855['section_x_4quadrant_chi2']['cramers_v']:.3f}}}",
+        f"\\newcommand{{\\ExpEightFiveSixKStar}}{{{r856['k_star_clean_80pct_p1e4']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

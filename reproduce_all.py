@@ -869,6 +869,9 @@ from exp850_850exp_grand_milestone_complete_108slot_physical_volvelle_blueprint 
 from exp851_108slot_blueprint_left_to_right_line_position_mapping import run_exp851
 from exp852_codex_quire_order_q1_to_q20_d1_d2_dial_reset_trajectory import run_exp852
 from exp853_270fig_grand_milestone_concentric_volvelle_operating_spec import run_exp853
+from exp854_adjacent_word_3ring_transition_domino_mapping import run_exp854
+from exp855_222folio_4quadrant_d1_d2_extreme_outlier_codicology_audit import run_exp855
+from exp856_855exp_milestone_layer4_bilingual_crib_power_curve_on_41_core_stems import run_exp856
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1749,6 +1752,9 @@ def main():
     r851 = run_exp851()
     r852 = run_exp852()
     r853 = run_exp853()
+    r854 = run_exp854()
+    r855 = run_exp855()
+    r856 = run_exp856()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2812,6 +2818,9 @@ def main():
             "exp851_r3_line_pos_oe_r": r851["rings"]["R3"]["odd_even_r"],
             "exp852_d2_sec_step_ratio": r852["d2_trajectory"]["sec_vs_within_q_ratio"],
             "exp853_total_engraved_slots": r853["physical_device"]["total_engraved_slots"],
+            "exp854_seam_r3_r1_z": r854["seam_r3_to_r1_z"],
+            "exp855_sec_x_4quad_v": r855["section_x_4quadrant_chi2"]["cramers_v"],
+            "exp856_kstar_clean_p1e4": r856["k_star_clean_80pct_p1e4"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

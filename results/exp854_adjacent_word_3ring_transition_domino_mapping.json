@@ -1,0 +1,183 @@
+{
+  "experiment": "Exp854_Adjacent_Word_3Ring_Transition_Domino_Mapping",
+  "matrix_3x3": {
+    "R1_to_R1": {
+      "within_line": {
+        "n_pairs": 30707,
+        "raw_mi": 0.09158,
+        "null_mi": 0.0068,
+        "excess_mi": 0.08478,
+        "z": 147.83,
+        "p": 0.0099
+      },
+      "line_wrap": {
+        "n_pairs": 3793,
+        "raw_mi": 0.08575,
+        "null_mi": 0.05745,
+        "excess_mi": 0.0283,
+        "z": 5.75,
+        "p": 0.0099
+      },
+      "wrap_retention_pct": 33.4
+    },
+    "R1_to_R2": {
+      "within_line": {
+        "n_pairs": 30707,
+        "raw_mi": 0.07056,
+        "null_mi": 0.03019,
+        "excess_mi": 0.04037,
+        "z": 33.79,
+        "p": 0.0099
+      },
+      "line_wrap": {
+        "n_pairs": 3793,
+        "raw_mi": 0.22164,
+        "null_mi": 0.1968,
+        "excess_mi": 0.02484,
+        "z": 3.84,
+        "p": 0.0099
+      },
+      "wrap_retention_pct": 61.5
+    },
+    "R1_to_R3": {
+      "within_line": {
+        "n_pairs": 30707,
+        "raw_mi": 0.03074,
+        "null_mi": 0.00688,
+        "excess_mi": 0.02386,
+        "z": 48.26,
+        "p": 0.0099
+      },
+      "line_wrap": {
+        "n_pairs": 3793,
+        "raw_mi": 0.08336,
+        "null_mi": 0.05773,
+        "excess_mi": 0.02563,
+        "z": 5.68,
+        "p": 0.0099
+      },
+      "wrap_retention_pct": 107.4
+    },
+    "R2_to_R1": {
+      "within_line": {
+        "n_pairs": 30707,
+        "raw_mi": 0.17792,
+        "null_mi": 0.03028,
+        "excess_mi": 0.14764,
+        "z": 124.95,
+        "p": 0.0099
+      },
+      "line_wrap": {
+        "n_pairs": 3793,
+        "raw_mi": 0.18672,
+        "null_mi": 0.1706,
+        "excess_mi": 0.01612,
+        "z": 3.04,
+        "p": 0.0099
+      },
+      "wrap_retention_pct": 10.9
+    },
+    "R2_to_R2": {
+      "within_line": {
+        "n_pairs": 30707,
+        "raw_mi": 0.18711,
+        "null_mi": 0.10474,
+        "excess_mi": 0.08237,
+        "z": 43.6,
+        "p": 0.0099
+      },
+      "line_wrap": {
+        "n_pairs": 3793,
+        "raw_mi": 0.39242,
+        "null_mi": 0.36644,
+        "excess_mi": 0.02599,
+        "z": 2.86,
+        "p": 0.0297
+      },
+      "wrap_retention_pct": 31.6
+    },
+    "R2_to_R3": {
+      "within_line": {
+        "n_pairs": 30707,
+        "raw_mi": 0.07233,
+        "null_mi": 0.03088,
+        "excess_mi": 0.04145,
+        "z": 33.08,
+        "p": 0.0099
+      },
+      "line_wrap": {
+        "n_pairs": 3793,
+        "raw_mi": 0.21199,
+        "null_mi": 0.19202,
+        "excess_mi": 0.01997,
+        "z": 3.37,
+        "p": 0.0099
+      },
+      "wrap_retention_pct": 48.2
+    },
+    "R3_to_R1": {
+      "within_line": {
+        "n_pairs": 30707,
+        "raw_mi": 0.16081,
+        "null_mi": 0.0068,
+        "excess_mi": 0.154,
+        "z": 275.34,
+        "p": 0.0099
+      },
+      "line_wrap": {
+        "n_pairs": 3793,
+        "raw_mi": 0.06985,
+        "null_mi": 0.05641,
+        "excess_mi": 0.01344,
+        "z": 3.44,
+        "p": 0.0099
+      },
+      "wrap_retention_pct": 8.7
+    },
+    "R3_to_R2": {
+      "within_line": {
+        "n_pairs": 30707,
+        "raw_mi": 0.09982,
+        "null_mi": 0.03076,
+        "excess_mi": 0.06906,
+        "z": 52.48,
+        "p": 0.0099
+      },
+      "line_wrap": {
+        "n_pairs": 3793,
+        "raw_mi": 0.18814,
+        "null_mi": 0.17704,
+        "excess_mi": 0.0111,
+        "z": 1.78,
+        "p": 0.0594
+      },
+      "wrap_retention_pct": 16.1
+    },
+    "R3_to_R3": {
+      "within_line": {
+        "n_pairs": 30707,
+        "raw_mi": 0.058,
+        "null_mi": 0.00684,
+        "excess_mi": 0.05116,
+        "z": 93.74,
+        "p": 0.0099
+      },
+      "line_wrap": {
+        "n_pairs": 3793,
+        "raw_mi": 0.06784,
+        "null_mi": 0.05891,
+        "excess_mi": 0.00893,
+        "z": 2.3,
+        "p": 0.0297
+      },
+      "wrap_retention_pct": 17.5
+    }
+  },
+  "top_channel": "R3_to_R1",
+  "seam_r3_to_r1_excess_mi": 0.154,
+  "seam_r3_to_r1_z": 275.34,
+  "seam_r3_to_r1_wrap_p": 0.0099,
+  "seam_r3_to_r1_wrap_ret_pct": 8.7,
+  "stem_r2_to_r2_excess_mi": 0.08237,
+  "seam_vs_stem_ratio": 1.87
+}

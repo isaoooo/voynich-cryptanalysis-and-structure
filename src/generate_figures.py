@@ -24184,6 +24184,84 @@ def build_fig270_exp851_853(r851: dict, r852: dict, r853: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig271_exp854_856(r854: dict, r855: dict, r856: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 271 (855-Experiment Milestone): 3x3 Adjacent-Word Ring-Transition Domino Audit (Exp854), 160-Folio 4-Quadrant Extreme Outliers (Exp855) & Layer-4 Bilingual Crib Power Curve on 41 Core Stems (Exp856)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 271 (855-Exp Milestone) — 3x3 Ring Domino (Exp854), 4-Quadrant Outliers (Exp855) &amp; Layer-4 Crib Power Curve (Exp856)</text>')
+    lines.append('  <text x="28" y="53" class="note">#1 Domino = R3-&gt;R1 (+0.154b, z=+275, wrap 8.7%); 6-Sec x 4-Quad chi2=80.8 (p=5e-11, f40r/v &amp; f102r2/v2 lock!); Layer-4 requires k*=10..20 cribs (k=3 has 16.3% FPR)!</text>')
+
+    # Panel A (Top-Left): Exp854 3x3 Ring-Transition Domino & Wrap-Reset
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp854: 3x3 Ring-Transition Domino &amp; Line-Wrap Reset</text>')
+    ax0 = 152.0
+    m54 = r854["matrix_3x3"]
+    a_rows = [
+        ("#1 R3 -> R1 Seam", m54["R3_to_R1"]["within_line"]["excess_mi"], f"+{m54['R3_to_R1']['within_line']['excess_mi']:.4f}b (z=+275) | Wrap Ret={m54['R3_to_R1']['wrap_retention_pct']}%!", "#059669"),
+        ("#2 R2 -> R1", m54["R2_to_R1"]["within_line"]["excess_mi"], f"+{m54['R2_to_R1']['within_line']['excess_mi']:.4f}b (z=+125) | Wrap Ret={m54['R2_to_R1']['wrap_retention_pct']}%", "#0284c7"),
+        ("#3 R1 -> R1", m54["R1_to_R1"]["within_line"]["excess_mi"], f"+{m54['R1_to_R1']['within_line']['excess_mi']:.4f}b (z=+148) | Wrap Ret={m54['R1_to_R1']['wrap_retention_pct']}%", "#7c3aed"),
+        ("#4 R2 -> R2 Stem", m54["R2_to_R2"]["within_line"]["excess_mi"], f"+{m54['R2_to_R2']['within_line']['excess_mi']:.4f}b (z=+44, 1.87x weaker) | Ret=31.6%", "#d97706"),
+        ("#9 R1 -> R3", m54["R1_to_R3"]["within_line"]["excess_mi"], f"+{m54['R1_to_R3']['within_line']['excess_mi']:.4f}b (folio dial baseline) | Ret=107.4%", "#64748b"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 27
+        bw = min(max((rv / 0.16) * 82.0, 8.0), 82.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="256" class="axis" style="font-size:6.7px;fill:#059669">Domino coupling &amp; line-break reset live directly in the R3(t)-&gt;R1(t+1) ring seam!</text>')
+
+    # Panel B (Bottom-Left): Exp855 160-Folio 4-Quadrant Extreme Outliers
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp855: 160-Folio 4-Quadrant Extreme Outliers (V=0.41)</text>')
+    bx0 = 152.0
+    b_rows = [
+        ("Q1 Dry+Comp (34)", 85.0, "f40r &amp; f40v (HB/H2 D2=95%/93% same leaf!), f67v2", "#059669"),
+        ("Q2 Dry+Raw (42)", 95.0, "f22v (HA 100% D1), f36v (95.5%), f42r (87.5%)", "#0284c7"),
+        ("Q3 Wet+Comp (40)", 88.0, "f102r2 &amp; f102v2 (Ph/H1 D2=88%/89% same leaf!), f31r", "#7c3aed"),
+        ("Q4 Wet+Raw (44)", 78.0, "f85r2 &amp; f86v4 (Q14/H2 D2=9%/14%), f76v (Balneo)", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 30
+        bw = min(max((rv / 100.0) * 72.0, 10.0), 72.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px">{txt}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.7px;fill:#0284c7">6-Sec x 4-Quad chi2=80.8 (p=5.0e-11); D1 vs D2 orth r=-0.089 (p=0.26)!</text>')
+
+    # Panel C (Right): Exp856 Layer-4 Bilingual Crib Power Curve on 41 Core Stems
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp856 (855-Exp Milestone): Layer-4 Crib Power Curve</text>')
+    cx0 = 574.0
+    pc = r856["power_curve"]
+    c_rows = [
+        ("k = 3 Cribs", pc["k=3"]["power_clean_p001_pct"], f"AUROC=0.793 | FPR(1e-4)=16.3% (UNRELIABLE!)", "#dc2626"),
+        ("k = 5 Cribs", pc["k=5"]["power_clean_p001_pct"], f"AUROC=0.911 | Pow(0.01)=17.8% | FPR=1.25%", "#d97706"),
+        ("k = 8 Cribs", pc["k=8"]["power_clean_p001_pct"], f"AUROC=0.974 | Pow(0.01)=60.9% | FPR=0.00%", "#0284c7"),
+        ("k = 10 Cribs", pc["k=10"]["power_clean_p001_pct"], f"AUROC=0.991 | Pow(0.01)=81.8% (k* p<0.01!)", "#059669"),
+        ("k = 15 Cribs", pc["k=15"]["power_clean_p1e4_pct"], f"AUROC=1.000 | Pow(0.01)=98.6% | Pow(1e-4)=64.3%", "#059669"),
+        ("k = 20 Cribs", pc["k=20"]["power_clean_p1e4_pct"], f"AUROC=1.000 | Pow(1e-4)=91.3% (k* DECISIVE!)", "#059669"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 114 + idx * 32
+        bw = min(max((rv / 100.0) * 86.0, 6.0), 86.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="316" x2="882" y2="316" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="340" class="subtitle" style="font-size:8.6px">Layer-3 -&gt; Layer-4 Falsifiability Gate (41 Core Stems):</text>')
+    lines.append('  <text x="482" y="366" class="val" style="font-size:7.1px;fill:#dc2626">• k=3 word guesses fail: 16.3% chance of false p&lt;1e-4!</text>')
+    lines.append('  <text x="482" y="388" class="val" style="font-size:7.1px;fill:#059669">• k*=10 clean bilingual cribs: 81.8% power (p&lt;0.01, AUROC 0.991)</text>')
+    lines.append('  <text x="482" y="410" class="val" style="font-size:7.1px;fill:#0284c7">• k*=20 clean bilingual cribs: 91.3% power (p&lt;1e-4, AUROC 1.000)</text>')
+    lines.append('  <text x="482" y="438" class="val" style="font-size:7.1px;fill:#b91c1c">• Current Layer-4 Status: 0% (0 Historical Plaintext Words Claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.151.0 (855-Exp Milestone, Exp854-856): R3-&gt;R1 domino seam (z=+275), 4-quadrant outliers (p=5e-11) &amp; Layer-4 crib threshold k*=10..20.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -25026,6 +25104,9 @@ def generate_figures() -> list[Path]:
     r851 = json.loads((RESULTS_DIR / "exp851_108slot_blueprint_left_to_right_line_position_mapping.json").read_text(encoding="utf-8"))
     r852 = json.loads((RESULTS_DIR / "exp852_codex_quire_order_q1_to_q20_d1_d2_dial_reset_trajectory.json").read_text(encoding="utf-8"))
     r853 = json.loads((RESULTS_DIR / "exp853_270fig_grand_milestone_concentric_volvelle_operating_spec.json").read_text(encoding="utf-8"))
+    r854 = json.loads((RESULTS_DIR / "exp854_adjacent_word_3ring_transition_domino_mapping.json").read_text(encoding="utf-8"))
+    r855 = json.loads((RESULTS_DIR / "exp855_222folio_4quadrant_d1_d2_extreme_outlier_codicology_audit.json").read_text(encoding="utf-8"))
+    r856 = json.loads((RESULTS_DIR / "exp856_855exp_milestone_layer4_bilingual_crib_power_curve_on_41_core_stems.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -25298,6 +25379,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig268_exp845_847_845exp_milestone_core68_circular_meta_and_v5_mi.svg", build_fig268_exp845_847(r845, r846, r847)),
         (FIGURES_DIR / "fig269_exp848_850_850exp_grand_milestone_hub_flexibility_12diag_atlas_and_108blueprint.svg", build_fig269_exp848_850(r848, r849, r850)),
         (FIGURES_DIR / "fig270_exp851_853_270fig_grand_milestone_concentric_volvelle_diagram.svg", build_fig270_exp851_853(r851, r852, r853)),
+        (FIGURES_DIR / "fig271_exp854_856_855exp_milestone_3x3_domino_4quad_outliers_and_crib_power.svg", build_fig271_exp854_856(r854, r855, r856)),
     ]
     written = []
     for path, content in outputs:

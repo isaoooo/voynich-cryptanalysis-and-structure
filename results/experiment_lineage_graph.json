@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 853,
-  "n_edges": 1264,
+  "n_nodes": 856,
+  "n_edges": 1269,
   "status_counts": {
-    "refuted": 43,
-    "supported": 710,
+    "refuted": 44,
+    "supported": 712,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 991,
+    "derived_from": 993,
     "refutes": 19,
-    "synthesizes": 215,
+    "synthesizes": 218,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -28568,6 +28568,11 @@
           "exp_id": "Exp848",
           "exp_num": 848,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp856",
+          "exp_num": 856,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -28772,6 +28777,11 @@
           "exp_id": "Exp850",
           "exp_num": 850,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp856",
+          "exp_num": 856,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -28850,6 +28860,11 @@
           "exp_id": "Exp853",
           "exp_num": 853,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp856",
+          "exp_num": 856,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -28879,6 +28894,11 @@
           "exp_id": "Exp853",
           "exp_num": 853,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp854",
+          "exp_num": 854,
+          "relation": "derived_from"
         }
       ]
     },
@@ -28909,6 +28929,11 @@
           "exp_id": "Exp853",
           "exp_num": 853,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp855",
+          "exp_num": 855,
+          "relation": "derived_from"
         }
       ]
     },
@@ -28940,6 +28965,86 @@
         {
           "exp_id": "Exp852",
           "exp_num": 852,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp854",
+      "exp_num": 854,
+      "title": "Exp854_Adjacent_Word_3Ring_Transition_Domino_Mapping",
+      "headline": "Exp854 (Solid 1 — Track B): Adjacent-Word 3x3 Ring-Transition Domino & Line-Wrap Reset Audit on the 108-Slot (18 x 72 x 18) Volvelle",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 271",
+      "script": "src/exp854_adjacent_word_3ring_transition_domino_mapping.py",
+      "parents": [
+        {
+          "exp_id": "Exp851",
+          "exp_num": 851,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp855",
+      "exp_num": 855,
+      "title": "Exp855_222Folio_4Quadrant_D1_D2_Extreme_Outlier_Codicology_Audit",
+      "headline": "Exp855 (Solid 2 — Track A): Full-Codex 4-Quadrant D1 x D2 Extreme Outlier & Codicological Scan Across All Powered Folios",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 271",
+      "script": "src/exp855_222folio_4quadrant_d1_d2_extreme_outlier_codicology_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp852",
+          "exp_num": 852,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp856",
+      "exp_num": 856,
+      "title": "Exp856_855Exp_Milestone_Layer4_Bilingual_Crib_Power_Curve_on_41_Core_Stems",
+      "headline": "Exp856 (Core Bet — 855-Experiment Milestone, Track A + Track B) Layer-3 -> Layer-4 Bilingual Crib Power Curve & Falsifiability Protocol",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "refuted",
+      "status_reason": "Falsification / elimination test",
+      "figure": "Fig. 271",
+      "script": "src/exp856_855exp_milestone_layer4_bilingual_crib_power_curve_on_41_core_stems.py",
+      "parents": [
+        {
+          "exp_id": "Exp842",
+          "exp_num": 842,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp848",
+          "exp_num": 848,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp850",
+          "exp_num": 850,
           "relation": "synthesizes"
         }
       ],
@@ -40216,6 +40321,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp842",
+      "target": "Exp856",
+      "source_num": 842,
+      "target_num": 856,
+      "relation": "synthesizes",
+      "note": "Cited in Exp856 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp843",
       "target": "Exp846",
       "source_num": 843,
@@ -40270,6 +40384,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp848",
+      "target": "Exp856",
+      "source_num": 848,
+      "target_num": 856,
+      "relation": "synthesizes",
+      "note": "Cited in Exp856 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp849",
       "target": "Exp850",
       "source_num": 849,
@@ -40306,12 +40429,30 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp850",
+      "target": "Exp856",
+      "source_num": 850,
+      "target_num": 856,
+      "relation": "synthesizes",
+      "note": "855-Exp Milestone Layer-3->Layer-4 bilingual crib power curve on 41 invariant stems (2000x MC): k=3 has 16.3% false p<1e-4, whereas k*=10 clean cribs hit 81.8% power (p<0.01, AUROC 0.991) and k*=20 hit 91.3% decisive power (p<1e-4, AUROC 1.000; 0 plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp851",
       "target": "Exp853",
       "source_num": 851,
       "target_num": 853,
       "relation": "synthesizes",
       "note": "270-Fig Grand Milestone physical 15c concentric 108-slot (18x72x18) volvelle operating specification & visual concentric wheel diagram (Fig. 270; 4-step pen-and-paper manual; 0 plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp851",
+      "target": "Exp854",
+      "source_num": 851,
+      "target_num": 854,
+      "relation": "derived_from",
+      "note": "3x3 adjacent-word ring-transition domino & line-wrap reset audit: #1 R3(t)->R1(t+1) seam dominates (+0.1540b, z=+275.34, 1.87x R2->R2) and collapses to 8.7% retention at line wraps",
       "evidence_source": "curated"
     },
     {
@@ -40322,6 +40463,15 @@
       "relation": "synthesizes",
       "note": "Cited in Exp853 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp852",
+      "target": "Exp855",
+      "source_num": 852,
+      "target_num": 855,
+      "relation": "derived_from",
+      "note": "160-folio 4-quadrant D1 x D2 extreme outlier codicology audit: D1 & D2 orthogonal (r=-0.089, p=0.264), 6-Sec x 4-Quad chi2=80.80 (p=4.99e-11, V=0.410), surfacing same-leaf pairs f40r/v (Q1) and f102r2/v2 (Q3)",
+      "evidence_source": "curated"
     }
   ]
 }
