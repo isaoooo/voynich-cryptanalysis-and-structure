@@ -592,6 +592,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (961, 969, "narrows", "[Hole L4-2] Marginalia Audit (all 3 @Lx lines f17r/f66r/f116v + f66r key column): honest NULL for Anchor33 enrichment (0/9 @Lx p=0.622; 3/27 combined 11.1% vs bg 14.2%, OR=0.75, p=1.00; 0/27 Dual5)"),
     (967, 970, "synthesizes", "[970-Exp Milestone] 90-Experiment Post-Reset Synthesis (Exp881-Exp970): freezes 3-axis structural closure (H+V 9/9, 8D 10.05x, Spatial 4/4), 7-item self-correction ledger & Road to Exp1000 (0 plaintext words claimed)"),
     (968, 970, "synthesizes", "Feeds real MS 408 29x29 section-controlled QAP NULL & marginalia NULL into Exp970 970-Experiment Milestone synthesis"),
+    (961, 971, "narrows", "[Hole L2-1/L4-2] Pharma-12 & Dual-5 Shelf-Tier + Herbal-A 16D Visual Audit: honest NULL on both Pharma shelf height (MW p=0.543, KW p=0.563) & 192 Herbal-A 16D visual tests (0/192 BH-FDR, min q=1.00)"),
+    (962, 972, "narrows", "[Hole L2-3/L4-2] Zodiac-26 12-Month & Concentric Ring Profile: Dual-5 trend broader across months (3.40 vs 2.14, p=0.064) with 50/50 Outer/Inner split (p=1.00), while calendar month does NOT predict Herbal-A/Balneo/Stars prose shares (all p>0.52 NULL)"),
+    (966, 973, "derived_from", "[Hole L4-2] 29x29 Network Centrality & Optimal k=5 Seeding: MS 408 Top-5 hubs are ar/kee/ol/pche/pa, while Celsus 29x29 PosCtrl reveals pinning 5 specialist peripheral nodes hits 40.1% (9.62x chance) beating Random (28.5%) & Top-5 Hubs (34.4%)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

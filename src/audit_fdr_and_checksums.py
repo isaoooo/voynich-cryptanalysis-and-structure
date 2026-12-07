@@ -865,6 +865,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r965 = load("exp965_pharma_lf_wlast_joint_multivariate_and_stemlevel_confound_check.json")
     r968 = load("exp968_real_ms408_29x29_blind_qap_vs_celsus_29_stems.json")
     r969 = load("exp969_marginalia_folios_lx_and_f66r_keycolumn_audit_vs_33_anchors.json")
+    r971 = load("exp971_pharma12_and_dual5_anchors_shelf_tier_and_herbal16d_visual_audit.json")
+    r972 = load("exp972_zodiac26_anchors_12month_seasonal_and_concentric_ring_profile.json")
+    r973 = load("exp973_29x29_integrated_anchor_graph_centrality_and_optimal_5crib_seeding.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2504,6 +2507,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp968_ms408_29x29_blind_qap_section_strat_null", "null_control", float(r968["blind_k0_qap"]["p_vs_section_null"])),
         ("exp969_marginalia_lx_exact_anchor33_null", "null_control", float(r969["summaries"]["all_lx_marginalia"]["exact_p"])),
         ("exp969_marginalia_combined27_exact_anchor33_null", "null_control", float(r969["summaries"]["combined_marginalia_24"]["exact_p"])),
+        ("exp971_pharma12_shelf_tier_mw_null", "null_control", float(r971["part_a_pharma_shelf_tier"]["mw_p_pharma12_vs_other"])),
+        ("exp972_zodiac26_month_to_herbalA_null", "null_control", float(r972["calendar_month_to_prose_section"]["herbalA_p"])),
+        ("exp973_dual5_centrality_vs_other24_null", "null_control", float(r973["part_a_ms408_29_centrality"]["dual5_vs_other24_mw_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

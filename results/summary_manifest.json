@@ -1,5 +1,5 @@
 {
-  "version": "15.189.0",
+  "version": "15.190.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1158,6 +1158,9 @@
     "exp968_29x29_section_null_p": 0.1154,
     "exp969_marginalia_comb_p": 1.0,
     "exp970_970exp_plaintext_words": 0,
+    "exp971_visual_192_fdr_hits": 0,
+    "exp972_zodiac_month_ha_p": 0.5262,
+    "exp973_bot5_periph_acc_pct": 40.1,
     "audit_positive_claims_surviving_bh_fdr_005": 1147
   }
 }

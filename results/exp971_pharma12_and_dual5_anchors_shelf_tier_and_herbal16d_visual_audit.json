@@ -1,0 +1,85 @@
+{
+  "experiment": "Exp971_Pharma12_and_Dual5_Anchors_Shelf_Tier_and_Herbal16D_Visual_Audit",
+  "part_a_pharma_shelf_tier": {
+    "n_pharma12_tokens": 19,
+    "n_other_tokens": 222,
+    "n_dual5_tokens": 5,
+    "pharma12_mean_rel_y": 0.5426,
+    "other_mean_rel_y": 0.4964,
+    "dual5_mean_rel_y": 0.3995,
+    "mw_p_pharma12_vs_other": 0.5427,
+    "mw_p_dual5_vs_other": 0.4759,
+    "per_stem_kruskal_h": 1.149,
+    "per_stem_kruskal_p": 0.563,
+    "per_stem_mean_rel_y": {
+      "ees": 0.0,
+      "eod": 0.852,
+      "eol": 0.588,
+      "eos": 0.263,
+      "kam": 0.357,
+      "kee": 0.294,
+      "ld": 0.2,
+      "ock": 0.863,
+      "oldam": 0.926,
+      "ols": 0.608,
+      "or": 0.618,
+      "pche": 0.19
+    }
+  },
+  "part_b_herbalA_16d_visual_scan": {
+    "n_herbalA_folios": 87,
+    "n_total_tests": 192,
+    "n_raw_p_lt_05": 8,
+    "n_bh_fdr_lt_05": 0,
+    "min_bh_fdr_q": 1.0,
+    "top5_pairs": [
+      {
+        "stem": "eod",
+        "is_dual5": true,
+        "n_ha_folios": 4,
+        "visual_feature": "root_branching_edge_ratio",
+        "spearman_r": -0.2518,
+        "raw_p": 0.018656,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "stem": "ld",
+        "is_dual5": false,
+        "n_ha_folios": 6,
+        "visual_feature": "leaf_edge_serration_ratio",
+        "spearman_r": 0.2428,
+        "raw_p": 0.023433,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "stem": "kam",
+        "is_dual5": false,
+        "n_ha_folios": 4,
+        "visual_feature": "green_foliage_pct",
+        "spearman_r": -0.2283,
+        "raw_p": 0.033463,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "stem": "pche",
+        "is_dual5": false,
+        "n_ha_folios": 6,
+        "visual_feature": "leaf_edge_serration_ratio",
+        "spearman_r": 0.2249,
+        "raw_p": 0.036259,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "stem": "ees",
+        "is_dual5": true,
+        "n_ha_folios": 7,
+        "visual_feature": "mid_foliage_paint_pct",
+        "spearman_r": -0.2243,
+        "raw_p": 0.036734,
+        "bh_fdr_q": 1.0
+      }
+    ]
+  },
+  "verdict": "NULL_VISUAL_AND_SHELF_COUPLING (0/192 BH-FDR visual; shelf MW/KW NULL)",
+  "plaintext_words_claimed": 0
+}

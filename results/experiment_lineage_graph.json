@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 970,
-  "n_edges": 1453,
+  "n_nodes": 973,
+  "n_edges": 1458,
   "status_counts": {
     "refuted": 48,
-    "supported": 820,
+    "supported": 823,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1118,
+    "derived_from": 1121,
     "refutes": 22,
     "synthesizes": 263,
-    "narrows": 50
+    "narrows": 52
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -32775,6 +32775,16 @@
           "exp_id": "Exp969",
           "exp_num": 969,
           "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp971",
+          "exp_num": 971,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp972",
+          "exp_num": 972,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32809,6 +32819,11 @@
         {
           "exp_id": "Exp965",
           "exp_num": 965,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp972",
+          "exp_num": 972,
           "relation": "narrows"
         }
       ]
@@ -32866,6 +32881,11 @@
         {
           "exp_id": "Exp968",
           "exp_num": 968,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp973",
+          "exp_num": 973,
           "relation": "derived_from"
         }
       ]
@@ -32925,6 +32945,11 @@
           "exp_id": "Exp968",
           "exp_num": 968,
           "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp973",
+          "exp_num": 973,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33050,6 +33075,85 @@
           "exp_id": "Exp968",
           "exp_num": 968,
           "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp971",
+      "exp_num": 971,
+      "title": "Exp971_Pharma12_and_Dual5_Anchors_Shelf_Tier_and_Herbal16D_Visual_Audit",
+      "headline": "Exp971 ([Hole L2-1 / L4-2]): Pharma 12 Bridges & 5 Dual-Channel Anchors vs Physical Shelf Tier (@Lf/@Lc) and Herbal-A 16D Botanical Visual Features",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 310",
+      "script": "src/exp971_pharma12_and_dual5_anchors_shelf_tier_and_herbal16d_visual_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp972",
+      "exp_num": 972,
+      "title": "Exp972_Zodiac26_Anchors_12Month_Seasonal_and_Concentric_Ring_Profile",
+      "headline": "Exp972 ([Hole L2-3 / L4-2]): Zodiac 26 Physical Anchors — 12-Month Seasonal Phase, Concentric Ring (Outer vs Inner) & Cross-Section Prose Transfer Map",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 310",
+      "script": "src/exp972_zodiac26_anchors_12month_seasonal_and_concentric_ring_profile.py",
+      "parents": [
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp962",
+          "exp_num": 962,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp973",
+      "exp_num": 973,
+      "title": "Exp973_29x29_Integrated_Anchor_Graph_Centrality_and_Optimal_5Crib_Seeding",
+      "headline": "Exp973 ([Hole L4-2]): 29x29 Integrated Anchor Network Centrality Ranking & Optimal High-Centrality vs Random vs Peripheral k=5 Crib Seeding Test",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 310",
+      "script": "src/exp973_29x29_integrated_anchor_graph_centrality_and_optimal_5crib_seeding.py",
+      "parents": [
+        {
+          "exp_id": "Exp964",
+          "exp_num": 964,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp966",
+          "exp_num": 966,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -46080,12 +46184,39 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp961",
+      "target": "Exp971",
+      "source_num": 961,
+      "target_num": 971,
+      "relation": "narrows",
+      "note": "[Hole L2-1/L4-2] Pharma-12 & Dual-5 Shelf-Tier + Herbal-A 16D Visual Audit: honest NULL on both Pharma shelf height (MW p=0.543, KW p=0.563) & 192 Herbal-A 16D visual tests (0/192 BH-FDR, min q=1.00)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp961",
+      "target": "Exp972",
+      "source_num": 961,
+      "target_num": 972,
+      "relation": "derived_from",
+      "note": "Cited in Exp972 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp962",
       "target": "Exp965",
       "source_num": 962,
       "target_num": 965,
       "relation": "narrows",
       "note": "[Hole L2-1] Final joint confound check on Pharma @Lf->W_last: survives Multivariate Logistic (Len+LogFreq+Vowel+End Adj OR=2.80, z=+2.53, p=0.0115), while Stem-Level MW (n=57 vs 7) is underpowered (32.1% vs 12.5%, p=0.185)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp962",
+      "target": "Exp972",
+      "source_num": 962,
+      "target_num": 972,
+      "relation": "narrows",
+      "note": "[Hole L2-3/L4-2] Zodiac-26 12-Month & Concentric Ring Profile: Dual-5 trend broader across months (3.40 vs 2.14, p=0.064) with 50/50 Outer/Inner split (p=1.00), while calendar month does NOT predict Herbal-A/Balneo/Stars prose shares (all p>0.52 NULL)",
       "evidence_source": "curated"
     },
     {
@@ -46107,12 +46238,30 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp964",
+      "target": "Exp973",
+      "source_num": 964,
+      "target_num": 973,
+      "relation": "derived_from",
+      "note": "Cited in Exp973 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp966",
       "target": "Exp968",
       "source_num": 966,
       "target_num": 968,
       "relation": "narrows",
       "note": "[Hole L4-2] Real MS 408 29x29 Blind QAP vs Celsus 29 Stems: apparent global perm p=0.0385 collapses to honest NULL under Section-Stratified Folio-Perm control (r=0.6461 vs 0.6259, z=+1.24, p=0.1154); random k=5 seeds stay low (0.522)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp966",
+      "target": "Exp973",
+      "source_num": 966,
+      "target_num": 973,
+      "relation": "derived_from",
+      "note": "[Hole L4-2] 29x29 Network Centrality & Optimal k=5 Seeding: MS 408 Top-5 hubs are ar/kee/ol/pche/pa, while Celsus 29x29 PosCtrl reveals pinning 5 specialist peripheral nodes hits 40.1% (9.62x chance) beating Random (28.5%) & Top-5 Hubs (34.4%)",
       "evidence_source": "curated"
     },
     {

@@ -27227,6 +27227,88 @@ def build_fig309_exp968_970(r968: dict, r969: dict, r970: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig310_exp971_973(r971: dict, r972: dict, r973: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 310: Pharma-12 Visual/Shelf Null, Zodiac-26 Seasonal/Ring Profile & 29x29 Optimal k=5 Crib Seeding (Exp971-973)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.6px">Fig. 310 — Pharma-12 Visual/Shelf Null, Zodiac-26 Ring Profile &amp; 29x29 Optimal k=5 Crib Seeding</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp971: 0/192 BH-FDR visual &amp; shelf NULL | Exp972: Zodiac month-&gt;prose NULL | Exp973: Specialist peripheral k=5 hits 40.1% (9.62x chance).</text>')
+
+    # Panel A (Left Top): Exp971 Pharma-12 Shelf Tier & Herbal-A 16D Visual Audit
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp971: Pharma-12 Shelf Tier &amp; Herbal-A 16D Visual Audit</text>')
+    pa = r971["part_a_pharma_shelf_tier"]
+    pb = r971["part_b_herbalA_16d_visual_scan"]
+    rows_a = [
+        ("Pharma-12 Shelf y", pa["pharma12_mean_rel_y"], "#2563eb", f"{pa['pharma12_mean_rel_y']:.3f} vs Other {pa['other_mean_rel_y']:.3f} (MW p={pa['mw_p_pharma12_vs_other']:.3f} NULL)"),
+        ("Dual-5 Shelf y", pa["dual5_mean_rel_y"], "#7c3aed", f"{pa['dual5_mean_rel_y']:.3f} (n={pa['n_dual5_tokens']}, MW p={pa['mw_p_dual5_vs_other']:.3f} NULL)"),
+        ("Per-Stem Shelf KW", 0.25, "#94a3b8", f"Kruskal H={pa['per_stem_kruskal_h']:.2f} (p={pa['per_stem_kruskal_p']:.3f} NULL)"),
+        ("16D Visual x P12", pb["n_raw_p_lt_05"] / pb["n_total_tests"], "#dc2626", f"raw {pb['n_raw_p_lt_05']}/{pb['n_total_tests']} | BH-FDR {pb['n_bh_fdr_lt_05']}/{pb['n_total_tests']} (min q={pb['min_bh_fdr_q']:.2f})"),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(rows_a):
+        yb = 112 + idx * 32
+        bw = max(8, min(125, int(val * 125)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.4px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="134" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{140+bw}" y="{yb+10}" class="val" style="font-size:6.1px;fill:#0f172a">{escape(txt)}</text>')
+    lines.append('  <text x="38" y="254" class="note" style="font-size:6.3px">Honest NULL: neither shelf height nor 16D Herbal-A visuals predict Pharma-12 stems.</text>')
+
+    # Panel B (Left Bottom): Exp972 Zodiac-26 12-Month & Concentric Ring Profile
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp972: Zodiac-26 12-Month, Ring &amp; Prose Section Audit</text>')
+    d5z = r972["dual5_vs_zodiac21"]
+    cm = r972["calendar_month_to_prose_section"]
+    rows_b = [
+        ("Dual5 Months Span", d5z["dual5_mean_distinct_months"] / 5.0, "#16a34a", f"{d5z['dual5_mean_distinct_months']:.2f} vs Z21 {d5z['zodiac21_mean_distinct_months']:.2f} mos (MW p={d5z['distinct_months_mw_p']:.3f})"),
+        ("Outer Ring Share", d5z["dual5_outer_pct"] / 100.0, "#2563eb", f"Dual5 {d5z['dual5_outer_pct']:.1f}% vs Z21 {d5z['zodiac21_outer_pct']:.1f}% (p={d5z['outer_ring_fisher_p']:.3f} NULL)"),
+        ("Month -> Herbal-A", abs(cm["herbalA_spearman_r"]), "#94a3b8", f"r={cm['herbalA_spearman_r']:+.3f} (p={cm['herbalA_p']:.3f} NULL)"),
+        ("Month -> Baln/Star", max(abs(cm["balneo_spearman_r"]), abs(cm["stars_spearman_r"])), "#94a3b8", f"Balneo r={cm['balneo_spearman_r']:+.3f} | Stars r={cm['stars_spearman_r']:+.3f} (p&gt;0.86 NULL)"),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(rows_b):
+        yb = 320 + idx * 32
+        bw = max(8, min(125, int(val * 125)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.4px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="136" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{142+bw}" y="{yb+10}" class="val" style="font-size:6.1px;fill:#0f172a">{escape(txt)}</text>')
+    lines.append('  <text x="38" y="458" class="note" style="font-size:6.3px">Dual-5 stems trend broader across months (3.4 vs 2.1, p=0.064), evenly split Outer/Inner;</text>')
+    lines.append('  <text x="38" y="474" class="note" style="font-size:6.3px">calendar month does NOT predict Herbal-A, Balneo or Stars prose shares (all p&gt;0.52).</text>')
+
+    # Panel C (Right): Exp973 29x29 Network Centrality & Optimal k=5 Seeding Showdown
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp973: 29x29 Centrality &amp; Optimal k=5 Crib Seeding</text>')
+    lines.append('  <text x="482" y="114" class="val" style="font-size:7.1px;fill:#2563eb">1. MS 408 Top-5 Weighted-Degree Hubs (out of 29):</text>')
+    for idx, row in enumerate(r973["part_a_ms408_29_centrality"]["top5_priority_crib_targets"], 1):
+        yb = 128 + (idx - 1) * 24
+        bw = max(8, min(145, int(row["weighted_degree"] / 6.5 * 145)))
+        col = "#7c3aed" if row["is_dual5"] else "#2563eb"
+        lines.append(f'  <text x="488" y="{yb+9}" class="val" style="font-size:6.4px">#{idx} {escape(row["stem"])}</text>')
+        lines.append(f'  <rect x="536" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{542+bw}" y="{yb+9}" class="axis" style="font-size:6.1px;fill:#0f172a">WDeg={row["weighted_degree"]:.2f} | Eig={row["eigenvector_centrality"]:.2f} ({row["n_prose_folios"]} fols)</text>')
+
+    lines.append('  <line x1="482" y1="256" x2="882" y2="256" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="276" class="val" style="font-size:7.1px;fill:#16a34a">2. Celsus 29x29 PosCtrl: Which k=5 Seeds Work Best?</text>')
+    st = r973["part_b_celsus_29x29_k5_seeding_strategies"]
+    strats = [
+        ("Bottom-5 Periph", st["bottom5_peripheral"], "#16a34a"),
+        ("Top-5 Hubs", st["top5_hubs"], "#2563eb"),
+        ("Random k=5", st["random_k5"], "#d97706"),
+    ]
+    for idx, (lbl, obj, col) in enumerate(strats):
+        yb = 294 + idx * 34
+        bw = max(8, min(165, int(obj["mean_free_acc_pct"] / 45.0 * 165)))
+        lines.append(f'  <text x="488" y="{yb+10}" class="axis" style="font-size:6.5px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="572" y="{yb}" width="{bw}" height="13" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{578+bw}" y="{yb+10}" class="val" style="font-size:6.3px;fill:#0f172a">{obj["mean_free_acc_pct"]:.1f}% ({obj["acc_lift_over_chance"]:.2f}x, r={obj["mean_r"]:.3f})</text>')
+
+    lines.append('  <line x1="482" y1="402" x2="882" y2="402" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="422" class="val" style="font-size:6.9px;fill:#16a34a">Key Operational Insight (Specialist-First Seeding):</text>')
+    lines.append('  <text x="488" y="440" class="axis" style="font-size:6.4px;fill:#0f172a">• Pinning 5 distinctive peripheral/specialist terms (40.1%, 9.62x)</text>')
+    lines.append('  <text x="488" y="454" class="axis" style="font-size:6.4px;fill:#0f172a">  beats Random (+11.6pp) &amp; Top-5 Hubs (+5.7pp) by breaking sparse ties.</text>')
+    lines.append('  <text x="488" y="472" class="val" style="font-size:6.6px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 973 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.190.0 (Exp971-973, Fig. 310): Pharma-12 Visual/Shelf Null, Zodiac-26 Rings &amp; 29x29 Optimal k=5 Crib Seeding.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28186,6 +28268,9 @@ def generate_figures() -> list[Path]:
     r968 = json.loads((RESULTS_DIR / "exp968_real_ms408_29x29_blind_qap_vs_celsus_29_stems.json").read_text(encoding="utf-8"))
     r969 = json.loads((RESULTS_DIR / "exp969_marginalia_folios_lx_and_f66r_keycolumn_audit_vs_33_anchors.json").read_text(encoding="utf-8"))
     r970 = json.loads((RESULTS_DIR / "exp970_970exp_milestone_90exp_post_reset_synthesis_and_road_to_1000.json").read_text(encoding="utf-8"))
+    r971 = json.loads((RESULTS_DIR / "exp971_pharma12_and_dual5_anchors_shelf_tier_and_herbal16d_visual_audit.json").read_text(encoding="utf-8"))
+    r972 = json.loads((RESULTS_DIR / "exp972_zodiac26_anchors_12month_seasonal_and_concentric_ring_profile.json").read_text(encoding="utf-8"))
+    r973 = json.loads((RESULTS_DIR / "exp973_29x29_integrated_anchor_graph_centrality_and_optimal_5crib_seeding.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28497,6 +28582,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig307_exp962_964_cmh_confound_audit_dual5_dossiers_and_crosschannel_integration.svg", build_fig307_exp962_964(r962, r963, r964)),
         (FIGURES_DIR / "fig308_exp965_967_pharma_logistic_29x29_qap_scaling_and_leaf_cliff_closure.svg", build_fig308_exp965_967(r965, r966, r967)),
         (FIGURES_DIR / "fig309_exp968_970_29x29_blind_qap_marginalia_audit_and_970exp_milestone.svg", build_fig309_exp968_970(r968, r969, r970)),
+        (FIGURES_DIR / "fig310_exp971_973_pharma16d_null_zodiac26_rings_and_optimal_5crib_seeding.svg", build_fig310_exp971_973(r971, r972, r973)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,403 @@
+{
+  "experiment": "Exp973_29x29_Integrated_Anchor_Graph_Centrality_and_Optimal_5Crib_Seeding",
+  "part_a_ms408_29_centrality": {
+    "top5_priority_crib_targets": [
+      {
+        "stem": "ar",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 5.8826,
+        "eigenvector_centrality": 1.0,
+        "prose_tokens": 57,
+        "n_prose_folios": 42
+      },
+      {
+        "stem": "kee",
+        "channel": "Both_Pharma_Zodiac",
+        "is_dual5": true,
+        "weighted_degree": 4.9278,
+        "eigenvector_centrality": 0.8642,
+        "prose_tokens": 53,
+        "n_prose_folios": 36
+      },
+      {
+        "stem": "ol",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 4.8109,
+        "eigenvector_centrality": 0.8728,
+        "prose_tokens": 72,
+        "n_prose_folios": 49
+      },
+      {
+        "stem": "pche",
+        "channel": "Pharma_12",
+        "is_dual5": false,
+        "weighted_degree": 4.7026,
+        "eigenvector_centrality": 0.8114,
+        "prose_tokens": 41,
+        "n_prose_folios": 30
+      },
+      {
+        "stem": "pa",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 4.7012,
+        "eigenvector_centrality": 0.856,
+        "prose_tokens": 27,
+        "n_prose_folios": 21
+      }
+    ],
+    "bottom5_peripheral_anchors": [
+      {
+        "stem": "ral",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 1.9421,
+        "eigenvector_centrality": 0.3704,
+        "prose_tokens": 11,
+        "n_prose_folios": 11
+      },
+      {
+        "stem": "ala",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 1.6503,
+        "eigenvector_centrality": 0.2245,
+        "prose_tokens": 3,
+        "n_prose_folios": 3
+      },
+      {
+        "stem": "ald",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 1.6005,
+        "eigenvector_centrality": 0.2886,
+        "prose_tokens": 9,
+        "n_prose_folios": 9
+      },
+      {
+        "stem": "oldam",
+        "channel": "Pharma_12",
+        "is_dual5": false,
+        "weighted_degree": 1.5617,
+        "eigenvector_centrality": 0.3143,
+        "prose_tokens": 3,
+        "n_prose_folios": 3
+      },
+      {
+        "stem": "eal",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 1.2857,
+        "eigenvector_centrality": 0.228,
+        "prose_tokens": 1,
+        "n_prose_folios": 1
+      }
+    ],
+    "dual5_mean_weighted_degree": 3.6207,
+    "other24_mean_weighted_degree": 3.325,
+    "dual5_vs_other24_mw_p": 0.6745,
+    "full_29_ranking": [
+      {
+        "stem": "ar",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 5.8826,
+        "eigenvector_centrality": 1.0,
+        "prose_tokens": 57,
+        "n_prose_folios": 42
+      },
+      {
+        "stem": "kee",
+        "channel": "Both_Pharma_Zodiac",
+        "is_dual5": true,
+        "weighted_degree": 4.9278,
+        "eigenvector_centrality": 0.8642,
+        "prose_tokens": 53,
+        "n_prose_folios": 36
+      },
+      {
+        "stem": "ol",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 4.8109,
+        "eigenvector_centrality": 0.8728,
+        "prose_tokens": 72,
+        "n_prose_folios": 49
+      },
+      {
+        "stem": "pche",
+        "channel": "Pharma_12",
+        "is_dual5": false,
+        "weighted_degree": 4.7026,
+        "eigenvector_centrality": 0.8114,
+        "prose_tokens": 41,
+        "n_prose_folios": 30
+      },
+      {
+        "stem": "pa",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 4.7012,
+        "eigenvector_centrality": 0.856,
+        "prose_tokens": 27,
+        "n_prose_folios": 21
+      },
+      {
+        "stem": "lal",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 4.4184,
+        "eigenvector_centrality": 0.8281,
+        "prose_tokens": 9,
+        "n_prose_folios": 6
+      },
+      {
+        "stem": "ock",
+        "channel": "Pharma_12",
+        "is_dual5": false,
+        "weighted_degree": 4.3449,
+        "eigenvector_centrality": 0.8085,
+        "prose_tokens": 25,
+        "n_prose_folios": 21
+      },
+      {
+        "stem": "ols",
+        "channel": "Pharma_12",
+        "is_dual5": false,
+        "weighted_degree": 4.2241,
+        "eigenvector_centrality": 0.7183,
+        "prose_tokens": 17,
+        "n_prose_folios": 17
+      },
+      {
+        "stem": "eeos",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 4.211,
+        "eigenvector_centrality": 0.7337,
+        "prose_tokens": 13,
+        "n_prose_folios": 10
+      },
+      {
+        "stem": "aram",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 4.166,
+        "eigenvector_centrality": 0.7435,
+        "prose_tokens": 12,
+        "n_prose_folios": 8
+      },
+      {
+        "stem": "rar",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 3.7885,
+        "eigenvector_centrality": 0.7596,
+        "prose_tokens": 5,
+        "n_prose_folios": 5
+      },
+      {
+        "stem": "ees",
+        "channel": "Both_Pharma_Zodiac",
+        "is_dual5": true,
+        "weighted_degree": 3.7502,
+        "eigenvector_centrality": 0.6809,
+        "prose_tokens": 43,
+        "n_prose_folios": 33
+      },
+      {
+        "stem": "als",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 3.6644,
+        "eigenvector_centrality": 0.6195,
+        "prose_tokens": 9,
+        "n_prose_folios": 8
+      },
+      {
+        "stem": "eol",
+        "channel": "Both_Pharma_Zodiac",
+        "is_dual5": true,
+        "weighted_degree": 3.4609,
+        "eigenvector_centrality": 0.6291,
+        "prose_tokens": 11,
+        "n_prose_folios": 10
+      },
+      {
+        "stem": "ld",
+        "channel": "Pharma_12",
+        "is_dual5": false,
+        "weighted_degree": 3.3992,
+        "eigenvector_centrality": 0.6099,
+        "prose_tokens": 46,
+        "n_prose_folios": 36
+      },
+      {
+        "stem": "alam",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 3.3176,
+        "eigenvector_centrality": 0.5995,
+        "prose_tokens": 3,
+        "n_prose_folios": 3
+      },
+      {
+        "stem": "kam",
+        "channel": "Pharma_12",
+        "is_dual5": false,
+        "weighted_degree": 3.2511,
+        "eigenvector_centrality": 0.6059,
+        "prose_tokens": 19,
+        "n_prose_folios": 18
+      },
+      {
+        "stem": "pal",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 3.1083,
+        "eigenvector_centrality": 0.537,
+        "prose_tokens": 6,
+        "n_prose_folios": 6
+      },
+      {
+        "stem": "eos",
+        "channel": "Both_Pharma_Zodiac",
+        "is_dual5": true,
+        "weighted_degree": 3.0037,
+        "eigenvector_centrality": 0.5716,
+        "prose_tokens": 25,
+        "n_prose_folios": 21
+      },
+      {
+        "stem": "eod",
+        "channel": "Both_Pharma_Zodiac",
+        "is_dual5": true,
+        "weighted_degree": 2.9607,
+        "eigenvector_centrality": 0.576,
+        "prose_tokens": 27,
+        "n_prose_folios": 22
+      },
+      {
+        "stem": "cfh",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 2.792,
+        "eigenvector_centrality": 0.4663,
+        "prose_tokens": 11,
+        "n_prose_folios": 11
+      },
+      {
+        "stem": "or",
+        "channel": "Pharma_12",
+        "is_dual5": false,
+        "weighted_degree": 2.6707,
+        "eigenvector_centrality": 0.4973,
+        "prose_tokens": 28,
+        "n_prose_folios": 24
+      },
+      {
+        "stem": "eeoda",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 2.1726,
+        "eigenvector_centrality": 0.3532,
+        "prose_tokens": 5,
+        "n_prose_folios": 4
+      },
+      {
+        "stem": "eeol",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 2.1342,
+        "eigenvector_centrality": 0.2955,
+        "prose_tokens": 1,
+        "n_prose_folios": 1
+      },
+      {
+        "stem": "ral",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 1.9421,
+        "eigenvector_centrality": 0.3704,
+        "prose_tokens": 11,
+        "n_prose_folios": 11
+      },
+      {
+        "stem": "ala",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 1.6503,
+        "eigenvector_centrality": 0.2245,
+        "prose_tokens": 3,
+        "n_prose_folios": 3
+      },
+      {
+        "stem": "ald",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 1.6005,
+        "eigenvector_centrality": 0.2886,
+        "prose_tokens": 9,
+        "n_prose_folios": 9
+      },
+      {
+        "stem": "oldam",
+        "channel": "Pharma_12",
+        "is_dual5": false,
+        "weighted_degree": 1.5617,
+        "eigenvector_centrality": 0.3143,
+        "prose_tokens": 3,
+        "n_prose_folios": 3
+      },
+      {
+        "stem": "eal",
+        "channel": "Zodiac_26",
+        "is_dual5": false,
+        "weighted_degree": 1.2857,
+        "eigenvector_centrality": 0.228,
+        "prose_tokens": 1,
+        "n_prose_folios": 1
+      }
+    ]
+  },
+  "part_b_celsus_29x29_k5_seeding_strategies": {
+    "top5_hubs": {
+      "n_trials": 8,
+      "mean_free_acc_pct": 34.38,
+      "std_free_acc_pct": 8.53,
+      "acc_lift_over_chance": 8.25,
+      "mean_r": 0.6761
+    },
+    "random_k5": {
+      "n_trials": 12,
+      "mean_free_acc_pct": 28.47,
+      "std_free_acc_pct": 8.13,
+      "acc_lift_over_chance": 6.83,
+      "mean_r": 0.6757
+    },
+    "bottom5_peripheral": {
+      "n_trials": 8,
+      "mean_free_acc_pct": 40.1,
+      "std_free_acc_pct": 7.49,
+      "acc_lift_over_chance": 9.62,
+      "mean_r": 0.6773
+    },
+    "top5_celsus_stems": [
+      "cib",
+      "pot",
+      "aqu",
+      "ven",
+      "sal"
+    ],
+    "bottom5_celsus_stems": [
+      "sicc",
+      "lact",
+      "radic",
+      "vulner",
+      "foli"
+    ]
+  },
+  "plaintext_words_claimed": 0
+}

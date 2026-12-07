@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 970,
+  "n_experiments_indexed": 973,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -27067,6 +27067,75 @@
       "title": "Exp970_970Exp_Milestone_90Exp_Post_Reset_Synthesis_and_Road_to_1000",
       "headline": "Exp970 (970-Experiment Milestone): 90-Experiment Post-Reset (`Exp881`-`Exp970`) Zero-Inflation Synthesis, 7-Item Self-Correction Ledger & Roadmap to `Exp1000`",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 971,
+      "exp_id": "Exp971",
+      "script": "src/exp971_pharma12_and_dual5_anchors_shelf_tier_and_herbal16d_visual_audit.py",
+      "result_json": "results/exp971_pharma12_and_dual5_anchors_shelf_tier_and_herbal16d_visual_audit.json",
+      "figure": "Fig. 310",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp971_Pharma12_and_Dual5_Anchors_Shelf_Tier_and_Herbal16D_Visual_Audit",
+      "headline": "Exp971 ([Hole L2-1 / L4-2]): Pharma 12 Bridges & 5 Dual-Channel Anchors vs Physical Shelf Tier (@Lf/@Lc) and Herbal-A 16D Botanical Visual Features",
+      "fdr_tests": [
+        {
+          "test_id": "exp971_pharma12_shelf_tier_mw_null",
+          "role": "null_control",
+          "raw_p": 0.5427,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 972,
+      "exp_id": "Exp972",
+      "script": "src/exp972_zodiac26_anchors_12month_seasonal_and_concentric_ring_profile.py",
+      "result_json": "results/exp972_zodiac26_anchors_12month_seasonal_and_concentric_ring_profile.json",
+      "figure": "Fig. 310",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp972_Zodiac26_Anchors_12Month_Seasonal_and_Concentric_Ring_Profile",
+      "headline": "Exp972 ([Hole L2-3 / L4-2]): Zodiac 26 Physical Anchors — 12-Month Seasonal Phase, Concentric Ring (Outer vs Inner) & Cross-Section Prose Transfer Map",
+      "fdr_tests": [
+        {
+          "test_id": "exp972_zodiac26_month_to_herbalA_null",
+          "role": "null_control",
+          "raw_p": 0.5262,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 973,
+      "exp_id": "Exp973",
+      "script": "src/exp973_29x29_integrated_anchor_graph_centrality_and_optimal_5crib_seeding.py",
+      "result_json": "results/exp973_29x29_integrated_anchor_graph_centrality_and_optimal_5crib_seeding.json",
+      "figure": "Fig. 310",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp973_29x29_Integrated_Anchor_Graph_Centrality_and_Optimal_5Crib_Seeding",
+      "headline": "Exp973 ([Hole L4-2]): 29x29 Integrated Anchor Network Centrality Ranking & Optimal High-Centrality vs Random vs Peripheral k=5 Crib Seeding Test",
+      "fdr_tests": [
+        {
+          "test_id": "exp973_dual5_centrality_vs_other24_null",
+          "role": "null_control",
+          "raw_p": 0.6745,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }
