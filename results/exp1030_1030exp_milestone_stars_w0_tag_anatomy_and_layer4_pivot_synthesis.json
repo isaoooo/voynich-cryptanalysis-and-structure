@@ -1,0 +1,78 @@
+{
+  "experiment": "Exp1030",
+  "milestone": "1,030-Experiment Milestone",
+  "title": "Stars W0 Independent Tag Anatomy & Layer-4 Pivot 24-Experiment Synthesis (Exp1007-Exp1030)",
+  "n_stars_paragraphs": 292,
+  "w0_gallows_distribution": {
+    "k": 23,
+    "t": 65,
+    "p": 158,
+    "NONE": 30,
+    "f": 16
+  },
+  "w0_tests": {
+    "page_position_kruskal": {
+      "stat": 10.278,
+      "p": 0.035997
+    },
+    "first_para_on_page_pf_fisher": {
+      "first_pf_pct": 56.0,
+      "later_pf_pct": 59.93,
+      "or": 0.851,
+      "p": 0.83167
+    },
+    "first_para_on_page_any_gallows_fisher": {
+      "first_gal_pct": 96.0,
+      "later_gal_pct": 89.14,
+      "or": 2.924,
+      "p": 0.48975
+    },
+    "para_length_any_gallows_mw": {
+      "gal_mean_toks": 39.08,
+      "nongal_mean_toks": 44.87,
+      "p": 0.68265
+    },
+    "para_length_pf_mw": {
+      "pf_mean_toks": 37.45,
+      "nonpf_mean_toks": 42.97,
+      "p": 0.54481
+    },
+    "prev_para_final_m_fisher": {
+      "or": 2.71,
+      "p": 0.48518
+    },
+    "adj_w0_gallows_repeat_perm": {
+      "obs_same_rate": 0.3858,
+      "null_same_rate": 0.3777,
+      "perm_z": 0.35,
+      "p_two": 0.75205
+    },
+    "w0_gallows_x_mode12_chi2": {
+      "chi2": 23.808,
+      "p": 8.7293e-05,
+      "mode1_counts_ptkfN": [
+        57,
+        12,
+        5,
+        4,
+        20
+      ],
+      "mode2_counts_ptkfN": [
+        101,
+        53,
+        18,
+        12,
+        10
+      ]
+    }
+  },
+  "layer4_pivot_24exp_audit": {
+    "range": "Exp1007-Exp1030",
+    "n_experiments_verified": 23,
+    "historical_plaintext_words_claimed": 0,
+    "honest_self_corrections": [
+      "Exp1024 resolved Exp1020's Herbal-A/B r=-0.505 as a D1(V:a) sign inversion vs Global PC1 (flips to r=+0.505, 65.4 deg, while both stay orthogonal to Stars).",
+      "Exp1026 falsified Exp1023's special Line-0 header preview: L0=L1=Last on all 3 dials (p=0.54..0.80) and W0 is 100% NULL on all 3 dials (p=0.37..0.76)."
+    ]
+  }
+}

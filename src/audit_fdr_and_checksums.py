@@ -898,6 +898,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1024 = load("exp1024_all_224_folios_3dial_coordinate_map_herbal_ab_polarity_audit_and_viewer_sync.json")
     r1025 = load("exp1025_stars_292_paragraphs_adjacent_chaining_vs_independent_entries.json")
     r1026 = load("exp1026_stars_line0_word_slot_decomposition_and_line1_lastline_header_control.json")
+    r1028 = load("exp1028_cross_section_and_latin_recipe_3dial_paragraph_chaining_benchmark.json")
+    r1029 = load("exp1029_stars_detrended_lag1_chaining_and_recto_verso_vs_facing_spread_boundary.json")
+    r1030 = load("exp1030_1030exp_milestone_stars_w0_tag_anatomy_and_layer4_pivot_synthesis.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2614,6 +2617,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1026_stars_line0_vs_line1_left18_null", "null_control", float(r1026["header_control_ge3_lines"]["Left_Prefix_18"]["p_L0_vs_L1_two_sided"])),
         ("exp1026_stars_line0_w0_only_left18_null", "null_control", float(r1026["line0_word_slot_decomposition"]["L0_W0_only"]["Left_Prefix_18"]["wilcoxon_p_greater"])),
         ("exp1026_stars_line0_w1_to_wlast_left18_wilcoxon", "positive_claim", float(r1026["line0_word_slot_decomposition"]["L0_W1_to_Wlast_excl_W0"]["Left_Prefix_18"]["wilcoxon_p_greater"])),
+        ("exp1028_stars_top50_stem_lag1_chaining_perm", "positive_claim", float(r1028["section_and_latin_results"]["MS408_Stars"]["Top50_Stem_Demeaned"]["p_two"])),
+        ("exp1028_herbalA_top50_stem_lag1_null", "null_control", float(r1028["section_and_latin_results"]["MS408_Herbal_A"]["Top50_Stem_Demeaned"]["p_two"])),
+        ("exp1029_stars_right18_globpoly2_detrended_lag1_perm", "positive_claim", float(r1029["detrended_lag1_chaining"]["Right_18"]["global_poly2_pos_detrended"]["perm_p_greater"])),
+        ("exp1029_stars_same_leaf_rv_boundary_wilcoxon", "positive_claim", float(r1029["physical_boundary_hierarchy"]["same_leaf_recto_to_verso"]["Combined_42D"]["wilcoxon_p_two"])),
+        ("exp1029_stars_open_facing_spread_boundary_null", "null_control", float(r1029["physical_boundary_hierarchy"]["open_facing_spread_all"]["Combined_42D"]["wilcoxon_p_two"])),
+        ("exp1030_stars_w0_gallows_x_mode12_chi2", "positive_claim", float(r1030["w0_tests"]["w0_gallows_x_mode12_chi2"]["p"])),
+        ("exp1030_stars_w0_adj_repeat_null", "null_control", float(r1030["w0_tests"]["adj_w0_gallows_repeat_perm"]["p_two"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

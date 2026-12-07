@@ -1,0 +1,319 @@
+{
+  "experiment": "Exp1028",
+  "title": "Cross-Section MS 408 & Authentic Latin Recipe 3-Dial Paragraph Chaining Benchmark",
+  "n_permutations": 2000,
+  "section_and_latin_results": {
+    "MS408_Stars": {
+      "n_folios_ge3": 25,
+      "n_paras": 292,
+      "Left_18_Raw": {
+        "lag1_excess": 0.0357,
+        "perm_z": 5.24,
+        "p_greater": 0.00049975,
+        "p_two": 0.00049975
+      },
+      "Center_6_Raw": {
+        "lag1_excess": -0.0013,
+        "perm_z": -1.1,
+        "p_greater": 0.86207,
+        "p_two": 0.27486
+      },
+      "Top50_Stem_Raw": {
+        "lag1_excess": 0.0422,
+        "perm_z": 4.27,
+        "p_greater": 0.00049975,
+        "p_two": 0.00049975
+      },
+      "Right_18_Raw": {
+        "lag1_excess": 0.0322,
+        "perm_z": 3.78,
+        "p_greater": 0.00049975,
+        "p_two": 0.00049975
+      },
+      "Left_18_Demeaned": {
+        "lag1_excess": 0.0829,
+        "perm_z": 4.04,
+        "p_greater": 0.00049975,
+        "p_two": 0.00049975
+      },
+      "Center_6_Demeaned": {
+        "lag1_excess": -0.0204,
+        "perm_z": -0.26,
+        "p_greater": 0.6017,
+        "p_two": 0.7901
+      },
+      "Top50_Stem_Demeaned": {
+        "lag1_excess": 0.0701,
+        "perm_z": 4.2,
+        "p_greater": 0.00049975,
+        "p_two": 0.00049975
+      },
+      "Right_18_Demeaned": {
+        "lag1_excess": 0.0933,
+        "perm_z": 4.47,
+        "p_greater": 0.00049975,
+        "p_two": 0.00049975
+      }
+    },
+    "MS408_Balneo": {
+      "n_folios_ge3": 15,
+      "n_paras": 84,
+      "Left_18_Raw": {
+        "lag1_excess": 0.0351,
+        "perm_z": 2.03,
+        "p_greater": 0.02049,
+        "p_two": 0.037981
+      },
+      "Center_6_Raw": {
+        "lag1_excess": 0.044,
+        "perm_z": 3.31,
+        "p_greater": 0.0009995,
+        "p_two": 0.0009995
+      },
+      "Top50_Stem_Raw": {
+        "lag1_excess": 0.0764,
+        "perm_z": 2.8,
+        "p_greater": 0.0024988,
+        "p_two": 0.0034983
+      },
+      "Right_18_Raw": {
+        "lag1_excess": 0.0217,
+        "perm_z": 0.83,
+        "p_greater": 0.2019,
+        "p_two": 0.41029
+      },
+      "Left_18_Demeaned": {
+        "lag1_excess": 0.0858,
+        "perm_z": 2.39,
+        "p_greater": 0.007996,
+        "p_two": 0.015992
+      },
+      "Center_6_Demeaned": {
+        "lag1_excess": 0.1883,
+        "perm_z": 2.62,
+        "p_greater": 0.0054973,
+        "p_two": 0.0074963
+      },
+      "Top50_Stem_Demeaned": {
+        "lag1_excess": 0.0663,
+        "perm_z": 2.7,
+        "p_greater": 0.0034983,
+        "p_two": 0.0064968
+      },
+      "Right_18_Demeaned": {
+        "lag1_excess": -0.0146,
+        "perm_z": 0.55,
+        "p_greater": 0.29735,
+        "p_two": 0.5962
+      }
+    },
+    "MS408_Herbal_A": {
+      "n_folios_ge3": 18,
+      "n_paras": 56,
+      "Left_18_Raw": {
+        "lag1_excess": 0.0515,
+        "perm_z": 1.57,
+        "p_greater": 0.062469,
+        "p_two": 0.12444
+      },
+      "Center_6_Raw": {
+        "lag1_excess": -0.0042,
+        "perm_z": -0.62,
+        "p_greater": 0.72114,
+        "p_two": 0.54623
+      },
+      "Top50_Stem_Raw": {
+        "lag1_excess": -0.0256,
+        "perm_z": -0.6,
+        "p_greater": 0.73163,
+        "p_two": 0.54473
+      },
+      "Right_18_Raw": {
+        "lag1_excess": -0.0268,
+        "perm_z": -0.77,
+        "p_greater": 0.77361,
+        "p_two": 0.45627
+      },
+      "Left_18_Demeaned": {
+        "lag1_excess": 0.0847,
+        "perm_z": 1.25,
+        "p_greater": 0.097451,
+        "p_two": 0.2074
+      },
+      "Center_6_Demeaned": {
+        "lag1_excess": -0.0313,
+        "perm_z": -0.12,
+        "p_greater": 0.54573,
+        "p_two": 0.91204
+      },
+      "Top50_Stem_Demeaned": {
+        "lag1_excess": -0.0726,
+        "perm_z": -0.65,
+        "p_greater": 0.74713,
+        "p_two": 0.51374
+      },
+      "Right_18_Demeaned": {
+        "lag1_excess": -0.048,
+        "perm_z": -0.31,
+        "p_greater": 0.61669,
+        "p_two": 0.77161
+      }
+    },
+    "MS408_Herbal_B": {
+      "n_folios_ge3": 8,
+      "n_paras": 27,
+      "Left_18_Raw": {
+        "lag1_excess": 0.0285,
+        "perm_z": -0.06,
+        "p_greater": 0.52224,
+        "p_two": 0.95952
+      },
+      "Center_6_Raw": {
+        "lag1_excess": -0.0031,
+        "perm_z": -0.49,
+        "p_greater": 0.67766,
+        "p_two": 0.64668
+      },
+      "Top50_Stem_Raw": {
+        "lag1_excess": -0.0063,
+        "perm_z": -1.15,
+        "p_greater": 0.87656,
+        "p_two": 0.25637
+      },
+      "Right_18_Raw": {
+        "lag1_excess": 0.0273,
+        "perm_z": 0.47,
+        "p_greater": 0.32084,
+        "p_two": 0.64168
+      },
+      "Left_18_Demeaned": {
+        "lag1_excess": -0.1475,
+        "perm_z": -1.11,
+        "p_greater": 0.86057,
+        "p_two": 0.27536
+      },
+      "Center_6_Demeaned": {
+        "lag1_excess": -0.2176,
+        "perm_z": -0.81,
+        "p_greater": 0.78661,
+        "p_two": 0.42879
+      },
+      "Top50_Stem_Demeaned": {
+        "lag1_excess": -0.1449,
+        "perm_z": -1.19,
+        "p_greater": 0.87156,
+        "p_two": 0.24588
+      },
+      "Right_18_Demeaned": {
+        "lag1_excess": 0.03,
+        "perm_z": 0.74,
+        "p_greater": 0.24288,
+        "p_two": 0.47176
+      }
+    },
+    "Latin_Celsus_Matched": {
+      "n_folios_ge3": 25,
+      "n_paras": 300,
+      "Left_18_Raw": {
+        "lag1_excess": 0.0083,
+        "perm_z": 1.66,
+        "p_greater": 0.053473,
+        "p_two": 0.10045
+      },
+      "Center_6_Raw": {
+        "lag1_excess": 0.0016,
+        "perm_z": 1.01,
+        "p_greater": 0.15892,
+        "p_two": 0.31684
+      },
+      "Top50_Stem_Raw": {
+        "lag1_excess": 0.0367,
+        "perm_z": 4.14,
+        "p_greater": 0.0009995,
+        "p_two": 0.0009995
+      },
+      "Right_18_Raw": {
+        "lag1_excess": 0.0141,
+        "perm_z": 2.57,
+        "p_greater": 0.0034983,
+        "p_two": 0.005997
+      },
+      "Left_18_Demeaned": {
+        "lag1_excess": 0.0247,
+        "perm_z": 1.24,
+        "p_greater": 0.10845,
+        "p_two": 0.21539
+      },
+      "Center_6_Demeaned": {
+        "lag1_excess": 0.0862,
+        "perm_z": 1.95,
+        "p_greater": 0.027486,
+        "p_two": 0.051474
+      },
+      "Top50_Stem_Demeaned": {
+        "lag1_excess": 0.0769,
+        "perm_z": 4.35,
+        "p_greater": 0.00049975,
+        "p_two": 0.00049975
+      },
+      "Right_18_Demeaned": {
+        "lag1_excess": 0.0685,
+        "perm_z": 3.24,
+        "p_greater": 0.001999,
+        "p_two": 0.001999
+      }
+    },
+    "Latin_Apicius_Matched": {
+      "n_folios_ge3": 7,
+      "n_paras": 84,
+      "Left_18_Raw": {
+        "lag1_excess": 0.0537,
+        "perm_z": 4.88,
+        "p_greater": 0.00049975,
+        "p_two": 0.00049975
+      },
+      "Center_6_Raw": {
+        "lag1_excess": 0.0114,
+        "perm_z": 1.02,
+        "p_greater": 0.15592,
+        "p_two": 0.30335
+      },
+      "Top50_Stem_Raw": {
+        "lag1_excess": 0.075,
+        "perm_z": 4.66,
+        "p_greater": 0.00049975,
+        "p_two": 0.00049975
+      },
+      "Right_18_Raw": {
+        "lag1_excess": 0.0549,
+        "perm_z": 4.94,
+        "p_greater": 0.00049975,
+        "p_two": 0.00049975
+      },
+      "Left_18_Demeaned": {
+        "lag1_excess": 0.1743,
+        "perm_z": 4.84,
+        "p_greater": 0.00049975,
+        "p_two": 0.00049975
+      },
+      "Center_6_Demeaned": {
+        "lag1_excess": 0.0752,
+        "perm_z": 0.95,
+        "p_greater": 0.17391,
+        "p_two": 0.34883
+      },
+      "Top50_Stem_Demeaned": {
+        "lag1_excess": 0.1555,
+        "perm_z": 4.38,
+        "p_greater": 0.00049975,
+        "p_two": 0.00049975
+      },
+      "Right_18_Demeaned": {
+        "lag1_excess": 0.2001,
+        "perm_z": 4.56,
+        "p_greater": 0.0009995,
+        "p_two": 0.0009995
+      }
+    }
+  }
+}

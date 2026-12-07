@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 329 (1,030-Exp Milestone): Cross-Section &amp; Latin Chaining (exp1028), Detrended Lag-1 &amp; Boundary Hierarchy (exp1029) &amp; Stars W0 Anatomy (exp1030)">
+  <title>Figure 329 (1,030-Exp Milestone): Cross-Section &amp; Latin Chaining (exp1028), Detrended Lag-1 &amp; Boundary Hierarchy (exp1029) &amp; Stars W0 Anatomy (exp1030)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 329 (1,030-Exp Milestone) — Chaining vs Latin (exp1028), Detrend &amp; Spread (exp1029) &amp; W0 Tag (exp1030)</text>
+  <text x="28" y="53" class="note">Stars chains on Left/Top50/Right like Apicius; chaining survives Global detrend (z=+4.1) &amp; R-&gt;V turn (p=0.014) but resets on Spread (p=0.70); W0 tracks Mode (p=8.7e-5)!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1028: Demeaned Lag-1 Chaining (MS 408 vs Latin)</text>
+  <text x="38" y="114" class="axis" style="font-size:5.9px">MS408 Stars</text>
+  <rect x="130" y="104" width="105" height="11" rx="2" fill="#2563eb"/>
+  <text x="241" y="114" class="val" style="font-size:5.6px;fill:#0f172a">Top50=+4.20 | L18=+4.04 | R18=+4.47</text>
+  <text x="38" y="138" class="axis" style="font-size:5.9px">MS408 Balneo</text>
+  <rect x="130" y="128" width="67" height="11" rx="2" fill="#3b82f6"/>
+  <text x="203" y="138" class="val" style="font-size:5.6px;fill:#0f172a">Top50=+2.70 | L18=+2.39 | R18=+0.55</text>
+  <text x="38" y="162" class="axis" style="font-size:5.9px">MS408 Herbal-A</text>
+  <rect x="130" y="152" width="6" height="11" rx="2" fill="#94a3b8"/>
+  <text x="142" y="162" class="val" style="font-size:5.6px;fill:#0f172a">Top50=-0.65 | L18=+1.25 | R18=-0.31</text>
+  <text x="38" y="186" class="axis" style="font-size:5.9px">MS408 Herbal-B</text>
+  <rect x="130" y="176" width="6" height="11" rx="2" fill="#94a3b8"/>
+  <text x="142" y="186" class="val" style="font-size:5.6px;fill:#0f172a">Top50=-1.19 | L18=-1.11 | R18=+0.74</text>
+  <text x="38" y="210" class="axis" style="font-size:5.9px">Latin Celsus</text>
+  <rect x="130" y="200" width="108" height="11" rx="2" fill="#16a34a"/>
+  <text x="244" y="210" class="val" style="font-size:5.6px;fill:#0f172a">Top50=+4.35 | L18=+1.24 | R18=+3.24</text>
+  <text x="38" y="234" class="axis" style="font-size:5.9px">Latin Apicius</text>
+  <rect x="130" y="224" width="109" height="11" rx="2" fill="#059669"/>
+  <text x="245" y="234" class="val" style="font-size:5.6px;fill:#0f172a">Top50=+4.38 | L18=+4.84 | R18=+4.56</text>
+  <text x="38" y="262" class="note" style="font-size:5.8px">Stars chains on ALL 3 fine dials (+4.04/+4.20/+4.47) matching Apicius recipes (+4.84/+4.38/+4.56)!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1029: Detrended Lag-1 &amp; Leaf vs Spread Boundary</text>
+  <text x="38" y="330" class="axis" style="font-size:5.9px">R18 Demeaned</text>
+  <rect x="158" y="320" width="119" height="11" rx="2" fill="#2563eb"/>
+  <text x="283" y="330" class="val" style="font-size:5.6px;fill:#0f172a">z=+4.76 (p=2.0e-4)</text>
+  <text x="38" y="356" class="axis" style="font-size:5.9px">R18 GlobPoly2 Detr</text>
+  <rect x="158" y="346" width="102" height="11" rx="2" fill="#16a34a"/>
+  <text x="266" y="356" class="val" style="font-size:5.6px;fill:#0f172a">z=+4.11 (p=2.0e-4 SURVIVES!)</text>
+  <text x="38" y="382" class="axis" style="font-size:5.9px">R18 PerFolio OLS</text>
+  <rect x="158" y="372" width="6" height="11" rx="2" fill="#dc2626"/>
+  <text x="170" y="382" class="val" style="font-size:5.6px;fill:#0f172a">z=-2.57 (per-leaf drift!)</text>
+  <text x="38" y="408" class="axis" style="font-size:5.9px">Same-Leaf R->V</text>
+  <rect x="158" y="398" width="81" height="11" rx="2" fill="#d97706"/>
+  <text x="245" y="408" class="val" style="font-size:5.6px;fill:#0f172a">42D exc=+0.0545 (p=0.014 SIG)</text>
+  <text x="38" y="434" class="axis" style="font-size:5.9px">Open Spread v->r</text>
+  <rect x="158" y="424" width="6" height="11" rx="2" fill="#94a3b8"/>
+  <text x="170" y="434" class="val" style="font-size:5.6px;fill:#0f172a">42D exc=-0.0080 (p=0.70 NULL!)</text>
+  <text x="38" y="460" class="note" style="font-size:5.8px">Each leaf has its own gradual trajectory across R-&gt;V turn (p=0.014), resetting on Open Spread (p=0.70)!</text>
+  <text x="38" y="476" class="note" style="font-size:5.8px">Refutes both universal page-fatigue &amp; continuous open-book scribal session inertia!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1030 (1,030-Exp): Stars W0 Tag &amp; Layer-4 Synthesis</text>
+  <text x="482" y="114" class="val" style="font-size:6.5px;fill:#dc2626">W0 Gallows x Folio Mode 1/2: Chi2=23.81 (p=8.7e-05)!</text>
+  <text x="486" y="138" class="axis" style="font-size:5.9px">p-gallows</text>
+  <rect x="564" y="128" width="85" height="6" rx="1" fill="#2563eb"/>
+  <rect x="564" y="135" width="76" height="6" rx="1" fill="#d97706"/>
+  <text x="666" y="138" class="val" style="font-size:5.6px;fill:#0f172a">M1=58.2% vs M2=52.1%</text>
+  <text x="486" y="164" class="axis" style="font-size:5.9px">t-gallows</text>
+  <rect x="564" y="154" width="17" height="6" rx="1" fill="#2563eb"/>
+  <rect x="564" y="161" width="39" height="6" rx="1" fill="#d97706"/>
+  <text x="666" y="164" class="val" style="font-size:5.6px;fill:#0f172a">M1=12.2% vs M2=27.3%</text>
+  <text x="486" y="190" class="axis" style="font-size:5.9px">k-gallows</text>
+  <rect x="564" y="180" width="7" height="6" rx="1" fill="#2563eb"/>
+  <rect x="564" y="187" width="13" height="6" rx="1" fill="#d97706"/>
+  <text x="666" y="190" class="val" style="font-size:5.6px;fill:#0f172a">M1= 5.1% vs M2= 9.3%</text>
+  <text x="486" y="216" class="axis" style="font-size:5.9px">f-gallows</text>
+  <rect x="564" y="206" width="5" height="6" rx="1" fill="#2563eb"/>
+  <rect x="564" y="213" width="9" height="6" rx="1" fill="#d97706"/>
+  <text x="666" y="216" class="val" style="font-size:5.6px;fill:#0f172a">M1= 4.1% vs M2= 6.2%</text>
+  <text x="486" y="242" class="axis" style="font-size:5.9px">Non-gallows</text>
+  <rect x="564" y="232" width="29" height="6" rx="1" fill="#2563eb"/>
+  <rect x="564" y="239" width="7" height="6" rx="1" fill="#d97706"/>
+  <text x="666" y="242" class="val" style="font-size:5.6px;fill:#0f172a">M1=20.4% vs M2= 5.2%</text>
+  <line x1="482" y1="268" x2="882" y2="268" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="288" class="val" style="font-size:6.5px;fill:#0f172a">Null Controls on Stars W0 (292 Paras):</text>
+  <text x="486" y="306" class="axis" style="font-size:5.8px;fill:#475569">• Para Length: p=0.68 NULL | Prev -m: p=0.49 NULL</text>
+  <text x="486" y="322" class="axis" style="font-size:5.8px;fill:#475569">• Adj W0 Repeat: z=+0.35 (p=0.75 NULL) | Top Para: p=0.83</text>
+  <line x1="482" y1="338" x2="882" y2="338" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="358" class="val" style="font-size:6.6px;fill:#16a34a">1,030-Exp Milestone: Layer-4 Pivot (Exp1007-1030, 24 Exps):</text>
+  <text x="486" y="376" class="axis" style="font-size:5.8px;fill:#0f172a">1. 3-Independent-Dial Code (Left-18 x Top-50 x Right-18, 86 slots)</text>
+  <text x="486" y="392" class="axis" style="font-size:5.8px;fill:#0f172a">2. Per-leaf gradual trajectory across R-&gt;V turn (resets on Spread)</text>
+  <text x="486" y="408" class="axis" style="font-size:5.8px;fill:#0f172a">3. 2 honest self-corrections: Exp1024 polarity &amp; Exp1026 L0=L1=Last</text>
+  <text x="486" y="424" class="axis" style="font-size:5.8px;fill:#0f172a">4. W0 obeys leaf Mode 1/2 (p=8.7e-5: M1 4x non-gal, M2 2.2x t-gal)</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,030 experiments).</text>
+  <text x="28" y="505" class="note">v15.209.0 (1,030-Exp Milestone, Exp1028-1030, Fig. 329): Chaining vs Latin, Detrend/Spread Controls &amp; W0 Mode Lock.</text>
+</svg>

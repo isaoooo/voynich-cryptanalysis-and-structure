@@ -1,5 +1,5 @@
 {
-  "version": "15.208.0",
+  "version": "15.209.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1215,6 +1215,9 @@
     "exp1025_left18_lag1_z": 5.11,
     "exp1026_l0_vs_l1_left18_p": 0.5382,
     "exp1027_n_ha_hb_shared_sufs": 7,
-    "audit_positive_claims_surviving_bh_fdr_005": 1204
+    "exp1028_stars_top50_lag1_z": 4.2,
+    "exp1029_right18_globpoly2_z": 4.11,
+    "exp1030_w0_mode12_p": 8.729e-05,
+    "audit_positive_claims_surviving_bh_fdr_005": 1208
   }
 }

@@ -1,0 +1,256 @@
+{
+  "experiment": "Exp1029",
+  "title": "Stars Detrended Lag-1 Chaining Control & Recto->Verso vs Facing Spread Boundary Audit",
+  "detrended_lag1_chaining": {
+    "Left_18": {
+      "within_folio_demeaned": {
+        "n_folios_ge4": 24,
+        "obs_lag1_cos": -0.0066,
+        "obs_nonadj_cos": -0.0918,
+        "obs_excess": 0.0851,
+        "null_mean_excess": -0.0075,
+        "net_excess_above_null": 0.0926,
+        "perm_z": 3.97,
+        "perm_p_greater": 0.00059988,
+        "perm_p_two": 0.00059988
+      },
+      "global_poly2_pos_detrended": {
+        "n_folios_ge4": 24,
+        "obs_lag1_cos": -0.0241,
+        "obs_nonadj_cos": -0.0882,
+        "obs_excess": 0.0641,
+        "null_mean_excess": -0.0073,
+        "net_excess_above_null": 0.0714,
+        "perm_z": 3.14,
+        "perm_p_greater": 0.00079984,
+        "perm_p_two": 0.00079984
+      },
+      "per_folio_ols_linear_detrended": {
+        "n_folios_ge4": 24,
+        "obs_lag1_cos": -0.1258,
+        "obs_nonadj_cos": -0.0711,
+        "obs_excess": -0.0546,
+        "null_mean_excess": -0.0073,
+        "net_excess_above_null": -0.0474,
+        "perm_z": -1.91,
+        "perm_p_greater": 0.97481,
+        "perm_p_two": 0.055989
+      }
+    },
+    "Center_6": {
+      "within_folio_demeaned": {
+        "n_folios_ge4": 24,
+        "obs_lag1_cos": -0.0862,
+        "obs_nonadj_cos": -0.0667,
+        "obs_excess": -0.0195,
+        "null_mean_excess": -0.0072,
+        "net_excess_above_null": -0.0123,
+        "perm_z": -0.32,
+        "perm_p_greater": 0.62587,
+        "perm_p_two": 0.74625
+      },
+      "global_poly2_pos_detrended": {
+        "n_folios_ge4": 24,
+        "obs_lag1_cos": -0.1031,
+        "obs_nonadj_cos": -0.0614,
+        "obs_excess": -0.0417,
+        "null_mean_excess": -0.0072,
+        "net_excess_above_null": -0.0345,
+        "perm_z": -0.89,
+        "perm_p_greater": 0.81044,
+        "perm_p_two": 0.37592
+      },
+      "per_folio_ols_linear_detrended": {
+        "n_folios_ge4": 24,
+        "obs_lag1_cos": -0.1746,
+        "obs_nonadj_cos": -0.0508,
+        "obs_excess": -0.1238,
+        "null_mean_excess": -0.0077,
+        "net_excess_above_null": -0.1161,
+        "perm_z": -2.88,
+        "perm_p_greater": 0.998,
+        "perm_p_two": 0.0043991
+      }
+    },
+    "Right_18": {
+      "within_folio_demeaned": {
+        "n_folios_ge4": 24,
+        "obs_lag1_cos": 0.009,
+        "obs_nonadj_cos": -0.0898,
+        "obs_excess": 0.0988,
+        "null_mean_excess": -0.0072,
+        "net_excess_above_null": 0.106,
+        "perm_z": 4.76,
+        "perm_p_greater": 0.00019996,
+        "perm_p_two": 0.00019996
+      },
+      "global_poly2_pos_detrended": {
+        "n_folios_ge4": 24,
+        "obs_lag1_cos": -0.0038,
+        "obs_nonadj_cos": -0.0873,
+        "obs_excess": 0.0834,
+        "null_mean_excess": -0.0071,
+        "net_excess_above_null": 0.0906,
+        "perm_z": 4.11,
+        "perm_p_greater": 0.00019996,
+        "perm_p_two": 0.00019996
+      },
+      "per_folio_ols_linear_detrended": {
+        "n_folios_ge4": 24,
+        "obs_lag1_cos": -0.1295,
+        "obs_nonadj_cos": -0.0643,
+        "obs_excess": -0.0651,
+        "null_mean_excess": -0.0071,
+        "net_excess_above_null": -0.0581,
+        "perm_z": -2.57,
+        "perm_p_greater": 0.9948,
+        "perm_p_two": 0.011198
+      }
+    },
+    "Combined_42D": {
+      "within_folio_demeaned": {
+        "n_folios_ge4": 24,
+        "obs_lag1_cos": -0.0189,
+        "obs_nonadj_cos": -0.0898,
+        "obs_excess": 0.0709,
+        "null_mean_excess": -0.0076,
+        "net_excess_above_null": 0.0785,
+        "perm_z": 4.6,
+        "perm_p_greater": 0.00019996,
+        "perm_p_two": 0.00019996
+      },
+      "global_poly2_pos_detrended": {
+        "n_folios_ge4": 24,
+        "obs_lag1_cos": -0.0336,
+        "obs_nonadj_cos": -0.0869,
+        "obs_excess": 0.0532,
+        "null_mean_excess": -0.0076,
+        "net_excess_above_null": 0.0609,
+        "perm_z": 3.59,
+        "perm_p_greater": 0.00019996,
+        "perm_p_two": 0.00019996
+      },
+      "per_folio_ols_linear_detrended": {
+        "n_folios_ge4": 24,
+        "obs_lag1_cos": -0.1401,
+        "obs_nonadj_cos": -0.068,
+        "obs_excess": -0.0721,
+        "null_mean_excess": -0.0075,
+        "net_excess_above_null": -0.0647,
+        "perm_z": -3.4,
+        "perm_p_greater": 0.9996,
+        "perm_p_two": 0.00079984
+      }
+    }
+  },
+  "physical_boundary_hierarchy": {
+    "same_leaf_recto_to_verso": {
+      "n_pairs": 11,
+      "Left_18": {
+        "boundary_cos": 0.7797,
+        "pageB_other_cos": 0.7015,
+        "excess": 0.0782,
+        "wilcoxon_p_two": 0.041992
+      },
+      "Center_6": {
+        "boundary_cos": 0.9433,
+        "pageB_other_cos": 0.9309,
+        "excess": 0.0124,
+        "wilcoxon_p_two": 0.10156
+      },
+      "Right_18": {
+        "boundary_cos": 0.8098,
+        "pageB_other_cos": 0.7339,
+        "excess": 0.0759,
+        "wilcoxon_p_two": 0.032227
+      },
+      "Combined_42D": {
+        "boundary_cos": 0.8619,
+        "pageB_other_cos": 0.8074,
+        "excess": 0.0545,
+        "wilcoxon_p_two": 0.013672
+      }
+    },
+    "open_facing_spread_all": {
+      "n_pairs": 10,
+      "Left_18": {
+        "boundary_cos": 0.7351,
+        "pageB_other_cos": 0.6999,
+        "excess": 0.0352,
+        "wilcoxon_p_two": 0.76953
+      },
+      "Center_6": {
+        "boundary_cos": 0.9203,
+        "pageB_other_cos": 0.9399,
+        "excess": -0.0196,
+        "wilcoxon_p_two": 0.375
+      },
+      "Right_18": {
+        "boundary_cos": 0.7047,
+        "pageB_other_cos": 0.7339,
+        "excess": -0.0292,
+        "wilcoxon_p_two": 0.27539
+      },
+      "Combined_42D": {
+        "boundary_cos": 0.8009,
+        "pageB_other_cos": 0.8089,
+        "excess": -0.008,
+        "wilcoxon_p_two": 0.69531
+      }
+    },
+    "open_facing_spread_same_mode": {
+      "n_pairs": 6,
+      "Left_18": {
+        "boundary_cos": 0.7214,
+        "pageB_other_cos": 0.7037,
+        "excess": 0.0177,
+        "wilcoxon_p_two": 0.84375
+      },
+      "Center_6": {
+        "boundary_cos": 0.9307,
+        "pageB_other_cos": 0.9443,
+        "excess": -0.0136,
+        "wilcoxon_p_two": 1.0
+      },
+      "Right_18": {
+        "boundary_cos": 0.7473,
+        "pageB_other_cos": 0.7642,
+        "excess": -0.0169,
+        "wilcoxon_p_two": 0.6875
+      },
+      "Combined_42D": {
+        "boundary_cos": 0.8133,
+        "pageB_other_cos": 0.8237,
+        "excess": -0.0104,
+        "wilcoxon_p_two": 0.6875
+      }
+    },
+    "open_facing_spread_diff_mode": {
+      "n_pairs": 4,
+      "Left_18": {
+        "boundary_cos": 0.7557,
+        "pageB_other_cos": 0.6942,
+        "excess": 0.0614,
+        "wilcoxon_p_two": 0.875
+      },
+      "Center_6": {
+        "boundary_cos": 0.9046,
+        "pageB_other_cos": 0.9332,
+        "excess": -0.0286,
+        "wilcoxon_p_two": 0.375
+      },
+      "Right_18": {
+        "boundary_cos": 0.6407,
+        "pageB_other_cos": 0.6884,
+        "excess": -0.0477,
+        "wilcoxon_p_two": 0.375
+      },
+      "Combined_42D": {
+        "boundary_cos": 0.7822,
+        "pageB_other_cos": 0.7866,
+        "excess": -0.0044,
+        "wilcoxon_p_two": 1.0
+      }
+    }
+  }
+}

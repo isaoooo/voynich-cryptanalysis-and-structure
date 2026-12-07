@@ -28636,6 +28636,93 @@ def build_fig328_exp1025_1027(r1025: dict, r1026: dict, r1027: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig329_exp1028_1030(r1028: dict, r1029: dict, r1030: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 329 (1,030-Exp Milestone): Cross-Section & Latin Chaining (exp1028), Detrended Lag-1 & Boundary Hierarchy (exp1029) & Stars W0 Anatomy (exp1030)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 329 (1,030-Exp Milestone) — Chaining vs Latin (exp1028), Detrend &amp; Spread (exp1029) &amp; W0 Tag (exp1030)</text>')
+    lines.append('  <text x="28" y="53" class="note">Stars chains on Left/Top50/Right like Apicius; chaining survives Global detrend (z=+4.1) &amp; R-&gt;V turn (p=0.014) but resets on Spread (p=0.70); W0 tracks Mode (p=8.7e-5)!</text>')
+
+    # Panel A (Top-Left): Exp1028 Cross-Section & Authentic Latin Chaining (Demeaned z)
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1028: Demeaned Lag-1 Chaining (MS 408 vs Latin)</text>')
+    sr = r1028["section_and_latin_results"]
+    a_rows = [
+        ("MS408 Stars", sr["MS408_Stars"], "#2563eb"),
+        ("MS408 Balneo", sr["MS408_Balneo"], "#3b82f6"),
+        ("MS408 Herbal-A", sr["MS408_Herbal_A"], "#94a3b8"),
+        ("MS408 Herbal-B", sr["MS408_Herbal_B"], "#94a3b8"),
+        ("Latin Celsus", sr["Latin_Celsus_Matched"], "#16a34a"),
+        ("Latin Apicius", sr["Latin_Apicius_Matched"], "#059669"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yb = 104 + idx * 24
+        zt = d["Top50_Stem_Demeaned"]["perm_z"]
+        zl = d["Left_18_Demeaned"]["perm_z"]
+        zr = d["Right_18_Demeaned"]["perm_z"]
+        bw = max(6, min(125, int(max(0.0, zt) / 5.0 * 125)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:5.9px">{lbl}</text>')
+        lines.append(f'  <rect x="130" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{136+bw}" y="{yb+10}" class="val" style="font-size:5.6px;fill:#0f172a">Top50={zt:+.2f} | L18={zl:+.2f} | R18={zr:+.2f}</text>')
+    lines.append('  <text x="38" y="262" class="note" style="font-size:5.8px">Stars chains on ALL 3 fine dials (+4.04/+4.20/+4.47) matching Apicius recipes (+4.84/+4.38/+4.56)!</text>')
+
+    # Panel B (Bottom-Left): Exp1029 Detrended Lag-1 & Same-Leaf R->V vs Open Spread
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1029: Detrended Lag-1 &amp; Leaf vs Spread Boundary</text>')
+    dt = r1029["detrended_lag1_chaining"]
+    bh = r1029["physical_boundary_hierarchy"]
+    b_rows = [
+        ("R18 Demeaned", dt["Right_18"]["within_folio_demeaned"]["perm_z"], f"z={dt['Right_18']['within_folio_demeaned']['perm_z']:+.2f} (p=2.0e-4)", "#2563eb"),
+        ("R18 GlobPoly2 Detr", dt["Right_18"]["global_poly2_pos_detrended"]["perm_z"], f"z={dt['Right_18']['global_poly2_pos_detrended']['perm_z']:+.2f} (p=2.0e-4 SURVIVES!)", "#16a34a"),
+        ("R18 PerFolio OLS", 0.0, f"z={dt['Right_18']['per_folio_ols_linear_detrended']['perm_z']:+.2f} (per-leaf drift!)", "#dc2626"),
+        ("Same-Leaf R->V", bh["same_leaf_recto_to_verso"]["Combined_42D"]["excess"] * 60.0, f"42D exc={bh['same_leaf_recto_to_verso']['Combined_42D']['excess']:+.4f} (p=0.014 SIG)", "#d97706"),
+        ("Open Spread v->r", 0.0, f"42D exc={bh['open_facing_spread_all']['Combined_42D']['excess']:+.4f} (p=0.70 NULL!)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yb = 320 + idx * 26
+        bw = max(6, min(125, int(max(0.0, val) / 5.0 * 125)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:5.9px">{lbl}</text>')
+        lines.append(f'  <rect x="158" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{164+bw}" y="{yb+10}" class="val" style="font-size:5.6px;fill:#0f172a">{txt}</text>')
+    lines.append('  <text x="38" y="460" class="note" style="font-size:5.8px">Each leaf has its own gradual trajectory across R-&gt;V turn (p=0.014), resetting on Open Spread (p=0.70)!</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:5.8px">Refutes both universal page-fatigue &amp; continuous open-book scribal session inertia!</text>')
+
+    # Panel C (Right): Exp1030 1,030-Exp Milestone — Stars W0 Tag Anatomy & 24-Exp Synthesis
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1030 (1,030-Exp): Stars W0 Tag &amp; Layer-4 Synthesis</text>')
+    wt = r1030["w0_tests"]
+    m1c = wt["w0_gallows_x_mode12_chi2"]["mode1_counts_ptkfN"]
+    m2c = wt["w0_gallows_x_mode12_chi2"]["mode2_counts_ptkfN"]
+    lines.append(f'  <text x="482" y="114" class="val" style="font-size:6.5px;fill:#dc2626">W0 Gallows x Folio Mode 1/2: Chi2={wt["w0_gallows_x_mode12_chi2"]["chi2"]:.2f} (p={wt["w0_gallows_x_mode12_chi2"]["p"]:.1e})!</text>')
+    g_lbls = ["p-gallows", "t-gallows", "k-gallows", "f-gallows", "Non-gallows"]
+    s1, s2 = max(1, sum(m1c)), max(1, sum(m2c))
+    for idx, gl in enumerate(g_lbls):
+        yc = 130 + idx * 26
+        p1, p2 = 100.0 * m1c[idx] / s1, 100.0 * m2c[idx] / s2
+        bw1 = max(4, min(95, int(p1 / 65.0 * 95)))
+        bw2 = max(4, min(95, int(p2 / 65.0 * 95)))
+        lines.append(f'  <text x="486" y="{yc+8}" class="axis" style="font-size:5.9px">{gl}</text>')
+        lines.append(f'  <rect x="564" y="{yc-2}" width="{bw1}" height="6" rx="1" fill="#2563eb"/>')
+        lines.append(f'  <rect x="564" y="{yc+5}" width="{bw2}" height="6" rx="1" fill="#d97706"/>')
+        lines.append(f'  <text x="666" y="{yc+8}" class="val" style="font-size:5.6px;fill:#0f172a">M1={p1:4.1f}% vs M2={p2:4.1f}%</text>')
+    lines.append('  <line x1="482" y1="268" x2="882" y2="268" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="288" class="val" style="font-size:6.5px;fill:#0f172a">Null Controls on Stars W0 (292 Paras):</text>')
+    lines.append(f'  <text x="486" y="306" class="axis" style="font-size:5.8px;fill:#475569">• Para Length: p={wt["para_length_any_gallows_mw"]["p"]:.2f} NULL | Prev -m: p={wt["prev_para_final_m_fisher"]["p"]:.2f} NULL</text>')
+    lines.append(f'  <text x="486" y="322" class="axis" style="font-size:5.8px;fill:#475569">• Adj W0 Repeat: z={wt["adj_w0_gallows_repeat_perm"]["perm_z"]:+.2f} (p={wt["adj_w0_gallows_repeat_perm"]["p_two"]:.2f} NULL) | Top Para: p={wt["first_para_on_page_pf_fisher"]["p"]:.2f}</text>')
+    lines.append('  <line x1="482" y1="338" x2="882" y2="338" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="358" class="val" style="font-size:6.6px;fill:#16a34a">1,030-Exp Milestone: Layer-4 Pivot (Exp1007-1030, 24 Exps):</text>')
+    lines.append('  <text x="486" y="376" class="axis" style="font-size:5.8px;fill:#0f172a">1. 3-Independent-Dial Code (Left-18 x Top-50 x Right-18, 86 slots)</text>')
+    lines.append('  <text x="486" y="392" class="axis" style="font-size:5.8px;fill:#0f172a">2. Per-leaf gradual trajectory across R-&gt;V turn (resets on Spread)</text>')
+    lines.append('  <text x="486" y="408" class="axis" style="font-size:5.8px;fill:#0f172a">3. 2 honest self-corrections: Exp1024 polarity &amp; Exp1026 L0=L1=Last</text>')
+    lines.append('  <text x="486" y="424" class="axis" style="font-size:5.8px;fill:#0f172a">4. W0 obeys leaf Mode 1/2 (p=8.7e-5: M1 4x non-gal, M2 2.2x t-gal)</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,030 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.209.0 (1,030-Exp Milestone, Exp1028-1030, Fig. 329): Chaining vs Latin, Detrend/Spread Controls &amp; W0 Mode Lock.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -29652,6 +29739,9 @@ def generate_figures() -> list[Path]:
     r1025 = json.loads((RESULTS_DIR / "exp1025_stars_292_paragraphs_adjacent_chaining_vs_independent_entries.json").read_text(encoding="utf-8"))
     r1026 = json.loads((RESULTS_DIR / "exp1026_stars_line0_word_slot_decomposition_and_line1_lastline_header_control.json").read_text(encoding="utf-8"))
     r1027 = json.loads((RESULTS_DIR / "exp1027_herbal_ab_vs_stars_suffix_drivers_and_representative_folio_3dial_cards.json").read_text(encoding="utf-8"))
+    r1028 = json.loads((RESULTS_DIR / "exp1028_cross_section_and_latin_recipe_3dial_paragraph_chaining_benchmark.json").read_text(encoding="utf-8"))
+    r1029 = json.loads((RESULTS_DIR / "exp1029_stars_detrended_lag1_chaining_and_recto_verso_vs_facing_spread_boundary.json").read_text(encoding="utf-8"))
+    r1030 = json.loads((RESULTS_DIR / "exp1030_1030exp_milestone_stars_w0_tag_anatomy_and_layer4_pivot_synthesis.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -29982,6 +30072,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig326_exp1019_1021_1020exp_milestone_left18_right18_and_3dial_86slot_spec.svg", build_fig326_exp1019_1021(r1019, r1020, r1021)),
         (FIGURES_DIR / "fig327_exp1022_1024_stars_42d_paras_line0_3dial_preview_and_polarity_audit.svg", build_fig327_exp1022_1024(r1022, r1023, r1024)),
         (FIGURES_DIR / "fig328_exp1025_1027_stars_para_chaining_line0_header_ctrl_and_suffix_drivers.svg", build_fig328_exp1025_1027(r1025, r1026, r1027)),
+        (FIGURES_DIR / "fig329_exp1028_1030_1030exp_milestone_chaining_detrend_spread_and_w0_tag.svg", build_fig329_exp1028_1030(r1028, r1029, r1030)),
     ]
     written = []
     for path, content in outputs:

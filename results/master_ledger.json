@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1027,
+  "n_experiments_indexed": 1030,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -28494,6 +28494,100 @@
       "title": "Herbal-A/B Shared PC1 vs Stars Orthogonal Suffix Drivers & Representative Stars 3-Dial Cards",
       "headline": "Exp1027 (Layer-4 Pivot — Suffix Drivers of Herbal-A/B Shared PC1 Axis vs Stars Orthogonal Axis & Representative Stars Leaf 3-Dial Paragraph Cards)",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 1028,
+      "exp_id": "Exp1028",
+      "script": "src/exp1028_cross_section_and_latin_recipe_3dial_paragraph_chaining_benchmark.py",
+      "result_json": "results/exp1028_cross_section_and_latin_recipe_3dial_paragraph_chaining_benchmark.json",
+      "figure": "Fig. 329",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Cross-Section MS 408 & Authentic Latin Recipe 3-Dial Paragraph Chaining Benchmark",
+      "headline": "Exp1028 (Layer-4 Pivot — Cross-Section & Authentic Latin Recipe 3-Dial Paragraph Chaining Benchmark) In Exp1025, Stars' 292 paragraphs showed strong adjacent-paragraph (Lag-1) chaining strictly on the",
+      "fdr_tests": [
+        {
+          "test_id": "exp1028_stars_top50_stem_lag1_chaining_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1028_herbalA_top50_stem_lag1_null",
+          "role": "null_control",
+          "raw_p": 0.51374,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1029,
+      "exp_id": "Exp1029",
+      "script": "src/exp1029_stars_detrended_lag1_chaining_and_recto_verso_vs_facing_spread_boundary.py",
+      "result_json": "results/exp1029_stars_detrended_lag1_chaining_and_recto_verso_vs_facing_spread_boundary.json",
+      "figure": "Fig. 329",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Stars Detrended Lag-1 Chaining Control & Recto->Verso vs Facing Spread Boundary Audit",
+      "headline": "Exp1029 (Layer-4 Pivot — Detrended Lag-1 Chaining Control & Recto->Verso vs Facing Spread Boundary Audit) Two decisive causal controls on Exp1025's Stars paragraph chaining & recto->verso continuity",
+      "fdr_tests": [
+        {
+          "test_id": "exp1029_stars_right18_globpoly2_detrended_lag1_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00019996,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1029_stars_same_leaf_rv_boundary_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.013672,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1029_stars_open_facing_spread_boundary_null",
+          "role": "null_control",
+          "raw_p": 0.69531,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1030,
+      "exp_id": "Exp1030",
+      "script": "src/exp1030_1030exp_milestone_stars_w0_tag_anatomy_and_layer4_pivot_synthesis.py",
+      "result_json": "results/exp1030_1030exp_milestone_stars_w0_tag_anatomy_and_layer4_pivot_synthesis.json",
+      "figure": "Fig. 329",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Stars W0 Independent Tag Anatomy & Layer-4 Pivot 24-Experiment Synthesis (Exp1007-Exp1030)",
+      "headline": "Exp1030 (1,030-Experiment Milestone — Stars W0 Independent Tag Anatomy & Layer-4 Pivot 24-Exp Synthesis) In Exp1026, we proved that Stars' paragraph-initial word W0 (the gallows opener) carries ZERO",
+      "fdr_tests": [
+        {
+          "test_id": "exp1030_stars_w0_gallows_x_mode12_chi2",
+          "role": "positive_claim",
+          "raw_p": 8.7293e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1030_stars_w0_adj_repeat_null",
+          "role": "null_control",
+          "raw_p": 0.75205,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }

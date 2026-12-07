@@ -1043,6 +1043,9 @@ from exp1024_all_224_folios_3dial_coordinate_map_herbal_ab_polarity_audit_and_vi
 from exp1025_stars_292_paragraphs_adjacent_chaining_vs_independent_entries import run_exp1025
 from exp1026_stars_line0_word_slot_decomposition_and_line1_lastline_header_control import run_exp1026
 from exp1027_herbal_ab_vs_stars_suffix_drivers_and_representative_folio_3dial_cards import run_exp1027
+from exp1028_cross_section_and_latin_recipe_3dial_paragraph_chaining_benchmark import run_exp1028
+from exp1029_stars_detrended_lag1_chaining_and_recto_verso_vs_facing_spread_boundary import run_exp1029
+from exp1030_1030exp_milestone_stars_w0_tag_anatomy_and_layer4_pivot_synthesis import run_exp1030
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2097,6 +2100,9 @@ def main():
     r1025 = run_exp1025()
     r1026 = run_exp1026()
     r1027 = run_exp1027()
+    r1028 = run_exp1028()
+    r1029 = run_exp1029()
+    r1030 = run_exp1030()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3334,6 +3340,9 @@ def main():
             "exp1025_left18_lag1_z": r1025["adjacent_chaining_tests"]["Left_Prefix_18_Raw"]["lag1_perm_z"],
             "exp1026_l0_vs_l1_left18_p": r1026["header_control_ge3_lines"]["Left_Prefix_18"]["p_L0_vs_L1_two_sided"],
             "exp1027_n_ha_hb_shared_sufs": r1027["suffix_driver_summary"]["n_herbal_ab_shared_drivers"],
+            "exp1028_stars_top50_lag1_z": r1028["section_and_latin_results"]["MS408_Stars"]["Top50_Stem_Demeaned"]["perm_z"],
+            "exp1029_right18_globpoly2_z": r1029["detrended_lag1_chaining"]["Right_18"]["global_poly2_pos_detrended"]["perm_z"],
+            "exp1030_w0_mode12_p": r1030["w0_tests"]["w0_gallows_x_mode12_chi2"]["p"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
