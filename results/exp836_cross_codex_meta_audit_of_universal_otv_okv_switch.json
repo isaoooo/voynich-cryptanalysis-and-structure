@@ -1,0 +1,111 @@
+{
+  "experiment": "Exp836_Cross_Codex_Meta_Audit_of_Universal_otV_okV_Switch",
+  "strata": {
+    "1_H1_PhLbl_vs_HA": {
+      "ot_hi_pct": 94.4,
+      "ot_lo_pct": 72.1,
+      "ot_or": 6.59,
+      "ot_p": 0.04289010447113649,
+      "ok_hi_pct": 85.7,
+      "ok_lo_pct": 68.3,
+      "ok_or": 2.79,
+      "ok_p": 0.22893981415121
+    },
+    "2_H3_f58rv_vs_Q20": {
+      "ot_hi_pct": 87.9,
+      "ot_lo_pct": 54.6,
+      "ot_or": 6.02,
+      "ot_p": 0.00010156674196385182,
+      "ok_hi_pct": 91.1,
+      "ok_lo_pct": 52.0,
+      "ok_or": 9.45,
+      "ok_p": 7.956402764297878e-08
+    },
+    "3_H3_HB_vs_Q20": {
+      "ot_hi_pct": 80.0,
+      "ot_lo_pct": 54.6,
+      "ot_or": 3.32,
+      "ot_p": 0.007524012287805657,
+      "ok_hi_pct": 75.7,
+      "ok_lo_pct": 52.0,
+      "ok_or": 2.87,
+      "ok_p": 0.006087230719330282
+    },
+    "4_H4_ZodSum_vs_Win": {
+      "ot_hi_pct": 89.2,
+      "ot_lo_pct": 66.7,
+      "ot_or": 4.12,
+      "ot_p": 0.056186913086267706,
+      "ok_hi_pct": 91.3,
+      "ok_lo_pct": 58.6,
+      "ok_or": 7.41,
+      "ok_p": 0.011470841266111446
+    },
+    "5_Astro_Lbl_vs_Rng": {
+      "ot_hi_pct": 57.1,
+      "ot_lo_pct": 31.6,
+      "ot_or": 2.89,
+      "ot_p": 0.22539060485742285,
+      "ok_hi_pct": 84.6,
+      "ok_lo_pct": 33.3,
+      "ok_or": 11.0,
+      "ok_p": 0.0026797075010347835
+    }
+  },
+  "meta_cmh": {
+    "ot_cmh_or": 4.378,
+    "ot_cmh_p": 3.448821850327022e-08,
+    "ok_cmh_or": 5.107,
+    "ok_cmh_p": 8.209433133288258e-12,
+    "combined_cmh_or": 4.786,
+    "combined_cmh_p": 0.0,
+    "n_strata_ot_pos": 5,
+    "n_strata_ok_pos": 5
+  },
+  "suffix_conversion_lockstep": {
+    "spearman_r": 0.9758,
+    "p": 1.4675461874042197e-06,
+    "by_suffix": {
+      "ar": {
+        "ot_delta_pp": 5.42,
+        "ok_delta_pp": 6.38
+      },
+      "al": {
+        "ot_delta_pp": 1.65,
+        "ok_delta_pp": 8.19
+      },
+      "aiin": {
+        "ot_delta_pp": -5.72,
+        "ok_delta_pp": -5.12
+      },
+      "ain": {
+        "ot_delta_pp": -0.0,
+        "ok_delta_pp": -2.0
+      },
+      "or": {
+        "ot_delta_pp": 1.15,
+        "ok_delta_pp": 1.81
+      },
+      "ol": {
+        "ot_delta_pp": -2.8,
+        "ok_delta_pp": -3.9
+      },
+      "edy": {
+        "ot_delta_pp": -10.32,
+        "ok_delta_pp": -6.93
+      },
+      "ey": {
+        "ot_delta_pp": -6.75,
+        "ok_delta_pp": -12.38
+      },
+      "ee": {
+        "ot_delta_pp": 0.0,
+        "ok_delta_pp": 0.0
+      },
+      "y": {
+        "ot_delta_pp": 14.94,
+        "ok_delta_pp": 12.84
+      }
+    }
+  }
+}

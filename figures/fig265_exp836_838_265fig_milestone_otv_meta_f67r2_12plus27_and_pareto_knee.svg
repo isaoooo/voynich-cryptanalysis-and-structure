@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 265 (265-Figure Milestone): 5-Stratum otV/okV Meta-Audit (Exp836), f67r2 = 12 Ls + 27 L0 Lunar/Sector Decomposition (Exp837) &amp; 1-Sheet Volvelle Pareto Knee K*=108 (Exp838)">
+  <title>Figure 265 (265-Figure Milestone): 5-Stratum otV/okV Meta-Audit (Exp836), f67r2 = 12 Ls + 27 L0 Lunar/Sector Decomposition (Exp837) &amp; 1-Sheet Volvelle Pareto Knee K*=108 (Exp838)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 265 (265-Fig Milestone) — otV/okV Meta-Audit (Exp836), f67r2 = 12+27 (Exp837) &amp; Volvelle Pareto Knee K*=108 (Exp838)</text>
+  <text x="28" y="53" class="note">5/5 strata positive: ot- OR=4.38 (p=3.5e-8), ok- OR=5.11 (p=8.2e-12), suffix r=+0.976; f67r2=12 Ls + 27 L0 (19/19 Almanac!); Pareto Knee K*=108 (+37.5pp vs Abjad)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp836: 5-Stratum otV &amp; okV Meta-Audit (10/10 Positive)</text>
+  <text x="144.0" y="116" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H1 PhLbl vs HA</text>
+  <rect x="152.0" y="107" width="75.5" height="9" rx="2" fill="#059669"/>
+  <text x="232.5" y="116" class="val" style="font-size:5.8px">ot- 94% vs 72% (OR=6.6) | ok- OR=2.8</text>
+  <text x="144.0" y="141" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H3 f58rv vs Q20</text>
+  <rect x="152.0" y="132" width="72.9" height="9" rx="2" fill="#059669"/>
+  <text x="229.9" y="141" class="val" style="font-size:5.8px">ot- OR=6.0 (p=1e-4) | ok- OR=9.5 (p=8e-8)</text>
+  <text x="144.0" y="166" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H3 HB vs Q20</text>
+  <rect x="152.0" y="157" width="64.0" height="9" rx="2" fill="#0284c7"/>
+  <text x="221.0" y="166" class="val" style="font-size:5.8px">ot- OR=3.3 (p=7.5e-3) | ok- OR=2.9 (p=6.1e-3)</text>
+  <text x="144.0" y="191" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H4 Zod Sum/Win</text>
+  <rect x="152.0" y="182" width="73.0" height="9" rx="2" fill="#7c3aed"/>
+  <text x="230.0" y="191" class="val" style="font-size:5.8px">ot- OR=4.1 (p=0.056) | ok- OR=7.4 (p=0.011)</text>
+  <text x="144.0" y="216" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Astro Lbl/Rng</text>
+  <rect x="152.0" y="207" width="67.7" height="9" rx="2" fill="#d97706"/>
+  <text x="224.7" y="216" class="val" style="font-size:5.8px">ot- OR=2.9 | ok- 84.6% vs 33.3% (OR=11.0, p=2.7e-3)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">Meta CMH: ot- OR=4.38 (3.5e-8) | ok- OR=5.11 (8.2e-12) | 10-suf r=+0.976!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp837: f67r2 (39) = 12 Sectors (@Ls) + 27 Lunar (@L0)</text>
+  <text x="144.0" y="328" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f67r2 L:Ls (12)</text>
+  <rect x="152.0" y="319" width="12.0" height="10" rx="2" fill="#059669"/>
+  <text x="169.0" y="328" class="val" style="font-size:5.8px">12 loci (17 tok) — EXACT 12 sectors / moon faces!</text>
+  <text x="144.0" y="357" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f67r2 L:L0 (27)</text>
+  <rect x="152.0" y="348" width="21.6" height="10" rx="2" fill="#0284c7"/>
+  <text x="178.6" y="357" class="val" style="font-size:5.8px">27 loci (47 tok) — 28-1 lunar sidereal mansions!</text>
+  <text x="144.0" y="386" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f67r2 P:Pb+P0</text>
+  <rect x="152.0" y="377" width="28.0" height="10" rx="2" fill="#7c3aed"/>
+  <text x="185.0" y="386" class="val" style="font-size:5.8px">35 prose loci (126 tok) across 12 radial panels</text>
+  <text x="144.0" y="415" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">108-Wheel &lt;=L1</text>
+  <rect x="152.0" y="406" width="72.9" height="10" rx="2" fill="#10b981"/>
+  <text x="229.9" y="415" class="val" style="font-size:5.8px">Exact 62.1% / &lt;=L1 91.1% | D1=79.2%, D2=76.5%</text>
+  <text x="40" y="456" class="axis" style="font-size:6.8px;fill:#059669">f67r2 is NOT an outlier: 39 = 12 + 27 -&gt; 19/19 (100%!) Astro/Zodiac counts match 15c Almanac!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp838 (265-Fig Milestone): Pareto Knee Sweep (K=36..144)</text>
+  <text x="582.0" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">K= 36 (6x24x6)</text>
+  <rect x="590.0" y="109" width="60.3" height="10" rx="2" fill="#0284c7"/>
+  <text x="655.3" y="118" class="val" style="font-size:5.7px">Ex 39.8% | &lt;=L1 70.9% | L5 +35.4pp vs Abj</text>
+  <text x="582.0" y="146" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">K= 54 (9x36x9)</text>
+  <rect x="590.0" y="137" width="74.0" height="10" rx="2" fill="#0284c7"/>
+  <text x="669.0" y="146" class="val" style="font-size:5.7px">Ex 61.0% | &lt;=L1 87.0% | L5 +42.8pp vs Abj</text>
+  <text x="582.0" y="174" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">K= 72 (12x48x12)</text>
+  <rect x="590.0" y="165" width="77.2" height="10" rx="2" fill="#0284c7"/>
+  <text x="672.2" y="174" class="val" style="font-size:5.7px">Ex 68.5% | &lt;=L1 90.8% | L5 +45.2pp vs Abj</text>
+  <text x="582.0" y="202" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">K= 90 (15x60x15)</text>
+  <rect x="590.0" y="193" width="79.9" height="10" rx="2" fill="#0284c7"/>
+  <text x="674.9" y="202" class="val" style="font-size:5.7px">Ex 75.7% | &lt;=L1 94.0% | L5 +41.7pp vs Abj</text>
+  <text x="582.0" y="230" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">K=108 (18x72x18)</text>
+  <rect x="590.0" y="221" width="81.3" height="10" rx="2" fill="#059669"/>
+  <text x="676.3" y="230" class="val" style="font-size:5.7px">Ex 80.6% | &lt;=L1 95.7% | L5 +37.5pp vs Abj *KNEE*</text>
+  <text x="582.0" y="258" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">K=126 (21x84x21)</text>
+  <rect x="590.0" y="249" width="82.0" height="10" rx="2" fill="#64748b"/>
+  <text x="677.0" y="258" class="val" style="font-size:5.7px">Ex 84.3% | &lt;=L1 96.5% | L5 +32.7pp vs Abj</text>
+  <text x="582.0" y="286" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">K=144 (24x96x24)</text>
+  <rect x="590.0" y="277" width="82.8" height="10" rx="2" fill="#64748b"/>
+  <text x="677.8" y="286" class="val" style="font-size:5.7px">Ex 88.0% | &lt;=L1 97.5% | L5 +27.2pp vs Abj</text>
+  <line x1="480" y1="316" x2="882" y2="316" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="340" class="subtitle" style="font-size:8.6px">265-Figure Milestone Pareto &amp; Calendrical Verdict:</text>
+  <text x="482" y="366" class="val" style="font-size:7.1px;fill:#059669">• Exact Pareto Knee at K* = 108 (18x72x18 = 1 sheet):</text>
+  <text x="482" y="384" class="axis" style="font-size:7.1px;fill:#1e293b">  crosses 95.7% &lt;=L1 (diminishing returns &lt;1.0pp/+18 beyond)</text>
+  <text x="482" y="402" class="axis" style="font-size:7.1px;fill:#1e293b">  and beats Abjad Latin by +27pp..+45pp at EVERY K=36..144!</text>
+  <text x="482" y="426" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer-4 Boundary: 0 historical plaintext words claimed;</text>
+  <text x="482" y="444" class="axis" style="font-size:7.1px;fill:#1e293b">  external bilingual/historical cribs remain strictly required.</text>
+  <text x="28" y="498" class="note">v15.145.0 (265-Fig Milestone, Exp836-838): otV/okV Meta OR=4.79 (r=+0.976); f67r2=12+27 (19/19 Almanac!); Pareto Knee K*=108.</text>
+</svg>

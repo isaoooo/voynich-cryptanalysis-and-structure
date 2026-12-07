@@ -713,6 +713,9 @@ def sync_paper_numbers() -> Path:
     r833 = load("exp833_final_29_unexplained_types_and_loanword_audit.json")
     r834 = load("exp834_astro_f67_f70_same_base_label_vs_ring_d1_audit.json")
     r835 = load("exp835_835exp_milestone_15c_workshop_physical_cognitive_economy_audit.json")
+    r836 = load("exp836_cross_codex_meta_audit_of_universal_otv_okv_switch.json")
+    r837 = load("exp837_anatomy_of_f67r2_sole_astronomical_count_outlier_39.json")
+    r838 = load("exp838_265fig_milestone_pareto_knee_of_1sheet_volvelle_k36_to_k144.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1593,6 +1596,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightThreeThreeReach}}{{{r833['cumulative_1wheel_reach_pct']:.2f}\\%}}",
         f"\\newcommand{{\\ExpEightThreeFourOr}}{{{r834['pooled']['or']:.2f}}}",
         f"\\newcommand{{\\ExpEightThreeFiveWork}}{{{r835['production_modes_scorecard']['P1_1Sheet_Hybrid_Vademecum_108Volvelle']['pass_of_6']}}}",
+        f"\\newcommand{{\\ExpEightThreeSixSufR}}{{{r836['suffix_conversion_lockstep']['spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpEightThreeSevenLs}}{{{r837['subtype_loci_counts']['L:Ls']}}}",
+        f"\\newcommand{{\\ExpEightThreeEightKnee}}{{{r838['pareto_knee_K']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

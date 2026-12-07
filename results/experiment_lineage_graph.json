@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 835,
-  "n_edges": 1230,
+  "n_nodes": 838,
+  "n_edges": 1237,
   "status_counts": {
     "refuted": 43,
-    "supported": 692,
+    "supported": 695,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 968,
+    "derived_from": 974,
     "refutes": 19,
-    "synthesizes": 204,
+    "synthesizes": 205,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -27267,6 +27267,11 @@
           "exp_id": "Exp823",
           "exp_num": 823,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp836",
+          "exp_num": 836,
+          "relation": "derived_from"
         }
       ]
     },
@@ -27360,6 +27365,11 @@
           "exp_id": "Exp813",
           "exp_num": 813,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp836",
+          "exp_num": 836,
+          "relation": "derived_from"
         }
       ]
     },
@@ -27451,6 +27461,11 @@
         {
           "exp_id": "Exp816",
           "exp_num": 816,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp836",
+          "exp_num": 836,
           "relation": "derived_from"
         }
       ]
@@ -27604,6 +27619,11 @@
         {
           "exp_id": "Exp828",
           "exp_num": 828,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp838",
+          "exp_num": 838,
           "relation": "derived_from"
         }
       ]
@@ -28080,6 +28100,11 @@
           "exp_id": "Exp832",
           "exp_num": 832,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp837",
+          "exp_num": 837,
+          "relation": "derived_from"
         }
       ]
     },
@@ -28229,7 +28254,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp836",
+          "exp_num": 836,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp835",
@@ -28259,6 +28290,101 @@
         {
           "exp_id": "Exp832",
           "exp_num": 832,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp838",
+          "exp_num": 838,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp836",
+      "exp_num": 836,
+      "title": "Exp836_Cross_Codex_Meta_Audit_of_Universal_otV_okV_Switch",
+      "headline": "Exp836 (Solid 1 — Track A): Cross-Codex Meta-Audit of the Universal otV / okV V:a <-> V:e Switch Across All 5 Independent Within-Scribe & Diagram Contrasts",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 265",
+      "script": "src/exp836_cross_codex_meta_audit_of_universal_otv_okv_switch.py",
+      "parents": [
+        {
+          "exp_id": "Exp807",
+          "exp_num": 807,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp810",
+          "exp_num": 810,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp813",
+          "exp_num": 813,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp834",
+          "exp_num": 834,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp837",
+      "exp_num": 837,
+      "title": "Exp837_Anatomy_of_f67r2_Sole_Astronomical_Count_Outlier_39",
+      "headline": "Exp837 (Solid 2 — Track A): Forensic Decomposition of f67r2 (39 Labels) The Sole Astronomical Diagram Count Outlier in Exp829 (18/19 = 94.7%)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 265",
+      "script": "src/exp837_anatomy_of_f67r2_sole_astronomical_count_outlier_39.py",
+      "parents": [
+        {
+          "exp_id": "Exp829",
+          "exp_num": 829,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp838",
+      "exp_num": 838,
+      "title": "Exp838_265Fig_Milestone_Pareto_Knee_of_1Sheet_Volvelle_K36_to_K144",
+      "headline": "Exp838 (Core Bet — 265-Figure Milestone, Track B): Pareto Knee Sweep of 1-Sheet 3-Ring Morpheme Volvelle Size (K = 36, 54, 72, 90, 108, 126, 144)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 265",
+      "script": "src/exp838_265fig_milestone_pareto_knee_of_1sheet_volvelle_k36_to_k144.py",
+      "parents": [
+        {
+          "exp_id": "Exp817",
+          "exp_num": 817,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp835",
+          "exp_num": 835,
           "relation": "synthesizes"
         }
       ],
@@ -38986,6 +39112,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp807",
+      "target": "Exp836",
+      "source_num": 807,
+      "target_num": 836,
+      "relation": "derived_from",
+      "note": "Cited in Exp836 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp808",
       "target": "Exp811",
       "source_num": 808,
@@ -39022,6 +39157,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp810",
+      "target": "Exp836",
+      "source_num": 810,
+      "target_num": 836,
+      "relation": "derived_from",
+      "note": "Cited in Exp836 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp811",
       "target": "Exp814",
       "source_num": 811,
@@ -39047,6 +39191,15 @@
       "relation": "derived_from",
       "note": "Complete 5-prefix (ot/ok/ch/sh/qo) x Zodiac 12m x 6-label x 5-prose map: ot- internal V:a alone tracks 12m Solar Declination (r=+0.698, p=0.0366); labels are 70-93% ot-/ok- (chi2=40.65, p=4.1e-3); prose chi2=1089.1 (p=9.0e-222)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp813",
+      "target": "Exp836",
+      "source_num": 813,
+      "target_num": 836,
+      "relation": "derived_from",
+      "note": "Cited in Exp836 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp814",
@@ -39145,6 +39298,15 @@
       "target_num": 828,
       "relation": "derived_from",
       "note": "Cited in Exp828 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp817",
+      "target": "Exp838",
+      "source_num": 817,
+      "target_num": 838,
+      "relation": "derived_from",
+      "note": "Cited in Exp838 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -39292,6 +39454,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp829",
+      "target": "Exp837",
+      "source_num": 829,
+      "target_num": 837,
+      "relation": "derived_from",
+      "note": "Forensic decomposition of f67r2 (sole Exp829 outlier = 39): splits cleanly into 12 @Ls sector/moon-face labels + 27 @L0 lunar sidereal labels (28-1), lifting MS 408's 15c Medical Almanac astronomical count match to 19/19 (100.0%)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp830",
       "target": "Exp833",
       "source_num": 830,
@@ -39334,6 +39505,24 @@
       "target_num": 835,
       "relation": "synthesizes",
       "note": "835-Exp Milestone 15th-century workshop physical & cognitive economy audit (~37,000 words, 4-5 hands): 1-Sheet Hybrid Vademecum x 108-Entry Volvelle (1 sheet ~20cm, ~41h) scores 6/6 PASS vs Artificial Language (2/6, 40 sheets), Latin Nomenclator (2/6, 20 sheets) & Freehand Gibberish (1/6)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp834",
+      "target": "Exp836",
+      "source_num": 834,
+      "target_num": 836,
+      "relation": "derived_from",
+      "note": "Cross-codex 5-stratum meta-audit of universal otV & okV switch (H1, H3 f58, H3 HB, H4 Zodiac, Astro f67-70): 10/10 positive, ot- CMH OR=4.38 (p=3.45e-8), ok- CMH OR=5.11 (p=8.21e-12), Combined OR=4.79 & 10-suffix conversion lockstep r=+0.9758 (p=1.4e-6)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp835",
+      "target": "Exp838",
+      "source_num": 835,
+      "target_num": 838,
+      "relation": "synthesizes",
+      "note": "265-Fig Milestone 1-sheet volvelle Pareto knee sweep (K=36..144): pinpoints exact Pareto optimal knee at K*=108 (18x72x18, 95.68% <=L1, diminishing returns <1.0pp/+18 beyond) while beating Abjad Celsus Latin by +27.2pp..+45.2pp at EVERY K",
       "evidence_source": "curated"
     }
   ]

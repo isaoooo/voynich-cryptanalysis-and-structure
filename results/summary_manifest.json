@@ -1,5 +1,5 @@
 {
-  "version": "15.144.0",
+  "version": "15.145.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1023,6 +1023,9 @@
     "exp832_hybrid_vademecum_of_8": 8,
     "exp833_cum_1wheel_reach_pct": 99.87,
     "exp834_astro_same_base_cmh_p": 0.00232,
-    "exp835_1sheet_workshop_pass_of_6": 6
+    "exp835_1sheet_workshop_pass_of_6": 6,
+    "exp836_ot_ok_suffix_lockstep_r": 0.9758,
+    "exp837_f67r2_ls_sectors": 12,
+    "exp838_pareto_knee_k": 108
   }
 }

@@ -851,6 +851,9 @@ from exp832_14_15c_european_medical_astronomical_manuscript_8feature_matrix impo
 from exp833_final_29_unexplained_types_and_loanword_audit import run_exp833
 from exp834_astro_f67_f70_same_base_label_vs_ring_d1_audit import run_exp834
 from exp835_835exp_milestone_15c_workshop_physical_cognitive_economy_audit import run_exp835
+from exp836_cross_codex_meta_audit_of_universal_otv_okv_switch import run_exp836
+from exp837_anatomy_of_f67r2_sole_astronomical_count_outlier_39 import run_exp837
+from exp838_265fig_milestone_pareto_knee_of_1sheet_volvelle_k36_to_k144 import run_exp838
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -860,7 +863,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.144.0 — 835 Experiments, 264 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.145.0 — 838 Experiments, 265 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1713,6 +1716,9 @@ def main():
     r833 = run_exp833()
     r834 = run_exp834()
     r835 = run_exp835()
+    r836 = run_exp836()
+    r837 = run_exp837()
+    r838 = run_exp838()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2758,6 +2764,9 @@ def main():
             "exp833_cum_1wheel_reach_pct": r833["cumulative_1wheel_reach_pct"],
             "exp834_astro_same_base_cmh_p": round(r834["same_base_control"]["cmh_p"], 5),
             "exp835_1sheet_workshop_pass_of_6": r835["production_modes_scorecard"]["P1_1Sheet_Hybrid_Vademecum_108Volvelle"]["pass_of_6"],
+            "exp836_ot_ok_suffix_lockstep_r": r836["suffix_conversion_lockstep"]["spearman_r"],
+            "exp837_f67r2_ls_sectors": r837["subtype_loci_counts"]["L:Ls"],
+            "exp838_pareto_knee_k": r838["pareto_knee_K"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

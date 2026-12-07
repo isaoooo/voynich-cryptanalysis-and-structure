@@ -1,0 +1,94 @@
+{
+  "experiment": "Exp838_265Fig_Milestone_Pareto_Knee_of_1Sheet_Volvelle_K36_to_K144",
+  "sweep": [
+    {
+      "K": 36,
+      "rings": "6x24x6",
+      "ms408_all_exact_pct": 39.81,
+      "ms408_all_lev1_pct": 70.92,
+      "delta_exact_pp": null,
+      "delta_lev1_pp": null,
+      "ms408_len5_exact_pct": 50.85,
+      "abjad_celsus_len5_exact_pct": 15.42,
+      "ms408_minus_abjad_len5_pp": 35.43
+    },
+    {
+      "K": 54,
+      "rings": "9x36x9",
+      "ms408_all_exact_pct": 61.02,
+      "ms408_all_lev1_pct": 87.02,
+      "delta_exact_pp": 21.21,
+      "delta_lev1_pp": 16.1,
+      "ms408_len5_exact_pct": 64.82,
+      "abjad_celsus_len5_exact_pct": 22.06,
+      "ms408_minus_abjad_len5_pp": 42.76
+    },
+    {
+      "K": 72,
+      "rings": "12x48x12",
+      "ms408_all_exact_pct": 68.49,
+      "ms408_all_lev1_pct": 90.84,
+      "delta_exact_pp": 7.47,
+      "delta_lev1_pp": 3.82,
+      "ms408_len5_exact_pct": 78.11,
+      "abjad_celsus_len5_exact_pct": 32.87,
+      "ms408_minus_abjad_len5_pp": 45.24
+    },
+    {
+      "K": 90,
+      "rings": "15x60x15",
+      "ms408_all_exact_pct": 75.68,
+      "ms408_all_lev1_pct": 94.01,
+      "delta_exact_pp": 7.19,
+      "delta_lev1_pp": 3.17,
+      "ms408_len5_exact_pct": 84.91,
+      "abjad_celsus_len5_exact_pct": 43.21,
+      "ms408_minus_abjad_len5_pp": 41.7
+    },
+    {
+      "K": 108,
+      "rings": "18x72x18",
+      "ms408_all_exact_pct": 80.6,
+      "ms408_all_lev1_pct": 95.68,
+      "delta_exact_pp": 4.92,
+      "delta_lev1_pp": 1.67,
+      "ms408_len5_exact_pct": 88.21,
+      "abjad_celsus_len5_exact_pct": 50.72,
+      "ms408_minus_abjad_len5_pp": 37.49
+    },
+    {
+      "K": 126,
+      "rings": "21x84x21",
+      "ms408_all_exact_pct": 84.28,
+      "ms408_all_lev1_pct": 96.48,
+      "delta_exact_pp": 3.68,
+      "delta_lev1_pp": 0.8,
+      "ms408_len5_exact_pct": 91.63,
+      "abjad_celsus_len5_exact_pct": 58.97,
+      "ms408_minus_abjad_len5_pp": 32.66
+    },
+    {
+      "K": 144,
+      "rings": "24x96x24",
+      "ms408_all_exact_pct": 87.97,
+      "ms408_all_lev1_pct": 97.47,
+      "delta_exact_pp": 3.69,
+      "delta_lev1_pp": 0.99,
+      "ms408_len5_exact_pct": 93.76,
+      "abjad_celsus_len5_exact_pct": 66.53,
+      "ms408_minus_abjad_len5_pp": 27.23
+    }
+  ],
+  "pareto_knee_K": 108,
+  "k108_row": {
+    "K": 108,
+    "rings": "18x72x18",
+    "ms408_all_exact_pct": 80.6,
+    "ms408_all_lev1_pct": 95.68,
+    "delta_exact_pp": 4.92,
+    "delta_lev1_pp": 1.67,
+    "ms408_len5_exact_pct": 88.21,
+    "abjad_celsus_len5_exact_pct": 50.72,
+    "ms408_minus_abjad_len5_pp": 37.49
+  }
+}

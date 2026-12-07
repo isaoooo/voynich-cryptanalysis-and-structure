@@ -779,6 +779,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r830 = load("exp830_830exp_milestone_last_1_56pct_residual_and_99pct_closure.json")
     r831 = load("exp831_astro_f67_f70_and_rosettes_on_orthogonal_2x2_plane.json")
     r834 = load("exp834_astro_f67_f70_same_base_label_vs_ring_d1_audit.json")
+    r836 = load("exp836_cross_codex_meta_audit_of_universal_otv_okv_switch.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2239,6 +2240,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp831_astro_vs_cosmo_rosettes_d2_null", "null_control", float(r831["astro_vs_cosmo_rosettes"]["d2_p"])),
         ("exp834_astro_labels_vs_rings_d1_fisher", "positive_claim", float(r834["pooled"]["p"])),
         ("exp834_astro_labels_vs_rings_same_base_cmh", "positive_claim", float(r834["same_base_control"]["cmh_p"])),
+        ("exp836_5stratum_otv_cmh_meta", "positive_claim", float(r836["meta_cmh"]["ot_cmh_p"])),
+        ("exp836_5stratum_okv_cmh_meta", "positive_claim", float(r836["meta_cmh"]["ok_cmh_p"])),
+        ("exp836_10suffix_ot_vs_ok_lockstep_spearman", "positive_claim", float(r836["suffix_conversion_lockstep"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

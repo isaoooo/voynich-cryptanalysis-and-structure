@@ -1,0 +1,39 @@
+{
+  "experiment": "Exp837_Anatomy_of_f67r2_Sole_Astronomical_Count_Outlier_39",
+  "n_loci_total": 74,
+  "n_tokens_total": 190,
+  "subtype_loci_counts": {
+    "L:L0": 27,
+    "P:Pb": 32,
+    "L:Ls": 12,
+    "P:P0": 3
+  },
+  "subtype_token_counts": {
+    "L:L0": 47,
+    "P:Pb": 90,
+    "L:Ls": 17,
+    "P:P0": 36
+  },
+  "l_class_1w_vs_multi": {
+    "n_1word_labels": 21,
+    "n_multiword_loci": 18
+  },
+  "d1_va_pct": 79.2,
+  "d2_ok_pct": 76.5,
+  "volvelle_exact_pct": 62.1,
+  "volvelle_lev1_pct": 91.1,
+  "raw_comments_sample": [
+    "# page 121, 124",
+    "# astronomical",
+    "# General description of page:",
+    "# Circular diagram with 12 sectors and 12 moon or planet faces.",
+    "# One outer circle in red ink, with 12 pieces of scattered writing in red ink.",
+    "# Middle circle is divided in 12 radial sections with short paragraphs.",
+    "# Sector nrs are cf. Petersen, first = from 09:00 to 10:00 and further clockwise.",
+    "# Inner circle with  8 words around an 8-point star with clouds (?)",
+    "# From one of the star point there is a radiating dotted line that runs up",
+    "# to the lower part of the middle section.",
+    "# Each of the middle sections starts with text, in 7 cases with one \"heading\",",
+    "# which is transcribed as a combination of Pb (blocked) and L0 loci."
+  ]
+}
