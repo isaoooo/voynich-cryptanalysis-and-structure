@@ -890,6 +890,9 @@ from exp871_870exp_milestone_standalone_core_track_ab_verification_audit import 
 from exp872_6_physical_label_classes_x_15_label_specialized_volvelle_slots import run_exp872
 from exp873_syllabic_morphemic_15c_nomenclator_and_llullian_table_vs_ms408_5d import run_exp873
 from exp874_108slot_volvelle_circular_ring_ordering_and_physical_layout_test import run_exp874
+from exp875_875exp_milestone_r1_s_prefix_noncircular_botanical_anatomy import run_exp875
+from exp876_closed_72_stem_inventory_functional_cluster_structure import run_exp876
+from exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit import run_exp877
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1791,6 +1794,9 @@ def main():
     r872 = run_exp872()
     r873 = run_exp873()
     r874 = run_exp874()
+    r875 = run_exp875()
+    r876 = run_exp876()
+    r877 = run_exp877()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2875,6 +2881,9 @@ def main():
             "exp872_6class_15slot_chi2": r872["matrix_6x15_chi2"],
             "exp873_open_latin_table_gates": r873["results"]["OpenLatin_18x72x18_Table"]["gates_passed"],
             "exp874_r1_odd_even_mantel_r": r874["rings"]["R1_Prefix_18"]["odd_even_mantel_r"],
+            "exp875_r1_s_w0_or": r875["line_position"]["w0_or"],
+            "exp876_closed72_opt_k": r876["optimal_k"],
+            "exp877_blind_rotation_saving_deg": r877["rotation_saving_deg"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

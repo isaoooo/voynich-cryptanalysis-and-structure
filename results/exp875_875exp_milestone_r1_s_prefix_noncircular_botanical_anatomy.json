@@ -1,0 +1,145 @@
+{
+  "experiment": "Exp875_875Exp_Milestone_R1_s_Prefix_NonCircular_Botanical_Anatomy",
+  "prose_by_section": [
+    {
+      "section": "Herbal_A",
+      "s_n": 225,
+      "tot_n": 7967,
+      "s_pct": 2.82
+    },
+    {
+      "section": "Pharma",
+      "s_n": 72,
+      "tot_n": 2306,
+      "s_pct": 3.12
+    },
+    {
+      "section": "Herbal_B",
+      "s_n": 51,
+      "tot_n": 3507,
+      "s_pct": 1.45
+    },
+    {
+      "section": "Balneo",
+      "s_n": 254,
+      "tot_n": 6240,
+      "s_pct": 4.07
+    },
+    {
+      "section": "Stars",
+      "s_n": 201,
+      "tot_n": 11586,
+      "s_pct": 1.73
+    },
+    {
+      "section": "Cosmo",
+      "s_n": 25,
+      "tot_n": 657,
+      "s_pct": 3.81
+    },
+    {
+      "section": "Astro",
+      "s_n": 17,
+      "tot_n": 279,
+      "s_pct": 6.09
+    }
+  ],
+  "section_chi2": 127.14,
+  "section_cramer_v": 0.0625,
+  "section_p": 5.136586425168265e-25,
+  "botanical_vs_balneo_stars": {
+    "bot_pct": 2.53,
+    "bs_pct": 2.55,
+    "or": 0.989,
+    "p": 0.8854375293688442
+  },
+  "line_position": {
+    "s_mean_pos": 0.3567,
+    "non_s_mean_pos": 0.5038,
+    "mw_p": 4.389924775973708e-40,
+    "w0_pct": 45.51,
+    "non_s_w0_pct": 10.87,
+    "w0_or": 6.845,
+    "w0_p": 2.1238137959474425e-144,
+    "wlast_pct": 14.27,
+    "non_s_wlast_pct": 11.69,
+    "wlast_or": 1.257,
+    "wlast_p": 0.02034992963987351
+  },
+  "same_stem_d1": {
+    "n_shared_stems": 34,
+    "s_d1_pct": 86.4,
+    "other_r1_d1_pct": 51.8,
+    "or": 5.92,
+    "p": 2.021503918470511e-56
+  },
+  "top_10_r1_s_stems": [
+    {
+      "stem": "a",
+      "n": 327
+    },
+    {
+      "stem": "o",
+      "n": 156
+    },
+    {
+      "stem": "y",
+      "n": 36
+    },
+    {
+      "stem": "ai",
+      "n": 34
+    },
+    {
+      "stem": "ar",
+      "n": 24
+    },
+    {
+      "stem": "h",
+      "n": 22
+    },
+    {
+      "stem": "ch",
+      "n": 19
+    },
+    {
+      "stem": "am",
+      "n": 12
+    },
+    {
+      "stem": "al",
+      "n": 11
+    },
+    {
+      "stem": "os",
+      "n": 9
+    }
+  ],
+  "top_6_r1_s_suffixes": [
+    {
+      "suffix": "iin",
+      "n": 194
+    },
+    {
+      "suffix": "r",
+      "n": 174
+    },
+    {
+      "suffix": "<EMPTY>",
+      "n": 161
+    },
+    {
+      "suffix": "l",
+      "n": 120
+    },
+    {
+      "suffix": "in",
+      "n": 70
+    },
+    {
+      "suffix": "y",
+      "n": 45
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

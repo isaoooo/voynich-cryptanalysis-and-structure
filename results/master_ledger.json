@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 874,
+  "n_experiments_indexed": 877,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -701,7 +701,7 @@
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
     }
   ],
   "experiments": [
@@ -5543,7 +5543,7 @@
           "test_id": "exp187_parchment_vs_lexical_jump_spearman_perm",
           "role": "exploratory",
           "raw_p": 0.03539,
-          "survives_fdr_005": false
+          "survives_fdr_005": true
         },
         {
           "test_id": "exp187_parchment_vs_bigram_jump_spearman_perm",
@@ -24757,6 +24757,88 @@
           "role": "null_control",
           "raw_p": 0.3883,
           "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 875,
+      "exp_id": "Exp875",
+      "script": "src/exp875_875exp_milestone_r1_s_prefix_noncircular_botanical_anatomy.py",
+      "result_json": "results/exp875_875exp_milestone_r1_s_prefix_noncircular_botanical_anatomy.json",
+      "figure": "Fig. 278",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp875_875Exp_Milestone_R1_s_Prefix_NonCircular_Botanical_Anatomy",
+      "headline": "Exp875 (Solid 1 — 875-Experiment Milestone, Track A): Complete Codex-Wide Anatomy of R1:s — The Sole Non-Circular Botanical/Pharma Label-Specialized Slot",
+      "fdr_tests": [
+        {
+          "test_id": "exp875_r1_s_prose_section_chi2",
+          "role": "positive_claim",
+          "raw_p": 5.136586425168265e-25,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp875_r1_s_w0_line_initial_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.1238137959474425e-144,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp875_r1_s_same_stem_dry_pole_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.021503918470511e-56,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 876,
+      "exp_id": "Exp876",
+      "script": "src/exp876_closed_72_stem_inventory_functional_cluster_structure.py",
+      "result_json": "results/exp876_closed_72_stem_inventory_functional_cluster_structure.json",
+      "figure": "Fig. 278",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp876_Closed_72_Stem_Inventory_Functional_Cluster_Structure",
+      "headline": "Exp876 (Solid 2 — Track B): Functional Cluster Structure of MS 408's Closed 72-Stem Ring-2 Inventory (Silhouette Sweep K=2..12 & Blind Odd->Even ARI)",
+      "fdr_tests": [
+        {
+          "test_id": "exp876_closed72_k4_odd_even_ari_perm",
+          "role": "positive_claim",
+          "raw_p": 0.002,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 877,
+      "exp_id": "Exp877",
+      "script": "src/exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit.py",
+      "result_json": "results/exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit.json",
+      "figure": "Fig. 278",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp877_875Exp_Milestone_108Slot_Volvelle_Angular_Rotation_Cost_Audit",
+      "headline": "Exp877 (Core Bet — 875-Experiment Milestone, Track A + Track B) Blind Rotational-Cost Minimization Audit on the Reconstructed 108-Slot",
+      "fdr_tests": [
+        {
+          "test_id": "exp877_blind_even_volvelle_rotation_cost_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0005,
+          "survives_fdr_005": true
         }
       ]
     }

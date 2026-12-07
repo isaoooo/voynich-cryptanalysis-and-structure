@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 874,
-  "n_edges": 1300,
+  "n_nodes": 877,
+  "n_edges": 1304,
   "status_counts": {
     "refuted": 44,
-    "supported": 730,
+    "supported": 733,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1014,
+    "derived_from": 1017,
     "refutes": 19,
-    "synthesizes": 228,
+    "synthesizes": 229,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -29596,6 +29596,11 @@
           "exp_id": "Exp874",
           "exp_num": 874,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp877",
+          "exp_num": 877,
+          "relation": "derived_from"
         }
       ]
     },
@@ -29648,7 +29653,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp875",
+          "exp_num": 875,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp873",
@@ -29671,7 +29682,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp876",
+          "exp_num": 876,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp874",
@@ -29697,6 +29714,87 @@
           "exp_id": "Exp870",
           "exp_num": 870,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp877",
+          "exp_num": 877,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp875",
+      "exp_num": 875,
+      "title": "Exp875_875Exp_Milestone_R1_s_Prefix_NonCircular_Botanical_Anatomy",
+      "headline": "Exp875 (Solid 1 — 875-Experiment Milestone, Track A): Complete Codex-Wide Anatomy of R1:s — The Sole Non-Circular Botanical/Pharma Label-Specialized Slot",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 278",
+      "script": "src/exp875_875exp_milestone_r1_s_prefix_noncircular_botanical_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp872",
+          "exp_num": 872,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp876",
+      "exp_num": 876,
+      "title": "Exp876_Closed_72_Stem_Inventory_Functional_Cluster_Structure",
+      "headline": "Exp876 (Solid 2 — Track B): Functional Cluster Structure of MS 408's Closed 72-Stem Ring-2 Inventory (Silhouette Sweep K=2..12 & Blind Odd->Even ARI)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 278",
+      "script": "src/exp876_closed_72_stem_inventory_functional_cluster_structure.py",
+      "parents": [
+        {
+          "exp_id": "Exp873",
+          "exp_num": 873,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp877",
+      "exp_num": 877,
+      "title": "Exp877_875Exp_Milestone_108Slot_Volvelle_Angular_Rotation_Cost_Audit",
+      "headline": "Exp877 (Core Bet — 875-Experiment Milestone, Track A + Track B) Blind Rotational-Cost Minimization Audit on the Reconstructed 108-Slot",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 278",
+      "script": "src/exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp870",
+          "exp_num": 870,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp874",
+          "exp_num": 874,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -41401,6 +41499,42 @@
       "target_num": 874,
       "relation": "derived_from",
       "note": "Physical circular ordering audit of R1 (18) & R3 (18): blind Odd->Even seam circle is strongly reproducible (R1 r=+0.781, R3 r=+0.560, p=0.001) yet strictly orthogonal to Label-vs-Prose specialization (p=0.56/0.39 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp870",
+      "target": "Exp877",
+      "source_num": 870,
+      "target_num": 877,
+      "relation": "derived_from",
+      "note": "Cited in Exp877 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp872",
+      "target": "Exp875",
+      "source_num": 872,
+      "target_num": 875,
+      "relation": "derived_from",
+      "note": "875-Exp Milestone codex-wide anatomy of R1:s: universal Line-Initial (W_0 OR=6.84, p=2.1e-144) & Same-Stem Dry-Pole (86.4% vs 51.8%, OR=5.92, p=2.0e-56) opener while prose Bot==Baln+St (p=0.89 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp873",
+      "target": "Exp876",
+      "source_num": 873,
+      "target_num": 876,
+      "relation": "derived_from",
+      "note": "Closed-72 Ring-2 stem functional cluster sweep (K=2..12): peaks sharply at K*=4 (Silhouette=0.2685 = 2.18x Celsus Latin 0.1232, blind Odd->Even ARI=+0.2594, p=0.0020)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp874",
+      "target": "Exp877",
+      "source_num": 874,
+      "target_num": 877,
+      "relation": "synthesizes",
+      "note": "875-Exp Milestone blind rotational-cost audit on reconstructed 108-slot concentric volvelle: Odd-trained wheel saves -11.08 deg on 15,983 blind Even transitions (78.85 vs 89.93 deg null, z=-2.73, p=0.0005, 0/2000 beat; 60.0% <=90 deg)",
       "evidence_source": "curated"
     }
   ]

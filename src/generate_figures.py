@@ -24713,6 +24713,85 @@ def build_fig277_exp872_874(r872: dict, r873: dict, r874: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig278_exp875_877(r875: dict, r876: dict, r877: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 278 (875-Experiment Milestone): R1:s Line-Initial & Dry-Pole Anatomy (Exp875), Closed-72 Stem K*=4 Functional Clusters (Exp876) & Blind Volvelle Rotational-Cost Saving (Exp877)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 278 (875-Exp Milestone) — R1:s W_0/Dry-Pole (Exp875), 72-Stem K*=4 Clusters (Exp876) &amp; Blind Wheel Rotation Cost (Exp877)</text>')
+    lines.append('  <text x="28" y="53" class="note">R1:s hits W_0 OR=6.84 (p=2e-144) &amp; Same-Stem Dry 86.4% (OR=5.92); 72 stems peak at K*=4 (2.18x Latin Sil, ARI p=0.002); Blind wheel saves -11.1 deg (p=0.0005)!</text>')
+
+    # Panel A (Top-Left): Exp875 R1:s Anatomy
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp875 (875-Exp Milestone): R1:s Line-Initial &amp; Dry-Pole</text>')
+    ax0 = 148.0
+    lp = r875["line_position"]
+    sd = r875["same_stem_d1"]
+    a_rows = [
+        ("W_0 Rate (R1:s)", lp["w0_pct"] * 2.0, f"{lp['w0_pct']:.1f}% vs non-s {lp['non_s_w0_pct']:.1f}% (OR={lp['w0_or']:.2f}, p=2.1e-144!)", "#dc2626"),
+        ("Mean Line Pos", lp["s_mean_pos"] * 100.0, f"R1:s {lp['s_mean_pos']:.3f} vs non-s {lp['non_s_mean_pos']:.3f} (MW p=4.4e-40)", "#d97706"),
+        ("Same-Stem Dry", sd["s_d1_pct"], f"R1:s {sd['s_d1_pct']:.1f}% vs Other {sd['other_r1_d1_pct']:.1f}% (OR={sd['or']:.2f}, p=2.0e-56!)", "#059669"),
+        ("Bot vs Baln+St", 50.0, f"Prose Bot 2.53% == Baln+St 2.55% (OR=0.99, p=0.89 NULL)", "#64748b"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 31
+        bw = min(max((rv / 100.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.6px;fill:#059669">R1:s is a universal Line-Initial (W_0) &amp; Dry-Pole opener across sections!</text>')
+
+    # Panel B (Bottom-Left): Exp876 Closed-72 Stem Cluster Sweep
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp876: Closed-72 Stem Inventory Peaks at K*=4 (2.18x Latin)</text>')
+    bx0 = 148.0
+    sw = {row["k"]: row for row in r876["k_sweep"]}
+    b_rows = [
+        ("K=2", sw[2], "#64748b"),
+        ("K=4 (PEAK!)", sw[4], "#059669"),
+        ("K=6", sw[6], "#0284c7"),
+        ("K=8", sw[8], "#7c3aed"),
+        ("K=12", sw[12], "#64748b"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((d["ms408_silhouette"] / 0.30) * 76.0, 10.0), 76.0)
+        txt = f"MS408 Sil={d['ms408_silhouette']:.3f} vs Lat {d['latin_silhouette']:.3f} | O->E ARI={d['ms408_odd_even_ari']:+.3f} (p={d['ms408_ari_p']:.3f})"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.6px;fill:#0284c7">Closed-72 stems organize into K*=4..6 blindly reproducible functional hubs!</text>')
+
+    # Panel C (Right): Exp877 Blind Volvelle Rotational-Cost Audit
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp877 (875-Exp Milestone): Blind Even-Quire Wheel Rotation</text>')
+    cx0 = 602.0
+    c_rows = [
+        ("Odd Train |dTh|", r877["odd_train_mean_deg"], f"{r877['odd_train_mean_deg']:.2f} deg (global phase fit on Odd Quires)", "#0284c7"),
+        ("BLIND Even |dTh|", r877["blind_even_mean_deg"], f"{r877['blind_even_mean_deg']:.2f} deg vs Null {r877['random_ring_null_mean_deg']:.2f} (-11.08 deg, p=0.0005!)", "#059669"),
+        ("Random Ring Null", r877["random_ring_null_mean_deg"], f"{r877['random_ring_null_mean_deg']:.2f} deg (2,000 random ring permutations)", "#94a3b8"),
+        ("Local <=45 deg", r877["local_arc_45deg_pct"], f"{r877['local_arc_45deg_pct']:.2f}% vs Null {r877['null_arc_45deg_pct']:.2f}% (+10.0pp in <=2 slots!)", "#7c3aed"),
+        ("Local <=90 deg", r877["local_arc_90deg_pct"], f"{r877['local_arc_90deg_pct']:.2f}% vs Null {r877['null_arc_90deg_pct']:.2f}% (+10.0pp in <=4 slots!)", "#059669"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 122 + idx * 36
+        bw = min(max((rv / 100.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="322" x2="882" y2="322" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="346" class="subtitle" style="font-size:8.6px">875-Experiment Milestone Verdict:</text>')
+    lines.append('  <text x="482" y="372" class="val" style="font-size:7.1px;fill:#059669">• 0/2,000 Random Rings Beat MS 408 Blind Rotation Cost (p=0.0005)</text>')
+    lines.append('  <text x="482" y="394" class="axis" style="font-size:7.1px;fill:#1e293b">• 60.0% of Blind Even Transitions Fall Within +/-90 deg (&lt;=4 slots)</text>')
+    lines.append('  <text x="482" y="416" class="axis" style="font-size:7.1px;fill:#1e293b">• 72 Closed Stems Form K*=4 Functional Clusters (2.18x Latin)</text>')
+    lines.append('  <text x="482" y="442" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer 4 Epistemic Cap: 0% (0 Historical Plaintext Words).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.158.0 (875-Exp Milestone, Exp875-877): R1:s W_0/Dry Anatomy, Closed-72 K*=4 Clusters &amp; Blind Wheel Rotation Cost Saving (-11.1 deg).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -25576,6 +25655,9 @@ def generate_figures() -> list[Path]:
     r872 = json.loads((RESULTS_DIR / "exp872_6_physical_label_classes_x_15_label_specialized_volvelle_slots.json").read_text(encoding="utf-8"))
     r873 = json.loads((RESULTS_DIR / "exp873_syllabic_morphemic_15c_nomenclator_and_llullian_table_vs_ms408_5d.json").read_text(encoding="utf-8"))
     r874 = json.loads((RESULTS_DIR / "exp874_108slot_volvelle_circular_ring_ordering_and_physical_layout_test.json").read_text(encoding="utf-8"))
+    r875 = json.loads((RESULTS_DIR / "exp875_875exp_milestone_r1_s_prefix_noncircular_botanical_anatomy.json").read_text(encoding="utf-8"))
+    r876 = json.loads((RESULTS_DIR / "exp876_closed_72_stem_inventory_functional_cluster_structure.json").read_text(encoding="utf-8"))
+    r877 = json.loads((RESULTS_DIR / "exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -25855,6 +25937,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig275_exp866_868_275fig_milestone_4alphabet_pareto_k108_trackA_and_invariance_matrix.svg", build_fig275_exp866_868(r866, r867, r868)),
         (FIGURES_DIR / "fig276_exp869_871_870exp_milestone_ciphers_5d_label_sectors_and_checkpoint.svg", build_fig276_exp869_871(r869, r870, r871)),
         (FIGURES_DIR / "fig277_exp872_874_6label_15slots_closed72_ablation_and_ring_circle.svg", build_fig277_exp872_874(r872, r873, r874)),
+        (FIGURES_DIR / "fig278_exp875_877_875exp_milestone_r1s_closed72_k4_and_wheel_rotation.svg", build_fig278_exp875_877(r875, r876, r877)),
     ]
     written = []
     for path, content in outputs:

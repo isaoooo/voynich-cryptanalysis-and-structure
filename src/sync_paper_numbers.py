@@ -752,6 +752,9 @@ def sync_paper_numbers() -> Path:
     r872 = load("exp872_6_physical_label_classes_x_15_label_specialized_volvelle_slots.json")
     r873 = load("exp873_syllabic_morphemic_15c_nomenclator_and_llullian_table_vs_ms408_5d.json")
     r874 = load("exp874_108slot_volvelle_circular_ring_ordering_and_physical_layout_test.json")
+    r875 = load("exp875_875exp_milestone_r1_s_prefix_noncircular_botanical_anatomy.json")
+    r876 = load("exp876_closed_72_stem_inventory_functional_cluster_structure.json")
+    r877 = load("exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1671,6 +1674,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightSevenTwoChi}}{{{r872['matrix_6x15_chi2']:.2f}}}",
         f"\\newcommand{{\\ExpEightSevenThreeOpen}}{{{r873['results']['OpenLatin_18x72x18_Table']['gates_passed']}}}",
         f"\\newcommand{{\\ExpEightSevenFourMantel}}{{{r874['rings']['R1_Prefix_18']['odd_even_mantel_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpEightSevenFiveWZero}}{{{r875['line_position']['w0_or']:.2f}}}",
+        f"\\newcommand{{\\ExpEightSevenSixOptK}}{{{r876['optimal_k']}}}",
+        f"\\newcommand{{\\ExpEightSevenSevenSaveDeg}}{{{r877['rotation_saving_deg']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

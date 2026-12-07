@@ -494,6 +494,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (870, 872, "derived_from", "6 Physical Label Classes x 15 Label-Specialized volvelle slots (chi2=119.24, p=2.2e-4): 14/15 slots are shared across Circular & Non-Circular diagrams (R1:s is the sole Non-Circular marker OR=0.08)"),
     (869, 873, "derived_from", "15c syllabic/morphemic instrument 5D ablation: Open-Class Celsus Latin mapped onto MS 408's exact 18x72x18 glyphs still fails 0/5 gates (74.99% <=L1) whereas Closed-72 + 1-Line Reset + Seam passes 5/5 (99.83%)"),
     (870, 874, "derived_from", "Physical circular ordering audit of R1 (18) & R3 (18): blind Odd->Even seam circle is strongly reproducible (R1 r=+0.781, R3 r=+0.560, p=0.001) yet strictly orthogonal to Label-vs-Prose specialization (p=0.56/0.39 NULL)"),
+    (872, 875, "derived_from", "875-Exp Milestone codex-wide anatomy of R1:s: universal Line-Initial (W_0 OR=6.84, p=2.1e-144) & Same-Stem Dry-Pole (86.4% vs 51.8%, OR=5.92, p=2.0e-56) opener while prose Bot==Baln+St (p=0.89 NULL)"),
+    (873, 876, "derived_from", "Closed-72 Ring-2 stem functional cluster sweep (K=2..12): peaks sharply at K*=4 (Silhouette=0.2685 = 2.18x Celsus Latin 0.1232, blind Odd->Even ARI=+0.2594, p=0.0020)"),
+    (874, 877, "synthesizes", "875-Exp Milestone blind rotational-cost audit on reconstructed 108-slot concentric volvelle: Odd-trained wheel saves -11.08 deg on 15,983 blind Even transitions (78.85 vs 89.93 deg null, z=-2.73, p=0.0005, 0/2000 beat; 60.0% <=90 deg)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

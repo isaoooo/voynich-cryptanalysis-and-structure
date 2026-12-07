@@ -802,6 +802,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r870 = load("exp870_870exp_milestone_label_vs_prose_108slot_sector_specialization.json")
     r872 = load("exp872_6_physical_label_classes_x_15_label_specialized_volvelle_slots.json")
     r874 = load("exp874_108slot_volvelle_circular_ring_ordering_and_physical_layout_test.json")
+    r875 = load("exp875_875exp_milestone_r1_s_prefix_noncircular_botanical_anatomy.json")
+    r876 = load("exp876_closed_72_stem_inventory_functional_cluster_structure.json")
+    r877 = load("exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2327,6 +2330,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp874_r3_odd_even_circular_mantel", "positive_claim", float(r874["rings"]["R3_Suffix_18"]["odd_even_mantel_p"])),
         ("exp874_r1_seam_circle_vs_label_or_null", "null_control", float(r874["rings"]["R1_Prefix_18"]["circ_lin_p_label_log_or"])),
         ("exp874_r3_seam_circle_vs_label_or_null", "null_control", float(r874["rings"]["R3_Suffix_18"]["circ_lin_p_label_log_or"])),
+        ("exp875_r1_s_prose_section_chi2", "positive_claim", float(r875["section_p"])),
+        ("exp875_r1_s_w0_line_initial_fisher", "positive_claim", float(r875["line_position"]["w0_p"])),
+        ("exp875_r1_s_same_stem_dry_pole_fisher", "positive_claim", float(r875["same_stem_d1"]["p"])),
+        ("exp876_closed72_k4_odd_even_ari_perm", "positive_claim", float(r876["optimal_ari_p"])),
+        ("exp877_blind_even_volvelle_rotation_cost_perm", "positive_claim", float(r877["rotation_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

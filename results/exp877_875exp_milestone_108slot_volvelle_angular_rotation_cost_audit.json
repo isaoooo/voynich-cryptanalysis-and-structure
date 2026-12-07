@@ -1,0 +1,199 @@
+{
+  "experiment": "Exp877_875Exp_Milestone_108Slot_Volvelle_Angular_Rotation_Cost_Audit",
+  "n_blind_even_transitions": 15983,
+  "odd_train_mean_deg": 77.91,
+  "blind_even_mean_deg": 78.85,
+  "random_ring_null_mean_deg": 89.93,
+  "rotation_saving_deg": 11.08,
+  "rotation_z": -2.73,
+  "rotation_p": 0.0005,
+  "local_arc_45deg_pct": 37.76,
+  "null_arc_45deg_pct": 27.76,
+  "local_arc_90deg_pct": 60.0,
+  "null_arc_90deg_pct": 50.05,
+  "annotated_r1_wheel_18": [
+    {
+      "slot": "<EMPTY>",
+      "angle_deg": 0.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "qo",
+      "angle_deg": 20.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "qok",
+      "angle_deg": 40.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "q",
+      "angle_deg": 60.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "ok",
+      "angle_deg": 80.0,
+      "sector": "LABEL_SPECIALIZED"
+    },
+    {
+      "slot": "ot",
+      "angle_deg": 100.0,
+      "sector": "LABEL_SPECIALIZED"
+    },
+    {
+      "slot": "che",
+      "angle_deg": 120.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "she",
+      "angle_deg": 140.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "ch",
+      "angle_deg": 160.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "a",
+      "angle_deg": 180.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "o",
+      "angle_deg": 200.0,
+      "sector": "LABEL_SPECIALIZED"
+    },
+    {
+      "slot": "y",
+      "angle_deg": 220.0,
+      "sector": "LABEL_SPECIALIZED"
+    },
+    {
+      "slot": "sh",
+      "angle_deg": 240.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "c",
+      "angle_deg": 260.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "cho",
+      "angle_deg": 280.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "da",
+      "angle_deg": 300.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "d",
+      "angle_deg": 320.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "s",
+      "angle_deg": 340.0,
+      "sector": "LABEL_SPECIALIZED"
+    }
+  ],
+  "annotated_r3_wheel_18": [
+    {
+      "slot": "y",
+      "angle_deg": 0.0,
+      "sector": "LABEL_SPECIALIZED"
+    },
+    {
+      "slot": "dy",
+      "angle_deg": 20.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "edy",
+      "angle_deg": 40.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "al",
+      "angle_deg": 60.0,
+      "sector": "LABEL_SPECIALIZED"
+    },
+    {
+      "slot": "ain",
+      "angle_deg": 80.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "l",
+      "angle_deg": 100.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "r",
+      "angle_deg": 120.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "ar",
+      "angle_deg": 140.0,
+      "sector": "LABEL_SPECIALIZED"
+    },
+    {
+      "slot": "<EMPTY>",
+      "angle_deg": 160.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "n",
+      "angle_deg": 180.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "in",
+      "angle_deg": 200.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "or",
+      "angle_deg": 220.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "iin",
+      "angle_deg": 240.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "ol",
+      "angle_deg": 260.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "hy",
+      "angle_deg": 280.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    },
+    {
+      "slot": "eey",
+      "angle_deg": 300.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "hey",
+      "angle_deg": 320.0,
+      "sector": "PROSE_SPECIALIZED"
+    },
+    {
+      "slot": "ey",
+      "angle_deg": 340.0,
+      "sector": "SHARED_OR_NEUTRAL"
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

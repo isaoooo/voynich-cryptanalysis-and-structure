@@ -1,0 +1,142 @@
+{
+  "experiment": "Exp876_Closed_72_Stem_Inventory_Functional_Cluster_Structure",
+  "optimal_k": 4,
+  "optimal_ms408_silhouette": 0.2685,
+  "optimal_latin_silhouette": 0.1232,
+  "optimal_odd_even_ari": 0.2594,
+  "optimal_ari_p": 0.002,
+  "k_sweep": [
+    {
+      "k": 2,
+      "ms408_silhouette": 0.2029,
+      "latin_silhouette": 0.1677,
+      "ms408_odd_even_ari": 0.0493,
+      "ms408_ari_p": 0.0818
+    },
+    {
+      "k": 3,
+      "ms408_silhouette": 0.2393,
+      "latin_silhouette": 0.1871,
+      "ms408_odd_even_ari": 0.0436,
+      "ms408_ari_p": 0.1617
+    },
+    {
+      "k": 4,
+      "ms408_silhouette": 0.2685,
+      "latin_silhouette": 0.1232,
+      "ms408_odd_even_ari": 0.2594,
+      "ms408_ari_p": 0.002
+    },
+    {
+      "k": 5,
+      "ms408_silhouette": 0.2396,
+      "latin_silhouette": 0.1212,
+      "ms408_odd_even_ari": 0.2489,
+      "ms408_ari_p": 0.002
+    },
+    {
+      "k": 6,
+      "ms408_silhouette": 0.2507,
+      "latin_silhouette": 0.1327,
+      "ms408_odd_even_ari": 0.2778,
+      "ms408_ari_p": 0.002
+    },
+    {
+      "k": 7,
+      "ms408_silhouette": 0.1741,
+      "latin_silhouette": 0.1369,
+      "ms408_odd_even_ari": 0.2443,
+      "ms408_ari_p": 0.002
+    },
+    {
+      "k": 8,
+      "ms408_silhouette": 0.1952,
+      "latin_silhouette": 0.1446,
+      "ms408_odd_even_ari": 0.245,
+      "ms408_ari_p": 0.002
+    },
+    {
+      "k": 9,
+      "ms408_silhouette": 0.2018,
+      "latin_silhouette": 0.1324,
+      "ms408_odd_even_ari": 0.1566,
+      "ms408_ari_p": 0.002
+    },
+    {
+      "k": 10,
+      "ms408_silhouette": 0.2187,
+      "latin_silhouette": 0.141,
+      "ms408_odd_even_ari": 0.1627,
+      "ms408_ari_p": 0.002
+    },
+    {
+      "k": 11,
+      "ms408_silhouette": 0.2205,
+      "latin_silhouette": 0.1504,
+      "ms408_odd_even_ari": 0.2089,
+      "ms408_ari_p": 0.002
+    },
+    {
+      "k": 12,
+      "ms408_silhouette": 0.2189,
+      "latin_silhouette": 0.1504,
+      "ms408_odd_even_ari": 0.2138,
+      "ms408_ari_p": 0.002
+    }
+  ],
+  "optimal_clusters": {
+    "C1": {
+      "n_stems": 2,
+      "sample_stems": [
+        "am",
+        "m"
+      ]
+    },
+    "C2": {
+      "n_stems": 39,
+      "sample_stems": [
+        "a",
+        "ai",
+        "ck",
+        "ckh",
+        "ct",
+        "cth",
+        "d",
+        "da",
+        "e",
+        "ed"
+      ]
+    },
+    "C3": {
+      "n_stems": 12,
+      "sample_stems": [
+        "c",
+        "ch",
+        "che",
+        "cho",
+        "kc",
+        "kch",
+        "oda",
+        "sh",
+        "tc",
+        "tch"
+      ]
+    },
+    "C4": {
+      "n_stems": 19,
+      "sample_stems": [
+        "al",
+        "ar",
+        "ee",
+        "eeo",
+        "ees",
+        "eo",
+        "eod",
+        "eos",
+        "f",
+        "kee"
+      ]
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}
