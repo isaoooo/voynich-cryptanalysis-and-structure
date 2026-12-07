@@ -646,6 +646,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (1017, 1019, "derived_from", "[Layer-4 Pivot] Left-18 Prefix Dial within-folio paragraph burstiness across 292 Stars paras: 11/18 prefixes bursty p<0.05 (ch 1.46x, ot 1.44x, a 1.36x, che 1.35x; O->E corr r=+0.156 p=0.055)"),
     (1017, 1020, "derived_from", "[1,020-Exp Milestone] Right-18 Suffix Dial across 5 domains (Zodiac 12m, Stars/HA/HB Modes, Labels): PC1=38.7%/PC2=24.4%, Zodiac<->Stars NULL (r=+0.228 p=0.36) & HA<->HB inverted (r=-0.505 p=0.033) -> multi-axis dial"),
     (1020, 1021, "synthesizes", "[Layer-4 Pivot Synthesis] Exports open machine-readable 86-slot 3-Independent-Dial Code Specification CSV (data/ms408_3dial_code_specification.csv) & verifies 14/14 zero-plaintext assertions (Exp1007-1020)"),
+    (1019, 1022, "derived_from", "[Layer-4 Pivot] Stars 292 paragraphs 42D clustering (Left-18 + Center-6 + Right-18): Between-Folio R2=21.6%-33.6%, within-folio demeaned paras vary continuously (weak K=4 Sil=0.031, z=+2.90, p=0.012 vs Folio Mode 0.191)"),
+    (1021, 1023, "derived_from", "[Layer-4 Pivot] Same-folio controlled Line-0 -> Own-Body preview across 272 Stars paras: Left-18 Prefix (+0.0442, p=8.0e-7) & Right-18 Suffix (+0.0298, p=3.2e-5) preview strongly, while Para-Length & C3 presence are 100% NULL"),
+    (1020, 1024, "narrows", "[Polarity Resolution & 226-Folio Map] Re-orienting Herbal-A & Herbal-B on Global 226f Right-18 PC1 flips Exp1020 r=-0.505 to r=+0.505 (p=0.033, 65.4 deg: D1 V:a pointed toward CurB in HA!), while BOTH remain orthogonal to Stars (r=-0.24/+0.07 NULL)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

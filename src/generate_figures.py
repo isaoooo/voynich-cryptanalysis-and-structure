@@ -28470,6 +28470,93 @@ def build_fig326_exp1019_1021(r1019: dict, r1020: dict, r1021: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig327_exp1022_1024(r1022: dict, r1023: dict, r1024: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 327: Stars 292-Para 42D Clustering (exp1022), Line-0 3-Dial Preview (exp1023) & 226-Folio Map + HA/HB Polarity Audit (exp1024)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 327 — Stars 292-Para 42D Clustering, Line-0 3-Dial Preview &amp; 226-Folio Map + HA/HB Polarity Audit</text>')
+    lines.append('  <text x="28" y="53" class="note">Within-folio paras are continuous (Sil=0.031); Line-0 previews Left-18 (p=8.0e-7) &amp; Right-18 (p=3.2e-5); HA&lt;-&gt;HB flips to r=+0.505 on Global PC1!</text>')
+
+    # Panel A (Top-Left): Exp1022 Stars 292 Paragraphs 42D Clustering (Raw vs Demeaned)
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1022: Stars 292 Paragraphs 42D Clustering</text>')
+    r2 = r1022["between_folio_r2_pct"]
+    lines.append(f'  <text x="38" y="109" class="note" style="font-size:5.9px">Between-Folio R2: Left-18={r2["left_prefix_18"]:.1f}% | Center-6={r2["center_class_6"]:.1f}% | Right-18={r2["right_suffix_18"]:.1f}%</text>')
+    for idx, row in enumerate(r1022["within_folio_demeaned_42d_k_sweep"]):
+        yb = 122 + idx * 28
+        bw = max(8, min(140, int(row["obs_sil"] / 0.06 * 140)))
+        col = "#16a34a" if row["p"] < 0.05 else "#94a3b8"
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.0px">Demeaned K={row["k"]}</text>')
+        lines.append(f'  <rect x="130" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{136+bw}" y="{yb+10}" class="val" style="font-size:5.7px;fill:#0f172a">Sil={row["obs_sil"]:.4f} vs {row["null_sil"]:.4f} (z={row["z"]:+.2f}, p={row["p"]:.4f})</text>')
+    lines.append('  <text x="38" y="264" class="note" style="font-size:5.8px">Weak within-folio clustering (Sil=0.031 vs Folio Mode 0.191): paras vary continuously inside each leaf!</text>')
+
+    # Panel B (Bottom-Left): Exp1023 Stars Line-0 -> Own-Body 3-Dial Preview
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1023: Line-0 Header -&gt; Own-Body 3-Dial Preview</text>')
+    pr = r1023["line0_to_body_3dial_preview"]
+    lines.append('  <text x="38" y="322" class="note" style="font-size:5.9px">Same-folio paired Wilcoxon (Own-Body cos minus Peer-Body cos, N=272 paras):</text>')
+    bars_b = [
+        ("Left-18 Prefix Dial", pr["Left_Prefix_18"], "#2563eb"),
+        ("Right-18 Suffix Dial", pr["Right_Suffix_18"], "#d97706"),
+        ("Center-6 Stem Class", pr["Center_Class_6"], "#16a34a"),
+    ]
+    for idx, (lbl, d, col) in enumerate(bars_b):
+        yb = 338 + idx * 34
+        bw = max(6, min(145, int(d["excess_cos"] / 0.05 * 145)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.0px">{lbl}</text>')
+        lines.append(f'  <rect x="156" y="{yb}" width="{bw}" height="13" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{162+bw}" y="{yb+10}" class="val" style="font-size:5.7px;fill:#0f172a">+{d["excess_cos"]:.4f} ({d["pct_positive"]:.1f}%+, p={d["wilcoxon_p"]:.1e})</text>')
+    lines.append('  <text x="38" y="460" class="note" style="font-size:5.8px">Null controls: Para-Length (p=0.32..0.93) &amp; C3 Header Presence (p=0.20..0.99) are 100% NULL!</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:5.8px">Line-0 previews Left-18 (p=8.0e-7) &amp; Right-18 (p=3.2e-5) into its own body beyond folio mode!</text>')
+
+    # Panel C (Right): Exp1024 All 226-Folio 3-Dial Map & Herbal-A vs Herbal-B Polarity Audit
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1024: 226-Folio 3-Dial Map &amp; HA/HB Polarity Audit</text>')
+    cm = r1024["codex_224f_3dial_pca"]
+    lines.append('  <text x="482" y="114" class="val" style="font-size:6.5px;fill:#0f172a">1. All 226 Folios Section R2 on 3-Dial PCA:</text>')
+    d_rows = [
+        ("Left-18 Prefix", cm["Left_Prefix_18"], "#2563eb"),
+        ("Center-6 Class", cm["Center_Class_6"], "#16a34a"),
+        ("Right-18 Suffix", cm["Right_Suffix_18"], "#d97706"),
+    ]
+    for idx, (lbl, d, col) in enumerate(d_rows):
+        yb = 124 + idx * 24
+        bw = max(8, min(125, int(d["pc1_section_r2_pct"] / 65.0 * 125)))
+        lines.append(f'  <text x="486" y="{yb+10}" class="axis" style="font-size:5.9px">{lbl}</text>')
+        lines.append(f'  <rect x="582" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{588+bw}" y="{yb+10}" class="val" style="font-size:5.6px;fill:#0f172a">PC1 R2={d["pc1_section_r2_pct"]:.1f}% | PC2 R2={d["pc2_section_r2_pct"]:.1f}%</text>')
+
+    pa = r1024["exp1020_herbal_ab_polarity_audit"]
+    lines.append('  <line x1="482" y1="204" x2="882" y2="204" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="224" class="val" style="font-size:6.8px;fill:#dc2626">2. Exp1020 Herbal-A vs Herbal-B Polarity Resolution:</text>')
+    p_rows = [
+        ("Pole A (D1 V:a/V:e)", pa["pole_A_D1_va_ve"]["r"], pa["pole_A_D1_va_ve"]["p"], "#dc2626"),
+        ("Pole B (Global PC1)", pa["pole_B_global_224f_PC1"]["r"], pa["pole_B_global_224f_PC1"]["p"], "#16a34a"),
+        ("Pole C (Stars Proj)", pa["pole_C_stars_proj"]["r"], pa["pole_C_stars_proj"]["p"], "#dc2626"),
+        ("HA vs Stars (PC1)", pa["ha_vs_stars_under_pc1"]["r"], pa["ha_vs_stars_under_pc1"]["p"], "#64748b"),
+        ("HB vs Stars (PC1)", pa["hb_vs_stars_under_pc1"]["r"], pa["hb_vs_stars_under_pc1"]["p"], "#64748b"),
+    ]
+    for idx, (lbl, rv, pv, col) in enumerate(p_rows):
+        yb = 236 + idx * 24
+        bw = max(6, min(105, int(abs(rv) / 0.6 * 105)))
+        lines.append(f'  <text x="486" y="{yb+10}" class="axis" style="font-size:5.9px">{lbl}</text>')
+        lines.append(f'  <rect x="606" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{612+bw}" y="{yb+10}" class="val" style="font-size:5.6px;fill:#0f172a">r={rv:+.3f} (p={pv:.3f})</text>')
+
+    lines.append('  <line x1="482" y1="364" x2="882" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="384" class="val" style="font-size:6.5px;fill:#16a34a">Resolved Polarity + Multi-Axis Finding:</text>')
+    lines.append('  <text x="486" y="402" class="axis" style="font-size:5.9px;fill:#0f172a">• On Global CurA&lt;-&gt;B PC1, HA &amp; HB align POSITIVELY (r=+0.505, 65 deg):</text>')
+    lines.append('  <text x="486" y="417" class="axis" style="font-size:5.9px;fill:#0f172a">  the Exp1020 minus sign came from D1(V:a) pointing toward CurB in HA!</text>')
+    lines.append('  <text x="486" y="433" class="axis" style="font-size:5.9px;fill:#0f172a">• Yet BOTH HA &amp; HB remain orthogonal to Stars (r=-0.24/+0.07 NULL).</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,024 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.207.0 (Exp1022-1024, Fig. 327): 292-Para 42D Clustering, Line-0 3-Dial Preview &amp; 226-Folio Map + Polarity Audit.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -29480,6 +29567,9 @@ def generate_figures() -> list[Path]:
     r1019 = json.loads((RESULTS_DIR / "exp1019_left_prefix_dial_18_within_paragraph_topic_clusters_stars.json").read_text(encoding="utf-8"))
     r1020 = json.loads((RESULTS_DIR / "exp1020_1020exp_milestone_right_suffix_dial_18_zodiac_vs_bifolium_modes_alignment.json").read_text(encoding="utf-8"))
     r1021 = json.loads((RESULTS_DIR / "exp1021_layer4_pivot_3independent_dial_code_specification_and_atlas_export.json").read_text(encoding="utf-8"))
+    r1022 = json.loads((RESULTS_DIR / "exp1022_stars_292_paragraphs_3dial_state_clustering_discrete_vs_continuous.json").read_text(encoding="utf-8"))
+    r1023 = json.loads((RESULTS_DIR / "exp1023_stars_line0_header_to_body_3dial_preview_and_paragraph_length_audit.json").read_text(encoding="utf-8"))
+    r1024 = json.loads((RESULTS_DIR / "exp1024_all_224_folios_3dial_coordinate_map_herbal_ab_polarity_audit_and_viewer_sync.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -29808,6 +29898,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig324_exp1013_1015_wrapper_2bit_freedom_forbidden_cells_and_codex_2dial.svg", build_fig324_exp1013_1015(r1013, r1014, r1015)),
         (FIGURES_DIR / "fig325_exp1016_1018_325fig_milestone_wrapper_coherence_pref_suf_and_8d_closure.svg", build_fig325_exp1016_1018(r1016, r1017, r1018)),
         (FIGURES_DIR / "fig326_exp1019_1021_1020exp_milestone_left18_right18_and_3dial_86slot_spec.svg", build_fig326_exp1019_1021(r1019, r1020, r1021)),
+        (FIGURES_DIR / "fig327_exp1022_1024_stars_42d_paras_line0_3dial_preview_and_polarity_audit.svg", build_fig327_exp1022_1024(r1022, r1023, r1024)),
     ]
     written = []
     for path, content in outputs:

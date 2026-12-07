@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1021,
+  "n_experiments_indexed": 1024,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -28319,6 +28319,87 @@
       "title": "Exp1021_Layer4_Pivot_3Independent_Dial_Code_Specification_and_Atlas_Export",
       "headline": "Exp1021 (Layer-4 Pivot Synthesis & Open Code-Table Export) Machine-Readable 3-Independent-Dial Code Specification (Left-18 x Center-50 x Right-18 = 86 Slots)",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 1022,
+      "exp_id": "Exp1022",
+      "script": "src/exp1022_stars_292_paragraphs_3dial_state_clustering_discrete_vs_continuous.py",
+      "result_json": "results/exp1022_stars_292_paragraphs_3dial_state_clustering_discrete_vs_continuous.json",
+      "figure": "Fig. 327",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp1022_Stars_292_Paragraphs_3Dial_State_Clustering_Discrete_vs_Continuous",
+      "headline": "Exp1022 (Layer-4 Pivot — 3-Dial Paragraph Decoding Probe) Stars All 292 Paragraphs 42D 3-Dial State Clustering (Raw vs Within-Folio Demeaned).",
+      "fdr_tests": [
+        {
+          "test_id": "exp1022_stars_demeaned_42d_k4_sil_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0123,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1023,
+      "exp_id": "Exp1023",
+      "script": "src/exp1023_stars_line0_header_to_body_3dial_preview_and_paragraph_length_audit.py",
+      "result_json": "results/exp1023_stars_line0_header_to_body_3dial_preview_and_paragraph_length_audit.json",
+      "figure": "Fig. 327",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp1023_Stars_Line0_Header_to_Body_3Dial_Preview_and_Paragraph_Length_Audit",
+      "headline": "Exp1023 (Layer-4 Pivot — 3-Dial Line-0 Header-to-Body Preview & Paragraph-Length Audit) Which of the 3 Independent Dials (Left-18 Prefix, Center-6 Stem Class, Right-18 Suffix) Does",
+      "fdr_tests": [
+        {
+          "test_id": "exp1023_line0_to_body_left18_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 7.996e-07,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1023_line0_to_body_right18_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 3.232e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1023_line0_c3_vs_body_c4_null",
+          "role": "null_control",
+          "raw_p": 0.987,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1024,
+      "exp_id": "Exp1024",
+      "script": "src/exp1024_all_224_folios_3dial_coordinate_map_herbal_ab_polarity_audit_and_viewer_sync.py",
+      "result_json": "results/exp1024_all_224_folios_3dial_coordinate_map_herbal_ab_polarity_audit_and_viewer_sync.json",
+      "figure": "Fig. 327",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp1024_All_224_Folios_3Dial_Coordinate_Map_and_HerbalAB_Polarity_Audit",
+      "headline": "Exp1024 (Layer-4 Pivot — Full 224-Folio 3-Dial Coordinate Map & Exp1020 Herbal-A vs Herbal-B Polarity Audit) 1. Direct Polarity Audit of Exp1020's Herbal-A vs Herbal-B Mode Inversion (r = -0.505)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1024_herbalA_vs_herbalB_global_pc1_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.03269,
+          "survives_fdr_005": true
+        }
+      ]
     }
   ]
 }

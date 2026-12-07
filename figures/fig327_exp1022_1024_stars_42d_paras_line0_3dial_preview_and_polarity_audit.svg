@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 327: Stars 292-Para 42D Clustering (exp1022), Line-0 3-Dial Preview (exp1023) &amp; 226-Folio Map + HA/HB Polarity Audit (exp1024)">
+  <title>Figure 327: Stars 292-Para 42D Clustering (exp1022), Line-0 3-Dial Preview (exp1023) &amp; 226-Folio Map + HA/HB Polarity Audit (exp1024)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 327 — Stars 292-Para 42D Clustering, Line-0 3-Dial Preview &amp; 226-Folio Map + HA/HB Polarity Audit</text>
+  <text x="28" y="53" class="note">Within-folio paras are continuous (Sil=0.031); Line-0 previews Left-18 (p=8.0e-7) &amp; Right-18 (p=3.2e-5); HA&lt;-&gt;HB flips to r=+0.505 on Global PC1!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1022: Stars 292 Paragraphs 42D Clustering</text>
+  <text x="38" y="109" class="note" style="font-size:5.9px">Between-Folio R2: Left-18=24.9% | Center-6=33.6% | Right-18=21.6%</text>
+  <text x="38" y="132" class="axis" style="font-size:6.0px">Demeaned K=2</text>
+  <rect x="130" y="122" width="80" height="12" rx="2" fill="#94a3b8"/>
+  <text x="216" y="132" class="val" style="font-size:5.7px;fill:#0f172a">Sil=0.0344 vs 0.0284 (z=+0.29, p=0.2346)</text>
+  <text x="38" y="160" class="axis" style="font-size:6.0px">Demeaned K=3</text>
+  <rect x="130" y="150" width="78" height="12" rx="2" fill="#16a34a"/>
+  <text x="214" y="160" class="val" style="font-size:5.7px;fill:#0f172a">Sil=0.0335 vs 0.0163 (z=+2.16, p=0.0494)</text>
+  <text x="38" y="188" class="axis" style="font-size:6.0px">Demeaned K=4</text>
+  <rect x="130" y="178" width="71" height="12" rx="2" fill="#16a34a"/>
+  <text x="207" y="188" class="val" style="font-size:5.7px;fill:#0f172a">Sil=0.0306 vs 0.0119 (z=+2.90, p=0.0123)</text>
+  <text x="38" y="216" class="axis" style="font-size:6.0px">Demeaned K=5</text>
+  <rect x="130" y="206" width="56" height="12" rx="2" fill="#16a34a"/>
+  <text x="192" y="216" class="val" style="font-size:5.7px;fill:#0f172a">Sil=0.0243 vs 0.0098 (z=+2.59, p=0.0247)</text>
+  <text x="38" y="264" class="note" style="font-size:5.8px">Weak within-folio clustering (Sil=0.031 vs Folio Mode 0.191): paras vary continuously inside each leaf!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1023: Line-0 Header -&gt; Own-Body 3-Dial Preview</text>
+  <text x="38" y="322" class="note" style="font-size:5.9px">Same-folio paired Wilcoxon (Own-Body cos minus Peer-Body cos, N=272 paras):</text>
+  <text x="38" y="348" class="axis" style="font-size:6.0px">Left-18 Prefix Dial</text>
+  <rect x="156" y="338" width="128" height="13" rx="2" fill="#2563eb"/>
+  <text x="290" y="348" class="val" style="font-size:5.7px;fill:#0f172a">+0.0442 (62.9%+, p=8.0e-07)</text>
+  <text x="38" y="382" class="axis" style="font-size:6.0px">Right-18 Suffix Dial</text>
+  <rect x="156" y="372" width="86" height="13" rx="2" fill="#d97706"/>
+  <text x="248" y="382" class="val" style="font-size:5.7px;fill:#0f172a">+0.0298 (62.5%+, p=3.2e-05)</text>
+  <text x="38" y="416" class="axis" style="font-size:6.0px">Center-6 Stem Class</text>
+  <rect x="156" y="406" width="9" height="13" rx="2" fill="#16a34a"/>
+  <text x="171" y="416" class="val" style="font-size:5.7px;fill:#0f172a">+0.0033 (62.5%+, p=1.4e-02)</text>
+  <text x="38" y="460" class="note" style="font-size:5.8px">Null controls: Para-Length (p=0.32..0.93) &amp; C3 Header Presence (p=0.20..0.99) are 100% NULL!</text>
+  <text x="38" y="476" class="note" style="font-size:5.8px">Line-0 previews Left-18 (p=8.0e-7) &amp; Right-18 (p=3.2e-5) into its own body beyond folio mode!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1024: 226-Folio 3-Dial Map &amp; HA/HB Polarity Audit</text>
+  <text x="482" y="114" class="val" style="font-size:6.5px;fill:#0f172a">1. All 226 Folios Section R2 on 3-Dial PCA:</text>
+  <text x="486" y="134" class="axis" style="font-size:5.9px">Left-18 Prefix</text>
+  <rect x="582" y="124" width="95" height="11" rx="2" fill="#2563eb"/>
+  <text x="683" y="134" class="val" style="font-size:5.6px;fill:#0f172a">PC1 R2=49.6% | PC2 R2=57.5%</text>
+  <text x="486" y="158" class="axis" style="font-size:5.9px">Center-6 Class</text>
+  <rect x="582" y="148" width="91" height="11" rx="2" fill="#16a34a"/>
+  <text x="679" y="158" class="val" style="font-size:5.6px;fill:#0f172a">PC1 R2=47.5% | PC2 R2=4.7%</text>
+  <text x="486" y="182" class="axis" style="font-size:5.9px">Right-18 Suffix</text>
+  <rect x="582" y="172" width="81" height="11" rx="2" fill="#d97706"/>
+  <text x="669" y="182" class="val" style="font-size:5.6px;fill:#0f172a">PC1 R2=42.4% | PC2 R2=18.7%</text>
+  <line x1="482" y1="204" x2="882" y2="204" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="224" class="val" style="font-size:6.8px;fill:#dc2626">2. Exp1020 Herbal-A vs Herbal-B Polarity Resolution:</text>
+  <text x="486" y="246" class="axis" style="font-size:5.9px">Pole A (D1 V:a/V:e)</text>
+  <rect x="606" y="236" width="88" height="11" rx="2" fill="#dc2626"/>
+  <text x="700" y="246" class="val" style="font-size:5.6px;fill:#0f172a">r=-0.505 (p=0.033)</text>
+  <text x="486" y="270" class="axis" style="font-size:5.9px">Pole B (Global PC1)</text>
+  <rect x="606" y="260" width="88" height="11" rx="2" fill="#16a34a"/>
+  <text x="700" y="270" class="val" style="font-size:5.6px;fill:#0f172a">r=+0.505 (p=0.033)</text>
+  <text x="486" y="294" class="axis" style="font-size:5.9px">Pole C (Stars Proj)</text>
+  <rect x="606" y="284" width="88" height="11" rx="2" fill="#dc2626"/>
+  <text x="700" y="294" class="val" style="font-size:5.6px;fill:#0f172a">r=-0.505 (p=0.033)</text>
+  <text x="486" y="318" class="axis" style="font-size:5.9px">HA vs Stars (PC1)</text>
+  <rect x="606" y="308" width="41" height="11" rx="2" fill="#64748b"/>
+  <text x="653" y="318" class="val" style="font-size:5.6px;fill:#0f172a">r=-0.238 (p=0.341)</text>
+  <text x="486" y="342" class="axis" style="font-size:5.9px">HB vs Stars (PC1)</text>
+  <rect x="606" y="332" width="12" height="11" rx="2" fill="#64748b"/>
+  <text x="624" y="342" class="val" style="font-size:5.6px;fill:#0f172a">r=+0.071 (p=0.779)</text>
+  <line x1="482" y1="364" x2="882" y2="364" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="384" class="val" style="font-size:6.5px;fill:#16a34a">Resolved Polarity + Multi-Axis Finding:</text>
+  <text x="486" y="402" class="axis" style="font-size:5.9px;fill:#0f172a">• On Global CurA&lt;-&gt;B PC1, HA &amp; HB align POSITIVELY (r=+0.505, 65 deg):</text>
+  <text x="486" y="417" class="axis" style="font-size:5.9px;fill:#0f172a">  the Exp1020 minus sign came from D1(V:a) pointing toward CurB in HA!</text>
+  <text x="486" y="433" class="axis" style="font-size:5.9px;fill:#0f172a">• Yet BOTH HA &amp; HB remain orthogonal to Stars (r=-0.24/+0.07 NULL).</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,024 experiments).</text>
+  <text x="28" y="505" class="note">v15.207.0 (Exp1022-1024, Fig. 327): 292-Para 42D Clustering, Line-0 3-Dial Preview &amp; 226-Folio Map + Polarity Audit.</text>
+</svg>

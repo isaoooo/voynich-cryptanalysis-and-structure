@@ -893,6 +893,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1017 = load("exp1017_prefix_dial_vs_suffix_dial_independence_and_information_role_split.json")
     r1019 = load("exp1019_left_prefix_dial_18_within_paragraph_topic_clusters_stars.json")
     r1020 = load("exp1020_1020exp_milestone_right_suffix_dial_18_zodiac_vs_bifolium_modes_alignment.json")
+    r1022 = load("exp1022_stars_292_paragraphs_3dial_state_clustering_discrete_vs_continuous.json")
+    r1023 = load("exp1023_stars_line0_header_to_body_3dial_preview_and_paragraph_length_audit.json")
+    r1024 = load("exp1024_all_224_folios_3dial_coordinate_map_herbal_ab_polarity_audit_and_viewer_sync.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2597,6 +2600,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1019_left18_ot_within_folio_para_burst_perm", "positive_claim", float(r1019["prefix_burstiness_ranked"][1]["perm_p"])),
         ("exp1020_right18_zodiac_vs_stars_1d_null", "null_control", float(r1020["pairwise_alignments"][0]["p_value"])),
         ("exp1020_right18_herbalA_vs_herbalB_inv_spearman", "positive_claim", float(r1020["pairwise_alignments"][7]["p_value"])),
+        ("exp1022_stars_demeaned_42d_k4_sil_perm", "positive_claim", float(r1022["within_folio_demeaned_42d_k_sweep"][2]["p"])),
+        ("exp1023_line0_to_body_left18_wilcoxon", "positive_claim", float(r1023["line0_to_body_3dial_preview"]["Left_Prefix_18"]["wilcoxon_p"])),
+        ("exp1023_line0_to_body_right18_wilcoxon", "positive_claim", float(r1023["line0_to_body_3dial_preview"]["Right_Suffix_18"]["wilcoxon_p"])),
+        ("exp1023_line0_c3_vs_body_c4_null", "null_control", float(r1023["c3_header_presence_vs_body_p"]["center_c4_p"])),
+        ("exp1024_herbalA_vs_herbalB_global_pc1_spearman", "positive_claim", float(r1024["exp1020_herbal_ab_polarity_audit"]["pole_B_global_224f_PC1"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

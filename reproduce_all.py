@@ -1037,6 +1037,9 @@ from exp1018_325fig_milestone_two_dial_factorized_combinatorial_code_8d_closure 
 from exp1019_left_prefix_dial_18_within_paragraph_topic_clusters_stars import run_exp1019
 from exp1020_1020exp_milestone_right_suffix_dial_18_zodiac_vs_bifolium_modes_alignment import run_exp1020
 from exp1021_layer4_pivot_3independent_dial_code_specification_and_atlas_export import run_exp1021
+from exp1022_stars_292_paragraphs_3dial_state_clustering_discrete_vs_continuous import run_exp1022
+from exp1023_stars_line0_header_to_body_3dial_preview_and_paragraph_length_audit import run_exp1023
+from exp1024_all_224_folios_3dial_coordinate_map_herbal_ab_polarity_audit_and_viewer_sync import run_exp1024
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2085,6 +2088,9 @@ def main():
     r1019 = run_exp1019()
     r1020 = run_exp1020()
     r1021 = run_exp1021()
+    r1022 = run_exp1022()
+    r1023 = run_exp1023()
+    r1024 = run_exp1024()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3316,6 +3322,9 @@ def main():
             "exp1019_n_sig_bursty_prefixes": r1019["n_sig_bursty_prefixes_p05"],
             "exp1020_right18_pc1_pct": r1020["pca_var_explained_pct"][0],
             "exp1021_3dial_slots_exported": r1021["n_slots_exported"],
+            "exp1022_demeaned_k4_sil": r1022["within_folio_demeaned_42d_k_sweep"][2]["obs_sil"],
+            "exp1023_line0_left18_p": r1023["line0_to_body_3dial_preview"]["Left_Prefix_18"]["wilcoxon_p"],
+            "exp1024_ha_hb_global_pc1_r": r1024["exp1020_herbal_ab_polarity_audit"]["pole_B_global_224f_PC1"]["r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

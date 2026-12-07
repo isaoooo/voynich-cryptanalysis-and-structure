@@ -1,5 +1,5 @@
 {
-  "version": "15.206.0",
+  "version": "15.207.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1209,6 +1209,9 @@
     "exp1019_n_sig_bursty_prefixes": 11,
     "exp1020_right18_pc1_pct": 38.7,
     "exp1021_3dial_slots_exported": 86,
-    "audit_positive_claims_surviving_bh_fdr_005": 1196
+    "exp1022_demeaned_k4_sil": 0.0306,
+    "exp1023_line0_left18_p": 8e-07,
+    "exp1024_ha_hb_global_pc1_r": 0.505,
+    "audit_positive_claims_surviving_bh_fdr_005": 1200
   }
 }

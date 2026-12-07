@@ -1,0 +1,182 @@
+{
+  "experiment": "Exp1024_All_224_Folios_3Dial_Coordinate_Map_and_HerbalAB_Polarity_Audit",
+  "n_folios": 226,
+  "codex_224f_3dial_pca": {
+    "Left_Prefix_18": {
+      "pc1_var_pct": 22.3,
+      "pc2_var_pct": 13.3,
+      "pc1_section_r2_pct": 49.6,
+      "pc2_section_r2_pct": 57.5
+    },
+    "Center_Class_6": {
+      "pc1_var_pct": 34.5,
+      "pc2_var_pct": 19.1,
+      "pc1_section_r2_pct": 47.5,
+      "pc2_section_r2_pct": 4.7
+    },
+    "Right_Suffix_18": {
+      "pc1_var_pct": 17.9,
+      "pc2_var_pct": 11.4,
+      "pc1_section_r2_pct": 42.4,
+      "pc2_section_r2_pct": 18.7
+    }
+  },
+  "exp1020_herbal_ab_polarity_audit": {
+    "herbal_a_clusters": {
+      "n_c1": 59,
+      "n_c2": 36,
+      "c1_d1_va_pct": 30.2,
+      "c2_d1_va_pct": 45.4,
+      "c1_pc1": 2.037,
+      "c2_pc1": 1.176,
+      "sign_d1": 1,
+      "sign_pc1": -1,
+      "sign_stars": 1
+    },
+    "herbal_b_clusters": {
+      "n_c1": 14,
+      "n_c2": 18,
+      "c1_d1_va_pct": 36.0,
+      "c2_d1_va_pct": 20.1,
+      "c1_pc1": -0.628,
+      "c2_pc1": -2.0,
+      "sign_d1": -1,
+      "sign_pc1": -1,
+      "sign_stars": -1
+    },
+    "pole_A_D1_va_ve": {
+      "r": -0.5046,
+      "p": 0.03269
+    },
+    "pole_B_global_224f_PC1": {
+      "r": 0.5046,
+      "p": 0.03269,
+      "cos": 0.416,
+      "angle_deg": 65.4
+    },
+    "pole_C_stars_proj": {
+      "r": -0.5046,
+      "p": 0.03269
+    },
+    "ha_vs_stars_under_pc1": {
+      "r": -0.2384,
+      "p": 0.3408
+    },
+    "hb_vs_stars_under_pc1": {
+      "r": 0.0712,
+      "p": 0.7789
+    },
+    "verdict": "GENUINELY_DISTINCT_OR_INVERTED_AXES",
+    "suffix_18_comparison": [
+      {
+        "suffix": "ain",
+        "HA_pc1_log2_or": 0.3,
+        "HB_pc1_log2_or": 1.26,
+        "Stars_log2_or": -0.79
+      },
+      {
+        "suffix": "al",
+        "HA_pc1_log2_or": -1.26,
+        "HB_pc1_log2_or": -0.79,
+        "Stars_log2_or": -0.08
+      },
+      {
+        "suffix": "ar",
+        "HA_pc1_log2_or": -1.82,
+        "HB_pc1_log2_or": 0.49,
+        "Stars_log2_or": 0.25
+      },
+      {
+        "suffix": "dy",
+        "HA_pc1_log2_or": -0.3,
+        "HB_pc1_log2_or": -0.71,
+        "Stars_log2_or": 0.27
+      },
+      {
+        "suffix": "edy",
+        "HA_pc1_log2_or": -3.95,
+        "HB_pc1_log2_or": -1.19,
+        "Stars_log2_or": -0.53
+      },
+      {
+        "suffix": "eey",
+        "HA_pc1_log2_or": -0.07,
+        "HB_pc1_log2_or": 0.03,
+        "Stars_log2_or": -0.44
+      },
+      {
+        "suffix": "ey",
+        "HA_pc1_log2_or": -0.41,
+        "HB_pc1_log2_or": -2.13,
+        "Stars_log2_or": -1.75
+      },
+      {
+        "suffix": "hey",
+        "HA_pc1_log2_or": 0.11,
+        "HB_pc1_log2_or": -0.56,
+        "Stars_log2_or": -0.24
+      },
+      {
+        "suffix": "hy",
+        "HA_pc1_log2_or": 0.83,
+        "HB_pc1_log2_or": -0.19,
+        "Stars_log2_or": -0.37
+      },
+      {
+        "suffix": "iin",
+        "HA_pc1_log2_or": 0.58,
+        "HB_pc1_log2_or": 1.45,
+        "Stars_log2_or": 1.18
+      },
+      {
+        "suffix": "in",
+        "HA_pc1_log2_or": 1.19,
+        "HB_pc1_log2_or": 0.73,
+        "Stars_log2_or": -0.37
+      },
+      {
+        "suffix": "l",
+        "HA_pc1_log2_or": -0.94,
+        "HB_pc1_log2_or": 0.83,
+        "Stars_log2_or": 0.16
+      },
+      {
+        "suffix": "n",
+        "HA_pc1_log2_or": 0.9,
+        "HB_pc1_log2_or": 1.72,
+        "Stars_log2_or": -1.93
+      },
+      {
+        "suffix": "ol",
+        "HA_pc1_log2_or": -0.73,
+        "HB_pc1_log2_or": -1.4,
+        "Stars_log2_or": 0.49
+      },
+      {
+        "suffix": "or",
+        "HA_pc1_log2_or": 0.07,
+        "HB_pc1_log2_or": 0.79,
+        "Stars_log2_or": 0.47
+      },
+      {
+        "suffix": "r",
+        "HA_pc1_log2_or": -0.29,
+        "HB_pc1_log2_or": 0.57,
+        "Stars_log2_or": 1.05
+      },
+      {
+        "suffix": "y",
+        "HA_pc1_log2_or": 0.68,
+        "HB_pc1_log2_or": -0.36,
+        "Stars_log2_or": -0.32
+      },
+      {
+        "suffix": "BARE",
+        "HA_pc1_log2_or": -0.27,
+        "HB_pc1_log2_or": 0.06,
+        "Stars_log2_or": 0.24
+      }
+    ]
+  },
+  "plaintext_words_claimed": 0
+}

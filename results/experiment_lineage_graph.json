@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1021,
-  "n_edges": 1545,
+  "n_nodes": 1024,
+  "n_edges": 1548,
   "status_counts": {
     "refuted": 48,
-    "supported": 871,
+    "supported": 874,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1193,
+    "derived_from": 1195,
     "refutes": 22,
     "synthesizes": 276,
-    "narrows": 54
+    "narrows": 55
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -34882,7 +34882,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1022",
+          "exp_num": 1022,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1020",
@@ -34917,6 +34923,11 @@
           "exp_id": "Exp1021",
           "exp_num": 1021,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1024",
+          "exp_num": 1024,
+          "relation": "narrows"
         }
       ]
     },
@@ -34944,6 +34955,81 @@
           "exp_id": "Exp1020",
           "exp_num": 1020,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1023",
+          "exp_num": 1023,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1022",
+      "exp_num": 1022,
+      "title": "Exp1022_Stars_292_Paragraphs_3Dial_State_Clustering_Discrete_vs_Continuous",
+      "headline": "Exp1022 (Layer-4 Pivot — 3-Dial Paragraph Decoding Probe) Stars All 292 Paragraphs 42D 3-Dial State Clustering (Raw vs Within-Folio Demeaned).",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 327",
+      "script": "src/exp1022_stars_292_paragraphs_3dial_state_clustering_discrete_vs_continuous.py",
+      "parents": [
+        {
+          "exp_id": "Exp1019",
+          "exp_num": 1019,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1023",
+      "exp_num": 1023,
+      "title": "Exp1023_Stars_Line0_Header_to_Body_3Dial_Preview_and_Paragraph_Length_Audit",
+      "headline": "Exp1023 (Layer-4 Pivot — 3-Dial Line-0 Header-to-Body Preview & Paragraph-Length Audit) Which of the 3 Independent Dials (Left-18 Prefix, Center-6 Stem Class, Right-18 Suffix) Does",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 327",
+      "script": "src/exp1023_stars_line0_header_to_body_3dial_preview_and_paragraph_length_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1021",
+          "exp_num": 1021,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1024",
+      "exp_num": 1024,
+      "title": "Exp1024_All_224_Folios_3Dial_Coordinate_Map_and_HerbalAB_Polarity_Audit",
+      "headline": "Exp1024 (Layer-4 Pivot — Full 224-Folio 3-Dial Coordinate Map & Exp1020 Herbal-A vs Herbal-B Polarity Audit) 1. Direct Polarity Audit of Exp1020's Herbal-A vs Herbal-B Mode Inversion (r = -0.505)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 327",
+      "script": "src/exp1024_all_224_folios_3dial_coordinate_map_herbal_ab_polarity_audit_and_viewer_sync.py",
+      "parents": [
+        {
+          "exp_id": "Exp1020",
+          "exp_num": 1020,
+          "relation": "narrows"
         }
       ],
       "children": []
@@ -48847,12 +48933,39 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1019",
+      "target": "Exp1022",
+      "source_num": 1019,
+      "target_num": 1022,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Stars 292 paragraphs 42D clustering (Left-18 + Center-6 + Right-18): Between-Folio R2=21.6%-33.6%, within-folio demeaned paras vary continuously (weak K=4 Sil=0.031, z=+2.90, p=0.012 vs Folio Mode 0.191)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp1020",
       "target": "Exp1021",
       "source_num": 1020,
       "target_num": 1021,
       "relation": "synthesizes",
       "note": "[Layer-4 Pivot Synthesis] Exports open machine-readable 86-slot 3-Independent-Dial Code Specification CSV (data/ms408_3dial_code_specification.csv) & verifies 14/14 zero-plaintext assertions (Exp1007-1020)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1020",
+      "target": "Exp1024",
+      "source_num": 1020,
+      "target_num": 1024,
+      "relation": "narrows",
+      "note": "[Polarity Resolution & 226-Folio Map] Re-orienting Herbal-A & Herbal-B on Global 226f Right-18 PC1 flips Exp1020 r=-0.505 to r=+0.505 (p=0.033, 65.4 deg: D1 V:a pointed toward CurB in HA!), while BOTH remain orthogonal to Stars (r=-0.24/+0.07 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1021",
+      "target": "Exp1023",
+      "source_num": 1021,
+      "target_num": 1023,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Same-folio controlled Line-0 -> Own-Body preview across 272 Stars paras: Left-18 Prefix (+0.0442, p=8.0e-7) & Right-18 Suffix (+0.0298, p=3.2e-5) preview strongly, while Para-Length & C3 presence are 100% NULL",
       "evidence_source": "curated"
     }
   ]
