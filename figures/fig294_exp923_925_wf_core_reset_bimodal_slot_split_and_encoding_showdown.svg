@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 294: Within-Folio Core Seam Reset (Exp923), Bimodal Edge-Payload Dissociation (Exp924) &amp; 5-Model Encoding Showdown (Exp925)">
+  <title>Fig. 294: Within-Folio Core Seam Reset (Exp923), Bimodal Edge-Payload Dissociation (Exp924) &amp; 5-Model Encoding Showdown (Exp925)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 294 — Within-Folio Core Reset (Exp923), Bimodal Core Slot Split (Exp924) &amp; 5-Model Encoding Showdown (Exp925)</text>
+  <text x="28" y="54" class="subtitle">Folio-Demeaning Restores Core Wrap Reset (p=0.157); Rare Lev&gt;=2 Core Packs Line Edges &amp; Line-0 (OR=3.51/3.06); Lossy Collapse #1 Yet Short</text>
+  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp923: Within-Folio Demeaned InLine MI &amp; Wrap Reset</text>
+  <text x="38" y="122" class="axis" style="font-size:7.0px">Raw (WF-Demeaned)</text>
+  <rect x="160" y="110" width="155" height="16" rx="2" fill="#64748b"/>
+  <text x="321" y="122" class="val" style="font-size:6.5px;fill:#64748b">100.0% InLine | Wrap -0.5% (p=0.59)</text>
+  <text x="38" y="156" class="axis" style="font-size:7.0px">7-Buf Stripped</text>
+  <rect x="160" y="144" width="93" height="16" rx="2" fill="#2563eb"/>
+  <text x="259" y="156" class="val" style="font-size:6.5px;fill:#2563eb">60.6% InLine | Wrap +0.9% (p=0.33)</text>
+  <text x="38" y="190" class="axis" style="font-size:7.0px">Pure Core 18x18</text>
+  <rect x="160" y="178" width="38" height="16" rx="2" fill="#dc2626"/>
+  <text x="204" y="190" class="val" style="font-size:6.5px;fill:#dc2626">25.1% InLine | Wrap +12.5% (p=0.16)</text>
+  <text x="38" y="232" class="axis" style="font-size:6.8px;fill:#0f172a">• Core -e-&gt;e- Wrap lift drops 1.315x -&gt; 0.902x (InLine 1.278x).</text>
+  <text x="38" y="252" class="note" style="font-size:6.6px">Exp920 +21.6% wrap was dialect mixing; 25.1% local core seam (z=+46.2) survives in-folio!</text>
+  <rect x="24" y="285" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="307" class="subtitle" style="font-size:9.2px">B. Exp924: Top-50 Carrier (76.4%) vs Rare-Tail Payload (23.6%)</text>
+  <text x="38" y="340" class="axis" style="font-size:7.0px">W_0 (Line Start)</text>
+  <rect x="150" y="324" width="32" height="12" rx="2" fill="#64748b"/>
+  <text x="188" y="334" class="val" style="font-size:6.4px;fill:#64748b">Top50 9.3%</text>
+  <rect x="150" y="339" width="91" height="12" rx="2" fill="#dc2626"/>
+  <text x="247" y="349" class="val" style="font-size:6.4px;fill:#dc2626">Rare Lev&gt;=2 26.5% (OR=3.51)</text>
+  <text x="38" y="382" class="axis" style="font-size:7.0px">W_last (Line End)</text>
+  <rect x="150" y="366" width="33" height="12" rx="2" fill="#64748b"/>
+  <text x="189" y="376" class="val" style="font-size:6.4px;fill:#64748b">Top50 9.8%</text>
+  <rect x="150" y="381" width="72" height="12" rx="2" fill="#dc2626"/>
+  <text x="228" y="391" class="val" style="font-size:6.4px;fill:#dc2626">Rare Lev&gt;=2 21.0% (OR=2.44)</text>
+  <text x="38" y="424" class="axis" style="font-size:7.0px">Line-0 (Para Head)</text>
+  <rect x="150" y="408" width="55" height="12" rx="2" fill="#64748b"/>
+  <text x="211" y="418" class="val" style="font-size:6.4px;fill:#64748b">Top50 16.1%</text>
+  <rect x="150" y="423" width="128" height="12" rx="2" fill="#dc2626"/>
+  <text x="284" y="433" class="val" style="font-size:6.4px;fill:#dc2626">Rare Lev&gt;=2 37.1% (OR=3.06)</text>
+  <text x="38" y="468" class="note" style="font-size:6.6px">Rare Lev&gt;=2 is 3.7x longer (4.77c vs 1.28c) &amp; Rare-&gt;Rare clusters (OR=1.41, p=2e-26).</text>
+  <rect x="468" y="70" width="428" height="415" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp925: 5 Historical Encoding Classes vs MS 408 Core (4D Dist)</text>
+  <text x="482" y="125" class="axis" style="font-size:7.0px;fill:#0f172a">M5: Lossy 50-Class + Noise</text>
+  <rect x="482" y="130" width="39" height="14" rx="2" fill="#16a34a"/>
+  <text x="527" y="141" class="val" style="font-size:6.5px;fill:#16a34a">d4D=2.37 (T50=58%, a=1.09, Hpx=61%, Top=1.79x)</text>
+  <text x="482" y="177" class="axis" style="font-size:7.0px;fill:#0f172a">M3: Nomenclator Top-50</text>
+  <rect x="482" y="182" width="69" height="14" rx="2" fill="#2563eb"/>
+  <text x="557" y="193" class="val" style="font-size:6.5px;fill:#2563eb">d4D=4.20 (T50=35%, a=0.91, Hpx=47%, Top=1.69x)</text>
+  <text x="482" y="229" class="axis" style="font-size:7.0px;fill:#0f172a">M1: Natural Latin Stems</text>
+  <rect x="482" y="234" width="70" height="14" rx="2" fill="#64748b"/>
+  <text x="558" y="245" class="val" style="font-size:6.5px;fill:#64748b">d4D=4.28 (T50=35%, a=0.91, Hpx=47%, Top=1.76x)</text>
+  <text x="482" y="281" class="axis" style="font-size:7.0px;fill:#0f172a">M2: 3-Char Abbrev (Cappelli)</text>
+  <rect x="482" y="286" width="94" height="14" rx="2" fill="#d97706"/>
+  <text x="582" y="297" class="val" style="font-size:6.5px;fill:#d97706">d4D=5.74 (T50=46%, a=1.08, Hpx=15%, Top=1.47x)</text>
+  <text x="482" y="333" class="axis" style="font-size:7.0px;fill:#0f172a">M4: 75% Template + 25% Rare</text>
+  <rect x="482" y="338" width="153" height="14" rx="2" fill="#dc2626"/>
+  <text x="641" y="349" class="val" style="font-size:6.5px;fill:#dc2626">d4D=9.31 (T50=84%, a=1.11, Hpx=57%, Top=3.36x)</text>
+  <line x1="482" y1="382" x2="882" y2="382" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="404" class="subtitle" style="font-size:8.3px">Target MS 408 Core: T50=76.4%, a=1.37, Hpx=66.7%, Top=1.53x</text>
+  <text x="482" y="424" class="axis" style="font-size:6.8px;fill:#1e293b">• Cappelli 3-char abbrev fails (Hapax collapses to 15.1%).</text>
+  <text x="482" y="442" class="axis" style="font-size:6.8px;fill:#1e293b">• Lossy 50-class collapse + noise is closest (#1, d4D=2.37) yet</text>
+  <text x="482" y="458" class="axis" style="font-size:6.8px;fill:#1e293b">  still trails MS 408 extreme compression (0 plaintext words).</text>
+  <text x="28" y="504" class="note">v15.174.0 (Exp923-925): Within-Folio Core Reset, Edge-Packed Rare Core Payload &amp; Historical Encoding Showdown.</text>
+</svg>

@@ -1,0 +1,85 @@
+{
+  "experiment": "Exp925_Historical_Encoding_Classes_Bimodal_Core_Showdown",
+  "target_ms408_pure_core": {
+    "top50_cov_pct": 76.44,
+    "zipf_alpha": 1.374,
+    "hapax_share_pct": 66.7,
+    "stars_drop50_ratio": 1.531
+  },
+  "models": {
+    "M1_Natural_Latin_Stem": {
+      "vocab_V": 4624,
+      "top50_cov_pct": 35.03,
+      "zipf_alpha": 0.906,
+      "hapax_share_pct": 46.95,
+      "entropy_bits": 9.849,
+      "stars_drop50_ratio": 1.759,
+      "stars_drop50_p": 0.005,
+      "dist_4d_to_ms408": 4.278
+    },
+    "M2_Medieval_Abbrev_3char": {
+      "vocab_V": 981,
+      "top50_cov_pct": 46.41,
+      "zipf_alpha": 1.079,
+      "hapax_share_pct": 15.09,
+      "entropy_bits": 8.229,
+      "stars_drop50_ratio": 1.468,
+      "stars_drop50_p": 0.005,
+      "dist_4d_to_ms408": 5.737
+    },
+    "M3_Nomenclator_Top50": {
+      "vocab_V": 4624,
+      "top50_cov_pct": 35.03,
+      "zipf_alpha": 0.906,
+      "hapax_share_pct": 46.95,
+      "entropy_bits": 9.849,
+      "stars_drop50_ratio": 1.692,
+      "stars_drop50_p": 0.005,
+      "dist_4d_to_ms408": 4.201
+    },
+    "M4_Template75_Plus_Rare25": {
+      "vocab_V": 3009,
+      "top50_cov_pct": 84.04,
+      "zipf_alpha": 1.106,
+      "hapax_share_pct": 57.46,
+      "entropy_bits": 5.987,
+      "stars_drop50_ratio": 3.362,
+      "stars_drop50_p": 0.005,
+      "dist_4d_to_ms408": 9.312
+    },
+    "M5_LossyCollapse50_PlusNoise": {
+      "vocab_V": 5971,
+      "top50_cov_pct": 58.0,
+      "zipf_alpha": 1.086,
+      "hapax_share_pct": 61.26,
+      "entropy_bits": 9.177,
+      "stars_drop50_ratio": 1.795,
+      "stars_drop50_p": 0.005,
+      "dist_4d_to_ms408": 2.371
+    }
+  },
+  "ranking_4d": [
+    {
+      "model": "M5_LossyCollapse50_PlusNoise",
+      "d4D": 2.371
+    },
+    {
+      "model": "M3_Nomenclator_Top50",
+      "d4D": 4.201
+    },
+    {
+      "model": "M1_Natural_Latin_Stem",
+      "d4D": 4.278
+    },
+    {
+      "model": "M2_Medieval_Abbrev_3char",
+      "d4D": 5.737
+    },
+    {
+      "model": "M4_Template75_Plus_Rare25",
+      "d4D": 9.312
+    }
+  ],
+  "closest_model": "M5_LossyCollapse50_PlusNoise",
+  "historical_plaintext_words_claimed": 0
+}

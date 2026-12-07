@@ -543,6 +543,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (917, 920, "derived_from", "[920-Exp Milestone] Decomposes remaining 60.8% Seam MI: -y->q- drives 77.0% of 7buf residual; full 18x18 pure core retains 29.6% (-e->e- 34.0%) and raises wrap retention from 2.1% to +21.6%"),
     (918, 921, "derived_from", "[Hole L4-1/L4-2] Pure 18x18 MS 408 core stems vs stem-stripped Celsus Latin at N=34,826: MS 408 collapses to V=2,709 (0.586x Latin 4,624), Top-50=76.44% (Latin 35.03%), Zipf a=1.374 (0.906), yet retains 66.7% hapax & lifts Stars cohesion to 1.531x (p=0.0033)"),
     (920, 922, "derived_from", "[920-Exp Milestone] Synthesizes all 41 post-reset experiments (Exp881-Exp921) into a 6 vs 6 zero-inflation balance ledger defining the exact Layer-4 wall (0 plaintext words claimed)"),
+    (920, 923, "derived_from", "[Hole L4-2/L3-1] Within-folio demeaning restores pure-core line-wrap reset to NULL (p=0.157, -e->e- wrap 0.902x), while a true 25.1% (z=+46.2) local core seam survives inside single folios"),
+    (921, 924, "derived_from", "[Hole L4-1/L4-2] Dissects bimodal core: Rare Lev>=2 (10.3%, 4.77c vs Top-50 1.28c) packs W_0 (26.5%, OR=3.51), W_last (21.0%, OR=2.44), Line-0 (37.1%, OR=3.06) & clusters Rare->Rare (OR=1.41)"),
+    (921, 925, "derived_from", "[Hole L3-1/L4-1] 5-model encoding showdown on bimodal core: Cappelli 3-char abbrev (d4D=5.74), Nomenclator (4.20) & 75% Template (9.31) fail; Lossy 50-Class + Noise is #1 (d4D=2.37) yet still trails MS 408"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

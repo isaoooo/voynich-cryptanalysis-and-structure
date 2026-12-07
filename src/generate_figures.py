@@ -25990,6 +25990,84 @@ def build_fig293_exp920_922(r920: dict, r921: dict, r922: dict) -> str:
     lines.append('  <text x="482" y="458" class="axis" style="font-size:6.8px;fill:#0f172a">• Crossing from 0 -&gt; &gt;=1 word requires external crib or key inversion.</text>')
     lines.append('  <text x="28" y="504" class="note">v15.173.0 (920-Exp Milestone, Exp920-922): Residual Seam Decomposition, Bimodal Core vs Latin &amp; 41-Exp Post-Reset Synthesis.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig294_exp923_925(r923: dict, r924: dict, r925: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 294: Within-Folio Core Seam Reset (Exp923), Bimodal Edge-Payload Dissociation (Exp924) & 5-Model Encoding Showdown (Exp925)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 294 — Within-Folio Core Reset (Exp923), Bimodal Core Slot Split (Exp924) &amp; 5-Model Encoding Showdown (Exp925)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">Folio-Demeaning Restores Core Wrap Reset (p=0.157); Rare Lev&gt;=2 Core Packs Line Edges &amp; Line-0 (OR=3.51/3.06); Lossy Collapse #1 Yet Short</text>'
+    )
+
+    # Panel A (Left Top): Exp923 Within-Folio Demeaned Seam MI & Wrap Reset
+    lines.append('  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp923: Within-Folio Demeaned InLine MI &amp; Wrap Reset</text>')
+    ov = r923["overall_within_folio_demeaned"]
+    bars_a = [
+        ("Raw (WF-Demeaned)", ov["00_Raw"]["wf_inline_retained_vs_raw_pct"], ov["00_Raw"]["wf_wrap_retention_pct"], ov["00_Raw"]["wrap"]["wf_p"], "#64748b"),
+        ("7-Buf Stripped", ov["01_Strip_7buf"]["wf_inline_retained_vs_raw_pct"], ov["01_Strip_7buf"]["wf_wrap_retention_pct"], ov["01_Strip_7buf"]["wrap"]["wf_p"], "#2563eb"),
+        ("Pure Core 18x18", ov["02_Pure_Core_18x18"]["wf_inline_retained_vs_raw_pct"], ov["02_Pure_Core_18x18"]["wf_wrap_retention_pct"], ov["02_Pure_Core_18x18"]["wrap"]["wf_p"], "#dc2626"),
+    ]
+    for idx, (lbl, ret_raw, wret, wp, col) in enumerate(bars_a):
+        yb = 110 + idx * 34
+        bw = max(6, min(155, int(ret_raw / 100.0 * 155)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:7.0px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="160" y="{yb}" width="{bw}" height="16" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{166+bw}" y="{yb+12}" class="val" style="font-size:6.5px;fill:{col}">{ret_raw:.1f}% InLine | Wrap {wret:+.1f}% (p={wp:.2f})</text>')
+    ee = r923["pure_core_ee_lift"]
+    lines.append(f'  <text x="38" y="232" class="axis" style="font-size:6.8px;fill:#0f172a">• Core -e-&gt;e- Wrap lift drops 1.315x -&gt; {ee["wrap"]["within_folio_lift"]:.3f}x (InLine {ee["inline"]["within_folio_lift"]:.3f}x).</text>')
+    lines.append('  <text x="38" y="252" class="note" style="font-size:6.6px">Exp920 +21.6% wrap was dialect mixing; 25.1% local core seam (z=+46.2) survives in-folio!</text>')
+
+    # Panel B (Left Bottom): Exp924 Bimodal Core Slot Dissociation
+    lines.append('  <rect x="24" y="285" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="307" class="subtitle" style="font-size:9.2px">B. Exp924: Top-50 Carrier (76.4%) vs Rare-Tail Payload (23.6%)</text>')
+    sp = r924["slot_and_wrapper_profile"]
+    metrics_b = [
+        ("W_0 (Line Start)", sp["Top50"]["w0_pct"], sp["Rare_Lev2plus"]["w0_pct"], r924["rare_lev2plus_vs_top50_tests"]["w0_or"]),
+        ("W_last (Line End)", sp["Top50"]["wlast_pct"], sp["Rare_Lev2plus"]["wlast_pct"], r924["rare_lev2plus_vs_top50_tests"]["wlast_or"]),
+        ("Line-0 (Para Head)", sp["Top50"]["line0_pct"], sp["Rare_Lev2plus"]["line0_pct"], r924["rare_lev2plus_vs_top50_tests"]["line0_or"]),
+    ]
+    for idx, (lbl, v_t, v_r, orv) in enumerate(metrics_b):
+        yb = 324 + idx * 42
+        bw_t = max(4, min(145, int(v_t / 42.0 * 145)))
+        bw_r = max(4, min(145, int(v_r / 42.0 * 145)))
+        lines.append(f'  <text x="38" y="{yb+16}" class="axis" style="font-size:7.0px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="150" y="{yb}" width="{bw_t}" height="12" rx="2" fill="#64748b"/>')
+        lines.append(f'  <text x="{156+bw_t}" y="{yb+10}" class="val" style="font-size:6.4px;fill:#64748b">Top50 {v_t:.1f}%</text>')
+        lines.append(f'  <rect x="150" y="{yb+15}" width="{bw_r}" height="12" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{156+bw_r}" y="{yb+25}" class="val" style="font-size:6.4px;fill:#dc2626">Rare Lev&gt;=2 {v_r:.1f}% (OR={orv:.2f})</text>')
+    lines.append(f'  <text x="38" y="468" class="note" style="font-size:6.6px">Rare Lev&gt;=2 is 3.7x longer (4.77c vs 1.28c) &amp; Rare-&gt;Rare clusters (OR={r924["rare_rare_clustering_or"]:.2f}, p=2e-26).</text>')
+
+    # Panel C (Right): Exp925 5-Model Historical Encoding Showdown (4D Distance)
+    lines.append('  <rect x="468" y="70" width="428" height="415" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp925: 5 Historical Encoding Classes vs MS 408 Core (4D Dist)</text>')
+    mods = r925["models"]
+    order_c = [
+        ("M5_LossyCollapse50_PlusNoise", "M5: Lossy 50-Class + Noise", "#16a34a"),
+        ("M3_Nomenclator_Top50", "M3: Nomenclator Top-50", "#2563eb"),
+        ("M1_Natural_Latin_Stem", "M1: Natural Latin Stems", "#64748b"),
+        ("M2_Medieval_Abbrev_3char", "M2: 3-Char Abbrev (Cappelli)", "#d97706"),
+        ("M4_Template75_Plus_Rare25", "M4: 75% Template + 25% Rare", "#dc2626"),
+    ]
+    for idx, (k, lbl, col) in enumerate(order_c):
+        m = mods[k]
+        yb = 114 + idx * 52
+        bw = max(6, min(165, int(m["dist_4d_to_ms408"] / 10.0 * 165)))
+        lines.append(f'  <text x="482" y="{yb+11}" class="axis" style="font-size:7.0px;fill:#0f172a">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="482" y="{yb+16}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{488+bw}" y="{yb+27}" class="val" style="font-size:6.5px;fill:{col}">d4D={m["dist_4d_to_ms408"]:.2f} (T50={m["top50_cov_pct"]:.0f}%, a={m["zipf_alpha"]:.2f}, Hpx={m["hapax_share_pct"]:.0f}%, Top={m["stars_drop50_ratio"]:.2f}x)</text>')
+
+    lines.append('  <line x1="482" y1="382" x2="882" y2="382" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="404" class="subtitle" style="font-size:8.3px">Target MS 408 Core: T50=76.4%, a=1.37, Hpx=66.7%, Top=1.53x</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:6.8px;fill:#1e293b">• Cappelli 3-char abbrev fails (Hapax collapses to 15.1%).</text>')
+    lines.append('  <text x="482" y="442" class="axis" style="font-size:6.8px;fill:#1e293b">• Lossy 50-class collapse + noise is closest (#1, d4D=2.37) yet</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.8px;fill:#1e293b">  still trails MS 408 extreme compression (0 plaintext words).</text>')
+    lines.append('  <text x="28" y="504" class="note">v15.174.0 (Exp923-925): Within-Folio Core Reset, Edge-Packed Rare Core Payload &amp; Historical Encoding Showdown.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -26904,6 +26982,9 @@ def generate_figures() -> list[Path]:
     r920 = json.loads((RESULTS_DIR / "exp920_920exp_milestone_residual_61pct_seam_mi_qo_ch_sh_o_decomposition.json").read_text(encoding="utf-8"))
     r921 = json.loads((RESULTS_DIR / "exp921_stripped_bare_core_ms408_vs_stripped_latin_zipf_and_topic_structure.json").read_text(encoding="utf-8"))
     r922 = json.loads((RESULTS_DIR / "exp922_post_reset_40exp_layer4_evidence_balance_and_final_wall_synthesis.json").read_text(encoding="utf-8"))
+    r923 = json.loads((RESULTS_DIR / "exp923_pure_core_within_folio_demeaned_seam_mi_and_wrap_reset_test.json").read_text(encoding="utf-8"))
+    r924 = json.loads((RESULTS_DIR / "exp924_bimodal_core_top50_carrier_vs_rare_tail_slot_and_morphology_anatomy.json").read_text(encoding="utf-8"))
+    r925 = json.loads((RESULTS_DIR / "exp925_historical_encoding_classes_bimodal_core_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -27199,6 +27280,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig291_exp914_916_15prefix_sandhi_matrix_stripped_order_and_latin_italian_contrast.svg", build_fig291_exp914_916(r914, r915, r916)),
         (FIGURES_DIR / "fig292_exp917_919_buffer_strip_seam_61pct_stars_149x_and_lr_223x_causality.svg", build_fig292_exp917_919(r917, r918, r919)),
         (FIGURES_DIR / "fig293_exp920_922_920exp_milestone_residual_seam_core_zipf_and_layer4_wall.svg", build_fig293_exp920_922(r920, r921, r922)),
+        (FIGURES_DIR / "fig294_exp923_925_wf_core_reset_bimodal_slot_split_and_encoding_showdown.svg", build_fig294_exp923_925(r923, r924, r925)),
     ]
     written = []
     for path, content in outputs:

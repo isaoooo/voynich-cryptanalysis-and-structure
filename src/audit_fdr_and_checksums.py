@@ -836,6 +836,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r918 = load("exp918_buffer_stripped_core_pharma_label_bridge_and_stars_cohesion_test.json")
     r919 = load("exp919_suffix_minimal_pair_causal_direction_prev_to_next_vs_next_to_prev.json")
     r921 = load("exp921_stripped_bare_core_ms408_vs_stripped_latin_zipf_and_topic_structure.json")
+    r923 = load("exp923_pure_core_within_folio_demeaned_seam_mi_and_wrap_reset_test.json")
+    r924 = load("exp924_bimodal_core_top50_carrier_vs_rare_tail_slot_and_morphology_anatomy.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2428,6 +2430,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp919_suffix_l_next_onset_null", "null_control", float(r919["suffix_matrix"]["l"]["next_onset_fisher_p"])),
         ("exp921_stars_pure_core_drop50_perm", "positive_claim", float(r921["cross_para_cohesion_drop50"]["Stars_Core_Drop50"]["perm_p"])),
         ("exp921_stars_7buf_drop50_perm", "positive_claim", float(r921["cross_para_cohesion_drop50"]["Stars_7buf_Drop50"]["perm_p"])),
+        ("exp923_pure_core_wf_wrap_null", "null_control", float(r923["overall_within_folio_demeaned"]["02_Pure_Core_18x18"]["wrap"]["wf_p"])),
+        ("exp924_rare_lev2plus_w0_fisher", "positive_claim", float(r924["rare_lev2plus_vs_top50_tests"]["w0_p"])),
+        ("exp924_rare_lev2plus_line0_fisher", "positive_claim", float(r924["rare_lev2plus_vs_top50_tests"]["line0_p"])),
+        ("exp924_rare_rare_clustering_fisher", "positive_claim", float(r924["rare_rare_clustering_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

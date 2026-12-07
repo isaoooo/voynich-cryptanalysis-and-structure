@@ -1,0 +1,179 @@
+{
+  "experiment": "Exp923_Pure_Core_Within_Folio_Demeaned_Seam_MI_and_Wrap_Reset",
+  "overall_within_folio_demeaned": {
+    "00_Raw": {
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.19481,
+        "wf_null_mi": 0.00997,
+        "wf_excess_mi": 0.18483,
+        "wf_z": 288.59,
+        "wf_p": 0.0196
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.04016,
+        "wf_null_mi": 0.0411,
+        "wf_excess_mi": -0.00094,
+        "wf_z": -0.23,
+        "wf_p": 0.5882
+      },
+      "wf_inline_retained_vs_raw_pct": 100.0,
+      "wf_wrap_retention_pct": -0.51
+    },
+    "01_Strip_7buf": {
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.12069,
+        "wf_null_mi": 0.00875,
+        "wf_excess_mi": 0.11194,
+        "wf_z": 169.62,
+        "wf_p": 0.0196
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.0407,
+        "wf_null_mi": 0.03971,
+        "wf_excess_mi": 0.00098,
+        "wf_z": 0.27,
+        "wf_p": 0.3333
+      },
+      "wf_inline_retained_vs_raw_pct": 60.6,
+      "wf_wrap_retention_pct": 0.88
+    },
+    "02_Pure_Core_18x18": {
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.06538,
+        "wf_null_mi": 0.01903,
+        "wf_excess_mi": 0.04635,
+        "wf_z": 46.17,
+        "wf_p": 0.0196
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.07046,
+        "wf_null_mi": 0.06467,
+        "wf_excess_mi": 0.00578,
+        "wf_z": 1.12,
+        "wf_p": 0.1569
+      },
+      "wf_inline_retained_vs_raw_pct": 25.1,
+      "wf_wrap_retention_pct": 12.47
+    }
+  },
+  "pure_core_ee_lift": {
+    "inline": {
+      "obs_ee": 832,
+      "pooled_exp": 471.1,
+      "pooled_lift": 1.766,
+      "within_folio_exp": 651.1,
+      "within_folio_lift": 1.278
+    },
+    "wrap": {
+      "obs_ee": 10,
+      "pooled_exp": 7.6,
+      "pooled_lift": 1.315,
+      "within_folio_exp": 11.1,
+      "within_folio_lift": 0.902
+    }
+  },
+  "pure_core_strata": {
+    "Currier_A": {
+      "inline": {
+        "n_pairs": 9674,
+        "raw_mi": 0.07335,
+        "wf_null_mi": 0.03958,
+        "wf_excess_mi": 0.03377,
+        "wf_z": 13.44,
+        "wf_p": 0.0196
+      },
+      "wrap": {
+        "n_pairs": 1303,
+        "raw_mi": 0.14637,
+        "wf_null_mi": 0.1397,
+        "wf_excess_mi": 0.00667,
+        "wf_z": 0.66,
+        "wf_p": 0.2941
+      },
+      "wf_wrap_retention_pct": 19.75
+    },
+    "Currier_B": {
+      "inline": {
+        "n_pairs": 20580,
+        "raw_mi": 0.08268,
+        "wf_null_mi": 0.01586,
+        "wf_excess_mi": 0.06682,
+        "wf_z": 62.42,
+        "wf_p": 0.0196
+      },
+      "wrap": {
+        "n_pairs": 1975,
+        "raw_mi": 0.10474,
+        "wf_null_mi": 0.09245,
+        "wf_excess_mi": 0.01229,
+        "wf_z": 1.6,
+        "wf_p": 0.1176
+      },
+      "wf_wrap_retention_pct": 18.39
+    },
+    "Herbal_A": {
+      "inline": {
+        "n_pairs": 6742,
+        "raw_mi": 0.07836,
+        "wf_null_mi": 0.0443,
+        "wf_excess_mi": 0.03405,
+        "wf_z": 10.97,
+        "wf_p": 0.0196
+      },
+      "wrap": {
+        "n_pairs": 1026,
+        "raw_mi": 0.16948,
+        "wf_null_mi": 0.15966,
+        "wf_excess_mi": 0.00982,
+        "wf_z": 0.72,
+        "wf_p": 0.2353
+      },
+      "wf_wrap_retention_pct": 28.84
+    },
+    "Balneo": {
+      "inline": {
+        "n_pairs": 5495,
+        "raw_mi": 0.11571,
+        "wf_null_mi": 0.03461,
+        "wf_excess_mi": 0.0811,
+        "wf_z": 34.88,
+        "wf_p": 0.0196
+      },
+      "wrap": {
+        "n_pairs": 651,
+        "raw_mi": 0.26995,
+        "wf_null_mi": 0.22977,
+        "wf_excess_mi": 0.04018,
+        "wf_z": 2.03,
+        "wf_p": 0.0196
+      },
+      "wf_wrap_retention_pct": 49.54
+    },
+    "Stars": {
+      "inline": {
+        "n_pairs": 10422,
+        "raw_mi": 0.10431,
+        "wf_null_mi": 0.02593,
+        "wf_excess_mi": 0.07837,
+        "wf_z": 47.55,
+        "wf_p": 0.0196
+      },
+      "wrap": {
+        "n_pairs": 872,
+        "raw_mi": 0.20964,
+        "wf_null_mi": 0.19768,
+        "wf_excess_mi": 0.01196,
+        "wf_z": 0.84,
+        "wf_p": 0.2353
+      },
+      "wf_wrap_retention_pct": 15.26
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

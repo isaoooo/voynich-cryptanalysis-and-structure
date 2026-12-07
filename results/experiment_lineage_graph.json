@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 922,
-  "n_edges": 1369,
+  "n_nodes": 925,
+  "n_edges": 1372,
   "status_counts": {
     "refuted": 47,
-    "supported": 774,
+    "supported": 777,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1063,
+    "derived_from": 1066,
     "refutes": 22,
     "synthesizes": 242,
     "narrows": 42
@@ -31235,6 +31235,11 @@
           "exp_id": "Exp922",
           "exp_num": 922,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp923",
+          "exp_num": 923,
+          "relation": "derived_from"
         }
       ]
     },
@@ -31265,6 +31270,16 @@
           "exp_id": "Exp922",
           "exp_num": 922,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp924",
+          "exp_num": 924,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp925",
+          "exp_num": 925,
+          "relation": "derived_from"
         }
       ]
     },
@@ -31302,6 +31317,75 @@
           "exp_id": "Exp921",
           "exp_num": 921,
           "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp923",
+      "exp_num": 923,
+      "title": "Exp923_Pure_Core_Within_Folio_Demeaned_Seam_MI_and_Wrap_Reset",
+      "headline": "Exp923 ([Hole L4-2 / L3-1]): Within-Folio Demeaned Audit of Exp920's Pure-Core 29.6% Seam MI & +21.6% Line-Wrap Carryover",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 294",
+      "script": "src/exp923_pure_core_within_folio_demeaned_seam_mi_and_wrap_reset_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp920",
+          "exp_num": 920,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp924",
+      "exp_num": 924,
+      "title": "Exp924_Bimodal_Core_Top50_Carrier_vs_Rare_Tail_Anatomy",
+      "headline": "Exp924 ([Hole L4-1 / L4-2]): Dissecting MS 408's Bimodal Core Top-50 \"Carrier\" Core (76.4%) vs Rare-Tail \"Topic\" Core (23.6%)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 294",
+      "script": "src/exp924_bimodal_core_top50_carrier_vs_rare_tail_slot_and_morphology_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp921",
+          "exp_num": 921,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp925",
+      "exp_num": 925,
+      "title": "Exp925_Historical_Encoding_Classes_Bimodal_Core_Showdown",
+      "headline": "Exp925 ([Hole L3-1 / L4-1]): Historical Encoding-Class Showdown on MS 408's 4 Bimodal-Core Fingerprints (Top-50%, Zipf alpha, Hapax%, Rare Topic Cohesion)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 294",
+      "script": "src/exp925_historical_encoding_classes_bimodal_core_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp921",
+          "exp_num": 921,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -43621,6 +43705,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp920",
+      "target": "Exp923",
+      "source_num": 920,
+      "target_num": 923,
+      "relation": "derived_from",
+      "note": "[Hole L4-2/L3-1] Within-folio demeaning restores pure-core line-wrap reset to NULL (p=0.157, -e->e- wrap 0.902x), while a true 25.1% (z=+46.2) local core seam survives inside single folios",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp921",
       "target": "Exp922",
       "source_num": 921,
@@ -43628,6 +43721,24 @@
       "relation": "synthesizes",
       "note": "Cited in Exp922 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp921",
+      "target": "Exp924",
+      "source_num": 921,
+      "target_num": 924,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] Dissects bimodal core: Rare Lev>=2 (10.3%, 4.77c vs Top-50 1.28c) packs W_0 (26.5%, OR=3.51), W_last (21.0%, OR=2.44), Line-0 (37.1%, OR=3.06) & clusters Rare->Rare (OR=1.41)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp921",
+      "target": "Exp925",
+      "source_num": 921,
+      "target_num": 925,
+      "relation": "derived_from",
+      "note": "[Hole L3-1/L4-1] 5-model encoding showdown on bimodal core: Cappelli 3-char abbrev (d4D=5.74), Nomenclator (4.20) & 75% Template (9.31) fail; Lossy 50-Class + Noise is #1 (d4D=2.37) yet still trails MS 408",
+      "evidence_source": "curated"
     }
   ]
 }

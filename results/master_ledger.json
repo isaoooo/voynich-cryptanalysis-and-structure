@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 922,
+  "n_experiments_indexed": 925,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -25979,6 +25979,80 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp922_PostReset_41Exp_Layer4_Evidence_Balance_and_Final_Wall",
       "headline": "Exp922 ([920-Experiment Milestone — Hole L4-1 / L4-2 Final Wall Synthesis]) Post-Reset 41-Experiment (Exp881–Exp921) Zero-Inflation Evidence Balance Ledger",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 923,
+      "exp_id": "Exp923",
+      "script": "src/exp923_pure_core_within_folio_demeaned_seam_mi_and_wrap_reset_test.py",
+      "result_json": "results/exp923_pure_core_within_folio_demeaned_seam_mi_and_wrap_reset_test.json",
+      "figure": "Fig. 294",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp923_Pure_Core_Within_Folio_Demeaned_Seam_MI_and_Wrap_Reset",
+      "headline": "Exp923 ([Hole L4-2 / L3-1]): Within-Folio Demeaned Audit of Exp920's Pure-Core 29.6% Seam MI & +21.6% Line-Wrap Carryover",
+      "fdr_tests": [
+        {
+          "test_id": "exp923_pure_core_wf_wrap_null",
+          "role": "null_control",
+          "raw_p": 0.1569,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 924,
+      "exp_id": "Exp924",
+      "script": "src/exp924_bimodal_core_top50_carrier_vs_rare_tail_slot_and_morphology_anatomy.py",
+      "result_json": "results/exp924_bimodal_core_top50_carrier_vs_rare_tail_slot_and_morphology_anatomy.json",
+      "figure": "Fig. 294",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp924_Bimodal_Core_Top50_Carrier_vs_Rare_Tail_Anatomy",
+      "headline": "Exp924 ([Hole L4-1 / L4-2]): Dissecting MS 408's Bimodal Core Top-50 \"Carrier\" Core (76.4%) vs Rare-Tail \"Topic\" Core (23.6%)",
+      "fdr_tests": [
+        {
+          "test_id": "exp924_rare_lev2plus_w0_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.2739455756081462e-162,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp924_rare_lev2plus_line0_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.2077308059250435e-172,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp924_rare_rare_clustering_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.0791837490424834e-26,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 925,
+      "exp_id": "Exp925",
+      "script": "src/exp925_historical_encoding_classes_bimodal_core_showdown.py",
+      "result_json": "results/exp925_historical_encoding_classes_bimodal_core_showdown.json",
+      "figure": "Fig. 294",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp925_Historical_Encoding_Classes_Bimodal_Core_Showdown",
+      "headline": "Exp925 ([Hole L3-1 / L4-1]): Historical Encoding-Class Showdown on MS 408's 4 Bimodal-Core Fingerprints (Top-50%, Zipf alpha, Hapax%, Rare Topic Cohesion)",
       "fdr_tests": []
     }
   ]

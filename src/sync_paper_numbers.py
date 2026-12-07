@@ -800,6 +800,9 @@ def sync_paper_numbers() -> Path:
     r920 = load("exp920_920exp_milestone_residual_61pct_seam_mi_qo_ch_sh_o_decomposition.json")
     r921 = load("exp921_stripped_bare_core_ms408_vs_stripped_latin_zipf_and_topic_structure.json")
     r922 = load("exp922_post_reset_40exp_layer4_evidence_balance_and_final_wall_synthesis.json")
+    r923 = load("exp923_pure_core_within_folio_demeaned_seam_mi_and_wrap_reset_test.json")
+    r924 = load("exp924_bimodal_core_top50_carrier_vs_rare_tail_slot_and_morphology_anatomy.json")
+    r925 = load("exp925_historical_encoding_classes_bimodal_core_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1767,6 +1770,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineTwoZeroCoreMI}}{{{r920['stages']['07_Pure_Core_Stem_18x18']['inline_retained_vs_raw_pct']:.1f}}}",
         f"\\newcommand{{\\ExpNineTwoOneVocabRatio}}{{{r921['vocab_ratio_core_over_latin_stem']:.3f}}}",
         f"\\newcommand{{\\ExpNineTwoTwoPlaintext}}{{{r922['historical_plaintext_words_claimed']}}}",
+        f"\\newcommand{{\\ExpNineTwoThreeWfCoreMI}}{{{r923['overall_within_folio_demeaned']['02_Pure_Core_18x18']['wf_inline_retained_vs_raw_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineTwoFourRareWZeroOR}}{{{r924['rare_lev2plus_vs_top50_tests']['w0_or']:.2f}}}",
+        f"\\newcommand{{\\ExpNineTwoFiveBestD}}{{{r925['ranking_4d'][0]['d4D']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

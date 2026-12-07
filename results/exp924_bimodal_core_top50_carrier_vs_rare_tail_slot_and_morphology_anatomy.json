@@ -1,0 +1,94 @@
+{
+  "experiment": "Exp924_Bimodal_Core_Top50_Carrier_vs_Rare_Tail_Anatomy",
+  "orthographic_distance_to_top50": {
+    "ms408_rare_types_pct": {
+      "Lev1": 20.35,
+      "Lev2": 33.92,
+      "Lev3plus": 45.73
+    },
+    "ms408_rare_tokens_pct": {
+      "Lev1": 56.32,
+      "Lev2": 25.52,
+      "Lev3plus": 18.16
+    },
+    "latin_rare_types_pct": {
+      "Lev1": 7.96,
+      "Lev2": 24.38,
+      "Lev3plus": 67.67
+    },
+    "latin_rare_tokens_pct": {
+      "Lev1": 19.36,
+      "Lev2": 36.92,
+      "Lev3plus": 43.72
+    }
+  },
+  "slot_and_wrapper_profile": {
+    "Top50": {
+      "n_tokens": 26621,
+      "share_pct": 76.44,
+      "w0_pct": 9.31,
+      "wlast_pct": 9.82,
+      "line0_pct": 16.15,
+      "mean_pos": 0.5014,
+      "mean_core_len": 1.282,
+      "has_pre_pct": 87.77,
+      "has_suf_pct": 74.55
+    },
+    "Rare_Lev1": {
+      "n_tokens": 4621,
+      "share_pct": 13.27,
+      "w0_pct": 14.98,
+      "wlast_pct": 16.32,
+      "line0_pct": 27.09,
+      "mean_pos": 0.5095,
+      "mean_core_len": 2.775,
+      "has_pre_pct": 78.08,
+      "has_suf_pct": 75.96
+    },
+    "Rare_Lev2plus": {
+      "n_tokens": 3584,
+      "share_pct": 10.29,
+      "w0_pct": 26.48,
+      "wlast_pct": 20.98,
+      "line0_pct": 37.11,
+      "mean_pos": 0.4776,
+      "mean_core_len": 4.773,
+      "has_pre_pct": 62.92,
+      "has_suf_pct": 64.45
+    }
+  },
+  "rare_lev2plus_vs_top50_tests": {
+    "w0_or": 3.509,
+    "w0_p": 1.2739455756081462e-162,
+    "wlast_or": 2.44,
+    "wlast_p": 3.8959632803433333e-75,
+    "line0_or": 3.063,
+    "line0_p": 2.2077308059250435e-172,
+    "pos_mw_p": 3.361970266252894e-05
+  },
+  "bigram_coupling": {
+    "Top50->Top50": {
+      "obs": 19197,
+      "exp": 18876.0,
+      "obs_over_exp": 1.017
+    },
+    "Top50->Rare": {
+      "obs": 4811,
+      "exp": 5132.0,
+      "obs_over_exp": 0.9375
+    },
+    "Rare->Top50": {
+      "obs": 4946,
+      "exp": 5267.0,
+      "obs_over_exp": 0.9391
+    },
+    "Rare->Rare": {
+      "obs": 1753,
+      "exp": 1432.0,
+      "obs_over_exp": 1.2242
+    }
+  },
+  "rare_rare_clustering_or": 1.414,
+  "rare_rare_clustering_p": 2.0791837490424834e-26,
+  "historical_plaintext_words_claimed": 0
+}
