@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 910,
+  "n_experiments_indexed": 913,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -25679,6 +25679,88 @@
           "test_id": "exp910_saiin_vs_s_aiin_w0_fisher",
           "role": "positive_claim",
           "raw_p": 1.4788360892130595e-05,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 911,
+      "exp_id": "Exp911",
+      "script": "src/exp911_stars_33_shared_rare_stems_herbalB_specific_plant_link_test.py",
+      "result_json": "results/exp911_stars_33_shared_rare_stems_herbalB_specific_plant_link_test.json",
+      "figure": "Fig. 290",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp911_Stars_33_Shared_Rare_Stems_HerbalB_Specific_Plant_Link_Test",
+      "headline": "Exp911 ([Hole L4-1]): Do Stars' 33 Same-Folio Shared Rare Stems (Exp908) Link Specific Stars Recipe Pages 1-to-1 to Specific Herbal-B Plant Pages?",
+      "fdr_tests": [
+        {
+          "test_id": "exp911_stars_herbalB_1to1_top10_null",
+          "role": "null_control",
+          "raw_p": 0.132890365448505,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 912,
+      "exp_id": "Exp912",
+      "script": "src/exp912_stars_33_shared_rare_stems_paragraph_and_line_slot_profile.py",
+      "result_json": "results/exp912_stars_33_shared_rare_stems_paragraph_and_line_slot_profile.json",
+      "figure": "Fig. 290",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp912_Stars_33_Shared_Rare_Stems_Paragraph_and_Line_Slot_Profile",
+      "headline": "Exp912 ([Hole L4-1]): Paragraph & Line Slot Profile of Stars' 33 Shared Ortho-Distant Rare Stems — Body Content Words vs Header/Edge Ornaments",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 913,
+      "exp_id": "Exp913",
+      "script": "src/exp913_290fig_milestone_prev_ending_r_vs_y_bare_vs_sd_onset_alternation_codex_wide.py",
+      "result_json": "results/exp913_290fig_milestone_prev_ending_r_vs_y_bare_vs_sd_onset_alternation_codex_wide.json",
+      "figure": "Fig. 290",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "title": "Exp913_290Fig_Milestone_CodexWide_Bare_vs_d_s_o_Onset_Alternation",
+      "headline": "Exp913 ([Hole L4-2 · 290-Fig Milestone]): Is `prev -r -> bare_X` vs `prev -y / W_0 -> d+X / s+X` a Codex-Wide Morphophonological Alternation Rule Beyond `aiin`?",
+      "fdr_tests": [
+        {
+          "test_id": "exp913_prefix_d_excl_aiin_w0_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.0001220703125,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp913_prefix_d_excl_aiin_prev_y_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 6.103515625e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp913_prefix_s_excl_aiin_w0_fisher",
+          "role": "positive_claim",
+          "raw_p": 6.219451356104357e-69,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp913_prefix_s_excl_aiin_prev_y_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.3049119204314648e-32,
           "survives_fdr_005": true
         }
       ]

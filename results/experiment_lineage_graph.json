@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 910,
-  "n_edges": 1351,
+  "n_nodes": 913,
+  "n_edges": 1354,
   "status_counts": {
     "refuted": 46,
-    "supported": 763,
+    "supported": 766,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1049,
+    "derived_from": 1051,
     "refutes": 22,
     "synthesizes": 239,
-    "narrows": 41
+    "narrows": 42
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -30844,7 +30844,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp911",
+          "exp_num": 911,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp912",
+          "exp_num": 912,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp909",
@@ -30893,6 +30904,83 @@
         {
           "exp_id": "Exp907",
           "exp_num": 907,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp913",
+          "exp_num": 913,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp911",
+      "exp_num": 911,
+      "title": "Exp911_Stars_33_Shared_Rare_Stems_HerbalB_Specific_Plant_Link_Test",
+      "headline": "Exp911 ([Hole L4-1]): Do Stars' 33 Same-Folio Shared Rare Stems (Exp908) Link Specific Stars Recipe Pages 1-to-1 to Specific Herbal-B Plant Pages?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 290",
+      "script": "src/exp911_stars_33_shared_rare_stems_herbalB_specific_plant_link_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp908",
+          "exp_num": 908,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp912",
+      "exp_num": 912,
+      "title": "Exp912_Stars_33_Shared_Rare_Stems_Paragraph_and_Line_Slot_Profile",
+      "headline": "Exp912 ([Hole L4-1]): Paragraph & Line Slot Profile of Stars' 33 Shared Ortho-Distant Rare Stems — Body Content Words vs Header/Edge Ornaments",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 290",
+      "script": "src/exp912_stars_33_shared_rare_stems_paragraph_and_line_slot_profile.py",
+      "parents": [
+        {
+          "exp_id": "Exp908",
+          "exp_num": 908,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp913",
+      "exp_num": 913,
+      "title": "Exp913_290Fig_Milestone_CodexWide_Bare_vs_d_s_o_Onset_Alternation",
+      "headline": "Exp913 ([Hole L4-2 · 290-Fig Milestone]): Is `prev -r -> bare_X` vs `prev -y / W_0 -> d+X / s+X` a Codex-Wide Morphophonological Alternation Rule Beyond `aiin`?",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "figure": "Fig. 290",
+      "script": "src/exp913_290fig_milestone_prev_ending_r_vs_y_bare_vs_sd_onset_alternation_codex_wide.py",
+      "parents": [
+        {
+          "exp_id": "Exp910",
+          "exp_num": 910,
           "relation": "derived_from"
         }
       ],
@@ -43057,6 +43145,33 @@
       "target_num": 910,
       "relation": "derived_from",
       "note": "[Hole L4-2 · 910-Exp Milestone] Complete 17-form clear-dot -aiin family role atlas: saiin/daiin W0=23.8% vs bare aiin 0.0% (0/284, p=4.9e-29) & s.aiin 0.0% (p=1.5e-5)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp908",
+      "target": "Exp911",
+      "source_num": 908,
+      "target_num": 911,
+      "relation": "narrows",
+      "note": "[Hole L4-1] Honest NULL for multi-stem 1-to-1 Stars x Herbal-B folio concentration (Top-10 0.0568 vs 0.0524, p=0.133; Max p=0.312), even though 15/17 stems hit <=2 Herbal-B folios",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp908",
+      "target": "Exp912",
+      "source_num": 908,
+      "target_num": 912,
+      "relation": "derived_from",
+      "note": "[Hole L4-1] 49/58 (84.5%) of Stars shared rare-stem folio instances inflect into >=2 surface forms across paragraphs (59.4% Body, W0 37.6% vs Top-50 7.1%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp910",
+      "target": "Exp913",
+      "source_num": 910,
+      "target_num": 913,
+      "relation": "derived_from",
+      "note": "[Hole L4-2 · 290-Fig Milestone] Out-of-sample codex-wide onset sandhi law (excl. aiin): s- (7/7, p=6.2e-69) & d- (13/14, p=1.2e-60) strip after -r and attach at W0/after -y, while control o- (42 pairs) flips strictly opposite",
       "evidence_source": "curated"
     }
   ]

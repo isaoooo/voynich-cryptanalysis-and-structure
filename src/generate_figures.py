@@ -25666,6 +25666,87 @@ def build_fig289_exp908_910(r908: dict, r909: dict, r910: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig290_exp911_913(r911: dict, r912: dict, r913: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(w, h, "Fig. 290: 290-Fig Milestone — Stars-HB Null, 84.5% Inflection & Codex-Wide s-/d- vs o- Law (Exp911-913)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 290 — 290-Fig Milestone: Stars-HerbalB 1:1 Null (Exp911), 84.5% Inflection (Exp912) &amp; s-/d- vs o- Law (Exp913)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">Honest 1-to-1 Plant Link Null, Inflected Stars Shared Stems &amp; Unanimous Out-of-Sample Onset Alternation (Excl. aiin)</text>'
+    )
+
+    # Panel A (Left Top): Exp911 Stars x Herbal-B 1-to-1 Concentration Null
+    lines.append('  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.3px">A. Exp911: Stars x Herbal-B 1-to-1 Rare-Stem Concentration (300x Null)</text>')
+    c11 = r911["stars_x_herbalB_concentration"]
+    bars_a = [
+        ("Obs Top-10 Pairs", c11["obs_top10_mean_jacc"], f"p={c11['top10_perm_p']:.3f} ns", "#2563eb"),
+        ("Null Top-10 Pairs", c11["null_top10_mean_jacc"], "300x perm", "#94a3b8"),
+        ("Obs Max Pair", c11["obs_max_jacc"], f"p={c11['max_perm_p']:.3f} ns", "#ea580c"),
+        ("Null Max Pair", c11["null_max_jacc"], "300x perm", "#94a3b8"),
+    ]
+    for idx, (lbl, val, note, col) in enumerate(bars_a):
+        yb = 112 + idx * 32
+        bw = max(6, min(180, int(val / 0.09 * 180)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:7.2px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="150" y="{yb}" width="{bw}" height="16" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156+bw}" y="{yb+12}" class="val" style="font-size:6.9px;fill:{col}">{val:.4f} ({escape(note)})</text>')
+    lines.append('  <text x="38" y="262" class="note" style="font-size:6.7px">15/17 stems hit &lt;=2 HB folios, yet multi-stem 1-to-1 folio links are NULL (p=0.13).</text>')
+
+    # Panel B (Left Bottom): Exp912 Stars 33 Shared Rare Stems Slot & Inflection Profile
+    lines.append('  <rect x="24" y="285" width="430" height="195" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="307" class="subtitle" style="font-size:9.3px">B. Exp912: Stars 33 Shared Rare Stems — Body Share, W0 &amp; Inflection</text>')
+    g12 = r912["groups"]
+    bars_b = [
+        ("Same-Fol Inflected (&gt;=2 forms)", r912["same_folio_inflected_pct"], "#16a34a"),
+        ("Shared33 Body Lines (L1+)", g12["Shared33_Lev2plus"]["body_line_pct"], "#2563eb"),
+        ("Shared33 Line-Init (W0)", g12["Shared33_Lev2plus"]["w0_pct"], "#ea580c"),
+        ("Top-50 Line-Init (W0)", g12["Common_Top50"]["w0_pct"], "#94a3b8"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_b):
+        yb = 324 + idx * 32
+        bw = max(6, min(180, int(val / 100.0 * 180)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:7.0px">{lbl}</text>')
+        lines.append(f'  <rect x="210" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{216+bw}" y="{yb+11}" class="val" style="font-size:6.9px;fill:{col}">{val:.1f}%</text>')
+    lines.append('  <text x="38" y="466" class="note" style="font-size:6.7px">84.5% (49/58) inflect into &gt;=2 surface forms across paragraphs on the same folio!</text>')
+
+    # Panel C (Right): Exp913 Codex-Wide Minimal-Pair Onset Alternation (Excl. aiin!)
+    lines.append('  <rect x="468" y="70" width="428" height="410" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.3px">C. Exp913: Out-of-Sample Codex-Wide Onset Alternation (Excl. aiin!)</text>')
+    ps = r913["prefix_s"]
+    pd = r913["prefix_d"]
+    po = r913["prefix_o"]
+    blocks = [
+        ("Prefix 's-' (7/7 pairs!)", ps, "#16a34a"),
+        ("Prefix 'd-' (13/14 pairs!)", pd, "#2563eb"),
+        ("Control 'o-' (42 pairs, OPPOSITE!)", po, "#dc2626"),
+    ]
+    for idx, (title_b, obj, col) in enumerate(blocks):
+        yb = 112 + idx * 92
+        lines.append(f'  <text x="482" y="{yb+10}" class="val" style="font-size:7.6px;fill:{col}">{escape(title_b)}</text>')
+        metrics = [
+            ("W0 (Pref vs Bare)", obj["pooled_pref_w0_pct"], obj["pooled_bare_w0_pct"], obj["w0_fisher_p"]),
+            ("Prev -y (Pref vs Bare)", obj["pooled_pref_prev_y_pct"], obj["pooled_bare_prev_y_pct"], obj["prev_y_fisher_p"]),
+            ("Prev -r (Bare vs Pref)", obj["pooled_bare_prev_r_pct"], obj["pooled_pref_prev_r_pct"], obj["prev_r_fisher_p"]),
+        ]
+        for mi, (mlbl, v1, v2, pv) in enumerate(metrics):
+            ym = yb + 24 + mi * 21
+            bw1 = max(3, min(115, int(v1 / 65.0 * 115)))
+            lines.append(f'  <text x="488" y="{ym+10}" class="axis" style="font-size:6.7px">{escape(mlbl)}</text>')
+            lines.append(f'  <rect x="612" y="{ym}" width="{bw1}" height="12" rx="2" fill="{col}"/>')
+            lines.append(f'  <text x="{618+bw1}" y="{ym+10}" class="val" style="font-size:6.5px;fill:{col}">{v1:.1f}% vs {v2:.1f}% (p={pv:.1e})</text>')
+
+    lines.append('  <line x1="482" y1="392" x2="882" y2="392" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="414" class="subtitle" style="font-size:8.4px">290-Figure Milestone Takeaway:</text>')
+    lines.append('  <text x="482" y="434" class="axis" style="font-size:7.0px;fill:#1e293b">• s- (7/7) &amp; d- (13/14) obey a codex-wide onset sandhi law:</text>')
+    lines.append('  <text x="488" y="450" class="axis" style="font-size:7.0px;fill:#1e293b">strip after -r, attach after -y/W0; o- flips opposite (0 plaintext).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.170.0 (290-Fig Milestone, Exp911-913): Stars-HB Null, 84.5% Inflection &amp; Codex-Wide s-/d- vs o- Law.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -26565,6 +26646,9 @@ def generate_figures() -> list[Path]:
     r908 = json.loads((RESULTS_DIR / "exp908_stars_lev3_459x_shared_rare_stems_actual_inventory_and_cross_section_bridge.json").read_text(encoding="utf-8"))
     r909 = json.loads((RESULTS_DIR / "exp909_stars_25folios_distant_rare_stem_topic_clustering_vs_celsus.json").read_text(encoding="utf-8"))
     r910 = json.loads((RESULTS_DIR / "exp910_910exp_milestone_aiin_family_split_vs_fused_role_grammar_atlas.json").read_text(encoding="utf-8"))
+    r911 = json.loads((RESULTS_DIR / "exp911_stars_33_shared_rare_stems_herbalB_specific_plant_link_test.json").read_text(encoding="utf-8"))
+    r912 = json.loads((RESULTS_DIR / "exp912_stars_33_shared_rare_stems_paragraph_and_line_slot_profile.json").read_text(encoding="utf-8"))
+    r913 = json.loads((RESULTS_DIR / "exp913_290fig_milestone_prev_ending_r_vs_y_bare_vs_sd_onset_alternation_codex_wide.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -26856,6 +26940,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig287_exp902_904_stars_leaf_cliff_sor_aiin_frame_and_balneo_pool.svg", build_fig287_exp902_904(r902, r903, r904)),
         (FIGURES_DIR / "fig288_exp905_907_stars_lev3_459x_herbal_rv_null_and_split_vs_fused.svg", build_fig288_exp905_907(r905, r906, r907)),
         (FIGURES_DIR / "fig289_exp908_910_910exp_milestone_stars_bridge_88pct_islands_and_aiin_atlas.svg", build_fig289_exp908_910(r908, r909, r910)),
+        (FIGURES_DIR / "fig290_exp911_913_290fig_milestone_stars_hb_null_inflection_and_sd_vs_o_alternation.svg", build_fig290_exp911_913(r911, r912, r913)),
     ]
     written = []
     for path, content in outputs:

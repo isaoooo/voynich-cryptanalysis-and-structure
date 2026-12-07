@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Fig. 290: 290-Fig Milestone — Stars-HB Null, 84.5% Inflection &amp; Codex-Wide s-/d- vs o- Law (Exp911-913)">
+  <title>Fig. 290: 290-Fig Milestone — Stars-HB Null, 84.5% Inflection &amp; Codex-Wide s-/d- vs o- Law (Exp911-913)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 290 — 290-Fig Milestone: Stars-HerbalB 1:1 Null (Exp911), 84.5% Inflection (Exp912) &amp; s-/d- vs o- Law (Exp913)</text>
+  <text x="28" y="54" class="subtitle">Honest 1-to-1 Plant Link Null, Inflected Stars Shared Stems &amp; Unanimous Out-of-Sample Onset Alternation (Excl. aiin)</text>
+  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.3px">A. Exp911: Stars x Herbal-B 1-to-1 Rare-Stem Concentration (300x Null)</text>
+  <text x="38" y="124" class="axis" style="font-size:7.2px">Obs Top-10 Pairs</text>
+  <rect x="150" y="112" width="113" height="16" rx="2" fill="#2563eb"/>
+  <text x="269" y="124" class="val" style="font-size:6.9px;fill:#2563eb">0.0568 (p=0.133 ns)</text>
+  <text x="38" y="156" class="axis" style="font-size:7.2px">Null Top-10 Pairs</text>
+  <rect x="150" y="144" width="104" height="16" rx="2" fill="#94a3b8"/>
+  <text x="260" y="156" class="val" style="font-size:6.9px;fill:#94a3b8">0.0524 (300x perm)</text>
+  <text x="38" y="188" class="axis" style="font-size:7.2px">Obs Max Pair</text>
+  <rect x="150" y="176" width="150" height="16" rx="2" fill="#ea580c"/>
+  <text x="306" y="188" class="val" style="font-size:6.9px;fill:#ea580c">0.0750 (p=0.312 ns)</text>
+  <text x="38" y="220" class="axis" style="font-size:7.2px">Null Max Pair</text>
+  <rect x="150" y="208" width="140" height="16" rx="2" fill="#94a3b8"/>
+  <text x="296" y="220" class="val" style="font-size:6.9px;fill:#94a3b8">0.0701 (300x perm)</text>
+  <text x="38" y="262" class="note" style="font-size:6.7px">15/17 stems hit &lt;=2 HB folios, yet multi-stem 1-to-1 folio links are NULL (p=0.13).</text>
+  <rect x="24" y="285" width="430" height="195" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="307" class="subtitle" style="font-size:9.3px">B. Exp912: Stars 33 Shared Rare Stems — Body Share, W0 &amp; Inflection</text>
+  <text x="38" y="336" class="axis" style="font-size:7.0px">Same-Fol Inflected (&gt;=2 forms)</text>
+  <rect x="210" y="324" width="152" height="15" rx="2" fill="#16a34a"/>
+  <text x="368" y="335" class="val" style="font-size:6.9px;fill:#16a34a">84.5%</text>
+  <text x="38" y="368" class="axis" style="font-size:7.0px">Shared33 Body Lines (L1+)</text>
+  <rect x="210" y="356" width="106" height="15" rx="2" fill="#2563eb"/>
+  <text x="322" y="367" class="val" style="font-size:6.9px;fill:#2563eb">59.4%</text>
+  <text x="38" y="400" class="axis" style="font-size:7.0px">Shared33 Line-Init (W0)</text>
+  <rect x="210" y="388" width="67" height="15" rx="2" fill="#ea580c"/>
+  <text x="283" y="399" class="val" style="font-size:6.9px;fill:#ea580c">37.6%</text>
+  <text x="38" y="432" class="axis" style="font-size:7.0px">Top-50 Line-Init (W0)</text>
+  <rect x="210" y="420" width="12" height="15" rx="2" fill="#94a3b8"/>
+  <text x="228" y="431" class="val" style="font-size:6.9px;fill:#94a3b8">7.1%</text>
+  <text x="38" y="466" class="note" style="font-size:6.7px">84.5% (49/58) inflect into &gt;=2 surface forms across paragraphs on the same folio!</text>
+  <rect x="468" y="70" width="428" height="410" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="92" class="subtitle" style="font-size:9.3px">C. Exp913: Out-of-Sample Codex-Wide Onset Alternation (Excl. aiin!)</text>
+  <text x="482" y="122" class="val" style="font-size:7.6px;fill:#16a34a">Prefix &#x27;s-&#x27; (7/7 pairs!)</text>
+  <text x="488" y="146" class="axis" style="font-size:6.7px">W0 (Pref vs Bare)</text>
+  <rect x="612" y="136" width="85" height="12" rx="2" fill="#16a34a"/>
+  <text x="703" y="146" class="val" style="font-size:6.5px;fill:#16a34a">48.3% vs 4.5% (p=6.2e-69)</text>
+  <text x="488" y="167" class="axis" style="font-size:6.7px">Prev -y (Pref vs Bare)</text>
+  <rect x="612" y="157" width="106" height="12" rx="2" fill="#16a34a"/>
+  <text x="724" y="167" class="val" style="font-size:6.5px;fill:#16a34a">60.4% vs 14.6% (p=2.3e-32)</text>
+  <text x="488" y="188" class="axis" style="font-size:6.7px">Prev -r (Bare vs Pref)</text>
+  <rect x="612" y="178" width="62" height="12" rx="2" fill="#16a34a"/>
+  <text x="680" y="188" class="val" style="font-size:6.5px;fill:#16a34a">35.1% vs 9.7% (p=9.6e-12)</text>
+  <text x="482" y="214" class="val" style="font-size:7.6px;fill:#2563eb">Prefix &#x27;d-&#x27; (13/14 pairs!)</text>
+  <text x="488" y="238" class="axis" style="font-size:6.7px">W0 (Pref vs Bare)</text>
+  <rect x="612" y="228" width="36" height="12" rx="2" fill="#2563eb"/>
+  <text x="654" y="238" class="val" style="font-size:6.5px;fill:#2563eb">20.6% vs 3.3% (p=1.2e-60)</text>
+  <text x="488" y="259" class="axis" style="font-size:6.7px">Prev -y (Pref vs Bare)</text>
+  <rect x="612" y="249" width="80" height="12" rx="2" fill="#2563eb"/>
+  <text x="698" y="259" class="val" style="font-size:6.5px;fill:#2563eb">45.8% vs 20.9% (p=8.4e-43)</text>
+  <text x="488" y="280" class="axis" style="font-size:6.7px">Prev -r (Bare vs Pref)</text>
+  <rect x="612" y="270" width="46" height="12" rx="2" fill="#2563eb"/>
+  <text x="664" y="280" class="val" style="font-size:6.5px;fill:#2563eb">26.1% vs 7.3% (p=3.5e-36)</text>
+  <text x="482" y="306" class="val" style="font-size:7.6px;fill:#dc2626">Control &#x27;o-&#x27; (42 pairs, OPPOSITE!)</text>
+  <text x="488" y="330" class="axis" style="font-size:6.7px">W0 (Pref vs Bare)</text>
+  <rect x="612" y="320" width="11" height="12" rx="2" fill="#dc2626"/>
+  <text x="629" y="330" class="val" style="font-size:6.5px;fill:#dc2626">6.3% vs 15.0% (p=3.0e-22)</text>
+  <text x="488" y="351" class="axis" style="font-size:6.7px">Prev -y (Pref vs Bare)</text>
+  <rect x="612" y="341" width="68" height="12" rx="2" fill="#dc2626"/>
+  <text x="686" y="351" class="val" style="font-size:6.5px;fill:#dc2626">39.0% vs 55.0% (p=2.4e-25)</text>
+  <text x="488" y="372" class="axis" style="font-size:6.7px">Prev -r (Bare vs Pref)</text>
+  <rect x="612" y="362" width="12" height="12" rx="2" fill="#dc2626"/>
+  <text x="630" y="372" class="val" style="font-size:6.5px;fill:#dc2626">7.2% vs 17.5% (p=1.3e-24)</text>
+  <line x1="482" y1="392" x2="882" y2="392" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="414" class="subtitle" style="font-size:8.4px">290-Figure Milestone Takeaway:</text>
+  <text x="482" y="434" class="axis" style="font-size:7.0px;fill:#1e293b">• s- (7/7) &amp; d- (13/14) obey a codex-wide onset sandhi law:</text>
+  <text x="488" y="450" class="axis" style="font-size:7.0px;fill:#1e293b">strip after -r, attach after -y/W0; o- flips opposite (0 plaintext).</text>
+  <text x="28" y="498" class="note">v15.170.0 (290-Fig Milestone, Exp911-913): Stars-HB Null, 84.5% Inflection &amp; Codex-Wide s-/d- vs o- Law.</text>
+</svg>

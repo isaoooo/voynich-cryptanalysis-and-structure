@@ -531,6 +531,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (905, 908, "derived_from", "[Hole L4-1] 29/33 (87.9%) of Stars same-folio shared Lev>=2 rare stems (22/25 folios) appear in other sections (HB 51.5%, HA 33.3%, B 30.3% vs ctrl 65.4%, p=0.0112; only 3.0% trapped)"),
     (905, 909, "derived_from", "[Hole L4-1] Stars 25 folios are 3.7x more modular than Celsus Latin (cross-leaf dist r=-0.176 vs -0.651; adj/dist leaf 1.15x p=0.154), acting as self-contained recipe sheets"),
     (907, 910, "derived_from", "[Hole L4-2 · 910-Exp Milestone] Complete 17-form clear-dot -aiin family role atlas: saiin/daiin W0=23.8% vs bare aiin 0.0% (0/284, p=4.9e-29) & s.aiin 0.0% (p=1.5e-5)"),
+    (908, 911, "narrows", "[Hole L4-1] Honest NULL for multi-stem 1-to-1 Stars x Herbal-B folio concentration (Top-10 0.0568 vs 0.0524, p=0.133; Max p=0.312), even though 15/17 stems hit <=2 Herbal-B folios"),
+    (908, 912, "derived_from", "[Hole L4-1] 49/58 (84.5%) of Stars shared rare-stem folio instances inflect into >=2 surface forms across paragraphs (59.4% Body, W0 37.6% vs Top-50 7.1%)"),
+    (910, 913, "derived_from", "[Hole L4-2 · 290-Fig Milestone] Out-of-sample codex-wide onset sandhi law (excl. aiin): s- (7/7, p=6.2e-69) & d- (13/14, p=1.2e-60) strip after -r and attach at W0/after -y, while control o- (42 pairs) flips strictly opposite"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

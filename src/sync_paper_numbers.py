@@ -788,6 +788,9 @@ def sync_paper_numbers() -> Path:
     r908 = load("exp908_stars_lev3_459x_shared_rare_stems_actual_inventory_and_cross_section_bridge.json")
     r909 = load("exp909_stars_25folios_distant_rare_stem_topic_clustering_vs_celsus.json")
     r910 = load("exp910_910exp_milestone_aiin_family_split_vs_fused_role_grammar_atlas.json")
+    r911 = load("exp911_stars_33_shared_rare_stems_herbalB_specific_plant_link_test.json")
+    r912 = load("exp912_stars_33_shared_rare_stems_paragraph_and_line_slot_profile.json")
+    r913 = load("exp913_290fig_milestone_prev_ending_r_vs_y_bare_vs_sd_onset_alternation_codex_wide.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1743,6 +1746,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineZeroEightOtherSec}}{{{r908['Lev2plus']['shared_rates']['in_any_other_sec_pct']:.1f}}}",
         f"\\newcommand{{\\ExpNineZeroNineStarsR}}{{{r909['ms408_stars']['cross_leaf_dist_spearman_r']:+.3f}}}",
         f"\\newcommand{{\\ExpNineOneZeroWZero}}{{{r910['key_contrasts']['saiin_daiin_w0_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineOneOnePermP}}{{{r911['stars_x_herbalB_concentration']['top10_perm_p']:.3f}}}",
+        f"\\newcommand{{\\ExpNineOneTwoInfl}}{{{r912['same_folio_inflected_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineOneThreeSWZero}}{{{r913['prefix_s']['pooled_pref_w0_pct']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

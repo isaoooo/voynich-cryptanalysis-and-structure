@@ -829,6 +829,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r908 = load("exp908_stars_lev3_459x_shared_rare_stems_actual_inventory_and_cross_section_bridge.json")
     r909 = load("exp909_stars_25folios_distant_rare_stem_topic_clustering_vs_celsus.json")
     r910 = load("exp910_910exp_milestone_aiin_family_split_vs_fused_role_grammar_atlas.json")
+    r911 = load("exp911_stars_33_shared_rare_stems_herbalB_specific_plant_link_test.json")
+    r913 = load("exp913_290fig_milestone_prev_ending_r_vs_y_bare_vs_sd_onset_alternation_codex_wide.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2405,6 +2407,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp909_stars_crossleaf_adj_vs_dist_null", "null_control", float(r909["ms408_stars"]["adj_vs_dist_p"])),
         ("exp910_saiin_daiin_vs_bare_aiin_w0_fisher", "positive_claim", float(r910["key_contrasts"]["saiin_daiin_vs_aiin_w0_p"])),
         ("exp910_saiin_vs_s_aiin_w0_fisher", "positive_claim", float(r910["key_contrasts"]["saiin_vs_s_aiin_w0_p"])),
+        ("exp911_stars_herbalB_1to1_top10_null", "null_control", float(r911["stars_x_herbalB_concentration"]["top10_perm_p"])),
+        ("exp913_prefix_d_excl_aiin_w0_wilcoxon", "positive_claim", float(r913["prefix_d"]["w0_wilcoxon_p"])),
+        ("exp913_prefix_d_excl_aiin_prev_y_wilcoxon", "positive_claim", float(r913["prefix_d"]["prev_y_wilcoxon_p"])),
+        ("exp913_prefix_s_excl_aiin_w0_fisher", "positive_claim", float(r913["prefix_s"]["w0_fisher_p"])),
+        ("exp913_prefix_s_excl_aiin_prev_y_fisher", "positive_claim", float(r913["prefix_s"]["prev_y_fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

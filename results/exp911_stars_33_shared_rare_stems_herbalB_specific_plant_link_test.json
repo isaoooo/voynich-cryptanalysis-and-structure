@@ -1,0 +1,54 @@
+{
+  "experiment": "Exp911_Stars_33_Shared_Rare_Stems_HerbalB_Specific_Plant_Link_Test",
+  "n_shared_lev2_stems": 33,
+  "herbalB_localization": {
+    "n_present": 17,
+    "mean_df": 1.65,
+    "median_df": 1.0,
+    "le2_folios_count": 15,
+    "le2_folios_pct": 88.2
+  },
+  "herbalA_localization": {
+    "n_present": 11,
+    "mean_df": 2.55,
+    "median_df": 2.0,
+    "le2_folios_count": 7,
+    "le2_folios_pct": 63.6
+  },
+  "stars_x_herbalB_concentration": {
+    "obs_top10_mean_jacc": 0.0568,
+    "null_top10_mean_jacc": 0.0524,
+    "top10_perm_p": 0.132890365448505,
+    "obs_max_jacc": 0.075,
+    "null_max_jacc": 0.0701,
+    "max_perm_p": 0.3122923588039867,
+    "top5_folio_pairs": [
+      [
+        "f112v",
+        "f48v",
+        0.075
+      ],
+      [
+        "f104v",
+        "f94v",
+        0.0625
+      ],
+      [
+        "f114r",
+        "f94v",
+        0.0606
+      ],
+      [
+        "f103v",
+        "f48v",
+        0.0556
+      ],
+      [
+        "f108v",
+        "f94v",
+        0.0545
+      ]
+    ]
+  },
+  "historical_plaintext_words_claimed": 0
+}

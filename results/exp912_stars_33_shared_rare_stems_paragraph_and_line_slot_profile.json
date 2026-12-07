@@ -1,0 +1,39 @@
+{
+  "experiment": "Exp912_Stars_33_Shared_Rare_Stems_Paragraph_and_Line_Slot_Profile",
+  "n_shared33_stems": 33,
+  "groups": {
+    "Shared33_Lev2plus": {
+      "n_tokens": 234,
+      "body_line_pct": 59.4,
+      "line0_pct": 40.6,
+      "p0w0_pct": 17.09,
+      "w0_pct": 37.6,
+      "wlast_pct": 10.7,
+      "mean_pos": 0.366
+    },
+    "NonShared_Lev2plus": {
+      "n_tokens": 1063,
+      "body_line_pct": 53.8,
+      "line0_pct": 46.2,
+      "p0w0_pct": 13.64,
+      "w0_pct": 24.4,
+      "wlast_pct": 20.9,
+      "mean_pos": 0.478
+    },
+    "Common_Top50": {
+      "n_tokens": 8745,
+      "body_line_pct": 77.6,
+      "line0_pct": 22.4,
+      "p0w0_pct": 0.61,
+      "w0_pct": 7.1,
+      "wlast_pct": 7.7,
+      "mean_pos": 0.503
+    }
+  },
+  "shared_vs_nonshared_l0_p": 0.12783038313271833,
+  "shared_vs_nonshared_p0w0_p": 0.17969305120389653,
+  "same_folio_inflected_instances": 49,
+  "same_folio_total_instances": 58,
+  "same_folio_inflected_pct": 84.5,
+  "historical_plaintext_words_claimed": 0
+}

@@ -926,6 +926,9 @@ from exp907_clear_space_s_aiin_or_aiin_vs_fused_saiin_oraiin_context_equivalence
 from exp908_stars_lev3_459x_shared_rare_stems_actual_inventory_and_cross_section_bridge import run_exp908
 from exp909_stars_25folios_distant_rare_stem_topic_clustering_vs_celsus import run_exp909
 from exp910_910exp_milestone_aiin_family_split_vs_fused_role_grammar_atlas import run_exp910
+from exp911_stars_33_shared_rare_stems_herbalB_specific_plant_link_test import run_exp911
+from exp912_stars_33_shared_rare_stems_paragraph_and_line_slot_profile import run_exp912
+from exp913_290fig_milestone_prev_ending_r_vs_y_bare_vs_sd_onset_alternation_codex_wide import run_exp913
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1863,6 +1866,9 @@ def main():
     r908 = run_exp908()
     r909 = run_exp909()
     r910 = run_exp910()
+    r911 = run_exp911()
+    r912 = run_exp912()
+    r913 = run_exp913()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2983,6 +2989,9 @@ def main():
             "exp908_stars_lev2_shared_other_sec_pct": r908["Lev2plus"]["shared_rates"]["in_any_other_sec_pct"],
             "exp909_stars_crossleaf_spearman_r": r909["ms408_stars"]["cross_leaf_dist_spearman_r"],
             "exp910_saiin_daiin_w0_pct": r910["key_contrasts"]["saiin_daiin_w0_pct"],
+            "exp911_stars_hb_top10_perm_p": r911["stars_x_herbalB_concentration"]["top10_perm_p"],
+            "exp912_samefol_inflected_pct": r912["same_folio_inflected_pct"],
+            "exp913_prefix_s_w0_pct": r913["prefix_s"]["pooled_pref_w0_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
