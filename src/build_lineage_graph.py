@@ -509,6 +509,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (884, 887, "derived_from", "[Hole L2-1 Deepening] 11/12 (91.7%) Pharma rare matched stems also appear in Herbal-A (OR=27.66, p=2.5e-5), spanning mean 5.55 folios (general botanical terms, not 1:1 species)"),
     (882, 888, "derived_from", "[Hole L2-2] Herbal-A P0_w0 paragraph openers carry 64.89% folio-specific (<=3f) stems (OR=18.20, p=2.2e-38; Unique 1f OR=20.38); drawing-touching PreGap len>=5 OR=2.58 (p=9.1e-8)"),
     (797, 889, "narrows", "[Hole L2-3 Honest Self-Correction] Zodiac page 1 (Pisces f70v2=96.0%) does NOT wrap back down to Winter (41.2%); Linear Order (R2=0.734) ties SolarDecl (0.726) while same-page @Cc rings show zero drift (r=+0.084)"),
+    (888, 890, "derived_from", "[Hole L2-2 Resolution] After stripping ALL p/f/t/k gallows, 25.53% of Herbal-A P0_w0 still carry folio-specific cores (OR=6.54, p=5.4e-11) without echoing in own-page body (p=0.37 NULL)"),
+    (884, 891, "derived_from", "[Hole L2-3 Balneo] Clean NULL: Balneo label->prose bridge (p=0.26-0.35) and figure-count x prose (0/15 BH-FDR, min q=0.565) show zero local correspondence"),
+    (886, 892, "derived_from", "[Hole L3-1 Deepening] Line 0 is a separate header register (zero/negative Lev=1 echo into Body L1..L5+, z=-0.66..-7.24), whereas Body Lines (L1->L2..L5+) roll a local 1-line echo (+2.97..+5.17pp)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

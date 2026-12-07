@@ -1,0 +1,84 @@
+{
+  "experiment": "Exp891_Balneo_f75_f84_Physical_Figure_Counts_and_Label_to_Prose_Audit",
+  "n_balneo_folios": 19,
+  "n_labeled_folios": 11,
+  "same_folio_bridge": {
+    "all_stems": {
+      "n_label_tokens": 120,
+      "obs_pct": 58.33,
+      "null_pct": 56.83,
+      "excess_pp": 1.5,
+      "z": 0.55,
+      "p": 0.35065
+    },
+    "drop_top20": {
+      "n_label_tokens": 64,
+      "obs_pct": 25.0,
+      "null_pct": 20.98,
+      "excess_pp": 4.02,
+      "z": 0.83,
+      "p": 0.25574
+    }
+  },
+  "n_figure_x_prose_fdr_survivors": 0,
+  "min_q_bh": 0.56523,
+  "top_correlations": [
+    {
+      "x": "n_Lt_tubes",
+      "y": "ain_ratio",
+      "r": 0.3238,
+      "p": 0.17621,
+      "q_bh": 0.56523
+    },
+    {
+      "x": "n_Lt_tubes",
+      "y": "mean_len",
+      "r": 0.3216,
+      "p": 0.17932,
+      "q_bh": 0.56523
+    },
+    {
+      "x": "n_Ln_nymphs",
+      "y": "mean_len",
+      "r": 0.2968,
+      "p": 0.21722,
+      "q_bh": 0.56523
+    },
+    {
+      "x": "n_Lt_tubes",
+      "y": "d2_ok_pct",
+      "r": 0.2877,
+      "p": 0.23238,
+      "q_bh": 0.56523
+    },
+    {
+      "x": "n_paragraphs",
+      "y": "d1_va_pct",
+      "r": -0.2367,
+      "p": 0.32932,
+      "q_bh": 0.56523
+    },
+    {
+      "x": "n_Lt_tubes",
+      "y": "d1_va_pct",
+      "r": 0.2326,
+      "p": 0.33784,
+      "q_bh": 0.56523
+    },
+    {
+      "x": "n_Ln_nymphs",
+      "y": "d1_va_pct",
+      "r": 0.2307,
+      "p": 0.342,
+      "q_bh": 0.56523
+    },
+    {
+      "x": "n_paragraphs",
+      "y": "edy_pct",
+      "r": 0.2305,
+      "p": 0.34234,
+      "q_bh": 0.56523
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

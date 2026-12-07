@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 889,
-  "n_edges": 1322,
+  "n_nodes": 892,
+  "n_edges": 1325,
   "status_counts": {
     "refuted": 46,
-    "supported": 742,
+    "supported": 745,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1024,
+    "derived_from": 1027,
     "refutes": 21,
     "synthesizes": 236,
     "narrows": 41
@@ -30086,6 +30086,11 @@
           "exp_id": "Exp887",
           "exp_num": 887,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp891",
+          "exp_num": 891,
+          "relation": "derived_from"
         }
       ]
     },
@@ -30134,7 +30139,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp892",
+          "exp_num": 892,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp887",
@@ -30182,7 +30193,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp890",
+          "exp_num": 890,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp889",
@@ -30204,6 +30221,76 @@
           "exp_id": "Exp797",
           "exp_num": 797,
           "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp890",
+      "exp_num": 890,
+      "title": "Exp890_HerbalA_P0w0_Gallows_Stripped_True_Title_vs_Ornament_Decider",
+      "headline": "Exp890 ([Hole L2-2 Resolution]): Herbal-A P0_w0 (64.9% Folio-Specific) True Plant-Title Slot vs Ornamental Gallows (p/f/t/k) Peeling Artifact?",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 283",
+      "script": "src/exp890_herbalA_p0w0_gallows_stripped_true_title_vs_ornament_decider.py",
+      "parents": [
+        {
+          "exp_id": "Exp888",
+          "exp_num": 888,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp891",
+      "exp_num": 891,
+      "title": "Exp891_Balneo_f75_f84_Physical_Figure_Counts_and_Label_to_Prose_Audit",
+      "headline": "Exp891 ([Hole L2-3 Balneo]): Balneo (f75r-f84v) Physical Figure/Label Counts & Same-Folio Label (@Ln Nymphs / @Lt Tubes) -> Prose Stem Bridge Audit",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 283",
+      "script": "src/exp891_balneo_f75_f84_physical_figure_counts_and_label_to_prose_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp884",
+          "exp_num": 884,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp892",
+      "exp_num": 892,
+      "title": "Exp892_WithinParagraph_LineByLine_Lev1_Echo_Trajectory_Audit",
+      "headline": "Exp892 ([Hole L3-1 Deepening]): Line-by-Line Trajectory of Within-Paragraph Lev==1 Echo (Line k-1 -> Line k) & Line-0 Anchor Decay (Line 0 -> Line k)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 283",
+      "script": "src/exp892_within_paragraph_line_by_line_lev1_echo_trajectory_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp886",
+          "exp_num": 886,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -42106,6 +42193,33 @@
       "target_num": 887,
       "relation": "derived_from",
       "note": "[Hole L2-1 Deepening] 11/12 (91.7%) Pharma rare matched stems also appear in Herbal-A (OR=27.66, p=2.5e-5), spanning mean 5.55 folios (general botanical terms, not 1:1 species)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp884",
+      "target": "Exp891",
+      "source_num": 884,
+      "target_num": 891,
+      "relation": "derived_from",
+      "note": "[Hole L2-3 Balneo] Clean NULL: Balneo label->prose bridge (p=0.26-0.35) and figure-count x prose (0/15 BH-FDR, min q=0.565) show zero local correspondence",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp886",
+      "target": "Exp892",
+      "source_num": 886,
+      "target_num": 892,
+      "relation": "derived_from",
+      "note": "[Hole L3-1 Deepening] Line 0 is a separate header register (zero/negative Lev=1 echo into Body L1..L5+, z=-0.66..-7.24), whereas Body Lines (L1->L2..L5+) roll a local 1-line echo (+2.97..+5.17pp)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp888",
+      "target": "Exp890",
+      "source_num": 888,
+      "target_num": 890,
+      "relation": "derived_from",
+      "note": "[Hole L2-2 Resolution] After stripping ALL p/f/t/k gallows, 25.53% of Herbal-A P0_w0 still carry folio-specific cores (OR=6.54, p=5.4e-11) without echoing in own-page body (p=0.37 NULL)",
       "evidence_source": "curated"
     }
   ]

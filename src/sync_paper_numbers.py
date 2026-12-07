@@ -767,6 +767,9 @@ def sync_paper_numbers() -> Path:
     r887 = load("exp887_pharma_rare_matched_stems_inventory_and_herbal_folio_concentration.json")
     r888 = load("exp888_herbalA_drawing_wrap_and_p0w0_folio_specific_rare_stem_test.json")
     r889 = load("exp889_zodiac_12month_cyclic_wraparound_vs_linear_folio_drift_decider.json")
+    r890 = load("exp890_herbalA_p0w0_gallows_stripped_true_title_vs_ornament_decider.json")
+    r891 = load("exp891_balneo_f75_f84_physical_figure_counts_and_label_to_prose_audit.json")
+    r892 = load("exp892_within_paragraph_line_by_line_lev1_echo_trajectory_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1701,6 +1704,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightEightSevenHaPct}}{{{r887['herbalA_presence']['matched_pct']:.1f}}}",
         f"\\newcommand{{\\ExpEightEightEightPZeroRare}}{{{r888['results']['P0_w0_ParaInit']['rare_le3f_all']['hit_pct']:.2f}}}",
         f"\\newcommand{{\\ExpEightEightNinePisces}}{{{r889['wraparound_lz']['pisces_f70v2_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpEightNineZeroOr}}{{{r890['gallows_stripped_core']['or']:.2f}}}",
+        f"\\newcommand{{\\ExpEightNineOneFdr}}{{{r891['n_figure_x_prose_fdr_survivors']}}}",
+        f"\\newcommand{{\\ExpEightNineTwoLTwo}}{{{r892['adjacent_line_trajectory'][1]['excess_pp']:+.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

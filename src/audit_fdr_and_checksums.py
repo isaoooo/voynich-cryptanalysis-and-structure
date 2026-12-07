@@ -814,6 +814,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r887 = load("exp887_pharma_rare_matched_stems_inventory_and_herbal_folio_concentration.json")
     r888 = load("exp888_herbalA_drawing_wrap_and_p0w0_folio_specific_rare_stem_test.json")
     r889 = load("exp889_zodiac_12month_cyclic_wraparound_vs_linear_folio_drift_decider.json")
+    r890 = load("exp890_herbalA_p0w0_gallows_stripped_true_title_vs_ornament_decider.json")
+    r891 = load("exp891_balneo_f75_f84_physical_figure_counts_and_label_to_prose_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2364,6 +2366,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp888_herbalA_p0w0_folio_specific_rare_fisher", "positive_claim", float(r888["results"]["P0_w0_ParaInit"]["rare_le3f_all"]["p"])),
         ("exp888_herbalA_pregap_touch_draw_rare_len5_fisher", "positive_claim", float(r888["results"]["PreGap_TouchDraw"]["rare_le3f_len5"]["p"])),
         ("exp889_zodiac_delta_lz_minus_cc_vs_solar_decl_perm", "positive_claim", float(r889["delta_vs_solar_decl_perm_p"])),
+        ("exp890_herbalA_p0w0_gallows_stripped_rare_fisher", "positive_claim", float(r890["gallows_stripped_core"]["p"])),
+        ("exp890_herbalA_p0w0_own_page_echo_null", "null_control", float(r890["same_page_body_echo"]["p"])),
+        ("exp891_balneo_label_to_prose_bridge_null", "null_control", float(r891["same_folio_bridge"]["drop_top20"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 889,
+  "n_experiments_indexed": 892,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -701,7 +701,7 @@
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877/880/883/886/889が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877/880/883/886/889/892が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
     }
   ],
   "experiments": [
@@ -25168,6 +25168,75 @@
           "survives_fdr_005": true
         }
       ]
+    },
+    {
+      "exp_num": 890,
+      "exp_id": "Exp890",
+      "script": "src/exp890_herbalA_p0w0_gallows_stripped_true_title_vs_ornament_decider.py",
+      "result_json": "results/exp890_herbalA_p0w0_gallows_stripped_true_title_vs_ornament_decider.json",
+      "figure": "Fig. 283",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp890_HerbalA_P0w0_Gallows_Stripped_True_Title_vs_Ornament_Decider",
+      "headline": "Exp890 ([Hole L2-2 Resolution]): Herbal-A P0_w0 (64.9% Folio-Specific) True Plant-Title Slot vs Ornamental Gallows (p/f/t/k) Peeling Artifact?",
+      "fdr_tests": [
+        {
+          "test_id": "exp890_herbalA_p0w0_gallows_stripped_rare_fisher",
+          "role": "positive_claim",
+          "raw_p": 5.371203446364614e-11,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp890_herbalA_p0w0_own_page_echo_null",
+          "role": "null_control",
+          "raw_p": 0.36663,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 891,
+      "exp_id": "Exp891",
+      "script": "src/exp891_balneo_f75_f84_physical_figure_counts_and_label_to_prose_audit.py",
+      "result_json": "results/exp891_balneo_f75_f84_physical_figure_counts_and_label_to_prose_audit.json",
+      "figure": "Fig. 283",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp891_Balneo_f75_f84_Physical_Figure_Counts_and_Label_to_Prose_Audit",
+      "headline": "Exp891 ([Hole L2-3 Balneo]): Balneo (f75r-f84v) Physical Figure/Label Counts & Same-Folio Label (@Ln Nymphs / @Lt Tubes) -> Prose Stem Bridge Audit",
+      "fdr_tests": [
+        {
+          "test_id": "exp891_balneo_label_to_prose_bridge_null",
+          "role": "null_control",
+          "raw_p": 0.25574,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 892,
+      "exp_id": "Exp892",
+      "script": "src/exp892_within_paragraph_line_by_line_lev1_echo_trajectory_audit.py",
+      "result_json": "results/exp892_within_paragraph_line_by_line_lev1_echo_trajectory_audit.json",
+      "figure": "Fig. 283",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp892_WithinParagraph_LineByLine_Lev1_Echo_Trajectory_Audit",
+      "headline": "Exp892 ([Hole L3-1 Deepening]): Line-by-Line Trajectory of Within-Paragraph Lev==1 Echo (Line k-1 -> Line k) & Line-0 Anchor Decay (Line 0 -> Line k)",
+      "fdr_tests": []
     }
   ]
 }

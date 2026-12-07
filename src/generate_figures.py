@@ -25109,6 +25109,93 @@ def build_fig282_exp887_889(r887: dict, r888: dict, r889: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig283_exp890_892(r890: dict, r891: dict, r892: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 283: Herbal-A P0_w0 Gallows-Stripped Control (Exp890), Balneo Figure/Label Null Audit (Exp891) & Line-0 vs Body Rolling Echo Discovery (Exp892)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 283 — Herbal-A P0_w0 Gallows Control (Exp890), Balneo Null (Exp891) &amp; Line-0 vs Body Rolling Echo (Exp892)</text>')
+    lines.append('  <text x="28" y="53" class="note">Gallows-free P0_w0 STILL hits OR=6.54 (p=5e-11); Balneo 0/15 NULL; Line 0 has ZERO/NEG echo into Body while L1-&gt;L2..L5+ rolls +3..+5pp!</text>')
+
+    # Panel A (Top-Left): Exp890 Herbal-A P0_w0 Gallows-Stripped Control
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp890 [Hole L2-2]: Herbal-A P0_w0 After Stripping ALL Gallows</text>')
+    ax0 = 152.0
+    b90 = r890["baseline_std_peel"]
+    g90 = r890["gallows_stripped_core"]
+    e90 = r890["same_page_body_echo"]
+    a_rows = [
+        ("Raw Std Peel", b90["p0_rare_pct"], f"{b90['p0_rare_pct']:.1f}% vs Int {b90['int_rare_pct']:.1f}% (OR={b90['or']:.1f}, p=3e-39)", "#d97706"),
+        ("Gallows-Free!", g90["p0_rare_pct"], f"{g90['p0_rare_pct']:.1f}% vs Int {g90['int_rare_pct']:.1f}% (OR={g90['or']:.2f}, p=5.4e-11!)", "#059669"),
+        ("Zero-Gallows", r890["zero_gallows_words_only"]["p0_rare_pct"], f"n=6: {r890['zero_gallows_words_only']['p0_rare_pct']:.1f}% vs 5.1% (OR=3.75, p=0.27 small n)", "#64748b"),
+        ("Own-Page Echo", e90["obs_pct"], f"{e90['obs_pct']:.1f}% vs Null {e90['null_pct']:.1f}% (+{e90['excess_pp']:.2f}pp, p=0.37 NULL)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 31
+        bw = min(max((rv / 75.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#059669">1 in 4 Herbal-A P0_w0 are genuine folio-specific one-off headings (no body echo)!</text>')
+
+    # Panel B (Bottom-Left): Exp891 Balneo Clean Null
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp891 [Hole L2-3]: Balneo Figure Counts &amp; Label Bridge (NULL)</text>')
+    bx0 = 152.0
+    ba = r891["same_folio_bridge"]["all_stems"]
+    bn = r891["same_folio_bridge"]["drop_top20"]
+    tc = r891["top_correlations"][0]
+    b_rows = [
+        ("Baln All Bridge", ba["obs_pct"], f"{ba['obs_pct']:.1f}% vs Null {ba['null_pct']:.1f}% (+{ba['excess_pp']:.2f}pp, p={ba['p']:.3f} NULL)", "#64748b"),
+        ("Baln NoTop20", bn["obs_pct"], f"{bn['obs_pct']:.1f}% vs Null {bn['null_pct']:.1f}% (+{bn['excess_pp']:.2f}pp, p={bn['p']:.3f} NULL)", "#64748b"),
+        ("Fig x Prose FDR", 8.0, f"0/15 BH-FDR survivors (min q={r891['min_q_bh']:.3f}; top {tc['x']} r={tc['r']:+.2f})", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 330 + idx * 36
+        bw = min(max((rv / 75.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.5px;fill:#dc2626">Unlike Pharma (2x rare bridge), Balneo labels &amp; figure counts are cleanly NULL!</text>')
+
+    # Panel C (Right): Exp892 Line-0 vs Body Rolling Echo
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp892 [Hole L3-1]: Line-0 Header vs Body Rolling 1-Line Echo</text>')
+    cx0 = 594.0
+    adj = r892["adjacent_line_trajectory"]
+    anc = r892["line0_anchor_trajectory"]
+    for idx, row in enumerate(adj):
+        yc = 116 + idx * 24
+        ex = row["excess_pp"]
+        bw = min(max((abs(ex) / 6.0) * 72.0, 8.0), 72.0)
+        col = "#059669" if ex > 0 else "#dc2626"
+        txt = f"Adj {row['line_k']}: {row['obs_pct']:.1f}% vs {row['ctrl_pct']:.1f}% ({ex:+.2f}pp, z={row['z']:+.2f})"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">Prev-&gt;{row["line_k"]}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="242" x2="882" y2="242" stroke="#cbd5e1" stroke-width="1"/>')
+    for idx, row in enumerate(anc):
+        yc = 262 + idx * 22
+        ex = row["excess_pp"]
+        bw = min(max((abs(ex) / 6.0) * 72.0, 8.0), 72.0)
+        col = "#dc2626"
+        txt = f"L0-&gt;{row['line_k']}: {row['obs_pct']:.1f}% vs {row['ctrl_pct']:.1f}% ({ex:+.2f}pp, z={row['z']:+.2f})"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">L0-&gt;{row["line_k"]}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px">{txt}</text>')
+
+    lines.append('  <line x1="480" y1="376" x2="882" y2="376" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="398" class="subtitle" style="font-size:8.4px">Sharp Structural Separation:</text>')
+    lines.append('  <text x="482" y="418" class="val" style="font-size:6.9px;fill:#dc2626">• Line 0 is a SEPARATE HEADER REGISTER (NEG echo into L1..L5+!)</text>')
+    lines.append('  <text x="482" y="438" class="val" style="font-size:6.9px;fill:#059669">• Body Lines (L1-&gt;L2..L5+) roll a local 1-line echo (+3..+5pp)</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#1e293b">  that resets to 0 at every new paragraph (0 plaintext claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.163.0 (Exp890-892): Gallows-Free P0_w0 (OR=6.54), Balneo Null (0/15) &amp; Line-0 vs Body Rolling Echo.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -25987,6 +26074,9 @@ def generate_figures() -> list[Path]:
     r887 = json.loads((RESULTS_DIR / "exp887_pharma_rare_matched_stems_inventory_and_herbal_folio_concentration.json").read_text(encoding="utf-8"))
     r888 = json.loads((RESULTS_DIR / "exp888_herbalA_drawing_wrap_and_p0w0_folio_specific_rare_stem_test.json").read_text(encoding="utf-8"))
     r889 = json.loads((RESULTS_DIR / "exp889_zodiac_12month_cyclic_wraparound_vs_linear_folio_drift_decider.json").read_text(encoding="utf-8"))
+    r890 = json.loads((RESULTS_DIR / "exp890_herbalA_p0w0_gallows_stripped_true_title_vs_ornament_decider.json").read_text(encoding="utf-8"))
+    r891 = json.loads((RESULTS_DIR / "exp891_balneo_f75_f84_physical_figure_counts_and_label_to_prose_audit.json").read_text(encoding="utf-8"))
+    r892 = json.loads((RESULTS_DIR / "exp892_within_paragraph_line_by_line_lev1_echo_trajectory_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -26271,6 +26361,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig280_exp881_883_pharma_1to1_gap_collision_and_4mech_elimination.svg", build_fig280_exp881_883(r881, r882, r883)),
         (FIGURES_DIR / "fig281_exp884_886_pharma_rare_stems_gap_continuity_and_lev1_anatomy.svg", build_fig281_exp884_886(r884, r885, r886)),
         (FIGURES_DIR / "fig282_exp887_889_pharma_herbal_bridge_p0w0_unique_and_zodiac_honest_check.svg", build_fig282_exp887_889(r887, r888, r889)),
+        (FIGURES_DIR / "fig283_exp890_892_p0w0_gallows_ctrl_balneo_null_and_line0_body_split.svg", build_fig283_exp890_892(r890, r891, r892)),
     ]
     written = []
     for path, content in outputs:

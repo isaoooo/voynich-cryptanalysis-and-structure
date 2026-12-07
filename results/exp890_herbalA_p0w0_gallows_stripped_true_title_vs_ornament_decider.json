@@ -1,0 +1,33 @@
+{
+  "experiment": "Exp890_HerbalA_P0w0_Gallows_Stripped_True_Title_vs_Ornament_Decider",
+  "baseline_std_peel": {
+    "p0_n": 94,
+    "p0_rare_pct": 68.09,
+    "int_rare_pct": 10.43,
+    "or": 18.319,
+    "p": 2.9868131778321193e-39
+  },
+  "gallows_stripped_core": {
+    "p0_n": 94,
+    "p0_rare_pct": 25.53,
+    "int_rare_pct": 4.98,
+    "or": 6.542,
+    "p": 5.371203446364614e-11
+  },
+  "zero_gallows_words_only": {
+    "p0_n": 6,
+    "p0_rare_pct": 16.67,
+    "int_rare_pct": 5.07,
+    "or": 3.746,
+    "p": 0.26934253640270184
+  },
+  "same_page_body_echo": {
+    "n_folios": 94,
+    "obs_pct": 57.45,
+    "null_pct": 56.22,
+    "excess_pp": 1.23,
+    "z": 0.55,
+    "p": 0.36663
+  },
+  "historical_plaintext_words_claimed": 0
+}
