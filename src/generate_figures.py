@@ -28793,6 +28793,84 @@ def build_fig330_exp1031_1033(r1031: dict, r1032: dict, r1033: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig331_exp1034_1036(r1034: dict, r1035: dict, r1036: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 331: Stars AR(1) Half-Life phi & Leaf-Reset 10D #1 (exp1034), Bifolium vs Leaf Scope (exp1035) & Latin Top-50 BH-FDR Contrast (exp1036)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 331 — AR(1) Half-Life &amp; M5 #1 (exp1034), Bifolium Scope (exp1035) &amp; Latin Top-50 Contrast (exp1036)</text>')
+    lines.append('  <text x="28" y="53" class="note">Stars decays exponentially (phi=0.639, 1.55 paras); M5 Leaf-Reset AR(1) wins #1 (1.074); Latin chains 4x broader across stems (+0.67..+0.78 vs +0.17)!</text>')
+
+    # Panel A (Top-Left): Exp1034 Lag-1..4 Exponential Decay & M5 #1 Closure
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1034: Stars Full-Leaf AR(1) Decay &amp; M5 #1</text>')
+    dc = r1034["stars_lag1_to_lag4_decay"]["Combined_86D"]
+    for idx in range(4):
+        k = idx + 1
+        lk = dc["lags"][f"lag_{k}"]
+        yb = 106 + idx * 24
+        bw = max(6, min(145, int(max(0.0, lk["net_above_null"]) / 0.13 * 145)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.0px">Lag-{k} (86D)</text>')
+        lines.append(f'  <rect x="116" y="{yb}" width="{bw}" height="11" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{122+bw}" y="{yb+10}" class="val" style="font-size:5.7px;fill:#0f172a">net={lk["net_above_null"]:+.4f} (z={lk["perm_z"]:+.1f}, p={lk["p_greater"]:.1e})</text>')
+    lines.append(f'  <text x="38" y="216" class="val" style="font-size:6.0px;fill:#16a34a">Fit: phi={dc["estimated_ar1_phi"]:.3f} (half-life={dc["estimated_half_life_paras"]:.2f} paras) | R18 phi=0.770 (2.65p)</text>')
+    rk = r1034["ranked_systems_10d_with_m5"]
+    lines.append(f'  <text x="38" y="236" class="note" style="font-size:5.8px">#1 {rk[1]["system"]} d_10D={rk[1]["d_10d"]:.3f} (RV=+0.069, Sp=+0.015, NMI=0.114)</text>')
+    lines.append(f'  <text x="38" y="252" class="note" style="font-size:5.8px">beats M4 ({rk[2]["d_10d"]:.3f}), M1 ({rk[3]["d_10d"]:.3f}), M2 ({rk[4]["d_10d"]:.3f}), Apicius ({rk[5]["d_10d"]:.3f}) &amp; M3 ({rk[6]["d_10d"]:.3f})!</text>')
+
+    # Panel B (Bottom-Left): Exp1035 Quire-20 Bifolium vs Same-Leaf Memory Scope
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1035: Same-Leaf vs Conjoint Bifolium (Same Mode)</text>')
+    sm = r1035["within_same_mode_86d_similarity"]
+    b_rows = [
+        ("Same-Leaf R/V (n=11)", sm["same_leaf_rv"]["mean_cos"], f"{sm['same_leaf_rv']['mean_cos']:.4f} (RV > Conj p={sm['mw_p_rv_gt_conjoint']:.3f})", "#16a34a"),
+        ("Conjoint Bifol (n=5)", sm["conjoint_bifolium_same_mode"]["mean_cos"], f"{sm['conjoint_bifolium_same_mode']['mean_cos']:.4f} (vs NonConj p={sm['mw_p_conjoint_vs_nonconjoint']:.2f} NS)", "#2563eb"),
+        ("Non-Conjoint (n=26)", sm["nonconjoint_same_mode"]["mean_cos"], f"{sm['nonconjoint_same_mode']['mean_cos']:.4f} (baseline same mode)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yb = 324 + idx * 32
+        bw = max(8, min(125, int((val - 0.85) / 0.10 * 125)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:5.9px">{lbl}</text>')
+        lines.append(f'  <rect x="158" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{164+bw}" y="{yb+10}" class="val" style="font-size:5.6px;fill:#0f172a">{txt}</text>')
+    cb = r1035["conjoint_paragraph_boundary_excess"]
+    lines.append(f'  <text x="38" y="438" class="note" style="font-size:5.8px">Conjoint boundary paras: fLv-&gt;fRr p={cb["fLv_last_to_fRr_first"]["wilcoxon_p"]:.3f} NS | fLr&lt;-&gt;fRv p={cb["fLr_first_to_fRv_last"]["wilcoxon_p"]:.3f} NS.</text>')
+    lines.append('  <text x="38" y="458" class="note" style="font-size:5.8px">2-Tier Scope: Discrete Mode 1/2 = Bifolium (4pp), Continuous AR(1) Walk = Single Leaf (2pp)!</text>')
+
+    # Panel C (Right): Exp1036 Cross-Section MS 408 vs Authentic Latin Top-50 BH-FDR & phi Contrast
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1036: MS 408 vs Latin Top-50 Stem Chaining</text>')
+    res36 = r1036["results"]
+    c_order = [
+        ("MS408_Stars", "MS408 Stars", "#2563eb"),
+        ("MS408_Balneo", "MS408 Balneo", "#3b82f6"),
+        ("MS408_Herbal_A", "MS408 Herbal-A", "#94a3b8"),
+        ("Latin_Celsus_Stripped", "Celsus (Strip)", "#d97706"),
+        ("Latin_Celsus_RawWords", "Celsus (Raw)", "#f59e0b"),
+        ("Latin_Apicius_Stripped", "Apicius (Strip)", "#16a34a"),
+        ("Latin_Apicius_RawWords", "Apicius (Raw)", "#059669"),
+    ]
+    for idx, (k, lbl, col) in enumerate(c_order):
+        t50 = res36[k]["top50_bhfdr_chaining"]
+        yb = 114 + idx * 32
+        mz = t50["mean_z_all50"]
+        bw = max(6, min(115, int(max(0.0, mz) / 0.85 * 115)))
+        lines.append(f'  <text x="486" y="{yb+10}" class="axis" style="font-size:5.9px">{lbl}</text>')
+        lines.append(f'  <rect x="580" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{586+bw}" y="{yb+10}" class="val" style="font-size:5.5px;fill:#0f172a">meanZ={mz:+.2f} | BH={t50["n_sig_bh_fdr_005"]}/50 (p05={t50["n_sig_p05"]})</text>')
+    lines.append('  <line x1="482" y1="346" x2="882" y2="346" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="366" class="val" style="font-size:6.6px;fill:#dc2626">Qualitative Separation: MS 408 vs Authentic Recipes:</text>')
+    lines.append('  <text x="486" y="386" class="axis" style="font-size:5.9px;fill:#0f172a">• Latin Celsus/Apicius chain broadly across 50 stems (meanZ=+0.51..+0.78,</text>')
+    lines.append('  <text x="486" y="401" class="axis" style="font-size:5.9px;fill:#0f172a">  Apicius 5/50 BH-FDR &amp; ingredients like cucurbitas; stem phi &gt; affix phi).</text>')
+    lines.append('  <text x="486" y="418" class="axis" style="font-size:5.9px;fill:#0f172a">• MS 408 Stars has 4x weaker stem meanZ (+0.17, 0/50 BH-FDR at page</text>')
+    lines.append('  <text x="486" y="433" class="axis" style="font-size:5.9px;fill:#0f172a">  level) and its longest memory lives in Right-18 Suffixes (phi=0.81)!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,036 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.211.0 (Exp1034-1036, Fig. 331): Stars AR(1) Half-Life, Bifolium vs Leaf Scope &amp; Latin Top-50 BH-FDR Contrast.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -29815,6 +29893,9 @@ def generate_figures() -> list[Path]:
     r1031 = json.loads((RESULTS_DIR / "exp1031_stars_12leaf_trajectory_smooth_drift_vs_step_changepoints.json").read_text(encoding="utf-8"))
     r1032 = json.loads((RESULTS_DIR / "exp1032_stars_top50_stem_lag1_chaining_anchors_vs_operators.json").read_text(encoding="utf-8"))
     r1033 = json.loads((RESULTS_DIR / "exp1033_330fig_milestone_unified_3dial_leaf_trajectory_10d_showdown.json").read_text(encoding="utf-8"))
+    r1034 = json.loads((RESULTS_DIR / "exp1034_leaf_reset_ar1_3dial_10d_closure_and_half_life_phi.json").read_text(encoding="utf-8"))
+    r1035 = json.loads((RESULTS_DIR / "exp1035_quire20_conjoint_bifolium_vs_same_leaf_ar1_memory_scope.json").read_text(encoding="utf-8"))
+    r1036 = json.loads((RESULTS_DIR / "exp1036_cross_section_and_latin_lag1to4_phi_and_top50_bhfdr_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -30147,6 +30228,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig328_exp1025_1027_stars_para_chaining_line0_header_ctrl_and_suffix_drivers.svg", build_fig328_exp1025_1027(r1025, r1026, r1027)),
         (FIGURES_DIR / "fig329_exp1028_1030_1030exp_milestone_chaining_detrend_spread_and_w0_tag.svg", build_fig329_exp1028_1030(r1028, r1029, r1030)),
         (FIGURES_DIR / "fig330_exp1031_1033_330fig_milestone_smooth_vs_step_top50_and_10d_ar1.svg", build_fig330_exp1031_1033(r1031, r1032, r1033)),
+        (FIGURES_DIR / "fig331_exp1034_1036_ar1_halflife_bifolium_scope_and_latin_top50_contrast.svg", build_fig331_exp1034_1036(r1034, r1035, r1036)),
     ]
     written = []
     for path, content in outputs:

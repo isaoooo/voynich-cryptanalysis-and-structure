@@ -903,6 +903,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r1030 = load("exp1030_1030exp_milestone_stars_w0_tag_anatomy_and_layer4_pivot_synthesis.json")
     r1031 = load("exp1031_stars_12leaf_trajectory_smooth_drift_vs_step_changepoints.json")
     r1032 = load("exp1032_stars_top50_stem_lag1_chaining_anchors_vs_operators.json")
+    r1034 = load("exp1034_leaf_reset_ar1_3dial_10d_closure_and_half_life_phi.json")
+    r1035 = load("exp1035_quire20_conjoint_bifolium_vs_same_leaf_ar1_memory_scope.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2630,6 +2632,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1031_stars_slope_consensus_86d_null", "null_control", float(r1031["cross_leaf_slope_alignment"]["Combined_86D"]["directional_consensus_p"])),
         ("exp1032_stars_stem_e_lag1_chaining_perm", "positive_claim", float(r1032["ranked_top50_stems"][0]["p_greater"])),
         ("exp1032_stars_c4_vs_c5_chaining_null", "null_control", float(r1032["c4_vs_c5_mw_p"])),
+        ("exp1034_stars_full_leaf_86d_lag1_perm", "positive_claim", float(r1034["stars_lag1_to_lag4_decay"]["Combined_86D"]["lags"]["lag_1"]["p_greater"])),
+        ("exp1034_stars_full_leaf_86d_lag2_perm", "positive_claim", float(r1034["stars_lag1_to_lag4_decay"]["Combined_86D"]["lags"]["lag_2"]["p_greater"])),
+        ("exp1034_stars_full_leaf_86d_lag3_perm", "positive_claim", float(r1034["stars_lag1_to_lag4_decay"]["Combined_86D"]["lags"]["lag_3"]["p_greater"])),
+        ("exp1035_stars_rv_gt_conjoint_same_mode_mw", "positive_claim", float(r1035["within_same_mode_86d_similarity"]["mw_p_rv_gt_conjoint"])),
+        ("exp1035_stars_conjoint_vs_nonconjoint_same_mode_null", "null_control", float(r1035["within_same_mode_86d_similarity"]["mw_p_conjoint_vs_nonconjoint"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

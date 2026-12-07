@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 331: Stars AR(1) Half-Life phi &amp; Leaf-Reset 10D #1 (exp1034), Bifolium vs Leaf Scope (exp1035) &amp; Latin Top-50 BH-FDR Contrast (exp1036)">
+  <title>Figure 331: Stars AR(1) Half-Life phi &amp; Leaf-Reset 10D #1 (exp1034), Bifolium vs Leaf Scope (exp1035) &amp; Latin Top-50 BH-FDR Contrast (exp1036)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 331 — AR(1) Half-Life &amp; M5 #1 (exp1034), Bifolium Scope (exp1035) &amp; Latin Top-50 Contrast (exp1036)</text>
+  <text x="28" y="53" class="note">Stars decays exponentially (phi=0.639, 1.55 paras); M5 Leaf-Reset AR(1) wins #1 (1.074); Latin chains 4x broader across stems (+0.67..+0.78 vs +0.17)!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1034: Stars Full-Leaf AR(1) Decay &amp; M5 #1</text>
+  <text x="38" y="116" class="axis" style="font-size:6.0px">Lag-1 (86D)</text>
+  <rect x="116" y="106" width="135" height="11" rx="2" fill="#2563eb"/>
+  <text x="257" y="116" class="val" style="font-size:5.7px;fill:#0f172a">net=+0.1212 (z=+9.4, p=1.0e-03)</text>
+  <text x="38" y="140" class="axis" style="font-size:6.0px">Lag-2 (86D)</text>
+  <rect x="116" y="130" width="67" height="11" rx="2" fill="#2563eb"/>
+  <text x="189" y="140" class="val" style="font-size:5.7px;fill:#0f172a">net=+0.0607 (z=+4.5, p=1.0e-03)</text>
+  <text x="38" y="164" class="axis" style="font-size:6.0px">Lag-3 (86D)</text>
+  <rect x="116" y="154" width="45" height="11" rx="2" fill="#2563eb"/>
+  <text x="167" y="164" class="val" style="font-size:5.7px;fill:#0f172a">net=+0.0404 (z=+3.0, p=5.0e-03)</text>
+  <text x="38" y="188" class="axis" style="font-size:6.0px">Lag-4 (86D)</text>
+  <rect x="116" y="178" width="34" height="11" rx="2" fill="#2563eb"/>
+  <text x="156" y="188" class="val" style="font-size:5.7px;fill:#0f172a">net=+0.0312 (z=+2.3, p=1.0e-02)</text>
+  <text x="38" y="216" class="val" style="font-size:6.0px;fill:#16a34a">Fit: phi=0.639 (half-life=1.55 paras) | R18 phi=0.770 (2.65p)</text>
+  <text x="38" y="236" class="note" style="font-size:5.8px">#1 M5_LeafReset_AR1_3Dial d_10D=1.074 (RV=+0.069, Sp=+0.015, NMI=0.114)</text>
+  <text x="38" y="252" class="note" style="font-size:5.8px">beats M4 (1.158), M1 (1.301), M2 (1.345), Apicius (1.487) &amp; M3 (1.547)!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1035: Same-Leaf vs Conjoint Bifolium (Same Mode)</text>
+  <text x="38" y="334" class="axis" style="font-size:5.9px">Same-Leaf R/V (n=11)</text>
+  <rect x="158" y="324" width="113" height="12" rx="2" fill="#16a34a"/>
+  <text x="277" y="334" class="val" style="font-size:5.6px;fill:#0f172a">0.9411 (RV > Conj p=0.045)</text>
+  <text x="38" y="366" class="axis" style="font-size:5.9px">Conjoint Bifol (n=5)</text>
+  <rect x="158" y="356" width="79" height="12" rx="2" fill="#2563eb"/>
+  <text x="243" y="366" class="val" style="font-size:5.6px;fill:#0f172a">0.9136 (vs NonConj p=0.58 NS)</text>
+  <text x="38" y="398" class="axis" style="font-size:5.9px">Non-Conjoint (n=26)</text>
+  <rect x="158" y="388" width="70" height="12" rx="2" fill="#94a3b8"/>
+  <text x="234" y="398" class="val" style="font-size:5.6px;fill:#0f172a">0.9061 (baseline same mode)</text>
+  <text x="38" y="438" class="note" style="font-size:5.8px">Conjoint boundary paras: fLv-&gt;fRr p=0.094 NS | fLr&lt;-&gt;fRv p=0.625 NS.</text>
+  <text x="38" y="458" class="note" style="font-size:5.8px">2-Tier Scope: Discrete Mode 1/2 = Bifolium (4pp), Continuous AR(1) Walk = Single Leaf (2pp)!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1036: MS 408 vs Latin Top-50 Stem Chaining</text>
+  <text x="486" y="124" class="axis" style="font-size:5.9px">MS408 Stars</text>
+  <rect x="580" y="114" width="22" height="11" rx="2" fill="#2563eb"/>
+  <text x="608" y="124" class="val" style="font-size:5.5px;fill:#0f172a">meanZ=+0.17 | BH=0/50 (p05=7)</text>
+  <text x="486" y="156" class="axis" style="font-size:5.9px">MS408 Balneo</text>
+  <rect x="580" y="146" width="34" height="11" rx="2" fill="#3b82f6"/>
+  <text x="620" y="156" class="val" style="font-size:5.5px;fill:#0f172a">meanZ=+0.26 | BH=0/50 (p05=3)</text>
+  <text x="486" y="188" class="axis" style="font-size:5.9px">MS408 Herbal-A</text>
+  <rect x="580" y="178" width="6" height="11" rx="2" fill="#94a3b8"/>
+  <text x="592" y="188" class="val" style="font-size:5.5px;fill:#0f172a">meanZ=-0.06 | BH=0/50 (p05=0)</text>
+  <text x="486" y="220" class="axis" style="font-size:5.9px">Celsus (Strip)</text>
+  <rect x="580" y="210" width="88" height="11" rx="2" fill="#d97706"/>
+  <text x="674" y="220" class="val" style="font-size:5.5px;fill:#0f172a">meanZ=+0.66 | BH=0/50 (p05=9)</text>
+  <text x="486" y="252" class="axis" style="font-size:5.9px">Celsus (Raw)</text>
+  <rect x="580" y="242" width="69" height="11" rx="2" fill="#f59e0b"/>
+  <text x="655" y="252" class="val" style="font-size:5.5px;fill:#0f172a">meanZ=+0.51 | BH=0/50 (p05=8)</text>
+  <text x="486" y="284" class="axis" style="font-size:5.9px">Apicius (Strip)</text>
+  <rect x="580" y="274" width="105" height="11" rx="2" fill="#16a34a"/>
+  <text x="691" y="284" class="val" style="font-size:5.5px;fill:#0f172a">meanZ=+0.78 | BH=5/50 (p05=10)</text>
+  <text x="486" y="316" class="axis" style="font-size:5.9px">Apicius (Raw)</text>
+  <rect x="580" y="306" width="89" height="11" rx="2" fill="#059669"/>
+  <text x="675" y="316" class="val" style="font-size:5.5px;fill:#0f172a">meanZ=+0.67 | BH=1/50 (p05=10)</text>
+  <line x1="482" y1="346" x2="882" y2="346" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="366" class="val" style="font-size:6.6px;fill:#dc2626">Qualitative Separation: MS 408 vs Authentic Recipes:</text>
+  <text x="486" y="386" class="axis" style="font-size:5.9px;fill:#0f172a">• Latin Celsus/Apicius chain broadly across 50 stems (meanZ=+0.51..+0.78,</text>
+  <text x="486" y="401" class="axis" style="font-size:5.9px;fill:#0f172a">  Apicius 5/50 BH-FDR &amp; ingredients like cucurbitas; stem phi &gt; affix phi).</text>
+  <text x="486" y="418" class="axis" style="font-size:5.9px;fill:#0f172a">• MS 408 Stars has 4x weaker stem meanZ (+0.17, 0/50 BH-FDR at page</text>
+  <text x="486" y="433" class="axis" style="font-size:5.9px;fill:#0f172a">  level) and its longest memory lives in Right-18 Suffixes (phi=0.81)!</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,036 experiments).</text>
+  <text x="28" y="505" class="note">v15.211.0 (Exp1034-1036, Fig. 331): Stars AR(1) Half-Life, Bifolium vs Leaf Scope &amp; Latin Top-50 BH-FDR Contrast.</text>
+</svg>

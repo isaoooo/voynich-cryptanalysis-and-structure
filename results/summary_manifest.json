@@ -1,5 +1,5 @@
 {
-  "version": "15.210.0",
+  "version": "15.211.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1221,6 +1221,9 @@
     "exp1031_lopo_step2_vs_lin_p": 0.7646,
     "exp1032_stem_e_lag1_z": 3.45,
     "exp1033_top_model_d10d": 1.172,
-    "audit_positive_claims_surviving_bh_fdr_005": 1209
+    "exp1034_stars_86d_ar1_phi": 0.639,
+    "exp1035_rv_gt_conj_p": 0.04487,
+    "exp1036_apicius_strip_meanz": 0.78,
+    "audit_positive_claims_surviving_bh_fdr_005": 1212
   }
 }

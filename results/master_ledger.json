@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1033,
+  "n_experiments_indexed": 1036,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -28661,6 +28661,87 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Unified 3-Dial + Leaf-Trajectory + Bifolium-Mode Model 10D Showdown vs Real MS 408 Stars & Rivals",
       "headline": "Exp1033 (330-Figure Milestone — Unified 3-Dial + Leaf-Trajectory + Bifolium-Mode Generative Model 10D Structural Showdown vs Real MS 408 Stars, Apicius, Celsus, Independent-Para & Universal-Drift Nulls)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1034,
+      "exp_id": "Exp1034",
+      "script": "src/exp1034_leaf_reset_ar1_3dial_10d_closure_and_half_life_phi.py",
+      "result_json": "results/exp1034_leaf_reset_ar1_3dial_10d_closure_and_half_life_phi.json",
+      "figure": "Fig. 331",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Leaf-Reset AR(1) 3-Dial Model 10D Closure & Direct AR(1) Half-Life phi Estimation",
+      "headline": "Exp1034 (Layer-4 Pivot — Leaf-Reset AR(1) 3-Dial Model 10D Closure & Direct AR(1) Half-Life phi) In Exp1033, local AR(1) random walk (M4) beat all other models (d_10D=1.172) on Stars' 10D",
+      "fdr_tests": [
+        {
+          "test_id": "exp1034_stars_full_leaf_86d_lag1_perm",
+          "role": "positive_claim",
+          "raw_p": 0.000999,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1034_stars_full_leaf_86d_lag2_perm",
+          "role": "positive_claim",
+          "raw_p": 0.000999,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1034_stars_full_leaf_86d_lag3_perm",
+          "role": "positive_claim",
+          "raw_p": 0.004995,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1035,
+      "exp_id": "Exp1035",
+      "script": "src/exp1035_quire20_conjoint_bifolium_vs_same_leaf_ar1_memory_scope.py",
+      "result_json": "results/exp1035_quire20_conjoint_bifolium_vs_same_leaf_ar1_memory_scope.json",
+      "figure": "Fig. 331",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "C_Paragraph_Structure"
+      ],
+      "status": "null",
+      "status_reason": "Primary positive claim(s) did not survive BH-FDR < 0.05 (0/1)",
+      "title": "Quire-20 Conjoint Bifolium vs Same-Leaf AR(1) Memory Scope Audit",
+      "headline": "Exp1035 (Layer-4 Pivot — Quire-20 Physical Bifolium vs Leaf Boundary Memory Audit) In Exp1029, Stars' AR(1) paragraph state continued across the Same-Leaf Recto->Verso turn",
+      "fdr_tests": [
+        {
+          "test_id": "exp1035_stars_rv_gt_conjoint_same_mode_mw",
+          "role": "positive_claim",
+          "raw_p": 0.044872,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1035_stars_conjoint_vs_nonconjoint_same_mode_null",
+          "role": "null_control",
+          "raw_p": 0.58375,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1036,
+      "exp_id": "Exp1036",
+      "script": "src/exp1036_cross_section_and_latin_lag1to4_phi_and_top50_bhfdr_showdown.py",
+      "result_json": "results/exp1036_cross_section_and_latin_lag1to4_phi_and_top50_bhfdr_showdown.json",
+      "figure": "Fig. 331",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Cross-Section MS 408 vs Authentic Latin Recipes: Lag-1..4 AR(1) Half-Life & Top-50 BH-FDR Chaining Showdown",
+      "headline": "Exp1036 (Layer-4 Pivot — Cross-Section MS 408 vs Authentic Latin Recipes Lag-1..4 AR(1) Half-Life phi & Identical Top-50 Individual Stem BH-FDR Chaining Showdown)",
       "fdr_tests": []
     }
   ]

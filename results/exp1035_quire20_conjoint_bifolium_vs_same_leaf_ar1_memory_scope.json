@@ -1,0 +1,32 @@
+{
+  "experiment": "Exp1035",
+  "title": "Quire-20 Conjoint Bifolium vs Same-Leaf AR(1) Memory Scope Audit",
+  "within_same_mode_86d_similarity": {
+    "same_leaf_rv": {
+      "n": 11,
+      "mean_cos": 0.9411
+    },
+    "conjoint_bifolium_same_mode": {
+      "n": 5,
+      "mean_cos": 0.9136
+    },
+    "nonconjoint_same_mode": {
+      "n": 26,
+      "mean_cos": 0.9061
+    },
+    "mw_p_rv_gt_conjoint": 0.044872,
+    "mw_p_conjoint_vs_nonconjoint": 0.58375
+  },
+  "conjoint_paragraph_boundary_excess": {
+    "fLv_last_to_fRr_first": {
+      "n": 6,
+      "excess": 0.0503,
+      "wilcoxon_p": 0.09375
+    },
+    "fLr_first_to_fRv_last": {
+      "n": 5,
+      "excess": 0.0114,
+      "wilcoxon_p": 0.625
+    }
+  }
+}

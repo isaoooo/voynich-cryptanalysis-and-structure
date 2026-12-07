@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1033,
-  "n_edges": 1562,
+  "n_nodes": 1036,
+  "n_edges": 1565,
   "status_counts": {
     "refuted": 48,
-    "supported": 883,
-    "null": 83,
+    "supported": 885,
+    "null": 84,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1202,
+    "derived_from": 1205,
     "refutes": 22,
     "synthesizes": 280,
     "narrows": 58
@@ -35216,6 +35216,11 @@
           "exp_id": "Exp1031",
           "exp_num": 1031,
           "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp1035",
+          "exp_num": 1035,
+          "relation": "derived_from"
         }
       ]
     },
@@ -35312,6 +35317,11 @@
           "exp_id": "Exp1033",
           "exp_num": 1033,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1036",
+          "exp_num": 1036,
+          "relation": "derived_from"
         }
       ]
     },
@@ -35340,6 +35350,82 @@
           "exp_num": 1031,
           "relation": "synthesizes"
         },
+        {
+          "exp_id": "Exp1032",
+          "exp_num": 1032,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1034",
+          "exp_num": 1034,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1034",
+      "exp_num": 1034,
+      "title": "Leaf-Reset AR(1) 3-Dial Model 10D Closure & Direct AR(1) Half-Life phi Estimation",
+      "headline": "Exp1034 (Layer-4 Pivot — Leaf-Reset AR(1) 3-Dial Model 10D Closure & Direct AR(1) Half-Life phi) In Exp1033, local AR(1) random walk (M4) beat all other models (d_10D=1.172) on Stars' 10D",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 331",
+      "script": "src/exp1034_leaf_reset_ar1_3dial_10d_closure_and_half_life_phi.py",
+      "parents": [
+        {
+          "exp_id": "Exp1033",
+          "exp_num": 1033,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1035",
+      "exp_num": 1035,
+      "title": "Quire-20 Conjoint Bifolium vs Same-Leaf AR(1) Memory Scope Audit",
+      "headline": "Exp1035 (Layer-4 Pivot — Quire-20 Physical Bifolium vs Leaf Boundary Memory Audit) In Exp1029, Stars' AR(1) paragraph state continued across the Same-Leaf Recto->Verso turn",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "C_Paragraph_Structure"
+      ],
+      "status": "null",
+      "status_reason": "Primary positive claim(s) did not survive BH-FDR < 0.05 (0/1)",
+      "figure": "Fig. 331",
+      "script": "src/exp1035_quire20_conjoint_bifolium_vs_same_leaf_ar1_memory_scope.py",
+      "parents": [
+        {
+          "exp_id": "Exp1029",
+          "exp_num": 1029,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1036",
+      "exp_num": 1036,
+      "title": "Cross-Section MS 408 vs Authentic Latin Recipes: Lag-1..4 AR(1) Half-Life & Top-50 BH-FDR Chaining Showdown",
+      "headline": "Exp1036 (Layer-4 Pivot — Cross-Section MS 408 vs Authentic Latin Recipes Lag-1..4 AR(1) Half-Life phi & Identical Top-50 Individual Stem BH-FDR Chaining Showdown)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 331",
+      "script": "src/exp1036_cross_section_and_latin_lag1to4_phi_and_top50_bhfdr_showdown.py",
+      "parents": [
         {
           "exp_id": "Exp1032",
           "exp_num": 1032,
@@ -49391,6 +49477,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1029",
+      "target": "Exp1035",
+      "source_num": 1029,
+      "target_num": 1035,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Within same Mode 1/2, Same-Leaf R/V 86D cos (0.941) exceeds Conjoint Bifolia (0.914, p=0.045) while Conjoint==Non-Conjoint (0.906, p=0.58 NULL) & conjoint para boundaries are NULL -> discrete Mode=Bifolium, continuous AR(1)=Single Leaf",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp1031",
       "target": "Exp1033",
       "source_num": 1031,
@@ -49407,6 +49502,24 @@
       "relation": "derived_from",
       "note": "Cited in Exp1033 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1032",
+      "target": "Exp1036",
+      "source_num": 1032,
+      "target_num": 1036,
+      "relation": "derived_from",
+      "note": "[Qualitative Separation] Identical Top-50 BH-FDR & Lag-1..4 showdown vs Latin recipes: Celsus/Apicius chain 3-4.6x broader across stems (meanZ=+0.51..+0.78, Apicius 5/50 BH-FDR & ingredients like cucurbitas; stem phi > affix phi), whereas MS 408 Stars has meanZ=+0.17 & longest memory in Right-18 Suffixes (phi=0.81)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1033",
+      "target": "Exp1034",
+      "source_num": 1033,
+      "target_num": 1034,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Direct Stars full-leaf Lag-1..4 exponential decay (86D: z=+9.4/+4.5/+3.0/+2.3 -> phi=0.639, half-life=1.55 paras; R18 phi=0.770) & M5_LeafReset_AR1_3Dial wins #1 on 10D (d=1.074, matching RV=+0.069, Spread=+0.015 & NMI=0.114)",
+      "evidence_source": "curated"
     }
   ]
 }

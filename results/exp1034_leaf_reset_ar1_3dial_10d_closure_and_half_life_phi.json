@@ -1,0 +1,272 @@
+{
+  "experiment": "Exp1034",
+  "title": "Leaf-Reset AR(1) 3-Dial Model 10D Closure & Direct AR(1) Half-Life phi Estimation",
+  "stars_lag1_to_lag4_decay": {
+    "L18": {
+      "n_leaves": 11,
+      "lags": {
+        "lag_1": {
+          "obs_cos": 0.1012,
+          "null_cos": -0.0389,
+          "net_above_null": 0.1401,
+          "perm_z": 7.12,
+          "p_greater": 0.000999
+        },
+        "lag_2": {
+          "obs_cos": 0.0489,
+          "null_cos": -0.0383,
+          "net_above_null": 0.0872,
+          "perm_z": 4.43,
+          "p_greater": 0.000999
+        },
+        "lag_3": {
+          "obs_cos": 0.0036,
+          "null_cos": -0.038,
+          "net_above_null": 0.0417,
+          "perm_z": 2.02,
+          "p_greater": 0.021978
+        },
+        "lag_4": {
+          "obs_cos": -0.0085,
+          "null_cos": -0.0386,
+          "net_above_null": 0.0301,
+          "perm_z": 1.47,
+          "p_greater": 0.067932
+        }
+      },
+      "estimated_ar1_phi": 0.585,
+      "estimated_half_life_paras": 1.29
+    },
+    "T50": {
+      "n_leaves": 11,
+      "lags": {
+        "lag_1": {
+          "obs_cos": 0.0507,
+          "null_cos": -0.0393,
+          "net_above_null": 0.0899,
+          "perm_z": 5.48,
+          "p_greater": 0.000999
+        },
+        "lag_2": {
+          "obs_cos": 0.027,
+          "null_cos": -0.0386,
+          "net_above_null": 0.0656,
+          "perm_z": 3.68,
+          "p_greater": 0.000999
+        },
+        "lag_3": {
+          "obs_cos": -0.0106,
+          "null_cos": -0.0389,
+          "net_above_null": 0.0283,
+          "perm_z": 1.66,
+          "p_greater": 0.046953
+        },
+        "lag_4": {
+          "obs_cos": -0.0131,
+          "null_cos": -0.0388,
+          "net_above_null": 0.0258,
+          "perm_z": 1.43,
+          "p_greater": 0.082917
+        }
+      },
+      "estimated_ar1_phi": 0.632,
+      "estimated_half_life_paras": 1.51
+    },
+    "R18": {
+      "n_leaves": 11,
+      "lags": {
+        "lag_1": {
+          "obs_cos": 0.0765,
+          "null_cos": -0.0365,
+          "net_above_null": 0.113,
+          "perm_z": 5.98,
+          "p_greater": 0.000999
+        },
+        "lag_2": {
+          "obs_cos": -0.0175,
+          "null_cos": -0.0365,
+          "net_above_null": 0.019,
+          "perm_z": 0.98,
+          "p_greater": 0.16883
+        },
+        "lag_3": {
+          "obs_cos": 0.0041,
+          "null_cos": -0.0362,
+          "net_above_null": 0.0403,
+          "perm_z": 2.06,
+          "p_greater": 0.014985
+        },
+        "lag_4": {
+          "obs_cos": 0.0013,
+          "null_cos": -0.0355,
+          "net_above_null": 0.0368,
+          "perm_z": 1.84,
+          "p_greater": 0.033966
+        }
+      },
+      "estimated_ar1_phi": 0.77,
+      "estimated_half_life_paras": 2.65
+    },
+    "Combined_86D": {
+      "n_leaves": 11,
+      "lags": {
+        "lag_1": {
+          "obs_cos": 0.0819,
+          "null_cos": -0.0394,
+          "net_above_null": 0.1212,
+          "perm_z": 9.42,
+          "p_greater": 0.000999
+        },
+        "lag_2": {
+          "obs_cos": 0.0216,
+          "null_cos": -0.0391,
+          "net_above_null": 0.0607,
+          "perm_z": 4.55,
+          "p_greater": 0.000999
+        },
+        "lag_3": {
+          "obs_cos": 0.0015,
+          "null_cos": -0.0389,
+          "net_above_null": 0.0404,
+          "perm_z": 3.01,
+          "p_greater": 0.004995
+        },
+        "lag_4": {
+          "obs_cos": -0.0076,
+          "null_cos": -0.0389,
+          "net_above_null": 0.0312,
+          "perm_z": 2.3,
+          "p_greater": 0.00999
+        }
+      },
+      "estimated_ar1_phi": 0.639,
+      "estimated_half_life_paras": 1.55
+    }
+  },
+  "m5_leaf_reset_ar1_metrics": {
+    "lag1_left_z": 7.83,
+    "lag1_top50_z": 6.68,
+    "lag1_right_z": 7.55,
+    "globpoly2_right_z": 6.54,
+    "rv_boundary_exc": 0.0693,
+    "spread_boundary_exc": 0.015,
+    "para_coherence_exc": 0.0544,
+    "rv_mode_conc_pct": 36.4,
+    "pref_suf_nmi": 0.114,
+    "leaf_r2_right18_pct": 21.5
+  },
+  "ranked_systems_10d_with_m5": [
+    {
+      "system": "MS408_Real_Stars",
+      "d_10d": 0.0,
+      "metrics": {
+        "lag1_left_z": 4.27,
+        "lag1_top50_z": 3.67,
+        "lag1_right_z": 4.34,
+        "globpoly2_right_z": 3.97,
+        "rv_boundary_exc": 0.0784,
+        "spread_boundary_exc": 0.0203,
+        "para_coherence_exc": 0.0522,
+        "rv_mode_conc_pct": 72.7,
+        "pref_suf_nmi": 0.1091,
+        "leaf_r2_right18_pct": 20.2
+      }
+    },
+    {
+      "system": "M5_LeafReset_AR1_3Dial",
+      "d_10d": 1.074,
+      "metrics": {
+        "lag1_left_z": 7.83,
+        "lag1_top50_z": 6.68,
+        "lag1_right_z": 7.55,
+        "globpoly2_right_z": 6.54,
+        "rv_boundary_exc": 0.0693,
+        "spread_boundary_exc": 0.015,
+        "para_coherence_exc": 0.0544,
+        "rv_mode_conc_pct": 36.4,
+        "pref_suf_nmi": 0.114,
+        "leaf_r2_right18_pct": 21.5
+      }
+    },
+    {
+      "system": "M4_Null_OpenSpread_Drift",
+      "d_10d": 1.158,
+      "metrics": {
+        "lag1_left_z": 4.45,
+        "lag1_top50_z": 4.57,
+        "lag1_right_z": 5.88,
+        "globpoly2_right_z": 5.44,
+        "rv_boundary_exc": 0.0598,
+        "spread_boundary_exc": 0.0615,
+        "para_coherence_exc": 0.0341,
+        "rv_mode_conc_pct": 72.7,
+        "pref_suf_nmi": 0.0071,
+        "leaf_r2_right18_pct": 29.2
+      }
+    },
+    {
+      "system": "M1_Unified_3Dial_LeafTraj",
+      "d_10d": 1.301,
+      "metrics": {
+        "lag1_left_z": 1.35,
+        "lag1_top50_z": 1.91,
+        "lag1_right_z": 1.87,
+        "globpoly2_right_z": 1.28,
+        "rv_boundary_exc": 0.0557,
+        "spread_boundary_exc": -0.0252,
+        "para_coherence_exc": 0.0361,
+        "rv_mode_conc_pct": 36.4,
+        "pref_suf_nmi": 0.0054,
+        "leaf_r2_right18_pct": 23.6
+      }
+    },
+    {
+      "system": "M2_Null_IndepParas_ModeLock",
+      "d_10d": 1.345,
+      "metrics": {
+        "lag1_left_z": 0.81,
+        "lag1_top50_z": -0.28,
+        "lag1_right_z": -0.01,
+        "globpoly2_right_z": -0.27,
+        "rv_boundary_exc": 0.0283,
+        "spread_boundary_exc": -0.0045,
+        "para_coherence_exc": 0.0463,
+        "rv_mode_conc_pct": 72.7,
+        "pref_suf_nmi": 0.0054,
+        "leaf_r2_right18_pct": 19.1
+      }
+    },
+    {
+      "system": "External_Apicius_Latin",
+      "d_10d": 1.487,
+      "metrics": {
+        "lag1_left_z": 2.48,
+        "lag1_top50_z": 1.98,
+        "lag1_right_z": 3.44,
+        "globpoly2_right_z": 3.41,
+        "rv_boundary_exc": 0.0564,
+        "spread_boundary_exc": -0.0138,
+        "para_coherence_exc": 0.0219,
+        "rv_mode_conc_pct": 33.3,
+        "pref_suf_nmi": 0.1633,
+        "leaf_r2_right18_pct": 29.8
+      }
+    },
+    {
+      "system": "M3_Null_UniversalFatigue",
+      "d_10d": 1.547,
+      "metrics": {
+        "lag1_left_z": 2.4,
+        "lag1_top50_z": 2.11,
+        "lag1_right_z": 1.52,
+        "globpoly2_right_z": -0.53,
+        "rv_boundary_exc": -0.027,
+        "spread_boundary_exc": -0.033,
+        "para_coherence_exc": 0.0368,
+        "rv_mode_conc_pct": 72.7,
+        "pref_suf_nmi": 0.0054,
+        "leaf_r2_right18_pct": 19.8
+      }
+    }
+  ]
+}
