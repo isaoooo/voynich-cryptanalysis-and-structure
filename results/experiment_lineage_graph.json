@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 847,
-  "n_edges": 1252,
+  "n_nodes": 850,
+  "n_edges": 1259,
   "status_counts": {
     "refuted": 43,
-    "supported": 704,
+    "supported": 707,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 983,
+    "derived_from": 989,
     "refutes": 19,
-    "synthesizes": 211,
+    "synthesizes": 212,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -118,6 +118,11 @@
         {
           "exp_id": "Exp841",
           "exp_num": 841,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp850",
+          "exp_num": 850,
           "relation": "derived_from"
         }
       ]
@@ -28558,6 +28563,11 @@
           "exp_id": "Exp845",
           "exp_num": 845,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp848",
+          "exp_num": 848,
+          "relation": "derived_from"
         }
       ]
     },
@@ -28650,7 +28660,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp848",
+          "exp_num": 848,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp846",
@@ -28683,7 +28699,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp849",
+          "exp_num": 849,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp847",
@@ -28704,6 +28726,113 @@
           "exp_id": "Exp844",
           "exp_num": 844,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp848",
+          "exp_num": 848,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp848",
+      "exp_num": 848,
+      "title": "Exp848_41_Invariant_Ring2_Stems_Hub_Conditioning_Entropy_Audit",
+      "headline": "Exp848 (Solid 1 — Track B): Hub-Conditioning Entropy Audit of the 41 3-Way Scribe-Invariant Ring-2 Stems Across H1, H2, and H3",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 269",
+      "script": "src/exp848_41_invariant_ring2_stems_hub_conditioning_entropy_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp842",
+          "exp_num": 842,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp845",
+          "exp_num": 845,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp847",
+          "exp_num": 847,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp850",
+          "exp_num": 850,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp849",
+      "exp_num": 849,
+      "title": "Exp849_Complete_Codex_Wide_Physical_Diagram_D1_D2_Atlas",
+      "headline": "Exp849 (Solid 2 — Track A): Complete Codex-Wide Physical Diagram D1 x D2 Atlas Across ALL 12 Circular & Non-Circular Diagram Strata",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 269",
+      "script": "src/exp849_complete_codex_wide_physical_diagram_d1_d2_atlas.py",
+      "parents": [
+        {
+          "exp_id": "Exp846",
+          "exp_num": 846,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp850",
+          "exp_num": 850,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp850",
+      "exp_num": 850,
+      "title": "Exp850_850Exp_Grand_Milestone_Complete_108Slot_Physical_Volvelle_Blueprint",
+      "headline": "Exp850 (Core Bet — 850-Experiment Grand Milestone, Track A + Track B) Complete 108-Slot (18 x 72 x 18) Physical Volvelle Specification Blueprint &",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 269",
+      "script": "src/exp850_850exp_grand_milestone_complete_108slot_physical_volvelle_blueprint.py",
+      "parents": [
+        {
+          "exp_id": "Exp1",
+          "exp_num": 1,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp848",
+          "exp_num": 848,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp849",
+          "exp_num": 849,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -28852,6 +28981,15 @@
       "target_num": 841,
       "relation": "derived_from",
       "note": "Cited in Exp841 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1",
+      "target": "Exp850",
+      "source_num": 1,
+      "target_num": 850,
+      "relation": "derived_from",
+      "note": "Cited in Exp850 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -39961,6 +40099,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp842",
+      "target": "Exp848",
+      "source_num": 842,
+      "target_num": 848,
+      "relation": "derived_from",
+      "note": "Cited in Exp848 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp843",
       "target": "Exp846",
       "source_num": 843,
@@ -39977,6 +40124,51 @@
       "relation": "synthesizes",
       "note": "845-Exp Milestone V5 concentric 108-entry volvelle 7D entropy & MI showdown: R1<-R2->R3 (ZERO direct R1<->R3 link) reproduces MS 408 I(R1;R3)=0.38b vs 0.38b EXACTLY (d7D=0.361), beating Celsus Latin (1.004, 2.78x), Uncoupled Product (1.540, 4.27x) & Random Bag (1.812, 5.02x)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp845",
+      "target": "Exp848",
+      "source_num": 845,
+      "target_num": 848,
+      "relation": "derived_from",
+      "note": "Cited in Exp848 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp846",
+      "target": "Exp849",
+      "source_num": 846,
+      "target_num": 849,
+      "relation": "derived_from",
+      "note": "Complete 12-stratum codex-wide physical diagram D1 x D2 atlas (circular + non-circular): D1 & D2 orthogonal (r=+0.203, p=0.527); Pharma @Lf (90.6%) > Balneo (77.9%, p=0.027); codex-wide ALL Physical Labels lock Dry (80.6%) vs Prose (56.4%, OR=3.21, p=8.76e-32)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp847",
+      "target": "Exp848",
+      "source_num": 847,
+      "target_num": 848,
+      "relation": "derived_from",
+      "note": "41 invariant Ring-2 stems hub-conditioning entropy audit: cross-scribe replication of stem hub flexibility across H1/H2/H3 (H2 vs H3 r=+0.9094, p=2.78e-15; H1 vs H3 r=+0.7326; H1 vs H2 r=+0.7135), cleanly separating 5 Locked Dials (<3b) from 16 Free Hubs (>=4.5b)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp848",
+      "target": "Exp850",
+      "source_num": 848,
+      "target_num": 850,
+      "relation": "synthesizes",
+      "note": "850-Exp Grand Milestone complete machine-readable 108-slot (18x72x18) physical volvelle blueprint & 12/12 Track A+B grand scorecard (Core=67, CurB=16, CurA=5, Ext=20; 0 historical plaintext words claimed across all 850 experiments)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp849",
+      "target": "Exp850",
+      "source_num": 849,
+      "target_num": 850,
+      "relation": "derived_from",
+      "note": "Cited in Exp850 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

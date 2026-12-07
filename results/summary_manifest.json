@@ -1,5 +1,5 @@
 {
-  "version": "15.148.0",
+  "version": "15.149.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1035,6 +1035,9 @@
     "exp844_r2_top72_adv_vs_latin_pp": 30.37,
     "exp845_core68_folio_d1_r": 0.9467,
     "exp846_all_circular_cmh_or": 2.502,
-    "exp847_v5_concentric_d7d": 0.361
+    "exp847_v5_concentric_d7d": 0.361,
+    "exp848_hub_h2_h3_r": 0.9094,
+    "exp849_all_labels_d1_or": 3.21,
+    "exp850_pillars_verified": 12
   }
 }

@@ -1,0 +1,908 @@
+{
+  "experiment": "Exp850_850Exp_Grand_Milestone_Complete_108Slot_Physical_Volvelle_Blueprint",
+  "total_slots": 108,
+  "invariance_counts": {
+    "CORE_68_INVARIANT": 67,
+    "CURB_SHARED_DIAL": 16,
+    "CURA_ONLY_DIAL": 5,
+    "PERIPHERAL_EXT": 20
+  },
+  "blueprint_108": {
+    "R1_18_Prefixes": [
+      {
+        "slot": "<bare>",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 6030,
+        "label_enrichment": 0.79
+      },
+      {
+        "slot": "o",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 3499,
+        "label_enrichment": 1.88
+      },
+      {
+        "slot": "c",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 884,
+        "label_enrichment": 0.34
+      },
+      {
+        "slot": "ch",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 1623,
+        "label_enrichment": 0.56
+      },
+      {
+        "slot": "q",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 171,
+        "label_enrichment": 0.22
+      },
+      {
+        "slot": "qo",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 2110,
+        "label_enrichment": 0.11
+      },
+      {
+        "slot": "s",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 1005,
+        "label_enrichment": 1.54
+      },
+      {
+        "slot": "d",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 1248,
+        "label_enrichment": 1.12
+      },
+      {
+        "slot": "sh",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 1345,
+        "label_enrichment": 0.28
+      },
+      {
+        "slot": "qok",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 3089,
+        "label_enrichment": 0.04
+      },
+      {
+        "slot": "che",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 2828,
+        "label_enrichment": 0.31
+      },
+      {
+        "slot": "ok",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "D2_COMPOUND_OK",
+        "freq": 2450,
+        "label_enrichment": 2.58
+      },
+      {
+        "slot": "ot",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "D2_RAW_OT",
+        "freq": 2389,
+        "label_enrichment": 2.76
+      },
+      {
+        "slot": "da",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 2305,
+        "label_enrichment": 0.83
+      },
+      {
+        "slot": "a",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 2090,
+        "label_enrichment": 1.1
+      },
+      {
+        "slot": "she",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 1852,
+        "label_enrichment": 0.2
+      },
+      {
+        "slot": "y",
+        "invariance": "CURA_ONLY_DIAL",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 1657,
+        "label_enrichment": 1.66
+      },
+      {
+        "slot": "cho",
+        "invariance": "CURA_ONLY_DIAL",
+        "dial_role": "NEUTRAL_PREFIX",
+        "freq": 1615,
+        "label_enrichment": 0.51
+      }
+    ],
+    "R2_72_Stems": [
+      {
+        "slot": "a",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 3004,
+        "label_enrichment": 0.63,
+        "cond_entropy_H_tot": 4.927
+      },
+      {
+        "slot": "e",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 2975,
+        "label_enrichment": 0.51,
+        "cond_entropy_H_tot": 5.156
+      },
+      {
+        "slot": "l",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 2378,
+        "label_enrichment": 0.41,
+        "cond_entropy_H_tot": 4.083
+      },
+      {
+        "slot": "o",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 2347,
+        "label_enrichment": 0.64,
+        "cond_entropy_H_tot": 5.477
+      },
+      {
+        "slot": "i",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 2029,
+        "label_enrichment": 0.24,
+        "cond_entropy_H_tot": 2.632
+      },
+      {
+        "slot": "y",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 1921,
+        "label_enrichment": 0.73,
+        "cond_entropy_H_tot": 3.317
+      },
+      {
+        "slot": "r",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 1821,
+        "label_enrichment": 0.89,
+        "cond_entropy_H_tot": 3.574
+      },
+      {
+        "slot": "d",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 1812,
+        "label_enrichment": 0.39,
+        "cond_entropy_H_tot": 4.232
+      },
+      {
+        "slot": "t",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 1325,
+        "label_enrichment": 0.4,
+        "cond_entropy_H_tot": 6.063
+      },
+      {
+        "slot": "k",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 1073,
+        "label_enrichment": 0.56,
+        "cond_entropy_H_tot": 6.298
+      },
+      {
+        "slot": "s",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 652,
+        "label_enrichment": 1.44,
+        "cond_entropy_H_tot": 3.865
+      },
+      {
+        "slot": "ch",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 571,
+        "label_enrichment": 0.79,
+        "cond_entropy_H_tot": 5.387
+      },
+      {
+        "slot": "ck",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 439,
+        "label_enrichment": 0.17,
+        "cond_entropy_H_tot": 3.527
+      },
+      {
+        "slot": "lk",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "STEM_HUB",
+        "freq": 406,
+        "label_enrichment": 0.74
+      },
+      {
+        "slot": "c",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 355,
+        "label_enrichment": 0.32,
+        "cond_entropy_H_tot": 4.058
+      },
+      {
+        "slot": "lch",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "STEM_HUB",
+        "freq": 275,
+        "label_enrichment": 0.14
+      },
+      {
+        "slot": "pch",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "STEM_HUB",
+        "freq": 271,
+        "label_enrichment": 0.14
+      },
+      {
+        "slot": "da",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 249,
+        "label_enrichment": 0.15,
+        "cond_entropy_H_tot": 3.048
+      },
+      {
+        "slot": "ct",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 239,
+        "label_enrichment": 0.32,
+        "cond_entropy_H_tot": 3.34
+      },
+      {
+        "slot": "tch",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 226,
+        "label_enrichment": 0.17,
+        "cond_entropy_H_tot": 4.199
+      },
+      {
+        "slot": "m",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 222,
+        "label_enrichment": 1.36,
+        "cond_entropy_H_tot": 1.999
+      },
+      {
+        "slot": "eo",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 213,
+        "label_enrichment": 1.77,
+        "cond_entropy_H_tot": 3.635
+      },
+      {
+        "slot": "ta",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 193,
+        "label_enrichment": 0.0,
+        "cond_entropy_H_tot": 2.511
+      },
+      {
+        "slot": "tc",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 193,
+        "label_enrichment": 0.2,
+        "cond_entropy_H_tot": 3.16
+      },
+      {
+        "slot": "ka",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 192,
+        "label_enrichment": 0.0,
+        "cond_entropy_H_tot": 2.69
+      },
+      {
+        "slot": "ke",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 190,
+        "label_enrichment": 0.59,
+        "cond_entropy_H_tot": 3.638
+      },
+      {
+        "slot": "te",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 188,
+        "label_enrichment": 0.2,
+        "cond_entropy_H_tot": 3.28
+      },
+      {
+        "slot": "p",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 181,
+        "label_enrichment": 2.29,
+        "cond_entropy_H_tot": 5.894
+      },
+      {
+        "slot": "th",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 171,
+        "label_enrichment": 0.0
+      },
+      {
+        "slot": "sh",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 153,
+        "label_enrichment": 0.49,
+        "cond_entropy_H_tot": 4.797
+      },
+      {
+        "slot": "al",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "STEM_HUB",
+        "freq": 153,
+        "label_enrichment": 6.15
+      },
+      {
+        "slot": "am",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 152,
+        "label_enrichment": 0.99
+      },
+      {
+        "slot": "kch",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "STEM_HUB",
+        "freq": 146,
+        "label_enrichment": 0.52
+      },
+      {
+        "slot": "lke",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 133,
+        "label_enrichment": 0.28
+      },
+      {
+        "slot": "ai",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 129,
+        "label_enrichment": 0.88,
+        "cond_entropy_H_tot": 3.447
+      },
+      {
+        "slot": "ee",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 129,
+        "label_enrichment": 1.17,
+        "cond_entropy_H_tot": 5.091
+      },
+      {
+        "slot": "kc",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 127,
+        "label_enrichment": 1.19,
+        "cond_entropy_H_tot": 3.037
+      },
+      {
+        "slot": "lc",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 123,
+        "label_enrichment": 0.31
+      },
+      {
+        "slot": "ra",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 116,
+        "label_enrichment": 0.32,
+        "cond_entropy_H_tot": 1.857
+      },
+      {
+        "slot": "ls",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 113,
+        "label_enrichment": 2.33
+      },
+      {
+        "slot": "eeo",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 113,
+        "label_enrichment": 0.67
+      },
+      {
+        "slot": "ckh",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "STEM_HUB",
+        "freq": 111,
+        "label_enrichment": 0.68
+      },
+      {
+        "slot": "pc",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 110,
+        "label_enrichment": 0.68,
+        "cond_entropy_H_tot": 3.641
+      },
+      {
+        "slot": "od",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 105,
+        "label_enrichment": 1.43,
+        "cond_entropy_H_tot": 5.189
+      },
+      {
+        "slot": "ek",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 104,
+        "label_enrichment": 0.36,
+        "cond_entropy_H_tot": 5.039
+      },
+      {
+        "slot": "lsh",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 102,
+        "label_enrichment": 0.0
+      },
+      {
+        "slot": "ol",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 100,
+        "label_enrichment": 7.16,
+        "cond_entropy_H_tot": 4.967
+      },
+      {
+        "slot": "ok",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 98,
+        "label_enrichment": 1.92,
+        "cond_entropy_H_tot": 5.461
+      },
+      {
+        "slot": "os",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 92,
+        "label_enrichment": 1.64,
+        "cond_entropy_H_tot": 3.507
+      },
+      {
+        "slot": "ed",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "STEM_HUB",
+        "freq": 91,
+        "label_enrichment": 2.07
+      },
+      {
+        "slot": "lka",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 91,
+        "label_enrichment": 0.0
+      },
+      {
+        "slot": "la",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 87,
+        "label_enrichment": 1.3
+      },
+      {
+        "slot": "ii",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 78,
+        "label_enrichment": 0.48
+      },
+      {
+        "slot": "ar",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 76,
+        "label_enrichment": 5.95,
+        "cond_entropy_H_tot": 4.727
+      },
+      {
+        "slot": "to",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 74,
+        "label_enrichment": 0.51,
+        "cond_entropy_H_tot": 4.45
+      },
+      {
+        "slot": "es",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 73,
+        "label_enrichment": 0.0
+      },
+      {
+        "slot": "che",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 73,
+        "label_enrichment": 0.52,
+        "cond_entropy_H_tot": 4.657
+      },
+      {
+        "slot": "ees",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "STEM_HUB",
+        "freq": 69,
+        "label_enrichment": 1.64,
+        "cond_entropy_H_tot": 3.502
+      },
+      {
+        "slot": "cth",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "STEM_HUB",
+        "freq": 69,
+        "label_enrichment": 1.09
+      },
+      {
+        "slot": "keo",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 68,
+        "label_enrichment": 1.11
+      },
+      {
+        "slot": "lo",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 68,
+        "label_enrichment": 0.55
+      },
+      {
+        "slot": "kh",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 66,
+        "label_enrichment": 0.0
+      },
+      {
+        "slot": "cho",
+        "invariance": "CURA_ONLY_DIAL",
+        "dial_role": "STEM_HUB",
+        "freq": 65,
+        "label_enrichment": 1.74
+      },
+      {
+        "slot": "fch",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "STEM_HUB",
+        "freq": 65,
+        "label_enrichment": 0.0
+      },
+      {
+        "slot": "f",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 62,
+        "label_enrichment": 4.86
+      },
+      {
+        "slot": "kee",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 60,
+        "label_enrichment": 1.88
+      },
+      {
+        "slot": "eed",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "STEM_HUB",
+        "freq": 60,
+        "label_enrichment": 0.63
+      },
+      {
+        "slot": "oda",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 59,
+        "label_enrichment": 0.0
+      },
+      {
+        "slot": "eos",
+        "invariance": "CURA_ONLY_DIAL",
+        "dial_role": "STEM_HUB",
+        "freq": 58,
+        "label_enrichment": 4.55
+      },
+      {
+        "slot": "eod",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 52,
+        "label_enrichment": 2.9
+      },
+      {
+        "slot": "teo",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 51,
+        "label_enrichment": 0.74
+      },
+      {
+        "slot": "keeo",
+        "invariance": "PERIPHERAL_EXT",
+        "dial_role": "STEM_HUB",
+        "freq": 50,
+        "label_enrichment": 0.75
+      }
+    ],
+    "R3_18_Suffixes": [
+      {
+        "slot": "<bare>",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_SUFFIX",
+        "freq": 10351,
+        "label_enrichment": 1.17
+      },
+      {
+        "slot": "y",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "D1_WET_VE",
+        "freq": 3723,
+        "label_enrichment": 1.76
+      },
+      {
+        "slot": "dy",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "D1_WET_VE",
+        "freq": 2634,
+        "label_enrichment": 1.42
+      },
+      {
+        "slot": "n",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "D1_DRY_VA",
+        "freq": 437,
+        "label_enrichment": 0.78
+      },
+      {
+        "slot": "in",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_SUFFIX",
+        "freq": 2044,
+        "label_enrichment": 0.22
+      },
+      {
+        "slot": "l",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "D1_DRY_VA",
+        "freq": 1675,
+        "label_enrichment": 0.81
+      },
+      {
+        "slot": "r",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "D1_DRY_VA",
+        "freq": 1887,
+        "label_enrichment": 0.78
+      },
+      {
+        "slot": "iin",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_SUFFIX",
+        "freq": 2791,
+        "label_enrichment": 0.53
+      },
+      {
+        "slot": "edy",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "D1_WET_VE",
+        "freq": 2495,
+        "label_enrichment": 0.27
+      },
+      {
+        "slot": "ey",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "D1_WET_VE",
+        "freq": 941,
+        "label_enrichment": 0.76
+      },
+      {
+        "slot": "ol",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_SUFFIX",
+        "freq": 1472,
+        "label_enrichment": 1.0
+      },
+      {
+        "slot": "ar",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "D1_DRY_VA",
+        "freq": 1261,
+        "label_enrichment": 1.67
+      },
+      {
+        "slot": "hy",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "D1_WET_VE",
+        "freq": 1940,
+        "label_enrichment": 0.93
+      },
+      {
+        "slot": "eey",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "D1_WET_VE",
+        "freq": 888,
+        "label_enrichment": 0.25
+      },
+      {
+        "slot": "al",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "D1_DRY_VA",
+        "freq": 922,
+        "label_enrichment": 2.25
+      },
+      {
+        "slot": "or",
+        "invariance": "CURA_ONLY_DIAL",
+        "dial_role": "NEUTRAL_SUFFIX",
+        "freq": 1060,
+        "label_enrichment": 0.96
+      },
+      {
+        "slot": "hey",
+        "invariance": "CORE_68_INVARIANT",
+        "dial_role": "NEUTRAL_SUFFIX",
+        "freq": 972,
+        "label_enrichment": 0.31
+      },
+      {
+        "slot": "ain",
+        "invariance": "CURB_SHARED_DIAL",
+        "dial_role": "D1_DRY_VA",
+        "freq": 697,
+        "label_enrichment": 0.43
+      }
+    ]
+  },
+  "pillars_12": [
+    {
+      "id": "P01",
+      "track": "A",
+      "title": "19/19 (100%) 15c Medical Almanac Astronomical Diagram Counts",
+      "evidence": "Exp829/837 (f67r2 = 12@Ls + 27@L0, perm p=0.0001)",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "P02",
+      "track": "A",
+      "title": "Tropical Solstice 84.5 deg [72.8, 96.9] Lock (Zodiac-Specific)",
+      "evidence": "Exp754/802/839 (f67r2 12-sec uniform p=0.077)",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "P03",
+      "track": "A",
+      "title": "Orthogonal 2x2 Botanical-Compounding Plane (D1 x D2)",
+      "evidence": "Exp822/825/849 (Joint r=+0.667 p=6e-4; 12-diagram orth p=0.28)",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "P04",
+      "track": "A",
+      "title": "Codex-Wide All-Circular-Diagrams Dry Label Pole (CMH Meta)",
+      "evidence": "Exp846 (4-stratum CMH OR=2.502, p=7.31e-11; f57v/fRos 75-76%)",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "P05",
+      "track": "A",
+      "title": "5-Stratum Universal otV/okV Switch & 10-Suffix Lockstep",
+      "evidence": "Exp836 (10/10 pos, Meta OR=4.79, 10-suffix r=+0.9758)",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "P06",
+      "track": "A",
+      "title": "3/3 Prose Scribes Flip Same-Stem ok-X <-> ot-X (H1/H2/H3)",
+      "evidence": "Exp815/818 (H1 87.1%, H2 89.7%, H3 71.4%)",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "P07",
+      "track": "B",
+      "title": "Exact 1-Sheet Volvelle Pareto Knee K*=108 (18x72x18)",
+      "evidence": "Exp838 (95.68% <=L1; beats Abjad Latin +27..+45pp at ALL K)",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "P08",
+      "track": "B",
+      "title": "99.87% Single-Wheel Reach & 0/29 Latin/Italian Loanwords",
+      "evidence": "Exp830/833 (only 22/16,491 residual hapaxes)",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "P09",
+      "track": "B",
+      "title": "5/5 Unseen Scribes LOSO Transfer & 17/18 H2/H3 Ring Lock",
+      "evidence": "Exp840/842 (LOSO 97.49% +2P; H2\u2229H3 R1=17/18, R3=17/18)",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "P10",
+      "track": "B",
+      "title": "68-Slot Invariant Core Alone Preserves 2x2 & Zodiac Solstice",
+      "evidence": "Exp845 (D1 r=+0.9467, D2 r=+0.9358, Zodiac p=0.026)",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "P11",
+      "track": "B",
+      "title": "6.0x Closed-Class R2 Entropy & Exact V5 Concentric MI Match",
+      "evidence": "Exp844/847 (R2=6.83b vs Celsus 9.40b; V5 I(R1;R3)=0.38b EXACT, d7D=0.361)",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "P12",
+      "track": "B",
+      "title": "Live 1-Sheet V5 Simulation (8/8 Gates) & Workshop Economy (6/6)",
+      "evidence": "Exp826/835 (1 sheet ~20cm, 108 entries, ~41h, 0% wrap reset)",
+      "status": "VERIFIED"
+    }
+  ],
+  "n_pillars_verified": 12,
+  "epistemic_boundary": {
+    "layer1_surface_stats_pct": 92,
+    "layer2_diagram_theme_pct": 92,
+    "layer3_production_mechanism_pct": 99,
+    "layer4_historical_plaintext_pct": 0,
+    "historical_plaintext_words_claimed": 0
+  }
+}

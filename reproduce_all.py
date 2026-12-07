@@ -863,6 +863,9 @@ from exp844_18x72x18_ring_cardinality_vs_15c_vademecum_inventories import run_ex
 from exp845_845exp_milestone_68slot_invariant_core_d1_d2_and_zodiac_test import run_exp845
 from exp846_unified_all_circular_diagrams_dry_label_vs_ring_meta_audit import run_exp846
 from exp847_845exp_milestone_v5_volvelle_3ring_entropy_and_outer_mi_showdown import run_exp847
+from exp848_41_invariant_ring2_stems_hub_conditioning_entropy_audit import run_exp848
+from exp849_complete_codex_wide_physical_diagram_d1_d2_atlas import run_exp849
+from exp850_850exp_grand_milestone_complete_108slot_physical_volvelle_blueprint import run_exp850
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1737,6 +1740,9 @@ def main():
     r845 = run_exp845()
     r846 = run_exp846()
     r847 = run_exp847()
+    r848 = run_exp848()
+    r849 = run_exp849()
+    r850 = run_exp850()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2794,6 +2800,9 @@ def main():
             "exp845_core68_folio_d1_r": r845["folio_preservation"]["d1_r"],
             "exp846_all_circular_cmh_or": r846["meta_cmh"]["cmh_or"],
             "exp847_v5_concentric_d7d": r847["winner_d7d"],
+            "exp848_hub_h2_h3_r": r848["cross_scribe_replication"]["H2_vs_H3"]["r"],
+            "exp849_all_labels_d1_or": r849["all_physical_labels_vs_prose_d1"]["or"],
+            "exp850_pillars_verified": r850["n_pillars_verified"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

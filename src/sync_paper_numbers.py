@@ -725,6 +725,9 @@ def sync_paper_numbers() -> Path:
     r845 = load("exp845_845exp_milestone_68slot_invariant_core_d1_d2_and_zodiac_test.json")
     r846 = load("exp846_unified_all_circular_diagrams_dry_label_vs_ring_meta_audit.json")
     r847 = load("exp847_845exp_milestone_v5_volvelle_3ring_entropy_and_outer_mi_showdown.json")
+    r848 = load("exp848_41_invariant_ring2_stems_hub_conditioning_entropy_audit.json")
+    r849 = load("exp849_complete_codex_wide_physical_diagram_d1_d2_atlas.json")
+    r850 = load("exp850_850exp_grand_milestone_complete_108slot_physical_volvelle_blueprint.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1617,6 +1620,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightFourFiveCoreD}}{{{r845['folio_preservation']['d1_r']:+.4f}}}",
         f"\\newcommand{{\\ExpEightFourSixCmhOr}}{{{r846['meta_cmh']['cmh_or']:.2f}}}",
         f"\\newcommand{{\\ExpEightFourSevenVFiveD}}{{{r847['winner_d7d']:.3f}}}",
+        f"\\newcommand{{\\ExpEightFourEightHubR}}{{{r848['cross_scribe_replication']['H2_vs_H3']['r']:+.4f}}}",
+        f"\\newcommand{{\\ExpEightFourNineAllOr}}{{{r849['all_physical_labels_vs_prose_d1']['or']:.2f}}}",
+        f"\\newcommand{{\\ExpEightFiveZeroPillars}}{{{r850['n_pillars_verified']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

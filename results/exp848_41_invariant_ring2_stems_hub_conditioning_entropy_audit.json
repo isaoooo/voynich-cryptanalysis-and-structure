@@ -1,0 +1,899 @@
+{
+  "experiment": "Exp848_41_Invariant_Ring2_Stems_Hub_Conditioning_Entropy_Audit",
+  "n_invariant_stems": 41,
+  "class_counts": {
+    "LOCKED_DIAL": 5,
+    "MODERATE_HUB": 20,
+    "FREE_HUB": 16
+  },
+  "cross_scribe_replication": {
+    "H1_vs_H2": {
+      "n_stems": 38,
+      "r": 0.7135,
+      "p": 4.946349358736847e-07
+    },
+    "H1_vs_H3": {
+      "n_stems": 40,
+      "r": 0.7326,
+      "p": 7.682690961664039e-08
+    },
+    "H2_vs_H3": {
+      "n_stems": 38,
+      "r": 0.9094,
+      "p": 2.780799191247847e-15
+    }
+  },
+  "top5_locked_dials": [
+    {
+      "stem": "ra",
+      "n_tok": 116,
+      "H_R1_given_st": 1.66,
+      "H_R3_given_st": 0.197,
+      "H_tot": 1.857,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 55.2,
+      "top_suffix": "iin",
+      "top_suffix_pct": 97.4,
+      "hub_class": "LOCKED_DIAL",
+      "by_scribe_H_tot": {
+        "H1": 1.64,
+        "H2": 2.199,
+        "H3": 1.303
+      }
+    },
+    {
+      "stem": "m",
+      "n_tok": 222,
+      "H_R1_given_st": 1.883,
+      "H_R3_given_st": 0.116,
+      "H_tot": 1.999,
+      "top_prefix": "da",
+      "top_prefix_pct": 39.6,
+      "top_suffix": "<bare>",
+      "top_suffix_pct": 98.6,
+      "hub_class": "LOCKED_DIAL",
+      "by_scribe_H_tot": {
+        "H1": 2.096,
+        "H2": 1.417,
+        "H3": 1.74
+      }
+    },
+    {
+      "stem": "ta",
+      "n_tok": 193,
+      "H_R1_given_st": 2.025,
+      "H_R3_given_st": 0.486,
+      "H_tot": 2.511,
+      "top_prefix": "qo",
+      "top_prefix_pct": 43.5,
+      "top_suffix": "iin",
+      "top_suffix_pct": 93.8,
+      "hub_class": "LOCKED_DIAL",
+      "by_scribe_H_tot": {
+        "H1": 2.927,
+        "H2": 1.804,
+        "H3": 2.007
+      }
+    },
+    {
+      "stem": "i",
+      "n_tok": 2029,
+      "H_R1_given_st": 1.252,
+      "H_R3_given_st": 1.38,
+      "H_tot": 2.632,
+      "top_prefix": "da",
+      "top_prefix_pct": 58.9,
+      "top_suffix": "in",
+      "top_suffix_pct": 68.9,
+      "hub_class": "LOCKED_DIAL",
+      "by_scribe_H_tot": {
+        "H1": 1.992,
+        "H2": 2.618,
+        "H3": 2.825
+      }
+    },
+    {
+      "stem": "ka",
+      "n_tok": 192,
+      "H_R1_given_st": 2.386,
+      "H_R3_given_st": 0.304,
+      "H_tot": 2.69,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 42.7,
+      "top_suffix": "iin",
+      "top_suffix_pct": 95.8,
+      "hub_class": "LOCKED_DIAL",
+      "by_scribe_H_tot": {
+        "H1": 2.806,
+        "H2": 2.066,
+        "H3": 2.374
+      }
+    }
+  ],
+  "top5_free_hubs": [
+    {
+      "stem": "k",
+      "n_tok": 1073,
+      "H_R1_given_st": 2.91,
+      "H_R3_given_st": 3.388,
+      "H_tot": 6.298,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 33.5,
+      "top_suffix": "y",
+      "top_suffix_pct": 20.9,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.967,
+        "H2": 5.792,
+        "H3": 5.841
+      }
+    },
+    {
+      "stem": "t",
+      "n_tok": 1325,
+      "H_R1_given_st": 2.58,
+      "H_R3_given_st": 3.483,
+      "H_tot": 6.063,
+      "top_prefix": "qo",
+      "top_prefix_pct": 38.4,
+      "top_suffix": "y",
+      "top_suffix_pct": 16.8,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.451,
+        "H2": 5.281,
+        "H3": 5.449
+      }
+    },
+    {
+      "stem": "p",
+      "n_tok": 181,
+      "H_R1_given_st": 2.868,
+      "H_R3_given_st": 3.026,
+      "H_tot": 5.894,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 24.9,
+      "top_suffix": "ol",
+      "top_suffix_pct": 17.1,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.416,
+        "H2": 5.242,
+        "H3": 5.379
+      }
+    },
+    {
+      "stem": "o",
+      "n_tok": 2347,
+      "H_R1_given_st": 3.307,
+      "H_R3_given_st": 2.169,
+      "H_tot": 5.477,
+      "top_prefix": "sh",
+      "top_prefix_pct": 20.2,
+      "top_suffix": "l",
+      "top_suffix_pct": 38.5,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.368,
+        "H2": 5.14,
+        "H3": 5.402
+      }
+    },
+    {
+      "stem": "ok",
+      "n_tok": 98,
+      "H_R1_given_st": 2.412,
+      "H_R3_given_st": 3.049,
+      "H_tot": 5.461,
+      "top_prefix": "sh",
+      "top_prefix_pct": 32.7,
+      "top_suffix": "y",
+      "top_suffix_pct": 27.6,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.045,
+        "H2": 4.924,
+        "H3": 4.972
+      }
+    }
+  ],
+  "all_41_stems": [
+    {
+      "stem": "ra",
+      "n_tok": 116,
+      "H_R1_given_st": 1.66,
+      "H_R3_given_st": 0.197,
+      "H_tot": 1.857,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 55.2,
+      "top_suffix": "iin",
+      "top_suffix_pct": 97.4,
+      "hub_class": "LOCKED_DIAL",
+      "by_scribe_H_tot": {
+        "H1": 1.64,
+        "H2": 2.199,
+        "H3": 1.303
+      }
+    },
+    {
+      "stem": "m",
+      "n_tok": 222,
+      "H_R1_given_st": 1.883,
+      "H_R3_given_st": 0.116,
+      "H_tot": 1.999,
+      "top_prefix": "da",
+      "top_prefix_pct": 39.6,
+      "top_suffix": "<bare>",
+      "top_suffix_pct": 98.6,
+      "hub_class": "LOCKED_DIAL",
+      "by_scribe_H_tot": {
+        "H1": 2.096,
+        "H2": 1.417,
+        "H3": 1.74
+      }
+    },
+    {
+      "stem": "ta",
+      "n_tok": 193,
+      "H_R1_given_st": 2.025,
+      "H_R3_given_st": 0.486,
+      "H_tot": 2.511,
+      "top_prefix": "qo",
+      "top_prefix_pct": 43.5,
+      "top_suffix": "iin",
+      "top_suffix_pct": 93.8,
+      "hub_class": "LOCKED_DIAL",
+      "by_scribe_H_tot": {
+        "H1": 2.927,
+        "H2": 1.804,
+        "H3": 2.007
+      }
+    },
+    {
+      "stem": "i",
+      "n_tok": 2029,
+      "H_R1_given_st": 1.252,
+      "H_R3_given_st": 1.38,
+      "H_tot": 2.632,
+      "top_prefix": "da",
+      "top_prefix_pct": 58.9,
+      "top_suffix": "in",
+      "top_suffix_pct": 68.9,
+      "hub_class": "LOCKED_DIAL",
+      "by_scribe_H_tot": {
+        "H1": 1.992,
+        "H2": 2.618,
+        "H3": 2.825
+      }
+    },
+    {
+      "stem": "ka",
+      "n_tok": 192,
+      "H_R1_given_st": 2.386,
+      "H_R3_given_st": 0.304,
+      "H_tot": 2.69,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 42.7,
+      "top_suffix": "iin",
+      "top_suffix_pct": 95.8,
+      "hub_class": "LOCKED_DIAL",
+      "by_scribe_H_tot": {
+        "H1": 2.806,
+        "H2": 2.066,
+        "H3": 2.374
+      }
+    },
+    {
+      "stem": "kc",
+      "n_tok": 127,
+      "H_R1_given_st": 2.16,
+      "H_R3_given_st": 0.877,
+      "H_tot": 3.037,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 46.5,
+      "top_suffix": "hy",
+      "top_suffix_pct": 74.0,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 2.578,
+        "H2": 2.906,
+        "H3": 3.221
+      }
+    },
+    {
+      "stem": "da",
+      "n_tok": 249,
+      "H_R1_given_st": 2.756,
+      "H_R3_given_st": 0.293,
+      "H_tot": 3.048,
+      "top_prefix": "o",
+      "top_prefix_pct": 24.9,
+      "top_suffix": "iin",
+      "top_suffix_pct": 96.4,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 2.254,
+        "H2": 2.766,
+        "H3": 2.891
+      }
+    },
+    {
+      "stem": "tc",
+      "n_tok": 193,
+      "H_R1_given_st": 2.266,
+      "H_R3_given_st": 0.894,
+      "H_tot": 3.16,
+      "top_prefix": "qo",
+      "top_prefix_pct": 41.5,
+      "top_suffix": "hy",
+      "top_suffix_pct": 68.9,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.022,
+        "H2": 3.086,
+        "H3": 2.838
+      }
+    },
+    {
+      "stem": "te",
+      "n_tok": 188,
+      "H_R1_given_st": 1.697,
+      "H_R3_given_st": 1.583,
+      "H_tot": 3.28,
+      "top_prefix": "qo",
+      "top_prefix_pct": 52.7,
+      "top_suffix": "edy",
+      "top_suffix_pct": 64.9,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.776,
+        "H2": 1.917,
+        "H3": 2.834
+      }
+    },
+    {
+      "stem": "y",
+      "n_tok": 1921,
+      "H_R1_given_st": 3.22,
+      "H_R3_given_st": 0.097,
+      "H_tot": 3.317,
+      "top_prefix": "che",
+      "top_prefix_pct": 18.4,
+      "top_suffix": "<bare>",
+      "top_suffix_pct": 99.0,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.393,
+        "H2": 3.094,
+        "H3": 2.92
+      }
+    },
+    {
+      "stem": "ct",
+      "n_tok": 239,
+      "H_R1_given_st": 2.662,
+      "H_R3_given_st": 0.678,
+      "H_tot": 3.34,
+      "top_prefix": "ch",
+      "top_prefix_pct": 37.7,
+      "top_suffix": "hy",
+      "top_suffix_pct": 85.8,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.057,
+        "H2": 3.177,
+        "H3": 2.974
+      }
+    },
+    {
+      "stem": "ai",
+      "n_tok": 129,
+      "H_R1_given_st": 2.466,
+      "H_R3_given_st": 0.981,
+      "H_tot": 3.447,
+      "top_prefix": "s",
+      "top_prefix_pct": 26.4,
+      "top_suffix": "r",
+      "top_suffix_pct": 81.4,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.98,
+        "H2": 2.991,
+        "H3": 3.144
+      }
+    },
+    {
+      "stem": "ees",
+      "n_tok": 69,
+      "H_R1_given_st": 2.767,
+      "H_R3_given_st": 0.735,
+      "H_tot": 3.502,
+      "top_prefix": "ok",
+      "top_prefix_pct": 27.5,
+      "top_suffix": "<bare>",
+      "top_suffix_pct": 87.0,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 2.936,
+        "H2": 1.865,
+        "H3": 3.937
+      }
+    },
+    {
+      "stem": "os",
+      "n_tok": 92,
+      "H_R1_given_st": 2.557,
+      "H_R3_given_st": 0.95,
+      "H_tot": 3.507,
+      "top_prefix": "che",
+      "top_prefix_pct": 42.4,
+      "top_suffix": "<bare>",
+      "top_suffix_pct": 85.9,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.833,
+        "H2": null,
+        "H3": 1.801
+      }
+    },
+    {
+      "stem": "ck",
+      "n_tok": 439,
+      "H_R1_given_st": 2.593,
+      "H_R3_given_st": 0.934,
+      "H_tot": 3.527,
+      "top_prefix": "ch",
+      "top_prefix_pct": 39.0,
+      "top_suffix": "hy",
+      "top_suffix_pct": 77.0,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.801,
+        "H2": 2.903,
+        "H3": 3.354
+      }
+    },
+    {
+      "stem": "r",
+      "n_tok": 1821,
+      "H_R1_given_st": 2.422,
+      "H_R3_given_st": 1.153,
+      "H_tot": 3.574,
+      "top_prefix": "a",
+      "top_prefix_pct": 25.6,
+      "top_suffix": "<bare>",
+      "top_suffix_pct": 82.4,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.082,
+        "H2": 3.328,
+        "H3": 3.644
+      }
+    },
+    {
+      "stem": "eo",
+      "n_tok": 213,
+      "H_R1_given_st": 2.294,
+      "H_R3_given_st": 1.341,
+      "H_tot": 3.635,
+      "top_prefix": "ot",
+      "top_prefix_pct": 29.1,
+      "top_suffix": "dy",
+      "top_suffix_pct": 60.1,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.388,
+        "H2": 3.223,
+        "H3": 3.546
+      }
+    },
+    {
+      "stem": "ke",
+      "n_tok": 190,
+      "H_R1_given_st": 1.715,
+      "H_R3_given_st": 1.923,
+      "H_tot": 3.638,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 53.2,
+      "top_suffix": "edy",
+      "top_suffix_pct": 54.2,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.397,
+        "H2": 2.292,
+        "H3": 2.867
+      }
+    },
+    {
+      "stem": "pc",
+      "n_tok": 110,
+      "H_R1_given_st": 2.641,
+      "H_R3_given_st": 0.999,
+      "H_tot": 3.641,
+      "top_prefix": "o",
+      "top_prefix_pct": 40.0,
+      "top_suffix": "hey",
+      "top_suffix_pct": 51.8,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.519,
+        "H2": 3.488,
+        "H3": 2.858
+      }
+    },
+    {
+      "stem": "s",
+      "n_tok": 652,
+      "H_R1_given_st": 2.691,
+      "H_R3_given_st": 1.174,
+      "H_tot": 3.865,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 53.4,
+      "top_suffix": "<bare>",
+      "top_suffix_pct": 79.6,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 2.958,
+        "H2": 4.114,
+        "H3": 4.648
+      }
+    },
+    {
+      "stem": "c",
+      "n_tok": 355,
+      "H_R1_given_st": 2.893,
+      "H_R3_given_st": 1.165,
+      "H_tot": 4.058,
+      "top_prefix": "qok",
+      "top_prefix_pct": 27.0,
+      "top_suffix": "hy",
+      "top_suffix_pct": 54.9,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.92,
+        "H2": 3.72,
+        "H3": 3.471
+      }
+    },
+    {
+      "stem": "l",
+      "n_tok": 2378,
+      "H_R1_given_st": 2.674,
+      "H_R3_given_st": 1.409,
+      "H_tot": 4.083,
+      "top_prefix": "o",
+      "top_prefix_pct": 30.4,
+      "top_suffix": "<bare>",
+      "top_suffix_pct": 77.1,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 2.848,
+        "H2": 3.989,
+        "H3": 4.095
+      }
+    },
+    {
+      "stem": "tch",
+      "n_tok": 226,
+      "H_R1_given_st": 1.725,
+      "H_R3_given_st": 2.474,
+      "H_tot": 4.199,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 45.6,
+      "top_suffix": "edy",
+      "top_suffix_pct": 31.0,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.673,
+        "H2": 3.175,
+        "H3": 3.455
+      }
+    },
+    {
+      "stem": "d",
+      "n_tok": 1812,
+      "H_R1_given_st": 2.644,
+      "H_R3_given_st": 1.588,
+      "H_tot": 4.232,
+      "top_prefix": "che",
+      "top_prefix_pct": 33.9,
+      "top_suffix": "y",
+      "top_suffix_pct": 71.8,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.101,
+        "H2": 3.176,
+        "H3": 4.035
+      }
+    },
+    {
+      "stem": "to",
+      "n_tok": 74,
+      "H_R1_given_st": 2.355,
+      "H_R3_given_st": 2.095,
+      "H_tot": 4.45,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 27.0,
+      "top_suffix": "dy",
+      "top_suffix_pct": 44.6,
+      "hub_class": "MODERATE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 4.618,
+        "H2": 1.954,
+        "H3": 2.866
+      }
+    },
+    {
+      "stem": "che",
+      "n_tok": 73,
+      "H_R1_given_st": 2.379,
+      "H_R3_given_st": 2.278,
+      "H_tot": 4.657,
+      "top_prefix": "y",
+      "top_prefix_pct": 42.5,
+      "top_suffix": "ol",
+      "top_suffix_pct": 34.2,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 4.089,
+        "H2": null,
+        "H3": 4.038
+      }
+    },
+    {
+      "stem": "yt",
+      "n_tok": 25,
+      "H_R1_given_st": 2.121,
+      "H_R3_given_st": 2.562,
+      "H_tot": 4.683,
+      "top_prefix": "d",
+      "top_prefix_pct": 44.0,
+      "top_suffix": "y",
+      "top_suffix_pct": 44.0,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.578,
+        "H2": null,
+        "H3": null
+      }
+    },
+    {
+      "stem": "ar",
+      "n_tok": 76,
+      "H_R1_given_st": 2.359,
+      "H_R3_given_st": 2.367,
+      "H_tot": 4.727,
+      "top_prefix": "s",
+      "top_prefix_pct": 31.6,
+      "top_suffix": "y",
+      "top_suffix_pct": 43.4,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 3.462,
+        "H2": 4.458,
+        "H3": 4.754
+      }
+    },
+    {
+      "stem": "sh",
+      "n_tok": 153,
+      "H_R1_given_st": 2.524,
+      "H_R3_given_st": 2.272,
+      "H_tot": 4.797,
+      "top_prefix": "d",
+      "top_prefix_pct": 42.5,
+      "top_suffix": "edy",
+      "top_suffix_pct": 49.0,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 4.761,
+        "H2": 3.539,
+        "H3": 4.678
+      }
+    },
+    {
+      "stem": "a",
+      "n_tok": 3004,
+      "H_R1_given_st": 2.776,
+      "H_R3_given_st": 2.152,
+      "H_tot": 4.927,
+      "top_prefix": "qok",
+      "top_prefix_pct": 30.3,
+      "top_suffix": "iin",
+      "top_suffix_pct": 30.1,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.329,
+        "H2": 4.379,
+        "H3": 4.813
+      }
+    },
+    {
+      "stem": "ol",
+      "n_tok": 100,
+      "H_R1_given_st": 2.889,
+      "H_R3_given_st": 2.078,
+      "H_tot": 4.967,
+      "top_prefix": "ot",
+      "top_prefix_pct": 22.0,
+      "top_suffix": "dy",
+      "top_suffix_pct": 40.0,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 4.169,
+        "H2": 4.653,
+        "H3": 4.717
+      }
+    },
+    {
+      "stem": "ek",
+      "n_tok": 104,
+      "H_R1_given_st": 2.427,
+      "H_R3_given_st": 2.612,
+      "H_tot": 5.039,
+      "top_prefix": "che",
+      "top_prefix_pct": 34.6,
+      "top_suffix": "y",
+      "top_suffix_pct": 44.2,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.41,
+        "H2": 3.761,
+        "H3": 4.48
+      }
+    },
+    {
+      "stem": "ee",
+      "n_tok": 129,
+      "H_R1_given_st": 2.717,
+      "H_R3_given_st": 2.374,
+      "H_tot": 5.091,
+      "top_prefix": "ok",
+      "top_prefix_pct": 32.6,
+      "top_suffix": "ol",
+      "top_suffix_pct": 28.7,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 4.223,
+        "H2": 4.895,
+        "H3": 4.826
+      }
+    },
+    {
+      "stem": "e",
+      "n_tok": 2975,
+      "H_R1_given_st": 2.474,
+      "H_R3_given_st": 2.682,
+      "H_tot": 5.156,
+      "top_prefix": "qok",
+      "top_prefix_pct": 37.3,
+      "top_suffix": "dy",
+      "top_suffix_pct": 23.4,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.303,
+        "H2": 4.506,
+        "H3": 4.967
+      }
+    },
+    {
+      "stem": "od",
+      "n_tok": 105,
+      "H_R1_given_st": 2.834,
+      "H_R3_given_st": 2.355,
+      "H_tot": 5.189,
+      "top_prefix": "che",
+      "top_prefix_pct": 26.7,
+      "top_suffix": "<bare>",
+      "top_suffix_pct": 39.0,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.053,
+        "H2": 4.45,
+        "H3": 4.571
+      }
+    },
+    {
+      "stem": "ch",
+      "n_tok": 571,
+      "H_R1_given_st": 2.749,
+      "H_R3_given_st": 2.638,
+      "H_tot": 5.387,
+      "top_prefix": "ot",
+      "top_prefix_pct": 22.2,
+      "top_suffix": "edy",
+      "top_suffix_pct": 27.3,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 4.774,
+        "H2": 4.311,
+        "H3": 4.603
+      }
+    },
+    {
+      "stem": "ok",
+      "n_tok": 98,
+      "H_R1_given_st": 2.412,
+      "H_R3_given_st": 3.049,
+      "H_tot": 5.461,
+      "top_prefix": "sh",
+      "top_prefix_pct": 32.7,
+      "top_suffix": "y",
+      "top_suffix_pct": 27.6,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.045,
+        "H2": 4.924,
+        "H3": 4.972
+      }
+    },
+    {
+      "stem": "o",
+      "n_tok": 2347,
+      "H_R1_given_st": 3.307,
+      "H_R3_given_st": 2.169,
+      "H_tot": 5.477,
+      "top_prefix": "sh",
+      "top_prefix_pct": 20.2,
+      "top_suffix": "l",
+      "top_suffix_pct": 38.5,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.368,
+        "H2": 5.14,
+        "H3": 5.402
+      }
+    },
+    {
+      "stem": "p",
+      "n_tok": 181,
+      "H_R1_given_st": 2.868,
+      "H_R3_given_st": 3.026,
+      "H_tot": 5.894,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 24.9,
+      "top_suffix": "ol",
+      "top_suffix_pct": 17.1,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.416,
+        "H2": 5.242,
+        "H3": 5.379
+      }
+    },
+    {
+      "stem": "t",
+      "n_tok": 1325,
+      "H_R1_given_st": 2.58,
+      "H_R3_given_st": 3.483,
+      "H_tot": 6.063,
+      "top_prefix": "qo",
+      "top_prefix_pct": 38.4,
+      "top_suffix": "y",
+      "top_suffix_pct": 16.8,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.451,
+        "H2": 5.281,
+        "H3": 5.449
+      }
+    },
+    {
+      "stem": "k",
+      "n_tok": 1073,
+      "H_R1_given_st": 2.91,
+      "H_R3_given_st": 3.388,
+      "H_tot": 6.298,
+      "top_prefix": "<bare>",
+      "top_prefix_pct": 33.5,
+      "top_suffix": "y",
+      "top_suffix_pct": 20.9,
+      "hub_class": "FREE_HUB",
+      "by_scribe_H_tot": {
+        "H1": 5.967,
+        "H2": 5.792,
+        "H3": 5.841
+      }
+    }
+  ]
+}

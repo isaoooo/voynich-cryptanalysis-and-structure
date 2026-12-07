@@ -1,0 +1,139 @@
+{
+  "experiment": "Exp849_Complete_Codex_Wide_Physical_Diagram_D1_D2_Atlas",
+  "strata_12": {
+    "01_Pharma_Lf_Plants": {
+      "n_tok": 205,
+      "va": 96,
+      "ve": 10,
+      "d1_va_pct": 90.6,
+      "ok": 28,
+      "ot": 34,
+      "d2_ok_pct": 45.2
+    },
+    "02_Pharma_Lc_Jars": {
+      "n_tok": 36,
+      "va": 19,
+      "ve": 2,
+      "d1_va_pct": 90.5,
+      "ok": 9,
+      "ot": 5,
+      "d2_ok_pct": 64.3
+    },
+    "03_Balneo_Lt_Tubes": {
+      "n_tok": 56,
+      "va": 28,
+      "ve": 8,
+      "d1_va_pct": 77.8,
+      "ok": 11,
+      "ot": 15,
+      "d2_ok_pct": 42.3
+    },
+    "04_Balneo_Ln_Nymphs": {
+      "n_tok": 64,
+      "va": 25,
+      "ve": 7,
+      "d1_va_pct": 78.1,
+      "ok": 17,
+      "ot": 8,
+      "d2_ok_pct": 68.0
+    },
+    "05_Astro_f67_70_Labels": {
+      "n_tok": 88,
+      "va": 44,
+      "ve": 6,
+      "d1_va_pct": 88.0,
+      "ok": 11,
+      "ot": 4,
+      "d2_ok_pct": 73.3
+    },
+    "06_Astro_f67_70_Rings": {
+      "n_tok": 340,
+      "va": 118,
+      "ve": 73,
+      "d1_va_pct": 61.8,
+      "ok": 29,
+      "ot": 52,
+      "d2_ok_pct": 35.8
+    },
+    "07_Lunar_f68_69_Labels": {
+      "n_tok": 117,
+      "va": 34,
+      "ve": 13,
+      "d1_va_pct": 72.3,
+      "ok": 15,
+      "ot": 21,
+      "d2_ok_pct": 41.7
+    },
+    "08_Lunar_f68_69_Rings": {
+      "n_tok": 357,
+      "va": 67,
+      "ve": 99,
+      "d1_va_pct": 40.4,
+      "ok": 50,
+      "ot": 44,
+      "d2_ok_pct": 53.2
+    },
+    "09_Zodiac_Summer_Lz": {
+      "n_tok": 191,
+      "va": 136,
+      "ve": 18,
+      "d1_va_pct": 88.3,
+      "ok": 38,
+      "ot": 51,
+      "d2_ok_pct": 42.7
+    },
+    "10_Zodiac_Winter_Lz": {
+      "n_tok": 153,
+      "va": 57,
+      "ve": 42,
+      "d1_va_pct": 57.6,
+      "ok": 39,
+      "ot": 32,
+      "d2_ok_pct": 54.9
+    },
+    "11_Cosmo_f57v": {
+      "n_tok": 178,
+      "va": 38,
+      "ve": 12,
+      "d1_va_pct": 76.0,
+      "ok": 8,
+      "ot": 8,
+      "d2_ok_pct": 50.0
+    },
+    "12_Rosettes_fRos": {
+      "n_tok": 509,
+      "va": 220,
+      "ve": 72,
+      "d1_va_pct": 75.3,
+      "ok": 75,
+      "ot": 84,
+      "d2_ok_pct": 47.2
+    }
+  },
+  "prose_baseline": {
+    "n_tok": 34826,
+    "va": 11213,
+    "ve": 8680,
+    "d1_va_pct": 56.4,
+    "ok": 2029,
+    "ot": 1838,
+    "d2_ok_pct": 52.5
+  },
+  "orthogonality": {
+    "n_powered": 12,
+    "spearman_r": 0.2028,
+    "p": 0.5273023541661082
+  },
+  "non_circular_pharma_vs_balneo": {
+    "d1_or": 2.717,
+    "d1_p": 0.026666783010601876,
+    "d2_or": 0.676,
+    "d2_p": 0.34717544414664436
+  },
+  "all_physical_labels_vs_prose_d1": {
+    "labels_d1_pct": 80.6,
+    "prose_d1_pct": 56.4,
+    "or": 3.206,
+    "p": 8.756589814003577e-32
+  }
+}

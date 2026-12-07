@@ -785,6 +785,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r843 = load("exp843_astro_lunar_solar_f68_f69_folio_ring_d1_d2_audit.json")
     r845 = load("exp845_845exp_milestone_68slot_invariant_core_d1_d2_and_zodiac_test.json")
     r846 = load("exp846_unified_all_circular_diagrams_dry_label_vs_ring_meta_audit.json")
+    r848 = load("exp848_41_invariant_ring2_stems_hub_conditioning_entropy_audit.json")
+    r849 = load("exp849_complete_codex_wide_physical_diagram_d1_d2_atlas.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2263,6 +2265,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp845_core68_zodiac_12m_spearman", "positive_claim", float(r845["zodiac_12m_solar_decl"]["core68_only"]["p"])),
         ("exp846_all_circular_4stratum_cmh_meta", "positive_claim", float(r846["meta_cmh"]["cmh_p"])),
         ("exp846_zodiac_winter_labels_vs_rings_null", "null_control", float(r846["paired_strata"]["S4_Zodiac_Winter_LoDecl"]["fisher_p"])),
+        ("exp848_hub_flexibility_h1_vs_h2_spearman", "positive_claim", float(r848["cross_scribe_replication"]["H1_vs_H2"]["p"])),
+        ("exp848_hub_flexibility_h1_vs_h3_spearman", "positive_claim", float(r848["cross_scribe_replication"]["H1_vs_H3"]["p"])),
+        ("exp848_hub_flexibility_h2_vs_h3_spearman", "positive_claim", float(r848["cross_scribe_replication"]["H2_vs_H3"]["p"])),
+        ("exp849_all_physical_labels_vs_prose_d1_fisher", "positive_claim", float(r849["all_physical_labels_vs_prose_d1"]["p"])),
+        ("exp849_pharma_lf_vs_balneo_d1_fisher", "positive_claim", float(r849["non_circular_pharma_vs_balneo"]["d1_p"])),
+        ("exp849_12_physical_diagram_d1_d2_orth_null", "null_control", float(r849["orthogonality"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

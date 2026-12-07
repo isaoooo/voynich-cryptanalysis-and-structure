@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 847,
+  "n_experiments_indexed": 850,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_41_Invariant_Ring2_Stems_Hub_Conditioning_Entropy_Audit",
-      "title_ja": "疑問1：【堅実1・方針B】`Exp847` で同心円盤ハブ結合（`R1 <- R2 -> R3`）が `I(R1;R3)=0.38b` を完全再現した。全3書記不変の `41` 個の Ring-2 語幹それぞれについて条件付きエントロピー `H(R1|R2)`・`H(R3|R2)` を算出し、「特定接辞に固定されたロック語幹」と「広く結合する自由ハブ語幹」を1語幹単位で分類する。（W2/W3）",
-      "why_new_ja": "どの語幹がダイヤル切替の自由ハブであり、どの語幹が固定テンプレートかを物理円盤設計図レベルで特定できる。"
+      "id": "Q1_108Slot_Blueprint_LeftToRight_Line_Position_Mapping",
+      "title_ja": "疑問1：【堅実1・方針B】`Exp850` の全108スロット設計図（Ring 1 / Ring 2 / Ring 3）について、各スロットの行内平均位置・行頭 `W_0` 集中率・行末 `W_last` 集中率を定量化し、書記の「左から右への1行執筆動作」が3重円盤のどのリング回転と対応するかを特定する。（W2/W3）",
+      "why_new_ja": "物理円盤の3リング構造と、MS 408 最大の表層法則である「1行完結スロット文法」を直接1対1で接続できる。"
     },
     {
-      "id": "Q2_Complete_NonCircular_and_Circular_Physical_Diagram_D1_D2_Atlas",
-      "title_ja": "疑問2：【堅実2・方針A】`Exp846` の全円形図版統合（`CMH OR = 2.50, p = 7.3e-11`）を、非円形の物理図版（薬局方 `@Lf` 植物 vs `@Lc` 薬瓶、浴場 `@Lt` 管 vs `@Ln` 人物）へ拡張し、MS 408 の全物理図版ラベルを網羅する完全 `D1 × D2` アトラスを構築する。（W3）",
-      "why_new_ja": "円形図版と非円形図版の双方を含む写本全域の図版ラベル配置を1つの直交2D座標系で完結できる。"
+      "id": "Q2_Codex_Quire_Order_Q1_to_Q20_D1_D2_Dial_Reset_Trajectory",
+      "title_ja": "疑問2：【堅実2・方針A】製本順の折丁 `Q1..Q20` に沿った全フォリオの `D1 × D2` 軌跡を監査し、2つの物理ダイヤルが「セクション/折丁境界で段階的にリセットされる」のか「折丁内で連続ドリフトする」のかを定量検証する。（W3）",
+      "why_new_ja": "書記が写本を制作しながら実際にどのタイミングでダイヤルを切り替えていたかという作業工程を復元できる。"
     },
     {
-      "id": "Q3_850Exp_Grand_Milestone_Complete_108Slot_Physical_Volvelle_Blueprint",
-      "title_ja": "疑問3：【本丸・850実験大節目・方針A＋B】`Exp1`–`Exp849` の全成果を統合し、15世紀ハイブリッド医療暦 `108` 項目（`18×72×18`）物理回転円盤の**全108スロット完全設計図（不変68コア vs 方言A/B可変40スロット・`D1×D2` 象限・図版対応・条件付きエントロピー）**を機械可読形式で完成・監査する。（W2/W3）",
-      "why_new_ja": "850実験大節目として、15世紀の書記が実際に手元で回せる1枚物理円盤の全108項目仕様を再現可能な形で確定する。"
+      "id": "Q3_270Fig_Grand_Milestone_Concentric_Volvelle_Operating_Diagram",
+      "title_ja": "疑問3：【本丸・270図表大節目・方針A＋B】`Exp850` の108スロット設計図をもとに、15世紀羊皮紙ボルベル（外輪18接頭辞・中輪72語幹・内輪18接尾辞＋`D1/D2` ダイヤル指針）の**実際の同心円盤ベクター図（Fig. 270）**と操作手順・定量検証サマリーを統合完成させる。（W2/W3）",
+      "why_new_ja": "270図表大節目として、抽象的な表ではなく「15世紀に物理的に作製・回転可能な同心円盤」を視覚と数値の両面で提示できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -24021,6 +24021,92 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp847_845Exp_Milestone_V5_Volvelle_3Ring_Entropy_and_Outer_MI_Showdown",
       "headline": "Exp847 (Core Bet — 845-Experiment Milestone, Track B) Can a Live 1-Sheet Concentric 108-Entry Volvelle (V5) Reproduce MS 408's",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 848,
+      "exp_id": "Exp848",
+      "script": "src/exp848_41_invariant_ring2_stems_hub_conditioning_entropy_audit.py",
+      "result_json": "results/exp848_41_invariant_ring2_stems_hub_conditioning_entropy_audit.json",
+      "figure": "Fig. 269",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp848_41_Invariant_Ring2_Stems_Hub_Conditioning_Entropy_Audit",
+      "headline": "Exp848 (Solid 1 — Track B): Hub-Conditioning Entropy Audit of the 41 3-Way Scribe-Invariant Ring-2 Stems Across H1, H2, and H3",
+      "fdr_tests": [
+        {
+          "test_id": "exp848_hub_flexibility_h1_vs_h2_spearman",
+          "role": "positive_claim",
+          "raw_p": 4.946349358736847e-07,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp848_hub_flexibility_h1_vs_h3_spearman",
+          "role": "positive_claim",
+          "raw_p": 7.682690961664039e-08,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp848_hub_flexibility_h2_vs_h3_spearman",
+          "role": "positive_claim",
+          "raw_p": 2.780799191247847e-15,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 849,
+      "exp_id": "Exp849",
+      "script": "src/exp849_complete_codex_wide_physical_diagram_d1_d2_atlas.py",
+      "result_json": "results/exp849_complete_codex_wide_physical_diagram_d1_d2_atlas.json",
+      "figure": "Fig. 269",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp849_Complete_Codex_Wide_Physical_Diagram_D1_D2_Atlas",
+      "headline": "Exp849 (Solid 2 — Track A): Complete Codex-Wide Physical Diagram D1 x D2 Atlas Across ALL 12 Circular & Non-Circular Diagram Strata",
+      "fdr_tests": [
+        {
+          "test_id": "exp849_all_physical_labels_vs_prose_d1_fisher",
+          "role": "positive_claim",
+          "raw_p": 8.756589814003577e-32,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp849_pharma_lf_vs_balneo_d1_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.026666783010601876,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp849_12_physical_diagram_d1_d2_orth_null",
+          "role": "null_control",
+          "raw_p": 0.5273023541661082,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 850,
+      "exp_id": "Exp850",
+      "script": "src/exp850_850exp_grand_milestone_complete_108slot_physical_volvelle_blueprint.py",
+      "result_json": "results/exp850_850exp_grand_milestone_complete_108slot_physical_volvelle_blueprint.json",
+      "figure": "Fig. 269",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp850_850Exp_Grand_Milestone_Complete_108Slot_Physical_Volvelle_Blueprint",
+      "headline": "Exp850 (Core Bet — 850-Experiment Grand Milestone, Track A + Track B) Complete 108-Slot (18 x 72 x 18) Physical Volvelle Specification Blueprint &",
       "fdr_tests": []
     }
   ]
