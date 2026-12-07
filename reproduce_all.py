@@ -836,6 +836,9 @@ from exp817_815exp_milestone_all_lengths_l3_to_l8_108entry_volvelle_blueprint im
 from exp818_cross_scribe_ok_vs_ot_same_stem_dial_hand2_and_hand3 import run_exp818
 from exp819_anatomy_of_108entry_volvelle_rings_vs_diagram_dials_and_f57v import run_exp819
 from exp820_820exp_grand_milestone_unified_15c_volvelle_2dial_synthesis import run_exp820
+from exp821_outside_108entry_volvelle_tail_and_lc_pharma_jar_dissection import run_exp821
+from exp822_2x2_orthogonal_d1_d2_plane_vs_medieval_knowledge_taxonomies import run_exp822
+from exp823_260fig_grand_milestone_14_15c_european_volvelle_archetype_showdown import run_exp823
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -845,7 +848,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.139.0 — 820 Experiments, 259 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.140.0 — 823 Experiments, 260 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1683,6 +1686,9 @@ def main():
     r818 = run_exp818()
     r819 = run_exp819()
     r820 = run_exp820()
+    r821 = run_exp821()
+    r822 = run_exp822()
+    r823 = run_exp823()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2713,6 +2719,9 @@ def main():
             "exp818_cross_scribe_ok_pass": r818["summary"]["n_pass_cmh_of_5"],
             "exp819_f57v_r1_zero_shot_cov": r819["zero_shot_diagram_coverage"]["f57v_Ring1_54"]["cov_pct"],
             "exp820_m1_volvelle_pass_of_7": r820["scorecard_7_pillars"]["M1_15c_108Entry_Morpheme_Volvelle_2Dial"]["pass_of_7"],
+            "exp821_even_total_cov_within_lev1": r821["even_prose"]["total_cov_within_lev1_pct"],
+            "exp822_t1_botanical_compounding_r": r822["medieval_taxonomy_models"]["T1_Medieval_Botanical_Compounding"]["joint_2d_r"],
+            "exp823_hybrid_llull_computus_of_7": r823["archetype_scorecard_7_constraints"]["V5_Hybrid_Llullian_Computus_Medical_Volvelle"]["pass_of_7"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

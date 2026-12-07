@@ -1,5 +1,5 @@
 {
-  "version": "15.139.0",
+  "version": "15.140.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1008,6 +1008,9 @@
     "exp817_ms408_oov_wins_of_6": 5,
     "exp818_cross_scribe_ok_pass": 3,
     "exp819_f57v_r1_zero_shot_cov": 67.6,
-    "exp820_m1_volvelle_pass_of_7": 7
+    "exp820_m1_volvelle_pass_of_7": 7,
+    "exp821_even_total_cov_within_lev1": 95.42,
+    "exp822_t1_botanical_compounding_r": 0.6672,
+    "exp823_hybrid_llull_computus_of_7": 7
   }
 }

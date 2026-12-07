@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 820,
-  "n_edges": 1197,
+  "n_nodes": 823,
+  "n_edges": 1209,
   "status_counts": {
     "refuted": 43,
-    "supported": 677,
+    "supported": 680,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 948,
+    "derived_from": 953,
     "refutes": 19,
-    "synthesizes": 191,
+    "synthesizes": 198,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -26249,6 +26249,11 @@
           "exp_id": "Exp781",
           "exp_num": 781,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp823",
+          "exp_num": 823,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -26884,6 +26889,11 @@
           "exp_id": "Exp802",
           "exp_num": 802,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp823",
+          "exp_num": 823,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -26992,6 +27002,11 @@
           "exp_id": "Exp805",
           "exp_num": 805,
           "relation": "refutes"
+        },
+        {
+          "exp_id": "Exp823",
+          "exp_num": 823,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -27227,6 +27242,16 @@
           "exp_id": "Exp820",
           "exp_num": 820,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp822",
+          "exp_num": 822,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp823",
+          "exp_num": 823,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -27446,6 +27471,11 @@
           "exp_id": "Exp820",
           "exp_num": 820,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp823",
+          "exp_num": 823,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -27475,6 +27505,11 @@
         {
           "exp_id": "Exp818",
           "exp_num": 818,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp822",
+          "exp_num": 822,
           "relation": "derived_from"
         }
       ]
@@ -27540,6 +27575,11 @@
           "exp_id": "Exp820",
           "exp_num": 820,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp821",
+          "exp_num": 821,
+          "relation": "derived_from"
         }
       ]
     },
@@ -27571,7 +27611,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp822",
+          "exp_num": 822,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp819",
@@ -27598,6 +27644,16 @@
         {
           "exp_id": "Exp820",
           "exp_num": 820,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp821",
+          "exp_num": 821,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp823",
+          "exp_num": 823,
           "relation": "synthesizes"
         }
       ]
@@ -27645,6 +27701,127 @@
         {
           "exp_id": "Exp819",
           "exp_num": 819,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp823",
+          "exp_num": 823,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp821",
+      "exp_num": 821,
+      "title": "Exp821_Outside_108Entry_Volvelle_Tail_and_Lc_Pharma_Jar_Dissection",
+      "headline": "Exp821 (Solid 1 — Track A): Dissecting the 18.97% Outside-108-Entry-Volvelle Residual Tail & the 91.7% Outside @Lc Pharma Jar Labels",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 260",
+      "script": "src/exp821_outside_108entry_volvelle_tail_and_lc_pharma_jar_dissection.py",
+      "parents": [
+        {
+          "exp_id": "Exp817",
+          "exp_num": 817,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp819",
+          "exp_num": 819,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp822",
+      "exp_num": 822,
+      "title": "Exp822_2x2_Orthogonal_D1_D2_Plane_vs_Medieval_Knowledge_Taxonomies",
+      "headline": "Exp822 (Solid 2 — Track A): Projecting All 6 Diagram Classes & 5 Prose Sections onto the Orthogonal 2x2 (D1 V:a/V:e x D2 ok-/ot-) Plane vs Medieval Taxonomies",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 260",
+      "script": "src/exp822_2x2_orthogonal_d1_d2_plane_vs_medieval_knowledge_taxonomies.py",
+      "parents": [
+        {
+          "exp_id": "Exp807",
+          "exp_num": 807,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp815",
+          "exp_num": 815,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp818",
+          "exp_num": 818,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp823",
+      "exp_num": 823,
+      "title": "Exp823_260Fig_Grand_Milestone_14_15c_European_Volvelle_Archetype_Showdown",
+      "headline": "Exp823 (Core Bet — 260-Figure Grand Milestone, Track A + Track B) Direct Geometric & Functional Confrontation Against 14th-15th-Century",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 260",
+      "script": "src/exp823_260fig_grand_milestone_14_15c_european_volvelle_archetype_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp778",
+          "exp_num": 778,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp797",
+          "exp_num": 797,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp800",
+          "exp_num": 800,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp807",
+          "exp_num": 807,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp814",
+          "exp_num": 814,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp819",
+          "exp_num": 819,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp820",
+          "exp_num": 820,
           "relation": "synthesizes"
         }
       ],
@@ -37967,6 +38144,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp778",
+      "target": "Exp823",
+      "source_num": 778,
+      "target_num": 823,
+      "relation": "synthesizes",
+      "note": "Cited in Exp823 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp780",
       "target": "Exp783",
       "source_num": 780,
@@ -38165,6 +38351,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp797",
+      "target": "Exp823",
+      "source_num": 797,
+      "target_num": 823,
+      "relation": "synthesizes",
+      "note": "Cited in Exp823 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp798",
       "target": "Exp801",
       "source_num": 798,
@@ -38208,6 +38403,15 @@
       "relation": "refutes",
       "note": "805-Exp Milestone operational word-generation test falsifies literal f57v 4-ring wheel as a direct char-concatenation word generator (WordCov NULL vs freq-matched null z=+0.08..+0.85, p=0.19..0.51; BigramCov worse than random 47.5% vs 95.3%, z=-12.12)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp800",
+      "target": "Exp823",
+      "source_num": 800,
+      "target_num": 823,
+      "relation": "synthesizes",
+      "note": "Cited in Exp823 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp801",
@@ -38300,6 +38504,24 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp807",
+      "target": "Exp822",
+      "source_num": 807,
+      "target_num": 822,
+      "relation": "derived_from",
+      "note": "Cited in Exp822 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp807",
+      "target": "Exp823",
+      "source_num": 807,
+      "target_num": 823,
+      "relation": "synthesizes",
+      "note": "Cited in Exp823 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp808",
       "target": "Exp811",
       "source_num": 808,
@@ -38381,6 +38603,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp814",
+      "target": "Exp823",
+      "source_num": 814,
+      "target_num": 823,
+      "relation": "synthesizes",
+      "note": "Cited in Exp823 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp815",
       "target": "Exp818",
       "source_num": 815,
@@ -38388,6 +38619,15 @@
       "relation": "derived_from",
       "note": "Cross-scribe same-stem ok-X <-> ot-X audit proves ALL 3 major prose scribes independently operate this 2nd productive prefix dial: H1 (87.1%, p=5.3e-10), H2 (Herbal_B vs Balneo 26/29=89.7%, CMH OR=2.38, p=1.8e-6) & H3 (f58r/v vs Q20 71.4%, p=0.012)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp815",
+      "target": "Exp822",
+      "source_num": 815,
+      "target_num": 822,
+      "relation": "derived_from",
+      "note": "Cited in Exp822 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp816",
@@ -38417,6 +38657,24 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp817",
+      "target": "Exp821",
+      "source_num": 817,
+      "target_num": 821,
+      "relation": "derived_from",
+      "note": "Cited in Exp821 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp818",
+      "target": "Exp822",
+      "source_num": 818,
+      "target_num": 822,
+      "relation": "derived_from",
+      "note": "Orthogonal 2x2 (D1 V:a/V:e x D2 ok-/ot-) plane across 13 domains & 122 folios: genuinely orthogonal (r=-0.313 p=0.297; folios r=-0.133 p=0.145), matching T1 Medieval Botanical-Compounding Matrix (Joint r=+0.667, Y r=+0.839, perm p=0.0006) while rejecting T2 Galenic Hot/Cold (p=0.234) & T3 1D Currier-A/B Null (p=0.068)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp819",
       "target": "Exp820",
       "source_num": 819,
@@ -38424,6 +38682,33 @@
       "relation": "synthesizes",
       "note": "Cited in Exp820 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp819",
+      "target": "Exp821",
+      "source_num": 819,
+      "target_num": 821,
+      "relation": "derived_from",
+      "note": "Outside-108-volvelle tail & @Lc jar dissection: 75.0% of blind Even outside tail is within Lev==1 of the 108-entry wheel (95.42% total <=Lev1, 9x p/f gallows enrichment), whereas @Lc Pharma Jars stay 91.67% outside even under exact length-matched controls (+45.92pp p=0.0005 vs Even, +15.97pp p=0.0050 vs @Lf)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp819",
+      "target": "Exp823",
+      "source_num": 819,
+      "target_num": 823,
+      "relation": "synthesizes",
+      "note": "Cited in Exp823 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp820",
+      "target": "Exp823",
+      "source_num": 820,
+      "target_num": 823,
+      "relation": "synthesizes",
+      "note": "260-Fig Grand Milestone 14th-15th c. European Volvelle Archetype Showdown: confronting 4 historical archetypes on MS 408's 7 empirical constraints crowns Hybrid Llullian-Computus Medical Volvelle (7/7 PASS) over pure Llull (4/7), pure Computus (3/7), 72-Decan (1/7) & Alberti 1467 Cipher Disk (0/7)",
+      "evidence_source": "curated"
     }
   ]
 }

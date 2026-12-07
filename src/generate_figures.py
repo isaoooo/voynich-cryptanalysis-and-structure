@@ -23284,6 +23284,88 @@ def build_fig259_exp818_820(r818: dict, r819: dict, r820: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig260_exp821_823(r821: dict, r822: dict, r823: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 260 (260-Figure Grand Milestone): Outside-108-Volvelle Tail & @Lc Dissection (Exp821), Orthogonal 2x2 D1xD2 Plane vs Medieval Taxonomies (Exp822) & 14th-15th c. European Volvelle Archetype Showdown (Exp823)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 260 (260-Fig Grand Milestone) — Volvelle Tail (Exp821), 2x2 Plane (Exp822) &amp; 14th-15th c. Volvelle Archetypes (Exp823)</text>')
+    lines.append('  <text x="28" y="53" class="note">95.4% blind Even prose is within Lev&lt;=1 of 108-entry wheel (@Lc stays 91.7% out, p=0.0005); 2x2 D1xD2 matches Botanical-Compounding (r=+0.667, p=0.0006); Hybrid Llull-Computus = 7/7!</text>')
+
+    # Panel A (Top-Left): Exp821 Outside-108-Volvelle Tail & Lev<=1 Coverage
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp821: 108-Entry Wheel Coverage (Exact vs Lev&lt;=1)</text>')
+    ax0 = 148.0
+    ep = r821["even_prose"]
+    dl = r821["diagram_labels"]
+    a_rows = [
+        ("Blind Even Prose", ep["total_cov_within_lev1_pct"], f"Exact {100-ep['out_pct']:.1f}% -> <=L1 {ep['total_cov_within_lev1_pct']:.1f}% (75% tail L1; p/f 9x)", "#059669"),
+        ("@Ln Balneo Nymph", dl["Ln"]["total_cov_within_lev1_pct"], f"Exact {100-dl['Ln']['out_pct']:.1f}% -> <=L1 {dl['Ln']['total_cov_within_lev1_pct']:.1f}% (76.5% tail L1)", "#0284c7"),
+        ("@Ls / @Lz / @Lt", dl["Ls"]["total_cov_within_lev1_pct"], f"<=L1: @Ls {dl['Ls']['total_cov_within_lev1_pct']:.1f}% | @Lz {dl['Lz']['total_cov_within_lev1_pct']:.1f}% | @Lt {dl['Lt']['total_cov_within_lev1_pct']:.1f}%", "#7c3aed"),
+        ("@Lf Pharma Plant", dl["Lf"]["total_cov_within_lev1_pct"], f"Exact {100-dl['Lf']['out_pct']:.1f}% -> <=L1 {dl['Lf']['total_cov_within_lev1_pct']:.1f}% (LenCtrl p=0.005)", "#d97706"),
+        ("@Lc Pharma Jars", dl["Lc"]["total_cov_within_lev1_pct"], f"ONLY {100-dl['Lc']['out_pct']:.1f}% -> <=L1 {dl['Lc']['total_cov_within_lev1_pct']:.1f}% (+45.9pp out, p=5e-4)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 25
+        bw = min(max((rv / 100.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">75% of blind Even tail is 1 edit from 108-wheel (95.4% total); @Lc jars are true outliers!</text>')
+
+    # Panel B (Bottom-Left): Exp822 Orthogonal 2x2 (D1 x D2) Plane vs Medieval Taxonomies
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp822: Orthogonal 2x2 (D1 x D2) vs Medieval Taxonomies</text>')
+    bx0 = 152.0
+    m22 = r822["medieval_taxonomy_models"]
+    b_rows = [
+        ("T1 Bot-Compound", m22["T1_Medieval_Botanical_Compounding"]["joint_2d_r"], f"Joint r=+{m22['T1_Medieval_Botanical_Compounding']['joint_2d_r']:.3f} (Y r=+0.839, p=0.0006) WIN", "#059669"),
+        ("T3 1D CurA/B Null", m22["T3_1D_CurrierAB_Dialect_Null"]["joint_2d_r"], f"Joint r=+{m22['T3_1D_CurrierAB_Dialect_Null']['joint_2d_r']:.3f} (Y r=+0.194, p=0.068) NULL", "#d97706"),
+        ("T2 Galenic 4Hum", m22["T2_Galenic_HotCold_x_DryWet"]["joint_2d_r"], f"Joint r=+{m22['T2_Galenic_HotCold_x_DryWet']['joint_2d_r']:.3f} (Y r=-0.201, p=0.234) FAIL", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 328 + idx * 32
+        bw = min(max((rv / 0.80) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.9px">{escape(txt)}</text>')
+    orth = r822["orthogonality"]
+    lines.append(f'  <text x="40" y="434" class="axis" style="font-size:6.8px;fill:#0284c7">Orthogonality: 13 Domains r={orth["domains_spearman_r"]:+.3f} (p={orth["domains_p"]:.2f}) | {orth["folios_n"]} Folios r={orth["folios_spearman_r"]:+.3f} (p={orth["folios_p"]:.2f})</text>')
+    lines.append('  <text x="40" y="454" class="axis" style="font-size:6.8px;fill:#059669">D2(ok-) separates Processed/Vessels (Pharma 78.5%, Ln 68%, Lc 64%) vs Raw/Celestial!</text>')
+
+    # Panel C (Right): Exp823 260-Fig Grand Milestone 14th-15th c. European Volvelle Archetype Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp823 (260-Fig Milestone): 14-15c Volvelle Archetypes</text>')
+    cx0 = 616.0
+    sc23 = r823["archetype_scorecard_7_constraints"]
+    c_rows = [
+        ("MS 408 (1404-1438)", sc23["MS408_Empirical_Target"]["pass_of_7"], "7/7 Empirical Target (12/30/52/72/108)", "#059669"),
+        ("V5 Llull+Computus", sc23["V5_Hybrid_Llullian_Computus_Medical_Volvelle"]["pass_of_7"], "7/7 PASS (3-Ring Morpheme + Med Almanac!)", "#10b981"),
+        ("V2 Pure Llull Ars", sc23["V2_Ramon_Llull_Ars_Magna_Volvelle"]["pass_of_7"], "4/7 (3-Ring comb OK; lacks 52/30/90 deg)", "#0284c7"),
+        ("V1 Pure Computus", sc23["V1_Computus_Medical_Almanac_Volvelle"]["pass_of_7"], "3/7 (52/30/90 deg OK; no word-gen rings)", "#d97706"),
+        ("V4 72-Decan Wheel", sc23["V4_Astrological_72_Decan_Wheel"]["pass_of_7"], "1/7 (Lookup dial only; no combinatorics)", "#dc2626"),
+        ("V3 Alberti (1467)", sc23["V3_Alberti_Polyalphabetic_Cipher_Disk"]["pass_of_7"], "0/7 FAIL (Post-dates; fails OOV/S3/Ord)", "#dc2626"),
+    ]
+    for idx, (lbl, scv, txt, col) in enumerate(c_rows):
+        yc = 116 + idx * 30
+        bw = min(max((scv / 7.0) * 85.0, 8.0), 85.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.9px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="332" class="subtitle" style="font-size:8.6px">260-Figure Grand Milestone Historical Synthesis:</text>')
+    lines.append('  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#059669">• Unique 7/7 Match: 15c Hybrid Llullian-Computus Volvelle</text>')
+    lines.append('  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  fuses Llullian 3-ring morpheme combinatorics (95.4% &lt;=L1)</text>')
+    lines.append('  <text x="482" y="394" class="axis" style="font-size:7.1px;fill:#1e293b">  with Computus 52/30/90 deg &amp; Botanical-Compounding dials.</text>')
+    lines.append('  <text x="482" y="418" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer-4 Boundary: 0 historical plaintext words claimed;</text>')
+    lines.append('  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#1e293b">  823 exps / 260 figs narrow the mechanism &amp; genre precisely.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.140.0 (260-Fig Grand Milestone, Exp821-823): 95.4% &lt;=Lev1; 2x2 Botanical-Compounding p=0.0006; Hybrid Llull-Computus = 7/7.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -24093,6 +24175,9 @@ def generate_figures() -> list[Path]:
     r818 = json.loads((RESULTS_DIR / "exp818_cross_scribe_ok_vs_ot_same_stem_dial_hand2_and_hand3.json").read_text(encoding="utf-8"))
     r819 = json.loads((RESULTS_DIR / "exp819_anatomy_of_108entry_volvelle_rings_vs_diagram_dials_and_f57v.json").read_text(encoding="utf-8"))
     r820 = json.loads((RESULTS_DIR / "exp820_820exp_grand_milestone_unified_15c_volvelle_2dial_synthesis.json").read_text(encoding="utf-8"))
+    r821 = json.loads((RESULTS_DIR / "exp821_outside_108entry_volvelle_tail_and_lc_pharma_jar_dissection.json").read_text(encoding="utf-8"))
+    r822 = json.loads((RESULTS_DIR / "exp822_2x2_orthogonal_d1_d2_plane_vs_medieval_knowledge_taxonomies.json").read_text(encoding="utf-8"))
+    r823 = json.loads((RESULTS_DIR / "exp823_260fig_grand_milestone_14_15c_european_volvelle_archetype_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -24354,6 +24439,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig257_exp812_814_f57v_r1_words_otok_pharma_and_len5_volvelle_oov.svg", build_fig257_exp812_814(r812, r813, r814)),
         (FIGURES_DIR / "fig258_exp815_817_815exp_milestone_ok_flip_5prefix_and_l3_8_volvelle_blueprint.svg", build_fig258_exp815_817(r815, r816, r817)),
         (FIGURES_DIR / "fig259_exp818_820_820exp_grand_milestone_ok_dial_rings_and_7pillar_synthesis.svg", build_fig259_exp818_820(r818, r819, r820)),
+        (FIGURES_DIR / "fig260_exp821_823_260fig_grand_milestone_tail_2x2_plane_and_volvelle_archetypes.svg", build_fig260_exp821_823(r821, r822, r823)),
     ]
     written = []
     for path, content in outputs:

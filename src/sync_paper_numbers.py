@@ -698,6 +698,9 @@ def sync_paper_numbers() -> Path:
     r818 = load("exp818_cross_scribe_ok_vs_ot_same_stem_dial_hand2_and_hand3.json")
     r819 = load("exp819_anatomy_of_108entry_volvelle_rings_vs_diagram_dials_and_f57v.json")
     r820 = load("exp820_820exp_grand_milestone_unified_15c_volvelle_2dial_synthesis.json")
+    r821 = load("exp821_outside_108entry_volvelle_tail_and_lc_pharma_jar_dissection.json")
+    r822 = load("exp822_2x2_orthogonal_d1_d2_plane_vs_medieval_knowledge_taxonomies.json")
+    r823 = load("exp823_260fig_grand_milestone_14_15c_european_volvelle_archetype_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1563,6 +1566,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightOneEightOkPass}}{{{r818['summary']['n_pass_cmh_of_5']}}}",
         f"\\newcommand{{\\ExpEightOneNineFfiveCov}}{{{r819['zero_shot_diagram_coverage']['f57v_Ring1_54']['cov_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpEightTwoZeroMOnePass}}{{{r820['scorecard_7_pillars']['M1_15c_108Entry_Morpheme_Volvelle_2Dial']['pass_of_7']}}}",
+        f"\\newcommand{{\\ExpEightTwoOneLevOneCov}}{{{r821['even_prose']['total_cov_within_lev1_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpEightTwoTwoBotR}}{{{r822['medieval_taxonomy_models']['T1_Medieval_Botanical_Compounding']['joint_2d_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpEightTwoThreeVFivePass}}{{{r823['archetype_scorecard_7_constraints']['V5_Hybrid_Llullian_Computus_Medical_Volvelle']['pass_of_7']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

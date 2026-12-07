@@ -1,0 +1,144 @@
+{
+  "experiment": "Exp822_2x2_Orthogonal_D1_D2_Plane_vs_Medieval_Knowledge_Taxonomies",
+  "domains": {
+    "Label_Lc": {
+      "n_tok": 36,
+      "n_d1": 21,
+      "d1_va_pct": 90.5,
+      "n_d2": 14,
+      "d2_ok_pct": 64.3,
+      "quadrant": "DRY(+) x OK(+)"
+    },
+    "Label_Lf": {
+      "n_tok": 205,
+      "n_d1": 106,
+      "d1_va_pct": 90.6,
+      "n_d2": 62,
+      "d2_ok_pct": 45.2,
+      "quadrant": "DRY(+) x OT(-)"
+    },
+    "Label_Lz_Sum": {
+      "n_tok": 157,
+      "n_d1": 128,
+      "d1_va_pct": 93.0,
+      "n_d2": 73,
+      "d2_ok_pct": 38.4,
+      "quadrant": "DRY(+) x OT(-)"
+    },
+    "Label_Lz_Win": {
+      "n_tok": 187,
+      "n_d1": 125,
+      "d1_va_pct": 59.2,
+      "n_d2": 87,
+      "d2_ok_pct": 56.3,
+      "quadrant": "WET(-) x OK(+)"
+    },
+    "Label_Ls": {
+      "n_tok": 84,
+      "n_d1": 34,
+      "d1_va_pct": 73.5,
+      "n_d2": 32,
+      "d2_ok_pct": 43.8,
+      "quadrant": "DRY(+) x OT(-)"
+    },
+    "Label_Lt": {
+      "n_tok": 56,
+      "n_d1": 36,
+      "d1_va_pct": 77.8,
+      "n_d2": 26,
+      "d2_ok_pct": 42.3,
+      "quadrant": "DRY(+) x OT(-)"
+    },
+    "Label_Ln": {
+      "n_tok": 64,
+      "n_d1": 32,
+      "d1_va_pct": 78.1,
+      "n_d2": 25,
+      "d2_ok_pct": 68.0,
+      "quadrant": "DRY(+) x OK(+)"
+    },
+    "Prose_Herbal_A": {
+      "n_tok": 7967,
+      "n_d1": 2713,
+      "d1_va_pct": 72.4,
+      "n_d2": 634,
+      "d2_ok_pct": 47.5,
+      "quadrant": "DRY(+) x OT(-)"
+    },
+    "Prose_Pharma": {
+      "n_tok": 2306,
+      "n_d1": 998,
+      "d1_va_pct": 52.6,
+      "n_d2": 247,
+      "d2_ok_pct": 78.5,
+      "quadrant": "WET(-) x OK(+)"
+    },
+    "Prose_Herbal_B": {
+      "n_tok": 3507,
+      "n_d1": 2028,
+      "d1_va_pct": 61.2,
+      "n_d2": 464,
+      "d2_ok_pct": 62.5,
+      "quadrant": "WET(-) x OK(+)"
+    },
+    "Prose_Balneo": {
+      "n_tok": 6240,
+      "n_d1": 4152,
+      "d1_va_pct": 41.2,
+      "n_d2": 550,
+      "d2_ok_pct": 52.0,
+      "quadrant": "WET(-) x OT(-)"
+    },
+    "Prose_Stars": {
+      "n_tok": 10836,
+      "n_d1": 7512,
+      "d1_va_pct": 54.9,
+      "n_d2": 1541,
+      "d2_ok_pct": 48.7,
+      "quadrant": "WET(-) x OT(-)"
+    },
+    "Prose_f58rv": {
+      "n_tok": 750,
+      "n_d1": 509,
+      "d1_va_pct": 86.4,
+      "n_d2": 102,
+      "d2_ok_pct": 56.9,
+      "quadrant": "DRY(+) x OK(+)"
+    }
+  },
+  "orthogonality": {
+    "domains_n": 13,
+    "domains_spearman_r": -0.3132,
+    "domains_p": 0.2974384220710292,
+    "folios_n": 122,
+    "folios_spearman_r": -0.1329,
+    "folios_p": 0.14456798331625562,
+    "is_orthogonal": true
+  },
+  "medieval_taxonomy_models": {
+    "T1_Medieval_Botanical_Compounding": {
+      "x_d1_r": 0.4958,
+      "x_d1_p": 0.08489937598152136,
+      "y_d2_r": 0.8386,
+      "y_d2_p": 0.00034068926332282473,
+      "joint_2d_r": 0.6672,
+      "joint_perm_p": 0.0005998800239952009
+    },
+    "T2_Galenic_HotCold_x_DryWet": {
+      "x_d1_r": 0.4958,
+      "x_d1_p": 0.08489937598152136,
+      "y_d2_r": -0.2007,
+      "y_d2_p": 0.5108166271002961,
+      "joint_2d_r": 0.1475,
+      "joint_perm_p": 0.23415316936612676
+    },
+    "T3_1D_CurrierAB_Dialect_Null": {
+      "x_d1_r": 0.3405,
+      "x_d1_p": 0.25498776890348424,
+      "y_d2_r": 0.1941,
+      "y_d2_p": 0.5251008885174568,
+      "joint_2d_r": 0.2673,
+      "joint_perm_p": 0.06778644271145771
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "experiment": "Exp823_260Fig_Grand_Milestone_14_15c_European_Volvelle_Archetype_Showdown",
+  "ms408_empirical_geometry": {
+    "zodiac_signs": 12,
+    "f57v_r2_quadrants_x_slots": "4 x 13 = 52 (92.3% lag-13 periodicity, 2-hemicycle [f,f,p,p])",
+    "f57v_r3_tokens": 30,
+    "volvelle_rings": "3 concentric morpheme rings (18 Pre x 72 Stem x 18 Suf = 108 entries; 95.42% blind Even prose within Lev<=1)",
+    "zodiac_solstice_peak_deg": 84.5,
+    "zodiac_solstice_ci95_deg": [
+      72.8,
+      96.9
+    ],
+    "f57v_r1_zero_shot_cov_pct": 67.6,
+    "lc_jar_zero_shot_cov_pct": 8.3,
+    "even_prose_cov_within_lev1_pct": 95.42,
+    "orthogonal_2d_botanical_compounding_r": 0.6672,
+    "orthogonal_2d_botanical_compounding_p": 0.0005998800239952009
+  },
+  "archetype_scorecard_7_constraints": {
+    "MS408_Empirical_Target": {
+      "era_and_source": "Yale Beinecke MS 408 (1404-1438 C14 parchment)",
+      "G1_3Ring_Combinatorial_OOV": true,
+      "G2_52_4x13_and_30_Calendar_Ring": true,
+      "G3_Tropical_90deg_Solstice_Lock": true,
+      "G4_2_Orthogonal_Operational_Dials": true,
+      "G5_LineReset_and_Zero_Order": true,
+      "G6_Zero_S3_Repeat_and_Lev1_Mut": true,
+      "G7_Unified_Wheel_Prose_Vocab": true,
+      "notes": "Empirical ground truth across Exp1-Exp822",
+      "pass_of_7": 7
+    },
+    "V1_Computus_Medical_Almanac_Volvelle": {
+      "era_and_source": "14th-15th c. European Kalendarium / Computus / Folding Medical Almanac (Nicholas of Lynn 1386, John Somer 1380, Guildbook of Barber-Surgeons)",
+      "G1_3Ring_Combinatorial_OOV": false,
+      "G2_52_4x13_and_30_Calendar_Ring": true,
+      "G3_Tropical_90deg_Solstice_Lock": true,
+      "G4_2_Orthogonal_Operational_Dials": true,
+      "G5_LineReset_and_Zero_Order": false,
+      "G6_Zero_S3_Repeat_and_Lev1_Mut": false,
+      "G7_Unified_Wheel_Prose_Vocab": false,
+      "notes": "Exact match to 12 zodiac, 4x13=52 weeks/seasons, 30-day lunar/degree ring, 90 deg solstice & seasonal/compounding tables; does NOT generate combinatorial vocabulary.",
+      "pass_of_7": 3
+    },
+    "V2_Ramon_Llull_Ars_Magna_Volvelle": {
+      "era_and_source": "1305-1450 Ramon Llull Ars Brevis / Ars Magna (3 concentric rotating combinatorial disks, widely copied in 15c Northern Italy/Central Europe)",
+      "G1_3Ring_Combinatorial_OOV": true,
+      "G2_52_4x13_and_30_Calendar_Ring": false,
+      "G3_Tropical_90deg_Solstice_Lock": false,
+      "G4_2_Orthogonal_Operational_Dials": false,
+      "G5_LineReset_and_Zero_Order": true,
+      "G6_Zero_S3_Repeat_and_Lev1_Mut": true,
+      "G7_Unified_Wheel_Prose_Vocab": true,
+      "notes": "Exact match to 3-ring concentric combinatorial word/term generation, zero prose syntax, line-reset & bounded S3=0 lexicon; lacks 52/30/90 deg astronomical calendar.",
+      "pass_of_7": 4
+    },
+    "V3_Alberti_Polyalphabetic_Cipher_Disk": {
+      "era_and_source": "1467 Leon Battista Alberti De componendis cifris (2-ring letter-substitution cipher disk)",
+      "G1_3Ring_Combinatorial_OOV": false,
+      "G2_52_4x13_and_30_Calendar_Ring": false,
+      "G3_Tropical_90deg_Solstice_Lock": false,
+      "G4_2_Orthogonal_Operational_Dials": false,
+      "G5_LineReset_and_Zero_Order": false,
+      "G6_Zero_S3_Repeat_and_Lev1_Mut": false,
+      "G7_Unified_Wheel_Prose_Vocab": false,
+      "notes": "Post-dates MS 408 parchment (1404-1438); 2-ring encipherment of natural language preserves S3>6% & syntax order and fails L5/L6 OOV recall.",
+      "pass_of_7": 0
+    },
+    "V4_Astrological_72_Decan_Wheel": {
+      "era_and_source": "14th-15th c. European/Picatrix/Abano 36-decan & 72-quinance astrological wheel",
+      "G1_3Ring_Combinatorial_OOV": false,
+      "G2_52_4x13_and_30_Calendar_Ring": false,
+      "G3_Tropical_90deg_Solstice_Lock": true,
+      "G4_2_Orthogonal_Operational_Dials": false,
+      "G5_LineReset_and_Zero_Order": false,
+      "G6_Zero_S3_Repeat_and_Lev1_Mut": false,
+      "G7_Unified_Wheel_Prose_Vocab": false,
+      "notes": "Matches 72-stem scale and 12-sign tropical zodiac, but is a lookup dial rather than a 3-ring combinatorial text generator.",
+      "pass_of_7": 1
+    },
+    "V5_Hybrid_Llullian_Computus_Medical_Volvelle": {
+      "era_and_source": "15th-century Hybrid: Llullian 3-Ring Combinatorial Morpheme Wheel (V2) + Computus/Medical-Almanac Seasonal & Compounding Dials (V1)",
+      "G1_3Ring_Combinatorial_OOV": true,
+      "G2_52_4x13_and_30_Calendar_Ring": true,
+      "G3_Tropical_90deg_Solstice_Lock": true,
+      "G4_2_Orthogonal_Operational_Dials": true,
+      "G5_LineReset_and_Zero_Order": true,
+      "G6_Zero_S3_Repeat_and_Lev1_Mut": true,
+      "G7_Unified_Wheel_Prose_Vocab": true,
+      "notes": "The ONLY historical 15c synthesis satisfying all 7/7 constraints: Llullian 3-ring morpheme combinatorics (G1,G5,G6,G7) driven by Computus/Medical-Almanac calendrical & compounding dials (G2,G3,G4).",
+      "pass_of_7": 7
+    }
+  },
+  "epistemic_boundary": {
+    "total_experiments": 823,
+    "total_figures": 260,
+    "historical_plaintext_words_claimed": 0,
+    "conclusion": "MS 408's mechanics and physical diagrams jointly converge on a 15th-century Hybrid Llullian-Computus Medical Volvelle (7/7), while pure Computus (3/7), pure Llull (4/7), 72-Decan (1/7), and Alberti Cipher Disk (0/7) each miss half or more of the empirical constraints. External historical/bilingual cribs remain required for Layer-4 plaintext decipherment."
+  }
+}

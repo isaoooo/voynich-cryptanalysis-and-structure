@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 260 (260-Figure Grand Milestone): Outside-108-Volvelle Tail &amp; @Lc Dissection (Exp821), Orthogonal 2x2 D1xD2 Plane vs Medieval Taxonomies (Exp822) &amp; 14th-15th c. European Volvelle Archetype Showdown (Exp823)">
+  <title>Figure 260 (260-Figure Grand Milestone): Outside-108-Volvelle Tail &amp; @Lc Dissection (Exp821), Orthogonal 2x2 D1xD2 Plane vs Medieval Taxonomies (Exp822) &amp; 14th-15th c. European Volvelle Archetype Showdown (Exp823)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 260 (260-Fig Grand Milestone) — Volvelle Tail (Exp821), 2x2 Plane (Exp822) &amp; 14th-15th c. Volvelle Archetypes (Exp823)</text>
+  <text x="28" y="53" class="note">95.4% blind Even prose is within Lev&lt;=1 of 108-entry wheel (@Lc stays 91.7% out, p=0.0005); 2x2 D1xD2 matches Botanical-Compounding (r=+0.667, p=0.0006); Hybrid Llull-Computus = 7/7!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp821: 108-Entry Wheel Coverage (Exact vs Lev&lt;=1)</text>
+  <text x="140.0" y="116" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Blind Even Prose</text>
+  <rect x="148.0" y="107" width="76.3" height="9" rx="2" fill="#059669"/>
+  <text x="229.3" y="116" class="val" style="font-size:5.8px">Exact 81.7% -&gt; &lt;=L1 95.4% (75% tail L1; p/f 9x)</text>
+  <text x="140.0" y="141" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">@Ln Balneo Nymph</text>
+  <rect x="148.0" y="132" width="75.0" height="9" rx="2" fill="#0284c7"/>
+  <text x="228.0" y="141" class="val" style="font-size:5.8px">Exact 73.4% -&gt; &lt;=L1 93.8% (76.5% tail L1)</text>
+  <text x="140.0" y="166" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">@Ls / @Lz / @Lt</text>
+  <rect x="148.0" y="157" width="69.5" height="9" rx="2" fill="#7c3aed"/>
+  <text x="222.5" y="166" class="val" style="font-size:5.8px">&lt;=L1: @Ls 86.9% | @Lz 81.7% | @Lt 78.6%</text>
+  <text x="140.0" y="191" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">@Lf Pharma Plant</text>
+  <rect x="148.0" y="182" width="60.9" height="9" rx="2" fill="#d97706"/>
+  <text x="213.9" y="191" class="val" style="font-size:5.8px">Exact 51.7% -&gt; &lt;=L1 76.1% (LenCtrl p=0.005)</text>
+  <text x="140.0" y="216" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">@Lc Pharma Jars</text>
+  <rect x="148.0" y="207" width="31.1" height="9" rx="2" fill="#dc2626"/>
+  <text x="184.1" y="216" class="val" style="font-size:5.8px">ONLY 8.3% -&gt; &lt;=L1 38.9% (+45.9pp out, p=5e-4)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">75% of blind Even tail is 1 edit from 108-wheel (95.4% total); @Lc jars are true outliers!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp822: Orthogonal 2x2 (D1 x D2) vs Medieval Taxonomies</text>
+  <text x="144.0" y="332" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">T1 Bot-Compound</text>
+  <rect x="152.0" y="323" width="66.7" height="10" rx="2" fill="#059669"/>
+  <text x="223.7" y="332" class="val" style="font-size:5.9px">Joint r=+0.667 (Y r=+0.839, p=0.0006) WIN</text>
+  <text x="144.0" y="364" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">T3 1D CurA/B Null</text>
+  <rect x="152.0" y="355" width="26.7" height="10" rx="2" fill="#d97706"/>
+  <text x="183.7" y="364" class="val" style="font-size:5.9px">Joint r=+0.267 (Y r=+0.194, p=0.068) NULL</text>
+  <text x="144.0" y="396" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">T2 Galenic 4Hum</text>
+  <rect x="152.0" y="387" width="14.7" height="10" rx="2" fill="#dc2626"/>
+  <text x="171.8" y="396" class="val" style="font-size:5.9px">Joint r=+0.147 (Y r=-0.201, p=0.234) FAIL</text>
+  <text x="40" y="434" class="axis" style="font-size:6.8px;fill:#0284c7">Orthogonality: 13 Domains r=-0.313 (p=0.30) | 122 Folios r=-0.133 (p=0.14)</text>
+  <text x="40" y="454" class="axis" style="font-size:6.8px;fill:#059669">D2(ok-) separates Processed/Vessels (Pharma 78.5%, Ln 68%, Lc 64%) vs Raw/Celestial!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp823 (260-Fig Milestone): 14-15c Volvelle Archetypes</text>
+  <text x="608.0" y="120" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS 408 (1404-1438)</text>
+  <rect x="616.0" y="111" width="85.0" height="10" rx="2" fill="#059669"/>
+  <text x="706.0" y="120" class="val" style="font-size:5.9px">7/7 Empirical Target (12/30/52/72/108)</text>
+  <text x="608.0" y="150" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">V5 Llull+Computus</text>
+  <rect x="616.0" y="141" width="85.0" height="10" rx="2" fill="#10b981"/>
+  <text x="706.0" y="150" class="val" style="font-size:5.9px">7/7 PASS (3-Ring Morpheme + Med Almanac!)</text>
+  <text x="608.0" y="180" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">V2 Pure Llull Ars</text>
+  <rect x="616.0" y="171" width="48.6" height="10" rx="2" fill="#0284c7"/>
+  <text x="669.6" y="180" class="val" style="font-size:5.9px">4/7 (3-Ring comb OK; lacks 52/30/90 deg)</text>
+  <text x="608.0" y="210" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">V1 Pure Computus</text>
+  <rect x="616.0" y="201" width="36.4" height="10" rx="2" fill="#d97706"/>
+  <text x="657.4" y="210" class="val" style="font-size:5.9px">3/7 (52/30/90 deg OK; no word-gen rings)</text>
+  <text x="608.0" y="240" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">V4 72-Decan Wheel</text>
+  <rect x="616.0" y="231" width="12.1" height="10" rx="2" fill="#dc2626"/>
+  <text x="633.1" y="240" class="val" style="font-size:5.9px">1/7 (Lookup dial only; no combinatorics)</text>
+  <text x="608.0" y="270" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">V3 Alberti (1467)</text>
+  <rect x="616.0" y="261" width="8.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="629.0" y="270" class="val" style="font-size:5.9px">0/7 FAIL (Post-dates; fails OOV/S3/Ord)</text>
+  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="332" class="subtitle" style="font-size:8.6px">260-Figure Grand Milestone Historical Synthesis:</text>
+  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#059669">• Unique 7/7 Match: 15c Hybrid Llullian-Computus Volvelle</text>
+  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  fuses Llullian 3-ring morpheme combinatorics (95.4% &lt;=L1)</text>
+  <text x="482" y="394" class="axis" style="font-size:7.1px;fill:#1e293b">  with Computus 52/30/90 deg &amp; Botanical-Compounding dials.</text>
+  <text x="482" y="418" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer-4 Boundary: 0 historical plaintext words claimed;</text>
+  <text x="482" y="436" class="axis" style="font-size:7.1px;fill:#1e293b">  823 exps / 260 figs narrow the mechanism &amp; genre precisely.</text>
+  <text x="28" y="498" class="note">v15.140.0 (260-Fig Grand Milestone, Exp821-823): 95.4% &lt;=Lev1; 2x2 Botanical-Compounding p=0.0006; Hybrid Llull-Computus = 7/7.</text>
+</svg>

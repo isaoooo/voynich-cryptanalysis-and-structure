@@ -768,6 +768,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r818 = load("exp818_cross_scribe_ok_vs_ot_same_stem_dial_hand2_and_hand3.json")
     r819 = load("exp819_anatomy_of_108entry_volvelle_rings_vs_diagram_dials_and_f57v.json")
     r820 = load("exp820_820exp_grand_milestone_unified_15c_volvelle_2dial_synthesis.json")
+    r821 = load("exp821_outside_108entry_volvelle_tail_and_lc_pharma_jar_dissection.json")
+    r822 = load("exp822_2x2_orthogonal_d1_d2_plane_vs_medieval_knowledge_taxonomies.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2200,6 +2202,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp818_hand4_zodiac_same_stem_ok_null", "null_control", float(r818["contrasts"]["H4_Zodiac_Sum_vs_Win"]["cmh_p"])),
         ("exp818_hand3_herbalb_vs_q20_same_stem_ok_null", "null_control", float(r818["contrasts"]["H3_HerbalB_vs_Q20Stars"]["cmh_p"])),
         ("exp820_m1_15c_volvelle_zodiac_sim_spearman", "positive_claim", float(r820["m1_live_sim"]["m1_zodiac_p"])),
+        ("exp821_outside_volvelle_pf_enrichment_fisher", "positive_claim", float(r821["even_prose"]["pf_p"])),
+        ("exp821_lc_exact_len_matched_vs_even_perm", "positive_claim", float(r821["lc_exact_length_matched_controls"]["vs_even_prose"]["perm_p"])),
+        ("exp821_lc_exact_len_matched_vs_lf_perm", "positive_claim", float(r821["lc_exact_length_matched_controls"]["vs_lf_plants"]["perm_p"])),
+        ("exp822_d1_d2_folio_orthogonality_null", "null_control", float(r822["orthogonality"]["folios_p"])),
+        ("exp822_t1_botanical_compounding_2d_perm", "positive_claim", float(r822["medieval_taxonomy_models"]["T1_Medieval_Botanical_Compounding"]["joint_perm_p"])),
+        ("exp822_t2_galenic_hotcold_2d_null", "null_control", float(r822["medieval_taxonomy_models"]["T2_Galenic_HotCold_x_DryWet"]["joint_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
