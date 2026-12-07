@@ -689,6 +689,9 @@ def sync_paper_numbers() -> Path:
     r809 = load("exp809_f58rv_ring_and_quire8_neighbor_bridge_audit.json")
     r810 = load("exp810_cross_scribe_shared_samebase_va_ve_flippers_atlas.json")
     r811 = load("exp811_810exp_milestone_108entry_morpheme_volvelle_ms408_vs_natural_languages.json")
+    r812 = load("exp812_f57v_ring1_shared_words_with_f58rv_and_codex_distribution.json")
+    r813 = load("exp813_universal_otv_okv_paradigm_12month_solar_and_6label_test.json")
+    r814 = load("exp814_length_matched_5char_volvelle_and_slot_independence_vs_abjad.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1545,6 +1548,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightZeroNineROneOr}}{{{r809['ring_breakdown']['R1_Outer_54']['word_or']:.2f}}}",
         f"\\newcommand{{\\ExpEightOneZeroCrossR}}{{{r810['cross_contrast_correlations']['H1_vs_H3_f58']['r']:+.3f}}}",
         f"\\newcommand{{\\ExpEightOneOneMsCov}}{{{r811['summary']['ms408_k108_cov_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpEightOneTwoVaPct}}{{{r812['shared_tokens_va_purity']['va_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpEightOneThreeChiSq}}{{{r813['ot_vs_ok_dissociation']['prose_chi2']:.1f}}}",
+        f"\\newcommand{{\\ExpEightOneFourOovRec}}{{{r814['ms408_curB_vs_abjad_celsus_oov']['ms408_oov_recall_pct']:.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 257: f57v Ring-1 Shared Words in f58r/v (Exp812), otV/okV Astronomical &amp; Section Dissociation (Exp813) &amp; Strict len==5 Volvelle OOV Showdown vs Abjad Latin (Exp814)">
+  <title>Figure 257: f57v Ring-1 Shared Words in f58r/v (Exp812), otV/okV Astronomical &amp; Section Dissociation (Exp813) &amp; Strict len==5 Volvelle OOV Showdown vs Abjad Latin (Exp814)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 257 — f57v R1 Words (Exp812), otV/okV Solar &amp; Pharma Split (Exp813) &amp; len==5 Volvelle OOV Showdown (Exp814)</text>
+  <text x="28" y="53" class="note">f57v R1->f58r/v is 91.5% V:a (okal OR=5.12, dal 6.44); ot-/ok- alone tracks Solar Decl (p=0.042) &amp; Pharma is 78.6% ok- (p=6.2e-21); len==5 Volvelle crushes Abjad (p=3.7e-21)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp812: f57v Ring-1 Words in f58r/v (91.5% V:a, #1 Codex)</text>
+  <text x="124.0" y="120" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">ar (V:a)</text>
+  <rect x="132.0" y="111" width="81.9" height="10" rx="2" fill="#059669"/>
+  <text x="218.9" y="120" class="val" style="font-size:6.1px">f58r/v=26 (3.47%) vs Q20 1.33% (OR=2.67, p=4.5e-05)</text>
+  <text x="124.0" y="150" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">okal (okV)</text>
+  <rect x="132.0" y="141" width="47.2" height="10" rx="2" fill="#059669"/>
+  <text x="184.2" y="150" class="val" style="font-size:6.1px">f58r/v=15 (2.00%) vs Q20 0.40% (OR=5.12, p=2.8e-06)</text>
+  <text x="124.0" y="180" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">dal (dV)</text>
+  <rect x="132.0" y="171" width="34.6" height="10" rx="2" fill="#0284c7"/>
+  <text x="171.7" y="180" class="val" style="font-size:6.1px">f58r/v=11 (1.47%) vs Q20 0.23% (OR=6.44, p=1.0e-05)</text>
+  <text x="124.0" y="210" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">qokar (qokV)</text>
+  <rect x="132.0" y="201" width="25.2" height="10" rx="2" fill="#d97706"/>
+  <text x="162.2" y="210" class="val" style="font-size:6.1px">f58r/v=8 (1.07%) vs Q20 0.40% (OR=2.71, p=0.016)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">Codex #1 f58r/v (11.87%) &gt; Herbal_B (8.53%) &gt; Zodiac @Lz (6.69%) &gt; @Lc (0.00%).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp813: ot-/ok- Solar Decl (p=0.042) &amp; Pharma 78.6% ok-</text>
+  <text x="140.0" y="328" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Zodiac ot/ok</text>
+  <rect x="148.0" y="319" width="47.4" height="10" rx="2" fill="#059669"/>
+  <text x="200.4" y="328" class="val" style="font-size:6.0px">12m Solar Decl r=+0.5923 (p=0.0424) | @Lc 100%, @Lf 86%</text>
+  <text x="140.0" y="358" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Pharma Prose</text>
+  <rect x="148.0" y="349" width="62.9" height="10" rx="2" fill="#7c3aed"/>
+  <text x="215.9" y="358" class="val" style="font-size:6.0px">ok- = 78.6% vs ot- = 21.4% (chi2=101.0, p=6.2e-21!)</text>
+  <text x="140.0" y="388" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Herbal_B</text>
+  <rect x="148.0" y="379" width="50.0" height="10" rx="2" fill="#0284c7"/>
+  <text x="203.0" y="388" class="val" style="font-size:6.0px">ok- = 62.5% vs ot- = 37.5%</text>
+  <text x="140.0" y="418" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">HA / Stars / Bal</text>
+  <rect x="148.0" y="409" width="40.0" height="10" rx="2" fill="#64748b"/>
+  <text x="193.0" y="418" class="val" style="font-size:6.0px">Balanced ~50/50 (ot- = 52.4% / 51.0% / 48.0%)</text>
+  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#7c3aed">ot-/ok- alone tracks Solar Declination; Pharma prose surges 78.6% ok- (p=6.2e-21)!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp814: Strict len==5 Volvelle K108 &amp; Zero-Shot OOV Recall</text>
+  <text x="594.0" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 Currier B</text>
+  <rect x="602.0" y="109" width="79.3" height="9" rx="2" fill="#059669"/>
+  <text x="686.3" y="118" class="val" style="font-size:6.0px">K108=93.30% | OOV Recall=63.32%</text>
+  <text x="594.0" y="145" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 Prose All</text>
+  <rect x="602.0" y="136" width="77.4" height="9" rx="2" fill="#10b981"/>
+  <text x="684.4" y="145" class="val" style="font-size:6.0px">K108=91.00% | OOV Recall=51.86%</text>
+  <text x="594.0" y="172" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Latin Apicius</text>
+  <rect x="602.0" y="163" width="59.1" height="9" rx="2" fill="#64748b"/>
+  <text x="666.1" y="172" class="val" style="font-size:6.0px">K108=69.48% | OOV Recall=17.91%</text>
+  <text x="594.0" y="199" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Latin Celsus</text>
+  <rect x="602.0" y="190" width="54.4" height="9" rx="2" fill="#64748b"/>
+  <text x="661.4" y="199" class="val" style="font-size:6.0px">K108=63.95% | OOV Recall=16.07%</text>
+  <text x="594.0" y="226" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Old Italian</text>
+  <rect x="602.0" y="217" width="51.6" height="9" rx="2" fill="#0284c7"/>
+  <text x="658.6" y="226" class="val" style="font-size:6.0px">K108=60.70% | OOV Recall=24.69%</text>
+  <text x="594.0" y="253" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Abjad Macer</text>
+  <rect x="602.0" y="244" width="49.9" height="9" rx="2" fill="#d97706"/>
+  <text x="656.9" y="253" class="val" style="font-size:6.0px">K108=58.74% | OOV Recall=25.08%</text>
+  <text x="594.0" y="280" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Abjad Celsus</text>
+  <rect x="602.0" y="271" width="47.6" height="9" rx="2" fill="#dc2626"/>
+  <text x="654.6" y="280" class="val" style="font-size:6.0px">K108=56.00% | OOV Recall=29.95%</text>
+  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="332" class="subtitle" style="font-size:8.6px">Track B Decisive Closure (Strict len==5 Exact Match):</text>
+  <text x="482" y="356" class="val" style="font-size:7.1px;fill:#059669">• Holding word length 100% constant (len==5) collapses</text>
+  <text x="482" y="374" class="axis" style="font-size:7.1px;fill:#1e293b">  Abjad Latin to 56.0-58.7% while MS 408 hits 91.0-93.3%!</text>
+  <text x="482" y="396" class="val" style="font-size:7.1px;fill:#059669">• Zero-Shot OOV Combinatorial Recall: MS 408 CurB 63.3%</text>
+  <text x="482" y="414" class="axis" style="font-size:7.1px;fill:#1e293b">  vs Abjad Celsus 30.0% (OR=4.04, p=3.7e-21) &amp; Latin 16-18%!</text>
+  <text x="482" y="438" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 814 experiments.</text>
+  <text x="28" y="498" class="note">v15.137.0 (Exp812-814): f57v R1->f58r/v 91.5% V:a; Pharma 78.6% ok-; len==5 Volvelle K108=93.3% &amp; OOV=63.3% (p=3.7e-21).</text>
+</svg>

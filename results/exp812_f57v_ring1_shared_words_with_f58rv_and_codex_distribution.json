@@ -1,0 +1,235 @@
+{
+  "experiment": "Exp812_f57v_Ring1_Shared_Words_with_f58rv_and_Codex_Distribution",
+  "n_r1_multichar_types": 33,
+  "n_r1_types_in_f58rv": 13,
+  "shared_words_ranked": [
+    {
+      "word": "ar",
+      "f58rv_cnt": 26,
+      "q20_cnt": 144,
+      "f58rv_pct": 3.47,
+      "q20_pct": 1.33,
+      "or_vs_q20": 2.67,
+      "p_vs_q20": 4.519773756706234e-05,
+      "va_ve": "A",
+      "base": "V"
+    },
+    {
+      "word": "okal",
+      "f58rv_cnt": 15,
+      "q20_cnt": 43,
+      "f58rv_pct": 2.0,
+      "q20_pct": 0.4,
+      "or_vs_q20": 5.12,
+      "p_vs_q20": 2.7631101884135214e-06,
+      "va_ve": "A",
+      "base": "okV"
+    },
+    {
+      "word": "dal",
+      "f58rv_cnt": 11,
+      "q20_cnt": 25,
+      "f58rv_pct": 1.47,
+      "q20_pct": 0.23,
+      "or_vs_q20": 6.44,
+      "p_vs_q20": 1.046049609227987e-05,
+      "va_ve": "A",
+      "base": "dV"
+    },
+    {
+      "word": "aiin",
+      "f58rv_cnt": 11,
+      "q20_cnt": 205,
+      "f58rv_pct": 1.47,
+      "q20_pct": 1.89,
+      "or_vs_q20": 0.77,
+      "p_vs_q20": 0.4855813145007136,
+      "va_ve": "A",
+      "base": "V"
+    },
+    {
+      "word": "qokar",
+      "f58rv_cnt": 8,
+      "q20_cnt": 43,
+      "f58rv_pct": 1.07,
+      "q20_pct": 0.4,
+      "or_vs_q20": 2.71,
+      "p_vs_q20": 0.015893112187531432,
+      "va_ve": "A",
+      "base": "qokV"
+    },
+    {
+      "word": "dy",
+      "f58rv_cnt": 4,
+      "q20_cnt": 11,
+      "f58rv_pct": 0.53,
+      "q20_pct": 0.1,
+      "or_vs_q20": 5.28,
+      "p_vs_q20": 0.01338463143233982,
+      "va_ve": "none",
+      "base": "dy"
+    },
+    {
+      "word": "okey",
+      "f58rv_cnt": 3,
+      "q20_cnt": 15,
+      "f58rv_pct": 0.4,
+      "q20_pct": 0.14,
+      "or_vs_q20": 2.9,
+      "p_vs_q20": 0.10679552772371746,
+      "va_ve": "E",
+      "base": "okV"
+    },
+    {
+      "word": "otey",
+      "f58rv_cnt": 3,
+      "q20_cnt": 15,
+      "f58rv_pct": 0.4,
+      "q20_pct": 0.14,
+      "or_vs_q20": 2.9,
+      "p_vs_q20": 0.10679552772371746,
+      "va_ve": "E",
+      "base": "otV"
+    },
+    {
+      "word": "opaiin",
+      "f58rv_cnt": 2,
+      "q20_cnt": 4,
+      "f58rv_pct": 0.27,
+      "q20_pct": 0.04,
+      "or_vs_q20": 7.24,
+      "p_vs_q20": 0.052725532373944874,
+      "va_ve": "A",
+      "base": "opV"
+    },
+    {
+      "word": "sar",
+      "f58rv_cnt": 2,
+      "q20_cnt": 21,
+      "f58rv_pct": 0.27,
+      "q20_pct": 0.19,
+      "or_vs_q20": 1.38,
+      "p_vs_q20": 0.6582871412462254,
+      "va_ve": "A",
+      "base": "sV"
+    },
+    {
+      "word": "oty",
+      "f58rv_cnt": 2,
+      "q20_cnt": 24,
+      "f58rv_pct": 0.27,
+      "q20_pct": 0.22,
+      "or_vs_q20": 1.2,
+      "p_vs_q20": 0.6840294929698387,
+      "va_ve": "none",
+      "base": "oty"
+    },
+    {
+      "word": "okeey",
+      "f58rv_cnt": 1,
+      "q20_cnt": 97,
+      "f58rv_pct": 0.13,
+      "q20_pct": 0.9,
+      "or_vs_q20": 0.15,
+      "p_vs_q20": 0.02113854063112234,
+      "va_ve": "E",
+      "base": "okVy"
+    },
+    {
+      "word": "daiir",
+      "f58rv_cnt": 1,
+      "q20_cnt": 2,
+      "f58rv_pct": 0.13,
+      "q20_pct": 0.02,
+      "or_vs_q20": 7.23,
+      "p_vs_q20": 0.18191461873780126,
+      "va_ve": "none",
+      "base": "daiir"
+    }
+  ],
+  "shared_tokens_va_purity": {
+    "na": 75,
+    "ne": 7,
+    "va_pct": 91.5
+  },
+  "codex_wide_r1_ranking": [
+    {
+      "domain": "f58rv_Q8_H3",
+      "n_tok": 750,
+      "r1_hits": 89,
+      "r1_hit_pct": 11.87
+    },
+    {
+      "domain": "Prose_Herbal_B",
+      "n_tok": 3507,
+      "r1_hits": 299,
+      "r1_hit_pct": 8.53
+    },
+    {
+      "domain": "Prose_Other",
+      "n_tok": 3220,
+      "r1_hits": 254,
+      "r1_hit_pct": 7.89
+    },
+    {
+      "domain": "Label_Lz",
+      "n_tok": 344,
+      "r1_hits": 23,
+      "r1_hit_pct": 6.69
+    },
+    {
+      "domain": "Label_Ln",
+      "n_tok": 64,
+      "r1_hits": 4,
+      "r1_hit_pct": 6.25
+    },
+    {
+      "domain": "Prose_Stars",
+      "n_tok": 10836,
+      "r1_hits": 666,
+      "r1_hit_pct": 6.15
+    },
+    {
+      "domain": "Prose_Pharma",
+      "n_tok": 2306,
+      "r1_hits": 140,
+      "r1_hit_pct": 6.07
+    },
+    {
+      "domain": "Prose_Balneo",
+      "n_tok": 6240,
+      "r1_hits": 325,
+      "r1_hit_pct": 5.21
+    },
+    {
+      "domain": "Prose_Herbal_A",
+      "n_tok": 7967,
+      "r1_hits": 326,
+      "r1_hit_pct": 4.09
+    },
+    {
+      "domain": "Label_Ls",
+      "n_tok": 84,
+      "r1_hits": 2,
+      "r1_hit_pct": 2.38
+    },
+    {
+      "domain": "Label_Lt",
+      "n_tok": 56,
+      "r1_hits": 1,
+      "r1_hit_pct": 1.79
+    },
+    {
+      "domain": "Label_Lf",
+      "n_tok": 205,
+      "r1_hits": 2,
+      "r1_hit_pct": 0.98
+    },
+    {
+      "domain": "Label_Lc",
+      "n_tok": 36,
+      "r1_hits": 0,
+      "r1_hit_pct": 0.0
+    }
+  ]
+}

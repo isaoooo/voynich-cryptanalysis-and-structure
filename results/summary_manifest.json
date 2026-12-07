@@ -1,5 +1,5 @@
 {
-  "version": "15.136.0",
+  "version": "15.137.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -999,6 +999,9 @@
     "exp808_volvelle_blindeven_cov": 82.02,
     "exp809_f57v_r1_word_or": 2.055,
     "exp810_h1_h3_samebase_r": 0.7171,
-    "exp811_ms408_k108_cov": 81.88
+    "exp811_ms408_k108_cov": 81.88,
+    "exp812_f57v_r1_va_pct": 91.5,
+    "exp813_prose_ot_ok_chi2": 100.95,
+    "exp814_len5_curB_oov_recall": 63.32
   }
 }

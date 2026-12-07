@@ -23036,6 +23036,90 @@ def build_fig256_exp809_811(r809: dict, r810: dict, r811: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig257_exp812_814(r812: dict, r813: dict, r814: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 257: f57v Ring-1 Shared Words in f58r/v (Exp812), otV/okV Astronomical & Section Dissociation (Exp813) & Strict len==5 Volvelle OOV Showdown vs Abjad Latin (Exp814)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 257 — f57v R1 Words (Exp812), otV/okV Solar &amp; Pharma Split (Exp813) &amp; len==5 Volvelle OOV Showdown (Exp814)</text>')
+    lines.append('  <text x="28" y="53" class="note">f57v R1->f58r/v is 91.5% V:a (okal OR=5.12, dal 6.44); ot-/ok- alone tracks Solar Decl (p=0.042) &amp; Pharma is 78.6% ok- (p=6.2e-21); len==5 Volvelle crushes Abjad (p=3.7e-21)!</text>')
+
+    # Panel A (Top-Left): Exp812 Exact f57v Ring-1 Shared Words in f58r/f58v
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp812: f57v Ring-1 Words in f58r/v (91.5% V:a, #1 Codex)</text>')
+    ax0 = 132.0
+    sh = r812["shared_words_ranked"]
+    a_rows = [
+        ("ar (V:a)", sh[0]["f58rv_cnt"] * 3.0, f"f58r/v={sh[0]['f58rv_cnt']} (3.47%) vs Q20 1.33% (OR={sh[0]['or_vs_q20']:.2f}, p={sh[0]['p_vs_q20']:.1e})", "#059669"),
+        ("okal (okV)", sh[1]["f58rv_cnt"] * 3.0, f"f58r/v={sh[1]['f58rv_cnt']} (2.00%) vs Q20 0.40% (OR={sh[1]['or_vs_q20']:.2f}, p={sh[1]['p_vs_q20']:.1e})", "#059669"),
+        ("dal (dV)", sh[2]["f58rv_cnt"] * 3.0, f"f58r/v={sh[2]['f58rv_cnt']} (1.47%) vs Q20 0.23% (OR={sh[2]['or_vs_q20']:.2f}, p={sh[2]['p_vs_q20']:.1e})", "#0284c7"),
+        ("qokar (qokV)", sh[4]["f58rv_cnt"] * 3.0, f"f58r/v={sh[4]['f58rv_cnt']} (1.07%) vs Q20 0.40% (OR={sh[4]['or_vs_q20']:.2f}, p={sh[4]['p_vs_q20']:.3f})", "#d97706"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 30
+        bw = min(max((val / 80.0) * 84.0, 10.0), 84.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">Codex #1 f58r/v (11.87%) &gt; Herbal_B (8.53%) &gt; Zodiac @Lz (6.69%) &gt; @Lc (0.00%).</text>')
+
+    # Panel B (Bottom-Left): Exp813 otV/okV Solar Declination & Section ot- vs ok- Dissociation
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp813: ot-/ok- Solar Decl (p=0.042) &amp; Pharma 78.6% ok-</text>')
+    bx0 = 148.0
+    ps = r813["ot_vs_ok_dissociation"]["prose_by_section"]
+    zs = r813["zodiac_otok_solar_decl"]
+    b_rows = [
+        ("Zodiac ot/ok", zs["spearman_r"] * 100.0, f"12m Solar Decl r={zs['spearman_r']:+.4f} (p={zs['p']:.4f}) | @Lc 100%, @Lf 86%", "#059669"),
+        ("Pharma Prose", 100.0 - ps["Pharma"]["ot_pct"], f"ok- = {100.0 - ps['Pharma']['ot_pct']:.1f}% vs ot- = {ps['Pharma']['ot_pct']:.1f}% (chi2=101.0, p=6.2e-21!)", "#7c3aed"),
+        ("Herbal_B", 100.0 - ps["Herbal_B"]["ot_pct"], f"ok- = {100.0 - ps['Herbal_B']['ot_pct']:.1f}% vs ot- = {ps['Herbal_B']['ot_pct']:.1f}%", "#0284c7"),
+        ("HA / Stars / Bal", 50.0, f"Balanced ~50/50 (ot- = {ps['Herbal_A']['ot_pct']:.1f}% / {ps['Stars']['ot_pct']:.1f}% / {ps['Balneo']['ot_pct']:.1f}%)", "#64748b"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 100.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#7c3aed">ot-/ok- alone tracks Solar Declination; Pharma prose surges 78.6% ok- (p=6.2e-21)!</text>')
+
+    # Panel C (Right): Exp814 Strict len==5 Volvelle Compression & Zero-Shot OOV Recall
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp814: Strict len==5 Volvelle K108 &amp; Zero-Shot OOV Recall</text>')
+    cx0 = 602.0
+    res14 = r814["results"]
+    c_rows = [
+        ("MS408 Currier B", res14["MS408_CurrierB"], "#059669"),
+        ("MS408 Prose All", res14["MS408_Prose_All"], "#10b981"),
+        ("Latin Apicius", res14["Latin_Apicius"], "#64748b"),
+        ("Latin Celsus", res14["Latin_Celsus"], "#64748b"),
+        ("Old Italian", res14["Old_Italian"], "#0284c7"),
+        ("Abjad Macer", res14["Abjad_Macer_Lat"], "#d97706"),
+        ("Abjad Celsus", res14["Abjad_Celsus_Lat"], "#dc2626"),
+    ]
+    for idx, (lbl, v, col) in enumerate(c_rows):
+        yc = 114 + idx * 27
+        k108 = v["K108"]["blind_cov_pct"]
+        oov = v["K108"]["oov_combinatorial_recall_pct"]
+        bw = min(max((k108 / 100.0) * 85.0, 8.0), 85.0)
+        txt = f"K108={k108:5.2f}% | OOV Recall={oov:5.2f}%"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="332" class="subtitle" style="font-size:8.6px">Track B Decisive Closure (Strict len==5 Exact Match):</text>')
+    lines.append('  <text x="482" y="356" class="val" style="font-size:7.1px;fill:#059669">• Holding word length 100% constant (len==5) collapses</text>')
+    lines.append('  <text x="482" y="374" class="axis" style="font-size:7.1px;fill:#1e293b">  Abjad Latin to 56.0-58.7% while MS 408 hits 91.0-93.3%!</text>')
+    lines.append('  <text x="482" y="396" class="val" style="font-size:7.1px;fill:#059669">• Zero-Shot OOV Combinatorial Recall: MS 408 CurB 63.3%</text>')
+    lines.append('  <text x="482" y="414" class="axis" style="font-size:7.1px;fill:#1e293b">  vs Abjad Celsus 30.0% (OR=4.04, p=3.7e-21) &amp; Latin 16-18%!</text>')
+    lines.append('  <text x="482" y="438" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 814 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.137.0 (Exp812-814): f57v R1->f58r/v 91.5% V:a; Pharma 78.6% ok-; len==5 Volvelle K108=93.3% &amp; OOV=63.3% (p=3.7e-21).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -23836,6 +23920,9 @@ def generate_figures() -> list[Path]:
     r809 = json.loads((RESULTS_DIR / "exp809_f58rv_ring_and_quire8_neighbor_bridge_audit.json").read_text(encoding="utf-8"))
     r810 = json.loads((RESULTS_DIR / "exp810_cross_scribe_shared_samebase_va_ve_flippers_atlas.json").read_text(encoding="utf-8"))
     r811 = json.loads((RESULTS_DIR / "exp811_810exp_milestone_108entry_morpheme_volvelle_ms408_vs_natural_languages.json").read_text(encoding="utf-8"))
+    r812 = json.loads((RESULTS_DIR / "exp812_f57v_ring1_shared_words_with_f58rv_and_codex_distribution.json").read_text(encoding="utf-8"))
+    r813 = json.loads((RESULTS_DIR / "exp813_universal_otv_okv_paradigm_12month_solar_and_6label_test.json").read_text(encoding="utf-8"))
+    r814 = json.loads((RESULTS_DIR / "exp814_length_matched_5char_volvelle_and_slot_independence_vs_abjad.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -24094,6 +24181,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig254_exp803_805_805exp_milestone_stars_bimodal_scribe_ctrl_and_f57v_gen.svg", build_fig254_exp803_805(r803, r804, r805)),
         (FIGURES_DIR / "fig255_exp806_808_255fig_milestone_f58rv_bridge_samebase_flip_and_morpheme_volvelle.svg", build_fig255_exp806_808(r806, r807, r808)),
         (FIGURES_DIR / "fig256_exp809_811_810exp_milestone_f57v_r1_flippers_and_volvelle_showdown.svg", build_fig256_exp809_811(r809, r810, r811)),
+        (FIGURES_DIR / "fig257_exp812_814_f57v_r1_words_otok_pharma_and_len5_volvelle_oov.svg", build_fig257_exp812_814(r812, r813, r814)),
     ]
     written = []
     for path, content in outputs:

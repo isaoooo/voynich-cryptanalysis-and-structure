@@ -759,6 +759,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r809 = load("exp809_f58rv_ring_and_quire8_neighbor_bridge_audit.json")
     r810 = load("exp810_cross_scribe_shared_samebase_va_ve_flippers_atlas.json")
     r811 = load("exp811_810exp_milestone_108entry_morpheme_volvelle_ms408_vs_natural_languages.json")
+    r812 = load("exp812_f57v_ring1_shared_words_with_f58rv_and_codex_distribution.json")
+    r813 = load("exp813_universal_otv_okv_paradigm_12month_solar_and_6label_test.json")
+    r814 = load("exp814_length_matched_5char_volvelle_and_slot_independence_vs_abjad.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2176,6 +2179,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp810_h1_vs_h3_f58_samebase_delta_spearman", "positive_claim", float(r810["cross_contrast_correlations"]["H1_vs_H3_f58"]["p"])),
         ("exp810_h3_f58_vs_h3_hb_samebase_delta_spearman", "positive_claim", float(r810["cross_contrast_correlations"]["H3_f58_vs_H3_HB"]["p"])),
         ("exp810_h4_zod_vs_h3_f58_samebase_null", "null_control", float(r810["cross_contrast_correlations"]["H4_Zod_vs_H3_f58"]["p"])),
+        ("exp812_f57v_r1_okal_in_f58rv_fisher", "positive_claim", float(next(x["p_vs_q20"] for x in r812["shared_words_ranked"] if x["word"] == "okal"))),
+        ("exp813_otok_alone_zodiac_12m_solar_spearman", "positive_claim", float(r813["zodiac_otok_solar_decl"]["p"])),
+        ("exp813_ot_vs_ok_5prose_sections_chi2", "positive_claim", float(r813["ot_vs_ok_dissociation"]["prose_p"])),
+        ("exp813_ot_vs_ok_6labels_null", "null_control", float(r813["ot_vs_ok_dissociation"]["labels_p"])),
+        ("exp814_len5_oov_volvelle_ms408_vs_abjad_fisher", "positive_claim", float(r814["ms408_curB_vs_abjad_celsus_oov"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

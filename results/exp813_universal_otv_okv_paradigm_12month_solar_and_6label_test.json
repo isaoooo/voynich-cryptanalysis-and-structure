@@ -1,0 +1,195 @@
+{
+  "experiment": "Exp813_Universal_otV_okV_Paradigm_12Month_Solar_and_6Label_Test",
+  "zodiac_otok_solar_decl": {
+    "n_folios": 12,
+    "spearman_r": 0.5923,
+    "p": 0.04244872512537045,
+    "per_folio": [
+      {
+        "folio": "f70v2",
+        "decl": -0.259,
+        "na": 15,
+        "ne": 1,
+        "va_pct": 93.8
+      },
+      {
+        "folio": "f70v1",
+        "decl": 0.259,
+        "na": 9,
+        "ne": 1,
+        "va_pct": 90.0
+      },
+      {
+        "folio": "f71r",
+        "decl": 0.707,
+        "na": 8,
+        "ne": 2,
+        "va_pct": 80.0
+      },
+      {
+        "folio": "f71v",
+        "decl": 0.707,
+        "na": 7,
+        "ne": 0,
+        "va_pct": 100.0
+      },
+      {
+        "folio": "f72r1",
+        "decl": 0.966,
+        "na": 7,
+        "ne": 1,
+        "va_pct": 87.5
+      },
+      {
+        "folio": "f72r2",
+        "decl": 0.966,
+        "na": 14,
+        "ne": 1,
+        "va_pct": 93.3
+      },
+      {
+        "folio": "f72r3",
+        "decl": 0.707,
+        "na": 2,
+        "ne": 1,
+        "va_pct": 66.7
+      },
+      {
+        "folio": "f72v3",
+        "decl": 0.259,
+        "na": 6,
+        "ne": 5,
+        "va_pct": 54.5
+      },
+      {
+        "folio": "f72v2",
+        "decl": -0.259,
+        "na": 4,
+        "ne": 1,
+        "va_pct": 80.0
+      },
+      {
+        "folio": "f72v1",
+        "decl": -0.707,
+        "na": 2,
+        "ne": 3,
+        "va_pct": 40.0
+      },
+      {
+        "folio": "f73r",
+        "decl": -0.966,
+        "na": 5,
+        "ne": 9,
+        "va_pct": 35.7
+      },
+      {
+        "folio": "f73v",
+        "decl": -0.966,
+        "na": 1,
+        "ne": 2,
+        "va_pct": 33.3
+      }
+    ]
+  },
+  "six_labels_otok_va_polarity": {
+    "by_label": {
+      "Lc": {
+        "na": 7,
+        "ne": 0,
+        "va_pct": 100.0
+      },
+      "Lf": {
+        "na": 19,
+        "ne": 3,
+        "va_pct": 86.4
+      },
+      "Lz": {
+        "na": 80,
+        "ne": 27,
+        "va_pct": 74.8
+      },
+      "Ls": {
+        "na": 7,
+        "ne": 5,
+        "va_pct": 58.3
+      },
+      "Lt": {
+        "na": 11,
+        "ne": 5,
+        "va_pct": 68.8
+      },
+      "Ln": {
+        "na": 7,
+        "ne": 3,
+        "va_pct": 70.0
+      }
+    },
+    "dry_vs_wet_or": 3.852,
+    "dry_vs_wet_p": 0.09150701629507685
+  },
+  "ot_vs_ok_dissociation": {
+    "labels_chi2": 6.15,
+    "labels_p": 0.29159188817386356,
+    "labels_by_class": {
+      "Lc": {
+        "n_ot": 5,
+        "n_ok": 9,
+        "ot_pct": 35.7
+      },
+      "Lf": {
+        "n_ot": 34,
+        "n_ok": 28,
+        "ot_pct": 54.8
+      },
+      "Lz": {
+        "n_ot": 83,
+        "n_ok": 77,
+        "ot_pct": 51.9
+      },
+      "Ls": {
+        "n_ot": 18,
+        "n_ok": 14,
+        "ot_pct": 56.2
+      },
+      "Lt": {
+        "n_ot": 15,
+        "n_ok": 11,
+        "ot_pct": 57.7
+      },
+      "Ln": {
+        "n_ot": 8,
+        "n_ok": 17,
+        "ot_pct": 32.0
+      }
+    },
+    "prose_chi2": 100.95,
+    "prose_p": 6.1733659412183454e-21,
+    "prose_by_section": {
+      "Herbal_A": {
+        "n_ot": 334,
+        "n_ok": 303,
+        "ot_pct": 52.4
+      },
+      "Pharma": {
+        "n_ot": 53,
+        "n_ok": 195,
+        "ot_pct": 21.4
+      },
+      "Herbal_B": {
+        "n_ot": 175,
+        "n_ok": 292,
+        "ot_pct": 37.5
+      },
+      "Balneo": {
+        "n_ot": 265,
+        "n_ok": 287,
+        "ot_pct": 48.0
+      },
+      "Stars": {
+        "n_ot": 842,
+        "n_ok": 808,
+        "ot_pct": 51.0
+      }
+    }
+  }
+}

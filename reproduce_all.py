@@ -827,6 +827,9 @@ from exp808_f57v_4x13_calendar_audit_and_morpheme_slot_volvelle_wordgen import r
 from exp809_f58rv_ring_and_quire8_neighbor_bridge_audit import run_exp809
 from exp810_cross_scribe_shared_samebase_va_ve_flippers_atlas import run_exp810
 from exp811_810exp_milestone_108entry_morpheme_volvelle_ms408_vs_natural_languages import run_exp811
+from exp812_f57v_ring1_shared_words_with_f58rv_and_codex_distribution import run_exp812
+from exp813_universal_otv_okv_paradigm_12month_solar_and_6label_test import run_exp813
+from exp814_length_matched_5char_volvelle_and_slot_independence_vs_abjad import run_exp814
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -836,7 +839,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.136.0 — 811 Experiments, 256 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.137.0 — 814 Experiments, 257 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1665,6 +1668,9 @@ def main():
     r809 = run_exp809()
     r810 = run_exp810()
     r811 = run_exp811()
+    r812 = run_exp812()
+    r813 = run_exp813()
+    r814 = run_exp814()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2686,6 +2692,9 @@ def main():
             "exp809_f57v_r1_word_or": r809["ring_breakdown"]["R1_Outer_54"]["word_or"],
             "exp810_h1_h3_samebase_r": r810["cross_contrast_correlations"]["H1_vs_H3_f58"]["r"],
             "exp811_ms408_k108_cov": r811["summary"]["ms408_k108_cov_pct"],
+            "exp812_f57v_r1_va_pct": r812["shared_tokens_va_purity"]["va_pct"],
+            "exp813_prose_ot_ok_chi2": r813["ot_vs_ok_dissociation"]["prose_chi2"],
+            "exp814_len5_curB_oov_recall": r814["ms408_curB_vs_abjad_celsus_oov"]["ms408_oov_recall_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

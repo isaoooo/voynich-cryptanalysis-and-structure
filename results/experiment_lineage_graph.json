@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 811,
-  "n_edges": 1181,
+  "n_nodes": 814,
+  "n_edges": 1185,
   "status_counts": {
     "refuted": 43,
-    "supported": 668,
+    "supported": 671,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 940,
+    "derived_from": 943,
     "refutes": 19,
-    "synthesizes": 183,
+    "synthesizes": 184,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -27265,7 +27265,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp812",
+          "exp_num": 812,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp810",
@@ -27289,7 +27295,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp812",
+          "exp_num": 812,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp813",
+          "exp_num": 813,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp811",
@@ -27309,6 +27326,87 @@
         {
           "exp_id": "Exp808",
           "exp_num": 808,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp814",
+          "exp_num": 814,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp812",
+      "exp_num": 812,
+      "title": "Exp812_f57v_Ring1_Shared_Words_with_f58rv_and_Codex_Distribution",
+      "headline": "Exp812 (Solid 1 — Track A): Exact f57v Outer Ring-1 Shared Word Inventory with f58r/f58v & Codex-Wide Section / Diagram Distribution Audit",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 257",
+      "script": "src/exp812_f57v_ring1_shared_words_with_f58rv_and_codex_distribution.py",
+      "parents": [
+        {
+          "exp_id": "Exp809",
+          "exp_num": 809,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp810",
+          "exp_num": 810,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp813",
+      "exp_num": 813,
+      "title": "Exp813_Universal_otV_okV_Paradigm_12Month_Solar_and_6Label_Test",
+      "headline": "Exp813 (Solid 2 — Track A): Direct Astronomical & 6-Diagram-Class Test of the #1/#2 Universal Cross-Scribe Flippers otV & okV (Exp810)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/2)",
+      "figure": "Fig. 257",
+      "script": "src/exp813_universal_otv_okv_paradigm_12month_solar_and_6label_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp810",
+          "exp_num": 810,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp814",
+      "exp_num": 814,
+      "title": "Exp814_Length_Matched_5Char_Volvelle_and_Slot_Independence_vs_Abjad",
+      "headline": "Exp814 (Core Bet — Track B): Strict Length-Matched (len==5) 108-Entry Volvelle Compression & Zero-Shot OOV Combinatorial Recall (MS 408 vs Abjad & Full Latin)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 257",
+      "script": "src/exp814_length_matched_5char_volvelle_and_slot_independence_vs_abjad.py",
+      "parents": [
+        {
+          "exp_id": "Exp811",
+          "exp_num": 811,
           "relation": "synthesizes"
         }
       ],
@@ -37943,6 +38041,42 @@
       "target_num": 811,
       "relation": "synthesizes",
       "note": "810-Exp Milestone unsupervised 108-entry volvelle showdown: MS408 (81.88% / CurB 84.33% at 4.8-5.0c) crushes ALL 4 full European languages (Macer 39.69%, Celsus 47.41%, Apicius 52.63%, Old Italian 66.91%), while shorter 3.58c Abjad Latin also reaches 81.10% at K108 (MS408 leads K54 64.29% vs 53.15%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp809",
+      "target": "Exp812",
+      "source_num": 809,
+      "target_num": 812,
+      "relation": "derived_from",
+      "note": "Exact f57v Ring-1 word inventory in f58r/v: 13/33 Ring-1 types cross into f58r/v led by ar (OR=2.67), okal (OR=5.12, p=2.8e-6), dal (OR=6.44, p=1.0e-5) with 91.5% D1(V:a) purity; f58r/v ranks #1 codex-wide (11.87%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp810",
+      "target": "Exp812",
+      "source_num": 810,
+      "target_num": 812,
+      "relation": "derived_from",
+      "note": "Cited in Exp812 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp810",
+      "target": "Exp813",
+      "source_num": 810,
+      "target_num": 813,
+      "relation": "derived_from",
+      "note": "Direct astronomical & section test of otV/okV: ot-/ok- ALONE tracks 12-month Solar Declination (r=+0.592, p=0.0424) while prose ot- vs ok- dissociates massively (chi2=101.0, p=6.2e-21, Pharma 78.6% ok- vs Hand-1 Herbal_A 52.4% ot-)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp811",
+      "target": "Exp814",
+      "source_num": 811,
+      "target_num": 814,
+      "relation": "synthesizes",
+      "note": "Strict len==5 exact-length-matched 108-entry volvelle & zero-shot OOV recall showdown: collapses Abjad Latin K108 to 56.0-58.7% while MS408 hits 93.3% CurB / 91.0% All, and MS408 OOV combinatorial recall hits 63.32% vs Abjad Celsus 29.95% (OR=4.04, p=3.68e-21) & Full Latin 16-18%",
       "evidence_source": "curated"
     }
   ]
