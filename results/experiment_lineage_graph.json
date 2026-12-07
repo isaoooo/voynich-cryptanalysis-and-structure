@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 901,
-  "n_edges": 1341,
+  "n_nodes": 904,
+  "n_edges": 1344,
   "status_counts": {
     "refuted": 46,
-    "supported": 754,
+    "supported": 757,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1039,
+    "derived_from": 1042,
     "refutes": 22,
     "synthesizes": 239,
     "narrows": 41
@@ -30564,6 +30564,16 @@
           "exp_id": "Exp901",
           "exp_num": 901,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp902",
+          "exp_num": 902,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp904",
+          "exp_num": 904,
+          "relation": "derived_from"
         }
       ]
     },
@@ -30593,6 +30603,11 @@
           "exp_id": "Exp901",
           "exp_num": 901,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp903",
+          "exp_num": 903,
+          "relation": "derived_from"
         }
       ]
     },
@@ -30625,6 +30640,77 @@
           "exp_id": "Exp900",
           "exp_num": 900,
           "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp902",
+      "exp_num": 902,
+      "title": "Exp902_Stars_CrossParagraph_Distance_Decay_vs_Folio_Topic_and_RV",
+      "headline": "Exp902 ([Hole L4-1]): Stars Cross-Paragraph Rare-Stem Cohesion True Folio Topic Unity vs Adjacent-Paragraph Short-Term Spillover & Page-Boundary Drop",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 287",
+      "script": "src/exp902_stars_cross_paragraph_distance_decay_vs_folio_topic_and_rv.py",
+      "parents": [
+        {
+          "exp_id": "Exp899",
+          "exp_num": 899,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp903",
+      "exp_num": 903,
+      "title": "Exp903_ClearSpace_s_or_aiin_Syntax_Frame_vs_Latin_Prepositions",
+      "headline": "Exp903 ([Hole L4-2]): Clear-Space Syntax Frame of `s / or -> aiin` vs Medieval Latin Prepositions (`in / de / ad / et`)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 287",
+      "script": "src/exp903_clear_space_s_or_aiin_syntax_frame_vs_latin_prepositions.py",
+      "parents": [
+        {
+          "exp_id": "Exp900",
+          "exp_num": 900,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp904",
+      "exp_num": 904,
+      "title": "Exp904_Stars_vs_Balneo_CrossParagraph_Cohesion_Gap_Root_Cause",
+      "headline": "Exp904 ([Hole L3-2 / L4-1]): Why Does Stars Show 1.53x Cross-Paragraph Rare-Stem Cohesion While Balneo Is 1.04x NULL? (Matched-Power, Vocab-Pool & Gap Dissection)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 287",
+      "script": "src/exp904_stars_vs_balneo_cross_paragraph_cohesion_gap_root_cause.py",
+      "parents": [
+        {
+          "exp_id": "Exp899",
+          "exp_num": 899,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -42692,12 +42778,39 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp899",
+      "target": "Exp902",
+      "source_num": 899,
+      "target_num": 902,
+      "relation": "derived_from",
+      "note": "[Hole L4-1] Stars rare-stem cohesion shows zero within-page decay (Drop Top-50 D1 1.45x == D3+ 1.47x, p=0.254), persists across same-leaf R/V (1.29x, p=8.1e-16), and cliffs to 0.95x/0.88x across leaves (FacingSpread)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp899",
+      "target": "Exp904",
+      "source_num": 899,
+      "target_num": 904,
+      "relation": "derived_from",
+      "note": "[Hole L3-2/L4-1] Rules out sample power (Stars n=174 = 1.331x, 74% sig) and drawing gaps (Low-Gap Balneo 1.005x p=0.712), tracing Balneo's 1.04x NULL to its closed vocabulary pool (88.7 rare/1k, Top-20=36.2%)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp900",
       "target": "Exp901",
       "source_num": 900,
       "target_num": 901,
       "relation": "synthesizes",
       "note": "Feeds comma-fusion clear-'.' asymmetry survival into Exp901 zero-inflation evidence balance ledger",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp900",
+      "target": "Exp903",
+      "source_num": 900,
+      "target_num": 903,
+      "relation": "derived_from",
+      "note": "[Hole L4-2] Clear-dot s/or -> aiin concentrates 3-5x harder onto aiin (16.8%/11.4%) & -in (27.5%-29.5%) than Latin prepositions in/et/ad (2.8%-6.0%), behaving like a split particle",
       "evidence_source": "curated"
     }
   ]

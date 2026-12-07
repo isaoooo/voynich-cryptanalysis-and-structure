@@ -779,6 +779,9 @@ def sync_paper_numbers() -> Path:
     r899 = load("exp899_within_folio_cross_paragraph_rare_stem_cohesion_vs_latin.json")
     r900 = load("exp900_900exp_milestone_top12_lr_asymmetry_comma_fusion_artifact_test.json")
     r901 = load("exp901_zero_inflation_evidence_balance_meaningful_vs_nonlinguistic_ledger.json")
+    r902 = load("exp902_stars_cross_paragraph_distance_decay_vs_folio_topic_and_rv.json")
+    r903 = load("exp903_clear_space_s_or_aiin_syntax_frame_vs_latin_prepositions.json")
+    r904 = load("exp904_stars_vs_balneo_cross_paragraph_cohesion_gap_root_cause.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1725,6 +1728,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightNineNineStars}}{{{r899['ms408']['Drop_Top50']['Stars']['ratio']:.3f}}}",
         f"\\newcommand{{\\ExpNineZeroZeroFused}}{{{r900['fused_summary']['mean_abs_lr_asym']:.3f}}}",
         f"\\newcommand{{\\ExpNineZeroOneClaims}}{{{r901['historical_plaintext_words_claimed']}}}",
+        f"\\newcommand{{\\ExpNineZeroTwoDistThree}}{{{r902['ms408_stars']['Drop_Top50']['SameFolio_Dist3plus']['ratio_vs_distant']:.2f}}}",
+        f"\\newcommand{{\\ExpNineZeroThreeTopFive}}{{{r903['ms_s_or_mean_top5_right_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineZeroFourBalPool}}{{{r904['section_vocab_concentration']['Balneo']['top20_of_rare_share_pct']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,68 @@
+{
+  "experiment": "Exp904_Stars_vs_Balneo_CrossParagraph_Cohesion_Gap_Root_Cause",
+  "section_vocab_concentration": {
+    "Stars": {
+      "n_folios": 25,
+      "n_paras": 289,
+      "mean_para_len": 40.2,
+      "mean_gap_line_pct": 0.0,
+      "rare20_types_per_1k": 109.1,
+      "rare50_types_per_1k": 106.5,
+      "top20_of_rare_share_pct": 26.83,
+      "recurrent_rare20_single_folio_pct": 2.24
+    },
+    "Balneo": {
+      "n_folios": 19,
+      "n_paras": 81,
+      "mean_para_len": 75.0,
+      "mean_gap_line_pct": 6.1,
+      "rare20_types_per_1k": 88.7,
+      "rare50_types_per_1k": 83.9,
+      "top20_of_rare_share_pct": 36.21,
+      "recurrent_rare20_single_folio_pct": 3.87
+    },
+    "Herbal_A": {
+      "n_folios": 94,
+      "n_paras": 171,
+      "mean_para_len": 42.9,
+      "mean_gap_line_pct": 36.2,
+      "rare20_types_per_1k": 172.1,
+      "rare50_types_per_1k": 168.5,
+      "top20_of_rare_share_pct": 27.68,
+      "recurrent_rare20_single_folio_pct": 0.69
+    },
+    "Herbal_B": {
+      "n_folios": 33,
+      "n_paras": 68,
+      "mean_para_len": 49.3,
+      "mean_gap_line_pct": 34.8,
+      "rare20_types_per_1k": 191.2,
+      "rare50_types_per_1k": 182.3,
+      "top20_of_rare_share_pct": 25.53,
+      "recurrent_rare20_single_folio_pct": 2.6
+    }
+  },
+  "stars_downsampled_to_balneo_n174": {
+    "n_boot": 200,
+    "mean_ratio": 1.331,
+    "pct_exceeding_balneo_1038": 99.0,
+    "pct_sig_p005": 74.0
+  },
+  "balneo_gap_split": {
+    "Low_Gap_Folios": {
+      "n_folios": 11,
+      "n_pairs": 134,
+      "same_jacc": 0.0529,
+      "ratio_vs_bal_diff": 1.005,
+      "p": 0.7124304688298573
+    },
+    "High_Gap_Folios": {
+      "n_folios": 8,
+      "n_pairs": 40,
+      "same_jacc": 0.0629,
+      "ratio_vs_bal_diff": 1.195,
+      "p": 0.05001773721738039
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

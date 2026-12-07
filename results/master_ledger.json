@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 901,
+  "n_experiments_indexed": 904,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -25443,6 +25443,82 @@
       "title": "Exp901_ZeroInflation_Evidence_Balance_Meaningful_vs_NonLinguistic_Ledger",
       "headline": "Exp901 ([Hole L4-1 Comprehensive Synthesis — 900-Exp Milestone]) Zero-Inflation Evidence Balance Ledger — Meaningful / Referential Content",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 902,
+      "exp_id": "Exp902",
+      "script": "src/exp902_stars_cross_paragraph_distance_decay_vs_folio_topic_and_rv.py",
+      "result_json": "results/exp902_stars_cross_paragraph_distance_decay_vs_folio_topic_and_rv.json",
+      "figure": "Fig. 287",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp902_Stars_CrossParagraph_Distance_Decay_vs_Folio_Topic_and_RV",
+      "headline": "Exp902 ([Hole L4-1]): Stars Cross-Paragraph Rare-Stem Cohesion True Folio Topic Unity vs Adjacent-Paragraph Short-Term Spillover & Page-Boundary Drop",
+      "fdr_tests": [
+        {
+          "test_id": "exp902_stars_dist3plus_notop20_vs_distant_mw",
+          "role": "positive_claim",
+          "raw_p": 6.168165892361628e-12,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp902_stars_dist3plus_notop50_vs_distant_mw",
+          "role": "positive_claim",
+          "raw_p": 0.00013688933195938542,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp902_stars_sameleaf_rv_notop20_vs_distant_mw",
+          "role": "positive_claim",
+          "raw_p": 8.075654590935813e-16,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 903,
+      "exp_id": "Exp903",
+      "script": "src/exp903_clear_space_s_or_aiin_syntax_frame_vs_latin_prepositions.py",
+      "result_json": "results/exp903_clear_space_s_or_aiin_syntax_frame_vs_latin_prepositions.json",
+      "figure": "Fig. 287",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp903_ClearSpace_s_or_aiin_Syntax_Frame_vs_Latin_Prepositions",
+      "headline": "Exp903 ([Hole L4-2]): Clear-Space Syntax Frame of `s / or -> aiin` vs Medieval Latin Prepositions (`in / de / ad / et`)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 904,
+      "exp_id": "Exp904",
+      "script": "src/exp904_stars_vs_balneo_cross_paragraph_cohesion_gap_root_cause.py",
+      "result_json": "results/exp904_stars_vs_balneo_cross_paragraph_cohesion_gap_root_cause.json",
+      "figure": "Fig. 287",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp904_Stars_vs_Balneo_CrossParagraph_Cohesion_Gap_Root_Cause",
+      "headline": "Exp904 ([Hole L3-2 / L4-1]): Why Does Stars Show 1.53x Cross-Paragraph Rare-Stem Cohesion While Balneo Is 1.04x NULL? (Matched-Power, Vocab-Pool & Gap Dissection)",
+      "fdr_tests": [
+        {
+          "test_id": "exp904_balneo_lowgap_samefolio_null",
+          "role": "null_control",
+          "raw_p": 0.7124304688298573,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }

@@ -25422,6 +25422,94 @@ def build_fig286_exp899_901(r899: dict, r900: dict, r901: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig287_exp902_904(r902: dict, r903: dict, r904: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(w, h, "Fig. 287: Stars Leaf Cliff, s/or->aiin Frame & Balneo Pool (Exp902-904)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 287 — Stars Leaf-Locked Topic Cliff (Exp902), Clear-Space s/or-&gt;aiin Frame (Exp903) &amp; Balneo Pool (Exp904)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">Zero-Inflation Layer-4 Probes: Physical Leaf Unity vs Celsus Drift, Preposition Contrast &amp; Closed-Pool Root Cause</text>'
+    )
+
+    # Panel A (Left Top): Exp902 Stars Spatial Decay vs Leaf Cliff
+    lines.append('  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.3px">A. Exp902: Stars Rare-Stem Cohesion (Drop Top-50 vs Leaf Boundary)</text>')
+    d50 = r902["ms408_stars"]["Drop_Top50"]
+    bars_a = [
+        ("SameFol D1", d50["SameFolio_Dist1"]["ratio_vs_distant"], "#16a34a"),
+        ("SameFol D2", d50["SameFolio_Dist2"]["ratio_vs_distant"], "#16a34a"),
+        ("SameFol D3+", d50["SameFolio_Dist3plus"]["ratio_vs_distant"], "#15803d"),
+        ("SameLeaf R/V", d50["SameLeaf_RV"]["ratio_vs_distant"], "#2563eb"),
+        ("FacingSpread", d50["FacingSpread"]["ratio_vs_distant"], "#dc2626"),
+        ("Distant >=4", 1.000, "#64748b"),
+    ]
+    for idx, (lbl, val, col) in enumerate(bars_a):
+        yb = 108 + idx * 24
+        bw = max(4, min(210, int(val / 1.75 * 210)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:7.2px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="132" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{138+bw}" y="{yb+11}" class="val" style="font-size:7.0px;fill:{col}">{val:.2f}x</text>')
+    lines.append('  <text x="38" y="264" class="note" style="font-size:6.8px">Zero decay in-page (D1==D3+ p=0.25); cliff-drop across leaves (Spread 0.88x)!</text>')
+
+    # Panel B (Left Bottom): Exp903 Clear-Space s/or -> aiin vs Latin Prepositions
+    lines.append('  <rect x="24" y="285" width="430" height="195" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="307" class="subtitle" style="font-size:9.3px">B. Exp903: Clear-Dot Top-1 &amp; Top-5 Right Concentration vs Latin</text>')
+    mp = r903["ms408_clear_dot_profiles"]
+    lp = r903["celsus_latin_prepositions"]
+    bars_b = [
+        ("MS408 's'", mp["s"]["top1_right_pct"], mp["s"]["top5_right_pct"], "#dc2626"),
+        ("MS408 'or'", mp["or"]["top1_right_pct"], mp["or"]["top5_right_pct"], "#ea580c"),
+        ("MS408 'ol'", mp["ol"]["top1_right_pct"], mp["ol"]["top5_right_pct"], "#d97706"),
+        ("Latin 'in'", lp["in"]["top1_right_pct"], lp["in"]["top5_right_pct"], "#2563eb"),
+        ("Latin 'et'", lp["et"]["top1_right_pct"], lp["et"]["top5_right_pct"], "#3b82f6"),
+        ("Latin 'ad'", lp["ad"]["top1_right_pct"], lp["ad"]["top5_right_pct"], "#60a5fa"),
+    ]
+    for idx, (lbl, t1, t5, col) in enumerate(bars_b):
+        yb = 321 + idx * 22
+        bw = max(4, min(220, int(t5 / 40.0 * 220)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:7.2px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="122" y="{yb}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{128+bw}" y="{yb+10}" class="val" style="font-size:6.8px;fill:{col}">Top1={t1:.1f}% | Top5={t5:.1f}%</text>')
+    lines.append('  <text x="38" y="468" class="note" style="font-size:6.8px">s/or concentrate 3-5x harder onto aiin/-in (27-30%) than Latin in/et/ad!</text>')
+
+    # Panel C (Right): Exp904 Stars vs Balneo Root-Cause Dissection
+    lines.append('  <rect x="468" y="70" width="428" height="410" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.3px">C. Exp904: Why Stars = 1.53x vs Balneo = 1.04x NULL</text>')
+    sv = r904["section_vocab_concentration"]
+    lines.append('  <text x="482" y="116" class="val" style="font-size:7.4px;fill:#0f172a">1. Rare-20 Stem Diversity (types / 1,000 tokens):</text>')
+    secs_c = [
+        ("Balneo", sv["Balneo"]["rare20_types_per_1k"], sv["Balneo"]["top20_of_rare_share_pct"], "#dc2626"),
+        ("Stars", sv["Stars"]["rare20_types_per_1k"], sv["Stars"]["top20_of_rare_share_pct"], "#16a34a"),
+        ("Herbal_A", sv["Herbal_A"]["rare20_types_per_1k"], sv["Herbal_A"]["top20_of_rare_share_pct"], "#2563eb"),
+        ("Herbal_B", sv["Herbal_B"]["rare20_types_per_1k"], sv["Herbal_B"]["top20_of_rare_share_pct"], "#7c3aed"),
+    ]
+    for idx, (sc, r1k, t20, col) in enumerate(secs_c):
+        yb = 128 + idx * 28
+        bw = max(6, min(200, int(r1k / 220.0 * 200)))
+        lines.append(f'  <text x="482" y="{yb+12}" class="axis" style="font-size:7.4px">{sc}</text>')
+        lines.append(f'  <rect x="550" y="{yb}" width="{bw}" height="16" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{556+bw}" y="{yb+12}" class="val" style="font-size:6.8px;fill:{col}">{r1k:.1f}/1k (Top20={t20:.1f}%)</text>')
+
+    lines.append('  <line x1="482" y1="252" x2="882" y2="252" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="274" class="val" style="font-size:7.4px;fill:#0f172a">2. Confound Controls Ruled Out:</text>')
+    ds = r904["stars_downsampled_to_balneo_n174"]
+    bg = r904["balneo_gap_split"]
+    lines.append(f'  <text x="488" y="296" class="axis" style="font-size:7.0px;fill:#1e293b">• Power match (Stars n=174, 200x): mean {ds["mean_ratio"]:.3f}x ({ds["pct_sig_p005"]:.1f}% p&lt;0.05)</text>')
+    lines.append(f'  <text x="488" y="316" class="axis" style="font-size:7.0px;fill:#1e293b">• Balneo Low-Gap folios (n=134): {bg["Low_Gap_Folios"]["ratio_vs_bal_diff"]:.3f}x (p={bg["Low_Gap_Folios"]["p"]:.3f} NULL)</text>')
+    lines.append('  <text x="488" y="336" class="axis" style="font-size:7.0px;fill:#dc2626">• Root cause: Balneo draws ALL 19 folios from 1 tight closed pool</text>')
+    lines.append('  <text x="496" y="352" class="axis" style="font-size:7.0px;fill:#1e293b">(Top20 rare = 36.2% vs Stars 26.8%; diff-folio baseline 2x higher).</text>')
+
+    lines.append('  <line x1="482" y1="376" x2="882" y2="376" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="400" class="subtitle" style="font-size:8.4px">Cycle Takeaway (Layer 4 Progress):</text>')
+    lines.append('  <text x="482" y="422" class="axis" style="font-size:7.0px;fill:#1e293b">• Quire 20 Stars is structured as autonomous LEAF (r/v) topic units.</text>')
+    lines.append('  <text x="482" y="440" class="axis" style="font-size:7.0px;fill:#1e293b">• Clear-dot s/or-&gt;aiin is a split-particle attraction, not Latin prep.</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:7.0px;fill:#1e293b">• Zero historical plaintext words claimed.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.167.0 (Exp902-904): Stars Leaf Cliff (D3+ 1.47x vs Spread 0.88x), s/or-&gt;aiin Frame &amp; Balneo Closed Pool.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -26312,6 +26400,9 @@ def generate_figures() -> list[Path]:
     r899 = json.loads((RESULTS_DIR / "exp899_within_folio_cross_paragraph_rare_stem_cohesion_vs_latin.json").read_text(encoding="utf-8"))
     r900 = json.loads((RESULTS_DIR / "exp900_900exp_milestone_top12_lr_asymmetry_comma_fusion_artifact_test.json").read_text(encoding="utf-8"))
     r901 = json.loads((RESULTS_DIR / "exp901_zero_inflation_evidence_balance_meaningful_vs_nonlinguistic_ledger.json").read_text(encoding="utf-8"))
+    r902 = json.loads((RESULTS_DIR / "exp902_stars_cross_paragraph_distance_decay_vs_folio_topic_and_rv.json").read_text(encoding="utf-8"))
+    r903 = json.loads((RESULTS_DIR / "exp903_clear_space_s_or_aiin_syntax_frame_vs_latin_prepositions.json").read_text(encoding="utf-8"))
+    r904 = json.loads((RESULTS_DIR / "exp904_stars_vs_balneo_cross_paragraph_cohesion_gap_root_cause.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -26600,6 +26691,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig284_exp893_895_p0w0_alien_break_m5_twostage_and_f116v_audit.svg", build_fig284_exp893_895(r893, r894, r895)),
         (FIGURES_DIR / "fig285_exp896_898_p0w0_compound_5sec_control_and_top12_roles.svg", build_fig285_exp896_898(r896, r897, r898)),
         (FIGURES_DIR / "fig286_exp899_901_900exp_milestone_crosspara_cohesion_comma_ctrl_and_ledger.svg", build_fig286_exp899_901(r899, r900, r901)),
+        (FIGURES_DIR / "fig287_exp902_904_stars_leaf_cliff_sor_aiin_frame_and_balneo_pool.svg", build_fig287_exp902_904(r902, r903, r904)),
     ]
     written = []
     for path, content in outputs:

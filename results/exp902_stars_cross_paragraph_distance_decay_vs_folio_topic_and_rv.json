@@ -1,0 +1,115 @@
+{
+  "experiment": "Exp902_Stars_CrossParagraph_Distance_Decay_vs_Folio_Topic_and_RV",
+  "n_stars_folios": 25,
+  "ms408_stars": {
+    "Drop_Top20": {
+      "SameFolio_Dist1": {
+        "n_pairs": 264,
+        "mean_jacc": 0.03446,
+        "ratio_vs_distant": 1.318,
+        "p_vs_distant": 0.0005416943469019968
+      },
+      "SameFolio_Dist2": {
+        "n_pairs": 239,
+        "mean_jacc": 0.04138,
+        "ratio_vs_distant": 1.582,
+        "p_vs_distant": 2.770524367726147e-09
+      },
+      "SameFolio_Dist3plus": {
+        "n_pairs": 1206,
+        "mean_jacc": 0.03488,
+        "ratio_vs_distant": 1.334,
+        "p_vs_distant": 6.168165892361628e-12
+      },
+      "SameLeaf_RV": {
+        "n_pairs": 1779,
+        "mean_jacc": 0.03381,
+        "ratio_vs_distant": 1.293,
+        "p_vs_distant": 8.075654590935813e-16
+      },
+      "FacingSpread": {
+        "n_pairs": 1592,
+        "mean_jacc": 0.02489,
+        "ratio_vs_distant": 0.952,
+        "p_vs_distant": 0.9792276543372908
+      },
+      "DistantFolio": {
+        "n_pairs": 30200,
+        "mean_jacc": 0.02615,
+        "ratio_vs_distant": 1.0,
+        "p_vs_distant": 1.0
+      },
+      "contrasts": {
+        "dist1_vs_dist3plus_ratio": 0.988,
+        "dist1_vs_dist3plus_p": 0.5035443993014429,
+        "dist3plus_vs_sameleaf_rv_ratio": 1.032,
+        "dist3plus_vs_sameleaf_rv_p": 0.3700418383786308,
+        "sameleaf_rv_vs_distant_p": 8.075654590935813e-16
+      }
+    },
+    "Drop_Top50": {
+      "SameFolio_Dist1": {
+        "n_pairs": 264,
+        "mean_jacc": 0.01397,
+        "ratio_vs_distant": 1.449,
+        "p_vs_distant": 0.004533110623777753
+      },
+      "SameFolio_Dist2": {
+        "n_pairs": 239,
+        "mean_jacc": 0.01312,
+        "ratio_vs_distant": 1.36,
+        "p_vs_distant": 0.022149313382635656
+      },
+      "SameFolio_Dist3plus": {
+        "n_pairs": 1206,
+        "mean_jacc": 0.01422,
+        "ratio_vs_distant": 1.474,
+        "p_vs_distant": 0.00013688933195938542
+      },
+      "SameLeaf_RV": {
+        "n_pairs": 1779,
+        "mean_jacc": 0.01127,
+        "ratio_vs_distant": 1.168,
+        "p_vs_distant": 0.00985470303811022
+      },
+      "FacingSpread": {
+        "n_pairs": 1592,
+        "mean_jacc": 0.00845,
+        "ratio_vs_distant": 0.876,
+        "p_vs_distant": 0.9983052270013658
+      },
+      "DistantFolio": {
+        "n_pairs": 30200,
+        "mean_jacc": 0.00964,
+        "ratio_vs_distant": 1.0,
+        "p_vs_distant": 1.0
+      },
+      "contrasts": {
+        "dist1_vs_dist3plus_ratio": 0.982,
+        "dist1_vs_dist3plus_p": 0.2538127545945721,
+        "dist3plus_vs_sameleaf_rv_ratio": 1.262,
+        "dist3plus_vs_sameleaf_rv_p": 0.0898084711532342,
+        "sameleaf_rv_vs_distant_p": 0.00985470303811022
+      }
+    }
+  },
+  "celsus_latin": {
+    "Drop_Top20": {
+      "Dist1_ratio": 1.655,
+      "Dist2_ratio": 1.575,
+      "Dist3plus_ratio": 1.364,
+      "AdjChap_ratio": 1.354,
+      "Dist3plus_p": 2.0068563280244476e-34,
+      "Dist1_vs_Dist3plus_p": 4.889627560628753e-06
+    },
+    "Drop_Top50": {
+      "Dist1_ratio": 2.009,
+      "Dist2_ratio": 1.793,
+      "Dist3plus_ratio": 1.585,
+      "AdjChap_ratio": 1.516,
+      "Dist3plus_p": 1.7822087978895323e-38,
+      "Dist1_vs_Dist3plus_p": 1.4398366040506094e-05
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

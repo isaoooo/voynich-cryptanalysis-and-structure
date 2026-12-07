@@ -1,0 +1,844 @@
+{
+  "experiment": "Exp903_ClearSpace_s_or_aiin_Syntax_Frame_vs_Latin_Prepositions",
+  "ms408_clear_dot_profiles": {
+    "s": {
+      "freq": 176,
+      "mean_pos": 0.604,
+      "w0_pct": 0.57,
+      "wlast_pct": 15.34,
+      "H_L": 6.967,
+      "H_R": 5.513,
+      "LR_diff": 1.454,
+      "top1_right_word": "aiin",
+      "top1_right_pct": 16.78,
+      "top5_right_pct": 32.89,
+      "right_ends_in_pct": 27.52,
+      "top5_left_pct": 13.14,
+      "top5_right": [
+        [
+          "aiin",
+          25
+        ],
+        [
+          "or",
+          9
+        ],
+        [
+          "ar",
+          7
+        ],
+        [
+          "chol",
+          5
+        ],
+        [
+          "cheol",
+          3
+        ]
+      ],
+      "top5_left": [
+        [
+          "ol",
+          6
+        ],
+        [
+          "daiin",
+          5
+        ],
+        [
+          "cthy",
+          4
+        ],
+        [
+          "chy",
+          4
+        ],
+        [
+          "al",
+          4
+        ]
+      ]
+    },
+    "or": {
+      "freq": 253,
+      "mean_pos": 0.458,
+      "w0_pct": 9.09,
+      "wlast_pct": 6.32,
+      "H_L": 7.004,
+      "H_R": 6.463,
+      "LR_diff": 0.541,
+      "top1_right_word": "aiin",
+      "top1_right_pct": 11.39,
+      "top5_right_pct": 24.47,
+      "right_ends_in_pct": 29.54,
+      "top5_left_pct": 12.17,
+      "top5_right": [
+        [
+          "aiin",
+          27
+        ],
+        [
+          "ol",
+          11
+        ],
+        [
+          "ar",
+          8
+        ],
+        [
+          "aiiin",
+          6
+        ],
+        [
+          "shedy",
+          6
+        ]
+      ],
+      "top5_left": [
+        [
+          "s",
+          9
+        ],
+        [
+          "daiin",
+          7
+        ],
+        [
+          "ar",
+          5
+        ],
+        [
+          "chol",
+          4
+        ],
+        [
+          "dol",
+          3
+        ]
+      ]
+    },
+    "ol": {
+      "freq": 362,
+      "mean_pos": 0.502,
+      "w0_pct": 6.35,
+      "wlast_pct": 9.39,
+      "H_L": 7.245,
+      "H_R": 6.973,
+      "LR_diff": 0.272,
+      "top1_right_word": "chedy",
+      "top1_right_pct": 4.88,
+      "top5_right_pct": 16.46,
+      "right_ends_in_pct": 21.65,
+      "top5_left_pct": 12.39,
+      "top5_right": [
+        [
+          "chedy",
+          16
+        ],
+        [
+          "shedy",
+          16
+        ],
+        [
+          "cheey",
+          9
+        ],
+        [
+          "sheey",
+          7
+        ],
+        [
+          "daiin",
+          6
+        ]
+      ],
+      "top5_left": [
+        [
+          "qokain",
+          12
+        ],
+        [
+          "or",
+          11
+        ],
+        [
+          "qokaiin",
+          8
+        ],
+        [
+          "ar",
+          6
+        ],
+        [
+          "shedy",
+          5
+        ]
+      ]
+    },
+    "ar": {
+      "freq": 234,
+      "mean_pos": 0.565,
+      "w0_pct": 1.28,
+      "wlast_pct": 7.26,
+      "H_L": 6.869,
+      "H_R": 6.71,
+      "LR_diff": 0.16,
+      "top1_right_word": "aiin",
+      "top1_right_pct": 5.07,
+      "top5_right_pct": 17.51,
+      "right_ends_in_pct": 19.82,
+      "top5_left_pct": 15.15,
+      "top5_right": [
+        [
+          "aiin",
+          11
+        ],
+        [
+          "al",
+          10
+        ],
+        [
+          "ol",
+          6
+        ],
+        [
+          "ar",
+          6
+        ],
+        [
+          "or",
+          5
+        ]
+      ],
+      "top5_left": [
+        [
+          "or",
+          8
+        ],
+        [
+          "s",
+          7
+        ],
+        [
+          "otar",
+          7
+        ],
+        [
+          "okar",
+          7
+        ],
+        [
+          "dar",
+          6
+        ]
+      ]
+    },
+    "aiin": {
+      "freq": 284,
+      "mean_pos": 0.538,
+      "w0_pct": 0.0,
+      "wlast_pct": 7.04,
+      "H_L": 6.625,
+      "H_R": 7.222,
+      "LR_diff": -0.597,
+      "top1_right_word": "okal",
+      "top1_right_pct": 2.27,
+      "top5_right_pct": 10.61,
+      "right_ends_in_pct": 13.26,
+      "top5_left_pct": 27.46,
+      "top5_right": [
+        [
+          "okal",
+          6
+        ],
+        [
+          "otar",
+          6
+        ],
+        [
+          "okeey",
+          6
+        ],
+        [
+          "al",
+          5
+        ],
+        [
+          "okain",
+          5
+        ]
+      ],
+      "top5_left": [
+        [
+          "or",
+          27
+        ],
+        [
+          "s",
+          25
+        ],
+        [
+          "ar",
+          11
+        ],
+        [
+          "r",
+          9
+        ],
+        [
+          "ches",
+          6
+        ]
+      ]
+    },
+    "daiin": {
+      "freq": 750,
+      "mean_pos": 0.497,
+      "w0_pct": 20.8,
+      "wlast_pct": 14.8,
+      "H_L": 7.11,
+      "H_R": 7.55,
+      "LR_diff": -0.441,
+      "top1_right_word": "chey",
+      "top1_right_pct": 1.88,
+      "top5_right_pct": 8.29,
+      "right_ends_in_pct": 12.68,
+      "top5_left_pct": 11.11,
+      "top5_right": [
+        [
+          "chey",
+          12
+        ],
+        [
+          "cthy",
+          11
+        ],
+        [
+          "daiin",
+          11
+        ],
+        [
+          "shey",
+          10
+        ],
+        [
+          "chedy",
+          9
+        ]
+      ],
+      "top5_left": [
+        [
+          "chol",
+          26
+        ],
+        [
+          "daiin",
+          11
+        ],
+        [
+          "chedy",
+          10
+        ],
+        [
+          "qokeey",
+          10
+        ],
+        [
+          "chy",
+          9
+        ]
+      ]
+    },
+    "saiin": {
+      "freq": 138,
+      "mean_pos": 0.38,
+      "w0_pct": 39.86,
+      "wlast_pct": 9.42,
+      "H_L": 4.648,
+      "H_R": 6.488,
+      "LR_diff": -1.84,
+      "top1_right_word": "chey",
+      "top1_right_pct": 3.2,
+      "top5_right_pct": 11.2,
+      "right_ends_in_pct": 13.6,
+      "top5_left_pct": 14.46,
+      "top5_right": [
+        [
+          "chey",
+          4
+        ],
+        [
+          "shedy",
+          3
+        ],
+        [
+          "shey",
+          3
+        ],
+        [
+          "s",
+          2
+        ],
+        [
+          "ar",
+          2
+        ]
+      ],
+      "top5_left": [
+        [
+          "qoky",
+          3
+        ],
+        [
+          "qokeey",
+          3
+        ],
+        [
+          "chy",
+          2
+        ],
+        [
+          "chckhy",
+          2
+        ],
+        [
+          "sy",
+          2
+        ]
+      ]
+    },
+    "oraiin": {
+      "freq": 57,
+      "mean_pos": 0.56,
+      "w0_pct": 8.77,
+      "wlast_pct": 14.04,
+      "H_L": 5.441,
+      "H_R": 5.307,
+      "LR_diff": 0.134,
+      "top1_right_word": "chor",
+      "top1_right_pct": 4.08,
+      "top5_right_pct": 16.33,
+      "right_ends_in_pct": 18.37,
+      "top5_left_pct": 19.23,
+      "top5_right": [
+        [
+          "chor",
+          2
+        ],
+        [
+          "okaiin",
+          2
+        ],
+        [
+          "cheor",
+          2
+        ],
+        [
+          "chkor",
+          1
+        ],
+        [
+          "tchar",
+          1
+        ]
+      ],
+      "top5_left": [
+        [
+          "or",
+          3
+        ],
+        [
+          "saiin",
+          2
+        ],
+        [
+          "oteol",
+          2
+        ],
+        [
+          "oty",
+          2
+        ],
+        [
+          "ytchas",
+          1
+        ]
+      ]
+    }
+  },
+  "ms408_clear_dot_bigrams": {
+    "s.aiin": {
+      "count": 25,
+      "mean_pos": 0.525,
+      "w0_pct": 0.0
+    },
+    "or.aiin": {
+      "count": 27,
+      "mean_pos": 0.342,
+      "w0_pct": 11.11
+    },
+    "ol.aiin": {
+      "count": 5,
+      "mean_pos": 0.486,
+      "w0_pct": 20.0
+    },
+    "ar.aiin": {
+      "count": 11,
+      "mean_pos": 0.278,
+      "w0_pct": 9.09
+    }
+  },
+  "celsus_latin_prepositions": {
+    "in": {
+      "freq": 740,
+      "mean_pos": 0.478,
+      "w0_pct": 11.22,
+      "wlast_pct": 8.24,
+      "H_L": 7.225,
+      "H_R": 7.54,
+      "LR_diff": -0.314,
+      "top1_right_word": "iis",
+      "top1_right_pct": 3.68,
+      "top5_right_pct": 13.11,
+      "right_ends_in_pct": 0.0,
+      "top5_left_pct": 17.05,
+      "top5_right": [
+        [
+          "iis",
+          25
+        ],
+        [
+          "hoc",
+          22
+        ],
+        [
+          "eo",
+          15
+        ],
+        [
+          "quibus",
+          14
+        ],
+        [
+          "his",
+          13
+        ]
+      ],
+      "top5_left": [
+        [
+          "est",
+          32
+        ],
+        [
+          "vel",
+          22
+        ],
+        [
+          "et",
+          21
+        ],
+        [
+          "si",
+          19
+        ],
+        [
+          "quae",
+          18
+        ]
+      ]
+    },
+    "et": {
+      "freq": 851,
+      "mean_pos": 0.48,
+      "w0_pct": 11.28,
+      "wlast_pct": 11.4,
+      "H_L": 8.357,
+      "H_R": 8.302,
+      "LR_diff": 0.055,
+      "top1_right_word": "in",
+      "top1_right_pct": 2.79,
+      "top5_right_pct": 8.89,
+      "right_ends_in_pct": 2.79,
+      "top5_left_pct": 9.8,
+      "top5_right": [
+        [
+          "in",
+          21
+        ],
+        [
+          "si",
+          14
+        ],
+        [
+          "ex",
+          14
+        ],
+        [
+          "vinum",
+          9
+        ],
+        [
+          "post",
+          9
+        ]
+      ],
+      "top5_left": [
+        [
+          "est",
+          35
+        ],
+        [
+          "sunt",
+          13
+        ],
+        [
+          "nam",
+          9
+        ],
+        [
+          "simul",
+          9
+        ],
+        [
+          "cibum",
+          8
+        ]
+      ]
+    },
+    "ad": {
+      "freq": 152,
+      "mean_pos": 0.501,
+      "w0_pct": 11.84,
+      "wlast_pct": 12.5,
+      "H_L": 6.146,
+      "H_R": 6.135,
+      "LR_diff": 0.012,
+      "top1_right_word": "rem",
+      "top1_right_pct": 6.02,
+      "top5_right_pct": 16.54,
+      "right_ends_in_pct": 0.0,
+      "top5_left_pct": 18.66,
+      "top5_right": [
+        [
+          "rem",
+          8
+        ],
+        [
+          "quod",
+          4
+        ],
+        [
+          "eum",
+          4
+        ],
+        [
+          "sanitatem",
+          3
+        ],
+        [
+          "ea",
+          3
+        ]
+      ],
+      "top5_left": [
+        [
+          "quod",
+          8
+        ],
+        [
+          "vel",
+          5
+        ],
+        [
+          "est",
+          4
+        ],
+        [
+          "tamen",
+          4
+        ],
+        [
+          "et",
+          4
+        ]
+      ]
+    },
+    "de": {
+      "freq": 39,
+      "mean_pos": 0.513,
+      "w0_pct": 7.69,
+      "wlast_pct": 5.13,
+      "H_L": 4.939,
+      "H_R": 4.397,
+      "LR_diff": 0.542,
+      "top1_right_word": "quibus",
+      "top1_right_pct": 13.51,
+      "top5_right_pct": 45.95,
+      "right_ends_in_pct": 0.0,
+      "top5_left_pct": 25.0,
+      "top5_right": [
+        [
+          "quibus",
+          5
+        ],
+        [
+          "his",
+          3
+        ],
+        [
+          "causa",
+          3
+        ],
+        [
+          "causis",
+          3
+        ],
+        [
+          "iis",
+          3
+        ]
+      ],
+      "top5_left": [
+        [
+          "cum",
+          3
+        ],
+        [
+          "qui",
+          2
+        ],
+        [
+          "nunc",
+          2
+        ],
+        [
+          "eos",
+          1
+        ],
+        [
+          "omnia",
+          1
+        ]
+      ]
+    },
+    "ex": {
+      "freq": 367,
+      "mean_pos": 0.538,
+      "w0_pct": 10.63,
+      "wlast_pct": 13.9,
+      "H_L": 6.918,
+      "H_R": 6.328,
+      "LR_diff": 0.59,
+      "top1_right_word": "his",
+      "top1_right_pct": 8.23,
+      "top5_right_pct": 25.0,
+      "right_ends_in_pct": 0.0,
+      "top5_left_pct": 19.21,
+      "top5_right": [
+        [
+          "his",
+          26
+        ],
+        [
+          "toto",
+          23
+        ],
+        [
+          "quibus",
+          11
+        ],
+        [
+          "iis",
+          10
+        ],
+        [
+          "media",
+          9
+        ]
+      ],
+      "top5_left": [
+        [
+          "vel",
+          20
+        ],
+        [
+          "et",
+          14
+        ],
+        [
+          "est",
+          13
+        ],
+        [
+          "si",
+          9
+        ],
+        [
+          "neque",
+          7
+        ]
+      ]
+    },
+    "cum": {
+      "freq": 229,
+      "mean_pos": 0.521,
+      "w0_pct": 9.17,
+      "wlast_pct": 13.97,
+      "H_L": 6.645,
+      "H_R": 6.575,
+      "LR_diff": 0.07,
+      "top1_right_word": "eo",
+      "top1_right_pct": 3.55,
+      "top5_right_pct": 12.69,
+      "right_ends_in_pct": 2.03,
+      "top5_left_pct": 17.31,
+      "top5_right": [
+        [
+          "eo",
+          7
+        ],
+        [
+          "febre",
+          5
+        ],
+        [
+          "aqua",
+          5
+        ],
+        [
+          "in",
+          4
+        ],
+        [
+          "dolore",
+          4
+        ]
+      ],
+      "top5_left": [
+        [
+          "est",
+          12
+        ],
+        [
+          "sed",
+          11
+        ],
+        [
+          "et",
+          5
+        ],
+        [
+          "qui",
+          4
+        ],
+        [
+          "etiam",
+          4
+        ]
+      ]
+    }
+  },
+  "ms_s_or_mean_top5_right_pct": 28.68,
+  "latin_prep_mean_top5_right_pct": 25.15,
+  "historical_plaintext_words_claimed": 0
+}

@@ -522,6 +522,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (898, 900, "derived_from", "[Hole L4-2 900-Exp Milestone] Fusing all narrow ',' commas reduces Top-12 Mean|H_L-H_R| (0.399b -> 0.232b) yet clear-'.' s/or -> aiin asymmetry survives (+1.24b / +0.71b / -0.69b, aiin W_0=0.0%)"),
     (899, 901, "synthesizes", "[900-Exp Milestone] Zero-inflation 4 vs 4 evidence balance ledger (for meaning/topic vs against natural continuous prose) -> UNRESOLVED_CONSTRAINED_HYBRID_ZONE, 0 plaintext words claimed"),
     (900, 901, "synthesizes", "Feeds comma-fusion clear-'.' asymmetry survival into Exp901 zero-inflation evidence balance ledger"),
+    (899, 902, "derived_from", "[Hole L4-1] Stars rare-stem cohesion shows zero within-page decay (Drop Top-50 D1 1.45x == D3+ 1.47x, p=0.254), persists across same-leaf R/V (1.29x, p=8.1e-16), and cliffs to 0.95x/0.88x across leaves (FacingSpread)"),
+    (900, 903, "derived_from", "[Hole L4-2] Clear-dot s/or -> aiin concentrates 3-5x harder onto aiin (16.8%/11.4%) & -in (27.5%-29.5%) than Latin prepositions in/et/ad (2.8%-6.0%), behaving like a split particle"),
+    (899, 904, "derived_from", "[Hole L3-2/L4-1] Rules out sample power (Stars n=174 = 1.331x, 74% sig) and drawing gaps (Low-Gap Balneo 1.005x p=0.712), tracing Balneo's 1.04x NULL to its closed vocabulary pool (88.7 rare/1k, Top-20=36.2%)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

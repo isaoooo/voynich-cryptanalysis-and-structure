@@ -917,6 +917,9 @@ from exp898_high_freq_function_word_role_profiles_ms408_vs_latin import run_exp8
 from exp899_within_folio_cross_paragraph_rare_stem_cohesion_vs_latin import run_exp899
 from exp900_900exp_milestone_top12_lr_asymmetry_comma_fusion_artifact_test import run_exp900
 from exp901_zero_inflation_evidence_balance_meaningful_vs_nonlinguistic_ledger import run_exp901
+from exp902_stars_cross_paragraph_distance_decay_vs_folio_topic_and_rv import run_exp902
+from exp903_clear_space_s_or_aiin_syntax_frame_vs_latin_prepositions import run_exp903
+from exp904_stars_vs_balneo_cross_paragraph_cohesion_gap_root_cause import run_exp904
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1845,6 +1848,9 @@ def main():
     r899 = run_exp899()
     r900 = run_exp900()
     r901 = run_exp901()
+    r902 = run_exp902()
+    r903 = run_exp903()
+    r904 = run_exp904()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2956,6 +2962,9 @@ def main():
             "exp899_stars_drop50_ratio": r899["ms408"]["Drop_Top50"]["Stars"]["ratio"],
             "exp900_fused_mean_abs_lr_diff": r900["fused_summary"]["mean_abs_lr_asym"],
             "exp901_plaintext_words_claimed": r901["historical_plaintext_words_claimed"],
+            "exp902_stars_dist3plus_drop50_ratio": r902["ms408_stars"]["Drop_Top50"]["SameFolio_Dist3plus"]["ratio_vs_distant"],
+            "exp903_ms_s_or_top5_right_pct": r903["ms_s_or_mean_top5_right_pct"],
+            "exp904_balneo_top20_rare_share_pct": r904["section_vocab_concentration"]["Balneo"]["top20_of_rare_share_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

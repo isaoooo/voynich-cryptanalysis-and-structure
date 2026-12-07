@@ -821,6 +821,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r896 = load("exp896_herbalA_24_alien_p0w0_words_compound_split_vs_foreign_noun_dissection.json")
     r897 = load("exp897_cross_section_p0w0_grammar_break_herbalA_vs_herbalB_balneo_stars.json")
     r899 = load("exp899_within_folio_cross_paragraph_rare_stem_cohesion_vs_latin.json")
+    r902 = load("exp902_stars_cross_paragraph_distance_decay_vs_folio_topic_and_rv.json")
+    r904 = load("exp904_stars_vs_balneo_cross_paragraph_cohesion_gap_root_cause.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2383,6 +2385,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp899_stars_crosspara_notop20_cohesion_mw", "positive_claim", float(r899["ms408"]["Drop_Top20"]["Stars"]["p"])),
         ("exp899_stars_crosspara_notop50_cohesion_mw", "positive_claim", float(r899["ms408"]["Drop_Top50"]["Stars"]["p"])),
         ("exp899_balneo_crosspara_notop20_null", "null_control", float(r899["ms408"]["Drop_Top20"]["Balneo"]["p"])),
+        ("exp902_stars_dist3plus_notop20_vs_distant_mw", "positive_claim", float(r902["ms408_stars"]["Drop_Top20"]["SameFolio_Dist3plus"]["p_vs_distant"])),
+        ("exp902_stars_dist3plus_notop50_vs_distant_mw", "positive_claim", float(r902["ms408_stars"]["Drop_Top50"]["SameFolio_Dist3plus"]["p_vs_distant"])),
+        ("exp902_stars_sameleaf_rv_notop20_vs_distant_mw", "positive_claim", float(r902["ms408_stars"]["Drop_Top20"]["SameLeaf_RV"]["p_vs_distant"])),
+        ("exp904_balneo_lowgap_samefolio_null", "null_control", float(r904["balneo_gap_split"]["Low_Gap_Folios"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
