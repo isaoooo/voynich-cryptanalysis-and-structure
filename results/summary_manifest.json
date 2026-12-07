@@ -1,5 +1,5 @@
 {
-  "version": "15.143.0",
+  "version": "15.144.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1020,6 +1020,9 @@
     "exp829_astro_15c_almanac_hit_pct": 94.7,
     "exp830_even_cum_cov_99pct": 99.82,
     "exp831_rosettes_d1_va_pct": 74.7,
-    "exp832_hybrid_vademecum_of_8": 8
+    "exp832_hybrid_vademecum_of_8": 8,
+    "exp833_cum_1wheel_reach_pct": 99.87,
+    "exp834_astro_same_base_cmh_p": 0.00232,
+    "exp835_1sheet_workshop_pass_of_6": 6
   }
 }

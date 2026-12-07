@@ -848,6 +848,9 @@ from exp829_15c_folding_medical_almanac_astronomical_count_confrontation import 
 from exp830_830exp_milestone_last_1_56pct_residual_and_99pct_closure import run_exp830
 from exp831_astro_f67_f70_and_rosettes_on_orthogonal_2x2_plane import run_exp831
 from exp832_14_15c_european_medical_astronomical_manuscript_8feature_matrix import run_exp832
+from exp833_final_29_unexplained_types_and_loanword_audit import run_exp833
+from exp834_astro_f67_f70_same_base_label_vs_ring_d1_audit import run_exp834
+from exp835_835exp_milestone_15c_workshop_physical_cognitive_economy_audit import run_exp835
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -857,7 +860,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.143.0 — 832 Experiments, 263 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.144.0 — 835 Experiments, 264 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1707,6 +1710,9 @@ def main():
     r830 = run_exp830()
     r831 = run_exp831()
     r832 = run_exp832()
+    r833 = run_exp833()
+    r834 = run_exp834()
+    r835 = run_exp835()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2749,6 +2755,9 @@ def main():
             "exp830_even_cum_cov_99pct": r830["final_residual"]["cumulative_cov_pct"],
             "exp831_rosettes_d1_va_pct": r831["groups"]["Rosettes_fRos"]["d1_va_pct"],
             "exp832_hybrid_vademecum_of_8": r832["traditions_scorecard"]["M6_Hybrid_Vademecum_x_Llullian_Volvelle"]["pass_of_8"],
+            "exp833_cum_1wheel_reach_pct": r833["cumulative_1wheel_reach_pct"],
+            "exp834_astro_same_base_cmh_p": round(r834["same_base_control"]["cmh_p"], 5),
+            "exp835_1sheet_workshop_pass_of_6": r835["production_modes_scorecard"]["P1_1Sheet_Hybrid_Vademecum_108Volvelle"]["pass_of_6"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

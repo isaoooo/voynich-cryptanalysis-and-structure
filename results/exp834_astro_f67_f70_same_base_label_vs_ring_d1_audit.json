@@ -1,0 +1,81 @@
+{
+  "experiment": "Exp834_Astro_f67_f70_Same_Base_Label_vs_Ring_D1_Audit",
+  "pooled": {
+    "lbl_va": 55,
+    "lbl_ve": 15,
+    "lbl_va_pct": 78.6,
+    "rng_va": 189,
+    "rng_ve": 197,
+    "rng_va_pct": 49.0,
+    "or": 3.822,
+    "p": 3.6757611852311567e-06
+  },
+  "same_base_control": {
+    "n_shared": 14,
+    "n_pos": 4,
+    "n_nz": 4,
+    "pos_pct": 100.0,
+    "mean_delta_pp": 23.71,
+    "cmh_or": 999.0,
+    "cmh_p": 0.002319256881418319,
+    "wilcoxon_p": 1.0,
+    "top8_shared_bases": [
+      {
+        "base": "dV",
+        "n_tot": 30,
+        "lbl_va_pct": 100.0,
+        "rng_va_pct": 100.0,
+        "delta_pp": 0.0
+      },
+      {
+        "base": "okV",
+        "n_tot": 14,
+        "lbl_va_pct": 100.0,
+        "rng_va_pct": 22.2,
+        "delta_pp": 77.8
+      },
+      {
+        "base": "otVy",
+        "n_tot": 9,
+        "lbl_va_pct": 100.0,
+        "rng_va_pct": 12.5,
+        "delta_pp": 87.5
+      },
+      {
+        "base": "Vy",
+        "n_tot": 5,
+        "lbl_va_pct": 100.0,
+        "rng_va_pct": 100.0,
+        "delta_pp": 0.0
+      },
+      {
+        "base": "otV",
+        "n_tot": 4,
+        "lbl_va_pct": 100.0,
+        "rng_va_pct": 33.3,
+        "delta_pp": 66.7
+      },
+      {
+        "base": "am",
+        "n_tot": 4,
+        "lbl_va_pct": 100.0,
+        "rng_va_pct": 100.0,
+        "delta_pp": 0.0
+      },
+      {
+        "base": "Vdy",
+        "n_tot": 3,
+        "lbl_va_pct": 100.0,
+        "rng_va_pct": 100.0,
+        "delta_pp": 0.0
+      },
+      {
+        "base": "odV",
+        "n_tot": 3,
+        "lbl_va_pct": 100.0,
+        "rng_va_pct": 100.0,
+        "delta_pp": 0.0
+      }
+    ]
+  }
+}

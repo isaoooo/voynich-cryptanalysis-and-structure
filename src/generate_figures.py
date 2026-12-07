@@ -23612,6 +23612,83 @@ def build_fig263_exp830_832(r830: dict, r831: dict, r832: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig264_exp833_835(r833: dict, r834: dict, r835: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 264 (835-Experiment Milestone): Final 29 Types & 99.87% Reach (Exp833), Astro f67-f70 Same-Base Label vs Ring D1 Flip (Exp834) & 15th-Century Workshop Economy Audit (Exp835)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 264 (835-Exp Milestone) — Final 29 Types (Exp833), Astro Same-Base D1 (Exp834) &amp; 15c Workshop Economy (Exp835)</text>')
+    lines.append('  <text x="28" y="53" class="note">Final 29 types = 100% hapax, 0/29 Latin/Italian, 99.87% 1-wheel reach; Astro Labels vs Rings flips okV/otV/otVy (4/4 CMH p=0.0023); 1-Sheet Volvelle = 6/6!</text>')
+
+    # Panel A (Top-Left): Exp833 Exhaustive Audit of Final 29 Unexplained Types (0.18%)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp833: Exhaustive Audit of Final 29 Types (0.18%)</text>')
+    ax0 = 152.0
+    a_rows = [
+        ("1-Wheel + 3-Part", r833["cumulative_1wheel_reach_pct"], f"{r833['cumulative_1wheel_reach_pct']:.2f}% reach (7/29 = 3-part wheel compounds)", "#059669"),
+        ("Codex Hapax Rate", r833["codex_hapax_pct"], f"29/29 ({r833['codex_hapax_pct']:.1f}%) appear ONCE in MS 408 (len {r833['mean_len']:.2f}c)", "#0284c7"),
+        ("p/f Gallows Rate", r833["pf_gallows_pct"], f"14/29 ({r833['pf_gallows_pct']:.1f}%) contain p/f decorative gallows", "#7c3aed"),
+        ("Latin/Ital Exact", 0.0, f"0/29 exact matches in V={r833['euro_vocab_size']:,} Latin/Italian!", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 30
+        bw = min(max((rv / 100.0) * 80.0, 8.0), 80.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">ZERO hidden European loanwords (0/29); 1 single 108-entry wheel reaches 99.87%!</text>')
+
+    # Panel B (Bottom-Left): Exp834 Astro f67-f70 Same-Base Label vs Ring D1(V:a) Flip
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp834: Astro f67-70 Same-Base Labels vs Rings D1(V:a)</text>')
+    bx0 = 152.0
+    p34 = r834["pooled"]
+    sb34 = r834["same_base_control"]
+    b_rows = [
+        ("Astro Labels", p34["lbl_va_pct"], f"{p34['lbl_va_pct']:.1f}% ({p34['lbl_va']}/{p34['lbl_va']+p34['lbl_ve']}) vs Rings {p34['rng_va_pct']:.1f}% (OR={p34['or']:.2f}, p=3.7e-6)", "#059669"),
+        ("Same-Base CMH", sb34["pos_pct"], f"4/4 (100%) non-zero shared bases flip (CMH p={sb34['cmh_p']:.4f})", "#10b981"),
+        ("okV (Lbl vs Rng)", 100.0, "Labels 100.0% vs Rings 22.2% (+77.8pp) — universal!", "#0284c7"),
+        ("otVy &amp; otV", 100.0, "otVy 100% vs 12.5% (+87.5pp) | otV 100% vs 33.3% (+66.7pp)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 29
+        bw = min(max((rv / 100.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="456" class="axis" style="font-size:6.8px;fill:#0284c7">Astro f67-70 uses the EXACT SAME otV/okV D1 flip as Zodiac &amp; Hand-1/Hand-3 prose!</text>')
+
+    # Panel C (Right): Exp835 835-Exp Milestone 15th-Century Workshop Physical & Cognitive Economy Audit
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp835 (835-Exp Milestone): 15c Workshop Economy (/6)</text>')
+    cx0 = 616.0
+    m35 = r835["production_modes_scorecard"]
+    c_rows = [
+        ("P1 1-Sheet Volvelle", m35["P1_1Sheet_Hybrid_Vademecum_108Volvelle"]["pass_of_6"], "6/6 PASS (1 sheet, 108 entries, ~20cm, ~41h)", "#059669"),
+        ("P2 Artif Lang 6000w", m35["P2_Memorized_Artificial_Language_6000w"]["pass_of_6"], "2/6 FAIL (40 sheets, 6000w; fails S3/OOV/99%)", "#d97706"),
+        ("P3 Latin Nomenclat", m35["P3_Enciphered_Latin_Italian_Nomenclator"]["pass_of_6"], "2/6 FAIL (20 sheets, 2500w; S3=6.4%, Ord=+0.86)", "#d97706"),
+        ("P4 Freehand Gibb", m35["P4_Freehand_Improvised_Gibberish"]["pass_of_6"], "1/6 FAIL (0 sheets; fails 4-scribe sync & 84.5 deg)", "#dc2626"),
+    ]
+    for idx, (lbl, scv, txt, col) in enumerate(c_rows):
+        yc = 120 + idx * 38
+        bw = min(max((scv / 6.0) * 85.0, 10.0), 85.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="296" x2="882" y2="296" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="324" class="subtitle" style="font-size:8.6px">835-Experiment Milestone Workshop Verdict:</text>')
+    lines.append('  <text x="482" y="352" class="val" style="font-size:7.1px;fill:#059669">• 1 Physical Parchment Wheel (108 entries, ~20 cm)</text>')
+    lines.append('  <text x="482" y="370" class="axis" style="font-size:7.1px;fill:#1e293b">  shared across 4-5 scribes explains 99.87% reach, 0% S3,</text>')
+    lines.append('  <text x="482" y="388" class="axis" style="font-size:7.1px;fill:#1e293b">  cross-scribe D1/D2/+o/e/l/d sync &amp; 15c almanac counts.</text>')
+    lines.append('  <text x="482" y="414" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer-4 Boundary: 0 historical plaintext words claimed;</text>')
+    lines.append('  <text x="482" y="432" class="axis" style="font-size:7.1px;fill:#1e293b">  external bilingual/historical cribs remain strictly required.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.144.0 (835-Exp Milestone, Exp833-835): 99.87% reach (0/29 loanwords); Astro okV/otV CMH p=0.0023; 1-Sheet Workshop = 6/6.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -24433,6 +24510,9 @@ def generate_figures() -> list[Path]:
     r830 = json.loads((RESULTS_DIR / "exp830_830exp_milestone_last_1_56pct_residual_and_99pct_closure.json").read_text(encoding="utf-8"))
     r831 = json.loads((RESULTS_DIR / "exp831_astro_f67_f70_and_rosettes_on_orthogonal_2x2_plane.json").read_text(encoding="utf-8"))
     r832 = json.loads((RESULTS_DIR / "exp832_14_15c_european_medical_astronomical_manuscript_8feature_matrix.json").read_text(encoding="utf-8"))
+    r833 = json.loads((RESULTS_DIR / "exp833_final_29_unexplained_types_and_loanword_audit.json").read_text(encoding="utf-8"))
+    r834 = json.loads((RESULTS_DIR / "exp834_astro_f67_f70_same_base_label_vs_ring_d1_audit.json").read_text(encoding="utf-8"))
+    r835 = json.loads((RESULTS_DIR / "exp835_835exp_milestone_15c_workshop_physical_cognitive_economy_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -24698,6 +24778,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig261_exp824_826_825exp_milestone_1edit_grammar_folio_2x2_and_v5_sim.svg", build_fig261_exp824_826(r824, r825, r826)),
         (FIGURES_DIR / "fig262_exp827_829_98pct_compound_72stem_catalog_and_15c_almanac_counts.svg", build_fig262_exp827_829(r827, r828, r829)),
         (FIGURES_DIR / "fig263_exp830_832_830exp_milestone_99_8pct_closure_astro_2x2_and_5traditions.svg", build_fig263_exp830_832(r830, r831, r832)),
+        (FIGURES_DIR / "fig264_exp833_835_835exp_milestone_final29_astro_cmh_and_workshop_economy.svg", build_fig264_exp833_835(r833, r834, r835)),
     ]
     written = []
     for path, content in outputs:

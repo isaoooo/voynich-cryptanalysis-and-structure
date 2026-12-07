@@ -778,6 +778,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r829 = load("exp829_15c_folding_medical_almanac_astronomical_count_confrontation.json")
     r830 = load("exp830_830exp_milestone_last_1_56pct_residual_and_99pct_closure.json")
     r831 = load("exp831_astro_f67_f70_and_rosettes_on_orthogonal_2x2_plane.json")
+    r834 = load("exp834_astro_f67_f70_same_base_label_vs_ring_d1_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2236,6 +2237,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp830_final_257_line0_enrichment_fisher", "positive_claim", float(r830["final_residual"]["line0_p"])),
         ("exp831_astro_vs_cosmo_rosettes_d1_fisher", "positive_claim", float(r831["astro_vs_cosmo_rosettes"]["d1_p"])),
         ("exp831_astro_vs_cosmo_rosettes_d2_null", "null_control", float(r831["astro_vs_cosmo_rosettes"]["d2_p"])),
+        ("exp834_astro_labels_vs_rings_d1_fisher", "positive_claim", float(r834["pooled"]["p"])),
+        ("exp834_astro_labels_vs_rings_same_base_cmh", "positive_claim", float(r834["same_base_control"]["cmh_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

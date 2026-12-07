@@ -1,0 +1,69 @@
+{
+  "experiment": "Exp835_835Exp_Milestone_15c_Workshop_Physical_Cognitive_Economy_Audit",
+  "ms408_workshop_params": {
+    "approx_total_tokens": 37000,
+    "n_quires": 20,
+    "n_hands_davis": 5,
+    "volvelle_entries_1sheet": 108,
+    "estimated_parchment_wheel_diam_cm": 20.0,
+    "blind_even_1wheel_reach_pct": 99.82,
+    "blind_even_with_3part_reach_pct": 99.87,
+    "estimated_writing_hours_at_15wpm": 41.1
+  },
+  "production_modes_scorecard": {
+    "P1_1Sheet_Hybrid_Vademecum_108Volvelle": {
+      "reference_sheets_needed": 1,
+      "entries_to_consult": 108,
+      "C1_Compact_1Sheet_Tool_le200_Entries": true,
+      "C2_CrossScribe_Shared_Rules_H1_H4": true,
+      "C3_Zero_S3_WithinFolio_Repeats": true,
+      "C4_L5_L6_OOV_Combinatorial_Recall": true,
+      "C5_99pct_SingleWheel_Reach": true,
+      "C6_15c_Almanac_Counts_and_Solstice": true,
+      "notes": "1 parchment wheel (~20cm, 108 entries) passed among 4-5 scribes; ~41h writing at 15 wpm; explains 99.8%+ reach, 0% S3, cross-scribe r=+0.87 & almanac geometry.",
+      "pass_of_6": 6
+    },
+    "P2_Memorized_Artificial_Language_6000w": {
+      "reference_sheets_needed": 40,
+      "entries_to_consult": 6000,
+      "C1_Compact_1Sheet_Tool_le200_Entries": false,
+      "C2_CrossScribe_Shared_Rules_H1_H4": true,
+      "C3_Zero_S3_WithinFolio_Repeats": false,
+      "C4_L5_L6_OOV_Combinatorial_Recall": false,
+      "C5_99pct_SingleWheel_Reach": false,
+      "C6_15c_Almanac_Counts_and_Solstice": true,
+      "notes": "Requires ~40-page lexicon for 4-5 scribes; fails S3=0%, fails L5/L6 OOV volvelle recall & 99.8% single-wheel reach.",
+      "pass_of_6": 2
+    },
+    "P3_Enciphered_Latin_Italian_Nomenclator": {
+      "reference_sheets_needed": 20,
+      "entries_to_consult": 2500,
+      "C1_Compact_1Sheet_Tool_le200_Entries": false,
+      "C2_CrossScribe_Shared_Rules_H1_H4": true,
+      "C3_Zero_S3_WithinFolio_Repeats": false,
+      "C4_L5_L6_OOV_Combinatorial_Recall": false,
+      "C5_99pct_SingleWheel_Reach": false,
+      "C6_15c_Almanac_Counts_and_Solstice": true,
+      "notes": "Requires ~2,500-entry codebook + Latin source; Latin preserves S3=6.4-6.9% repeats, interior order +0.86b & fails L5/L6 OOV by 4x-17x.",
+      "pass_of_6": 2
+    },
+    "P4_Freehand_Improvised_Gibberish": {
+      "reference_sheets_needed": 0,
+      "entries_to_consult": 0,
+      "C1_Compact_1Sheet_Tool_le200_Entries": true,
+      "C2_CrossScribe_Shared_Rules_H1_H4": false,
+      "C3_Zero_S3_WithinFolio_Repeats": false,
+      "C4_L5_L6_OOV_Combinatorial_Recall": false,
+      "C5_99pct_SingleWheel_Reach": false,
+      "C6_15c_Almanac_Counts_and_Solstice": false,
+      "notes": "Zero tool cannot keep 4-5 scribes synchronized on D1 (r=+0.72), D2 (3/3 scribes), +o/+e/+l/+d (r=+0.87), 99.8% wheel reach & 84.5 deg solstice.",
+      "pass_of_6": 1
+    }
+  },
+  "epistemic_boundary": {
+    "total_experiments": 835,
+    "total_figures": 264,
+    "historical_plaintext_words_claimed": 0,
+    "conclusion": "A single physical parchment volvelle (108 entries, ~20 cm) shared across 4-5 scribes is the ONLY production economy passing all 6/6 physical & empirical workshop constraints (vs Artificial Language 2/6, Latin Nomenclator 2/6, Freehand Gibberish 1/6)."
+  }
+}

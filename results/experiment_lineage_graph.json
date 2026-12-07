@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 832,
-  "n_edges": 1224,
+  "n_nodes": 835,
+  "n_edges": 1230,
   "status_counts": {
     "refuted": 43,
-    "supported": 689,
+    "supported": 692,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 965,
+    "derived_from": 968,
     "refutes": 19,
-    "synthesizes": 201,
+    "synthesizes": 204,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -25573,6 +25573,11 @@
           "exp_id": "Exp763",
           "exp_num": 763,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp834",
+          "exp_num": 834,
+          "relation": "derived_from"
         }
       ]
     },
@@ -28099,7 +28104,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp833",
+          "exp_num": 833,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp835",
+          "exp_num": 835,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp831",
@@ -28122,7 +28138,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp834",
+          "exp_num": 834,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp835",
+          "exp_num": 835,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp832",
@@ -28142,6 +28169,96 @@
         {
           "exp_id": "Exp829",
           "exp_num": 829,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp835",
+          "exp_num": 835,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp833",
+      "exp_num": 833,
+      "title": "Exp833_Final_29_Unexplained_Types_and_Loanword_Audit",
+      "headline": "Exp833 (Solid 1 — Track A): Exhaustive Audit of the Final 29 Unexplained Word Types (0.18% of Blind Even Prose) vs 3-Part Wheel Compounds & 15c Latin/Italian",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 264",
+      "script": "src/exp833_final_29_unexplained_types_and_loanword_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp830",
+          "exp_num": 830,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp834",
+      "exp_num": 834,
+      "title": "Exp834_Astro_f67_f70_Same_Base_Label_vs_Ring_D1_Audit",
+      "headline": "Exp834 (Solid 2 — Track A): Same-Base Audit of Astro f67-f70 Labels (78.6% D1) vs Astro f67-f70 Circular Rings (49.0% D1) & Comparison with Zodiac @Lz/@Cc",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 264",
+      "script": "src/exp834_astro_f67_f70_same_base_label_vs_ring_d1_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp758",
+          "exp_num": 758,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp831",
+          "exp_num": 831,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp835",
+      "exp_num": 835,
+      "title": "Exp835_835Exp_Milestone_15c_Workshop_Physical_Cognitive_Economy_Audit",
+      "headline": "Exp835 (Core Bet — 835-Experiment Milestone, Track A + Track B) 15th-Century Workshop Physical & Cognitive Production Economy Audit",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 264",
+      "script": "src/exp835_835exp_milestone_15c_workshop_physical_cognitive_economy_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp830",
+          "exp_num": 830,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp831",
+          "exp_num": 831,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp832",
+          "exp_num": 832,
           "relation": "synthesizes"
         }
       ],
@@ -38167,6 +38284,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp758",
+      "target": "Exp834",
+      "source_num": 758,
+      "target_num": 834,
+      "relation": "derived_from",
+      "note": "Cited in Exp834 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp759",
       "target": "Exp761",
       "source_num": 759,
@@ -39163,6 +39289,51 @@
       "target_num": 832,
       "relation": "synthesizes",
       "note": "8-feature quantitative confrontation vs 5 documented 14th-15th c. European manuscript traditions: York Barber-Surgeons Vademecum (5/8), Ramon Llull Ars Brevis (4/8), Nicholas of Lynn / John Somer (3/8), Macer Herbals (2/8), and ONLY their early-15c Hybrid Vademecum x Llullian Volvelle satisfies all 8/8",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp830",
+      "target": "Exp833",
+      "source_num": 830,
+      "target_num": 833,
+      "relation": "derived_from",
+      "note": "Exhaustive audit of final 29 unexplained blind Even types (0.18%): 29/29 (100%) codex hapaxes (mean len 8.52c, 48.3% p/f), 7/29 are 3-part wheel compounds lifting 1-sheet wheel reach to 99.87%, and 0/29 exact matches against 26,743 Latin/Italian words",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp830",
+      "target": "Exp835",
+      "source_num": 830,
+      "target_num": 835,
+      "relation": "synthesizes",
+      "note": "Cited in Exp835 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp831",
+      "target": "Exp834",
+      "source_num": 831,
+      "target_num": 834,
+      "relation": "derived_from",
+      "note": "Same-base audit of Astro f67-f70 Labels (78.6% D1) vs Rings (49.0% D1, OR=3.82, p=3.68e-6): 4/4 (100%) non-zero shared bases flip positive (CMH p=0.00232), led by the exact same universal flippers okV (100% vs 22.2%), otVy (100% vs 12.5%) & otV (100% vs 33.3%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp831",
+      "target": "Exp835",
+      "source_num": 831,
+      "target_num": 835,
+      "relation": "synthesizes",
+      "note": "Cited in Exp835 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp832",
+      "target": "Exp835",
+      "source_num": 832,
+      "target_num": 835,
+      "relation": "synthesizes",
+      "note": "835-Exp Milestone 15th-century workshop physical & cognitive economy audit (~37,000 words, 4-5 hands): 1-Sheet Hybrid Vademecum x 108-Entry Volvelle (1 sheet ~20cm, ~41h) scores 6/6 PASS vs Artificial Language (2/6, 40 sheets), Latin Nomenclator (2/6, 20 sheets) & Freehand Gibberish (1/6)",
       "evidence_source": "curated"
     }
   ]

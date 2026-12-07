@@ -710,6 +710,9 @@ def sync_paper_numbers() -> Path:
     r830 = load("exp830_830exp_milestone_last_1_56pct_residual_and_99pct_closure.json")
     r831 = load("exp831_astro_f67_f70_and_rosettes_on_orthogonal_2x2_plane.json")
     r832 = load("exp832_14_15c_european_medical_astronomical_manuscript_8feature_matrix.json")
+    r833 = load("exp833_final_29_unexplained_types_and_loanword_audit.json")
+    r834 = load("exp834_astro_f67_f70_same_base_label_vs_ring_d1_audit.json")
+    r835 = load("exp835_835exp_milestone_15c_workshop_physical_cognitive_economy_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1587,6 +1590,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightThreeZeroCov}}{{{r830['final_residual']['cumulative_cov_pct']:.2f}\\%}}",
         f"\\newcommand{{\\ExpEightThreeOneRosD}}{{{r831['groups']['Rosettes_fRos']['d1_va_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpEightThreeTwoHyb}}{{{r832['traditions_scorecard']['M6_Hybrid_Vademecum_x_Llullian_Volvelle']['pass_of_8']}}}",
+        f"\\newcommand{{\\ExpEightThreeThreeReach}}{{{r833['cumulative_1wheel_reach_pct']:.2f}\\%}}",
+        f"\\newcommand{{\\ExpEightThreeFourOr}}{{{r834['pooled']['or']:.2f}}}",
+        f"\\newcommand{{\\ExpEightThreeFiveWork}}{{{r835['production_modes_scorecard']['P1_1Sheet_Hybrid_Vademecum_108Volvelle']['pass_of_6']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

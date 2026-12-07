@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 264 (835-Experiment Milestone): Final 29 Types &amp; 99.87% Reach (Exp833), Astro f67-f70 Same-Base Label vs Ring D1 Flip (Exp834) &amp; 15th-Century Workshop Economy Audit (Exp835)">
+  <title>Figure 264 (835-Experiment Milestone): Final 29 Types &amp; 99.87% Reach (Exp833), Astro f67-f70 Same-Base Label vs Ring D1 Flip (Exp834) &amp; 15th-Century Workshop Economy Audit (Exp835)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 264 (835-Exp Milestone) — Final 29 Types (Exp833), Astro Same-Base D1 (Exp834) &amp; 15c Workshop Economy (Exp835)</text>
+  <text x="28" y="53" class="note">Final 29 types = 100% hapax, 0/29 Latin/Italian, 99.87% 1-wheel reach; Astro Labels vs Rings flips okV/otV/otVy (4/4 CMH p=0.0023); 1-Sheet Volvelle = 6/6!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp833: Exhaustive Audit of Final 29 Types (0.18%)</text>
+  <text x="144.0" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">1-Wheel + 3-Part</text>
+  <rect x="152.0" y="109" width="79.9" height="10" rx="2" fill="#059669"/>
+  <text x="236.9" y="118" class="val" style="font-size:5.8px">99.87% reach (7/29 = 3-part wheel compounds)</text>
+  <text x="144.0" y="148" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Codex Hapax Rate</text>
+  <rect x="152.0" y="139" width="80.0" height="10" rx="2" fill="#0284c7"/>
+  <text x="237.0" y="148" class="val" style="font-size:5.8px">29/29 (100.0%) appear ONCE in MS 408 (len 8.52c)</text>
+  <text x="144.0" y="178" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">p/f Gallows Rate</text>
+  <rect x="152.0" y="169" width="38.6" height="10" rx="2" fill="#7c3aed"/>
+  <text x="195.6" y="178" class="val" style="font-size:5.8px">14/29 (48.3%) contain p/f decorative gallows</text>
+  <text x="144.0" y="208" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Latin/Ital Exact</text>
+  <rect x="152.0" y="199" width="8.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="165.0" y="208" class="val" style="font-size:5.8px">0/29 exact matches in V=26,743 Latin/Italian!</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">ZERO hidden European loanwords (0/29); 1 single 108-entry wheel reaches 99.87%!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp834: Astro f67-70 Same-Base Labels vs Rings D1(V:a)</text>
+  <text x="144.0" y="328" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Astro Labels</text>
+  <rect x="152.0" y="319" width="62.9" height="10" rx="2" fill="#059669"/>
+  <text x="219.9" y="328" class="val" style="font-size:5.8px">78.6% (55/70) vs Rings 49.0% (OR=3.82, p=3.7e-6)</text>
+  <text x="144.0" y="357" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Same-Base CMH</text>
+  <rect x="152.0" y="348" width="80.0" height="10" rx="2" fill="#10b981"/>
+  <text x="237.0" y="357" class="val" style="font-size:5.8px">4/4 (100%) non-zero shared bases flip (CMH p=0.0023)</text>
+  <text x="144.0" y="386" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">okV (Lbl vs Rng)</text>
+  <rect x="152.0" y="377" width="80.0" height="10" rx="2" fill="#0284c7"/>
+  <text x="237.0" y="386" class="val" style="font-size:5.8px">Labels 100.0% vs Rings 22.2% (+77.8pp) — universal!</text>
+  <text x="144.0" y="415" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">otVy &amp; otV</text>
+  <rect x="152.0" y="406" width="80.0" height="10" rx="2" fill="#7c3aed"/>
+  <text x="237.0" y="415" class="val" style="font-size:5.8px">otVy 100% vs 12.5% (+87.5pp) | otV 100% vs 33.3% (+66.7pp)</text>
+  <text x="40" y="456" class="axis" style="font-size:6.8px;fill:#0284c7">Astro f67-70 uses the EXACT SAME otV/okV D1 flip as Zodiac &amp; Hand-1/Hand-3 prose!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp835 (835-Exp Milestone): 15c Workshop Economy (/6)</text>
+  <text x="608.0" y="124" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">P1 1-Sheet Volvelle</text>
+  <rect x="616.0" y="115" width="85.0" height="11" rx="2" fill="#059669"/>
+  <text x="706.0" y="124" class="val" style="font-size:5.8px">6/6 PASS (1 sheet, 108 entries, ~20cm, ~41h)</text>
+  <text x="608.0" y="162" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">P2 Artif Lang 6000w</text>
+  <rect x="616.0" y="153" width="28.3" height="11" rx="2" fill="#d97706"/>
+  <text x="649.3" y="162" class="val" style="font-size:5.8px">2/6 FAIL (40 sheets, 6000w; fails S3/OOV/99%)</text>
+  <text x="608.0" y="200" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">P3 Latin Nomenclat</text>
+  <rect x="616.0" y="191" width="28.3" height="11" rx="2" fill="#d97706"/>
+  <text x="649.3" y="200" class="val" style="font-size:5.8px">2/6 FAIL (20 sheets, 2500w; S3=6.4%, Ord=+0.86)</text>
+  <text x="608.0" y="238" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">P4 Freehand Gibb</text>
+  <rect x="616.0" y="229" width="14.2" height="11" rx="2" fill="#dc2626"/>
+  <text x="635.2" y="238" class="val" style="font-size:5.8px">1/6 FAIL (0 sheets; fails 4-scribe sync &amp; 84.5 deg)</text>
+  <line x1="480" y1="296" x2="882" y2="296" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="324" class="subtitle" style="font-size:8.6px">835-Experiment Milestone Workshop Verdict:</text>
+  <text x="482" y="352" class="val" style="font-size:7.1px;fill:#059669">• 1 Physical Parchment Wheel (108 entries, ~20 cm)</text>
+  <text x="482" y="370" class="axis" style="font-size:7.1px;fill:#1e293b">  shared across 4-5 scribes explains 99.87% reach, 0% S3,</text>
+  <text x="482" y="388" class="axis" style="font-size:7.1px;fill:#1e293b">  cross-scribe D1/D2/+o/e/l/d sync &amp; 15c almanac counts.</text>
+  <text x="482" y="414" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer-4 Boundary: 0 historical plaintext words claimed;</text>
+  <text x="482" y="432" class="axis" style="font-size:7.1px;fill:#1e293b">  external bilingual/historical cribs remain strictly required.</text>
+  <text x="28" y="498" class="note">v15.144.0 (835-Exp Milestone, Exp833-835): 99.87% reach (0/29 loanwords); Astro okV/otV CMH p=0.0023; 1-Sheet Workshop = 6/6.</text>
+</svg>
