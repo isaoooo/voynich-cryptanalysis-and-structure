@@ -25346,6 +25346,82 @@ def build_fig285_exp896_898(r896: dict, r897: dict, r898: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig286_exp899_901(r899: dict, r900: dict, r901: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 286 (900-Experiment Milestone): Within-Folio Cross-Paragraph Rare-Stem Cohesion (Exp899), Comma-Fusion Control on s/or->aiin (Exp900) & Zero-Inflation Meaning vs Non-Linguistic Ledger (Exp901)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 286 (900-Exp Milestone) — Cross-Para Rare Cohesion (Exp899), Comma Control (Exp900) &amp; Meaning Ledger (Exp901)</text>')
+    lines.append('  <text x="28" y="53" class="note">Stars cross-para rare stems hit 1.53x (p=0.002) matching Latin 1.71x; s/or-&gt;aiin survives clear &apos;.&apos; spaces (+1.24b/-0.69b); Honest 4 vs 4 Ledger!</text>')
+
+    # Panel A (Top-Left): Exp899 Within-Folio Cross-Paragraph Rare-Stem Cohesion
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp899 [Hole L4-1]: Same-Folio Cross-Para Rare-Stem Lift</text>')
+    ax0 = 152.0
+    m20 = r899["ms408"]["Drop_Top20"]
+    m50 = r899["ms408"]["Drop_Top50"]
+    l20 = r899["celsus_latin"]["Drop_Top20"]
+    l50 = r899["celsus_latin"]["Drop_Top50"]
+    a_rows = [
+        ("Stars (NoTop50)", m50["Stars"]["ratio"], f"{m50['Stars']['ratio']:.2f}x ({m50['Stars']['same_jacc']:.4f} vs {m50['Stars']['diff_jacc']:.4f}, p=0.0020!)", "#059669"),
+        ("Stars (NoTop20)", m20["Stars"]["ratio"], f"{m20['Stars']['ratio']:.2f}x ({m20['Stars']['same_jacc']:.4f} vs {m20['Stars']['diff_jacc']:.4f}, p=1.3e-9!)", "#059669"),
+        ("Herbal_A (NT20)", m20["Herbal_A"]["ratio"], f"{m20['Herbal_A']['ratio']:.2f}x ({m20['Herbal_A']['same_jacc']:.4f} vs {m20['Herbal_A']['diff_jacc']:.4f}, n=94 p=0.12)", "#0284c7"),
+        ("Balneo (NT20)", m20["Balneo"]["ratio"], f"{m20['Balneo']['ratio']:.2f}x ({m20['Balneo']['same_jacc']:.4f} vs {m20['Balneo']['diff_jacc']:.4f}, p=0.53 NULL)", "#64748b"),
+        ("Latin (NoTop50)", l50["ratio"], f"Celsus PosCtrl: {l50['ratio']:.2f}x (p=4.3e-29); NT20={l20['ratio']:.2f}x", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 27
+        bw = min(max((rv / 2.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#059669">Folio-level rare-stem topic persists across SEPARATE paragraphs in Stars!</text>')
+
+    # Panel B (Bottom-Left): Exp900 Comma-Fusion Artifact Test
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp900 [900-Exp Milestone]: s/or -&gt; aiin After Fusing Commas</text>')
+    bx0 = 148.0
+    wc = r900["word_comparison"]
+    kb = r900["key_bigrams"]
+    b_rows = [
+        ("s (L-R asym)", abs(wc["s"]["fused_LR_diff"]) * 50, f"Raw {wc['s']['raw_LR_diff']:+.2f}b -&gt; Clear &apos;.&apos; {wc['s']['fused_LR_diff']:+.2f}b (SURVIVES!)", "#059669"),
+        ("or (L-R asym)", abs(wc["or"]["fused_LR_diff"]) * 50, f"Raw {wc['or']['raw_LR_diff']:+.2f}b -&gt; Clear &apos;.&apos; {wc['or']['fused_LR_diff']:+.2f}b (SURVIVES!)", "#059669"),
+        ("aiin (L-R)", abs(wc["aiin"]["fused_LR_diff"]) * 50, f"Raw {wc['aiin']['raw_LR_diff']:+.2f}b -&gt; Clear &apos;.&apos; {wc['aiin']['fused_LR_diff']:+.2f}b (W0=0.0%!)", "#0284c7"),
+        ("s aiin / or aiin", 45.0, f"s aiin {kb['s_aiin_raw']}-&gt;{kb['s_aiin_clear_dot']} ({kb['s_aiin_clear_pct']:.0f}%) | or aiin {kb['or_aiin_raw']}-&gt;{kb['or_aiin_clear_dot']} ({kb['or_aiin_clear_pct']:.0f}%)", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 30
+        bw = min(max((rv / 100.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px">{txt}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.5px;fill:#0284c7">~50% is narrow &apos;,&apos; splitting, ~50% is real clear-space multi-word asymmetry!</text>')
+
+    # Panel C (Right): Exp901 Zero-Inflation Evidence Balance Ledger
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp901 (900-Exp Milestone): Honest 4 vs 4 Evidence Ledger</text>')
+    lines.append('  <text x="482" y="112" class="val" style="font-size:7.0px;fill:#059669">FOR Underlying Topic / Referential Meaning:</text>')
+    for idx, x in enumerate(r901["for_meaning_or_topic"]):
+        yc = 132 + idx * 24
+        lines.append(f'  <text x="488" y="{yc}" class="axis" style="font-size:5.9px;fill:#1e293b">{x["id"]} ({x["exp"]}): {escape(x["finding"][:62])}</text>')
+
+    lines.append('  <line x1="480" y1="226" x2="882" y2="226" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="246" class="val" style="font-size:7.0px;fill:#dc2626">AGAINST Natural Prose / FOR Dynamic Procedural Adaptation:</text>')
+    for idx, x in enumerate(r901["against_natural_prose"]):
+        yc = 266 + idx * 24
+        lines.append(f'  <text x="488" y="{yc}" class="axis" style="font-size:5.9px;fill:#1e293b">{x["id"]} ({x["exp"]}): {escape(x["finding"][:62])}</text>')
+
+    lines.append('  <line x1="480" y1="364" x2="882" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="388" class="subtitle" style="font-size:8.4px">900-Experiment Honest Bottom Line:</text>')
+    lines.append('  <text x="482" y="410" class="val" style="font-size:6.9px;fill:#0f172a">• Status: UNRESOLVED CONSTRAINED HYBRID ZONE</text>')
+    lines.append('  <text x="482" y="430" class="axis" style="font-size:6.9px;fill:#1e293b">• Real folio/para topic memory coexists with dynamic &lt;-&gt; segment</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#1e293b">  resets &amp; 1-char body stem-mutation (0 plaintext words claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.166.0 (900-Exp Milestone, Exp899-901): Cross-Para Rare Cohesion (1.53x), Comma Control &amp; 4 vs 4 Evidence Ledger.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -26233,6 +26309,9 @@ def generate_figures() -> list[Path]:
     r896 = json.loads((RESULTS_DIR / "exp896_herbalA_24_alien_p0w0_words_compound_split_vs_foreign_noun_dissection.json").read_text(encoding="utf-8"))
     r897 = json.loads((RESULTS_DIR / "exp897_cross_section_p0w0_grammar_break_herbalA_vs_herbalB_balneo_stars.json").read_text(encoding="utf-8"))
     r898 = json.loads((RESULTS_DIR / "exp898_high_freq_function_word_role_profiles_ms408_vs_latin.json").read_text(encoding="utf-8"))
+    r899 = json.loads((RESULTS_DIR / "exp899_within_folio_cross_paragraph_rare_stem_cohesion_vs_latin.json").read_text(encoding="utf-8"))
+    r900 = json.loads((RESULTS_DIR / "exp900_900exp_milestone_top12_lr_asymmetry_comma_fusion_artifact_test.json").read_text(encoding="utf-8"))
+    r901 = json.loads((RESULTS_DIR / "exp901_zero_inflation_evidence_balance_meaningful_vs_nonlinguistic_ledger.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -26520,6 +26599,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig283_exp890_892_p0w0_gallows_ctrl_balneo_null_and_line0_body_split.svg", build_fig283_exp890_892(r890, r891, r892)),
         (FIGURES_DIR / "fig284_exp893_895_p0w0_alien_break_m5_twostage_and_f116v_audit.svg", build_fig284_exp893_895(r893, r894, r895)),
         (FIGURES_DIR / "fig285_exp896_898_p0w0_compound_5sec_control_and_top12_roles.svg", build_fig285_exp896_898(r896, r897, r898)),
+        (FIGURES_DIR / "fig286_exp899_901_900exp_milestone_crosspara_cohesion_comma_ctrl_and_ledger.svg", build_fig286_exp899_901(r899, r900, r901)),
     ]
     written = []
     for path, content in outputs:

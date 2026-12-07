@@ -914,6 +914,9 @@ from exp895_f116v_inline_voynichese_and_codex_wide_foreign_outlier_word_audit im
 from exp896_herbalA_24_alien_p0w0_words_compound_split_vs_foreign_noun_dissection import run_exp896
 from exp897_cross_section_p0w0_grammar_break_herbalA_vs_herbalB_balneo_stars import run_exp897
 from exp898_high_freq_function_word_role_profiles_ms408_vs_latin import run_exp898
+from exp899_within_folio_cross_paragraph_rare_stem_cohesion_vs_latin import run_exp899
+from exp900_900exp_milestone_top12_lr_asymmetry_comma_fusion_artifact_test import run_exp900
+from exp901_zero_inflation_evidence_balance_meaningful_vs_nonlinguistic_ledger import run_exp901
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1839,6 +1842,9 @@ def main():
     r896 = run_exp896()
     r897 = run_exp897()
     r898 = run_exp898()
+    r899 = run_exp899()
+    r900 = run_exp900()
+    r901 = run_exp901()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2947,6 +2953,9 @@ def main():
             "exp896_rare24_att2w_split_pct": r896["attested_2word_split_pct"],
             "exp897_stars_p0w0_bpc_exc": r897["sections"]["Stars"]["bpc_excess"],
             "exp898_pos_disp_ratio_vs_latin": r898["pos_dispersion_ratio_ms_over_latin"],
+            "exp899_stars_drop50_ratio": r899["ms408"]["Drop_Top50"]["Stars"]["ratio"],
+            "exp900_fused_mean_abs_lr_diff": r900["fused_summary"]["mean_abs_lr_asym"],
+            "exp901_plaintext_words_claimed": r901["historical_plaintext_words_claimed"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

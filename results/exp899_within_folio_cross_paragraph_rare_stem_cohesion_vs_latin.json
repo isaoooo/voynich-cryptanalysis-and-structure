@@ -1,0 +1,68 @@
+{
+  "experiment": "Exp899_WithinFolio_CrossParagraph_RareStem_Cohesion_vs_Latin",
+  "ms408": {
+    "Drop_Top20": {
+      "Herbal_A": {
+        "n_same_pairs": 94,
+        "same_jacc": 0.0425,
+        "diff_jacc": 0.0311,
+        "ratio": 1.364,
+        "p": 0.12193041026857693
+      },
+      "Balneo": {
+        "n_same_pairs": 174,
+        "same_jacc": 0.0552,
+        "diff_jacc": 0.0532,
+        "ratio": 1.038,
+        "p": 0.5327741813964951
+      },
+      "Stars": {
+        "n_same_pairs": 1709,
+        "same_jacc": 0.0357,
+        "diff_jacc": 0.0267,
+        "ratio": 1.337,
+        "p": 1.323232837697785e-09
+      }
+    },
+    "Drop_Top50": {
+      "Herbal_A": {
+        "n_same_pairs": 94,
+        "same_jacc": 0.0154,
+        "diff_jacc": 0.0124,
+        "ratio": 1.24,
+        "p": 0.22232335659460678
+      },
+      "Balneo": {
+        "n_same_pairs": 174,
+        "same_jacc": 0.0196,
+        "diff_jacc": 0.0163,
+        "ratio": 1.198,
+        "p": 0.5112538306616601
+      },
+      "Stars": {
+        "n_same_pairs": 1709,
+        "same_jacc": 0.014,
+        "diff_jacc": 0.0092,
+        "ratio": 1.528,
+        "p": 0.001973613772684816
+      }
+    }
+  },
+  "celsus_latin": {
+    "Drop_Top20": {
+      "n_same_pairs": 300,
+      "same_jacc": 0.0812,
+      "diff_jacc": 0.0568,
+      "ratio": 1.429,
+      "p": 2.440960884762373e-24
+    },
+    "Drop_Top50": {
+      "n_same_pairs": 300,
+      "same_jacc": 0.0576,
+      "diff_jacc": 0.0337,
+      "ratio": 1.708,
+      "p": 4.271324853069731e-29
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

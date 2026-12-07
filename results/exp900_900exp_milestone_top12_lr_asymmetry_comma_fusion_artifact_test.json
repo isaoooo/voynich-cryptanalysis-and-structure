@@ -1,0 +1,94 @@
+{
+  "experiment": "Exp900_900Exp_Milestone_Top12_LR_Asymmetry_Comma_Fusion_Artifact_Test",
+  "raw_summary": {
+    "pos_sd": 0.0444,
+    "mean_abs_lr_asym": 0.3987
+  },
+  "fused_summary": {
+    "pos_sd": 0.0385,
+    "mean_abs_lr_asym": 0.232
+  },
+  "word_comparison": {
+    "s": {
+      "raw_freq": 268,
+      "fused_freq": 143,
+      "freq_retained_pct": 53.4,
+      "raw_LR_diff": 1.789,
+      "fused_LR_diff": 1.235,
+      "raw_w0_pct": 6.7,
+      "fused_w0_pct": 1.4
+    },
+    "or": {
+      "raw_freq": 351,
+      "fused_freq": 242,
+      "freq_retained_pct": 68.9,
+      "raw_LR_diff": 1.069,
+      "fused_LR_diff": 0.707,
+      "raw_w0_pct": 8.8,
+      "fused_w0_pct": 8.7
+    },
+    "aiin": {
+      "raw_freq": 450,
+      "fused_freq": 279,
+      "freq_retained_pct": 62.0,
+      "raw_LR_diff": -1.259,
+      "fused_LR_diff": -0.689,
+      "raw_w0_pct": 0.0,
+      "fused_w0_pct": 0.0
+    },
+    "ol": {
+      "raw_freq": 519,
+      "fused_freq": 355,
+      "freq_retained_pct": 68.4,
+      "raw_LR_diff": 0.431,
+      "fused_LR_diff": 0.199,
+      "raw_w0_pct": 6.4,
+      "fused_w0_pct": 6.5
+    },
+    "ar": {
+      "raw_freq": 325,
+      "fused_freq": 228,
+      "freq_retained_pct": 70.2,
+      "raw_LR_diff": 0.203,
+      "fused_LR_diff": 0.05,
+      "raw_w0_pct": 0.6,
+      "fused_w0_pct": 0.4
+    },
+    "daiin": {
+      "raw_freq": 756,
+      "fused_freq": 706,
+      "freq_retained_pct": 93.4,
+      "raw_LR_diff": -0.173,
+      "fused_LR_diff": -0.166,
+      "raw_w0_pct": 20.9,
+      "fused_w0_pct": 22.1
+    },
+    "chedy": {
+      "raw_freq": 479,
+      "fused_freq": 425,
+      "freq_retained_pct": 88.7,
+      "raw_LR_diff": -0.107,
+      "fused_LR_diff": 0.048,
+      "raw_w0_pct": 1.3,
+      "fused_w0_pct": 1.4
+    },
+    "sheey": {
+      "raw_freq": 141,
+      "fused_freq": 121,
+      "freq_retained_pct": 85.8,
+      "raw_LR_diff": -0.046,
+      "fused_LR_diff": -0.021,
+      "raw_w0_pct": 2.8,
+      "fused_w0_pct": 3.3
+    }
+  },
+  "key_bigrams": {
+    "s_aiin_raw": 55,
+    "s_aiin_clear_dot": 22,
+    "s_aiin_clear_pct": 40.0,
+    "or_aiin_raw": 54,
+    "or_aiin_clear_dot": 27,
+    "or_aiin_clear_pct": 50.0
+  },
+  "historical_plaintext_words_claimed": 0
+}

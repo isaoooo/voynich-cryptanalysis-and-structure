@@ -820,6 +820,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r895 = load("exp895_f116v_inline_voynichese_and_codex_wide_foreign_outlier_word_audit.json")
     r896 = load("exp896_herbalA_24_alien_p0w0_words_compound_split_vs_foreign_noun_dissection.json")
     r897 = load("exp897_cross_section_p0w0_grammar_break_herbalA_vs_herbalB_balneo_stars.json")
+    r899 = load("exp899_within_folio_cross_paragraph_rare_stem_cohesion_vs_latin.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2379,6 +2380,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp896_rare24_p0w0_vs_longint_2word_split_fisher", "positive_claim", float(r896["attested_split_p"])),
         ("exp897_balneo_p0w0_gallows_free_rare_fisher", "positive_claim", float(r897["sections"]["Balneo"]["rare_p"])),
         ("exp897_stars_p0w0_gallows_free_rare_fisher", "positive_claim", float(r897["sections"]["Stars"]["rare_p"])),
+        ("exp899_stars_crosspara_notop20_cohesion_mw", "positive_claim", float(r899["ms408"]["Drop_Top20"]["Stars"]["p"])),
+        ("exp899_stars_crosspara_notop50_cohesion_mw", "positive_claim", float(r899["ms408"]["Drop_Top50"]["Stars"]["p"])),
+        ("exp899_balneo_crosspara_notop20_null", "null_control", float(r899["ms408"]["Drop_Top20"]["Balneo"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

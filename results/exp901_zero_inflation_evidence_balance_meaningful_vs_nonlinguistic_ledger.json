@@ -1,0 +1,49 @@
+{
+  "experiment": "Exp901_ZeroInflation_Evidence_Balance_Meaningful_vs_NonLinguistic_Ledger",
+  "for_meaning_or_topic": [
+    {
+      "id": "M1",
+      "exp": "Exp884/887",
+      "finding": "Pharma rare label stems (Drop Top-50) bridge locally into prose below (1.97x, p=0.048) & 11/12 (91.7%) appear in Herbal-A (OR=27.7)"
+    },
+    {
+      "id": "M2",
+      "exp": "Exp883",
+      "finding": "Paragraph lexical cohesion (D2=0.243) matches Celsus Latin (0.264), refuting memoryless tables/grilles"
+    },
+    {
+      "id": "M3",
+      "exp": "Exp899",
+      "finding": "Within-folio cross-paragraph rare-stem cohesion (Drop Top-20): Herbal_A=1.364x, Balneo=1.038x, Stars=1.337x vs Latin 1.429x"
+    },
+    {
+      "id": "M4",
+      "exp": "Exp900",
+      "finding": "Comma-fusion check on Top-12 L/R asymmetry: Mean|L-R| 0.399b -> 0.232b (clear '.' s->aiin=40.0%)"
+    }
+  ],
+  "against_natural_prose": [
+    {
+      "id": "A1",
+      "exp": "Exp882/885",
+      "finding": "Drawing collisions (<->, n=596) reset seam to 0.5% (p=0.47), shrink words (4.36c vs 4.96c, p=1e-16) & halve stem continuity (49.6%)"
+    },
+    {
+      "id": "A2",
+      "exp": "Exp886/892",
+      "finding": "Body lines roll a 64.9% 1-char stem-mutation echo (z=+6.35; Latin z=+0.43), while Line 0 has NEGATIVE echo into its own paragraph body"
+    },
+    {
+      "id": "A3",
+      "exp": "Exp889/891",
+      "finding": "Zodiac Pisces=96.0% (no cyclic wrap to Winter 41.2%); Balneo label bridge & figure counts are 0/15 NULL"
+    },
+    {
+      "id": "A4",
+      "exp": "Exp897",
+      "finding": "P0_w0 grammar break is identical in non-plant Stars (BPC +0.78b) & Balneo (+0.59b) \u2014 NOT plant-name titles"
+    }
+  ],
+  "verdict_status": "UNRESOLVED_CONSTRAINED_HYBRID_ZONE",
+  "historical_plaintext_words_claimed": 0
+}

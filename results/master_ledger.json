@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 898,
+  "n_experiments_indexed": 901,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -25373,6 +25373,75 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp898_HighFreq_Function_Word_Role_Profiles_MS408_vs_Latin",
       "headline": "Exp898 ([Hole L4-2]): 5D Grammatical Role Profiles of MS 408's Top-12 High Frequency Words (Incl. f116v 'sheey') vs Medieval Latin Function Words",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 899,
+      "exp_id": "Exp899",
+      "script": "src/exp899_within_folio_cross_paragraph_rare_stem_cohesion_vs_latin.py",
+      "result_json": "results/exp899_within_folio_cross_paragraph_rare_stem_cohesion_vs_latin.json",
+      "figure": "Fig. 286",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp899_WithinFolio_CrossParagraph_RareStem_Cohesion_vs_Latin",
+      "headline": "Exp899 ([Hole L4-1]): Do Two DIFFERENT Paragraphs on the EXACT SAME Folio Share Rare Content Stems More Often Than Different Folios of the Same Section?",
+      "fdr_tests": [
+        {
+          "test_id": "exp899_stars_crosspara_notop20_cohesion_mw",
+          "role": "positive_claim",
+          "raw_p": 1.323232837697785e-09,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp899_stars_crosspara_notop50_cohesion_mw",
+          "role": "positive_claim",
+          "raw_p": 0.001973613772684816,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp899_balneo_crosspara_notop20_null",
+          "role": "null_control",
+          "raw_p": 0.5327741813964951,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 900,
+      "exp_id": "Exp900",
+      "script": "src/exp900_900exp_milestone_top12_lr_asymmetry_comma_fusion_artifact_test.py",
+      "result_json": "results/exp900_900exp_milestone_top12_lr_asymmetry_comma_fusion_artifact_test.json",
+      "figure": "Fig. 286",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp900_900Exp_Milestone_Top12_LR_Asymmetry_Comma_Fusion_Artifact_Test",
+      "headline": "Exp900 ([Hole L4-2 — 900-Experiment Milestone]): Is MS 408's Strong Top-Word Left/Right Asymmetry (s/or -> aiin) Genuine Multi-Word Syntax OR a Narrow",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 901,
+      "exp_id": "Exp901",
+      "script": "src/exp901_zero_inflation_evidence_balance_meaningful_vs_nonlinguistic_ledger.py",
+      "result_json": "results/exp901_zero_inflation_evidence_balance_meaningful_vs_nonlinguistic_ledger.json",
+      "figure": "Fig. 286",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp901_ZeroInflation_Evidence_Balance_Meaningful_vs_NonLinguistic_Ledger",
+      "headline": "Exp901 ([Hole L4-1 Comprehensive Synthesis — 900-Exp Milestone]) Zero-Inflation Evidence Balance Ledger — Meaningful / Referential Content",
       "fdr_tests": []
     }
   ]

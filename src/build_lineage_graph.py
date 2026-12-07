@@ -518,6 +518,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (893, 896, "derived_from", "[Hole L4-1] All 24 rare Herbal-A P0_w0 words are 100% Voynich glyphs stretched into ornate openers (29.2% attested 2-word split vs 71.4% long interior, OR=0.16)"),
     (893, 897, "refutes", "[Hole L4-1 Cross-Section Control] Refutes plant-only title hypothesis for P0_w0: non-plant Stars (+0.780b, OR=6.07) & Balneo (+0.595b, OR=4.98) show the exact same P0_w0 grammar break as Herbal-A (+0.769b, OR=6.54)"),
     (895, 898, "derived_from", "[Hole L4-2] MS 408 Top-12 high-frequency words show 3.39x sharper line-position dispersion than Latin (0.050 vs 0.015) and strong Left/Right entropy asymmetry (s +1.75b, or +1.03b vs aiin -1.33b)"),
+    (894, 899, "derived_from", "[Hole L4-1] Within-folio cross-paragraph rare-stem cohesion: Stars (n=1709) hits 1.34x (Drop Top-20, p=1.3e-9) and 1.53x (Drop Top-50, p=0.0020) matching Celsus Latin (1.43x-1.71x), whereas Balneo is NULL (1.04x, p=0.53)"),
+    (898, 900, "derived_from", "[Hole L4-2 900-Exp Milestone] Fusing all narrow ',' commas reduces Top-12 Mean|H_L-H_R| (0.399b -> 0.232b) yet clear-'.' s/or -> aiin asymmetry survives (+1.24b / +0.71b / -0.69b, aiin W_0=0.0%)"),
+    (899, 901, "synthesizes", "[900-Exp Milestone] Zero-inflation 4 vs 4 evidence balance ledger (for meaning/topic vs against natural continuous prose) -> UNRESOLVED_CONSTRAINED_HYBRID_ZONE, 0 plaintext words claimed"),
+    (900, 901, "synthesizes", "Feeds comma-fusion clear-'.' asymmetry survival into Exp901 zero-inflation evidence balance ledger"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

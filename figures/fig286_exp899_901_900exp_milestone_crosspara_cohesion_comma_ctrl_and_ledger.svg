@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 286 (900-Experiment Milestone): Within-Folio Cross-Paragraph Rare-Stem Cohesion (Exp899), Comma-Fusion Control on s/or-&gt;aiin (Exp900) &amp; Zero-Inflation Meaning vs Non-Linguistic Ledger (Exp901)">
+  <title>Figure 286 (900-Experiment Milestone): Within-Folio Cross-Paragraph Rare-Stem Cohesion (Exp899), Comma-Fusion Control on s/or-&gt;aiin (Exp900) &amp; Zero-Inflation Meaning vs Non-Linguistic Ledger (Exp901)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 286 (900-Exp Milestone) — Cross-Para Rare Cohesion (Exp899), Comma Control (Exp900) &amp; Meaning Ledger (Exp901)</text>
+  <text x="28" y="53" class="note">Stars cross-para rare stems hit 1.53x (p=0.002) matching Latin 1.71x; s/or-&gt;aiin survives clear &apos;.&apos; spaces (+1.24b/-0.69b); Honest 4 vs 4 Ledger!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp899 [Hole L4-1]: Same-Folio Cross-Para Rare-Stem Lift</text>
+  <text x="144.0" y="116" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Stars (NoTop50)</text>
+  <rect x="152.0" y="107" width="58.1" height="10" rx="2" fill="#059669"/>
+  <text x="215.1" y="116" class="val" style="font-size:5.4px">1.53x (0.0140 vs 0.0092, p=0.0020!)</text>
+  <text x="144.0" y="143" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Stars (NoTop20)</text>
+  <rect x="152.0" y="134" width="50.8" height="10" rx="2" fill="#059669"/>
+  <text x="207.8" y="143" class="val" style="font-size:5.4px">1.34x (0.0357 vs 0.0267, p=1.3e-9!)</text>
+  <text x="144.0" y="170" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Herbal_A (NT20)</text>
+  <rect x="152.0" y="161" width="51.8" height="10" rx="2" fill="#0284c7"/>
+  <text x="208.8" y="170" class="val" style="font-size:5.4px">1.36x (0.0425 vs 0.0311, n=94 p=0.12)</text>
+  <text x="144.0" y="197" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Balneo (NT20)</text>
+  <rect x="152.0" y="188" width="39.4" height="10" rx="2" fill="#64748b"/>
+  <text x="196.4" y="197" class="val" style="font-size:5.4px">1.04x (0.0552 vs 0.0532, p=0.53 NULL)</text>
+  <text x="144.0" y="224" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Latin (NoTop50)</text>
+  <rect x="152.0" y="215" width="64.9" height="10" rx="2" fill="#7c3aed"/>
+  <text x="221.9" y="224" class="val" style="font-size:5.4px">Celsus PosCtrl: 1.71x (p=4.3e-29); NT20=1.43x</text>
+  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#059669">Folio-level rare-stem topic persists across SEPARATE paragraphs in Stars!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp900 [900-Exp Milestone]: s/or -&gt; aiin After Fusing Commas</text>
+  <text x="140.0" y="330" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">s (L-R asym)</text>
+  <rect x="148.0" y="321" width="46.9" height="10" rx="2" fill="#059669"/>
+  <text x="199.9" y="330" class="val" style="font-size:5.4px">Raw +1.79b -&gt; Clear &apos;.&apos; +1.24b (SURVIVES!)</text>
+  <text x="140.0" y="360" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">or (L-R asym)</text>
+  <rect x="148.0" y="351" width="26.9" height="10" rx="2" fill="#059669"/>
+  <text x="179.9" y="360" class="val" style="font-size:5.4px">Raw +1.07b -&gt; Clear &apos;.&apos; +0.71b (SURVIVES!)</text>
+  <text x="140.0" y="390" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">aiin (L-R)</text>
+  <rect x="148.0" y="381" width="26.2" height="10" rx="2" fill="#0284c7"/>
+  <text x="179.2" y="390" class="val" style="font-size:5.4px">Raw -1.26b -&gt; Clear &apos;.&apos; -0.69b (W0=0.0%!)</text>
+  <text x="140.0" y="420" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">s aiin / or aiin</text>
+  <rect x="148.0" y="411" width="34.2" height="10" rx="2" fill="#d97706"/>
+  <text x="187.2" y="420" class="val" style="font-size:5.4px">s aiin 55-&gt;22 (40%) | or aiin 54-&gt;27 (50%)</text>
+  <text x="40" y="462" class="axis" style="font-size:6.5px;fill:#0284c7">~50% is narrow &apos;,&apos; splitting, ~50% is real clear-space multi-word asymmetry!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp901 (900-Exp Milestone): Honest 4 vs 4 Evidence Ledger</text>
+  <text x="482" y="112" class="val" style="font-size:7.0px;fill:#059669">FOR Underlying Topic / Referential Meaning:</text>
+  <text x="488" y="132" class="axis" style="font-size:5.9px;fill:#1e293b">M1 (Exp884/887): Pharma rare label stems (Drop Top-50) bridge locally into pros</text>
+  <text x="488" y="156" class="axis" style="font-size:5.9px;fill:#1e293b">M2 (Exp883): Paragraph lexical cohesion (D2=0.243) matches Celsus Latin (0.</text>
+  <text x="488" y="180" class="axis" style="font-size:5.9px;fill:#1e293b">M3 (Exp899): Within-folio cross-paragraph rare-stem cohesion (Drop Top-20):</text>
+  <text x="488" y="204" class="axis" style="font-size:5.9px;fill:#1e293b">M4 (Exp900): Comma-fusion check on Top-12 L/R asymmetry: Mean|L-R| 0.399b -</text>
+  <line x1="480" y1="226" x2="882" y2="226" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="246" class="val" style="font-size:7.0px;fill:#dc2626">AGAINST Natural Prose / FOR Dynamic Procedural Adaptation:</text>
+  <text x="488" y="266" class="axis" style="font-size:5.9px;fill:#1e293b">A1 (Exp882/885): Drawing collisions (&lt;-&gt;, n=596) reset seam to 0.5% (p=0.47), s</text>
+  <text x="488" y="290" class="axis" style="font-size:5.9px;fill:#1e293b">A2 (Exp886/892): Body lines roll a 64.9% 1-char stem-mutation echo (z=+6.35; La</text>
+  <text x="488" y="314" class="axis" style="font-size:5.9px;fill:#1e293b">A3 (Exp889/891): Zodiac Pisces=96.0% (no cyclic wrap to Winter 41.2%); Balneo l</text>
+  <text x="488" y="338" class="axis" style="font-size:5.9px;fill:#1e293b">A4 (Exp897): P0_w0 grammar break is identical in non-plant Stars (BPC +0.78</text>
+  <line x1="480" y1="364" x2="882" y2="364" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="388" class="subtitle" style="font-size:8.4px">900-Experiment Honest Bottom Line:</text>
+  <text x="482" y="410" class="val" style="font-size:6.9px;fill:#0f172a">• Status: UNRESOLVED CONSTRAINED HYBRID ZONE</text>
+  <text x="482" y="430" class="axis" style="font-size:6.9px;fill:#1e293b">• Real folio/para topic memory coexists with dynamic &lt;-&gt; segment</text>
+  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#1e293b">  resets &amp; 1-char body stem-mutation (0 plaintext words claimed).</text>
+  <text x="28" y="498" class="note">v15.166.0 (900-Exp Milestone, Exp899-901): Cross-Para Rare Cohesion (1.53x), Comma Control &amp; 4 vs 4 Evidence Ledger.</text>
+</svg>

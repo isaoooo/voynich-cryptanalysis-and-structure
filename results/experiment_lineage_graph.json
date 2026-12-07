@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 898,
-  "n_edges": 1335,
+  "n_nodes": 901,
+  "n_edges": 1341,
   "status_counts": {
     "refuted": 46,
-    "supported": 751,
+    "supported": 754,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1035,
+    "derived_from": 1039,
     "refutes": 22,
-    "synthesizes": 237,
+    "synthesizes": 239,
     "narrows": 41
   },
   "theme_labels_ja": {
@@ -29993,6 +29993,11 @@
           "exp_id": "Exp884",
           "exp_num": 884,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp901",
+          "exp_num": 901,
+          "relation": "derived_from"
         }
       ]
     },
@@ -30060,6 +30065,11 @@
         {
           "exp_id": "Exp894",
           "exp_num": 894,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp899",
+          "exp_num": 899,
           "relation": "derived_from"
         }
       ]
@@ -30403,7 +30413,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp899",
+          "exp_num": 899,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp895",
@@ -30505,6 +30521,110 @@
           "exp_id": "Exp895",
           "exp_num": 895,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp900",
+          "exp_num": 900,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp899",
+      "exp_num": 899,
+      "title": "Exp899_WithinFolio_CrossParagraph_RareStem_Cohesion_vs_Latin",
+      "headline": "Exp899 ([Hole L4-1]): Do Two DIFFERENT Paragraphs on the EXACT SAME Folio Share Rare Content Stems More Often Than Different Folios of the Same Section?",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 286",
+      "script": "src/exp899_within_folio_cross_paragraph_rare_stem_cohesion_vs_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp883",
+          "exp_num": 883,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp894",
+          "exp_num": 894,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp901",
+          "exp_num": 901,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp900",
+      "exp_num": 900,
+      "title": "Exp900_900Exp_Milestone_Top12_LR_Asymmetry_Comma_Fusion_Artifact_Test",
+      "headline": "Exp900 ([Hole L4-2 — 900-Experiment Milestone]): Is MS 408's Strong Top-Word Left/Right Asymmetry (s/or -> aiin) Genuine Multi-Word Syntax OR a Narrow",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 286",
+      "script": "src/exp900_900exp_milestone_top12_lr_asymmetry_comma_fusion_artifact_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp898",
+          "exp_num": 898,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp901",
+          "exp_num": 901,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp901",
+      "exp_num": 901,
+      "title": "Exp901_ZeroInflation_Evidence_Balance_Meaningful_vs_NonLinguistic_Ledger",
+      "headline": "Exp901 ([Hole L4-1 Comprehensive Synthesis — 900-Exp Milestone]) Zero-Inflation Evidence Balance Ledger — Meaningful / Referential Content",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 286",
+      "script": "src/exp901_zero_inflation_evidence_balance_meaningful_vs_nonlinguistic_ledger.py",
+      "parents": [
+        {
+          "exp_id": "Exp881",
+          "exp_num": 881,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp899",
+          "exp_num": 899,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp900",
+          "exp_num": 900,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -42374,6 +42494,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp881",
+      "target": "Exp901",
+      "source_num": 881,
+      "target_num": 901,
+      "relation": "derived_from",
+      "note": "Cited in Exp901 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp882",
       "target": "Exp885",
       "source_num": 882,
@@ -42407,6 +42536,15 @@
       "target_num": 894,
       "relation": "derived_from",
       "note": "Cited in Exp894 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp883",
+      "target": "Exp899",
+      "source_num": 883,
+      "target_num": 899,
+      "relation": "derived_from",
+      "note": "Cited in Exp899 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -42518,12 +42656,48 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp894",
+      "target": "Exp899",
+      "source_num": 894,
+      "target_num": 899,
+      "relation": "derived_from",
+      "note": "[Hole L4-1] Within-folio cross-paragraph rare-stem cohesion: Stars (n=1709) hits 1.34x (Drop Top-20, p=1.3e-9) and 1.53x (Drop Top-50, p=0.0020) matching Celsus Latin (1.43x-1.71x), whereas Balneo is NULL (1.04x, p=0.53)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp895",
       "target": "Exp898",
       "source_num": 895,
       "target_num": 898,
       "relation": "derived_from",
       "note": "[Hole L4-2] MS 408 Top-12 high-frequency words show 3.39x sharper line-position dispersion than Latin (0.050 vs 0.015) and strong Left/Right entropy asymmetry (s +1.75b, or +1.03b vs aiin -1.33b)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp898",
+      "target": "Exp900",
+      "source_num": 898,
+      "target_num": 900,
+      "relation": "derived_from",
+      "note": "[Hole L4-2 900-Exp Milestone] Fusing all narrow ',' commas reduces Top-12 Mean|H_L-H_R| (0.399b -> 0.232b) yet clear-'.' s/or -> aiin asymmetry survives (+1.24b / +0.71b / -0.69b, aiin W_0=0.0%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp899",
+      "target": "Exp901",
+      "source_num": 899,
+      "target_num": 901,
+      "relation": "synthesizes",
+      "note": "[900-Exp Milestone] Zero-inflation 4 vs 4 evidence balance ledger (for meaning/topic vs against natural continuous prose) -> UNRESOLVED_CONSTRAINED_HYBRID_ZONE, 0 plaintext words claimed",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp900",
+      "target": "Exp901",
+      "source_num": 900,
+      "target_num": 901,
+      "relation": "synthesizes",
+      "note": "Feeds comma-fusion clear-'.' asymmetry survival into Exp901 zero-inflation evidence balance ledger",
       "evidence_source": "curated"
     }
   ]

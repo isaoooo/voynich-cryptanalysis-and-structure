@@ -776,6 +776,9 @@ def sync_paper_numbers() -> Path:
     r896 = load("exp896_herbalA_24_alien_p0w0_words_compound_split_vs_foreign_noun_dissection.json")
     r897 = load("exp897_cross_section_p0w0_grammar_break_herbalA_vs_herbalB_balneo_stars.json")
     r898 = load("exp898_high_freq_function_word_role_profiles_ms408_vs_latin.json")
+    r899 = load("exp899_within_folio_cross_paragraph_rare_stem_cohesion_vs_latin.json")
+    r900 = load("exp900_900exp_milestone_top12_lr_asymmetry_comma_fusion_artifact_test.json")
+    r901 = load("exp901_zero_inflation_evidence_balance_meaningful_vs_nonlinguistic_ledger.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1719,6 +1722,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightNineSixSplit}}{{{r896['attested_2word_split_pct']:.1f}}}",
         f"\\newcommand{{\\ExpEightNineSevenStars}}{{{r897['sections']['Stars']['bpc_excess']:+.3f}}}",
         f"\\newcommand{{\\ExpEightNineEightRatio}}{{{r898['pos_dispersion_ratio_ms_over_latin']:.2f}}}",
+        f"\\newcommand{{\\ExpEightNineNineStars}}{{{r899['ms408']['Drop_Top50']['Stars']['ratio']:.3f}}}",
+        f"\\newcommand{{\\ExpNineZeroZeroFused}}{{{r900['fused_summary']['mean_abs_lr_asym']:.3f}}}",
+        f"\\newcommand{{\\ExpNineZeroOneClaims}}{{{r901['historical_plaintext_words_claimed']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)
