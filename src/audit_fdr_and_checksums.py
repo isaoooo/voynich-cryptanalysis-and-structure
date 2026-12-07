@@ -838,6 +838,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r921 = load("exp921_stripped_bare_core_ms408_vs_stripped_latin_zipf_and_topic_structure.json")
     r923 = load("exp923_pure_core_within_folio_demeaned_seam_mi_and_wrap_reset_test.json")
     r924 = load("exp924_bimodal_core_top50_carrier_vs_rare_tail_slot_and_morphology_anatomy.json")
+    r926 = load("exp926_rare_lev2plus_compound_decomposition_and_stars_cohesion_survival.json")
+    r927 = load("exp927_stars_leaf_cohesion_header_edge_vs_strict_interior_body_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2434,6 +2436,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp924_rare_lev2plus_w0_fisher", "positive_claim", float(r924["rare_lev2plus_vs_top50_tests"]["w0_p"])),
         ("exp924_rare_lev2plus_line0_fisher", "positive_claim", float(r924["rare_lev2plus_vs_top50_tests"]["line0_p"])),
         ("exp924_rare_rare_clustering_fisher", "positive_claim", float(r924["rare_rare_clustering_p"])),
+        ("exp926_stars_atomic_rare_cohesion_perm", "positive_claim", float(r926["stars_cohesion_by_class"]["Strictly_Atomic_NonComp"]["perm_p"])),
+        ("exp926_stars_compound_rare_cohesion_perm", "positive_claim", float(r926["stars_cohesion_by_class"]["Compounds_Top100_AB_or_A1B"]["perm_p"])),
+        ("exp927_stars_strict_interior_body_perm", "positive_claim", float(r927["slot_stratified_cohesion"]["04_Strict_Interior_Body"]["perm_p"])),
+        ("exp927_stars_cross_slot_edge_to_int_perm", "positive_claim", float(r927["cross_slot_edge_to_interior_bridge"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

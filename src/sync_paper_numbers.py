@@ -803,6 +803,9 @@ def sync_paper_numbers() -> Path:
     r923 = load("exp923_pure_core_within_folio_demeaned_seam_mi_and_wrap_reset_test.json")
     r924 = load("exp924_bimodal_core_top50_carrier_vs_rare_tail_slot_and_morphology_anatomy.json")
     r925 = load("exp925_historical_encoding_classes_bimodal_core_showdown.json")
+    r926 = load("exp926_rare_lev2plus_compound_decomposition_and_stars_cohesion_survival.json")
+    r927 = load("exp927_stars_leaf_cohesion_header_edge_vs_strict_interior_body_test.json")
+    r928 = load("exp928_within_folio_25pct_core_seam_unstripped_affix_vs_top50_carrier_test.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1773,6 +1776,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineTwoThreeWfCoreMI}}{{{r923['overall_within_folio_demeaned']['02_Pure_Core_18x18']['wf_inline_retained_vs_raw_pct']:.1f}}}",
         f"\\newcommand{{\\ExpNineTwoFourRareWZeroOR}}{{{r924['rare_lev2plus_vs_top50_tests']['w0_or']:.2f}}}",
         f"\\newcommand{{\\ExpNineTwoFiveBestD}}{{{r925['ranking_4d'][0]['d4D']:.2f}}}",
+        f"\\newcommand{{\\ExpNineTwoSixAtomicRatio}}{{{r926['stars_cohesion_by_class']['Strictly_Atomic_NonComp']['ratio']:.2f}}}",
+        f"\\newcommand{{\\ExpNineTwoSevenInteriorRatio}}{{{r927['slot_stratified_cohesion']['04_Strict_Interior_Body']['ratio']:.2f}}}",
+        f"\\newcommand{{\\ExpNineTwoEightTopFiftyMI}}{{{r928['within_folio_ablations']['02_Core18_Top50_Only']['pct_of_raw_wf_mi']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

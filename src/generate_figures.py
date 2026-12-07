@@ -26068,6 +26068,88 @@ def build_fig294_exp923_925(r923: dict, r924: dict, r925: dict) -> str:
     lines.append('  <text x="482" y="458" class="axis" style="font-size:6.8px;fill:#1e293b">  still trails MS 408 extreme compression (0 plaintext words).</text>')
     lines.append('  <text x="28" y="504" class="note">v15.174.0 (Exp923-925): Within-Folio Core Reset, Edge-Packed Rare Core Payload &amp; Historical Encoding Showdown.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig295_exp926_928(r926: dict, r927: dict, r928: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 295: Rare Compound vs Atomic 3.93x Cohesion (Exp926), Strict Interior Body 1.54x (Exp927) & Top-50 Core Seam 29.1% (Exp928)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 295 — Atomic vs Compound Rare Core (Exp926), Strict Interior Body Topic (Exp927) &amp; Top-50 Core Seam (Exp928)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">MS 408 Rare Core Is 35x More Compound Than Latin Yet Strictly Atomic Stems Hit 3.93x; Interior Body Keeps 1.54x; Top-50 Seam Survives</text>'
+    )
+
+    # Panel A (Left Top): Exp926 Compound vs Atomic Decomposition & Stars Cohesion
+    lines.append('  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp926: Rare Lev&gt;=2 Compounding (35x Latin) &amp; Atomic 3.93x</text>')
+    ms26 = r926["ms408_decomposition"]
+    lt26 = r926["latin_decomposition"]
+    sc26 = r926["stars_cohesion_by_class"]
+    lines.append(f'  <text x="38" y="114" class="axis" style="font-size:6.9px;fill:#0f172a">Top-100 2-Part Compound Share: MS 408 {ms26["Top100_ge2_AB_or_A1B"]["type_pct"]:.1f}% types ({ms26["Top100_ge2_AB_or_A1B"]["token_pct"]:.1f}% toks) vs Latin {lt26["Top100_ge2_AB_or_A1B"]["type_pct"]:.1f}%</text>')
+    bars_a = [
+        ("All Rare Lev>=2", sc26["All_Rare_Lev2plus"]["ratio"], sc26["All_Rare_Lev2plus"]["perm_p"], "#64748b"),
+        ("Compounds (A+B/A1B)", sc26["Compounds_Top100_AB_or_A1B"]["ratio"], sc26["Compounds_Top100_AB_or_A1B"]["perm_p"], "#2563eb"),
+        ("Strictly Atomic", sc26["Strictly_Atomic_NonComp"]["ratio"], sc26["Strictly_Atomic_NonComp"]["perm_p"], "#16a34a"),
+    ]
+    for idx, (lbl, val, pv, col) in enumerate(bars_a):
+        yb = 132 + idx * 36
+        bw = max(6, min(185, int(val / 4.2 * 185)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:7.0px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="168" y="{yb}" width="{bw}" height="16" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{174+bw}" y="{yb+12}" class="val" style="font-size:6.8px;fill:{col}">{val:.3f}x (p={pv:.4f})</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:6.6px">54% of Rare Lev&gt;=2 tokens are Top-100 compounds; remaining 46% atomic stems hit 3.93x!</text>')
+
+    # Panel B (Left Bottom): Exp927 Stars Cohesion by Slot (Header/Edge vs Strict Interior)
+    lines.append('  <rect x="24" y="285" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="307" class="subtitle" style="font-size:9.2px">B. Exp927: Stars Topic Cohesion — Headers/Edges vs Interior Body</text>')
+    sv = r927["slot_stratified_cohesion"]
+    cs = r927["cross_slot_edge_to_interior_bridge"]
+    bars_b = [
+        ("All Positions", sv["01_All_Positions"]["ratio"], sv["01_All_Positions"]["perm_p"], "#64748b"),
+        ("Edge + Line-0 Only", sv["02_Edge_and_Line0_Only"]["ratio"], sv["02_Edge_and_Line0_Only"]["perm_p"], "#7c3aed"),
+        ("Body Lines Only (L1+)", sv["03_Body_Lines_Only"]["ratio"], sv["03_Body_Lines_Only"]["perm_p"], "#0284c7"),
+        ("Strict Interior Body", sv["04_Strict_Interior_Body"]["ratio"], sv["04_Strict_Interior_Body"]["perm_p"], "#16a34a"),
+        ("Cross-Slot Edge<->Int", cs["ratio"], cs["perm_p"], "#ea580c"),
+    ]
+    for idx, (lbl, val, pv, col) in enumerate(bars_b):
+        yb = 322 + idx * 29
+        bw = max(6, min(175, int(val / 1.8 * 175)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="172" y="{yb}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{178+bw}" y="{yb+10}" class="val" style="font-size:6.6px;fill:{col}">{val:.3f}x (p={pv:.4f})</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:6.6px">Topic cohesion permeates deep body interior (1.541x) &amp; bridges Edge-&gt;Interior (1.310x).</text>')
+
+    # Panel C (Right): Exp928 Dissecting Within-Folio 25.0% Pure-Core Seam MI
+    lines.append('  <rect x="468" y="70" width="428" height="415" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp928: Within-Folio Core Seam — Top-50 Carriers vs Residual Affixes</text>')
+    ab = r928["within_folio_ablations"]
+    bars_c = [
+        ("Raw WF-Demeaned", ab["00_Raw_WF"]["pct_of_raw_wf_mi"], ab["00_Raw_WF"]["wf_z"], "#64748b"),
+        ("Core 18x18 All", ab["01_Core18_All"]["pct_of_raw_wf_mi"], ab["01_Core18_All"]["wf_z"], "#2563eb"),
+        ("Top50 -> Top50 Only", ab["02_Core18_Top50_Only"]["pct_of_raw_wf_mi"], ab["02_Core18_Top50_Only"]["wf_z"], "#dc2626"),
+        ("Rare-Involved Pairs", ab["03_Core18_Rare_Involved"]["pct_of_raw_wf_mi"], ab["03_Core18_Rare_Involved"]["wf_z"], "#d97706"),
+        ("Recursive 36x36 Strip", ab["04_Core36_Recursive"]["pct_of_raw_wf_mi"], ab["04_Core36_Recursive"]["wf_z"], "#7c3aed"),
+    ]
+    for idx, (lbl, pct, zv, col) in enumerate(bars_c):
+        yb = 112 + idx * 32
+        bw = max(6, min(155, int(pct / 100.0 * 155)))
+        lines.append(f'  <text x="482" y="{yb+11}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="614" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{620+bw}" y="{yb+11}" class="val" style="font-size:6.6px;fill:{col}">{pct:.1f}% Raw (z={zv:+.1f})</text>')
+
+    lines.append('  <line x1="482" y1="280" x2="882" y2="280" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="302" class="val" style="font-size:7.3px;fill:#0f172a">Top-5 Within-Folio Transitions Inside Top50-&gt;Top50:</text>')
+    for idx, row in enumerate(r928["top_wf_transitions_top50_only"][:5]):
+        yb = 322 + idx * 20
+        lines.append(f'  <text x="490" y="{yb}" class="axis" style="font-size:6.8px;fill:#1e293b">• {escape(row["pair"]):10s} obs={row["obs"]:3d} (wf_exp={row["wf_exp"]:5.1f}) -&gt; lift={row["wf_lift"]:.2f}x ({row["wf_contrib_bits"]:.4f}b)</text>')
+
+    lines.append('  <line x1="482" y1="422" x2="882" y2="422" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="444" class="axis" style="font-size:6.8px;fill:#0f172a">• Core seam is NOT rare-affix leftovers: Top50-&gt;Top50 hits 29.1% (z=+36.6).</text>')
+    lines.append('  <text x="482" y="462" class="axis" style="font-size:6.8px;fill:#0f172a">• Driven by -r/-s-&gt;i- (2.6-3.1x) &amp; -e-&gt;e- (0 plaintext words claimed).</text>')
+    lines.append('  <text x="28" y="504" class="note">v15.175.0 (Exp926-928): 35x Compound Rate + 3.93x Atomic Topic, Strict Interior 1.54x &amp; True Top-50 Carrier Seam.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -26985,6 +27067,9 @@ def generate_figures() -> list[Path]:
     r923 = json.loads((RESULTS_DIR / "exp923_pure_core_within_folio_demeaned_seam_mi_and_wrap_reset_test.json").read_text(encoding="utf-8"))
     r924 = json.loads((RESULTS_DIR / "exp924_bimodal_core_top50_carrier_vs_rare_tail_slot_and_morphology_anatomy.json").read_text(encoding="utf-8"))
     r925 = json.loads((RESULTS_DIR / "exp925_historical_encoding_classes_bimodal_core_showdown.json").read_text(encoding="utf-8"))
+    r926 = json.loads((RESULTS_DIR / "exp926_rare_lev2plus_compound_decomposition_and_stars_cohesion_survival.json").read_text(encoding="utf-8"))
+    r927 = json.loads((RESULTS_DIR / "exp927_stars_leaf_cohesion_header_edge_vs_strict_interior_body_test.json").read_text(encoding="utf-8"))
+    r928 = json.loads((RESULTS_DIR / "exp928_within_folio_25pct_core_seam_unstripped_affix_vs_top50_carrier_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -27281,6 +27366,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig292_exp917_919_buffer_strip_seam_61pct_stars_149x_and_lr_223x_causality.svg", build_fig292_exp917_919(r917, r918, r919)),
         (FIGURES_DIR / "fig293_exp920_922_920exp_milestone_residual_seam_core_zipf_and_layer4_wall.svg", build_fig293_exp920_922(r920, r921, r922)),
         (FIGURES_DIR / "fig294_exp923_925_wf_core_reset_bimodal_slot_split_and_encoding_showdown.svg", build_fig294_exp923_925(r923, r924, r925)),
+        (FIGURES_DIR / "fig295_exp926_928_atomic_393x_interior_154x_and_top50_core_seam.svg", build_fig295_exp926_928(r926, r927, r928)),
     ]
     written = []
     for path, content in outputs:

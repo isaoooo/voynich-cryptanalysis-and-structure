@@ -1,0 +1,45 @@
+{
+  "experiment": "Exp927_Stars_Leaf_Cohesion_HeaderEdge_vs_Strict_Interior_Body",
+  "slot_stratified_cohesion": {
+    "01_All_Positions": {
+      "n_folios": 25,
+      "n_same_pairs": 1733,
+      "same_jaccard": 0.01402,
+      "cross_jaccard": 0.00999,
+      "ratio": 1.404,
+      "perm_p": 0.0033
+    },
+    "02_Edge_and_Line0_Only": {
+      "n_folios": 25,
+      "n_same_pairs": 1733,
+      "same_jaccard": 0.00865,
+      "cross_jaccard": 0.0055,
+      "ratio": 1.573,
+      "perm_p": 0.0033
+    },
+    "03_Body_Lines_Only": {
+      "n_folios": 25,
+      "n_same_pairs": 1556,
+      "same_jaccard": 0.01452,
+      "cross_jaccard": 0.00943,
+      "ratio": 1.539,
+      "perm_p": 0.0033
+    },
+    "04_Strict_Interior_Body": {
+      "n_folios": 25,
+      "n_same_pairs": 1399,
+      "same_jaccard": 0.01476,
+      "cross_jaccard": 0.00958,
+      "ratio": 1.541,
+      "perm_p": 0.0033
+    }
+  },
+  "cross_slot_edge_to_interior_bridge": {
+    "n_same_pairs": 2798,
+    "same_jaccard": 0.00573,
+    "cross_jaccard": 0.00437,
+    "ratio": 1.31,
+    "perm_p": 0.0066
+  },
+  "historical_plaintext_words_claimed": 0
+}

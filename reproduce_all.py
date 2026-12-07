@@ -941,6 +941,9 @@ from exp922_post_reset_40exp_layer4_evidence_balance_and_final_wall_synthesis im
 from exp923_pure_core_within_folio_demeaned_seam_mi_and_wrap_reset_test import run_exp923
 from exp924_bimodal_core_top50_carrier_vs_rare_tail_slot_and_morphology_anatomy import run_exp924
 from exp925_historical_encoding_classes_bimodal_core_showdown import run_exp925
+from exp926_rare_lev2plus_compound_decomposition_and_stars_cohesion_survival import run_exp926
+from exp927_stars_leaf_cohesion_header_edge_vs_strict_interior_body_test import run_exp927
+from exp928_within_folio_25pct_core_seam_unstripped_affix_vs_top50_carrier_test import run_exp928
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1893,6 +1896,9 @@ def main():
     r923 = run_exp923()
     r924 = run_exp924()
     r925 = run_exp925()
+    r926 = run_exp926()
+    r927 = run_exp927()
+    r928 = run_exp928()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3028,6 +3034,9 @@ def main():
             "exp923_pure_core_wf_inline_pct": r923["overall_within_folio_demeaned"]["02_Pure_Core_18x18"]["wf_inline_retained_vs_raw_pct"],
             "exp924_rare_lev2plus_w0_or": r924["rare_lev2plus_vs_top50_tests"]["w0_or"],
             "exp925_closest_model_d4d": r925["ranking_4d"][0]["d4D"],
+            "exp926_stars_atomic_rare_ratio": r926["stars_cohesion_by_class"]["Strictly_Atomic_NonComp"]["ratio"],
+            "exp927_stars_strict_interior_ratio": r927["slot_stratified_cohesion"]["04_Strict_Interior_Body"]["ratio"],
+            "exp928_top50_only_wf_mi_pct": r928["within_folio_ablations"]["02_Core18_Top50_Only"]["pct_of_raw_wf_mi"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 295: Rare Compound vs Atomic 3.93x Cohesion (Exp926), Strict Interior Body 1.54x (Exp927) &amp; Top-50 Core Seam 29.1% (Exp928)">
+  <title>Fig. 295: Rare Compound vs Atomic 3.93x Cohesion (Exp926), Strict Interior Body 1.54x (Exp927) &amp; Top-50 Core Seam 29.1% (Exp928)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 295 — Atomic vs Compound Rare Core (Exp926), Strict Interior Body Topic (Exp927) &amp; Top-50 Core Seam (Exp928)</text>
+  <text x="28" y="54" class="subtitle">MS 408 Rare Core Is 35x More Compound Than Latin Yet Strictly Atomic Stems Hit 3.93x; Interior Body Keeps 1.54x; Top-50 Seam Survives</text>
+  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp926: Rare Lev&gt;=2 Compounding (35x Latin) &amp; Atomic 3.93x</text>
+  <text x="38" y="114" class="axis" style="font-size:6.9px;fill:#0f172a">Top-100 2-Part Compound Share: MS 408 45.9% types (54.3% toks) vs Latin 1.3%</text>
+  <text x="38" y="144" class="axis" style="font-size:7.0px">All Rare Lev&gt;=2</text>
+  <rect x="168" y="132" width="116" height="16" rx="2" fill="#64748b"/>
+  <text x="290" y="144" class="val" style="font-size:6.8px;fill:#64748b">2.653x (p=0.0033)</text>
+  <text x="38" y="180" class="axis" style="font-size:7.0px">Compounds (A+B/A1B)</text>
+  <rect x="168" y="168" width="106" height="16" rx="2" fill="#2563eb"/>
+  <text x="280" y="180" class="val" style="font-size:6.8px;fill:#2563eb">2.425x (p=0.0033)</text>
+  <text x="38" y="216" class="axis" style="font-size:7.0px">Strictly Atomic</text>
+  <rect x="168" y="204" width="173" height="16" rx="2" fill="#16a34a"/>
+  <text x="347" y="216" class="val" style="font-size:6.8px;fill:#16a34a">3.933x (p=0.0033)</text>
+  <text x="38" y="256" class="note" style="font-size:6.6px">54% of Rare Lev&gt;=2 tokens are Top-100 compounds; remaining 46% atomic stems hit 3.93x!</text>
+  <rect x="24" y="285" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="307" class="subtitle" style="font-size:9.2px">B. Exp927: Stars Topic Cohesion — Headers/Edges vs Interior Body</text>
+  <text x="38" y="333" class="axis" style="font-size:6.9px">All Positions</text>
+  <rect x="172" y="322" width="136" height="14" rx="2" fill="#64748b"/>
+  <text x="314" y="332" class="val" style="font-size:6.6px;fill:#64748b">1.404x (p=0.0033)</text>
+  <text x="38" y="362" class="axis" style="font-size:6.9px">Edge + Line-0 Only</text>
+  <rect x="172" y="351" width="152" height="14" rx="2" fill="#7c3aed"/>
+  <text x="330" y="361" class="val" style="font-size:6.6px;fill:#7c3aed">1.573x (p=0.0033)</text>
+  <text x="38" y="391" class="axis" style="font-size:6.9px">Body Lines Only (L1+)</text>
+  <rect x="172" y="380" width="149" height="14" rx="2" fill="#0284c7"/>
+  <text x="327" y="390" class="val" style="font-size:6.6px;fill:#0284c7">1.539x (p=0.0033)</text>
+  <text x="38" y="420" class="axis" style="font-size:6.9px">Strict Interior Body</text>
+  <rect x="172" y="409" width="149" height="14" rx="2" fill="#16a34a"/>
+  <text x="327" y="419" class="val" style="font-size:6.6px;fill:#16a34a">1.541x (p=0.0033)</text>
+  <text x="38" y="449" class="axis" style="font-size:6.9px">Cross-Slot Edge&lt;-&gt;Int</text>
+  <rect x="172" y="438" width="127" height="14" rx="2" fill="#ea580c"/>
+  <text x="305" y="448" class="val" style="font-size:6.6px;fill:#ea580c">1.310x (p=0.0066)</text>
+  <text x="38" y="476" class="note" style="font-size:6.6px">Topic cohesion permeates deep body interior (1.541x) &amp; bridges Edge-&gt;Interior (1.310x).</text>
+  <rect x="468" y="70" width="428" height="415" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp928: Within-Folio Core Seam — Top-50 Carriers vs Residual Affixes</text>
+  <text x="482" y="123" class="axis" style="font-size:6.9px">Raw WF-Demeaned</text>
+  <rect x="614" y="112" width="155" height="15" rx="2" fill="#64748b"/>
+  <text x="775" y="123" class="val" style="font-size:6.6px;fill:#64748b">100.0% Raw (z=+265.1)</text>
+  <text x="482" y="155" class="axis" style="font-size:6.9px">Core 18x18 All</text>
+  <rect x="614" y="144" width="38" height="15" rx="2" fill="#2563eb"/>
+  <text x="658" y="155" class="val" style="font-size:6.6px;fill:#2563eb">25.0% Raw (z=+42.7)</text>
+  <text x="482" y="187" class="axis" style="font-size:6.9px">Top50 -&gt; Top50 Only</text>
+  <rect x="614" y="176" width="45" height="15" rx="2" fill="#dc2626"/>
+  <text x="665" y="187" class="val" style="font-size:6.6px;fill:#dc2626">29.1% Raw (z=+36.6)</text>
+  <text x="482" y="219" class="axis" style="font-size:6.9px">Rare-Involved Pairs</text>
+  <rect x="614" y="208" width="31" height="15" rx="2" fill="#d97706"/>
+  <text x="651" y="219" class="val" style="font-size:6.6px;fill:#d97706">20.2% Raw (z=+18.4)</text>
+  <text x="482" y="251" class="axis" style="font-size:6.9px">Recursive 36x36 Strip</text>
+  <rect x="614" y="240" width="32" height="15" rx="2" fill="#7c3aed"/>
+  <text x="652" y="251" class="val" style="font-size:6.6px;fill:#7c3aed">20.7% Raw (z=+34.9)</text>
+  <line x1="482" y1="280" x2="882" y2="280" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="302" class="val" style="font-size:7.3px;fill:#0f172a">Top-5 Within-Folio Transitions Inside Top50-&gt;Top50:</text>
+  <text x="490" y="322" class="axis" style="font-size:6.8px;fill:#1e293b">• -r -&gt; i- obs=228 (wf_exp= 88.1) -&gt; lift=2.59x (0.0163b)</text>
+  <text x="490" y="342" class="axis" style="font-size:6.8px;fill:#1e293b">• -e -&gt; e- obs=625 (wf_exp=479.6) -&gt; lift=1.30x (0.0124b)</text>
+  <text x="490" y="362" class="axis" style="font-size:6.8px;fill:#1e293b">• -s -&gt; i- obs=136 (wf_exp= 43.9) -&gt; lift=3.10x (0.0116b)</text>
+  <text x="490" y="382" class="axis" style="font-size:6.8px;fill:#1e293b">• -a -&gt; d- obs=327 (wf_exp=241.3) -&gt; lift=1.35x (0.0075b)</text>
+  <text x="490" y="402" class="axis" style="font-size:6.8px;fill:#1e293b">• -l -&gt; d- obs=192 (wf_exp=124.6) -&gt; lift=1.54x (0.0062b)</text>
+  <line x1="482" y1="422" x2="882" y2="422" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="444" class="axis" style="font-size:6.8px;fill:#0f172a">• Core seam is NOT rare-affix leftovers: Top50-&gt;Top50 hits 29.1% (z=+36.6).</text>
+  <text x="482" y="462" class="axis" style="font-size:6.8px;fill:#0f172a">• Driven by -r/-s-&gt;i- (2.6-3.1x) &amp; -e-&gt;e- (0 plaintext words claimed).</text>
+  <text x="28" y="504" class="note">v15.175.0 (Exp926-928): 35x Compound Rate + 3.93x Atomic Topic, Strict Interior 1.54x &amp; True Top-50 Carrier Seam.</text>
+</svg>

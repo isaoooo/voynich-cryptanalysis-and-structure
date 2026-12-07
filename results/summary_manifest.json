@@ -1,5 +1,5 @@
 {
-  "version": "15.174.0",
+  "version": "15.175.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1113,6 +1113,9 @@
     "exp922_post_reset_plaintext_words": 0,
     "exp923_pure_core_wf_inline_pct": 25.1,
     "exp924_rare_lev2plus_w0_or": 3.51,
-    "exp925_closest_model_d4d": 2.371
+    "exp925_closest_model_d4d": 2.371,
+    "exp926_stars_atomic_rare_ratio": 3.933,
+    "exp927_stars_strict_interior_ratio": 1.541,
+    "exp928_top50_only_wf_mi_pct": 29.1
   }
 }

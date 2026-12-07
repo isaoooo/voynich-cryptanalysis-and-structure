@@ -1,0 +1,95 @@
+{
+  "experiment": "Exp928_WithinFolio_25pct_Core_Seam_Affix_vs_Top50_Carrier",
+  "within_folio_ablations": {
+    "00_Raw_WF": {
+      "n_pairs": 30707,
+      "raw_mi": 0.19481,
+      "wf_null_mi": 0.01003,
+      "wf_excess_mi": 0.18477,
+      "wf_z": 265.14,
+      "wf_p": 0.0196,
+      "pct_of_raw_wf_mi": 100.0
+    },
+    "01_Core18_All": {
+      "n_pairs": 30707,
+      "raw_mi": 0.06538,
+      "wf_null_mi": 0.01927,
+      "wf_excess_mi": 0.04611,
+      "wf_z": 42.74,
+      "wf_p": 0.0196,
+      "pct_of_raw_wf_mi": 25.0
+    },
+    "02_Core18_Top50_Only": {
+      "n_pairs": 19197,
+      "raw_mi": 0.07283,
+      "wf_null_mi": 0.01914,
+      "wf_excess_mi": 0.05369,
+      "wf_z": 36.6,
+      "wf_p": 0.0196,
+      "pct_of_raw_wf_mi": 29.1
+    },
+    "03_Core18_Rare_Involved": {
+      "n_pairs": 11510,
+      "raw_mi": 0.07081,
+      "wf_null_mi": 0.03348,
+      "wf_excess_mi": 0.03732,
+      "wf_z": 18.44,
+      "wf_p": 0.0196,
+      "pct_of_raw_wf_mi": 20.2
+    },
+    "04_Core36_Recursive": {
+      "n_pairs": 30707,
+      "raw_mi": 0.05755,
+      "wf_null_mi": 0.01932,
+      "wf_excess_mi": 0.03824,
+      "wf_z": 34.86,
+      "wf_p": 0.0196,
+      "pct_of_raw_wf_mi": 20.7
+    }
+  },
+  "top_wf_transitions_top50_only": [
+    {
+      "pair": "-r -> i-",
+      "obs": 228,
+      "wf_exp": 88.1,
+      "wf_lift": 2.588,
+      "wf_contrib_bits": 0.01629
+    },
+    {
+      "pair": "-e -> e-",
+      "obs": 625,
+      "wf_exp": 479.6,
+      "wf_lift": 1.303,
+      "wf_contrib_bits": 0.01244
+    },
+    {
+      "pair": "-s -> i-",
+      "obs": 136,
+      "wf_exp": 43.9,
+      "wf_lift": 3.101,
+      "wf_contrib_bits": 0.01157
+    },
+    {
+      "pair": "-a -> d-",
+      "obs": 327,
+      "wf_exp": 241.3,
+      "wf_lift": 1.355,
+      "wf_contrib_bits": 0.00747
+    },
+    {
+      "pair": "-l -> d-",
+      "obs": 192,
+      "wf_exp": 124.6,
+      "wf_lift": 1.541,
+      "wf_contrib_bits": 0.00624
+    },
+    {
+      "pair": "-e -> t-",
+      "obs": 237,
+      "wf_exp": 169.6,
+      "wf_lift": 1.397,
+      "wf_contrib_bits": 0.00596
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

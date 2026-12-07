@@ -546,6 +546,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (920, 923, "derived_from", "[Hole L4-2/L3-1] Within-folio demeaning restores pure-core line-wrap reset to NULL (p=0.157, -e->e- wrap 0.902x), while a true 25.1% (z=+46.2) local core seam survives inside single folios"),
     (921, 924, "derived_from", "[Hole L4-1/L4-2] Dissects bimodal core: Rare Lev>=2 (10.3%, 4.77c vs Top-50 1.28c) packs W_0 (26.5%, OR=3.51), W_last (21.0%, OR=2.44), Line-0 (37.1%, OR=3.06) & clusters Rare->Rare (OR=1.41)"),
     (921, 925, "derived_from", "[Hole L3-1/L4-1] 5-model encoding showdown on bimodal core: Cappelli 3-char abbrev (d4D=5.74), Nomenclator (4.20) & 75% Template (9.31) fail; Lossy 50-Class + Noise is #1 (d4D=2.37) yet still trails MS 408"),
+    (924, 926, "derived_from", "[Hole L4-1/L4-2] 45.9% of MS 408 Rare Lev>=2 core types (54.3% toks) are Top-100 2-part compounds (35x Latin 1.3%), yet the strictly indivisible atomic half surges to 3.933x (p=0.0033) in Stars"),
+    (924, 927, "derived_from", "[Hole L4-1] Deleting 100% of Line 0, W_0 & W_last still leaves 1.541x (p=0.0033) Stars topic cohesion strictly in interior body words, plus cross-slot Edge(Pi)<->Interior(Pj) bridging (1.310x, p=0.0066)"),
+    (923, 928, "derived_from", "[Hole L4-2/L3-1] Exp923 within-folio 25% core seam is NOT residual rare affixes: Top50->Top50 pairs alone hit 29.1% (z=+36.6, -r/-s->i- 2.6-3.1x) and recursive 36x36 stripping still retains 20.7%"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

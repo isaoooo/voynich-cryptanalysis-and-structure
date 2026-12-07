@@ -1,0 +1,74 @@
+{
+  "experiment": "Exp926_Rare_Lev2plus_Compound_Decomposition_and_Stars_Cohesion",
+  "ms408_decomposition": {
+    "total_rare_lev2plus": {
+      "n_types": 2118,
+      "n_tokens": 3584
+    },
+    "Top50_ge2_exact_AB": {
+      "n_types": 183,
+      "type_pct": 8.64,
+      "n_tokens": 655,
+      "token_pct": 18.28
+    },
+    "Top100_ge2_exact_AB": {
+      "n_types": 656,
+      "type_pct": 30.97,
+      "n_tokens": 1561,
+      "token_pct": 43.55
+    },
+    "Top100_ge2_AB_or_A1B": {
+      "n_types": 973,
+      "type_pct": 45.94,
+      "n_tokens": 1945,
+      "token_pct": 54.27
+    },
+    "Strictly_Atomic_NonComp": {
+      "n_types": 1145,
+      "type_pct": 54.06,
+      "n_tokens": 1639,
+      "token_pct": 45.73
+    }
+  },
+  "latin_decomposition": {
+    "total_rare_lev2plus": {
+      "n_types": 4210,
+      "n_tokens": 18245
+    },
+    "Top50_ge2_exact_AB": {
+      "type_pct": 0.33,
+      "token_pct": 0.7
+    },
+    "Top100_ge2_AB_or_A1B": {
+      "type_pct": 1.31,
+      "token_pct": 2.57
+    }
+  },
+  "stars_cohesion_by_class": {
+    "All_Rare_Lev2plus": {
+      "n_folios": 25,
+      "n_same_pairs": 1624,
+      "same_jaccard": 0.00753,
+      "cross_jaccard": 0.00284,
+      "ratio": 2.653,
+      "perm_p": 0.0033
+    },
+    "Compounds_Top100_AB_or_A1B": {
+      "n_folios": 25,
+      "n_same_pairs": 1280,
+      "same_jaccard": 0.0101,
+      "cross_jaccard": 0.00416,
+      "ratio": 2.425,
+      "perm_p": 0.0033
+    },
+    "Strictly_Atomic_NonComp": {
+      "n_folios": 25,
+      "n_same_pairs": 1184,
+      "same_jaccard": 0.00759,
+      "cross_jaccard": 0.00193,
+      "ratio": 3.933,
+      "perm_p": 0.0033
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}
