@@ -503,6 +503,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (849, 881, "narrows", "[Hole L2-1] Pharma f88r-f102v Same-Block Label->Prose 1-to-1 test: exact-word (1.85% vs 4.09%, p=0.985) & L->R order (r=+0.099) are NULL; weak peeled-stem overlap (+3.83pp, p=0.018)"),
     (854, 882, "refutes", "[Hole L3-2] Mid-line illustration collision (<->, n=596) refutes passive continuous Vorlage copying: seam resets to 0.5% (p=0.471), pre-gap shrinks (4.359c vs 4.963c p=1.1e-16) with -y_bare 23.15% (OR=2.39), post-gap W0 surges 3.89x (p=4.6e-16)"),
     (869, 883, "refutes", "[Hole L3-1] 4-mechanism discriminative elimination: M1 Memoryless Table fails D2 (1.87 vs 0.24), M2 Self-Citation fails D1 (+16.1pp vs +2.5pp), M3 Cardan Grille fails D3 (0.22 vs 0.88); M4 Latin matches D2/D3 (0.26/0.91) but misses D1 (+0.15pp)"),
+    (881, 884, "derived_from", "[Hole L2-1 Resolution] Pharma label->prose stem overlap survives dropping Top-20 (1.61x, p=0.036; folio 1.45x p=0.007) & Top-50 rare stems (1.97x, p=0.048; CurA-only folio 1.65x p=0.016)"),
+    (882, 885, "derived_from", "[Hole L3-2 Deepening] Mid-line drawing gaps (<->) cut Left-vs-Right stem continuity in half vs unbroken lines (49.6% retention, p=0.0383; boundary same-stem 4.18% vs 6.44%)"),
+    (883, 886, "derived_from", "[Hole L3-1 Resolution] MS 408 adjacent-line Lev=1 echo is 64.9% 1-char stem mutation (+1.81pp z=+6.35) + 35.1% same-stem inflection (+0.98pp z=+4.88), BOTH dropping to zero at paragraph breaks (z=-0.75/-0.51)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

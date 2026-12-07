@@ -761,6 +761,9 @@ def sync_paper_numbers() -> Path:
     r881 = load("exp881_pharma_sameblock_and_samefolio_label_to_prose_1to1_test.json")
     r882 = load("exp882_illustration_collision_gap_and_shortline_physical_constraint_audit.json")
     r883 = load("exp883_4_competing_mechanisms_discriminative_elimination_audit.json")
+    r884 = load("exp884_pharma_stem_overlap_rare_content_vs_common_dialect_dissection.json")
+    r885 = load("exp885_illustration_gap_left_vs_right_stem_topic_continuity_test.json")
+    r886 = load("exp886_adjacent_line_lev1_echo_inflection_vs_stem_mutation_anatomy.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1689,6 +1692,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightEightOneStemExc}}{{{r881['same_block']['peeled_stem']['excess_pp']:+.2f}}}",
         f"\\newcommand{{\\ExpEightEightTwoGapRet}}{{{r882['seam_mi_across_gap']['across_gap_retention_pct']:.1f}}}",
         f"\\newcommand{{\\ExpEightEightThreeParaRatio}}{{{r883['results']['MS408_Real']['D2_cross_over_in_ratio']:.3f}}}",
+        f"\\newcommand{{\\ExpEightEightFourFolExc}}{{{r884['results']['02_Drop_Top20_Content']['same_folio']['excess_pp']:+.2f}}}",
+        f"\\newcommand{{\\ExpEightEightFiveGapRet}}{{{r885['all_stems']['stem_continuity_retention_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpEightEightSixMutShare}}{{{r886['ms408_in_para_diff_stem_share_pct']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

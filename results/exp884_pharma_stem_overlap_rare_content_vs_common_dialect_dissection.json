@@ -1,0 +1,116 @@
+{
+  "experiment": "Exp884_Pharma_Stem_Overlap_Rare_Content_vs_Common_Dialect_Dissection",
+  "n_blocks_all": 34,
+  "n_blocks_curA": 34,
+  "results": {
+    "01_All_Stems": {
+      "same_block": {
+        "n_label_tokens": 216,
+        "obs_pct": 30.09,
+        "null_pct": 26.13,
+        "excess_pp": 3.96,
+        "z": 2.32,
+        "p": 0.01998
+      },
+      "same_folio": {
+        "n_label_tokens": 241,
+        "obs_pct": 34.02,
+        "null_pct": 30.42,
+        "excess_pp": 3.6,
+        "z": 2.33,
+        "p": 0.01499
+      }
+    },
+    "02_Drop_Top20_Content": {
+      "same_block": {
+        "n_label_tokens": 158,
+        "obs_pct": 10.13,
+        "null_pct": 6.29,
+        "excess_pp": 3.84,
+        "z": 2.09,
+        "p": 0.03596
+      },
+      "same_folio": {
+        "n_label_tokens": 182,
+        "obs_pct": 15.93,
+        "null_pct": 11.02,
+        "excess_pp": 4.92,
+        "z": 2.76,
+        "p": 0.00699
+      }
+    },
+    "03_Drop_Top50_Rare": {
+      "same_block": {
+        "n_label_tokens": 130,
+        "obs_pct": 5.38,
+        "null_pct": 2.73,
+        "excess_pp": 2.66,
+        "z": 2.04,
+        "p": 0.04795
+      },
+      "same_folio": {
+        "n_label_tokens": 152,
+        "obs_pct": 9.21,
+        "null_pct": 5.69,
+        "excess_pp": 3.53,
+        "z": 2.39,
+        "p": 0.02098
+      }
+    },
+    "04_CurA_Only_AllStems": {
+      "same_block": {
+        "n_label_tokens": 216,
+        "obs_pct": 30.09,
+        "null_pct": 26.22,
+        "excess_pp": 3.87,
+        "z": 2.16,
+        "p": 0.02198
+      },
+      "same_folio": {
+        "n_label_tokens": 241,
+        "obs_pct": 34.02,
+        "null_pct": 30.54,
+        "excess_pp": 3.48,
+        "z": 2.29,
+        "p": 0.02198
+      }
+    },
+    "05_CurA_Only_DropTop20": {
+      "same_block": {
+        "n_label_tokens": 158,
+        "obs_pct": 10.13,
+        "null_pct": 6.33,
+        "excess_pp": 3.8,
+        "z": 2.06,
+        "p": 0.03796
+      },
+      "same_folio": {
+        "n_label_tokens": 182,
+        "obs_pct": 15.93,
+        "null_pct": 11.05,
+        "excess_pp": 4.88,
+        "z": 2.67,
+        "p": 0.00899
+      }
+    },
+    "06_CurA_Only_DropTop50": {
+      "same_block": {
+        "n_label_tokens": 130,
+        "obs_pct": 5.38,
+        "null_pct": 2.85,
+        "excess_pp": 2.54,
+        "z": 1.91,
+        "p": 0.06693
+      },
+      "same_folio": {
+        "n_label_tokens": 152,
+        "obs_pct": 9.21,
+        "null_pct": 5.59,
+        "excess_pp": 3.62,
+        "z": 2.49,
+        "p": 0.01598
+      }
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

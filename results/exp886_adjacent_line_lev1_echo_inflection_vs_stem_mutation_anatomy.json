@@ -1,0 +1,95 @@
+{
+  "experiment": "Exp886_AdjacentLine_Lev1_Echo_Inflection_vs_Stem_Mutation_Anatomy",
+  "ms408": {
+    "corpus": "MS408_Real",
+    "in_para": {
+      "n_first_occ": 21992,
+      "ClassA_SameStem_obs_pct": 5.12,
+      "ClassA_SameStem_ctrl_pct": 4.15,
+      "ClassA_excess_pp": 0.98,
+      "ClassA_z": 4.88,
+      "ClassB_DiffStem_obs_pct": 10.83,
+      "ClassB_DiffStem_ctrl_pct": 9.02,
+      "ClassB_excess_pp": 1.81,
+      "ClassB_z": 6.35
+    },
+    "cross_para": {
+      "n_first_occ": 282,
+      "ClassA_SameStem_obs_pct": 2.48,
+      "ClassA_SameStem_ctrl_pct": 3.19,
+      "ClassA_excess_pp": -0.71,
+      "ClassA_z": -0.51,
+      "ClassB_DiffStem_obs_pct": 4.61,
+      "ClassB_DiffStem_ctrl_pct": 6.03,
+      "ClassB_excess_pp": -1.42,
+      "ClassB_z": -0.75
+    },
+    "sample_ClassA": [
+      "shor->shol (st=o)",
+      "qokeol->okeol (st=e)",
+      "qokeol->okeol (st=e)",
+      "chekeey->chokeey (st=k)",
+      "qkeey->keey (st=k)",
+      "yteol->teol (st=te)",
+      "aiin->daiin (st=i)",
+      "okol->qokol (st=o)"
+    ],
+    "sample_ClassB": [
+      "qokeey->qoteey (e->t)",
+      "oteey->qoteey (e->t)",
+      "daiin->raiin (i->ra)",
+      "qokeol->qokeeol (e->ee)",
+      "shor->chor (o->r)",
+      "qokeody->qokeeody (eo->eeo)",
+      "chol->cheol (l->o)",
+      "cheol->ctheol (o->the)"
+    ]
+  },
+  "celsus_latin": {
+    "corpus": "Celsus_Latin",
+    "in_para": {
+      "n_first_occ": 23748,
+      "ClassA_SameStem_obs_pct": 0.28,
+      "ClassA_SameStem_ctrl_pct": 0.32,
+      "ClassA_excess_pp": -0.03,
+      "ClassA_z": -0.67,
+      "ClassB_DiffStem_obs_pct": 2.27,
+      "ClassB_DiffStem_ctrl_pct": 2.21,
+      "ClassB_excess_pp": 0.06,
+      "ClassB_z": 0.43
+    },
+    "cross_para": {
+      "n_first_occ": 283,
+      "ClassA_SameStem_obs_pct": 0.0,
+      "ClassA_SameStem_ctrl_pct": 0.0,
+      "ClassA_excess_pp": 0.0,
+      "ClassA_z": 0.0,
+      "ClassB_DiffStem_obs_pct": 0.71,
+      "ClassB_DiffStem_ctrl_pct": 2.12,
+      "ClassB_excess_pp": -1.41,
+      "ClassB_z": -1.42
+    },
+    "sample_ClassA": [
+      "quae->quas (st=ua)",
+      "eorum->horum (st=oru)",
+      "quae->quam (st=ua)",
+      "quam->suam (st=ua)",
+      "corpore->corpora (st=rpo)",
+      "alia->alii (st=li)",
+      "ipsam->ipsas (st=psa)",
+      "aliquid->aliquis (st=iqu)"
+    ],
+    "sample_ClassB": [
+      "hos->nos (hos->nos)",
+      "ut->et (ut->et)",
+      "et->ex (et->ex)",
+      "ab->ad (ab->ad)",
+      "et->est (et->est)",
+      "nos->eos (nos->eos)",
+      "medicina->medicinam (dici->dicin)",
+      "ut->et (ut->et)"
+    ]
+  },
+  "ms408_in_para_diff_stem_share_pct": 64.9,
+  "historical_plaintext_words_claimed": 0
+}

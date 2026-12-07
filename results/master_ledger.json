@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 883,
+  "n_experiments_indexed": 886,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -701,7 +701,7 @@
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877/880/883が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877/880/883/886が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
     }
   ],
   "experiments": [
@@ -25019,6 +25019,76 @@
       "status_reason": "Falsification / elimination test",
       "title": "Exp883_4_Competing_Mechanisms_Discriminative_Elimination_Audit",
       "headline": "Exp883 ([Hole L3-1]): Head-to-Head Elimination of 4 Competing Historical/ Physical Mechanisms on 3 Discriminative Metrics Where They DISAGREE",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 884,
+      "exp_id": "Exp884",
+      "script": "src/exp884_pharma_stem_overlap_rare_content_vs_common_dialect_dissection.py",
+      "result_json": "results/exp884_pharma_stem_overlap_rare_content_vs_common_dialect_dissection.json",
+      "figure": "Fig. 281",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp884_Pharma_Stem_Overlap_Rare_Content_vs_Common_Dialect_Dissection",
+      "headline": "Exp884 ([Hole L2-1 Resolution]): Dissecting Pharma's +3.83pp Peeled-Stem Label->Prose Overlap — Rare Content Stems vs High-Freq/Dialect Artifact",
+      "fdr_tests": [
+        {
+          "test_id": "exp884_pharma_samefolio_notop20_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00699,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp884_pharma_samefolio_cura_notop50_perm",
+          "role": "positive_claim",
+          "raw_p": 0.01598,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 885,
+      "exp_id": "Exp885",
+      "script": "src/exp885_illustration_gap_left_vs_right_stem_topic_continuity_test.py",
+      "result_json": "results/exp885_illustration_gap_left_vs_right_stem_topic_continuity_test.json",
+      "figure": "Fig. 281",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "null",
+      "status_reason": "Primary positive claim(s) did not survive BH-FDR < 0.05 (0/1)",
+      "title": "Exp885_Illustration_Gap_Left_vs_Right_Stem_Topic_Continuity_Test",
+      "headline": "Exp885 ([Hole L3-2 Deepening]): Does Topic/Stem Continuity Survive Across Mid-Line Illustration Collisions (<->) Even When Surface Seam Resets to 0.5%?",
+      "fdr_tests": [
+        {
+          "test_id": "exp885_gap_vs_unbroken_stem_continuity_mw",
+          "role": "positive_claim",
+          "raw_p": 0.03835,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 886,
+      "exp_id": "Exp886",
+      "script": "src/exp886_adjacent_line_lev1_echo_inflection_vs_stem_mutation_anatomy.py",
+      "result_json": "results/exp886_adjacent_line_lev1_echo_inflection_vs_stem_mutation_anatomy.json",
+      "figure": "Fig. 281",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp886_AdjacentLine_Lev1_Echo_Inflection_vs_Stem_Mutation_Anatomy",
+      "headline": "Exp886 ([Hole L3-1 Resolution]): Anatomy of MS 408's Adjacent-Line Lev==1 Echo (+2.49pp, z=+7.60) — Same-Stem Inflection vs 1-Char Stem Copy-Mutation",
       "fdr_tests": []
     }
   ]

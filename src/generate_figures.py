@@ -24949,6 +24949,90 @@ def build_fig280_exp881_883(r881: dict, r882: dict, r883: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig281_exp884_886(r884: dict, r885: dict, r886: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 281: Pharma Rare-Stem Label->Prose Bridge (Exp884), Stem Continuity Drop Across <-> Drawing Gaps (Exp885) & Adjacent-Line Lev=1 Inflection vs Stem-Mutation Anatomy (Exp886)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 281 — Pharma Rare-Stem Bridge (Exp884), Drawing &lt;-&gt; Stem Continuity (Exp885) &amp; Lev=1 Echo Anatomy (Exp886)</text>')
+    lines.append('  <text x="28" y="53" class="note">Pharma rare stems (Drop Top-50) STILL hit 2x chance (p=0.016-0.048); &lt;-&gt; halves stem continuity (p=0.038); Lev=1 echo is 65% stem-mutation &amp; resets at paragraphs!</text>')
+
+    # Panel A (Top-Left): Exp884 Pharma Rare-Stem Survival
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp884 [Hole L2-1]: Pharma Rare-Stem Overlap Survives!</text>')
+    ax0 = 152.0
+    res84 = r884["results"]
+    a_rows = [
+        ("All Stems (Blk)", res84["01_All_Stems"]["same_block"], "#0284c7"),
+        ("NoTop20 (Blk)", res84["02_Drop_Top20_Content"]["same_block"], "#059669"),
+        ("NoTop50 (Blk)", res84["03_Drop_Top50_Rare"]["same_block"], "#059669"),
+        ("CurA NoTop20 (Fol)", res84["05_CurA_Only_DropTop20"]["same_folio"], "#7c3aed"),
+        ("CurA NoTop50 (Fol)", res84["06_CurA_Only_DropTop50"]["same_folio"], "#7c3aed"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yc = 112 + idx * 27
+        lift = d["obs_pct"] / max(d["null_pct"], 0.1)
+        bw = min(max((lift / 2.2) * 76.0, 10.0), 76.0)
+        txt = f"{d['obs_pct']:.2f}% vs {d['null_pct']:.2f}% ({lift:.2f}x, +{d['excess_pp']:.2f}pp, p={d['p']:.4f})"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#059669">Rare Pharma label stems reappear ~2x chance in prose right below (diff affixes)!</text>')
+
+    # Panel B (Bottom-Left): Exp885 Stem Continuity Across <-> Gaps
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp885 [Hole L3-2]: Stem Continuity Drops ~50% Across &lt;-&gt;</text>')
+    bx0 = 152.0
+    a85 = r885["all_stems"]
+    b85 = r885["boundary_adjacent_pair"]
+    b_rows = [
+        ("Unbroken L&lt;-&gt;R", a85["unbroken_obs_jacc"] * 600, f"Jacc={a85['unbroken_obs_jacc']:.4f} vs Shuf {a85['unbroken_shuf_jacc']:.4f} (+{a85['unbroken_excess']:.4f}, p=0.043)", "#0284c7"),
+        ("Gap &lt;-&gt; L&lt;-&gt;R", a85["gap_obs_jacc"] * 600, f"Jacc={a85['gap_obs_jacc']:.4f} vs Shuf {a85['gap_shuf_jacc']:.4f} (Ret={a85['stem_continuity_retention_pct']}%, Gap&lt;Unb p=0.038)", "#d97706"),
+        ("Unb Adj Stem", b85["unbroken_same_stem_pct"] * 10, f"SameStem={b85['unbroken_same_stem_pct']:.2f}% | Lev&lt;=1={b85['unbroken_lev1_pct']:.2f}%", "#0284c7"),
+        ("Gap Adj Stem", b85["gap_same_stem_pct"] * 10, f"SameStem={b85['gap_same_stem_pct']:.2f}% | Lev&lt;=1={b85['gap_lev1_pct']:.2f}% (-35% drop!)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 326 + idx * 30
+        bw = min(max((rv / 100.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px">{txt}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.5px;fill:#d97706">Drawing gaps &lt;-&gt; reset seam to 0.5% AND cut stem continuity in half!</text>')
+
+    # Panel C (Right): Exp886 Adjacent-Line Lev=1 Inflection vs Stem-Mutation
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp886 [Hole L3-1]: Lev=1 Echo = 65% Stem-Mut &amp; Para-Bounded</text>')
+    cx0 = 602.0
+    m_in = r886["ms408"]["in_para"]
+    m_cr = r886["ms408"]["cross_para"]
+    l_in = r886["celsus_latin"]["in_para"]
+    c_rows = [
+        ("MS InPara: StemMut", m_in["ClassB_DiffStem_obs_pct"] * 6, f"ClassB DiffStem: {m_in['ClassB_DiffStem_obs_pct']:.2f}% vs {m_in['ClassB_DiffStem_ctrl_pct']:.2f}% (+{m_in['ClassB_excess_pp']:.2f}pp, z=+6.35!)", "#dc2626"),
+        ("MS InPara: Inflect", m_in["ClassA_SameStem_obs_pct"] * 6, f"ClassA SameStem: {m_in['ClassA_SameStem_obs_pct']:.2f}% vs {m_in['ClassA_SameStem_ctrl_pct']:.2f}% (+{m_in['ClassA_excess_pp']:.2f}pp, z=+4.88!)", "#0284c7"),
+        ("MS CrossPara: Mut", 8.0, f"ClassB CrossPara: {m_cr['ClassB_DiffStem_obs_pct']:.2f}% vs {m_cr['ClassB_DiffStem_ctrl_pct']:.2f}% ({m_cr['ClassB_excess_pp']:+.2f}pp, z=-0.75 ZERO!)", "#64748b"),
+        ("MS CrossPara: Infl", 8.0, f"ClassA CrossPara: {m_cr['ClassA_SameStem_obs_pct']:.2f}% vs {m_cr['ClassA_SameStem_ctrl_pct']:.2f}% ({m_cr['ClassA_excess_pp']:+.2f}pp, z=-0.51 ZERO!)", "#64748b"),
+        ("Latin InPara: Mut", l_in["ClassB_DiffStem_obs_pct"] * 6, f"Latin ClassB: {l_in['ClassB_DiffStem_obs_pct']:.2f}% vs {l_in['ClassB_DiffStem_ctrl_pct']:.2f}% (+0.06pp, z=+0.43 NULL)", "#94a3b8"),
+        ("Latin InPara: Infl", 8.0, f"Latin ClassA: {l_in['ClassA_SameStem_obs_pct']:.2f}% vs {l_in['ClassA_SameStem_ctrl_pct']:.2f}% (-0.03pp, z=-0.67 NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 118 + idx * 34
+        bw = min(max((rv / 100.0) * 76.0, 8.0), 76.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.3px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="336" x2="882" y2="336" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="360" class="subtitle" style="font-size:8.6px">What Just Moved Toward Layer 4:</text>')
+    lines.append('  <text x="482" y="384" class="val" style="font-size:6.9px;fill:#059669">• Pharma rare label stems DO bridge locally into prose below (2x)!</text>')
+    lines.append('  <text x="482" y="406" class="val" style="font-size:6.9px;fill:#dc2626">• Inside paragraphs, 65% of Lev=1 echo is 1-char stem mutation,</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:6.9px;fill:#1e293b">  yet BOTH stem-mutation &amp; inflection reset 100% at para breaks!</text>')
+    lines.append('  <text x="482" y="448" class="val" style="font-size:6.9px;fill:#b91c1c">• Confirmed historical plaintext words: 0.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.161.0 (Exp884-886): Pharma Rare-Stem Bridge (2x), &lt;-&gt; Continuity Drop &amp; Para-Bounded Stem-Mutation Echo (65%).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -25821,6 +25905,9 @@ def generate_figures() -> list[Path]:
     r881 = json.loads((RESULTS_DIR / "exp881_pharma_sameblock_and_samefolio_label_to_prose_1to1_test.json").read_text(encoding="utf-8"))
     r882 = json.loads((RESULTS_DIR / "exp882_illustration_collision_gap_and_shortline_physical_constraint_audit.json").read_text(encoding="utf-8"))
     r883 = json.loads((RESULTS_DIR / "exp883_4_competing_mechanisms_discriminative_elimination_audit.json").read_text(encoding="utf-8"))
+    r884 = json.loads((RESULTS_DIR / "exp884_pharma_stem_overlap_rare_content_vs_common_dialect_dissection.json").read_text(encoding="utf-8"))
+    r885 = json.loads((RESULTS_DIR / "exp885_illustration_gap_left_vs_right_stem_topic_continuity_test.json").read_text(encoding="utf-8"))
+    r886 = json.loads((RESULTS_DIR / "exp886_adjacent_line_lev1_echo_inflection_vs_stem_mutation_anatomy.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -26103,6 +26190,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig278_exp875_877_875exp_milestone_r1s_closed72_k4_and_wheel_rotation.svg", build_fig278_exp875_877(r875, r876, r877)),
         (FIGURES_DIR / "fig279_exp878_880_880exp_grand_milestone_k4_guilds_5scribe_rotation_and_10audit.svg", build_fig279_exp878_880(r878, r879, r880)),
         (FIGURES_DIR / "fig280_exp881_883_pharma_1to1_gap_collision_and_4mech_elimination.svg", build_fig280_exp881_883(r881, r882, r883)),
+        (FIGURES_DIR / "fig281_exp884_886_pharma_rare_stems_gap_continuity_and_lev1_anatomy.svg", build_fig281_exp884_886(r884, r885, r886)),
     ]
     written = []
     for path, content in outputs:

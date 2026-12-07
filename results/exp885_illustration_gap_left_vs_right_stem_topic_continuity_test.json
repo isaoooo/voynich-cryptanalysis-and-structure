@@ -1,0 +1,40 @@
+{
+  "experiment": "Exp885_Illustration_Gap_Left_vs_Right_Stem_Topic_Continuity_Test",
+  "all_stems": {
+    "n_gap_lines": 477,
+    "n_unbroken_lines": 401,
+    "gap_obs_jacc": 0.0826,
+    "gap_shuf_jacc": 0.0722,
+    "gap_excess": 0.0103,
+    "gap_vs_shuf_p": 0.09373,
+    "unbroken_obs_jacc": 0.1062,
+    "unbroken_shuf_jacc": 0.0854,
+    "unbroken_excess": 0.0209,
+    "unbroken_vs_shuf_p": 0.043366768901817475,
+    "gap_vs_unbroken_p": 0.03835,
+    "stem_continuity_retention_pct": 49.6
+  },
+  "content_no_top20": {
+    "n_gap_lines": 477,
+    "n_unbroken_lines": 401,
+    "gap_obs_jacc": 0.0065,
+    "gap_shuf_jacc": 0.004,
+    "gap_excess": 0.0025,
+    "gap_vs_shuf_p": 0.19924,
+    "unbroken_obs_jacc": 0.0142,
+    "unbroken_shuf_jacc": 0.0087,
+    "unbroken_excess": 0.0055,
+    "unbroken_vs_shuf_p": 0.49369682000746895,
+    "gap_vs_unbroken_p": 0.39229,
+    "stem_continuity_retention_pct": 45.2
+  },
+  "boundary_adjacent_pair": {
+    "gap_n": 502,
+    "gap_same_stem_pct": 4.18,
+    "gap_lev1_pct": 3.19,
+    "unbroken_n": 745,
+    "unbroken_same_stem_pct": 6.44,
+    "unbroken_lev1_pct": 5.5
+  },
+  "historical_plaintext_words_claimed": 0
+}

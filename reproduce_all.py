@@ -899,6 +899,9 @@ from exp880_880exp_grand_milestone_10_falsifications_and_108slot_master_summary 
 from exp881_pharma_sameblock_and_samefolio_label_to_prose_1to1_test import run_exp881
 from exp882_illustration_collision_gap_and_shortline_physical_constraint_audit import run_exp882
 from exp883_4_competing_mechanisms_discriminative_elimination_audit import run_exp883
+from exp884_pharma_stem_overlap_rare_content_vs_common_dialect_dissection import run_exp884
+from exp885_illustration_gap_left_vs_right_stem_topic_continuity_test import run_exp885
+from exp886_adjacent_line_lev1_echo_inflection_vs_stem_mutation_anatomy import run_exp886
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1809,6 +1812,9 @@ def main():
     r881 = run_exp881()
     r882 = run_exp882()
     r883 = run_exp883()
+    r884 = run_exp884()
+    r885 = run_exp885()
+    r886 = run_exp886()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2902,6 +2908,9 @@ def main():
             "exp881_pharma_sameblock_stem_exc_pp": r881["same_block"]["peeled_stem"]["excess_pp"],
             "exp882_across_gap_seam_ret_pct": r882["seam_mi_across_gap"]["across_gap_retention_pct"],
             "exp883_ms408_para_drop_ratio": r883["results"]["MS408_Real"]["D2_cross_over_in_ratio"],
+            "exp884_pharma_notop20_fol_exc_pp": r884["results"]["02_Drop_Top20_Content"]["same_folio"]["excess_pp"],
+            "exp885_gap_stem_continuity_ret_pct": r885["all_stems"]["stem_continuity_retention_pct"],
+            "exp886_inpara_diff_stem_share_pct": r886["ms408_in_para_diff_stem_share_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

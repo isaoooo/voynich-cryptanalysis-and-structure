@@ -1,5 +1,5 @@
 {
-  "version": "15.160.0",
+  "version": "15.161.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1071,6 +1071,9 @@
     "exp880_master_audit_pass_of_10": 10,
     "exp881_pharma_sameblock_stem_exc_pp": 3.83,
     "exp882_across_gap_seam_ret_pct": 0.5,
-    "exp883_ms408_para_drop_ratio": 0.243
+    "exp883_ms408_para_drop_ratio": 0.243,
+    "exp884_pharma_notop20_fol_exc_pp": 4.92,
+    "exp885_gap_stem_continuity_ret_pct": 49.6,
+    "exp886_inpara_diff_stem_share_pct": 64.9
   }
 }

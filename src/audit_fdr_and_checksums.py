@@ -809,6 +809,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r879 = load("exp879_blind_volvelle_rotation_cost_5scribes_and_non_eva_fsg.json")
     r881 = load("exp881_pharma_sameblock_and_samefolio_label_to_prose_1to1_test.json")
     r882 = load("exp882_illustration_collision_gap_and_shortline_physical_constraint_audit.json")
+    r884 = load("exp884_pharma_stem_overlap_rare_content_vs_common_dialect_dissection.json")
+    r885 = load("exp885_illustration_gap_left_vs_right_stem_topic_continuity_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2352,6 +2354,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp882_post_gap_w0_vs_interior_fisher", "positive_claim", float(r882["post_gap_w0_opener"]["p_vs_interior"])),
         ("exp882_pre_gap_word_len_shrink_mw", "positive_claim", float(r882["word_length"]["pre_vs_int_p"])),
         ("exp882_across_gap_seam_reset_null", "null_control", float(r882["seam_mi_across_gap"]["across_gap_p"])),
+        ("exp884_pharma_samefolio_notop20_perm", "positive_claim", float(r884["results"]["02_Drop_Top20_Content"]["same_folio"]["p"])),
+        ("exp884_pharma_samefolio_cura_notop50_perm", "positive_claim", float(r884["results"]["06_CurA_Only_DropTop50"]["same_folio"]["p"])),
+        ("exp885_gap_vs_unbroken_stem_continuity_mw", "positive_claim", float(r885["all_stems"]["gap_vs_unbroken_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

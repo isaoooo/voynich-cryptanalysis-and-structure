@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 883,
-  "n_edges": 1316,
+  "n_nodes": 886,
+  "n_edges": 1319,
   "status_counts": {
     "refuted": 46,
-    "supported": 737,
-    "null": 81,
+    "supported": 739,
+    "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1019,
+    "derived_from": 1022,
     "refutes": 21,
     "synthesizes": 236,
     "narrows": 40
@@ -29983,7 +29983,13 @@
           "relation": "narrows"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp884",
+          "exp_num": 884,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp882",
@@ -30006,7 +30012,13 @@
           "relation": "refutes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp885",
+          "exp_num": 885,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp883",
@@ -30027,6 +30039,83 @@
           "exp_id": "Exp869",
           "exp_num": 869,
           "relation": "refutes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp886",
+          "exp_num": 886,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp884",
+      "exp_num": 884,
+      "title": "Exp884_Pharma_Stem_Overlap_Rare_Content_vs_Common_Dialect_Dissection",
+      "headline": "Exp884 ([Hole L2-1 Resolution]): Dissecting Pharma's +3.83pp Peeled-Stem Label->Prose Overlap — Rare Content Stems vs High-Freq/Dialect Artifact",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 281",
+      "script": "src/exp884_pharma_stem_overlap_rare_content_vs_common_dialect_dissection.py",
+      "parents": [
+        {
+          "exp_id": "Exp881",
+          "exp_num": 881,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp885",
+      "exp_num": 885,
+      "title": "Exp885_Illustration_Gap_Left_vs_Right_Stem_Topic_Continuity_Test",
+      "headline": "Exp885 ([Hole L3-2 Deepening]): Does Topic/Stem Continuity Survive Across Mid-Line Illustration Collisions (<->) Even When Surface Seam Resets to 0.5%?",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "null",
+      "status_reason": "Primary positive claim(s) did not survive BH-FDR < 0.05 (0/1)",
+      "figure": "Fig. 281",
+      "script": "src/exp885_illustration_gap_left_vs_right_stem_topic_continuity_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp882",
+          "exp_num": 882,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp886",
+      "exp_num": 886,
+      "title": "Exp886_AdjacentLine_Lev1_Echo_Inflection_vs_Stem_Mutation_Anatomy",
+      "headline": "Exp886 ([Hole L3-1 Resolution]): Anatomy of MS 408's Adjacent-Line Lev==1 Echo (+2.49pp, z=+7.60) — Same-Stem Inflection vs 1-Char Stem Copy-Mutation",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 281",
+      "script": "src/exp886_adjacent_line_lev1_echo_inflection_vs_stem_mutation_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp883",
+          "exp_num": 883,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -41875,6 +41964,33 @@
       "target_num": 880,
       "relation": "synthesizes",
       "note": "880-Exp Grand Milestone 10/10 master falsification & confirmation audit (4/4 alternatives refuted + 6/6 Track A+B core pillars confirmed; 0 plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp881",
+      "target": "Exp884",
+      "source_num": 881,
+      "target_num": 884,
+      "relation": "derived_from",
+      "note": "[Hole L2-1 Resolution] Pharma label->prose stem overlap survives dropping Top-20 (1.61x, p=0.036; folio 1.45x p=0.007) & Top-50 rare stems (1.97x, p=0.048; CurA-only folio 1.65x p=0.016)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp882",
+      "target": "Exp885",
+      "source_num": 882,
+      "target_num": 885,
+      "relation": "derived_from",
+      "note": "[Hole L3-2 Deepening] Mid-line drawing gaps (<->) cut Left-vs-Right stem continuity in half vs unbroken lines (49.6% retention, p=0.0383; boundary same-stem 4.18% vs 6.44%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp883",
+      "target": "Exp886",
+      "source_num": 883,
+      "target_num": 886,
+      "relation": "derived_from",
+      "note": "[Hole L3-1 Resolution] MS 408 adjacent-line Lev=1 echo is 64.9% 1-char stem mutation (+1.81pp z=+6.35) + 35.1% same-stem inflection (+0.98pp z=+4.88), BOTH dropping to zero at paragraph breaks (z=-0.75/-0.51)",
       "evidence_source": "curated"
     }
   ]
