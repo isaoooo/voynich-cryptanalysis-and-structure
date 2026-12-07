@@ -1,0 +1,56 @@
+{
+  "experiment": "Exp802_1420CE_Julian_Calendar_Solstice_Shift_Bootstrap_Phase_Audit",
+  "n_boot": 5000,
+  "peaks_and_ci95": {
+    "D1_Va": {
+      "peak_deg": 84.3,
+      "ci95_lo": 72.1,
+      "ci95_hi": 97.8,
+      "se_deg": 6.5
+    },
+    "D6_Edy_inv": {
+      "peak_deg": 84.8,
+      "ci95_lo": 64.4,
+      "ci95_hi": 106.5,
+      "se_deg": 10.7
+    },
+    "Joint_Solstice": {
+      "peak_deg": 84.5,
+      "ci95_lo": 72.8,
+      "ci95_hi": 96.9,
+      "se_deg": 6.2
+    }
+  },
+  "calendar_hypotheses": {
+    "H1_Galenic_Heat_45deg": {
+      "target_deg": 45.0,
+      "offset_from_obs_deg": -39.5,
+      "inside_joint_95ci": false,
+      "two_sided_boot_p": 0.0002
+    },
+    "H2_1420CE_Julian_CivilMonth_72deg": {
+      "target_deg": 72.0,
+      "offset_from_obs_deg": -12.5,
+      "inside_joint_95ci": false,
+      "two_sided_boot_p": 0.043
+    },
+    "H3_Modern_Gregorian_CivilMonth_81deg": {
+      "target_deg": 81.0,
+      "offset_from_obs_deg": -3.5,
+      "inside_joint_95ci": true,
+      "two_sided_boot_p": 0.5645
+    },
+    "H4_Tropical_Zodiac_Solstice_90deg": {
+      "target_deg": 90.0,
+      "offset_from_obs_deg": 5.5,
+      "inside_joint_95ci": true,
+      "two_sided_boot_p": 0.3725
+    },
+    "H5_Ambient_Weather_Lag30_120deg": {
+      "target_deg": 120.0,
+      "offset_from_obs_deg": 35.5,
+      "inside_joint_95ci": false,
+      "two_sided_boot_p": 0.0002
+    }
+  }
+}

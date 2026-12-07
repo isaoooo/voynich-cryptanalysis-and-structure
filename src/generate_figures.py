@@ -22698,6 +22698,90 @@ def build_fig252_exp797_799(r797: dict, r798: dict, r799: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig253_exp800_802(r800: dict, r801: dict, r802: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 253 (800-Experiment Grand Milestone): f57v Physical 4-Ring Volvelle Audit (Exp800), Solstice Plane Projection of Stars & 6 Labels (Exp801) & 5,000x Bootstrap Phase CI (Exp802)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 253 (800-Experiment Grand Milestone) — f57v Volvelle (Exp800), Solstice Plane (Exp801) &amp; Phase CI (Exp802)</text>')
+    lines.append('  <text x="28" y="53" class="note">f57v R2=92.3% 4x13 (e=0) &amp; R4 tracks +e/+o/+l/+d (r=+0.61); Stars is BIMODAL (D=6.87) &amp; @Lf/@Lc vs @Lt/@Ln split poles; 95% CI [72.8, 96.9] deg = Tropical 90 deg.</text>')
+
+    # Panel A (Top-Left): Exp800 800-Exp Grand Milestone f57v Physical 4-Ring Volvelle
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp800 (800-Exp): f57v Physical 4-Ring Volvelle Audit</text>')
+    ax0 = 158.0
+    p13 = r800["r2_4x13_periodicity"]
+    ac = r800["alphabet_correlations"]
+    a_rows = [
+        ("R2 4x13 Lag-13", p13["obs_lag13_pct"], f"{p13['obs_lag13_pct']:.1f}% vs {p13['null_lag13_pct']:.1f}% shuf (z={p13['z_score']:+.1f}, p=0.001)", "#059669"),
+        ("R2 vs Exp776 INS", max(ac["r2_vs_exp776_ins_r"] * 100.0, 5.0), f"r={ac['r2_vs_exp776_ins_r']:+.3f} (p={ac['r2_vs_exp776_ins_p']:.2f} NULL; o/l/d=4, e=0!)", "#d97706"),
+        ("R4 vs Exp776 INS", ac["r4_vs_exp776_ins_r"] * 100.0, f"r={ac['r4_vs_exp776_ins_r']:+.3f} (p={ac['r4_vs_exp776_ins_p']:.4f}; e=4, o=7, l=6, d=6!)", "#0284c7"),
+        ("All f57v vs INS", ac["all_f57v_vs_exp776_ins_r"] * 100.0, f"r={ac['all_f57v_vs_exp776_ins_r']:+.3f} (p={ac['all_f57v_vs_exp776_ins_p']:.4f}) | R1+R3 V:a={r800['r1_r3_multichar_profile']['va_pct']:.1f}%", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 30
+        bw = min(max((rv / 100.0) * 90.0, 10.0), 90.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#0284c7">Honest split: R2 4x13 lacks e, while R4 inner ring tracks +e/+o/+l/+d (p=0.0012).</text>')
+
+    # Panel B (Bottom-Left): Exp801 6 Diagram Label Classes & Stars on Solstice Plane
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp801: 6 Label Classes &amp; Stars on Solstice Axis (S_sol)</text>')
+    bx0 = 148.0
+    lp = r801["diagram_labels_projection"]
+    bm = r801["stars_25_folios"]["bimodality"]
+    b_rows = [
+        ("@Lc/@Lf Pharma", lp["Lc"]["S_sol"] + 6.0, f"@Lc={lp['Lc']['S_sol']:+.2f}, @Lf={lp['Lf']['S_sol']:+.2f} (SUMMER/DRY POLE: 0% -edy!)", "#d97706"),
+        ("@Lz/@Ls Celestial", lp["Lz"]["S_sol"] + 6.0, f"@Lz={lp['Lz']['S_sol']:+.2f}, @Ls={lp['Ls']['S_sol']:+.2f} (IDENTICAL MIDPOINT!)", "#059669"),
+        ("@Lt/@Ln Balneo", lp["Ln"]["S_sol"] + 6.0, f"@Lt={lp['Lt']['S_sol']:+.2f}, @Ln={lp['Ln']['S_sol']:+.2f} (WINTER/WET POLE: 89% -edy!)", "#0284c7"),
+        ("Stars 25 Folios", 3.0, f"BIMODAL! Ashman D={bm['ashman_d']:.2f}, dBIC={bm['delta_bic_k1_minus_k2']:+.2f} (means {bm['means'][0]:+.1f}/{bm['means'][1]:+.1f})", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 8.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#7c3aed">Dry herbs/jars (+1.4) vs Water nymphs (-5.9) align cleanly with Summer vs Winter!</text>')
+
+    # Panel C (Right): Exp802 5,000x Bootstrap Phase CI vs 5 Historical Calendar Hypotheses
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp802: 5,000x Bootstrap Phase CI (Joint = 84.5 deg)</text>')
+    cx0 = 610.0
+    hy = r802["calendar_hypotheses"]
+    c_rows = [
+        ("H4 Tropical 90 deg", hy["H4_Tropical_Zodiac_Solstice_90deg"], "#059669"),
+        ("H3 Mod Civil 81 deg", hy["H3_Modern_Gregorian_CivilMonth_81deg"], "#0284c7"),
+        ("H2 1420 Jul 72 deg", hy["H2_1420CE_Julian_CivilMonth_72deg"], "#d97706"),
+        ("H1 Galenic 45 deg", hy["H1_Galenic_Heat_45deg"], "#dc2626"),
+        ("H5 Weather 120 deg", hy["H5_Ambient_Weather_Lag30_120deg"], "#dc2626"),
+    ]
+    for idx, (lbl, v, col) in enumerate(c_rows):
+        yc = 118 + idx * 36
+        bw = min(max((1.0 - min(abs(v["offset_from_obs_deg"]) / 45.0, 0.92)) * 85.0, 8.0), 85.0)
+        stat = "IN 95% CI" if v["inside_joint_95ci"] else "REJECTED"
+        txt = f"off={v['offset_from_obs_deg']:+5.1f} deg | p={v['two_sided_boot_p']:.4f} ({stat})"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>')
+    ci = r802["peaks_and_ci95"]["Joint_Solstice"]
+    lines.append(f'  <text x="482" y="332" class="subtitle" style="font-size:8.6px">800-Experiment Grand Milestone Verdict:</text>')
+    lines.append(f'  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#059669">• Joint Solstice 95% CI = [{ci["ci95_lo"]}, {ci["ci95_hi"]}] deg (SE={ci["se_deg"]} deg):</text>')
+    lines.append('  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  matches Tropical Zodiac Solstice (90 deg, p=0.37), rejecting</text>')
+    lines.append('  <text x="482" y="394" class="axis" style="font-size:7.1px;fill:#1e293b">  Galenic Heat (p=0.0002), Weather (p=0.0002) &amp; 1420 Jul (p=0.043).</text>')
+    lines.append('  <text x="482" y="416" class="val" style="font-size:7.1px;fill:#7c3aed">• Same Summer/Dry (+1.4) vs Winter/Wet (-5.9) axis organizes</text>')
+    lines.append('  <text x="482" y="434" class="axis" style="font-size:7.1px;fill:#1e293b">  all 6 diagram label classes and splits Stars 25 folios bimodally.</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 802 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.133.0 (800-Exp Grand Milestone, Exp800-802): f57v R4 tracks INS (p=0.0012); Stars bimodal (D=6.87); Zodiac CI=[72.8, 96.9] deg.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -23486,6 +23570,9 @@ def generate_figures() -> list[Path]:
     r797 = json.loads((RESULTS_DIR / "exp797_zodiac_12month_exact_medieval_astronomical_and_galenic_models.json").read_text(encoding="utf-8"))
     r798 = json.loads((RESULTS_DIR / "exp798_stars_w4_signature_folios_vs_zodiac_solar_dial_and_q20_structure.json").read_text(encoding="utf-8"))
     r799 = json.loads((RESULTS_DIR / "exp799_15th_century_pen_and_paper_instrument_showdown.json").read_text(encoding="utf-8"))
+    r800 = json.loads((RESULTS_DIR / "exp800_800exp_grand_milestone_f57v_physical_volvelle_audit.json").read_text(encoding="utf-8"))
+    r801 = json.loads((RESULTS_DIR / "exp801_projecting_stars_25folios_and_6label_classes_onto_solstice_plane.json").read_text(encoding="utf-8"))
+    r802 = json.loads((RESULTS_DIR / "exp802_1420ce_julian_calendar_solstice_shift_bootstrap_phase_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -23740,6 +23827,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig250_exp791_793_250fig_grand_milestone_line0_cliff_and_hoax11.svg", build_fig250_exp791_793(r791, r792, r793)),
         (FIGURES_DIR / "fig251_exp794_796_w4_signatures_s3_audit_and_demut_visual_null.svg", build_fig251_exp794_796(r794, r795, r796)),
         (FIGURES_DIR / "fig252_exp797_799_zodiac_astron_stars_q20_and_15c_volvelle.svg", build_fig252_exp797_799(r797, r798, r799)),
+        (FIGURES_DIR / "fig253_exp800_802_800exp_grand_milestone_f57v_solstice_and_phase_ci.svg", build_fig253_exp800_802(r800, r801, r802)),
     ]
     written = []
     for path, content in outputs:

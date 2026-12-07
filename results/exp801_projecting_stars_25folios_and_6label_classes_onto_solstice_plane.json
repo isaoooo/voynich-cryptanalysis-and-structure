@@ -1,0 +1,235 @@
+{
+  "experiment": "Exp801_Projecting_Stars_25Folios_and_6Label_Classes_onto_Solstice_Plane",
+  "zodiac_calibration": {
+    "spearman_r": 0.8491,
+    "p": 0.00047516337921597185
+  },
+  "stars_25_folios": {
+    "n": 25,
+    "min_s_sol": -5.43,
+    "max_s_sol": 0.89,
+    "mean_s_sol": -3.1,
+    "bimodality": {
+      "bic_k1": 92.57,
+      "bic_k2": 85.09,
+      "delta_bic_k1_minus_k2": 7.48,
+      "ashman_d": 6.867,
+      "means": [
+        -3.43,
+        0.66
+      ],
+      "bimodal_supported": true
+    },
+    "folios": [
+      {
+        "folio": "f58r",
+        "D1_va": 89.3,
+        "D6_edy": 6.5,
+        "S_sol": 0.891
+      },
+      {
+        "folio": "f58v",
+        "D1_va": 81.2,
+        "D6_edy": 8.2,
+        "S_sol": 0.439
+      },
+      {
+        "folio": "f103r",
+        "D1_va": 40.1,
+        "D6_edy": 39.5,
+        "S_sol": -3.565
+      },
+      {
+        "folio": "f103v",
+        "D1_va": 42.8,
+        "D6_edy": 35.5,
+        "S_sol": -3.16
+      },
+      {
+        "folio": "f104r",
+        "D1_va": 63.2,
+        "D6_edy": 40.0,
+        "S_sol": -2.68
+      },
+      {
+        "folio": "f104v",
+        "D1_va": 45.3,
+        "D6_edy": 42.9,
+        "S_sol": -3.614
+      },
+      {
+        "folio": "f105r",
+        "D1_va": 40.9,
+        "D6_edy": 42.7,
+        "S_sol": -3.772
+      },
+      {
+        "folio": "f105v",
+        "D1_va": 65.2,
+        "D6_edy": 37.8,
+        "S_sol": -2.438
+      },
+      {
+        "folio": "f106r",
+        "D1_va": 58.5,
+        "D6_edy": 58.3,
+        "S_sol": -4.248
+      },
+      {
+        "folio": "f106v",
+        "D1_va": 66.9,
+        "D6_edy": 53.1,
+        "S_sol": -3.518
+      },
+      {
+        "folio": "f107r",
+        "D1_va": 66.3,
+        "D6_edy": 32.8,
+        "S_sol": -2.014
+      },
+      {
+        "folio": "f107v",
+        "D1_va": 65.3,
+        "D6_edy": 35.7,
+        "S_sol": -2.269
+      },
+      {
+        "folio": "f108r",
+        "D1_va": 39.6,
+        "D6_edy": 64.0,
+        "S_sol": -5.434
+      },
+      {
+        "folio": "f108v",
+        "D1_va": 39.0,
+        "D6_edy": 44.5,
+        "S_sol": -3.991
+      },
+      {
+        "folio": "f111r",
+        "D1_va": 37.8,
+        "D6_edy": 43.0,
+        "S_sol": -3.919
+      },
+      {
+        "folio": "f111v",
+        "D1_va": 59.9,
+        "D6_edy": 37.4,
+        "S_sol": -2.62
+      },
+      {
+        "folio": "f112r",
+        "D1_va": 43.8,
+        "D6_edy": 49.0,
+        "S_sol": -4.135
+      },
+      {
+        "folio": "f112v",
+        "D1_va": 51.2,
+        "D6_edy": 46.5,
+        "S_sol": -3.647
+      },
+      {
+        "folio": "f113r",
+        "D1_va": 56.4,
+        "D6_edy": 36.1,
+        "S_sol": -2.654
+      },
+      {
+        "folio": "f113v",
+        "D1_va": 63.0,
+        "D6_edy": 35.7,
+        "S_sol": -2.361
+      },
+      {
+        "folio": "f114r",
+        "D1_va": 61.7,
+        "D6_edy": 55.3,
+        "S_sol": -3.892
+      },
+      {
+        "folio": "f114v",
+        "D1_va": 57.6,
+        "D6_edy": 51.0,
+        "S_sol": -3.731
+      },
+      {
+        "folio": "f115r",
+        "D1_va": 48.6,
+        "D6_edy": 52.9,
+        "S_sol": -4.236
+      },
+      {
+        "folio": "f115v",
+        "D1_va": 44.1,
+        "D6_edy": 48.2,
+        "S_sol": -4.063
+      },
+      {
+        "folio": "f116r",
+        "D1_va": 53.6,
+        "D6_edy": 38.7,
+        "S_sol": -2.969
+      }
+    ]
+  },
+  "diagram_labels_projection": {
+    "Lz": {
+      "D1_va": 73.5,
+      "D6_edy": 18.3,
+      "S_sol": -0.637
+    },
+    "Lf": {
+      "D1_va": 89.0,
+      "D6_edy": 0.0,
+      "S_sol": 1.365
+    },
+    "Lc": {
+      "D1_va": 89.5,
+      "D6_edy": 0.0,
+      "S_sol": 1.384
+    },
+    "Lt": {
+      "D1_va": 77.1,
+      "D6_edy": 66.7,
+      "S_sol": -4.135
+    },
+    "Ln": {
+      "D1_va": 75.9,
+      "D6_edy": 88.9,
+      "S_sol": -5.862
+    },
+    "Ls": {
+      "D1_va": 71.9,
+      "D6_edy": 18.2,
+      "S_sol": -0.69
+    }
+  },
+  "prose_sections_projection": {
+    "Herbal_A": {
+      "D1_va": 70.2,
+      "D6_edy": 0.6,
+      "S_sol": 0.563
+    },
+    "Herbal_B": {
+      "D1_va": 58.4,
+      "D6_edy": 58.2,
+      "S_sol": -4.247
+    },
+    "Balneo": {
+      "D1_va": 39.6,
+      "D6_edy": 65.3,
+      "S_sol": -5.533
+    },
+    "Pharma": {
+      "D1_va": 50.1,
+      "D6_edy": 2.5,
+      "S_sol": -0.377
+    },
+    "Stars": {
+      "D1_va": 54.2,
+      "D6_edy": 43.6,
+      "S_sol": -3.311
+    }
+  }
+}

@@ -815,6 +815,9 @@ from exp796_demutated_r2_herbalA_folio_signature_vs_16d_visuals import run_exp79
 from exp797_zodiac_12month_exact_medieval_astronomical_and_galenic_models import run_exp797
 from exp798_stars_w4_signature_folios_vs_zodiac_solar_dial_and_q20_structure import run_exp798
 from exp799_15th_century_pen_and_paper_instrument_showdown import run_exp799
+from exp800_800exp_grand_milestone_f57v_physical_volvelle_audit import run_exp800
+from exp801_projecting_stars_25folios_and_6label_classes_onto_solstice_plane import run_exp801
+from exp802_1420ce_julian_calendar_solstice_shift_bootstrap_phase_audit import run_exp802
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -824,7 +827,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.132.0 — 799 Experiments, 252 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.133.0 — 802 Experiments, 253 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1641,6 +1644,9 @@ def main():
     r797 = run_exp797()
     r798 = run_exp798()
     r799 = run_exp799()
+    r800 = run_exp800()
+    r801 = run_exp801()
+    r802 = run_exp802()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2650,6 +2656,9 @@ def main():
             "exp797_d1_peak_deg": r797["circular_phase"]["D1_Va_vs_Ve"]["peak_ecl_deg"],
             "exp798_stars_va_anova_F": r798["paragraph_anova"]["va_F"],
             "exp799_volvelle_pass_of_6": r799["I1_Volvelle_3Ring"]["pass_of_6"],
+            "exp800_f57v_r4_ins_r": r800["alphabet_correlations"]["r4_vs_exp776_ins_r"],
+            "exp801_stars_ashman_d": r801["stars_25_folios"]["bimodality"]["ashman_d"],
+            "exp802_joint_peak_deg": r802["peaks_and_ci95"]["Joint_Solstice"]["peak_deg"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

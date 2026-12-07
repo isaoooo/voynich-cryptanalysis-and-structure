@@ -747,6 +747,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r797 = load("exp797_zodiac_12month_exact_medieval_astronomical_and_galenic_models.json")
     r798 = load("exp798_stars_w4_signature_folios_vs_zodiac_solar_dial_and_q20_structure.json")
     r799 = load("exp799_15th_century_pen_and_paper_instrument_showdown.json")
+    r800 = load("exp800_800exp_grand_milestone_f57v_physical_volvelle_audit.json")
+    r801 = load("exp801_projecting_stars_25folios_and_6label_classes_onto_solstice_plane.json")
+    r802 = load("exp802_1420ce_julian_calendar_solstice_shift_bootstrap_phase_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2144,6 +2147,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp798_stars_oe_va_reliability_spearman", "positive_claim", float(r798["odd_even_reliability"]["va_p"])),
         ("exp798_stars_para_va_folio_anova", "positive_claim", float(r798["paragraph_anova"]["va_p"])),
         ("exp798_stars_w4_ched_vs_edy_spearman", "positive_claim", float(r798["w4_signature_parent_links"]["ched"]["vs_edy_p"])),
+        ("exp800_f57v_r2_4x13_lag13_perm", "positive_claim", float(r800["r2_4x13_periodicity"]["perm_p"])),
+        ("exp800_f57v_r4_vs_exp776_ins_spearman", "positive_claim", float(r800["alphabet_correlations"]["r4_vs_exp776_ins_p"])),
+        ("exp801_zodiac_joint_solstice_axis_spearman", "positive_claim", float(r801["zodiac_calibration"]["p"])),
+        ("exp802_galenic_45deg_rejected_boot", "positive_claim", float(r802["calendar_hypotheses"]["H1_Galenic_Heat_45deg"]["two_sided_boot_p"])),
+        ("exp802_tropical_90deg_consistent_null", "null_control", float(r802["calendar_hypotheses"]["H4_Tropical_Zodiac_Solstice_90deg"]["two_sided_boot_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

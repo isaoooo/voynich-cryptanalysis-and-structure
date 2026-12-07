@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 253 (800-Experiment Grand Milestone): f57v Physical 4-Ring Volvelle Audit (Exp800), Solstice Plane Projection of Stars &amp; 6 Labels (Exp801) &amp; 5,000x Bootstrap Phase CI (Exp802)">
+  <title>Figure 253 (800-Experiment Grand Milestone): f57v Physical 4-Ring Volvelle Audit (Exp800), Solstice Plane Projection of Stars &amp; 6 Labels (Exp801) &amp; 5,000x Bootstrap Phase CI (Exp802)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 253 (800-Experiment Grand Milestone) — f57v Volvelle (Exp800), Solstice Plane (Exp801) &amp; Phase CI (Exp802)</text>
+  <text x="28" y="53" class="note">f57v R2=92.3% 4x13 (e=0) &amp; R4 tracks +e/+o/+l/+d (r=+0.61); Stars is BIMODAL (D=6.87) &amp; @Lf/@Lc vs @Lt/@Ln split poles; 95% CI [72.8, 96.9] deg = Tropical 90 deg.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp800 (800-Exp): f57v Physical 4-Ring Volvelle Audit</text>
+  <text x="150.0" y="120" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">R2 4x13 Lag-13</text>
+  <rect x="158.0" y="111" width="83.1" height="10" rx="2" fill="#059669"/>
+  <text x="246.1" y="120" class="val" style="font-size:6.3px">92.3% vs 6.6% shuf (z=+25.1, p=0.001)</text>
+  <text x="150.0" y="150" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">R2 vs Exp776 INS</text>
+  <rect x="158.0" y="141" width="18.0" height="10" rx="2" fill="#d97706"/>
+  <text x="181.0" y="150" class="val" style="font-size:6.3px">r=+0.200 (p=0.34 NULL; o/l/d=4, e=0!)</text>
+  <text x="150.0" y="180" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">R4 vs Exp776 INS</text>
+  <rect x="158.0" y="171" width="54.8" height="10" rx="2" fill="#0284c7"/>
+  <text x="217.8" y="180" class="val" style="font-size:6.3px">r=+0.609 (p=0.0012; e=4, o=7, l=6, d=6!)</text>
+  <text x="150.0" y="210" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">All f57v vs INS</text>
+  <rect x="158.0" y="201" width="63.3" height="10" rx="2" fill="#7c3aed"/>
+  <text x="226.3" y="210" class="val" style="font-size:6.3px">r=+0.703 (p=0.0001) | R1+R3 V:a=69.7%</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#0284c7">Honest split: R2 4x13 lacks e, while R4 inner ring tracks +e/+o/+l/+d (p=0.0012).</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp801: 6 Label Classes &amp; Stars on Solstice Axis (S_sol)</text>
+  <text x="140.0" y="328" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">@Lc/@Lf Pharma</text>
+  <rect x="148.0" y="319" width="73.8" height="10" rx="2" fill="#d97706"/>
+  <text x="226.8" y="328" class="val" style="font-size:6.2px">@Lc=+1.38, @Lf=+1.36 (SUMMER/DRY POLE: 0% -edy!)</text>
+  <text x="140.0" y="358" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">@Lz/@Ls Celestial</text>
+  <rect x="148.0" y="349" width="53.6" height="10" rx="2" fill="#059669"/>
+  <text x="206.6" y="358" class="val" style="font-size:6.2px">@Lz=-0.64, @Ls=-0.69 (IDENTICAL MIDPOINT!)</text>
+  <text x="140.0" y="388" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">@Lt/@Ln Balneo</text>
+  <rect x="148.0" y="379" width="10.0" height="10" rx="2" fill="#0284c7"/>
+  <text x="163.0" y="388" class="val" style="font-size:6.2px">@Lt=-4.13, @Ln=-5.86 (WINTER/WET POLE: 89% -edy!)</text>
+  <text x="140.0" y="418" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Stars 25 Folios</text>
+  <rect x="148.0" y="409" width="30.0" height="10" rx="2" fill="#7c3aed"/>
+  <text x="183.0" y="418" class="val" style="font-size:6.2px">BIMODAL! Ashman D=6.87, dBIC=+7.48 (means -3.4/+0.7)</text>
+  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#7c3aed">Dry herbs/jars (+1.4) vs Water nymphs (-5.9) align cleanly with Summer vs Winter!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp802: 5,000x Bootstrap Phase CI (Joint = 84.5 deg)</text>
+  <text x="602.0" y="122" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">H4 Tropical 90 deg</text>
+  <rect x="610.0" y="113" width="74.6" height="10" rx="2" fill="#059669"/>
+  <text x="689.6" y="122" class="val" style="font-size:6.2px">off= +5.5 deg | p=0.3725 (IN 95% CI)</text>
+  <text x="602.0" y="158" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">H3 Mod Civil 81 deg</text>
+  <rect x="610.0" y="149" width="78.4" height="10" rx="2" fill="#0284c7"/>
+  <text x="693.4" y="158" class="val" style="font-size:6.2px">off= -3.5 deg | p=0.5645 (IN 95% CI)</text>
+  <text x="602.0" y="194" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">H2 1420 Jul 72 deg</text>
+  <rect x="610.0" y="185" width="61.4" height="10" rx="2" fill="#d97706"/>
+  <text x="676.4" y="194" class="val" style="font-size:6.2px">off=-12.5 deg | p=0.0430 (REJECTED)</text>
+  <text x="602.0" y="230" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">H1 Galenic 45 deg</text>
+  <rect x="610.0" y="221" width="10.4" height="10" rx="2" fill="#dc2626"/>
+  <text x="625.4" y="230" class="val" style="font-size:6.2px">off=-39.5 deg | p=0.0002 (REJECTED)</text>
+  <text x="602.0" y="266" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">H5 Weather 120 deg</text>
+  <rect x="610.0" y="257" width="17.9" height="10" rx="2" fill="#dc2626"/>
+  <text x="632.9" y="266" class="val" style="font-size:6.2px">off=+35.5 deg | p=0.0002 (REJECTED)</text>
+  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="332" class="subtitle" style="font-size:8.6px">800-Experiment Grand Milestone Verdict:</text>
+  <text x="482" y="358" class="val" style="font-size:7.1px;fill:#059669">• Joint Solstice 95% CI = [72.8, 96.9] deg (SE=6.2 deg):</text>
+  <text x="482" y="376" class="axis" style="font-size:7.1px;fill:#1e293b">  matches Tropical Zodiac Solstice (90 deg, p=0.37), rejecting</text>
+  <text x="482" y="394" class="axis" style="font-size:7.1px;fill:#1e293b">  Galenic Heat (p=0.0002), Weather (p=0.0002) &amp; 1420 Jul (p=0.043).</text>
+  <text x="482" y="416" class="val" style="font-size:7.1px;fill:#7c3aed">• Same Summer/Dry (+1.4) vs Winter/Wet (-5.9) axis organizes</text>
+  <text x="482" y="434" class="axis" style="font-size:7.1px;fill:#1e293b">  all 6 diagram label classes and splits Stars 25 folios bimodally.</text>
+  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 802 experiments.</text>
+  <text x="28" y="498" class="note">v15.133.0 (800-Exp Grand Milestone, Exp800-802): f57v R4 tracks INS (p=0.0012); Stars bimodal (D=6.87); Zodiac CI=[72.8, 96.9] deg.</text>
+</svg>

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 799,
+  "n_experiments_indexed": 802,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_800Exp_Milestone_f57v_Physical_Volvelle_vs_Mutation_Alphabet",
-      "title_ja": "疑問1：【堅実1（800実験大節目）・方針B】`Exp799` で15世紀実在道具1位となった同心回転円盤（ボルベル）の仕様は、MS 408 自身の `f57v` 4重同心円盤図（Ring 1〜4）に刻まれた実文字・`4×13` 周期・`+e/+o/+l/+d` および `V:a/V:e` 記号群と直接一致するか？（W2/W3）",
-      "why_new_ja": "抽象モデルではなく、写本自身に描かれた物理円盤 `f57v` が本当に語幹変異・ダイヤル切替の道具表かを直接照合できる。"
+      "id": "Q1_Dissecting_Bimodal_Stars_25Folios_Two_Regimes_Ashman687",
+      "title_ja": "疑問1：【堅実1・方針A】`Exp801` で星付きレシピ章の25葉が夏至・冬至軸上で強い二峰性（`Ashman D=6.87, ΔBIC=+7.48`）を示した2群は、具体的にどの葉（`f103r`〜`f116r`）に対応し、共役二葉・書記交代・薬学 `@Lf` 語幹 vs 浴場語幹のどちらで分かれているか？（W3）",
+      "why_new_ja": "星付きレシピ章を2分する二峰性の正体が「乾/植物レシピ群 vs 湿/液体レシピ群」なのか書誌境界なのかを直接特定できる。"
     },
     {
-      "id": "Q2_Projecting_Stars_25Folios_and_6Label_Classes_onto_Solstice_Axis",
-      "title_ja": "疑問2：【堅実2・方針A】`Exp797/798` で確定した黄道の夏至・冬至軸（`D1 V:a/V:e` × `D6 -edy/-ey`）上に、星付きレシピ章の25葉と全6図版ラベル群（`@Lz/@Lf/@Lc/@Lt/@Ln/@Ls`）を同時投影した場合、星付きレシピ群は夏至（乾/温）型と冬至（湿/冷）型の2つの実在レシピ群に分かれるか？（W3）",
-      "why_new_ja": "黄道と星付きレシピ章を同一の季節・天文学座標系へ統合し、レシピ章の組織原理を直接検証できる。"
+      "id": "Q2_Scribe_Controlled_Dry_Summer_vs_Wet_Winter_Polarity_Across_6Labels_5Sections",
+      "title_ja": "疑問2：【堅実2・方針A】`Exp801` で乾燥薬草・薬瓶（`@Lf/@Lc: +1.36/+1.38`）が夏至極、水浴ニンフ・管（`@Lt/@Ln: -4.13/-5.86`）が冬至極に並んだ物理極性は、同一書記内（書記1内・書記2内・書記3内・書記4内）で統制しても厳密に保存されるか？（W3）",
+      "why_new_ja": "書記交絡を100%排除した上で、MS 408 全編を貫く「乾/夏＝`V:a`、湿/冬＝`V:e + -edy`」という意味的極性の実在を検証できる。"
     },
     {
-      "id": "Q3_1420CE_Julian_Calendar_Solstice_Shift_84deg_vs_90deg_Precision_Test",
-      "title_ja": "疑問3：【本丸・方針A＋B】`Exp797` で黄道2ダイヤルが `0.5°` 精度で一致した夏至前オフセット（`84.3°`・`84.8°`、夏至 `90°` から `-5.5°` 先行）は、MS 408 の放射性炭素年代（1404〜1438年）における「15世紀ユリウス暦の夏至ズレ（6月12〜13日＝約9日先行）」と統計的に整合するか？（W3）",
-      "why_new_ja": "ブートストラップ信頼区間付きで15世紀ユリウス暦（1420年）vs 現代グレゴリオ暦 vs 占星術境界を直接対決させ、暦体系そのものを特定できる。"
+      "id": "Q3_Direct_f57v_4Ring_Glyph_Coverage_of_Zodiac_and_Stars_Words",
+      "title_ja": "疑問3：【本丸・方針B】`Exp800` で `f57v` の内輪 `Ring 4` が MS 408 の `+e/+o/+l/+d` 変異表と一致（`r=+0.609, p=0.0012`）し、`Ring 2` が `92.3%` の `4×13` 周期を持つと判明したため、実際に `f57v` の4つの輪に書かれた文字・語片のみを読み合わせる同心円盤操作で、黄道 `@Lz`・星 `@Ls`・散文の現実の語形を同サイズのランダム円盤よりどれだけ多く生成できるかを直接検証する。（W2/W3）",
+      "why_new_ja": "写本内の実物円盤 `f57v` が単なる象徴図なのか、実際に黄道・星・散文の語形を生成する15世紀の実用ボルベルなのかを直接決着できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -22721,6 +22721,87 @@
       "title": "Exp799_15th_Century_PenAndPaper_Instrument_Showdown",
       "headline": "Exp799 (Core Bet — Track B): 15th-Century Pen-and-Paper Historical Instrument Showdown — Concentric Volvelle (f57v/Llull) vs Polygraphic Table (Alberti/",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 800,
+      "exp_id": "Exp800",
+      "script": "src/exp800_800exp_grand_milestone_f57v_physical_volvelle_audit.py",
+      "result_json": "results/exp800_800exp_grand_milestone_f57v_physical_volvelle_audit.json",
+      "figure": "Fig. 253",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp800_800Exp_Grand_Milestone_f57v_Physical_Volvelle_Audit",
+      "headline": "Exp800 (Solid 1 — 800-Experiment Grand Milestone, Track B): Direct Forensic Audit of MS 408's Own Physical 4-Ring Volvelle (f57v) vs Exp776 Mutation",
+      "fdr_tests": [
+        {
+          "test_id": "exp800_f57v_r2_4x13_lag13_perm",
+          "role": "positive_claim",
+          "raw_p": 0.001,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp800_f57v_r4_vs_exp776_ins_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.0012,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 801,
+      "exp_id": "Exp801",
+      "script": "src/exp801_projecting_stars_25folios_and_6label_classes_onto_solstice_plane.py",
+      "result_json": "results/exp801_projecting_stars_25folios_and_6label_classes_onto_solstice_plane.json",
+      "figure": "Fig. 253",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp801_Projecting_Stars_25Folios_and_6Label_Classes_onto_Solstice_Plane",
+      "headline": "Exp801 (Solid 2 — Track A): Projecting All 25 Stars Folios & All 6 Diagram Label Classes onto the Calibrated Zodiac Solstice Plane (D1 V:a x D6 -edy)",
+      "fdr_tests": [
+        {
+          "test_id": "exp801_zodiac_joint_solstice_axis_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.00047516337921597185,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 802,
+      "exp_id": "Exp802",
+      "script": "src/exp802_1420ce_julian_calendar_solstice_shift_bootstrap_phase_audit.py",
+      "result_json": "results/exp802_1420ce_julian_calendar_solstice_shift_bootstrap_phase_audit.json",
+      "figure": "Fig. 253",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp802_1420CE_Julian_Calendar_Solstice_Shift_Bootstrap_Phase_Audit",
+      "headline": "Exp802 (Core Bet — Track A+B): Precision Bootstrap Phase Audit of Zodiac @Lz (84.3-84.8 deg) — Testing 1420 CE Julian Calendar Drift (72 deg) vs Modern",
+      "fdr_tests": [
+        {
+          "test_id": "exp802_galenic_45deg_rejected_boot",
+          "role": "positive_claim",
+          "raw_p": 0.0002,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp802_tropical_90deg_consistent_null",
+          "role": "null_control",
+          "raw_p": 0.3725,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }

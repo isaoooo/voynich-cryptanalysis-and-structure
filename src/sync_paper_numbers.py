@@ -677,6 +677,9 @@ def sync_paper_numbers() -> Path:
     r797 = load("exp797_zodiac_12month_exact_medieval_astronomical_and_galenic_models.json")
     r798 = load("exp798_stars_w4_signature_folios_vs_zodiac_solar_dial_and_q20_structure.json")
     r799 = load("exp799_15th_century_pen_and_paper_instrument_showdown.json")
+    r800 = load("exp800_800exp_grand_milestone_f57v_physical_volvelle_audit.json")
+    r801 = load("exp801_projecting_stars_25folios_and_6label_classes_onto_solstice_plane.json")
+    r802 = load("exp802_1420ce_julian_calendar_solstice_shift_bootstrap_phase_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1521,6 +1524,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpSevenNineSevenPeak}}{{{r797['circular_phase']['D1_Va_vs_Ve']['peak_ecl_deg']:.1f}}}",
         f"\\newcommand{{\\ExpSevenNineEightStarsF}}{{{r798['paragraph_anova']['va_F']:.2f}}}",
         f"\\newcommand{{\\ExpSevenNineNineVolv}}{{{r799['I1_Volvelle_3Ring']['pass_of_6']}}}",
+        f"\\newcommand{{\\ExpEightZeroZeroRFourR}}{{{r800['alphabet_correlations']['r4_vs_exp776_ins_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpEightZeroOneAshD}}{{{r801['stars_25_folios']['bimodality']['ashman_d']:.2f}}}",
+        f"\\newcommand{{\\ExpEightZeroTwoPeak}}{{{r802['peaks_and_ci95']['Joint_Solstice']['peak_deg']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,52 @@
+{
+  "experiment": "Exp800_800Exp_Grand_Milestone_f57v_Physical_Volvelle_Audit",
+  "ring_counts": {
+    "R1": 54,
+    "R2": 52,
+    "R3": 30,
+    "R4": 33
+  },
+  "r2_top4_ins_counts": {
+    "e": 0,
+    "o": 4,
+    "l": 4,
+    "d": 4
+  },
+  "r2_sub_counts": {
+    "c": 3,
+    "s": 0,
+    "k": 4,
+    "t": 4,
+    "f": 2,
+    "p": 2
+  },
+  "r4_top4_ins_counts": {
+    "e": 4,
+    "o": 7,
+    "l": 6,
+    "d": 6
+  },
+  "alphabet_correlations": {
+    "r2_vs_exp776_ins_r": 0.2003,
+    "r2_vs_exp776_ins_p": 0.3371,
+    "r4_vs_exp776_ins_r": 0.6091,
+    "r4_vs_exp776_ins_p": 0.0012,
+    "all_f57v_vs_exp776_ins_r": 0.7028,
+    "all_f57v_vs_exp776_ins_p": 0.0001,
+    "r2_vs_prose_bg_r": 0.1217
+  },
+  "r2_4x13_periodicity": {
+    "obs_lag13_pct": 92.3,
+    "null_lag13_pct": 6.6,
+    "z_score": 25.09,
+    "perm_p": 0.001
+  },
+  "r1_r3_multichar_profile": {
+    "n_tokens": 48,
+    "top100_stem_pct": 14.6,
+    "va_pct": 69.7,
+    "na": 23,
+    "ne": 10
+  },
+  "verdict": "PARTIAL_MATCH_NO_E_IN_R2"
+}

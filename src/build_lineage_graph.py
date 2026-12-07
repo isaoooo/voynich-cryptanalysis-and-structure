@@ -419,6 +419,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (764, 797, "derived_from", "Both independent Zodiac @Lz dials peak at 84.3 deg & 84.8 deg (0.5 deg agreement, ~5.5 deg pre-Solstice); Solar Declination/Daylight 45N-50N (LOO R^2=+0.698) decisively beat Galenic Heat (+0.436), Ambient Weather (+0.323) & Julian Days (NULL)"),
     (794, 798, "derived_from", "Stars Q20 (n=25 fols, 292 paras) locks BOTH Zodiac dials at folio level (V:a O->E r=+0.832, Para ANOVA F=7.08 p=9.6e-18, eta2=0.389), coupling directly to #1 W4 signature 'ched' (-edy r=+0.583, p=0.0022) & 'ksh' (V:a r=+0.448)"),
     (793, 799, "synthesizes", "15th-century pen-and-paper instrument showdown (MS 408 6/6): #1 Concentric 3-Ring Volvelle (f57v/Llull, 108 entries, 1 sheet) wins 5/6 PASS over Notarial Shorthand (3/6, S3=24.7%) & Polygraphic Column Table (1/6 FALSIFIED, Ord=+2.42b)"),
+    (799, 800, "derived_from", "800-Exp Grand Milestone f57v physical 4-ring volvelle audit: Ring 2 (4x13) hits 92.3% lag-13 periodicity (z=+25.09) yet lacks 'e' (p=0.34), whereas Ring 4 tracks Exp776 +e/+o/+l/+d insertions (r=+0.609, p=0.0012)"),
+    (798, 801, "derived_from", "Solstice plane projection (z(D1)-z(D6), r=+0.849): Stars 25 folios split BIMODALLY (Ashman D=6.87, dBIC=+7.48) and all 6 label classes align cleanly from Dry Pharma @Lc/@Lf (+1.38/+1.36) to Celestial @Lz/@Ls (-0.64/-0.69) to Wet Balneo @Lt/@Ln (-4.13/-5.86)"),
+    (797, 802, "synthesizes", "5,000x token-bootstrap phase CI of Zodiac @Lz: Joint Solstice peak=84.5 deg, 95% CI [72.8, 96.9] deg (SE=6.2 deg) — consistent with Tropical Zodiac Solstice (90 deg, p=0.37), rejecting Galenic Heat (p=0.0002), Weather (p=0.0002) & 1420 Julian June 12 (p=0.043)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

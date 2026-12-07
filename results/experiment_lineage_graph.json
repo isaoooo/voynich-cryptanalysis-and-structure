@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 799,
-  "n_edges": 1165,
+  "n_nodes": 802,
+  "n_edges": 1170,
   "status_counts": {
     "refuted": 42,
-    "supported": 657,
+    "supported": 660,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 928,
+    "derived_from": 932,
     "refutes": 18,
-    "synthesizes": 180,
+    "synthesizes": 181,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -26171,6 +26171,11 @@
           "exp_id": "Exp779",
           "exp_num": 779,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp800",
+          "exp_num": 800,
+          "relation": "derived_from"
         }
       ]
     },
@@ -26869,7 +26874,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp801",
+          "exp_num": 801,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp802",
+          "exp_num": 802,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp798",
@@ -26898,7 +26914,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp801",
+          "exp_num": 801,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp799",
@@ -26918,6 +26940,91 @@
         {
           "exp_id": "Exp793",
           "exp_num": 793,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp800",
+          "exp_num": 800,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp800",
+      "exp_num": 800,
+      "title": "Exp800_800Exp_Grand_Milestone_f57v_Physical_Volvelle_Audit",
+      "headline": "Exp800 (Solid 1 — 800-Experiment Grand Milestone, Track B): Direct Forensic Audit of MS 408's Own Physical 4-Ring Volvelle (f57v) vs Exp776 Mutation",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 253",
+      "script": "src/exp800_800exp_grand_milestone_f57v_physical_volvelle_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp776",
+          "exp_num": 776,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp799",
+          "exp_num": 799,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp801",
+      "exp_num": 801,
+      "title": "Exp801_Projecting_Stars_25Folios_and_6Label_Classes_onto_Solstice_Plane",
+      "headline": "Exp801 (Solid 2 — Track A): Projecting All 25 Stars Folios & All 6 Diagram Label Classes onto the Calibrated Zodiac Solstice Plane (D1 V:a x D6 -edy)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 253",
+      "script": "src/exp801_projecting_stars_25folios_and_6label_classes_onto_solstice_plane.py",
+      "parents": [
+        {
+          "exp_id": "Exp797",
+          "exp_num": 797,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp798",
+          "exp_num": 798,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp802",
+      "exp_num": 802,
+      "title": "Exp802_1420CE_Julian_Calendar_Solstice_Shift_Bootstrap_Phase_Audit",
+      "headline": "Exp802 (Core Bet — Track A+B): Precision Bootstrap Phase Audit of Zodiac @Lz (84.3-84.8 deg) — Testing 1420 CE Julian Calendar Drift (72 deg) vs Modern",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 253",
+      "script": "src/exp802_1420ce_julian_calendar_solstice_shift_bootstrap_phase_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp797",
+          "exp_num": 797,
           "relation": "synthesizes"
         }
       ],
@@ -37195,6 +37302,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp776",
+      "target": "Exp800",
+      "source_num": 776,
+      "target_num": 800,
+      "relation": "derived_from",
+      "note": "Cited in Exp800 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp777",
       "target": "Exp781",
       "source_num": 777,
@@ -37408,6 +37524,42 @@
       "target_num": 798,
       "relation": "derived_from",
       "note": "Stars Q20 (n=25 fols, 292 paras) locks BOTH Zodiac dials at folio level (V:a O->E r=+0.832, Para ANOVA F=7.08 p=9.6e-18, eta2=0.389), coupling directly to #1 W4 signature 'ched' (-edy r=+0.583, p=0.0022) & 'ksh' (V:a r=+0.448)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp797",
+      "target": "Exp801",
+      "source_num": 797,
+      "target_num": 801,
+      "relation": "derived_from",
+      "note": "Cited in Exp801 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp797",
+      "target": "Exp802",
+      "source_num": 797,
+      "target_num": 802,
+      "relation": "synthesizes",
+      "note": "5,000x token-bootstrap phase CI of Zodiac @Lz: Joint Solstice peak=84.5 deg, 95% CI [72.8, 96.9] deg (SE=6.2 deg) — consistent with Tropical Zodiac Solstice (90 deg, p=0.37), rejecting Galenic Heat (p=0.0002), Weather (p=0.0002) & 1420 Julian June 12 (p=0.043)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp798",
+      "target": "Exp801",
+      "source_num": 798,
+      "target_num": 801,
+      "relation": "derived_from",
+      "note": "Solstice plane projection (z(D1)-z(D6), r=+0.849): Stars 25 folios split BIMODALLY (Ashman D=6.87, dBIC=+7.48) and all 6 label classes align cleanly from Dry Pharma @Lc/@Lf (+1.38/+1.36) to Celestial @Lz/@Ls (-0.64/-0.69) to Wet Balneo @Lt/@Ln (-4.13/-5.86)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp799",
+      "target": "Exp800",
+      "source_num": 799,
+      "target_num": 800,
+      "relation": "derived_from",
+      "note": "800-Exp Grand Milestone f57v physical 4-ring volvelle audit: Ring 2 (4x13) hits 92.3% lag-13 periodicity (z=+25.09) yet lacks 'e' (p=0.34), whereas Ring 4 tracks Exp776 +e/+o/+l/+d insertions (r=+0.609, p=0.0012)",
       "evidence_source": "curated"
     }
   ]
