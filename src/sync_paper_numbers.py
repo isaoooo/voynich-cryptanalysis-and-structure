@@ -815,6 +815,9 @@ def sync_paper_numbers() -> Path:
     r935 = load("exp935_paleographic_1glyph_collapse_of_623_atomic_lev1_giant_web.json")
     r936 = load("exp936_pharma_atomic_labels_lev1_fuzzy_same_folio_vs_diff_folio_bridge_test.json")
     r937 = load("exp937_14_single_char_top50_particles_surface_origin_and_line_slot_atlas.json")
+    r938 = load("exp938_nondestructive_min2glyph_strip_zipf_and_word_order_recheck.json")
+    r939 = load("exp939_slot_conditioned_pure_local_order_vs_1d_marginal_slot_null.json")
+    r940 = load("exp940_940exp_milestone_60exp_post_reset_3layer_blueprint_and_layer4_synthesis.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1797,6 +1800,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineThreeFivePaleoOR}}{{{r935['paleo_vs_latin_has_lev1_or']:.2f}}}",
         f"\\newcommand{{\\ExpNineThreeSixFuzzyP}}{{{r936['results']['Rare_Atomic_Fuzzy_Lev1']['fisher_p']:.3f}}}",
         f"\\newcommand{{\\ExpNineThreeSevenSlotR}}{{{r937['slot_gradient_vs_bigram_direction']['spearman_r']:.3f}}}",
+        f"\\newcommand{{\\ExpNineThreeEightNonDestTopFifty}}{{{r938['lexicon']['MS408_NonDestruct_Min2']['top50_cov_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineThreeNineSlotPct}}{{{r939['results']['MS408_Core18_Top50']['explained_by_1d_slot_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineFourZeroPlaintext}}{{{r940['historical_plaintext_words_claimed']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

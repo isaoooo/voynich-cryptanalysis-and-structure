@@ -953,6 +953,9 @@ from exp934_top50_carrier_directedness_ablation_dropping_aiin_in_particles impor
 from exp935_paleographic_1glyph_collapse_of_623_atomic_lev1_giant_web import run_exp935
 from exp936_pharma_atomic_labels_lev1_fuzzy_same_folio_vs_diff_folio_bridge_test import run_exp936
 from exp937_14_single_char_top50_particles_surface_origin_and_line_slot_atlas import run_exp937
+from exp938_nondestructive_min2glyph_strip_zipf_and_word_order_recheck import run_exp938
+from exp939_slot_conditioned_pure_local_order_vs_1d_marginal_slot_null import run_exp939
+from exp940_940exp_milestone_60exp_post_reset_3layer_blueprint_and_layer4_synthesis import run_exp940
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1917,6 +1920,9 @@ def main():
     r935 = run_exp935()
     r936 = run_exp936()
     r937 = run_exp937()
+    r938 = run_exp938()
+    r939 = run_exp939()
+    r940 = run_exp940()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3064,6 +3070,9 @@ def main():
             "exp935_paleo_vs_latin_has_lev1_or": r935["paleo_vs_latin_has_lev1_or"],
             "exp936_pharma_atomic_fuzzy_p": r936["results"]["Rare_Atomic_Fuzzy_Lev1"]["fisher_p"],
             "exp937_14particle_slot_spearman_r": r937["slot_gradient_vs_bigram_direction"]["spearman_r"],
+            "exp938_nondest_top50_cov_pct": r938["lexicon"]["MS408_NonDestruct_Min2"]["top50_cov_pct"],
+            "exp939_ms408_core18_1d_slot_pct": r939["results"]["MS408_Core18_Top50"]["explained_by_1d_slot_pct"],
+            "exp940_post_reset_plaintext_words": r940["historical_plaintext_words_claimed"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

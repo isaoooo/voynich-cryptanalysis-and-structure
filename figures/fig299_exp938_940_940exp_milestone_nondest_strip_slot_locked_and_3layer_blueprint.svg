@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 299 (940-Exp Milestone): Non-Destructive Min-2 Strip (Exp938), Slot-Locked vs Local Syntax (Exp939) &amp; 60-Exp 3-Layer Blueprint (Exp940)">
+  <title>Fig. 299 (940-Exp Milestone): Non-Destructive Min-2 Strip (Exp938), Slot-Locked vs Local Syntax (Exp939) &amp; 60-Exp 3-Layer Blueprint (Exp940)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 299 (940-Exp Milestone) — Non-Destructive Strip (Exp938), Slot-Locked Syntax (Exp939) &amp; 60-Exp 3-Layer Blueprint (Exp940)</text>
+  <text x="28" y="54" class="subtitle">Min-2 Stripping Confirms Top-50=65.1% &amp; Zipf a=1.395; 1D Slots Explain 12-23% of MS 408 Order (vs Latin 0.5%) While Pure Local Order Trails 4-6x</text>
+  <rect x="24" y="70" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp938: Non-Destructive Min-2-Char Stripping vs Latin (N=34,826)</text>
+  <text x="38" y="124" class="axis" style="font-size:6.9px">MS408 Raw</text>
+  <rect x="162" y="112" width="64" height="15" rx="2" fill="#64748b"/>
+  <text x="232" y="123" class="val" style="font-size:6.5px;fill:#64748b">T50=33.6% | a=1.03 | Hpx=68%</text>
+  <text x="38" y="160" class="axis" style="font-size:6.9px">MS408 NonDest Min-2</text>
+  <rect x="162" y="148" width="125" height="15" rx="2" fill="#dc2626"/>
+  <text x="293" y="159" class="val" style="font-size:6.5px;fill:#dc2626">T50=65.1% | a=1.40 | Hpx=71%</text>
+  <text x="38" y="196" class="axis" style="font-size:6.9px">Latin Stem-Stripped</text>
+  <rect x="162" y="184" width="67" height="15" rx="2" fill="#16a34a"/>
+  <text x="235" y="195" class="val" style="font-size:6.5px;fill:#16a34a">T50=35.0% | a=0.91 | Hpx=47%</text>
+  <text x="38" y="236" class="axis" style="font-size:6.8px;fill:#0f172a">• Stars Drop-50 Cohesion (NonDest Min-2): 1.390x (p=0.0033)</text>
+  <text x="38" y="256" class="note" style="font-size:6.6px">Bimodal compression (65.1%, a=1.395) is 100% real even without 1-char stripping!</text>
+  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="302" class="subtitle" style="font-size:9.2px">B. Exp939: 1D Line-Slot Share vs Pure Local Syntax (MS 408 vs Latin)</text>
+  <text x="38" y="329" class="axis" style="font-size:6.8px">MS408 Raw Top-50</text>
+  <rect x="166" y="318" width="38" height="14" rx="2" fill="#2563eb"/>
+  <text x="210" y="328" class="val" style="font-size:6.4px;fill:#2563eb">Local +15.0pp (1D-Slot 12.4%)</text>
+  <text x="38" y="358" class="axis" style="font-size:6.8px">MS408 NonDest Top-50</text>
+  <rect x="166" y="347" width="29" height="14" rx="2" fill="#0284c7"/>
+  <text x="201" y="357" class="val" style="font-size:6.4px;fill:#0284c7">Local +11.6pp (1D-Slot 13.4%)</text>
+  <text x="38" y="387" class="axis" style="font-size:6.8px">MS408 Core18 Top-50</text>
+  <rect x="166" y="376" width="20" height="14" rx="2" fill="#7c3aed"/>
+  <text x="192" y="386" class="val" style="font-size:6.4px;fill:#7c3aed">Local +8.1pp (1D-Slot 22.8%)</text>
+  <text x="38" y="416" class="axis" style="font-size:6.8px">Latin Raw Top-50</text>
+  <rect x="166" y="405" width="149" height="14" rx="2" fill="#16a34a"/>
+  <text x="321" y="415" class="val" style="font-size:6.4px;fill:#16a34a">Local +58.0pp (1D-Slot 0.5%)</text>
+  <text x="38" y="445" class="axis" style="font-size:6.8px">Latin Stem Top-50</text>
+  <rect x="166" y="434" width="124" height="14" rx="2" fill="#15803d"/>
+  <text x="296" y="444" class="val" style="font-size:6.4px;fill:#15803d">Local +48.3pp (1D-Slot -0.1%)</text>
+  <text x="38" y="474" class="note" style="font-size:6.5px">1D slots explain 12-23% of MS 408 order (vs Latin ~0%); pure local order trails Latin 4-6x.</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp940: 60-Exp Post-Reset 3-Layer Blueprint (Exp881-Exp940)</text>
+  <text x="482" y="116" class="val" style="font-size:7.4px;fill:#2563eb">Layer 1 — Online L-&gt;R Surface Wrapper:</text>
+  <text x="490" y="134" class="axis" style="font-size:6.7px;fill:#1e293b">• 7 onset buffers (18.9%) explain 39.2% MI; L-&gt;R = 2.23x R-&gt;L.</text>
+  <text x="490" y="150" class="axis" style="font-size:6.7px;fill:#1e293b">• 100% reset at line wraps (WF p=0.16) &amp; drawing gaps (0.5%).</text>
+  <text x="482" y="176" class="val" style="font-size:7.4px;fill:#7c3aed">Layer 2 — Slot-Ordered Compressed Carrier Core:</text>
+  <text x="490" y="194" class="axis" style="font-size:6.7px;fill:#1e293b">• NonDest Min-2: Top-50=65.1% (Latin 35.0%), Zipf a=1.395.</text>
+  <text x="490" y="210" class="axis" style="font-size:6.7px;fill:#1e293b">• 1D slot accounts for 12-23% of order; pure local 4-6x &lt; Latin.</text>
+  <text x="482" y="236" class="val" style="font-size:7.4px;fill:#16a34a">Layer 3 — Folio-Locked Rare Topic Core:</text>
+  <text x="490" y="254" class="axis" style="font-size:6.7px;fill:#1e293b">• Stars strict interior body = 1.54x; Atomic stems = 3.93x.</text>
+  <text x="490" y="270" class="axis" style="font-size:6.7px;fill:#1e293b">• 77.8% cross-section, 88.9% inflected; Paleo Lev=1 OR=1.00.</text>
+  <line x1="482" y1="288" x2="882" y2="288" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="310" class="val" style="font-size:7.3px;fill:#dc2626">6 Honest Corrections &amp; NULL Boundaries Recorded:</text>
+  <text x="488" y="330" class="axis" style="font-size:6.6px;fill:#1e293b">1. Exp935 corrected Exp933: Paleo 1-glyph Lev=1 OR=1.00 vs Latin</text>
+  <text x="488" y="349" class="axis" style="font-size:6.6px;fill:#1e293b">2. Exp923 corrected Exp920: Within-folio core wrap p=0.157 NULL</text>
+  <text x="488" y="368" class="axis" style="font-size:6.6px;fill:#1e293b">3. Exp936: Pharma Atomic fuzzy Lev&lt;=1 bridge = 0.65x NULL</text>
+  <text x="488" y="387" class="axis" style="font-size:6.6px;fill:#1e293b">4. Exp911: Stars x Herbal-B 1-to-1 folio concentration = NULL</text>
+  <text x="488" y="406" class="axis" style="font-size:6.6px;fill:#1e293b">5. Exp891: Balneo figures/labels = 0/15 BH-FDR NULL</text>
+  <text x="488" y="425" class="axis" style="font-size:6.6px;fill:#1e293b">6. Exp897: P0_w0 = plant-only title FALSIFIED (0 plaintext words)</text>
+  <line x1="482" y1="448" x2="882" y2="448" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="468" class="subtitle" style="font-size:8.0px">Layer-4 Requirement: External Crib or Encoding-Table Inversion</text>
+  <text x="28" y="504" class="note">v15.179.0 (940-Exp Milestone, Exp938-940): Non-Destructive Recheck, Slot-Locked Syntax &amp; 60-Exp 3-Layer Blueprint.</text>
+</svg>

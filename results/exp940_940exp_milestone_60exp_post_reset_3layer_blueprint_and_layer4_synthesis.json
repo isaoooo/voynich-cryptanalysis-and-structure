@@ -1,0 +1,19 @@
+{
+  "experiment": "Exp940_940Exp_Milestone_60Exp_PostReset_3Layer_Blueprint",
+  "post_reset_span": "Exp881-Exp940 (60 experiments)",
+  "three_layer_blueprint": {
+    "Layer_1_Online_LR_Surface_Wrapper": "7 onset buffers (s/d/y/t/p/r/l, 18.9% tokens) explain 39.2% of Seam MI with causal L->R direction (2.23x R->L), 50+ orders sharper than Latin/Italian, and complete reset at line wraps (within-folio p=0.1569) and drawing collisions (0.5% MI, Exp882).",
+    "Layer_2_Slot_Ordered_Carrier_Framework": "Even under non-destructive min-2-char stripping (Exp938), MS 408 Top-50=65.1% (vs Latin 35.03%), Zipf a=1.395, and Top-50 antisymmetry=+13.26pp (vs Latin +48.63pp); 1D line-slot preferences explain 12.4% of Raw Top-50 order (vs Latin 0.5%).",
+    "Layer_3_Folio_Locked_Rare_Topic_Core": "Stars cross-paragraph rare cohesion holds in strictly interior body words (1.541x, p=0.0033) and surges to 3.933x on indivisible atomic stems (77.8% cross-section attested, 88.9% inflected), with paleographic 1-glyph neighborhood density matching Latin identically (OR=1.004, p=1.00)."
+  },
+  "honest_corrections_and_nulls": [
+    "Exp935 corrected Exp933: 1.98x atomic Lev=1 excess was EVA multi-stroke encoding (Paleo 1-glyph OR=1.00 vs Latin).",
+    "Exp923 corrected Exp920: +21.6% pure-core wrap carryover was folio-dialect mixing (within-folio wrap p=0.157 NULL).",
+    "Exp936 confirmed Pharma @Lf/@Lc Rare_Atomic bridge is NULL even at Lev<=1 (p=0.3527).",
+    "Exp911 confirmed Stars <-> Herbal-B 1-to-1 multi-stem folio concentration is NULL (p=0.133).",
+    "Exp891 confirmed Balneo figure/tube counts & label->prose bridge are 0/15 BH-FDR NULL.",
+    "Exp897 falsified P0_w0 = plant-name-only title hypothesis (identical in non-plant Stars & Balneo)."
+  ],
+  "external_requirement_for_layer4": "Crossing from 0 to >=1 falsifiable historical plaintext word requires either an external bilingual/historical crib anchored to MS 408's rare topic stems or an explicit historical encoding table explaining both the 1D slot-ordered carrier core and the folio-locked atomic topic layer.",
+  "historical_plaintext_words_claimed": 0
+}

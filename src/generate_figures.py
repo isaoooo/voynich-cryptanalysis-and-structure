@@ -26381,6 +26381,88 @@ def build_fig298_exp935_937(r935: dict, r936: dict, r937: dict) -> str:
     lines.append('  <text x="482" y="454" class="axis" style="font-size:6.8px;fill:#1e293b">• All core directedness = 1D L-&gt;R slot order of 14 pivot particles (0 words).</text>')
     lines.append('  <text x="28" y="504" class="note">v15.178.0 (Exp935-937): Paleo 1-Glyph Control (OR=1.00), Pharma Fuzzy Null &amp; 14-Particle 1D Slot Gradient.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig299_exp938_940(r938: dict, r939: dict, r940: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 299 (940-Exp Milestone): Non-Destructive Min-2 Strip (Exp938), Slot-Locked vs Local Syntax (Exp939) & 60-Exp 3-Layer Blueprint (Exp940)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 299 (940-Exp Milestone) — Non-Destructive Strip (Exp938), Slot-Locked Syntax (Exp939) &amp; 60-Exp 3-Layer Blueprint (Exp940)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">Min-2 Stripping Confirms Top-50=65.1% &amp; Zipf a=1.395; 1D Slots Explain 12-23% of MS 408 Order (vs Latin 0.5%) While Pure Local Order Trails 4-6x</text>'
+    )
+
+    # Panel A (Left Top): Exp938 Non-Destructive Min-2 Stripping vs Latin
+    lines.append('  <rect x="24" y="70" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp938: Non-Destructive Min-2-Char Stripping vs Latin (N=34,826)</text>')
+    lx = r938["lexicon"]
+    bars_a = [
+        ("MS408 Raw", lx["MS408_Raw"]["top50_cov_pct"], lx["MS408_Raw"]["zipf_alpha"], lx["MS408_Raw"]["hapax_share_pct"], "#64748b"),
+        ("MS408 NonDest Min-2", lx["MS408_NonDestruct_Min2"]["top50_cov_pct"], lx["MS408_NonDestruct_Min2"]["zipf_alpha"], lx["MS408_NonDestruct_Min2"]["hapax_share_pct"], "#dc2626"),
+        ("Latin Stem-Stripped", lx["Latin_Stem_Stripped"]["top50_cov_pct"], lx["Latin_Stem_Stripped"]["zipf_alpha"], lx["Latin_Stem_Stripped"]["hapax_share_pct"], "#16a34a"),
+    ]
+    for idx, (lbl, t50, alp, hpx, col) in enumerate(bars_a):
+        yb = 112 + idx * 36
+        bw = max(6, min(145, int(t50 / 75.0 * 145)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="162" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{168+bw}" y="{yb+11}" class="val" style="font-size:6.5px;fill:{col}">T50={t50:.1f}% | a={alp:.2f} | Hpx={hpx:.0f}%</text>')
+    lines.append(f'  <text x="38" y="236" class="axis" style="font-size:6.8px;fill:#0f172a">• Stars Drop-50 Cohesion (NonDest Min-2): {r938["stars_drop50_cohesion_nondestruct"]["ratio"]:.3f}x (p={r938["stars_drop50_cohesion_nondestruct"]["perm_p"]:.4f})</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:6.6px">Bimodal compression (65.1%, a=1.395) is 100% real even without 1-char stripping!</text>')
+
+    # Panel B (Left Bottom): Exp939 Slot-Locked Null vs Pure Local Syntax
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="302" class="subtitle" style="font-size:9.2px">B. Exp939: 1D Line-Slot Share vs Pure Local Syntax (MS 408 vs Latin)</text>')
+    r9 = r939["results"]
+    bars_b = [
+        ("MS408 Raw Top-50", r9["MS408_Raw_Top50"]["pure_local_excess_pp"], r9["MS408_Raw_Top50"]["explained_by_1d_slot_pct"], "#2563eb"),
+        ("MS408 NonDest Top-50", r9["MS408_NonDest_Top50"]["pure_local_excess_pp"], r9["MS408_NonDest_Top50"]["explained_by_1d_slot_pct"], "#0284c7"),
+        ("MS408 Core18 Top-50", r9["MS408_Core18_Top50"]["pure_local_excess_pp"], r9["MS408_Core18_Top50"]["explained_by_1d_slot_pct"], "#7c3aed"),
+        ("Latin Raw Top-50", r9["Latin_Raw_Top50"]["pure_local_excess_pp"], r9["Latin_Raw_Top50"]["explained_by_1d_slot_pct"], "#16a34a"),
+        ("Latin Stem Top-50", r9["Latin_Stem_Top50"]["pure_local_excess_pp"], r9["Latin_Stem_Top50"]["explained_by_1d_slot_pct"], "#15803d"),
+    ]
+    for idx, (lbl, loc, slt, col) in enumerate(bars_b):
+        yb = 318 + idx * 29
+        bw = max(6, min(160, int(loc / 62.0 * 160)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.8px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="166" y="{yb}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{172+bw}" y="{yb+10}" class="val" style="font-size:6.4px;fill:{col}">Local +{loc:.1f}pp (1D-Slot {slt:.1f}%)</text>')
+    lines.append('  <text x="38" y="474" class="note" style="font-size:6.5px">1D slots explain 12-23% of MS 408 order (vs Latin ~0%); pure local order trails Latin 4-6x.</text>')
+
+    # Panel C (Right): Exp940 60-Exp Post-Reset 3-Layer Blueprint & Honest Self-Corrections
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp940: 60-Exp Post-Reset 3-Layer Blueprint (Exp881-Exp940)</text>')
+    lines.append('  <text x="482" y="116" class="val" style="font-size:7.4px;fill:#2563eb">Layer 1 — Online L-&gt;R Surface Wrapper:</text>')
+    lines.append('  <text x="490" y="134" class="axis" style="font-size:6.7px;fill:#1e293b">• 7 onset buffers (18.9%) explain 39.2% MI; L-&gt;R = 2.23x R-&gt;L.</text>')
+    lines.append('  <text x="490" y="150" class="axis" style="font-size:6.7px;fill:#1e293b">• 100% reset at line wraps (WF p=0.16) &amp; drawing gaps (0.5%).</text>')
+
+    lines.append('  <text x="482" y="176" class="val" style="font-size:7.4px;fill:#7c3aed">Layer 2 — Slot-Ordered Compressed Carrier Core:</text>')
+    lines.append('  <text x="490" y="194" class="axis" style="font-size:6.7px;fill:#1e293b">• NonDest Min-2: Top-50=65.1% (Latin 35.0%), Zipf a=1.395.</text>')
+    lines.append('  <text x="490" y="210" class="axis" style="font-size:6.7px;fill:#1e293b">• 1D slot accounts for 12-23% of order; pure local 4-6x &lt; Latin.</text>')
+
+    lines.append('  <text x="482" y="236" class="val" style="font-size:7.4px;fill:#16a34a">Layer 3 — Folio-Locked Rare Topic Core:</text>')
+    lines.append('  <text x="490" y="254" class="axis" style="font-size:6.7px;fill:#1e293b">• Stars strict interior body = 1.54x; Atomic stems = 3.93x.</text>')
+    lines.append('  <text x="490" y="270" class="axis" style="font-size:6.7px;fill:#1e293b">• 77.8% cross-section, 88.9% inflected; Paleo Lev=1 OR=1.00.</text>')
+
+    lines.append('  <line x1="482" y1="288" x2="882" y2="288" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="310" class="val" style="font-size:7.3px;fill:#dc2626">6 Honest Corrections &amp; NULL Boundaries Recorded:</text>')
+    nulls = [
+        "1. Exp935 corrected Exp933: Paleo 1-glyph Lev=1 OR=1.00 vs Latin",
+        "2. Exp923 corrected Exp920: Within-folio core wrap p=0.157 NULL",
+        "3. Exp936: Pharma Atomic fuzzy Lev&lt;=1 bridge = 0.65x NULL",
+        "4. Exp911: Stars x Herbal-B 1-to-1 folio concentration = NULL",
+        "5. Exp891: Balneo figures/labels = 0/15 BH-FDR NULL",
+        "6. Exp897: P0_w0 = plant-only title FALSIFIED (0 plaintext words)",
+    ]
+    for i, txt in enumerate(nulls):
+        lines.append(f'  <text x="488" y="{330 + i * 19}" class="axis" style="font-size:6.6px;fill:#1e293b">{txt}</text>')
+
+    lines.append('  <line x1="482" y1="448" x2="882" y2="448" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="468" class="subtitle" style="font-size:8.0px">Layer-4 Requirement: External Crib or Encoding-Table Inversion</text>')
+    lines.append('  <text x="28" y="504" class="note">v15.179.0 (940-Exp Milestone, Exp938-940): Non-Destructive Recheck, Slot-Locked Syntax &amp; 60-Exp 3-Layer Blueprint.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -27310,6 +27392,9 @@ def generate_figures() -> list[Path]:
     r935 = json.loads((RESULTS_DIR / "exp935_paleographic_1glyph_collapse_of_623_atomic_lev1_giant_web.json").read_text(encoding="utf-8"))
     r936 = json.loads((RESULTS_DIR / "exp936_pharma_atomic_labels_lev1_fuzzy_same_folio_vs_diff_folio_bridge_test.json").read_text(encoding="utf-8"))
     r937 = json.loads((RESULTS_DIR / "exp937_14_single_char_top50_particles_surface_origin_and_line_slot_atlas.json").read_text(encoding="utf-8"))
+    r938 = json.loads((RESULTS_DIR / "exp938_nondestructive_min2glyph_strip_zipf_and_word_order_recheck.json").read_text(encoding="utf-8"))
+    r939 = json.loads((RESULTS_DIR / "exp939_slot_conditioned_pure_local_order_vs_1d_marginal_slot_null.json").read_text(encoding="utf-8"))
+    r940 = json.loads((RESULTS_DIR / "exp940_940exp_milestone_60exp_post_reset_3layer_blueprint_and_layer4_synthesis.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -27610,6 +27695,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig296_exp929_931_930exp_milestone_atomic_inventory_label_map_and_top50_directed.svg", build_fig296_exp929_931(r929, r930, r931)),
         (FIGURES_DIR / "fig297_exp932_934_atomic_exclusivity_lev1_giant_web_and_lenge2_order_null.svg", build_fig297_exp932_934(r932, r933, r934)),
         (FIGURES_DIR / "fig298_exp935_937_paleo_1glyph_or100_pharma_fuzzy_null_and_14particle_slot.svg", build_fig298_exp935_937(r935, r936, r937)),
+        (FIGURES_DIR / "fig299_exp938_940_940exp_milestone_nondest_strip_slot_locked_and_3layer_blueprint.svg", build_fig299_exp938_940(r938, r939, r940)),
     ]
     written = []
     for path, content in outputs:

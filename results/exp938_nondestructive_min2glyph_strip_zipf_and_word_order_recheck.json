@@ -1,0 +1,61 @@
+{
+  "experiment": "Exp938_NonDestructive_Min2Glyph_Strip_Zipf_and_WordOrder",
+  "lexicon": {
+    "MS408_Raw": {
+      "n_tokens": 34826,
+      "vocab_V": 7015,
+      "ttr_pct": 20.14,
+      "hapax_share_pct": 68.04,
+      "top20_cov_pct": 20.52,
+      "top50_cov_pct": 33.59,
+      "entropy_bits": 10.214,
+      "zipf_alpha": 1.026,
+      "zipf_r2": 0.9907
+    },
+    "MS408_NonDestruct_Min2": {
+      "n_tokens": 34826,
+      "vocab_V": 3886,
+      "ttr_pct": 11.16,
+      "hapax_share_pct": 70.54,
+      "top20_cov_pct": 49.41,
+      "top50_cov_pct": 65.1,
+      "entropy_bits": 7.82,
+      "zipf_alpha": 1.395,
+      "zipf_r2": 0.9964
+    },
+    "Latin_Stem_Stripped": {
+      "n_tokens": 34826,
+      "vocab_V": 4624,
+      "ttr_pct": 13.28,
+      "hapax_share_pct": 46.95,
+      "top20_cov_pct": 22.98,
+      "top50_cov_pct": 35.03,
+      "entropy_bits": 9.849,
+      "zipf_alpha": 0.906,
+      "zipf_r2": 0.996
+    }
+  },
+  "top50_antisymmetry": {
+    "MS408_NonDestruct_Min2": {
+      "obs_antisym_pct": 28.8,
+      "shuffle_mean_pct": 15.53,
+      "excess_pp": 13.26,
+      "z": 25.62
+    },
+    "Latin_Stem_Stripped": {
+      "obs_antisym_pct": 73.52,
+      "shuffle_mean_pct": 24.89,
+      "excess_pp": 48.63,
+      "z": 38.64
+    }
+  },
+  "stars_drop50_cohesion_nondestruct": {
+    "n_folios": 25,
+    "n_same_pairs": 1706,
+    "same_jaccard": 0.01556,
+    "cross_jaccard": 0.01119,
+    "ratio": 1.39,
+    "perm_p": 0.0033
+  },
+  "historical_plaintext_words_claimed": 0
+}

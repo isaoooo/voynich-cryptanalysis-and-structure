@@ -558,6 +558,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (933, 935, "narrows", "[Hole L4-1/L4-2] Paleographic 1-glyph collapse (4.48g) normalizes MS 408 Rare_Atomic Lev=1 density to match glyph-length-matched Celsus Latin identically (65.7% vs 65.6%, OR=1.00, p=1.00), showing Exp933 2.0x gap was EVA multi-stroke encoding"),
     (932, 936, "derived_from", "[Hole L2-1/L4-1] Even allowing Lev<=1 spelling tolerance, Pharma @Lf/@Lc Rare_Atomic labels (n=66) remain completely NULL for same-folio prose bridging (9.09% vs 13.96%, 0.65x, p=0.353)"),
     (934, 937, "derived_from", "[Hole L4-2/L3-1] All 14 single-char Top-50 pivot particles (59.0% of prose tokens) follow a 1D L->R line-slot gradient ('o' 0.411 -> 'm' 0.880) that predicts pairwise bigram direction at Spearman r=+0.573 (p=2.8e-8)"),
+    (937, 938, "derived_from", "[Hole L4-1/L4-2] Non-destructive min-2-char stripping confirms bimodal compression is 100% real (Top-50=65.1%, Zipf a=1.395 vs Latin 35.0%/0.906), Top-50 antisymmetry=+13.26pp (3.7x < Latin) & Stars cohesion=1.390x"),
+    (937, 939, "derived_from", "[Hole L4-2/L3-1] Slot-locked shuffle null proves 1D line-slot preferences explain 12.4-22.8% of MS 408 word order (vs Latin 0.5%/-0.1%), while pure local syntax (+8.1..+15.0pp) trails Latin 4-6x"),
+    (938, 940, "synthesizes", "[940-Exp Milestone] Synthesizes all 60 post-reset experiments (Exp881-Exp940) into the 3-layer blueprint & 6 honest self-corrections (0 plaintext words claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

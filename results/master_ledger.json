@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 937,
+  "n_experiments_indexed": 940,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -26343,6 +26343,62 @@
           "survives_fdr_005": true
         }
       ]
+    },
+    {
+      "exp_num": 938,
+      "exp_id": "Exp938",
+      "script": "src/exp938_nondestructive_min2glyph_strip_zipf_and_word_order_recheck.py",
+      "result_json": "results/exp938_nondestructive_min2glyph_strip_zipf_and_word_order_recheck.json",
+      "figure": "Fig. 299",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp938_NonDestructive_Min2Glyph_Strip_Zipf_and_WordOrder",
+      "headline": "Exp938 ([Hole L4-1 / L4-2]): Non-Destructive Minimum-2-Char Stripping Test Rechecking Bimodal Compression, Zipf Slope & Top-50 Word-Order Antisymmetry",
+      "fdr_tests": [
+        {
+          "test_id": "exp938_stars_nondest_min2_drop50_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0033,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 939,
+      "exp_id": "Exp939",
+      "script": "src/exp939_slot_conditioned_pure_local_order_vs_1d_marginal_slot_null.py",
+      "result_json": "results/exp939_slot_conditioned_pure_local_order_vs_1d_marginal_slot_null.json",
+      "figure": "Fig. 299",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp939_Slot_Locked_Null_vs_Pure_Local_Syntax_MS408_vs_Latin",
+      "headline": "Exp939 ([Hole L4-2 / L3-1]): Slot-Locked Null vs Free Shuffle Null How Much of MS 408's Word-Order Directedness Is Pure 1D Line-Slot Preference",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 940,
+      "exp_id": "Exp940",
+      "script": "src/exp940_940exp_milestone_60exp_post_reset_3layer_blueprint_and_layer4_synthesis.py",
+      "result_json": "results/exp940_940exp_milestone_60exp_post_reset_3layer_blueprint_and_layer4_synthesis.json",
+      "figure": "Fig. 299",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp940_940Exp_Milestone_60Exp_PostReset_3Layer_Blueprint",
+      "headline": "Exp940 ([940-Experiment Milestone — Post-Reset 60-Exp Synthesis]) 3-Layer Structural Blueprint of MS 408 (Exp881–Exp939) & Exact External",
+      "fdr_tests": []
     }
   ]
 }
