@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 320 (320-Figure Milestone): Untested Codex Frontiers (Pharma/Astro/Cosmo), 7-Corpus 3D Showdown &amp; Medieval Functional-Class Screening (Exp1001-1003)">
+  <title>Figure 320 (320-Figure Milestone): Untested Codex Frontiers (Pharma/Astro/Cosmo), 7-Corpus 3D Showdown &amp; Medieval Functional-Class Screening (Exp1001-1003)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:12.0px">Fig. 320 (320-Fig Milestone) — Untested Frontiers, 7-Corpus 3D Showdown &amp; Anchor Screening</text>
+  <text x="28" y="53" class="note">Exp1001: Astro/Zodiac 87.1% R/V (p=0.0047), Cosmo Sil z=+4.8, Pharma NULL | Exp1002: 0/7 real corpora match 3D | Exp1003: Anchor33 Fano=1.23 vs Lat 1.7-3.8</text>
+  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp1001: Untested Codex Frontiers (K=2 &amp; Same-Leaf Lock)</text>
+  <text x="38" y="122" class="axis" style="font-size:6.1px">Pharma_All_Text</text>
+  <rect x="136" y="112" width="81" height="12" rx="2" fill="#94a3b8"/>
+  <text x="223" y="122" class="val" style="font-size:5.8px;fill:#0f172a">Leaf=56.2% (p=0.538) | Sil z=-0.5</text>
+  <text x="38" y="154" class="axis" style="font-size:6.1px">Pharma_Prose_Only</text>
+  <rect x="136" y="144" width="99" height="12" rx="2" fill="#94a3b8"/>
+  <text x="241" y="154" class="val" style="font-size:5.8px;fill:#0f172a">Leaf=68.8% (p=0.578) | Sil z=-0.5</text>
+  <text x="38" y="186" class="axis" style="font-size:6.1px">Astro_Zodiac_All</text>
+  <rect x="136" y="176" width="126" height="12" rx="2" fill="#16a34a"/>
+  <text x="268" y="186" class="val" style="font-size:5.8px;fill:#0f172a">Leaf=87.1% (p=0.00473) | Sil z=+3.0</text>
+  <text x="38" y="218" class="axis" style="font-size:6.1px">Cosmo_Rosettes</text>
+  <rect x="136" y="208" width="145" height="12" rx="2" fill="#16a34a"/>
+  <text x="287" y="218" class="val" style="font-size:5.8px;fill:#0f172a">Leaf=100.0% (p=0.143) | Sil z=+4.8</text>
+  <text x="38" y="254" class="note" style="font-size:6.1px">Completes 7/7 codex sections: Astro/Zodiac &amp; Cosmo are bimodal; Pharma (like Balneo) is unimodal!</text>
+  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp1003: Anchor-33 vs 4 Medieval Latin Classes (Med Fano)</text>
+  <text x="38" y="323" class="axis" style="font-size:6.0px">MS408 Anchor-33</text>
+  <rect x="142" y="314" width="42" height="11" rx="2" fill="#dc2626"/>
+  <text x="190" y="323" class="val" style="font-size:5.8px;fill:#0f172a">Fano=1.23 | DF=12%</text>
+  <text x="38" y="348" class="axis" style="font-size:6.0px">MS408 Top-50 Core</text>
+  <rect x="142" y="339" width="84" height="11" rx="2" fill="#d97706"/>
+  <text x="232" y="348" class="val" style="font-size:5.8px;fill:#0f172a">Fano=2.44 | DF=75%</text>
+  <text x="38" y="373" class="axis" style="font-size:6.0px">Latin Action_Verbs</text>
+  <rect x="142" y="364" width="59" height="11" rx="2" fill="#2563eb"/>
+  <text x="207" y="373" class="val" style="font-size:5.8px;fill:#0f172a">Fano=1.72 | DF=32%</text>
+  <text x="38" y="398" class="axis" style="font-size:6.0px">Latin Botanical_Par</text>
+  <rect x="142" y="389" width="64" height="11" rx="2" fill="#2563eb"/>
+  <text x="212" y="398" class="val" style="font-size:5.8px;fill:#0f172a">Fano=1.88 | DF=26%</text>
+  <text x="38" y="423" class="axis" style="font-size:6.0px">Latin Discourse_Ops</text>
+  <rect x="142" y="414" width="105" height="11" rx="2" fill="#2563eb"/>
+  <text x="253" y="423" class="val" style="font-size:5.8px;fill:#0f172a">Fano=3.04 | DF=82%</text>
+  <text x="38" y="448" class="axis" style="font-size:6.0px">Latin Base_Materia</text>
+  <rect x="142" y="439" width="131" height="11" rx="2" fill="#2563eb"/>
+  <text x="279" y="448" class="val" style="font-size:5.8px;fill:#0f172a">Fano=3.82 | DF=42%</text>
+  <text x="38" y="476" class="note" style="font-size:6.0px">Anchor-33 (1.23) is flatter than all 4 Latin classes (1.72-3.82, p&lt;0.005); Top-50 (2.44) carries burstiness!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp1002: 7 Real Historical Corpora on 3D Parametric Plane</text>
+  <text x="482" y="114" class="note" style="font-size:6.3px">3D distance to MS 408 (Top50%, Atomic%, PR60) across 10 external systems:</text>
+  <text x="484" y="135" class="axis" style="font-size:5.9px">Timm_Schinner_SelfC</text>
+  <rect x="596" y="126" width="37" height="11" rx="2" fill="#d97706"/>
+  <text x="639" y="135" class="val" style="font-size:5.7px;fill:#0f172a">d3D=0.67 (At=3%, PR=22.9)</text>
+  <text x="484" y="162" class="axis" style="font-size:5.9px">Apicius_Recipe</text>
+  <rect x="596" y="153" width="79" height="11" rx="2" fill="#16a34a"/>
+  <text x="681" y="162" class="val" style="font-size:5.7px;fill:#0f172a">d3D=1.42 (At=40%, PR=26.0)</text>
+  <text x="484" y="189" class="axis" style="font-size:5.9px">Pliny_Botanical</text>
+  <rect x="596" y="180" width="92" height="11" rx="2" fill="#2563eb"/>
+  <text x="694" y="189" class="val" style="font-size:5.7px;fill:#0f172a">d3D=1.66 (At=56%, PR=22.6)</text>
+  <text x="484" y="216" class="axis" style="font-size:5.9px">Celsus_Medical</text>
+  <rect x="596" y="207" width="101" height="11" rx="2" fill="#2563eb"/>
+  <text x="703" y="216" class="val" style="font-size:5.7px;fill:#0f172a">d3D=1.82 (At=58%, PR=25.5)</text>
+  <text x="484" y="243" class="axis" style="font-size:5.9px">Old_Italian</text>
+  <rect x="596" y="234" width="103" height="11" rx="2" fill="#2563eb"/>
+  <text x="705" y="243" class="val" style="font-size:5.7px;fill:#0f172a">d3D=1.85 (At=38%, PR=29.9)</text>
+  <text x="484" y="270" class="axis" style="font-size:5.9px">Isidore_Herbal</text>
+  <rect x="596" y="261" width="105" height="11" rx="2" fill="#2563eb"/>
+  <text x="707" y="270" class="val" style="font-size:5.7px;fill:#0f172a">d3D=1.88 (At=59%, PR=25.9)</text>
+  <text x="484" y="297" class="axis" style="font-size:5.9px">Lossy100 Celsus</text>
+  <rect x="596" y="288" width="111" height="11" rx="2" fill="#2563eb"/>
+  <text x="713" y="297" class="val" style="font-size:5.7px;fill:#0f172a">d3D=1.99 (At=16%, PR=33.5)</text>
+  <text x="484" y="324" class="axis" style="font-size:5.9px">Vitruvius_Technical</text>
+  <rect x="596" y="315" width="117" height="11" rx="2" fill="#2563eb"/>
+  <text x="719" y="324" class="val" style="font-size:5.7px;fill:#0f172a">d3D=2.10 (At=63%, PR=28.6)</text>
+  <text x="484" y="351" class="axis" style="font-size:5.9px">Macer_11c_Herbal</text>
+  <rect x="596" y="342" width="126" height="11" rx="2" fill="#2563eb"/>
+  <text x="728" y="351" class="val" style="font-size:5.7px;fill:#0f172a">d3D=2.27 (At=70%, PR=27.8)</text>
+  <text x="484" y="378" class="axis" style="font-size:5.9px">Greshko_Naibbe_Ciph</text>
+  <rect x="596" y="369" width="130" height="11" rx="2" fill="#dc2626"/>
+  <text x="732" y="378" class="val" style="font-size:5.7px;fill:#0f172a">d3D=2.33 (At=6%, PR=31.8)</text>
+  <line x1="482" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="488" y="426" class="val" style="font-size:6.5px;fill:#16a34a">7/7 Real Historical Corpora: Atomic Rare = 38.0%-70.4%, PR60 = 22.6-29.9</text>
+  <text x="488" y="444" class="axis" style="font-size:6.2px;fill:#0f172a">• 5/5 MS 408 prose sections: Atomic Rare &lt;= 0.6%, PR60 = 16.82 (0/7 overlap!).</text>
+  <text x="488" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,003 experiments).</text>
+  <text x="28" y="505" class="note">v15.200.0 (320-Fig Milestone · Exp1001-1003, Fig. 320): Untested Frontiers, 7-Corpus 3D Showdown &amp; Anchor Screening.</text>
+</svg>

@@ -1016,6 +1016,9 @@ from exp997_herbalA_residual_within_leaf_rare_mi_paragraph_echo_ablation import 
 from exp998_bifolium_locked_4comp_model_12d_spatial_and_parametric_closure import run_exp998
 from exp999_120exp_post_reset_machine_audit_refuted_confirmed_and_layer4_walls import run_exp999
 from exp1000_1000exp_grand_milestone_final_epistemic_synthesis_and_layer4_verdict import run_exp1000
+from exp1001_untested_codex_frontiers_pharma_astro_rosettes_bifolium_mode_audit import run_exp1001
+from exp1002_external_real_world_herbal_recipe_and_non_euro_3d_parametric_showdown import run_exp1002
+from exp1003_external_medieval_functional_class_screening_of_33_physical_anchors import run_exp1003
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2043,6 +2046,9 @@ def main():
     r998 = run_exp998()
     r999 = run_exp999()
     r1000 = run_exp1000()
+    r1001 = run_exp1001()
+    r1002 = run_exp1002()
+    r1003 = run_exp1003()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3253,6 +3259,9 @@ def main():
             "exp998_bifolium_4comp_d11d": r998["d_11d_joint"],
             "exp999_post_reset_zero_plaintext_n": r999["n_zero_plaintext_assertions_verified"],
             "exp1000_grand_milestone_plaintext_words": r1000["historical_plaintext_words_claimed"],
+            "exp1001_astro_zodiac_rv_pct": r1001["frontiers"][2]["same_leaf_rv_pct"],
+            "exp1002_apicius_d3d": r1002["new_corpora_evaluated"][1]["d_3d"],
+            "exp1003_anchor33_med_fano": r1003["ms408_profiles"]["MS408_All33_Anchors"]["median_fano"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

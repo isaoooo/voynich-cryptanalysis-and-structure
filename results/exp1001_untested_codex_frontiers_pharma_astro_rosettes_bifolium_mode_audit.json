@@ -1,0 +1,168 @@
+{
+  "experiment": "Exp1001_Untested_Codex_Frontiers_Pharma_Astro_Rosettes_Bifolium_Mode_Audit",
+  "frontiers": [
+    {
+      "name": "Pharma_All_Text",
+      "n_folios": 16,
+      "cluster_sizes_k2": [
+        11,
+        5
+      ],
+      "k2_silhouette": 0.0611,
+      "null_silhouette": 0.067,
+      "sil_z": -0.45,
+      "sil_p": 0.6816,
+      "pc1_ashman_d": 1.183,
+      "same_leaf_rv_match": 9,
+      "same_leaf_rv_total": 16,
+      "same_leaf_rv_pct": 56.2,
+      "diff_leaf_pct": 53.8,
+      "rv_fisher_or": 1.1,
+      "rv_fisher_p": 0.5379,
+      "clusters": {
+        "c1": [
+          "f100r",
+          "f100v",
+          "f101r",
+          "f101v",
+          "f102r1",
+          "f102v1",
+          "f102v2",
+          "f88r",
+          "f89r2",
+          "f99r",
+          "f99v"
+        ],
+        "c2": [
+          "f102r2",
+          "f88v",
+          "f89r1",
+          "f89v1",
+          "f89v2"
+        ]
+      }
+    },
+    {
+      "name": "Pharma_Prose_Only",
+      "n_folios": 16,
+      "cluster_sizes_k2": [
+        13,
+        3
+      ],
+      "k2_silhouette": 0.0585,
+      "null_silhouette": 0.0651,
+      "sil_z": -0.52,
+      "sil_p": 0.7114,
+      "pc1_ashman_d": 1.937,
+      "same_leaf_rv_match": 11,
+      "same_leaf_rv_total": 16,
+      "same_leaf_rv_pct": 68.8,
+      "diff_leaf_pct": 67.3,
+      "rv_fisher_or": 1.07,
+      "rv_fisher_p": 0.5776,
+      "clusters": {
+        "c1": [
+          "f102r1",
+          "f102r2",
+          "f88v"
+        ],
+        "c2": [
+          "f100r",
+          "f100v",
+          "f101r",
+          "f101v",
+          "f102v1",
+          "f102v2",
+          "f88r",
+          "f89r1",
+          "f89r2",
+          "f89v1",
+          "f89v2",
+          "f99r",
+          "f99v"
+        ]
+      }
+    },
+    {
+      "name": "Astro_Zodiac_All",
+      "n_folios": 20,
+      "cluster_sizes_k2": [
+        16,
+        4
+      ],
+      "k2_silhouette": 0.0886,
+      "null_silhouette": 0.0572,
+      "sil_z": 2.95,
+      "sil_p": 0.005,
+      "pc1_ashman_d": 4.3,
+      "same_leaf_rv_match": 27,
+      "same_leaf_rv_total": 31,
+      "same_leaf_rv_pct": 87.1,
+      "diff_leaf_pct": 62.3,
+      "rv_fisher_or": 4.09,
+      "rv_fisher_p": 0.004729,
+      "clusters": {
+        "c1": [
+          "f67r1",
+          "f67r2",
+          "f67v1",
+          "f68v1"
+        ],
+        "c2": [
+          "f68r1",
+          "f68r2",
+          "f68r3",
+          "f68v2",
+          "f70v1",
+          "f70v2",
+          "f71r",
+          "f71v",
+          "f72r1",
+          "f72r2",
+          "f72r3",
+          "f72v1",
+          "f72v2",
+          "f72v3",
+          "f73r",
+          "f73v"
+        ]
+      }
+    },
+    {
+      "name": "Cosmo_Rosettes",
+      "n_folios": 10,
+      "cluster_sizes_k2": [
+        7,
+        3
+      ],
+      "k2_silhouette": 0.2076,
+      "null_silhouette": 0.0855,
+      "sil_z": 4.81,
+      "sil_p": 0.005,
+      "pc1_ashman_d": 4.67,
+      "same_leaf_rv_match": 3,
+      "same_leaf_rv_total": 3,
+      "same_leaf_rv_pct": 100.0,
+      "diff_leaf_pct": 50.0,
+      "rv_fisher_or": "Infinity",
+      "rv_fisher_p": 0.1426,
+      "clusters": {
+        "c1": [
+          "f85r2",
+          "f86v3",
+          "f86v4"
+        ],
+        "c2": [
+          "f57v",
+          "f67v2",
+          "f68v3",
+          "f69r",
+          "f69v",
+          "f70r1",
+          "f70r2"
+        ]
+      }
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

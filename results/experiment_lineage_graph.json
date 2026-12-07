@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1000,
-  "n_edges": 1510,
+  "n_nodes": 1003,
+  "n_edges": 1516,
   "status_counts": {
     "refuted": 48,
-    "supported": 850,
+    "supported": 853,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1164,
+    "derived_from": 1170,
     "refutes": 22,
     "synthesizes": 270,
     "narrows": 54
@@ -32840,6 +32840,11 @@
           "exp_id": "Exp995",
           "exp_num": 995,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1003",
+          "exp_num": 1003,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33283,7 +33288,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1002",
+          "exp_num": 1002,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp976",
@@ -33742,6 +33753,11 @@
           "exp_id": "Exp998",
           "exp_num": 998,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1002",
+          "exp_num": 1002,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33848,6 +33864,11 @@
         {
           "exp_id": "Exp996",
           "exp_num": 996,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1001",
+          "exp_num": 1001,
           "relation": "derived_from"
         }
       ]
@@ -34054,6 +34075,11 @@
           "exp_id": "Exp998",
           "exp_num": 998,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1001",
+          "exp_num": 1001,
+          "relation": "derived_from"
         }
       ]
     },
@@ -34188,6 +34214,98 @@
           "exp_id": "Exp999",
           "exp_num": 999,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1003",
+          "exp_num": 1003,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1001",
+      "exp_num": 1001,
+      "title": "Exp1001_Untested_Codex_Frontiers_Pharma_Astro_Rosettes_Bifolium_Mode_Audit",
+      "headline": "Exp1001 ([Hole L4-1 / L3-2]): Untested Codex Frontiers — Discrete K=2 Mode & Same-Leaf R/V / Bifolium Lock Audit on Pharma (f88-102), Astro+Zodiac (f67-73)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 320",
+      "script": "src/exp1001_untested_codex_frontiers_pharma_astro_rosettes_bifolium_mode_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp990",
+          "exp_num": 990,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp996",
+          "exp_num": 996,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1002",
+      "exp_num": 1002,
+      "title": "Exp1002_External_Real_World_Herbal_Recipe_and_NonEuro_3D_Parametric_Showdown",
+      "headline": "Exp1002 ([Hole L4-1 / L4-2]): External Real-World Technical, Recipe & Non-European Herbal Showdown on the 3D Parametric-Code Plane",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 320",
+      "script": "src/exp1002_external_real_world_herbal_recipe_and_non_euro_3d_parametric_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp975",
+          "exp_num": 975,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp987",
+          "exp_num": 987,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1003",
+      "exp_num": 1003,
+      "title": "Exp1003_External_Medieval_Functional_Class_Screening_of_33_Physical_Anchors",
+      "headline": "Exp1003 ([Hole L4-2 External Crib Screening]): Distributional & Structural Screening of MS 408's 33 Physical Anchors Against 4 Authentic Medieval Latin",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 320",
+      "script": "src/exp1003_external_medieval_functional_class_screening_of_33_physical_anchors.py",
+      "parents": [
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1000",
+          "exp_num": 1000,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -47335,6 +47453,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp961",
+      "target": "Exp1003",
+      "source_num": 961,
+      "target_num": 1003,
+      "relation": "derived_from",
+      "note": "[Hole L4-2] Screens 33 physical anchors against 4 authentic medieval Latin functional classes (Celsus+Macer+Apicius): Anchor-33 MedFano=1.227 is flatter than all 4 Latin classes (1.72-3.82, p<0.005), while Top-50 Core (2.435) carries burstiness",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp962",
       "target": "Exp965",
       "source_num": 962,
@@ -47458,6 +47585,15 @@
       "target_num": 976,
       "relation": "derived_from",
       "note": "Cited in Exp976 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp975",
+      "target": "Exp1002",
+      "source_num": 975,
+      "target_num": 1002,
+      "relation": "derived_from",
+      "note": "Cited in Exp1002 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -47650,6 +47786,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp987",
+      "target": "Exp1002",
+      "source_num": 987,
+      "target_num": 1002,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] Extends 3D parametric plane to 7 authentic historical corpora (adding Pliny, Apicius, Vitruvius, Isidore): 7/7 have Atomic Rare 38.0%-70.4% & PR60 22.6-29.9 (0/7 match MS 408 <=0.6% / 16.82; Apicius #1 at d3D=1.418)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp988",
       "target": "Exp989",
       "source_num": 988,
@@ -47713,6 +47858,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp990",
+      "target": "Exp1001",
+      "source_num": 990,
+      "target_num": 1001,
+      "relation": "derived_from",
+      "note": "Cited in Exp1001 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp991",
       "target": "Exp998",
       "source_num": 991,
@@ -47767,6 +47921,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp996",
+      "target": "Exp1001",
+      "source_num": 996,
+      "target_num": 1001,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L3-2] Completes 7/7 codex sections: Astro/Zodiac shows sharp K=2 Same-Leaf lock (27/31=87.1%, p=0.0047), Cosmo/Rosettes is bimodal (Sil z=+4.81, p=0.005), while Pharma is unimodal NULL (Sil z=-0.45, p=0.682)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp998",
       "target": "Exp999",
       "source_num": 998,
@@ -47783,6 +47946,15 @@
       "relation": "synthesizes",
       "note": "[1,000-EXPERIMENT GRAND MILESTONE] Final epistemic synthesis of 1,000 experiments: 6 falsified classes, 5 hard structural laws, exact Layer-4 encoding class & minimal external condition for >0 plaintext words (0 claimed)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1000",
+      "target": "Exp1003",
+      "source_num": 1000,
+      "target_num": 1003,
+      "relation": "derived_from",
+      "note": "Cited in Exp1003 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

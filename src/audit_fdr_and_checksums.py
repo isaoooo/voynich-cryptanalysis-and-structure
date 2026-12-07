@@ -879,6 +879,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r995 = load("exp995_herbalA_mode1_vs_mode2_currierB_proximity_and_33_anchors.json")
     r996 = load("exp996_codex_wide_3tier_physical_unit_mode_lock_leaf_bifolio_facing.json")
     r998 = load("exp998_bifolium_locked_4comp_model_12d_spatial_and_parametric_closure.json")
+    r1001 = load("exp1001_untested_codex_frontiers_pharma_astro_rosettes_bifolium_mode_audit.json")
+    r1003 = load("exp1003_external_medieval_functional_class_screening_of_33_physical_anchors.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2550,6 +2552,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp998_bifolium_4comp_same_leaf_rv_fisher", "positive_claim", float(r998["tier3_physical_lock"]["same_leaf_rv"]["fisher_p"])),
         ("exp998_bifolium_4comp_conjoint_bif_fisher", "positive_claim", float(r998["tier3_physical_lock"]["conjoint_bif"]["fisher_p"])),
         ("exp998_bifolium_4comp_facing_spread_null", "null_control", float(r998["tier3_physical_lock"]["facing_spread"]["fisher_p"])),
+        ("exp1001_astro_zodiac_same_leaf_mode_lock_fisher", "positive_claim", float(r1001["frontiers"][2]["rv_fisher_p"])),
+        ("exp1001_cosmo_rosettes_k2_silhouette_perm", "positive_claim", float(r1001["frontiers"][3]["sil_p"])),
+        ("exp1001_pharma_all_k2_silhouette_null", "null_control", float(r1001["frontiers"][0]["sil_p"])),
+        ("exp1003_anchor33_vs_latin_base_materia_fano_mw", "positive_claim", float(r1003["ranked_matches_to_anchor33"][-1]["mw_p_vs_anchor33"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -1,5 +1,5 @@
 {
-  "version": "15.199.0",
+  "version": "15.200.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1188,6 +1188,9 @@
     "exp998_bifolium_4comp_d11d": 1.619,
     "exp999_post_reset_zero_plaintext_n": 118,
     "exp1000_grand_milestone_plaintext_words": 0,
-    "audit_positive_claims_surviving_bh_fdr_005": 1169
+    "exp1001_astro_zodiac_rv_pct": 87.1,
+    "exp1002_apicius_d3d": 1.418,
+    "exp1003_anchor33_med_fano": 1.227,
+    "audit_positive_claims_surviving_bh_fdr_005": 1172
   }
 }

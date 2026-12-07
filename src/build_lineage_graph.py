@@ -625,6 +625,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (991, 998, "derived_from", "Upgrades Exp991 LeafMode_4Comp_Model to 4-page conjoint bifolium locking inside nested 8-leaf quires"),
     (998, 999, "synthesizes", "[Machine Audit] Programmatically audits all 118 post-reset JSONs (Exp881-Exp998), 118 zero-plaintext assertions (max=0), 13 honest NULLs/self-corrections & 5 hard empirical pillars"),
     (999, 1000, "synthesizes", "[1,000-EXPERIMENT GRAND MILESTONE] Final epistemic synthesis of 1,000 experiments: 6 falsified classes, 5 hard structural laws, exact Layer-4 encoding class & minimal external condition for >0 plaintext words (0 claimed)"),
+    (996, 1001, "derived_from", "[Hole L4-1/L3-2] Completes 7/7 codex sections: Astro/Zodiac shows sharp K=2 Same-Leaf lock (27/31=87.1%, p=0.0047), Cosmo/Rosettes is bimodal (Sil z=+4.81, p=0.005), while Pharma is unimodal NULL (Sil z=-0.45, p=0.682)"),
+    (987, 1002, "derived_from", "[Hole L4-1/L4-2] Extends 3D parametric plane to 7 authentic historical corpora (adding Pliny, Apicius, Vitruvius, Isidore): 7/7 have Atomic Rare 38.0%-70.4% & PR60 22.6-29.9 (0/7 match MS 408 <=0.6% / 16.82; Apicius #1 at d3D=1.418)"),
+    (961, 1003, "derived_from", "[Hole L4-2] Screens 33 physical anchors against 4 authentic medieval Latin functional classes (Celsus+Macer+Apicius): Anchor-33 MedFano=1.227 is flatter than all 4 Latin classes (1.72-3.82, p<0.005), while Top-50 Core (2.435) carries burstiness"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

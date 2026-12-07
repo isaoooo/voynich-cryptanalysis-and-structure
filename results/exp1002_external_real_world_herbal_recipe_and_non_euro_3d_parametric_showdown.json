@@ -1,0 +1,128 @@
+{
+  "experiment": "Exp1002_External_Real_World_Herbal_Recipe_and_NonEuro_3D_Parametric_Showdown",
+  "new_corpora_evaluated": [
+    {
+      "name": "Pliny_Botanical_Latin",
+      "top50_topic_share_pct": 27.1,
+      "atomic_topic_share_pct": 56.2,
+      "svd_pr_60": 22.61,
+      "total_topic_mi_bits": 0.1221,
+      "d_3d": 1.658
+    },
+    {
+      "name": "Apicius_Recipe_Latin",
+      "top50_topic_share_pct": 48.7,
+      "atomic_topic_share_pct": 40.5,
+      "svd_pr_60": 25.97,
+      "total_topic_mi_bits": 0.3538,
+      "d_3d": 1.418
+    },
+    {
+      "name": "Vitruvius_Technical_Latin",
+      "top50_topic_share_pct": 27.3,
+      "atomic_topic_share_pct": 62.9,
+      "svd_pr_60": 28.64,
+      "total_topic_mi_bits": 0.1702,
+      "d_3d": 2.095
+    },
+    {
+      "name": "Isidore_Herbal_Latin",
+      "top50_topic_share_pct": 25.8,
+      "atomic_topic_share_pct": 59.0,
+      "svd_pr_60": 25.92,
+      "total_topic_mi_bits": 0.1914,
+      "d_3d": 1.881
+    }
+  ],
+  "extended_12system_leaderboard": [
+    {
+      "d_3d": 0.0,
+      "name": "MS408_CurrierB_Target",
+      "top50_topic_share_pct": 73.5,
+      "atomic_topic_share_pct": 0.6,
+      "svd_pr_60": 16.82,
+      "total_topic_mi_bits": 0.1478
+    },
+    {
+      "d_3d": 0.672,
+      "name": "Timm_Schinner_SelfCit",
+      "top50_topic_share_pct": 78.7,
+      "atomic_topic_share_pct": 2.7,
+      "svd_pr_60": 22.9,
+      "total_topic_mi_bits": 0.3132
+    },
+    {
+      "name": "Apicius_Recipe_Latin",
+      "top50_topic_share_pct": 48.7,
+      "atomic_topic_share_pct": 40.5,
+      "svd_pr_60": 25.97,
+      "total_topic_mi_bits": 0.3538,
+      "d_3d": 1.418
+    },
+    {
+      "name": "Pliny_Botanical_Latin",
+      "top50_topic_share_pct": 27.1,
+      "atomic_topic_share_pct": 56.2,
+      "svd_pr_60": 22.61,
+      "total_topic_mi_bits": 0.1221,
+      "d_3d": 1.658
+    },
+    {
+      "d_3d": 1.818,
+      "name": "Celsus_Medical_Latin",
+      "top50_topic_share_pct": 28.2,
+      "atomic_topic_share_pct": 58.1,
+      "svd_pr_60": 25.47,
+      "total_topic_mi_bits": 0.2871
+    },
+    {
+      "d_3d": 1.852,
+      "name": "Old_Italian_Prose",
+      "top50_topic_share_pct": 30.6,
+      "atomic_topic_share_pct": 38.0,
+      "svd_pr_60": 29.88,
+      "total_topic_mi_bits": 0.0658
+    },
+    {
+      "name": "Isidore_Herbal_Latin",
+      "top50_topic_share_pct": 25.8,
+      "atomic_topic_share_pct": 59.0,
+      "svd_pr_60": 25.92,
+      "total_topic_mi_bits": 0.1914,
+      "d_3d": 1.881
+    },
+    {
+      "d_3d": 1.987,
+      "name": "Lossy_100Class_Wrap_Celsus",
+      "top50_topic_share_pct": 37.1,
+      "atomic_topic_share_pct": 16.2,
+      "svd_pr_60": 33.51,
+      "total_topic_mi_bits": 0.1026
+    },
+    {
+      "name": "Vitruvius_Technical_Latin",
+      "top50_topic_share_pct": 27.3,
+      "atomic_topic_share_pct": 62.9,
+      "svd_pr_60": 28.64,
+      "total_topic_mi_bits": 0.1702,
+      "d_3d": 2.095
+    },
+    {
+      "d_3d": 2.265,
+      "name": "Macer_11c_Herbal_Latin",
+      "top50_topic_share_pct": 15.1,
+      "atomic_topic_share_pct": 70.4,
+      "svd_pr_60": 27.75,
+      "total_topic_mi_bits": 0.0963
+    },
+    {
+      "d_3d": 2.335,
+      "name": "Greshko_Naibbe_Cipher",
+      "top50_topic_share_pct": -10.7,
+      "atomic_topic_share_pct": 6.5,
+      "svd_pr_60": 31.75,
+      "total_topic_mi_bits": 0.0024
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

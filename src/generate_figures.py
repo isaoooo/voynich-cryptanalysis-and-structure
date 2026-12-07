@@ -27957,6 +27957,63 @@ def build_fig319_exp998_1000(r998: dict, r999: dict, r1000: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig320_exp1001_1003(r1001: dict, r1002: dict, r1003: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 320 (320-Figure Milestone): Untested Codex Frontiers (Pharma/Astro/Cosmo), 7-Corpus 3D Showdown & Medieval Functional-Class Screening (Exp1001-1003)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.0px">Fig. 320 (320-Fig Milestone) — Untested Frontiers, 7-Corpus 3D Showdown &amp; Anchor Screening</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp1001: Astro/Zodiac 87.1% R/V (p=0.0047), Cosmo Sil z=+4.8, Pharma NULL | Exp1002: 0/7 real corpora match 3D | Exp1003: Anchor33 Fano=1.23 vs Lat 1.7-3.8</text>')
+
+    # Panel A (Left Top): Exp1001 Untested Codex Frontiers
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp1001: Untested Codex Frontiers (K=2 &amp; Same-Leaf Lock)</text>')
+    for idx, row in enumerate(r1001["frontiers"]):
+        yb = 112 + idx * 32
+        bw = max(6, min(145, int(row["same_leaf_rv_pct"] / 100.0 * 145)))
+        col = "#16a34a" if row["sil_p"] <= 0.01 else "#94a3b8"
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.1px">{escape(row["name"][:17])}</text>')
+        lines.append(f'  <rect x="136" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{142+bw}" y="{yb+10}" class="val" style="font-size:5.8px;fill:#0f172a">Leaf={row["same_leaf_rv_pct"]:.1f}% (p={row["rv_fisher_p"]:.3g}) | Sil z={row["sil_z"]:+.1f}</text>')
+    lines.append('  <text x="38" y="254" class="note" style="font-size:6.1px">Completes 7/7 codex sections: Astro/Zodiac &amp; Cosmo are bimodal; Pharma (like Balneo) is unimodal!</text>')
+
+    # Panel B (Left Bottom): Exp1003 Medieval Functional-Class Screening (Median Fano)
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp1003: Anchor-33 vs 4 Medieval Latin Classes (Med Fano)</text>')
+    mp = r1003["ms408_profiles"]
+    bars_b = [
+        ("MS408 Anchor-33", mp["MS408_All33_Anchors"]["median_fano"], mp["MS408_All33_Anchors"]["median_df_pct"], "#dc2626"),
+        ("MS408 Top-50 Core", mp["MS408_Top50_Core"]["median_fano"], mp["MS408_Top50_Core"]["median_df_pct"], "#d97706"),
+    ] + [(r["latin_class"].replace("Lat_", "Latin "), r["median_fano"], r["median_df_pct"], "#2563eb") for r in r1003["ranked_matches_to_anchor33"]]
+    for idx, (lbl, fano, dfp, col) in enumerate(bars_b):
+        yb = 314 + idx * 25
+        bw = max(6, min(145, int(fano / 4.2 * 145)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:6.0px">{escape(lbl[:19])}</text>')
+        lines.append(f'  <rect x="142" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{148+bw}" y="{yb+9}" class="val" style="font-size:5.8px;fill:#0f172a">Fano={fano:.2f} | DF={dfp:.0f}%</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:6.0px">Anchor-33 (1.23) is flatter than all 4 Latin classes (1.72-3.82, p&lt;0.005); Top-50 (2.44) carries burstiness!</text>')
+
+    # Panel C (Right): Exp1002 Extended 11-System 3D Parametric-Code Leaderboard
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp1002: 7 Real Historical Corpora on 3D Parametric Plane</text>')
+    lines.append('  <text x="482" y="114" class="note" style="font-size:6.3px">3D distance to MS 408 (Top50%, Atomic%, PR60) across 10 external systems:</text>')
+    ranks = [r for r in r1002["extended_12system_leaderboard"] if r["name"] != "MS408_CurrierB_Target"]
+    for idx, r in enumerate(ranks):
+        yb = 126 + idx * 27
+        bw = max(8, min(140, int(r["d_3d"] / 2.5 * 140)))
+        col = "#d97706" if "Timm" in r["name"] else ("#dc2626" if "Naibbe" in r["name"] else ("#16a34a" if "Apicius" in r["name"] else "#2563eb"))
+        short = r["name"].replace("_Latin", "").replace("_Prose", "").replace("Lossy_100Class_Wrap_", "Lossy100 ")
+        lines.append(f'  <text x="484" y="{yb+9}" class="axis" style="font-size:5.9px">{escape(short[:19])}</text>')
+        lines.append(f'  <rect x="596" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{602+bw}" y="{yb+9}" class="val" style="font-size:5.7px;fill:#0f172a">d3D={r["d_3d"]:.2f} (At={r["atomic_topic_share_pct"]:.0f}%, PR={r["svd_pr_60"]:.1f})</text>')
+
+    lines.append('  <line x1="482" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="488" y="426" class="val" style="font-size:6.5px;fill:#16a34a">7/7 Real Historical Corpora: Atomic Rare = 38.0%-70.4%, PR60 = 22.6-29.9</text>')
+    lines.append('  <text x="488" y="444" class="axis" style="font-size:6.2px;fill:#0f172a">• 5/5 MS 408 prose sections: Atomic Rare &lt;= 0.6%, PR60 = 16.82 (0/7 overlap!).</text>')
+    lines.append('  <text x="488" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,003 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.200.0 (320-Fig Milestone · Exp1001-1003, Fig. 320): Untested Frontiers, 7-Corpus 3D Showdown &amp; Anchor Screening.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28946,6 +29003,9 @@ def generate_figures() -> list[Path]:
     r998 = json.loads((RESULTS_DIR / "exp998_bifolium_locked_4comp_model_12d_spatial_and_parametric_closure.json").read_text(encoding="utf-8"))
     r999 = json.loads((RESULTS_DIR / "exp999_120exp_post_reset_machine_audit_refuted_confirmed_and_layer4_walls.json").read_text(encoding="utf-8"))
     r1000 = json.loads((RESULTS_DIR / "exp1000_1000exp_grand_milestone_final_epistemic_synthesis_and_layer4_verdict.json").read_text(encoding="utf-8"))
+    r1001 = json.loads((RESULTS_DIR / "exp1001_untested_codex_frontiers_pharma_astro_rosettes_bifolium_mode_audit.json").read_text(encoding="utf-8"))
+    r1002 = json.loads((RESULTS_DIR / "exp1002_external_real_world_herbal_recipe_and_non_euro_3d_parametric_showdown.json").read_text(encoding="utf-8"))
+    r1003 = json.loads((RESULTS_DIR / "exp1003_external_medieval_functional_class_screening_of_33_physical_anchors.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -29267,6 +29327,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig317_exp992_994_herbalA_bifolium_lock_within_leaf_mi_and_stars_anchors.svg", build_fig317_exp992_994(r992, r993, r994)),
         (FIGURES_DIR / "fig318_exp995_997_herbalA_mode2_bridge_codex_bifolium_lock_and_paradedup.svg", build_fig318_exp995_997(r995, r996, r997)),
         (FIGURES_DIR / "fig319_exp998_1000_1000exp_grand_milestone_bifolium_closure_and_layer4_verdict.svg", build_fig319_exp998_1000(r998, r999, r1000)),
+        (FIGURES_DIR / "fig320_exp1001_1003_320fig_milestone_frontiers_7corpus_3d_and_anchor_screening.svg", build_fig320_exp1001_1003(r1001, r1002, r1003)),
     ]
     written = []
     for path, content in outputs:

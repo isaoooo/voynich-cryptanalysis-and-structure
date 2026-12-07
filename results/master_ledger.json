@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1000,
+  "n_experiments_indexed": 1003,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -27759,6 +27759,82 @@
       "title": "Exp1000_1000Exp_Grand_Milestone_Final_Epistemic_Synthesis_and_Layer4_Verdict",
       "headline": "Exp1000 ([1,000-EXPERIMENT GRAND MILESTONE]): Final Epistemic Synthesis of 1,000 Reproducible Experiments on Yale Beinecke MS 408 — Ruled-Out Classes,",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 1001,
+      "exp_id": "Exp1001",
+      "script": "src/exp1001_untested_codex_frontiers_pharma_astro_rosettes_bifolium_mode_audit.py",
+      "result_json": "results/exp1001_untested_codex_frontiers_pharma_astro_rosettes_bifolium_mode_audit.json",
+      "figure": "Fig. 320",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp1001_Untested_Codex_Frontiers_Pharma_Astro_Rosettes_Bifolium_Mode_Audit",
+      "headline": "Exp1001 ([Hole L4-1 / L3-2]): Untested Codex Frontiers — Discrete K=2 Mode & Same-Leaf R/V / Bifolium Lock Audit on Pharma (f88-102), Astro+Zodiac (f67-73)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1001_astro_zodiac_same_leaf_mode_lock_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.004729,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1001_cosmo_rosettes_k2_silhouette_perm",
+          "role": "positive_claim",
+          "raw_p": 0.005,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1001_pharma_all_k2_silhouette_null",
+          "role": "null_control",
+          "raw_p": 0.6816,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1002,
+      "exp_id": "Exp1002",
+      "script": "src/exp1002_external_real_world_herbal_recipe_and_non_euro_3d_parametric_showdown.py",
+      "result_json": "results/exp1002_external_real_world_herbal_recipe_and_non_euro_3d_parametric_showdown.json",
+      "figure": "Fig. 320",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp1002_External_Real_World_Herbal_Recipe_and_NonEuro_3D_Parametric_Showdown",
+      "headline": "Exp1002 ([Hole L4-1 / L4-2]): External Real-World Technical, Recipe & Non-European Herbal Showdown on the 3D Parametric-Code Plane",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1003,
+      "exp_id": "Exp1003",
+      "script": "src/exp1003_external_medieval_functional_class_screening_of_33_physical_anchors.py",
+      "result_json": "results/exp1003_external_medieval_functional_class_screening_of_33_physical_anchors.json",
+      "figure": "Fig. 320",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp1003_External_Medieval_Functional_Class_Screening_of_33_Physical_Anchors",
+      "headline": "Exp1003 ([Hole L4-2 External Crib Screening]): Distributional & Structural Screening of MS 408's 33 Physical Anchors Against 4 Authentic Medieval Latin",
+      "fdr_tests": [
+        {
+          "test_id": "exp1003_anchor33_vs_latin_base_materia_fano_mw",
+          "role": "positive_claim",
+          "raw_p": 1.078e-05,
+          "survives_fdr_005": true
+        }
+      ]
     }
   ]
 }

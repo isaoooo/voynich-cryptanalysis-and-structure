@@ -1,0 +1,96 @@
+{
+  "experiment": "Exp1003_External_Medieval_Functional_Class_Screening_of_33_Physical_Anchors",
+  "ms408_profiles": {
+    "MS408_All33_Anchors": {
+      "n_attested_ge3": 25,
+      "median_fano": 1.227,
+      "mean_fano": 1.217,
+      "median_df_pct": 12.0
+    },
+    "MS408_Pharma12": {
+      "n_attested_ge3": 11,
+      "median_fano": 1.244,
+      "mean_fano": 1.254,
+      "median_df_pct": 14.0
+    },
+    "MS408_Zodiac26": {
+      "n_attested_ge3": 19,
+      "median_fano": 1.227,
+      "mean_fano": 1.241,
+      "median_df_pct": 12.0
+    },
+    "MS408_Dual5": {
+      "n_attested_ge3": 5,
+      "median_fano": 1.324,
+      "mean_fano": 1.391,
+      "median_df_pct": 16.0
+    },
+    "MS408_Top50_Core": {
+      "n_attested_ge3": 50,
+      "median_fano": 2.435,
+      "mean_fano": 3.044,
+      "median_df_pct": 75.0
+    }
+  },
+  "latin_class_profiles": {
+    "Lat_Base_Materia": {
+      "n_attested_ge3": 13,
+      "median_fano": 3.82,
+      "mean_fano": 4.265,
+      "median_df_pct": 42.0
+    },
+    "Lat_Botanical_Parts": {
+      "n_attested_ge3": 7,
+      "median_fano": 1.878,
+      "mean_fano": 2.026,
+      "median_df_pct": 26.0
+    },
+    "Lat_Action_Verbs": {
+      "n_attested_ge3": 10,
+      "median_fano": 1.715,
+      "mean_fano": 1.987,
+      "median_df_pct": 32.0
+    },
+    "Lat_Discourse_Ops": {
+      "n_attested_ge3": 14,
+      "median_fano": 3.042,
+      "mean_fano": 3.088,
+      "median_df_pct": 82.0
+    }
+  },
+  "ranked_matches_to_anchor33": [
+    {
+      "latin_class": "Lat_Action_Verbs",
+      "n_terms": 10,
+      "median_fano": 1.715,
+      "median_df_pct": 32.0,
+      "abs_fano_gap_vs_anchor33": 0.488,
+      "mw_p_vs_anchor33": 0.001394
+    },
+    {
+      "latin_class": "Lat_Botanical_Parts",
+      "n_terms": 7,
+      "median_fano": 1.878,
+      "median_df_pct": 26.0,
+      "abs_fano_gap_vs_anchor33": 0.651,
+      "mw_p_vs_anchor33": 0.004368
+    },
+    {
+      "latin_class": "Lat_Discourse_Ops",
+      "n_terms": 14,
+      "median_fano": 3.042,
+      "median_df_pct": 82.0,
+      "abs_fano_gap_vs_anchor33": 1.815,
+      "mw_p_vs_anchor33": 1.371e-05
+    },
+    {
+      "latin_class": "Lat_Base_Materia",
+      "n_terms": 13,
+      "median_fano": 3.82,
+      "median_df_pct": 42.0,
+      "abs_fano_gap_vs_anchor33": 2.593,
+      "mw_p_vs_anchor33": 1.078e-05
+    }
+  ],
+  "plaintext_words_claimed": 0
+}
