@@ -1,0 +1,94 @@
+{
+  "experiment": "Exp932_Pharma_Zodiac_HerbalA_Atomic_Label_CrossSection_Attestation",
+  "pocket_audits": {
+    "Pharma_LfLc": {
+      "n_unique_atomic": 64,
+      "in_any_prose_pct": 20.3,
+      "in_other_prose_pct": 20.3,
+      "in_herbal_A_pct": 15.6,
+      "in_herbal_B_pct": 6.2,
+      "in_stars_pct": 14.1,
+      "in_other_label_pct": 7.8,
+      "pocket_exclusive_pct": 79.7,
+      "lev1_neighbor_in_HA_pct": 37.5,
+      "examples_in_other_prose": [
+        "aro",
+        "far",
+        "iin",
+        "kyd",
+        "lol",
+        "olo",
+        "oro",
+        "par"
+      ]
+    },
+    "Zodiac_Lz": {
+      "n_unique_atomic": 54,
+      "in_any_prose_pct": 22.2,
+      "in_other_prose_pct": 22.2,
+      "in_herbal_A_pct": 7.4,
+      "in_herbal_B_pct": 9.3,
+      "in_stars_pct": 13.0,
+      "in_other_label_pct": 9.3,
+      "pocket_exclusive_pct": 74.1,
+      "lev1_neighbor_in_HA_pct": 40.7,
+      "examples_in_other_prose": [
+        "alcheg",
+        "ctho",
+        "dees",
+        "far",
+        "iin",
+        "inal",
+        "kolair",
+        "oet"
+      ]
+    },
+    "Balneo_LnLt": {
+      "n_unique_atomic": 14,
+      "in_any_prose_pct": 57.1,
+      "in_other_prose_pct": 57.1,
+      "in_herbal_A_pct": 28.6,
+      "in_herbal_B_pct": 21.4,
+      "in_stars_pct": 35.7,
+      "in_other_label_pct": 21.4,
+      "pocket_exclusive_pct": 35.7,
+      "lev1_neighbor_in_HA_pct": 50.0,
+      "examples_in_other_prose": [
+        "lkchs",
+        "lol",
+        "oii",
+        "ola",
+        "olo",
+        "rchd",
+        "ror",
+        "tor"
+      ]
+    },
+    "HerbalA_P0w0": {
+      "n_unique_atomic": 65,
+      "in_any_prose_pct": 100.0,
+      "in_other_prose_pct": 20.0,
+      "in_herbal_A_pct": 100.0,
+      "in_herbal_B_pct": 9.2,
+      "in_stars_pct": 12.3,
+      "in_other_label_pct": 4.6,
+      "pocket_exclusive_pct": 78.5,
+      "lev1_neighbor_in_HA_pct": 0.0,
+      "examples_in_other_prose": [
+        "fcho",
+        "fol",
+        "ksheo",
+        "ksho",
+        "poda",
+        "podaii",
+        "por",
+        "psho"
+      ]
+    }
+  },
+  "stars_shared_vs_pharma_atomic_other_prose": {
+    "or": 13.73,
+    "p": 0.0011708339843436327
+  },
+  "historical_plaintext_words_claimed": 0
+}

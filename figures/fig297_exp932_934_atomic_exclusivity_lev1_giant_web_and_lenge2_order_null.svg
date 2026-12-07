@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 297: Label Atomic Exclusivity (Exp932), 2x Denser Atomic Lev=1 Giant Component (Exp933) &amp; Len&gt;=2 Top-50 Order Collapse (Exp934)">
+  <title>Fig. 297: Label Atomic Exclusivity (Exp932), 2x Denser Atomic Lev=1 Giant Component (Exp933) &amp; Len&gt;=2 Top-50 Order Collapse (Exp934)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 297 — Atomic Label Exclusivity (Exp932), Atomic Lev=1 Giant Web (Exp933) &amp; Multi-Char Top-50 Order Null (Exp934)</text>
+  <text x="28" y="54" class="subtitle">Pharma/Zodiac/P0_w0 Atomic Stems Are 74-80% Exclusive; Atomic Stems Have 2.0x Latin Lev=1 Degree; Len&gt;=2 Top-50 Directedness Collapses to z=+1.0 NULL</text>
+  <rect x="24" y="70" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp932: Other-Prose Attestation of Rare_Atomic Pockets</text>
+  <text x="38" y="119" class="axis" style="font-size:6.8px">Stars Shared (n=9)</text>
+  <rect x="172" y="108" width="124" height="14" rx="2" fill="#16a34a"/>
+  <text x="302" y="118" class="val" style="font-size:6.5px;fill:#16a34a">77.8% OtherProse (OR=13.7 vs Pharma)</text>
+  <text x="38" y="146" class="axis" style="font-size:6.8px">Balneo @Ln/@Lt (n=14)</text>
+  <rect x="172" y="135" width="91" height="14" rx="2" fill="#0284c7"/>
+  <text x="269" y="145" class="val" style="font-size:6.5px;fill:#0284c7">57.1% OtherProse (Excl 36%)</text>
+  <text x="38" y="173" class="axis" style="font-size:6.8px">Zodiac @Lz (n=54)</text>
+  <rect x="172" y="162" width="35" height="14" rx="2" fill="#7c3aed"/>
+  <text x="213" y="172" class="val" style="font-size:6.5px;fill:#7c3aed">22.2% OtherProse (Excl 74%)</text>
+  <text x="38" y="200" class="axis" style="font-size:6.8px">Pharma @Lf/@Lc (n=64)</text>
+  <rect x="172" y="189" width="32" height="14" rx="2" fill="#d97706"/>
+  <text x="210" y="199" class="val" style="font-size:6.5px;fill:#d97706">20.3% OtherProse (Excl 80%)</text>
+  <text x="38" y="227" class="axis" style="font-size:6.8px">Herbal-A P0_w0 (n=65)</text>
+  <rect x="172" y="216" width="32" height="14" rx="2" fill="#dc2626"/>
+  <text x="210" y="226" class="val" style="font-size:6.5px;fill:#dc2626">20.0% OtherProse (Excl 78%)</text>
+  <text x="38" y="256" class="note" style="font-size:6.6px">Pharma/Zodiac/P0_w0 atomic stems are 74-80% pocket-exclusive (38-41% Lev=1 to H_A).</text>
+  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="302" class="subtitle" style="font-size:9.2px">B. Exp933: Rare_Atomic Lev=1 Graph vs Length-Matched Latin (n=1,145)</text>
+  <text x="38" y="334" class="axis" style="font-size:6.9px">Has &gt;=1 Lev=1 (%)</text>
+  <rect x="162" y="318" width="131" height="12" rx="2" fill="#dc2626"/>
+  <text x="299" y="328" class="val" style="font-size:6.4px;fill:#dc2626">MS408 63.58%</text>
+  <rect x="162" y="333" width="110" height="12" rx="2" fill="#16a34a"/>
+  <text x="278" y="343" class="val" style="font-size:6.4px;fill:#16a34a">Latin 53.71%</text>
+  <text x="38" y="379" class="axis" style="font-size:6.9px">Mean Lev=1 Degree</text>
+  <rect x="162" y="363" width="135" height="12" rx="2" fill="#dc2626"/>
+  <text x="303" y="373" class="val" style="font-size:6.4px;fill:#dc2626">MS408 2.46</text>
+  <rect x="162" y="378" width="68" height="12" rx="2" fill="#16a34a"/>
+  <text x="236" y="388" class="val" style="font-size:6.4px;fill:#16a34a">Latin 1.25</text>
+  <text x="38" y="424" class="axis" style="font-size:6.9px">Largest Comp (n)</text>
+  <rect x="162" y="408" width="146" height="12" rx="2" fill="#dc2626"/>
+  <text x="314" y="418" class="val" style="font-size:6.4px;fill:#dc2626">MS408 623.00</text>
+  <rect x="162" y="423" width="74" height="12" rx="2" fill="#16a34a"/>
+  <text x="242" y="433" class="val" style="font-size:6.4px;fill:#16a34a">Latin 318.00</text>
+  <text x="38" y="472" class="note" style="font-size:6.5px">MS 408 atomic stems have 1.98x Latin Lev=1 degree (OR=1.50, p=2.0e-06); 623 in 1 web!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp934: Top-50 Directedness Ablation -&gt; Multi-Char Order Collapse</text>
+  <text x="482" y="129" class="axis" style="font-size:7.0px;fill:#0f172a">MS408 All Top-50 (k=50)</text>
+  <rect x="482" y="134" width="36" height="15" rx="2" fill="#2563eb"/>
+  <text x="524" y="145" class="val" style="font-size:6.8px;fill:#2563eb">+10.47pp (z=+23.3)</text>
+  <text x="482" y="175" class="axis" style="font-size:7.0px;fill:#0f172a">Drop i,m (k=48)</text>
+  <rect x="482" y="180" width="31" height="15" rx="2" fill="#0284c7"/>
+  <text x="519" y="191" class="val" style="font-size:6.8px;fill:#0284c7">+9.10pp (z=+20.1)</text>
+  <text x="482" y="221" class="axis" style="font-size:7.0px;fill:#0f172a">Drop i,m,s,r (k=46)</text>
+  <rect x="482" y="226" width="30" height="15" rx="2" fill="#7c3aed"/>
+  <text x="518" y="237" class="val" style="font-size:6.8px;fill:#7c3aed">+8.93pp (z=+16.7)</text>
+  <text x="482" y="267" class="axis" style="font-size:7.0px;fill:#0f172a">Len&gt;=2 Only (k=36)</text>
+  <rect x="482" y="272" width="12" height="15" rx="2" fill="#dc2626"/>
+  <text x="500" y="283" class="val" style="font-size:6.8px;fill:#dc2626">+3.58pp (z=+1.0)</text>
+  <text x="482" y="313" class="axis" style="font-size:7.0px;fill:#0f172a">Latin Len&gt;=2 (k=50)</text>
+  <rect x="482" y="318" width="168" height="15" rx="2" fill="#16a34a"/>
+  <text x="656" y="329" class="val" style="font-size:6.8px;fill:#16a34a">+48.75pp (z=+39.1)</text>
+  <line x1="482" y1="364" x2="882" y2="364" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="388" class="subtitle" style="font-size:8.3px">Key Structural Separation</text>
+  <text x="482" y="408" class="axis" style="font-size:6.8px;fill:#1e293b">• 100% of significant Top-50 directedness (z=+23.3) sits in the</text>
+  <text x="482" y="424" class="axis" style="font-size:6.8px;fill:#1e293b">  14 single-char core particles (a/d/e/i/l/r/s...).</text>
+  <text x="482" y="444" class="axis" style="font-size:6.8px;fill:#1e293b">• Multi-char (len&gt;=2) Top-50 core stems have ZERO directed</text>
+  <text x="482" y="460" class="axis" style="font-size:6.8px;fill:#1e293b">  order (z=+1.0 NULL) vs Latin +48.75pp (z=+39.1; 0 words).</text>
+  <text x="28" y="504" class="note">v15.177.0 (Exp932-934): Atomic Label Exclusivity, 2.0x Atomic Lev=1 Density &amp; Len&gt;=2 Top-50 Order Collapse.</text>
+</svg>

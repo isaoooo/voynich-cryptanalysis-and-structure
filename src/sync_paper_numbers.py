@@ -809,6 +809,9 @@ def sync_paper_numbers() -> Path:
     r929 = load("exp929_stars_393x_atomic_rare_stems_inventory_and_cross_section_comparison.json")
     r930 = load("exp930_930exp_milestone_atomic_vs_compound_across_pharma_and_herbalA_anchors.json")
     r931 = load("exp931_top50_carrier_core_directed_transition_grammar_and_asymmetry.json")
+    r932 = load("exp932_pharma_zodiac_herbalA_atomic_label_stems_cross_section_attestation.json")
+    r933 = load("exp933_rare_atomic_internal_lev1_root_family_clustering_vs_latin.json")
+    r934 = load("exp934_top50_carrier_directedness_ablation_dropping_aiin_in_particles.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1785,6 +1788,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineTwoNineAtomicOtherPct}}{{{r929['atomic_shared_summary']['other_prose_pct']:.1f}}}",
         f"\\newcommand{{\\ExpNineThreeZeroPharmaAtomicPct}}{{{r930['four_domain_label_composition']['Pharma_LfLc']['Rare_Atomic_pct']:.1f}}}",
         f"\\newcommand{{\\ExpNineThreeOneTopFiftyAsym}}{{{r931['ms408_top50_antisymmetry']['excess_pp']:.2f}}}",
+        f"\\newcommand{{\\ExpNineThreeTwoPharmaOther}}{{{r932['pocket_audits']['Pharma_LfLc']['in_other_prose_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineThreeThreeAtomDeg}}{{{r933['ms408_rare_atomic_graph']['mean_lev1_degree']:.3f}}}",
+        f"\\newcommand{{\\ExpNineThreeFourLenTwoZ}}{{{r934['ms408_ablations']['03_LenGe2_Top50']['z']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

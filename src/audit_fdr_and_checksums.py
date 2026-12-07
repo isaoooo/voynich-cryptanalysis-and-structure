@@ -843,6 +843,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r929 = load("exp929_stars_393x_atomic_rare_stems_inventory_and_cross_section_comparison.json")
     r930 = load("exp930_930exp_milestone_atomic_vs_compound_across_pharma_and_herbalA_anchors.json")
     r931 = load("exp931_top50_carrier_core_directed_transition_grammar_and_asymmetry.json")
+    r932 = load("exp932_pharma_zodiac_herbalA_atomic_label_stems_cross_section_attestation.json")
+    r933 = load("exp933_rare_atomic_internal_lev1_root_family_clustering_vs_latin.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2448,6 +2450,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp930_pharma_atomic_bridge_null", "null_control", float(r930["pharma_label_to_prose_bridge"]["Rare_Atomic"]["fisher_p"])),
         ("exp930_herbalA_p0w0_atomic_fisher", "positive_claim", float(r930["herbalA_p0w0_vs_body"]["Rare_Atomic"]["fisher_p"])),
         ("exp931_top50_r_to_i_binom", "positive_claim", float(r931["top_directed_pairs"][0]["binom_p"])),
+        ("exp932_stars_vs_pharma_atomic_other_prose_fisher", "positive_claim", float(r932["stars_shared_vs_pharma_atomic_other_prose"]["p"])),
+        ("exp933_atomic_lev1_density_vs_latin_fisher", "positive_claim", float(r933["ms408_vs_latin_has_lev1_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

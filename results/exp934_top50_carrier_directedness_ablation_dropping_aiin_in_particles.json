@@ -1,0 +1,45 @@
+{
+  "experiment": "Exp934_Top50_Carrier_Directedness_Ablation_Dropping_aiin_Particles",
+  "ms408_ablations": {
+    "00_All_Top50": {
+      "obs_antisym_pct": 21.42,
+      "shuffle_mean_pct": 10.95,
+      "excess_pp": 10.47,
+      "z": 23.28,
+      "n_stems_in_set": 50,
+      "retained_of_all_pct": 100.0
+    },
+    "01_Drop_i_m": {
+      "obs_antisym_pct": 20.45,
+      "shuffle_mean_pct": 11.34,
+      "excess_pp": 9.1,
+      "z": 20.08,
+      "n_stems_in_set": 48,
+      "retained_of_all_pct": 86.9
+    },
+    "02_Drop_i_m_s_r": {
+      "obs_antisym_pct": 20.26,
+      "shuffle_mean_pct": 11.33,
+      "excess_pp": 8.93,
+      "z": 16.68,
+      "n_stems_in_set": 46,
+      "retained_of_all_pct": 85.3
+    },
+    "03_LenGe2_Top50": {
+      "obs_antisym_pct": 33.77,
+      "shuffle_mean_pct": 30.19,
+      "excess_pp": 3.58,
+      "z": 1.01,
+      "n_stems_in_set": 36,
+      "retained_of_all_pct": 34.2
+    }
+  },
+  "latin_lenge2_top50": {
+    "obs_antisym_pct": 73.52,
+    "shuffle_mean_pct": 24.78,
+    "excess_pp": 48.75,
+    "z": 39.09,
+    "n_stems_in_set": 50
+  },
+  "historical_plaintext_words_claimed": 0
+}

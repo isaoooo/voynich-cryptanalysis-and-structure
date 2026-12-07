@@ -552,6 +552,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (926, 929, "derived_from", "[Hole L4-1] Inventories Stars 9 folio-shared strictly atomic rare stems (iin, pol, polch, pola, lot, iir, lkeec...): 77.8% (7/9) exist in other sections (OR=14.28, p=3.5e-4) & 88.9% inflect"),
     (926, 930, "derived_from", "[930-Exp Milestone] All 4 physical diagram label domains surge 2.5-5.8x in Rare_Atomic stems (Pharma 27.4%, Herbal-A P0_w0 40.2% OR=11.72), while Pharma local bridge (1.71x) is strictly Rare_Lev1 (Atomic=0.0% NULL)"),
     (928, 931, "derived_from", "[Hole L4-2/L3-1] Top-50 bare-core transition graph is genuinely directed L->R (+10.42pp, z=+21.5; r->i 77%, s->i 82%, i->m 100%) with wrap NULL (p=0.098), yet 4.7x weaker than Latin Top-50 (+48.63pp)"),
+    (930, 932, "derived_from", "[Hole L4-1/L2-1] Pharma (20.3%), Zodiac (22.2%) & Herbal-A P0_w0 (20.0%) Rare_Atomic stems are 74-80% pocket-exclusive (vs Stars Shared 77.8%, OR=13.73), though 37.5-40.7% sit Lev=1 from Herbal-A"),
+    (929, 933, "derived_from", "[Hole L4-1/L4-2] MS 408 Rare_Atomic stems (n=1,145, 5.14c) have 1.98x higher Lev=1 degree (2.463 vs 1.247, OR=1.50, p=2.0e-6) than length-matched Celsus Latin, collapsing 623 stems (54.4%) into 1 giant web"),
+    (931, 934, "derived_from", "[Hole L4-2/L3-1] 100% of Top-50 directedness (z=+23.3) sits in 14 single-char particles: multi-char (len>=2) Top-50 stems collapse to NULL (+3.58pp, z=+1.0) vs Latin len>=2 (+48.75pp, z=+39.1)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

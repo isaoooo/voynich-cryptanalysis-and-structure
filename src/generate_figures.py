@@ -26232,6 +26232,86 @@ def build_fig296_exp929_931(r929: dict, r930: dict, r931: dict) -> str:
     lines.append('  <text x="482" y="448" class="axis" style="font-size:6.8px;fill:#0f172a">• Real L-&gt;R carrier grammar (+10.4pp), yet 4.7x weaker than Latin (0 words).</text>')
     lines.append('  <text x="28" y="504" class="note">v15.176.0 (930-Exp Milestone, Exp929-931): Atomic 77.8% Cross-Section, 4-Domain Label Atomic Surge &amp; Top-50 Directed Core.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig297_exp932_934(r932: dict, r933: dict, r934: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 297: Label Atomic Exclusivity (Exp932), 2x Denser Atomic Lev=1 Giant Component (Exp933) & Len>=2 Top-50 Order Collapse (Exp934)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 297 — Atomic Label Exclusivity (Exp932), Atomic Lev=1 Giant Web (Exp933) &amp; Multi-Char Top-50 Order Null (Exp934)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">Pharma/Zodiac/P0_w0 Atomic Stems Are 74-80% Exclusive; Atomic Stems Have 2.0x Latin Lev=1 Degree; Len&gt;=2 Top-50 Directedness Collapses to z=+1.0 NULL</text>'
+    )
+
+    # Panel A (Left Top): Exp932 Cross-Section Attestation of Atomic Pockets
+    lines.append('  <rect x="24" y="70" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp932: Other-Prose Attestation of Rare_Atomic Pockets</text>')
+    pa = r932["pocket_audits"]
+    bars_a = [
+        ("Stars Shared (n=9)", 77.8, "OR=13.7 vs Pharma", "#16a34a"),
+        ("Balneo @Ln/@Lt (n=14)", pa["Balneo_LnLt"]["in_other_prose_pct"], f"Excl {pa['Balneo_LnLt']['pocket_exclusive_pct']:.0f}%", "#0284c7"),
+        ("Zodiac @Lz (n=54)", pa["Zodiac_Lz"]["in_other_prose_pct"], f"Excl {pa['Zodiac_Lz']['pocket_exclusive_pct']:.0f}%", "#7c3aed"),
+        ("Pharma @Lf/@Lc (n=64)", pa["Pharma_LfLc"]["in_other_prose_pct"], f"Excl {pa['Pharma_LfLc']['pocket_exclusive_pct']:.0f}%", "#d97706"),
+        ("Herbal-A P0_w0 (n=65)", pa["HerbalA_P0w0"]["in_other_prose_pct"], f"Excl {pa['HerbalA_P0w0']['pocket_exclusive_pct']:.0f}%", "#dc2626"),
+    ]
+    for idx, (lbl, pct, note, col) in enumerate(bars_a):
+        yb = 108 + idx * 27
+        bw = max(6, min(160, int(pct / 100.0 * 160)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.8px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="172" y="{yb}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{178+bw}" y="{yb+10}" class="val" style="font-size:6.5px;fill:{col}">{pct:.1f}% OtherProse ({escape(note)})</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:6.6px">Pharma/Zodiac/P0_w0 atomic stems are 74-80% pocket-exclusive (38-41% Lev=1 to H_A).</text>')
+
+    # Panel B (Left Bottom): Exp933 Rare_Atomic Internal Lev=1 Clustering vs Length-Matched Latin
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="302" class="subtitle" style="font-size:9.2px">B. Exp933: Rare_Atomic Lev=1 Graph vs Length-Matched Latin (n=1,145)</text>')
+    mg = r933["ms408_rare_atomic_graph"]
+    lg = r933["latin_length_matched_graph"]
+    metrics_b = [
+        ("Has >=1 Lev=1 (%)", mg["has_lev1_neighbor_pct"], lg["has_lev1_neighbor_pct"], 80.0, "%"),
+        ("Mean Lev=1 Degree", mg["mean_lev1_degree"], lg["mean_lev1_degree"], 3.0, ""),
+        ("Largest Comp (n)", float(mg["largest_component"]), float(lg["largest_component"]), 700.0, ""),
+    ]
+    for idx, (lbl, vm, vl, sc, unit) in enumerate(metrics_b):
+        yb = 318 + idx * 45
+        bw_m = max(6, min(165, int(vm / sc * 165)))
+        bw_l = max(6, min(165, int(vl / sc * 165)))
+        lines.append(f'  <text x="38" y="{yb+16}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="162" y="{yb}" width="{bw_m}" height="12" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{168+bw_m}" y="{yb+10}" class="val" style="font-size:6.4px;fill:#dc2626">MS408 {vm:.2f}{unit}</text>')
+        lines.append(f'  <rect x="162" y="{yb+15}" width="{bw_l}" height="12" rx="2" fill="#16a34a"/>')
+        lines.append(f'  <text x="{168+bw_l}" y="{yb+25}" class="val" style="font-size:6.4px;fill:#16a34a">Latin {vl:.2f}{unit}</text>')
+    lines.append(f'  <text x="38" y="472" class="note" style="font-size:6.5px">MS 408 atomic stems have 1.98x Latin Lev=1 degree (OR={r933["ms408_vs_latin_has_lev1_or"]:.2f}, p={r933["ms408_vs_latin_has_lev1_p"]:.1e}); 623 in 1 web!</text>')
+
+    # Panel C (Right): Exp934 Ablating 1-Char Particles from Top-50 Directedness
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp934: Top-50 Directedness Ablation -&gt; Multi-Char Order Collapse</text>')
+    ab = r934["ms408_ablations"]
+    lt34 = r934["latin_lenge2_top50"]
+    bars_c = [
+        ("MS408 All Top-50 (k=50)", ab["00_All_Top50"]["excess_pp"], ab["00_All_Top50"]["z"], "#2563eb"),
+        ("Drop i,m (k=48)", ab["01_Drop_i_m"]["excess_pp"], ab["01_Drop_i_m"]["z"], "#0284c7"),
+        ("Drop i,m,s,r (k=46)", ab["02_Drop_i_m_s_r"]["excess_pp"], ab["02_Drop_i_m_s_r"]["z"], "#7c3aed"),
+        ("Len>=2 Only (k=36)", ab["03_LenGe2_Top50"]["excess_pp"], ab["03_LenGe2_Top50"]["z"], "#dc2626"),
+        ("Latin Len>=2 (k=50)", lt34["excess_pp"], lt34["z"], "#16a34a"),
+    ]
+    for idx, (lbl, exc, zv, col) in enumerate(bars_c):
+        yb = 118 + idx * 46
+        bw = max(6, min(190, int(exc / 55.0 * 190)))
+        lines.append(f'  <text x="482" y="{yb+11}" class="axis" style="font-size:7.0px;fill:#0f172a">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="482" y="{yb+16}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{488+bw}" y="{yb+27}" class="val" style="font-size:6.8px;fill:{col}">+{exc:.2f}pp (z={zv:+.1f})</text>')
+
+    lines.append('  <line x1="482" y1="364" x2="882" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="388" class="subtitle" style="font-size:8.3px">Key Structural Separation</text>')
+    lines.append('  <text x="482" y="408" class="axis" style="font-size:6.8px;fill:#1e293b">• 100% of significant Top-50 directedness (z=+23.3) sits in the</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:6.8px;fill:#1e293b">  14 single-char core particles (a/d/e/i/l/r/s...).</text>')
+    lines.append('  <text x="482" y="444" class="axis" style="font-size:6.8px;fill:#1e293b">• Multi-char (len&gt;=2) Top-50 core stems have ZERO directed</text>')
+    lines.append('  <text x="482" y="460" class="axis" style="font-size:6.8px;fill:#1e293b">  order (z=+1.0 NULL) vs Latin +48.75pp (z=+39.1; 0 words).</text>')
+    lines.append('  <text x="28" y="504" class="note">v15.177.0 (Exp932-934): Atomic Label Exclusivity, 2.0x Atomic Lev=1 Density &amp; Len&gt;=2 Top-50 Order Collapse.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -27155,6 +27235,9 @@ def generate_figures() -> list[Path]:
     r929 = json.loads((RESULTS_DIR / "exp929_stars_393x_atomic_rare_stems_inventory_and_cross_section_comparison.json").read_text(encoding="utf-8"))
     r930 = json.loads((RESULTS_DIR / "exp930_930exp_milestone_atomic_vs_compound_across_pharma_and_herbalA_anchors.json").read_text(encoding="utf-8"))
     r931 = json.loads((RESULTS_DIR / "exp931_top50_carrier_core_directed_transition_grammar_and_asymmetry.json").read_text(encoding="utf-8"))
+    r932 = json.loads((RESULTS_DIR / "exp932_pharma_zodiac_herbalA_atomic_label_stems_cross_section_attestation.json").read_text(encoding="utf-8"))
+    r933 = json.loads((RESULTS_DIR / "exp933_rare_atomic_internal_lev1_root_family_clustering_vs_latin.json").read_text(encoding="utf-8"))
+    r934 = json.loads((RESULTS_DIR / "exp934_top50_carrier_directedness_ablation_dropping_aiin_in_particles.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -27453,6 +27536,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig294_exp923_925_wf_core_reset_bimodal_slot_split_and_encoding_showdown.svg", build_fig294_exp923_925(r923, r924, r925)),
         (FIGURES_DIR / "fig295_exp926_928_atomic_393x_interior_154x_and_top50_core_seam.svg", build_fig295_exp926_928(r926, r927, r928)),
         (FIGURES_DIR / "fig296_exp929_931_930exp_milestone_atomic_inventory_label_map_and_top50_directed.svg", build_fig296_exp929_931(r929, r930, r931)),
+        (FIGURES_DIR / "fig297_exp932_934_atomic_exclusivity_lev1_giant_web_and_lenge2_order_null.svg", build_fig297_exp932_934(r932, r933, r934)),
     ]
     written = []
     for path, content in outputs:

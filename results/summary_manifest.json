@@ -1,5 +1,5 @@
 {
-  "version": "15.176.0",
+  "version": "15.177.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1119,6 +1119,9 @@
     "exp928_top50_only_wf_mi_pct": 29.1,
     "exp929_stars_atomic_shared_other_pct": 77.8,
     "exp930_pharma_label_atomic_pct": 27.4,
-    "exp931_top50_antisym_excess_pp": 10.42
+    "exp931_top50_antisym_excess_pp": 10.42,
+    "exp932_pharma_atomic_other_prose_pct": 20.3,
+    "exp933_ms408_atomic_mean_lev1_deg": 2.463,
+    "exp934_lenge2_top50_antisym_z": 1.0
   }
 }

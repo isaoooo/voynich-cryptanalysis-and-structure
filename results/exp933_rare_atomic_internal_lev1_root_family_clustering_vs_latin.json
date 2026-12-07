@@ -1,0 +1,138 @@
+{
+  "experiment": "Exp933_Rare_Atomic_Internal_Lev1_Root_Family_Clustering_vs_Latin",
+  "ms408_rare_atomic_graph": {
+    "n_stems": 1145,
+    "mean_len": 5.14,
+    "has_lev1_neighbor_n": 728,
+    "has_lev1_neighbor_pct": 63.58,
+    "mean_lev1_degree": 2.463,
+    "largest_component": 623,
+    "in_comp_ge3_pct": 57.47,
+    "top5_component_sizes": [
+      623,
+      6,
+      6,
+      4,
+      4
+    ],
+    "top5_components_preview": [
+      [
+        "acp",
+        "ocp",
+        "ocph",
+        "octh",
+        "octho",
+        "ockho",
+        "ockhs",
+        "eckho",
+        "eckhe",
+        "eche",
+        "...(+613)"
+      ],
+      [
+        "akai",
+        "akas",
+        "ekas",
+        "eeas",
+        "teeas",
+        "aras"
+      ],
+      [
+        "cheds",
+        "fcheds",
+        "fchedy",
+        "chods",
+        "choks",
+        "chodc"
+      ],
+      [
+        "oeke",
+        "oeoe",
+        "oeom",
+        "ofom"
+      ],
+      [
+        "tachso",
+        "tochso",
+        "tochs",
+        "tochho"
+      ]
+    ]
+  },
+  "latin_length_matched_graph": {
+    "n_stems": 1145,
+    "mean_len": 5.14,
+    "has_lev1_neighbor_n": 615,
+    "has_lev1_neighbor_pct": 53.71,
+    "mean_lev1_degree": 1.247,
+    "largest_component": 318,
+    "in_comp_ge3_pct": 40.79,
+    "top5_component_sizes": [
+      318,
+      17,
+      10,
+      7,
+      6
+    ],
+    "top5_components_preview": [
+      [
+        "acr",
+        "agr",
+        "age",
+        "auge",
+        "ege",
+        "tege",
+        "tegu",
+        "tenu",
+        "tenua",
+        "tent",
+        "...(+308)"
+      ],
+      [
+        "ars",
+        "ors",
+        "ori",
+        "oriz",
+        "oryz",
+        "oris",
+        "oras",
+        "iris",
+        "irin",
+        "orir",
+        "...(+7)"
+      ],
+      [
+        "caes",
+        "laes",
+        "laps",
+        "laed",
+        "laedu",
+        "eaed",
+        "easd",
+        "eosd",
+        "eisd",
+        "eiusd"
+      ],
+      [
+        "molli",
+        "molliu",
+        "tolli",
+        "toll",
+        "oll",
+        "ull",
+        "ulc"
+      ],
+      [
+        "cre",
+        "cru",
+        "crur",
+        "prur",
+        "gru",
+        "grus"
+      ]
+    ]
+  },
+  "ms408_vs_latin_has_lev1_or": 1.505,
+  "ms408_vs_latin_has_lev1_p": 1.9676496570901358e-06,
+  "historical_plaintext_words_claimed": 0
+}

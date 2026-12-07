@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 931,
-  "n_edges": 1380,
+  "n_nodes": 934,
+  "n_edges": 1383,
   "status_counts": {
     "refuted": 47,
-    "supported": 783,
+    "supported": 786,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1072,
+    "derived_from": 1075,
     "refutes": 22,
     "synthesizes": 244,
     "narrows": 42
@@ -31524,7 +31524,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp933",
+          "exp_num": 933,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp930",
@@ -31557,7 +31563,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp932",
+          "exp_num": 932,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp931",
@@ -31577,6 +31589,82 @@
         {
           "exp_id": "Exp928",
           "exp_num": 928,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp934",
+          "exp_num": 934,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp932",
+      "exp_num": 932,
+      "title": "Exp932_Pharma_Zodiac_HerbalA_Atomic_Label_CrossSection_Attestation",
+      "headline": "Exp932 ([Hole L4-1 / L2-1 / L2-2]): Cross-Section Attestation Audit of Pharma @Lf/@Lc, Zodiac @Lz & Herbal-A P0_w0 Rare_Atomic Stems",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 297",
+      "script": "src/exp932_pharma_zodiac_herbalA_atomic_label_stems_cross_section_attestation.py",
+      "parents": [
+        {
+          "exp_id": "Exp930",
+          "exp_num": 930,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp933",
+      "exp_num": 933,
+      "title": "Exp933_Rare_Atomic_Internal_Lev1_Root_Family_Clustering_vs_Latin",
+      "headline": "Exp933 ([Hole L4-1 / L4-2]): Internal Lev=1 Root-Family Clustering of MS 408's Rare_Atomic Core Stems vs Length-Matched Celsus Latin Rare_Atomic Stems",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 297",
+      "script": "src/exp933_rare_atomic_internal_lev1_root_family_clustering_vs_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp929",
+          "exp_num": 929,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp934",
+      "exp_num": 934,
+      "title": "Exp934_Top50_Carrier_Directedness_Ablation_Dropping_aiin_Particles",
+      "headline": "Exp934 ([Hole L4-2 / L3-1]): Ablating `-aiin/-in/-m` (`i`/`m`) & 1-Char Particles from MS 408's Top-50 Directed Core Grammar",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 297",
+      "script": "src/exp934_top50_carrier_directedness_ablation_dropping_aiin_in_particles.py",
+      "parents": [
+        {
+          "exp_id": "Exp931",
+          "exp_num": 931,
           "relation": "derived_from"
         }
       ],
@@ -44002,6 +44090,33 @@
       "target_num": 931,
       "relation": "derived_from",
       "note": "[Hole L4-2/L3-1] Top-50 bare-core transition graph is genuinely directed L->R (+10.42pp, z=+21.5; r->i 77%, s->i 82%, i->m 100%) with wrap NULL (p=0.098), yet 4.7x weaker than Latin Top-50 (+48.63pp)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp929",
+      "target": "Exp933",
+      "source_num": 929,
+      "target_num": 933,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] MS 408 Rare_Atomic stems (n=1,145, 5.14c) have 1.98x higher Lev=1 degree (2.463 vs 1.247, OR=1.50, p=2.0e-6) than length-matched Celsus Latin, collapsing 623 stems (54.4%) into 1 giant web",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp930",
+      "target": "Exp932",
+      "source_num": 930,
+      "target_num": 932,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L2-1] Pharma (20.3%), Zodiac (22.2%) & Herbal-A P0_w0 (20.0%) Rare_Atomic stems are 74-80% pocket-exclusive (vs Stars Shared 77.8%, OR=13.73), though 37.5-40.7% sit Lev=1 from Herbal-A",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp931",
+      "target": "Exp934",
+      "source_num": 931,
+      "target_num": 934,
+      "relation": "derived_from",
+      "note": "[Hole L4-2/L3-1] 100% of Top-50 directedness (z=+23.3) sits in 14 single-char particles: multi-char (len>=2) Top-50 stems collapse to NULL (+3.58pp, z=+1.0) vs Latin len>=2 (+48.75pp, z=+39.1)",
       "evidence_source": "curated"
     }
   ]
