@@ -1,0 +1,146 @@
+{
+  "experiment": "Exp979_Stars_25Leaves_Topic_Mutual_Information_vs_Apicius_Celsus_Macer",
+  "matched_leaf_len_tokens": 463,
+  "corpora": [
+    {
+      "corpus": "MS408_Stars_25fols",
+      "all_stems": {
+        "n_tokens": 11586,
+        "n_leaves": 25,
+        "obs_mi_bits": 0.933,
+        "null_mi_bits": 0.7851,
+        "excess_mi_bits": 0.1479,
+        "z_score": 37.7
+      },
+      "rare_drop_top50": {
+        "n_tokens": 2841,
+        "n_leaves": 25,
+        "obs_mi_bits": 2.9605,
+        "null_mi_bits": 2.8536,
+        "excess_mi_bits": 0.1069,
+        "z_score": 13.73
+      }
+    },
+    {
+      "corpus": "MS408_Balneo_19fols",
+      "all_stems": {
+        "n_tokens": 6240,
+        "n_leaves": 19,
+        "obs_mi_bits": 0.5991,
+        "null_mi_bits": 0.5221,
+        "excess_mi_bits": 0.077,
+        "z_score": 16.8
+      },
+      "rare_drop_top50": {
+        "n_tokens": 818,
+        "n_leaves": 19,
+        "obs_mi_bits": 3.1487,
+        "null_mi_bits": 3.0949,
+        "excess_mi_bits": 0.0538,
+        "z_score": 3.89
+      }
+    },
+    {
+      "corpus": "MS408_HerbalA_Top25",
+      "all_stems": {
+        "n_tokens": 2802,
+        "n_leaves": 25,
+        "obs_mi_bits": 1.3446,
+        "null_mi_bits": 1.2332,
+        "excess_mi_bits": 0.1114,
+        "z_score": 11.61
+      },
+      "rare_drop_top50": {
+        "n_tokens": 673,
+        "n_leaves": 25,
+        "obs_mi_bits": 3.8301,
+        "null_mi_bits": 3.8074,
+        "excess_mi_bits": 0.0227,
+        "z_score": 1.81
+      }
+    },
+    {
+      "corpus": "Apicius_Recipes_25ch",
+      "all_stems": {
+        "n_tokens": 3241,
+        "n_leaves": 7,
+        "obs_mi_bits": 1.3946,
+        "null_mi_bits": 1.0214,
+        "excess_mi_bits": 0.3731,
+        "z_score": 39.8
+      },
+      "rare_drop_top50": {
+        "n_tokens": 1792,
+        "n_leaves": 7,
+        "obs_mi_bits": 2.0524,
+        "null_mi_bits": 1.7089,
+        "excess_mi_bits": 0.3434,
+        "z_score": 31.2
+      }
+    },
+    {
+      "corpus": "Celsus_Medical_25ch",
+      "all_stems": {
+        "n_tokens": 11575,
+        "n_leaves": 25,
+        "obs_mi_bits": 2.1653,
+        "null_mi_bits": 1.8772,
+        "excess_mi_bits": 0.2881,
+        "z_score": 46.6
+      },
+      "rare_drop_top50": {
+        "n_tokens": 7694,
+        "n_leaves": 25,
+        "obs_mi_bits": 3.0059,
+        "null_mi_bits": 2.6975,
+        "excess_mi_bits": 0.3083,
+        "z_score": 52.09
+      }
+    },
+    {
+      "corpus": "Macer_Herbal_25ch",
+      "all_stems": {
+        "n_tokens": 11575,
+        "n_leaves": 25,
+        "obs_mi_bits": 1.9042,
+        "null_mi_bits": 1.8092,
+        "excess_mi_bits": 0.095,
+        "z_score": 14.99
+      },
+      "rare_drop_top50": {
+        "n_tokens": 8174,
+        "n_leaves": 25,
+        "obs_mi_bits": 2.5526,
+        "null_mi_bits": 2.4406,
+        "excess_mi_bits": 0.112,
+        "z_score": 20.28
+      }
+    },
+    {
+      "corpus": "Old_Italian_25ch",
+      "all_stems": {
+        "n_tokens": 11575,
+        "n_leaves": 25,
+        "obs_mi_bits": 1.5723,
+        "null_mi_bits": 1.5051,
+        "excess_mi_bits": 0.0672,
+        "z_score": 13.19
+      },
+      "rare_drop_top50": {
+        "n_tokens": 5978,
+        "n_leaves": 25,
+        "obs_mi_bits": 2.8445,
+        "null_mi_bits": 2.756,
+        "excess_mi_bits": 0.0885,
+        "z_score": 15.14
+      }
+    }
+  ],
+  "stars_vs_latin_ratios_pct": {
+    "all_vs_apicius_pct": 39.6,
+    "all_vs_celsus_pct": 51.3,
+    "rare_vs_apicius_pct": 31.1,
+    "rare_vs_celsus_pct": 34.7
+  },
+  "plaintext_words_claimed": 0
+}

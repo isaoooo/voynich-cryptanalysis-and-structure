@@ -598,6 +598,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (973, 974, "derived_from", "[Hole L4-2] Precision Anatomy of MS 408 Bottom-8 Peripheral Anchors (or, eeoda, eeol, ral, ala, ald, oldam, eal): higher mean section HHI (0.504 vs 0.316, MW p=0.227 NS) and DomSec% (56.6% vs 45.2%)"),
     (964, 975, "derived_from", "[Hole L4-1/L4-2] 29x29 Graph Topology 5D Showdown vs 4 Latin Genres: Apicius Recipe Latin (#1 d5D=0.462, nz=79.6%, L1/L2=2.61) sits 3.1x-4.9x closer to MS 408 (nz=68.0%, L1/L2=2.65) than Pliny (1.425), Celsus (1.907) & Macer (2.250)"),
     (966, 976, "narrows", "[Hole L4-2 Fundamental Limit] Cross-Author 29x29 Seeded QAP collapses 0/4 across real Latin medical pairs (Celsus<->Pliny/Macer/Apicius, Pliny<->Macer: true_r=-0.13..-0.38, k=5..10 Acc 0.5%-9.9%, z<=+0.14), proving folio-QAP requires a same-tradition parallel text"),
+    (921, 977, "derived_from", "[Hole L4-1/L4-2] Matched-N Information Capacity & Invertibility Bound: MS 408 raw surface mimics Latin (10.11b vs Celsus 10.40b), yet Core18 collapses to 6.67b (EffV=102.0 = 11.4% of Celsus stems 9.80b, -3.13b deficit), ruling out 1:1 lossless Latin word cipher"),
+    (944, 978, "derived_from", "[Hole L4-1/L4-2] Exact 3-Part Word Entropy Split H(W)=H(Stem)+H(Wrap|Stem): MS 408 puts 32.3% (3.12b) into H(Wrap|Stem) = 5.05x Euro prose mean (6.4% = 0.61b across Apicius/Celsus/Italian), with 1.94x higher contextual wrapper MI (0.568b)"),
+    (967, 979, "derived_from", "[Hole L4-1] 25-Leaf Topic Mutual Information I_excess(Stem;Leaf): MS 408 Stars carries 0.1479b/tok (z=+37.7; Rare 0.1069b, z=+13.7), EXCEEDING authentic 11c Macer Floridus (0.0950b) & Old Italian (0.0672b) and reaching 51.3% of Celsus (0.2881b)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

@@ -27386,6 +27386,76 @@ def build_fig311_exp974_976(r974: dict, r975: dict, r976: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig312_exp977_979(r977: dict, r978: dict, r979: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 312: Information Capacity & Invertibility Bound, 3-Part Wrapper Inflation (5.05x) & 25-Leaf Topic MI (Exp977-979)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.5px">Fig. 312 — Information Capacity Bound, 5.05x Wrapper Entropy Inflation &amp; 25-Leaf Topic MI</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp977: Core18 H1=6.67b (-3.13b vs Celsus) | Exp978: 32.3% Wrapper|Stem (5.05x Euro) | Exp979: Stars Topic MI 0.148b beats Macer &amp; Italian!</text>')
+
+    # Panel A (Left Top): Exp977 Information Capacity H1_MM (bits/word)
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp977: Matched-N Lexical Capacity H1_MM (bits/token)</text>')
+    by77 = {r["stream"]: r for r in r977["streams"]}
+    rows_a = [
+        ("MS408 Raw Surface", by77["MS408_Raw_Surface"], "#2563eb"),
+        ("MS408 NonDest Min2", by77["MS408_NonDest_Min2_Core"], "#d97706"),
+        ("MS408 Core18 Bare", by77["MS408_Core18_Bare_Stem"], "#dc2626"),
+        ("Celsus Med Stem", by77["Celsus_Medical_Stem"], "#16a34a"),
+        ("Apicius Rec Stem", by77["Apicius_Recipe_Stem"], "#059669"),
+    ]
+    for idx, (lbl, obj, col) in enumerate(rows_a):
+        yb = 108 + idx * 27
+        bw = max(8, min(145, int(obj["h1_mm_bits"] / 11.5 * 145)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.3px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="144" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{150+bw}" y="{yb+10}" class="val" style="font-size:6.1px;fill:#0f172a">{obj["h1_mm_bits"]:.2f}b (EffV={obj["eff_vocab_2h1"]:.0f})</text>')
+    lines.append('  <text x="38" y="254" class="note" style="font-size:6.2px">Core18 drops -3.13b vs Celsus (11.4% EffV) &amp; -2.00b vs Apicius -&gt; 1:1 lossless cipher impossible.</text>')
+
+    # Panel B (Left Bottom): Exp978 3-Part Word Entropy Decomposition (Stem vs Wrapper|Stem)
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp978: H(W) = H(Stem) [Blue] + H(Wrapper|Stem) [Red]</text>')
+    for idx, row in enumerate(r978["streams"]):
+        yb = 318 + idx * 34
+        b_st = max(8, int(row["h_stem_bits"] / 11.0 * 165))
+        b_wr = max(4, int(row["h_wrap_given_stem_bits"] / 11.0 * 165))
+        short = row["stream"].replace("_Latin", "").replace("_Prose", "")
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.3px">{escape(short)}</text>')
+        lines.append(f'  <rect x="136" y="{yb}" width="{b_st}" height="13" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <rect x="{136+b_st}" y="{yb}" width="{b_wr}" height="13" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{142+b_st+b_wr}" y="{yb+10}" class="val" style="font-size:6.0px;fill:#0f172a">{row["stem_share_pct"]:.0f}% / {row["wrap_given_stem_share_pct"]:.1f}%</text>')
+    lines.append('  <text x="38" y="458" class="note" style="font-size:6.2px">MS 408 Wrapper|Stem = 3.12b (32.3%) = 5.05x Euro mean (6.4% = 0.61b);</text>')
+    lines.append('  <text x="38" y="474" class="note" style="font-size:6.2px">explains how a 6.54b compressed core mimics 10b Latin surface entropy!</text>')
+
+    # Panel C (Right): Exp979 25-Leaf Excess Topic Mutual Information I_excess(Stem ; Leaf)
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp979: 25-Leaf Excess Topic MI I_excess(Stem ; Leaf)</text>')
+    lines.append('  <text x="482" y="114" class="note" style="font-size:6.4px">Shuffle-corrected topic bits/token: All Stems (top) vs Rare Drop-Top50 (bottom):</text>')
+    for idx, row in enumerate(r979["corpora"]):
+        yb = 128 + idx * 38
+        va = row["all_stems"]["excess_mi_bits"]
+        vr = row["rare_drop_top50"]["excess_mi_bits"]
+        ba = max(4, min(160, int(va / 0.40 * 160)))
+        br = max(4, min(160, int(vr / 0.40 * 160)))
+        is_ms = row["corpus"].startswith("MS408")
+        c_all = "#dc2626" if "Stars" in row["corpus"] else ("#d97706" if is_ms else "#2563eb")
+        c_rare = "#f97316" if is_ms else "#60a5fa"
+        short = row["corpus"].replace("_25fols", "").replace("_19fols", "").replace("_Top25", "").replace("_25ch", "")
+        lines.append(f'  <text x="484" y="{yb+14}" class="axis" style="font-size:6.2px">{escape(short)}</text>')
+        lines.append(f'  <rect x="582" y="{yb}" width="{ba}" height="9" rx="2" fill="{c_all}"/>')
+        lines.append(f'  <text x="{588+ba}" y="{yb+8}" class="val" style="font-size:5.9px">All {va:.3f}b (z={row["all_stems"]["z_score"]:+.0f})</text>')
+        lines.append(f'  <rect x="582" y="{yb+11}" width="{br}" height="9" rx="2" fill="{c_rare}"/>')
+        lines.append(f'  <text x="{588+br}" y="{yb+19}" class="axis" style="font-size:5.8px">Rare {vr:.3f}b (z={row["rare_drop_top50"]["z_score"]:+.0f})</text>')
+
+    lines.append('  <line x1="482" y1="398" x2="882" y2="398" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="418" class="val" style="font-size:6.9px;fill:#16a34a">Dual Information-Theoretic Verdict (Exp977-979):</text>')
+    lines.append('  <text x="488" y="436" class="axis" style="font-size:6.3px;fill:#0f172a">• Too compressed (6.54b core, 5.05x wrapper) for 1:1 lossless Latin cipher.</text>')
+    lines.append('  <text x="488" y="450" class="axis" style="font-size:6.3px;fill:#0f172a">• Yet Stars carries 0.148b/tok leaf topic MI (z=+37.7) &gt; Macer &amp; Italian!</text>')
+    lines.append('  <text x="488" y="470" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 979 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.192.0 (Exp977-979, Fig. 312): Information Capacity Bound, 5.05x Wrapper Entropy Inflation &amp; 25-Leaf Topic MI.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28351,6 +28421,9 @@ def generate_figures() -> list[Path]:
     r974 = json.loads((RESULTS_DIR / "exp974_ms408_bottom8_peripheral_specialist_anchors_precision_anatomy.json").read_text(encoding="utf-8"))
     r975 = json.loads((RESULTS_DIR / "exp975_29x29_anchor_graph_topology_showdown_vs_celsus_macer_pliny_apicius.json").read_text(encoding="utf-8"))
     r976 = json.loads((RESULTS_DIR / "exp976_cross_author_29x29_seeded_qap_limit_test_celsus_vs_pliny_macer_apicius.json").read_text(encoding="utf-8"))
+    r977 = json.loads((RESULTS_DIR / "exp977_information_capacity_and_invertibility_bound_ms408_vs_latin_recipes.json").read_text(encoding="utf-8"))
+    r978 = json.loads((RESULTS_DIR / "exp978_three_part_word_entropy_decomposition_prefix_stem_suffix_vs_latin.json").read_text(encoding="utf-8"))
+    r979 = json.loads((RESULTS_DIR / "exp979_stars_25leaves_topic_mutual_information_vs_apicius_celsus_and_4comp.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28664,6 +28737,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig309_exp968_970_29x29_blind_qap_marginalia_audit_and_970exp_milestone.svg", build_fig309_exp968_970(r968, r969, r970)),
         (FIGURES_DIR / "fig310_exp971_973_pharma16d_null_zodiac26_rings_and_optimal_5crib_seeding.svg", build_fig310_exp971_973(r971, r972, r973)),
         (FIGURES_DIR / "fig311_exp974_976_peripheral_anatomy_29x29_topology_and_cross_author_qap_limit.svg", build_fig311_exp974_976(r974, r975, r976)),
+        (FIGURES_DIR / "fig312_exp977_979_information_capacity_3part_wrapper_and_25leaf_topic_mi.svg", build_fig312_exp977_979(r977, r978, r979)),
     ]
     written = []
     for path, content in outputs:

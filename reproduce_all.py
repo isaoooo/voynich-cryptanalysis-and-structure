@@ -992,6 +992,9 @@ from exp973_29x29_integrated_anchor_graph_centrality_and_optimal_5crib_seeding i
 from exp974_ms408_bottom8_peripheral_specialist_anchors_precision_anatomy import run_exp974
 from exp975_29x29_anchor_graph_topology_showdown_vs_celsus_macer_pliny_apicius import run_exp975
 from exp976_cross_author_29x29_seeded_qap_limit_test_celsus_vs_pliny_macer_apicius import run_exp976
+from exp977_information_capacity_and_invertibility_bound_ms408_vs_latin_recipes import run_exp977
+from exp978_three_part_word_entropy_decomposition_prefix_stem_suffix_vs_latin import run_exp978
+from exp979_stars_25leaves_topic_mutual_information_vs_apicius_celsus_and_4comp import run_exp979
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1995,6 +1998,9 @@ def main():
     r974 = run_exp974()
     r975 = run_exp975()
     r976 = run_exp976()
+    r977 = run_exp977()
+    r978 = run_exp978()
+    r979 = run_exp979()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3181,6 +3187,9 @@ def main():
             "exp974_bot8_hhi_mw_p": r974["bot8_vs_top8_summary"]["section_hhi_mw_p"],
             "exp975_apicius_d5d": r975["ranked_corpora"][2]["d_5d"],
             "exp976_celsus_pliny_k10_acc": r976["cross_author_pairs"]["Celsus_vs_Pliny_Botanical"]["curve"][-1]["free_acc_pct"],
+            "exp977_core18_vs_celsus_deficit_b": r977["invertibility_deficits_bits"]["core18_vs_celsus_stem"],
+            "exp978_wrap_share_vs_euro_ratio": r978["ms408_vs_euro_ratios"]["wrap_given_stem_share_ratio"],
+            "exp979_stars_excess_topic_mi_b": r979["corpora"][0]["all_stems"]["excess_mi_bits"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

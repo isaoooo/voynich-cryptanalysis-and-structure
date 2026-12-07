@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 312: Information Capacity &amp; Invertibility Bound, 3-Part Wrapper Inflation (5.05x) &amp; 25-Leaf Topic MI (Exp977-979)">
+  <title>Figure 312: Information Capacity &amp; Invertibility Bound, 3-Part Wrapper Inflation (5.05x) &amp; 25-Leaf Topic MI (Exp977-979)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:12.5px">Fig. 312 — Information Capacity Bound, 5.05x Wrapper Entropy Inflation &amp; 25-Leaf Topic MI</text>
+  <text x="28" y="53" class="note">Exp977: Core18 H1=6.67b (-3.13b vs Celsus) | Exp978: 32.3% Wrapper|Stem (5.05x Euro) | Exp979: Stars Topic MI 0.148b beats Macer &amp; Italian!</text>
+  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp977: Matched-N Lexical Capacity H1_MM (bits/token)</text>
+  <text x="38" y="118" class="axis" style="font-size:6.3px">MS408 Raw Surface</text>
+  <rect x="144" y="108" width="127" height="12" rx="2" fill="#2563eb"/>
+  <text x="277" y="118" class="val" style="font-size:6.1px;fill:#0f172a">10.11b (EffV=1103)</text>
+  <text x="38" y="145" class="axis" style="font-size:6.3px">MS408 NonDest Min2</text>
+  <rect x="144" y="135" width="100" height="12" rx="2" fill="#d97706"/>
+  <text x="250" y="145" class="val" style="font-size:6.1px;fill:#0f172a">8.01b (EffV=257)</text>
+  <text x="38" y="172" class="axis" style="font-size:6.3px">MS408 Core18 Bare</text>
+  <rect x="144" y="162" width="84" height="12" rx="2" fill="#dc2626"/>
+  <text x="234" y="172" class="val" style="font-size:6.1px;fill:#0f172a">6.67b (EffV=102)</text>
+  <text x="38" y="199" class="axis" style="font-size:6.3px">Celsus Med Stem</text>
+  <rect x="144" y="189" width="123" height="12" rx="2" fill="#16a34a"/>
+  <text x="273" y="199" class="val" style="font-size:6.1px;fill:#0f172a">9.80b (EffV=894)</text>
+  <text x="38" y="226" class="axis" style="font-size:6.3px">Apicius Rec Stem</text>
+  <rect x="144" y="216" width="109" height="12" rx="2" fill="#059669"/>
+  <text x="259" y="226" class="val" style="font-size:6.1px;fill:#0f172a">8.67b (EffV=407)</text>
+  <text x="38" y="254" class="note" style="font-size:6.2px">Core18 drops -3.13b vs Celsus (11.4% EffV) &amp; -2.00b vs Apicius -&gt; 1:1 lossless cipher impossible.</text>
+  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp978: H(W) = H(Stem) [Blue] + H(Wrapper|Stem) [Red]</text>
+  <text x="38" y="328" class="axis" style="font-size:6.3px">MS408_Real</text>
+  <rect x="136" y="318" width="98" height="13" rx="2" fill="#2563eb"/>
+  <rect x="234" y="318" width="46" height="13" rx="2" fill="#dc2626"/>
+  <text x="286" y="328" class="val" style="font-size:6.0px;fill:#0f172a">68% / 32.3%</text>
+  <text x="38" y="362" class="axis" style="font-size:6.3px">Apicius_Recipe</text>
+  <rect x="136" y="352" width="125" height="13" rx="2" fill="#2563eb"/>
+  <rect x="261" y="352" width="8" height="13" rx="2" fill="#dc2626"/>
+  <text x="275" y="362" class="val" style="font-size:6.0px;fill:#0f172a">94% / 6.2%</text>
+  <text x="38" y="396" class="axis" style="font-size:6.3px">Celsus_Medical</text>
+  <rect x="136" y="386" width="141" height="13" rx="2" fill="#2563eb"/>
+  <rect x="277" y="386" width="10" height="13" rx="2" fill="#dc2626"/>
+  <text x="293" y="396" class="val" style="font-size:6.0px;fill:#0f172a">93% / 7.0%</text>
+  <text x="38" y="430" class="axis" style="font-size:6.3px">Old_Italian</text>
+  <rect x="136" y="420" width="128" height="13" rx="2" fill="#2563eb"/>
+  <rect x="264" y="420" width="8" height="13" rx="2" fill="#dc2626"/>
+  <text x="278" y="430" class="val" style="font-size:6.0px;fill:#0f172a">94% / 6.0%</text>
+  <text x="38" y="458" class="note" style="font-size:6.2px">MS 408 Wrapper|Stem = 3.12b (32.3%) = 5.05x Euro mean (6.4% = 0.61b);</text>
+  <text x="38" y="474" class="note" style="font-size:6.2px">explains how a 6.54b compressed core mimics 10b Latin surface entropy!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp979: 25-Leaf Excess Topic MI I_excess(Stem ; Leaf)</text>
+  <text x="482" y="114" class="note" style="font-size:6.4px">Shuffle-corrected topic bits/token: All Stems (top) vs Rare Drop-Top50 (bottom):</text>
+  <text x="484" y="142" class="axis" style="font-size:6.2px">MS408_Stars</text>
+  <rect x="582" y="128" width="59" height="9" rx="2" fill="#dc2626"/>
+  <text x="647" y="136" class="val" style="font-size:5.9px">All 0.148b (z=+38)</text>
+  <rect x="582" y="139" width="42" height="9" rx="2" fill="#f97316"/>
+  <text x="630" y="147" class="axis" style="font-size:5.8px">Rare 0.107b (z=+14)</text>
+  <text x="484" y="180" class="axis" style="font-size:6.2px">MS408_Balneo</text>
+  <rect x="582" y="166" width="30" height="9" rx="2" fill="#d97706"/>
+  <text x="618" y="174" class="val" style="font-size:5.9px">All 0.077b (z=+17)</text>
+  <rect x="582" y="177" width="21" height="9" rx="2" fill="#f97316"/>
+  <text x="609" y="185" class="axis" style="font-size:5.8px">Rare 0.054b (z=+4)</text>
+  <text x="484" y="218" class="axis" style="font-size:6.2px">MS408_HerbalA</text>
+  <rect x="582" y="204" width="44" height="9" rx="2" fill="#d97706"/>
+  <text x="632" y="212" class="val" style="font-size:5.9px">All 0.111b (z=+12)</text>
+  <rect x="582" y="215" width="9" height="9" rx="2" fill="#f97316"/>
+  <text x="597" y="223" class="axis" style="font-size:5.8px">Rare 0.023b (z=+2)</text>
+  <text x="484" y="256" class="axis" style="font-size:6.2px">Apicius_Recipes</text>
+  <rect x="582" y="242" width="149" height="9" rx="2" fill="#2563eb"/>
+  <text x="737" y="250" class="val" style="font-size:5.9px">All 0.373b (z=+40)</text>
+  <rect x="582" y="253" width="137" height="9" rx="2" fill="#60a5fa"/>
+  <text x="725" y="261" class="axis" style="font-size:5.8px">Rare 0.343b (z=+31)</text>
+  <text x="484" y="294" class="axis" style="font-size:6.2px">Celsus_Medical</text>
+  <rect x="582" y="280" width="115" height="9" rx="2" fill="#2563eb"/>
+  <text x="703" y="288" class="val" style="font-size:5.9px">All 0.288b (z=+47)</text>
+  <rect x="582" y="291" width="123" height="9" rx="2" fill="#60a5fa"/>
+  <text x="711" y="299" class="axis" style="font-size:5.8px">Rare 0.308b (z=+52)</text>
+  <text x="484" y="332" class="axis" style="font-size:6.2px">Macer_Herbal</text>
+  <rect x="582" y="318" width="38" height="9" rx="2" fill="#2563eb"/>
+  <text x="626" y="326" class="val" style="font-size:5.9px">All 0.095b (z=+15)</text>
+  <rect x="582" y="329" width="44" height="9" rx="2" fill="#60a5fa"/>
+  <text x="632" y="337" class="axis" style="font-size:5.8px">Rare 0.112b (z=+20)</text>
+  <text x="484" y="370" class="axis" style="font-size:6.2px">Old_Italian</text>
+  <rect x="582" y="356" width="26" height="9" rx="2" fill="#2563eb"/>
+  <text x="614" y="364" class="val" style="font-size:5.9px">All 0.067b (z=+13)</text>
+  <rect x="582" y="367" width="35" height="9" rx="2" fill="#60a5fa"/>
+  <text x="623" y="375" class="axis" style="font-size:5.8px">Rare 0.088b (z=+15)</text>
+  <line x1="482" y1="398" x2="882" y2="398" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="418" class="val" style="font-size:6.9px;fill:#16a34a">Dual Information-Theoretic Verdict (Exp977-979):</text>
+  <text x="488" y="436" class="axis" style="font-size:6.3px;fill:#0f172a">• Too compressed (6.54b core, 5.05x wrapper) for 1:1 lossless Latin cipher.</text>
+  <text x="488" y="450" class="axis" style="font-size:6.3px;fill:#0f172a">• Yet Stars carries 0.148b/tok leaf topic MI (z=+37.7) &gt; Macer &amp; Italian!</text>
+  <text x="488" y="470" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 979 experiments).</text>
+  <text x="28" y="505" class="note">v15.192.0 (Exp977-979, Fig. 312): Information Capacity Bound, 5.05x Wrapper Entropy Inflation &amp; 25-Leaf Topic MI.</text>
+</svg>

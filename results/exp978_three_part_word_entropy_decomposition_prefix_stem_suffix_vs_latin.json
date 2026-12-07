@@ -1,0 +1,61 @@
+{
+  "experiment": "Exp978_Three_Part_Word_Entropy_Decomposition_Prefix_Stem_Suffix_vs_Latin",
+  "matched_n_tokens": 10000,
+  "streams": [
+    {
+      "stream": "MS408_Real_Prose",
+      "n_tokens": 10000,
+      "h_word_bits": 9.668,
+      "h_stem_bits": 6.545,
+      "stem_share_pct": 67.7,
+      "h_wrap_given_stem_bits": 3.124,
+      "wrap_given_stem_share_pct": 32.3,
+      "h_wrap_marginal_bits": 6.969,
+      "mi_wrap_ctx_bits": 0.568,
+      "ctx_share_of_wrap_pct": 8.2
+    },
+    {
+      "stream": "Apicius_Recipe_Latin",
+      "n_tokens": 3310,
+      "h_word_bits": 8.905,
+      "h_stem_bits": 8.35,
+      "stem_share_pct": 93.8,
+      "h_wrap_given_stem_bits": 0.556,
+      "wrap_given_stem_share_pct": 6.2,
+      "h_wrap_marginal_bits": 4.067,
+      "mi_wrap_ctx_bits": 0.452,
+      "ctx_share_of_wrap_pct": 11.1
+    },
+    {
+      "stream": "Celsus_Medical_Latin",
+      "n_tokens": 10000,
+      "h_word_bits": 10.152,
+      "h_stem_bits": 9.443,
+      "stem_share_pct": 93.0,
+      "h_wrap_given_stem_bits": 0.71,
+      "wrap_given_stem_share_pct": 7.0,
+      "h_wrap_marginal_bits": 4.386,
+      "mi_wrap_ctx_bits": 0.261,
+      "ctx_share_of_wrap_pct": 5.9
+    },
+    {
+      "stream": "Old_Italian_Prose",
+      "n_tokens": 10000,
+      "h_word_bits": 9.123,
+      "h_stem_bits": 8.575,
+      "stem_share_pct": 94.0,
+      "h_wrap_given_stem_bits": 0.548,
+      "wrap_given_stem_share_pct": 6.0,
+      "h_wrap_marginal_bits": 2.614,
+      "mi_wrap_ctx_bits": 0.165,
+      "ctx_share_of_wrap_pct": 6.3
+    }
+  ],
+  "ms408_vs_euro_ratios": {
+    "wrap_given_stem_share_ratio": 5.05,
+    "ctx_wrapper_mi_ratio": 1.94,
+    "euro_mean_wrap_given_stem_share_pct": 6.4,
+    "euro_mean_ctx_wrapper_mi_bits": 0.293
+  },
+  "plaintext_words_claimed": 0
+}

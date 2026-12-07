@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 976,
+  "n_experiments_indexed": 979,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -27190,6 +27190,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp976_Cross_Author_29x29_Seeded_QAP_Limit_Test_Celsus_vs_Pliny_Macer_Apicius",
       "headline": "Exp976 ([Hole L4-2]): Cross-Author / Cross-Genre 29x29 Seeded QAP Limit Test (Celsus <-> Pliny, Celsus <-> Macer, Pliny <-> Macer, Celsus <-> Apicius)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 977,
+      "exp_id": "Exp977",
+      "script": "src/exp977_information_capacity_and_invertibility_bound_ms408_vs_latin_recipes.py",
+      "result_json": "results/exp977_information_capacity_and_invertibility_bound_ms408_vs_latin_recipes.json",
+      "figure": "Fig. 312",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp977_Information_Capacity_and_Lossless_Invertibility_Bound",
+      "headline": "Exp977 ([Hole L4-1 / L4-2]): Information-Theoretic Capacity & Lossless Invertibility Bound (MS 408 Raw & Peeled Cores vs Latin Medical/Recipe Corpora)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 978,
+      "exp_id": "Exp978",
+      "script": "src/exp978_three_part_word_entropy_decomposition_prefix_stem_suffix_vs_latin.py",
+      "result_json": "results/exp978_three_part_word_entropy_decomposition_prefix_stem_suffix_vs_latin.json",
+      "figure": "Fig. 312",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp978_Three_Part_Word_Entropy_Decomposition_Prefix_Stem_Suffix_vs_Latin",
+      "headline": "Exp978 ([Hole L4-1 / L4-2]): Exact 3-Part Word Entropy Decomposition (Lexical Stem vs Context-Predictable Online Circumfix Wrapper)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 979,
+      "exp_id": "Exp979",
+      "script": "src/exp979_stars_25leaves_topic_mutual_information_vs_apicius_celsus_and_4comp.py",
+      "result_json": "results/exp979_stars_25leaves_topic_mutual_information_vs_apicius_celsus_and_4comp.json",
+      "figure": "Fig. 312",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp979_Stars_25Leaves_Topic_Mutual_Information_vs_Apicius_Celsus_Macer",
+      "headline": "Exp979 ([Hole L4-1]): Leaf-Level Topic Mutual Information I(Stem ; Leaf) Across 25 Equal Leaves (MS 408 Stars / Herbal-A / Balneo vs Apicius /",
       "fdr_tests": []
     }
   ]

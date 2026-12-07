@@ -1,0 +1,125 @@
+{
+  "experiment": "Exp977_Information_Capacity_and_Lossless_Invertibility_Bound",
+  "matched_n_tokens": 10000,
+  "streams": [
+    {
+      "stream": "MS408_Raw_Surface",
+      "n_tokens": 10000,
+      "vocab_v": 3053,
+      "h1_raw_bits": 9.888,
+      "h1_mm_bits": 10.108,
+      "eff_vocab_2h1": 1103.4,
+      "heldout_uni_ce": 10.212,
+      "heldout_bi_ce": 10.799,
+      "bigram_gain_bits": -0.588
+    },
+    {
+      "stream": "MS408_NonDest_Min2_Core",
+      "n_tokens": 10000,
+      "vocab_v": 1635,
+      "h1_raw_bits": 7.889,
+      "h1_mm_bits": 8.007,
+      "eff_vocab_2h1": 257.2,
+      "heldout_uni_ce": 8.123,
+      "heldout_bi_ce": 8.628,
+      "bigram_gain_bits": -0.505
+    },
+    {
+      "stream": "MS408_Core18_Bare_Stem",
+      "n_tokens": 10000,
+      "vocab_v": 1213,
+      "h1_raw_bits": 6.585,
+      "h1_mm_bits": 6.673,
+      "eff_vocab_2h1": 102.0,
+      "heldout_uni_ce": 6.764,
+      "heldout_bi_ce": 7.125,
+      "bigram_gain_bits": -0.361
+    },
+    {
+      "stream": "Apicius_Recipe_Raw",
+      "n_tokens": 3315,
+      "vocab_v": 1227,
+      "h1_raw_bits": 8.904,
+      "h1_mm_bits": 9.171,
+      "eff_vocab_2h1": 576.5,
+      "heldout_uni_ce": 9.377,
+      "heldout_bi_ce": 9.292,
+      "bigram_gain_bits": 0.085
+    },
+    {
+      "stream": "Apicius_Recipe_Stem",
+      "n_tokens": 3315,
+      "vocab_v": 952,
+      "h1_raw_bits": 8.463,
+      "h1_mm_bits": 8.67,
+      "eff_vocab_2h1": 407.3,
+      "heldout_uni_ce": 8.966,
+      "heldout_bi_ce": 8.957,
+      "bigram_gain_bits": 0.01
+    },
+    {
+      "stream": "Celsus_Medical_Raw",
+      "n_tokens": 10000,
+      "vocab_v": 3364,
+      "h1_raw_bits": 10.152,
+      "h1_mm_bits": 10.395,
+      "eff_vocab_2h1": 1346.5,
+      "heldout_uni_ce": 10.484,
+      "heldout_bi_ce": 10.786,
+      "bigram_gain_bits": -0.302
+    },
+    {
+      "stream": "Celsus_Medical_Stem",
+      "n_tokens": 10000,
+      "vocab_v": 2503,
+      "h1_raw_bits": 9.624,
+      "h1_mm_bits": 9.804,
+      "eff_vocab_2h1": 894.2,
+      "heldout_uni_ce": 10.013,
+      "heldout_bi_ce": 10.363,
+      "bigram_gain_bits": -0.35
+    },
+    {
+      "stream": "Macer_Herbal_Raw",
+      "n_tokens": 10000,
+      "vocab_v": 3161,
+      "h1_raw_bits": 10.254,
+      "h1_mm_bits": 10.482,
+      "eff_vocab_2h1": 1430.0,
+      "heldout_uni_ce": 10.49,
+      "heldout_bi_ce": 10.316,
+      "bigram_gain_bits": 0.174
+    },
+    {
+      "stream": "Pliny_Botanical_Raw",
+      "n_tokens": 10000,
+      "vocab_v": 4420,
+      "h1_raw_bits": 10.806,
+      "h1_mm_bits": 11.125,
+      "eff_vocab_2h1": 2233.1,
+      "heldout_uni_ce": 11.054,
+      "heldout_bi_ce": 11.324,
+      "bigram_gain_bits": -0.27
+    },
+    {
+      "stream": "Old_Italian_Raw",
+      "n_tokens": 10000,
+      "vocab_v": 2615,
+      "h1_raw_bits": 9.123,
+      "h1_mm_bits": 9.311,
+      "eff_vocab_2h1": 635.3,
+      "heldout_uni_ce": 9.313,
+      "heldout_bi_ce": 9.217,
+      "bigram_gain_bits": 0.097
+    }
+  ],
+  "invertibility_deficits_bits": {
+    "core18_vs_apicius_stem": 1.997,
+    "core18_vs_celsus_stem": 3.131,
+    "raw_vs_apicius_raw": -0.937,
+    "raw_vs_celsus_raw": 0.287,
+    "core18_effv_ratio_vs_apicius": 0.2504,
+    "core18_effv_ratio_vs_celsus": 0.1141
+  },
+  "plaintext_words_claimed": 0
+}

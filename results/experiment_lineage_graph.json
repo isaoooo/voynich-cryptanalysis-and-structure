@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 976,
-  "n_edges": 1462,
+  "n_nodes": 979,
+  "n_edges": 1467,
   "status_counts": {
     "refuted": 48,
-    "supported": 826,
+    "supported": 829,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1124,
+    "derived_from": 1129,
     "refutes": 22,
     "synthesizes": 263,
     "narrows": 53
@@ -30761,6 +30761,11 @@
           "exp_id": "Exp967",
           "exp_num": 967,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp979",
+          "exp_num": 979,
+          "relation": "derived_from"
         }
       ]
     },
@@ -31350,6 +31355,11 @@
         {
           "exp_id": "Exp925",
           "exp_num": 925,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp977",
+          "exp_num": 977,
           "relation": "derived_from"
         }
       ]
@@ -32105,6 +32115,11 @@
         {
           "exp_id": "Exp949",
           "exp_num": 949,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp978",
+          "exp_num": 978,
           "relation": "derived_from"
         }
       ]
@@ -32994,6 +33009,11 @@
           "exp_id": "Exp970",
           "exp_num": 970,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp979",
+          "exp_num": 979,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33248,6 +33268,92 @@
         {
           "exp_id": "Exp973",
           "exp_num": 973,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp977",
+          "exp_num": 977,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp977",
+      "exp_num": 977,
+      "title": "Exp977_Information_Capacity_and_Lossless_Invertibility_Bound",
+      "headline": "Exp977 ([Hole L4-1 / L4-2]): Information-Theoretic Capacity & Lossless Invertibility Bound (MS 408 Raw & Peeled Cores vs Latin Medical/Recipe Corpora)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 312",
+      "script": "src/exp977_information_capacity_and_invertibility_bound_ms408_vs_latin_recipes.py",
+      "parents": [
+        {
+          "exp_id": "Exp921",
+          "exp_num": 921,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp976",
+          "exp_num": 976,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp978",
+      "exp_num": 978,
+      "title": "Exp978_Three_Part_Word_Entropy_Decomposition_Prefix_Stem_Suffix_vs_Latin",
+      "headline": "Exp978 ([Hole L4-1 / L4-2]): Exact 3-Part Word Entropy Decomposition (Lexical Stem vs Context-Predictable Online Circumfix Wrapper)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 312",
+      "script": "src/exp978_three_part_word_entropy_decomposition_prefix_stem_suffix_vs_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp944",
+          "exp_num": 944,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp979",
+      "exp_num": 979,
+      "title": "Exp979_Stars_25Leaves_Topic_Mutual_Information_vs_Apicius_Celsus_Macer",
+      "headline": "Exp979 ([Hole L4-1]): Leaf-Level Topic Mutual Information I(Stem ; Leaf) Across 25 Equal Leaves (MS 408 Stars / Herbal-A / Balneo vs Apicius /",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 312",
+      "script": "src/exp979_stars_25leaves_topic_mutual_information_vs_apicius_celsus_and_4comp.py",
+      "parents": [
+        {
+          "exp_id": "Exp902",
+          "exp_num": 902,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp967",
+          "exp_num": 967,
           "relation": "derived_from"
         }
       ],
@@ -45523,6 +45629,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp902",
+      "target": "Exp979",
+      "source_num": 902,
+      "target_num": 979,
+      "relation": "derived_from",
+      "note": "Cited in Exp979 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp903",
       "target": "Exp907",
       "source_num": 903,
@@ -45727,6 +45842,15 @@
       "target_num": 925,
       "relation": "derived_from",
       "note": "[Hole L3-1/L4-1] 5-model encoding showdown on bimodal core: Cappelli 3-char abbrev (d4D=5.74), Nomenclator (4.20) & 75% Template (9.31) fail; Lossy 50-Class + Noise is #1 (d4D=2.37) yet still trails MS 408",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp921",
+      "target": "Exp977",
+      "source_num": 921,
+      "target_num": 977,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] Matched-N Information Capacity & Invertibility Bound: MS 408 raw surface mimics Latin (10.11b vs Celsus 10.40b), yet Core18 collapses to 6.67b (EffV=102.0 = 11.4% of Celsus stems 9.80b, -3.13b deficit), ruling out 1:1 lossless Latin word cipher",
       "evidence_source": "curated"
     },
     {
@@ -45997,6 +46121,15 @@
       "target_num": 949,
       "relation": "derived_from",
       "note": "[Hole L4-1/L4-2] Dual-sided circumfix over-inflection is codex-wide and dialect-invariant across Currier A==B (LeftPre 62.0% vs 66.6%, p=0.494; RightSuf 54.9% vs 56.5%, p=0.896; 5/5 sections 77-100%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp944",
+      "target": "Exp978",
+      "source_num": 944,
+      "target_num": 978,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] Exact 3-Part Word Entropy Split H(W)=H(Stem)+H(Wrap|Stem): MS 408 puts 32.3% (3.12b) into H(Wrap|Stem) = 5.05x Euro prose mean (6.4% = 0.61b across Apicius/Celsus/Italian), with 1.94x higher contextual wrapper MI (0.568b)",
       "evidence_source": "curated"
     },
     {
@@ -46387,6 +46520,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp967",
+      "target": "Exp979",
+      "source_num": 967,
+      "target_num": 979,
+      "relation": "derived_from",
+      "note": "[Hole L4-1] 25-Leaf Topic Mutual Information I_excess(Stem;Leaf): MS 408 Stars carries 0.1479b/tok (z=+37.7; Rare 0.1069b, z=+13.7), EXCEEDING authentic 11c Macer Floridus (0.0950b) & Old Italian (0.0672b) and reaching 51.3% of Celsus (0.2881b)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp968",
       "target": "Exp970",
       "source_num": 968,
@@ -46411,6 +46553,15 @@
       "target_num": 976,
       "relation": "derived_from",
       "note": "Cited in Exp976 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp976",
+      "target": "Exp977",
+      "source_num": 976,
+      "target_num": 977,
+      "relation": "derived_from",
+      "note": "Cited in Exp977 docstring",
       "evidence_source": "docstring"
     }
   ]
