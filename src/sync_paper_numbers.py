@@ -812,6 +812,9 @@ def sync_paper_numbers() -> Path:
     r932 = load("exp932_pharma_zodiac_herbalA_atomic_label_stems_cross_section_attestation.json")
     r933 = load("exp933_rare_atomic_internal_lev1_root_family_clustering_vs_latin.json")
     r934 = load("exp934_top50_carrier_directedness_ablation_dropping_aiin_in_particles.json")
+    r935 = load("exp935_paleographic_1glyph_collapse_of_623_atomic_lev1_giant_web.json")
+    r936 = load("exp936_pharma_atomic_labels_lev1_fuzzy_same_folio_vs_diff_folio_bridge_test.json")
+    r937 = load("exp937_14_single_char_top50_particles_surface_origin_and_line_slot_atlas.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1791,6 +1794,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineThreeTwoPharmaOther}}{{{r932['pocket_audits']['Pharma_LfLc']['in_other_prose_pct']:.1f}}}",
         f"\\newcommand{{\\ExpNineThreeThreeAtomDeg}}{{{r933['ms408_rare_atomic_graph']['mean_lev1_degree']:.3f}}}",
         f"\\newcommand{{\\ExpNineThreeFourLenTwoZ}}{{{r934['ms408_ablations']['03_LenGe2_Top50']['z']:.1f}}}",
+        f"\\newcommand{{\\ExpNineThreeFivePaleoOR}}{{{r935['paleo_vs_latin_has_lev1_or']:.2f}}}",
+        f"\\newcommand{{\\ExpNineThreeSixFuzzyP}}{{{r936['results']['Rare_Atomic_Fuzzy_Lev1']['fisher_p']:.3f}}}",
+        f"\\newcommand{{\\ExpNineThreeSevenSlotR}}{{{r937['slot_gradient_vs_bigram_direction']['spearman_r']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

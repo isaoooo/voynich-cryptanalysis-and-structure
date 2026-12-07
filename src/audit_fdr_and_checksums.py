@@ -845,6 +845,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r931 = load("exp931_top50_carrier_core_directed_transition_grammar_and_asymmetry.json")
     r932 = load("exp932_pharma_zodiac_herbalA_atomic_label_stems_cross_section_attestation.json")
     r933 = load("exp933_rare_atomic_internal_lev1_root_family_clustering_vs_latin.json")
+    r935 = load("exp935_paleographic_1glyph_collapse_of_623_atomic_lev1_giant_web.json")
+    r936 = load("exp936_pharma_atomic_labels_lev1_fuzzy_same_folio_vs_diff_folio_bridge_test.json")
+    r937 = load("exp937_14_single_char_top50_particles_surface_origin_and_line_slot_atlas.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2452,6 +2455,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp931_top50_r_to_i_binom", "positive_claim", float(r931["top_directed_pairs"][0]["binom_p"])),
         ("exp932_stars_vs_pharma_atomic_other_prose_fisher", "positive_claim", float(r932["stars_shared_vs_pharma_atomic_other_prose"]["p"])),
         ("exp933_atomic_lev1_density_vs_latin_fisher", "positive_claim", float(r933["ms408_vs_latin_has_lev1_p"])),
+        ("exp935_paleo_1glyph_atomic_lev1_vs_latin_null", "null_control", float(r935["paleo_vs_latin_has_lev1_p"])),
+        ("exp936_pharma_atomic_fuzzy_lev1_bridge_null", "null_control", float(r936["results"]["Rare_Atomic_Fuzzy_Lev1"]["fisher_p"])),
+        ("exp937_14particle_slot_gradient_spearman", "positive_claim", float(r937["slot_gradient_vs_bigram_direction"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

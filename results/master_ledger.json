@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 934,
+  "n_experiments_indexed": 937,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -26272,6 +26272,77 @@
       "title": "Exp934_Top50_Carrier_Directedness_Ablation_Dropping_aiin_Particles",
       "headline": "Exp934 ([Hole L4-2 / L3-1]): Ablating `-aiin/-in/-m` (`i`/`m`) & 1-Char Particles from MS 408's Top-50 Directed Core Grammar",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 935,
+      "exp_id": "Exp935",
+      "script": "src/exp935_paleographic_1glyph_collapse_of_623_atomic_lev1_giant_web.py",
+      "result_json": "results/exp935_paleographic_1glyph_collapse_of_623_atomic_lev1_giant_web.json",
+      "figure": "Fig. 298",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp935_Paleographic_1Glyph_Collapse_of_623_Atomic_Lev1_Web",
+      "headline": "Exp935 ([Hole L4-1 / L4-2]): Paleographic 1-Glyph Collapse of Exp933's 623-Stem Atomic Lev=1 Giant Web vs Length-Matched Celsus Latin",
+      "fdr_tests": [
+        {
+          "test_id": "exp935_paleo_1glyph_atomic_lev1_vs_latin_null",
+          "role": "null_control",
+          "raw_p": 1.0,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 936,
+      "exp_id": "Exp936",
+      "script": "src/exp936_pharma_atomic_labels_lev1_fuzzy_same_folio_vs_diff_folio_bridge_test.py",
+      "result_json": "results/exp936_pharma_atomic_labels_lev1_fuzzy_same_folio_vs_diff_folio_bridge_test.json",
+      "figure": "Fig. 298",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp936_Pharma_Atomic_Labels_Lev1_Fuzzy_SameFolio_Bridge",
+      "headline": "Exp936 ([Hole L2-1 / L4-1]): Does Allowing Lev<=1 (1-Char Spelling Tolerance) Unlock a Hidden Pharma @Lf/@Lc Rare_Atomic -> Same-Folio Prose Bridge?",
+      "fdr_tests": [
+        {
+          "test_id": "exp936_pharma_atomic_fuzzy_lev1_bridge_null",
+          "role": "null_control",
+          "raw_p": 0.3527,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 937,
+      "exp_id": "Exp937",
+      "script": "src/exp937_14_single_char_top50_particles_surface_origin_and_line_slot_atlas.py",
+      "result_json": "results/exp937_14_single_char_top50_particles_surface_origin_and_line_slot_atlas.json",
+      "figure": "Fig. 298",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp937_14_SingleChar_Top50_Particles_Origin_and_LineSlot_Atlas",
+      "headline": "Exp937 ([Hole L4-2 / L3-1]): Anatomy of the 14 Single-Character Top-50 Core Particles That Carry 100% of MS 408's Core Directedness",
+      "fdr_tests": [
+        {
+          "test_id": "exp937_14particle_slot_gradient_spearman",
+          "role": "positive_claim",
+          "raw_p": 2.7597876672228793e-08,
+          "survives_fdr_005": true
+        }
+      ]
     }
   ]
 }

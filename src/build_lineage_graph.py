@@ -555,6 +555,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (930, 932, "derived_from", "[Hole L4-1/L2-1] Pharma (20.3%), Zodiac (22.2%) & Herbal-A P0_w0 (20.0%) Rare_Atomic stems are 74-80% pocket-exclusive (vs Stars Shared 77.8%, OR=13.73), though 37.5-40.7% sit Lev=1 from Herbal-A"),
     (929, 933, "derived_from", "[Hole L4-1/L4-2] MS 408 Rare_Atomic stems (n=1,145, 5.14c) have 1.98x higher Lev=1 degree (2.463 vs 1.247, OR=1.50, p=2.0e-6) than length-matched Celsus Latin, collapsing 623 stems (54.4%) into 1 giant web"),
     (931, 934, "derived_from", "[Hole L4-2/L3-1] 100% of Top-50 directedness (z=+23.3) sits in 14 single-char particles: multi-char (len>=2) Top-50 stems collapse to NULL (+3.58pp, z=+1.0) vs Latin len>=2 (+48.75pp, z=+39.1)"),
+    (933, 935, "narrows", "[Hole L4-1/L4-2] Paleographic 1-glyph collapse (4.48g) normalizes MS 408 Rare_Atomic Lev=1 density to match glyph-length-matched Celsus Latin identically (65.7% vs 65.6%, OR=1.00, p=1.00), showing Exp933 2.0x gap was EVA multi-stroke encoding"),
+    (932, 936, "derived_from", "[Hole L2-1/L4-1] Even allowing Lev<=1 spelling tolerance, Pharma @Lf/@Lc Rare_Atomic labels (n=66) remain completely NULL for same-folio prose bridging (9.09% vs 13.96%, 0.65x, p=0.353)"),
+    (934, 937, "derived_from", "[Hole L4-2/L3-1] All 14 single-char Top-50 pivot particles (59.0% of prose tokens) follow a 1D L->R line-slot gradient ('o' 0.411 -> 'm' 0.880) that predicts pairwise bigram direction at Spearman r=+0.573 (p=2.8e-8)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

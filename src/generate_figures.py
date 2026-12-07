@@ -26312,6 +26312,75 @@ def build_fig297_exp932_934(r932: dict, r933: dict, r934: dict) -> str:
     lines.append('  <text x="482" y="460" class="axis" style="font-size:6.8px;fill:#1e293b">  order (z=+1.0 NULL) vs Latin +48.75pp (z=+39.1; 0 words).</text>')
     lines.append('  <text x="28" y="504" class="note">v15.177.0 (Exp932-934): Atomic Label Exclusivity, 2.0x Atomic Lev=1 Density &amp; Len&gt;=2 Top-50 Order Collapse.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig298_exp935_937(r935: dict, r936: dict, r937: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 298: Paleographic 1-Glyph Normalization OR=1.00 (Exp935), Pharma Lev<=1 Fuzzy Null (Exp936) & 14-Particle 1D Line-Slot Gradient (Exp937)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 298 — Paleographic 1-Glyph Control (Exp935), Pharma Fuzzy Null (Exp936) &amp; 14-Particle Line-Slot Gradient (Exp937)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">1-Glyph Collapse Normalizes Atomic Lev=1 to Latin (65.7% vs 65.6%, OR=1.00); Pharma Fuzzy Bridge NULL; 14 Particles (59%) Drive 1D Slot Order (r=+0.573)</text>'
+    )
+
+    # Panel A (Left Top): Exp935 Paleographic 1-Glyph Collapse vs Length-Matched Latin
+    lines.append('  <rect x="24" y="70" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp935: Paleographic 1-Glyph Control of Atomic Lev=1 Density</text>')
+    se = r935["ms408_eva_atomic"]
+    sp = r935["ms408_paleo_1glyph_atomic"]
+    sl = r935["latin_glyph_length_matched"]
+    bars_a = [
+        (f"MS408 EVA ({se['mean_len']:.2f}c)", se["has_lev1_neighbor_pct"], f"Deg={se['mean_lev1_degree']:.2f}, Max={se['largest_component']}", "#64748b"),
+        (f"MS408 Paleo ({sp['mean_len']:.2f}g)", sp["has_lev1_neighbor_pct"], f"Deg={sp['mean_lev1_degree']:.2f}, Max={sp['largest_component']}", "#2563eb"),
+        (f"Latin Match ({sl['mean_len']:.2f}c)", sl["has_lev1_neighbor_pct"], f"Deg={sl['mean_lev1_degree']:.2f}, Max={sl['largest_component']}", "#16a34a"),
+    ]
+    for idx, (lbl, pct, note, col) in enumerate(bars_a):
+        yb = 112 + idx * 36
+        bw = max(6, min(155, int(pct / 80.0 * 155)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="166" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{172+bw}" y="{yb+11}" class="val" style="font-size:6.5px;fill:{col}">{pct:.1f}% ({escape(note)})</text>')
+    lines.append(f'  <text x="38" y="238" class="note" style="font-size:6.6px">Honest catch: Exp933 2.0x gap was EVA multi-stroke encoding! Paleo OR={r935["paleo_vs_latin_has_lev1_or"]:.2f} (p=1.00).</text>')
+
+    # Panel B (Left Bottom): Exp936 Pharma Fuzzy Lev<=1 Bridge Test
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="302" class="subtitle" style="font-size:9.2px">B. Exp936: Pharma @Lf/@Lc Exact (Lev=0) vs Fuzzy (Lev&lt;=1) Bridge</text>')
+    r6 = r936["results"]
+    bars_b = [
+        ("Atomic Exact (Lev=0)", r6["Rare_Atomic_Exact_Lev0"]["same_pct"], r6["Rare_Atomic_Exact_Lev0"]["diff_pct"], r6["Rare_Atomic_Exact_Lev0"]["fisher_p"], "#dc2626"),
+        ("Atomic Fuzzy (Lev<=1)", r6["Rare_Atomic_Fuzzy_Lev1"]["same_pct"], r6["Rare_Atomic_Fuzzy_Lev1"]["diff_pct"], r6["Rare_Atomic_Fuzzy_Lev1"]["fisher_p"], "#ea580c"),
+        ("Comp Fuzzy (Lev<=1)", r6["Rare_Compound_Fuzzy_Lev1"]["same_pct"], r6["Rare_Compound_Fuzzy_Lev1"]["diff_pct"], r6["Rare_Compound_Fuzzy_Lev1"]["fisher_p"], "#d97706"),
+        ("Lev1 Exact (Lev=0)", r6["Rare_Lev1_Exact_Lev0"]["same_pct"], r6["Rare_Lev1_Exact_Lev0"]["diff_pct"], r6["Rare_Lev1_Exact_Lev0"]["fisher_p"], "#16a34a"),
+    ]
+    for idx, (lbl, spct, dpct, pv, col) in enumerate(bars_b):
+        yb = 318 + idx * 35
+        bw = max(4, min(145, int(spct / 35.0 * 145)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="168" y="{yb}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{174+bw}" y="{yb+10}" class="val" style="font-size:6.5px;fill:{col}">Same {spct:.1f}% vs Diff {dpct:.1f}% (p={pv:.3f})</text>')
+    lines.append('  <text x="38" y="472" class="note" style="font-size:6.6px">Even at Lev&lt;=1, Pharma Atomic (0.65x) &amp; Compound (0.97x) bridges stay completely NULL.</text>')
+
+    # Panel C (Right): Exp937 14 Single-Char Particles (59.0% of Corpus) 1D Line-Slot Gradient
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp937: 14 Single-Char Top-50 Particles (59.0% Tokens) L-&gt;R Slots</text>')
+    at = r937["particle_atlas_sorted_by_pos"]
+    sg = r937["slot_gradient_vs_bigram_direction"]
+    for idx, row in enumerate(at):
+        yb = 108 + idx * 21
+        px = 540 + int((row["mean_pos"] - 0.35) / 0.60 * 180)
+        col = "#dc2626" if row["particle"] == "m" else ("#2563eb" if row["mean_pos"] < 0.48 else "#0f766e")
+        lines.append(f'  <text x="484" y="{yb+10}" class="axis" style="font-size:6.8px">"{row["particle"]}" ({row["share_of_corpus_pct"]:4.1f}%)</text>')
+        lines.append(f'  <line x1="540" y1="{yb+6}" x2="725" y2="{yb+6}" stroke="#e2e8f0" stroke-width="2"/>')
+        lines.append(f'  <circle cx="{px}" cy="{yb+6}" r="4" fill="{col}"/>')
+        lines.append(f'  <text x="734" y="{yb+10}" class="val" style="font-size:6.3px;fill:{col}">pos={row["mean_pos"]:.3f} ({escape(row["top3_surface_words"][0].split("(")[0])})</text>')
+
+    lines.append('  <line x1="482" y1="412" x2="882" y2="412" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="434" class="subtitle" style="font-size:8.2px">1D Slot Diff Predicts Bigram Direction: r={sg["spearman_r"]:+.3f} (p={sg["p"]:.1e})</text>')
+    lines.append('  <text x="482" y="454" class="axis" style="font-size:6.8px;fill:#1e293b">• All core directedness = 1D L-&gt;R slot order of 14 pivot particles (0 words).</text>')
+    lines.append('  <text x="28" y="504" class="note">v15.178.0 (Exp935-937): Paleo 1-Glyph Control (OR=1.00), Pharma Fuzzy Null &amp; 14-Particle 1D Slot Gradient.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -27238,6 +27307,9 @@ def generate_figures() -> list[Path]:
     r932 = json.loads((RESULTS_DIR / "exp932_pharma_zodiac_herbalA_atomic_label_stems_cross_section_attestation.json").read_text(encoding="utf-8"))
     r933 = json.loads((RESULTS_DIR / "exp933_rare_atomic_internal_lev1_root_family_clustering_vs_latin.json").read_text(encoding="utf-8"))
     r934 = json.loads((RESULTS_DIR / "exp934_top50_carrier_directedness_ablation_dropping_aiin_in_particles.json").read_text(encoding="utf-8"))
+    r935 = json.loads((RESULTS_DIR / "exp935_paleographic_1glyph_collapse_of_623_atomic_lev1_giant_web.json").read_text(encoding="utf-8"))
+    r936 = json.loads((RESULTS_DIR / "exp936_pharma_atomic_labels_lev1_fuzzy_same_folio_vs_diff_folio_bridge_test.json").read_text(encoding="utf-8"))
+    r937 = json.loads((RESULTS_DIR / "exp937_14_single_char_top50_particles_surface_origin_and_line_slot_atlas.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -27537,6 +27609,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig295_exp926_928_atomic_393x_interior_154x_and_top50_core_seam.svg", build_fig295_exp926_928(r926, r927, r928)),
         (FIGURES_DIR / "fig296_exp929_931_930exp_milestone_atomic_inventory_label_map_and_top50_directed.svg", build_fig296_exp929_931(r929, r930, r931)),
         (FIGURES_DIR / "fig297_exp932_934_atomic_exclusivity_lev1_giant_web_and_lenge2_order_null.svg", build_fig297_exp932_934(r932, r933, r934)),
+        (FIGURES_DIR / "fig298_exp935_937_paleo_1glyph_or100_pharma_fuzzy_null_and_14particle_slot.svg", build_fig298_exp935_937(r935, r936, r937)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,209 @@
+{
+  "experiment": "Exp937_14_SingleChar_Top50_Particles_Origin_and_LineSlot_Atlas",
+  "n_particles": 14,
+  "total_corpus_share_pct": 58.96,
+  "particle_atlas_sorted_by_pos": [
+    {
+      "particle": "o",
+      "n_tokens": 2157,
+      "share_of_corpus_pct": 6.19,
+      "mean_pos": 0.4108,
+      "w0_pct": 14.8,
+      "wlast_pct": 3.8,
+      "line0_pct": 17.0,
+      "top3_surface_words": [
+        "shol(179)",
+        "cheol(164)",
+        "o(145)"
+      ]
+    },
+    {
+      "particle": "c",
+      "n_tokens": 324,
+      "share_of_corpus_pct": 0.93,
+      "mean_pos": 0.4235,
+      "w0_pct": 22.2,
+      "wlast_pct": 4.9,
+      "line0_pct": 13.3,
+      "top3_surface_words": [
+        "qokchy(67)",
+        "otchy(41)",
+        "okchey(31)"
+      ]
+    },
+    {
+      "particle": "p",
+      "n_tokens": 160,
+      "share_of_corpus_pct": 0.46,
+      "mean_pos": 0.4656,
+      "w0_pct": 16.2,
+      "wlast_pct": 6.2,
+      "line0_pct": 73.8,
+      "top3_surface_words": [
+        "pol(18)",
+        "cphy(11)",
+        "cphey(10)"
+      ]
+    },
+    {
+      "particle": "e",
+      "n_tokens": 2772,
+      "share_of_corpus_pct": 7.96,
+      "mean_pos": 0.472,
+      "w0_pct": 6.2,
+      "wlast_pct": 4.0,
+      "line0_pct": 15.1,
+      "top3_surface_words": [
+        "qokeedy(307)",
+        "qokeey(303)",
+        "qokedy(274)"
+      ]
+    },
+    {
+      "particle": "k",
+      "n_tokens": 1002,
+      "share_of_corpus_pct": 2.88,
+      "mean_pos": 0.4937,
+      "w0_pct": 5.5,
+      "wlast_pct": 7.4,
+      "line0_pct": 11.1,
+      "top3_surface_words": [
+        "cheky(59)",
+        "kar(57)",
+        "ykeey(52)"
+      ]
+    },
+    {
+      "particle": "a",
+      "n_tokens": 2853,
+      "share_of_corpus_pct": 8.19,
+      "mean_pos": 0.4958,
+      "w0_pct": 10.6,
+      "wlast_pct": 7.2,
+      "line0_pct": 12.7,
+      "top3_surface_words": [
+        "qokain(279)",
+        "qokaiin(265)",
+        "okaiin(204)"
+      ]
+    },
+    {
+      "particle": "s",
+      "n_tokens": 569,
+      "share_of_corpus_pct": 1.63,
+      "mean_pos": 0.5127,
+      "w0_pct": 11.1,
+      "wlast_pct": 8.8,
+      "line0_pct": 13.5,
+      "top3_surface_words": [
+        "s(310)",
+        "chos(37)",
+        "ches(32)"
+      ]
+    },
+    {
+      "particle": "t",
+      "n_tokens": 1245,
+      "share_of_corpus_pct": 3.57,
+      "mean_pos": 0.5146,
+      "w0_pct": 11.0,
+      "wlast_pct": 8.9,
+      "line0_pct": 17.9,
+      "top3_surface_words": [
+        "cthy(103)",
+        "qotedy(87)",
+        "qoty(86)"
+      ]
+    },
+    {
+      "particle": "i",
+      "n_tokens": 1909,
+      "share_of_corpus_pct": 5.48,
+      "mean_pos": 0.5159,
+      "w0_pct": 12.6,
+      "wlast_pct": 11.7,
+      "line0_pct": 13.5,
+      "top3_surface_words": [
+        "daiin(816)",
+        "aiin(459)",
+        "dain(211)"
+      ]
+    },
+    {
+      "particle": "d",
+      "n_tokens": 1727,
+      "share_of_corpus_pct": 4.96,
+      "mean_pos": 0.5363,
+      "w0_pct": 2.8,
+      "wlast_pct": 9.2,
+      "line0_pct": 17.4,
+      "top3_surface_words": [
+        "chedy(494)",
+        "shedy(424)",
+        "chdy(139)"
+      ]
+    },
+    {
+      "particle": "y",
+      "n_tokens": 1770,
+      "share_of_corpus_pct": 5.08,
+      "mean_pos": 0.5393,
+      "w0_pct": 5.5,
+      "wlast_pct": 15.9,
+      "line0_pct": 15.1,
+      "top3_surface_words": [
+        "chey(337)",
+        "shey(269)",
+        "y(258)"
+      ]
+    },
+    {
+      "particle": "r",
+      "n_tokens": 1646,
+      "share_of_corpus_pct": 4.73,
+      "mean_pos": 0.541,
+      "w0_pct": 6.4,
+      "wlast_pct": 13.7,
+      "line0_pct": 16.1,
+      "top3_surface_words": [
+        "or(366)",
+        "ar(330)",
+        "dar(286)"
+      ]
+    },
+    {
+      "particle": "l",
+      "n_tokens": 2204,
+      "share_of_corpus_pct": 6.33,
+      "mean_pos": 0.5491,
+      "w0_pct": 4.6,
+      "wlast_pct": 15.2,
+      "line0_pct": 12.3,
+      "top3_surface_words": [
+        "ol(530)",
+        "chol(378)",
+        "al(216)"
+      ]
+    },
+    {
+      "particle": "m",
+      "n_tokens": 200,
+      "share_of_corpus_pct": 0.57,
+      "mean_pos": 0.8796,
+      "w0_pct": 0.5,
+      "wlast_pct": 70.0,
+      "line0_pct": 20.0,
+      "top3_surface_words": [
+        "dam(84)",
+        "am(73)",
+        "om(20)"
+      ]
+    }
+  ],
+  "slot_gradient_vs_bigram_direction": {
+    "n_pairs_ge10": 80,
+    "spearman_r": 0.5731,
+    "p": 2.7597876672228793e-08
+  },
+  "historical_plaintext_words_claimed": 0
+}

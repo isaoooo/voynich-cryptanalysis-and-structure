@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 934,
-  "n_edges": 1383,
+  "n_nodes": 937,
+  "n_edges": 1387,
   "status_counts": {
     "refuted": 47,
-    "supported": 786,
+    "supported": 789,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1075,
+    "derived_from": 1078,
     "refutes": 22,
     "synthesizes": 244,
-    "narrows": 42
+    "narrows": 43
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -31568,6 +31568,11 @@
           "exp_id": "Exp932",
           "exp_num": 932,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp936",
+          "exp_num": 936,
+          "relation": "derived_from"
         }
       ]
     },
@@ -31621,7 +31626,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp936",
+          "exp_num": 936,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp933",
@@ -31645,7 +31656,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp935",
+          "exp_num": 935,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp934",
@@ -31665,6 +31682,88 @@
         {
           "exp_id": "Exp931",
           "exp_num": 931,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp937",
+          "exp_num": 937,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp935",
+      "exp_num": 935,
+      "title": "Exp935_Paleographic_1Glyph_Collapse_of_623_Atomic_Lev1_Web",
+      "headline": "Exp935 ([Hole L4-1 / L4-2]): Paleographic 1-Glyph Collapse of Exp933's 623-Stem Atomic Lev=1 Giant Web vs Length-Matched Celsus Latin",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 298",
+      "script": "src/exp935_paleographic_1glyph_collapse_of_623_atomic_lev1_giant_web.py",
+      "parents": [
+        {
+          "exp_id": "Exp933",
+          "exp_num": 933,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp936",
+      "exp_num": 936,
+      "title": "Exp936_Pharma_Atomic_Labels_Lev1_Fuzzy_SameFolio_Bridge",
+      "headline": "Exp936 ([Hole L2-1 / L4-1]): Does Allowing Lev<=1 (1-Char Spelling Tolerance) Unlock a Hidden Pharma @Lf/@Lc Rare_Atomic -> Same-Folio Prose Bridge?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 298",
+      "script": "src/exp936_pharma_atomic_labels_lev1_fuzzy_same_folio_vs_diff_folio_bridge_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp930",
+          "exp_num": 930,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp932",
+          "exp_num": 932,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp937",
+      "exp_num": 937,
+      "title": "Exp937_14_SingleChar_Top50_Particles_Origin_and_LineSlot_Atlas",
+      "headline": "Exp937 ([Hole L4-2 / L3-1]): Anatomy of the 14 Single-Character Top-50 Core Particles That Carry 100% of MS 408's Core Directedness",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 298",
+      "script": "src/exp937_14_single_char_top50_particles_surface_origin_and_line_slot_atlas.py",
+      "parents": [
+        {
+          "exp_id": "Exp934",
+          "exp_num": 934,
           "relation": "derived_from"
         }
       ],
@@ -44111,12 +44210,48 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp930",
+      "target": "Exp936",
+      "source_num": 930,
+      "target_num": 936,
+      "relation": "derived_from",
+      "note": "Cited in Exp936 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp931",
       "target": "Exp934",
       "source_num": 931,
       "target_num": 934,
       "relation": "derived_from",
       "note": "[Hole L4-2/L3-1] 100% of Top-50 directedness (z=+23.3) sits in 14 single-char particles: multi-char (len>=2) Top-50 stems collapse to NULL (+3.58pp, z=+1.0) vs Latin len>=2 (+48.75pp, z=+39.1)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp932",
+      "target": "Exp936",
+      "source_num": 932,
+      "target_num": 936,
+      "relation": "derived_from",
+      "note": "[Hole L2-1/L4-1] Even allowing Lev<=1 spelling tolerance, Pharma @Lf/@Lc Rare_Atomic labels (n=66) remain completely NULL for same-folio prose bridging (9.09% vs 13.96%, 0.65x, p=0.353)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp933",
+      "target": "Exp935",
+      "source_num": 933,
+      "target_num": 935,
+      "relation": "narrows",
+      "note": "[Hole L4-1/L4-2] Paleographic 1-glyph collapse (4.48g) normalizes MS 408 Rare_Atomic Lev=1 density to match glyph-length-matched Celsus Latin identically (65.7% vs 65.6%, OR=1.00, p=1.00), showing Exp933 2.0x gap was EVA multi-stroke encoding",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp934",
+      "target": "Exp937",
+      "source_num": 934,
+      "target_num": 937,
+      "relation": "derived_from",
+      "note": "[Hole L4-2/L3-1] All 14 single-char Top-50 pivot particles (59.0% of prose tokens) follow a 1D L->R line-slot gradient ('o' 0.411 -> 'm' 0.880) that predicts pairwise bigram direction at Spearman r=+0.573 (p=2.8e-8)",
       "evidence_source": "curated"
     }
   ]

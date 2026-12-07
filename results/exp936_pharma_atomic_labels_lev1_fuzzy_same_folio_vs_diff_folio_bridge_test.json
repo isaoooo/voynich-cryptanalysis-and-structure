@@ -1,0 +1,60 @@
+{
+  "experiment": "Exp936_Pharma_Atomic_Labels_Lev1_Fuzzy_SameFolio_Bridge",
+  "results": {
+    "Rare_Atomic_Exact_Lev0": {
+      "n_labels": 66,
+      "same_hits": 0,
+      "same_pct": 0.0,
+      "diff_pct": 0.11,
+      "ratio": 0.0,
+      "fisher_or": 0.0,
+      "fisher_p": 1.0
+    },
+    "Rare_Atomic_Fuzzy_Lev1": {
+      "n_labels": 66,
+      "same_hits": 6,
+      "same_pct": 9.09,
+      "diff_pct": 13.96,
+      "ratio": 0.65,
+      "fisher_or": 0.62,
+      "fisher_p": 0.3527
+    },
+    "Rare_Compound_Exact_Lev0": {
+      "n_labels": 38,
+      "same_hits": 1,
+      "same_pct": 2.63,
+      "diff_pct": 0.94,
+      "ratio": 2.8,
+      "fisher_or": 2.85,
+      "fisher_p": 0.3402
+    },
+    "Rare_Compound_Fuzzy_Lev1": {
+      "n_labels": 38,
+      "same_hits": 5,
+      "same_pct": 13.16,
+      "diff_pct": 13.53,
+      "ratio": 0.97,
+      "fisher_or": 0.97,
+      "fisher_p": 1.0
+    },
+    "Rare_Lev1_Exact_Lev0": {
+      "n_labels": 53,
+      "same_hits": 16,
+      "same_pct": 30.19,
+      "diff_pct": 17.65,
+      "ratio": 1.71,
+      "fisher_or": 2.02,
+      "fisher_p": 0.0284
+    },
+    "Rare_Lev1_Fuzzy_Lev1": {
+      "n_labels": 53,
+      "same_hits": 46,
+      "same_pct": 86.79,
+      "diff_pct": 86.12,
+      "ratio": 1.01,
+      "fisher_or": 1.06,
+      "fisher_p": 1.0
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}
