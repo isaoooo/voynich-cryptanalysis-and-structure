@@ -1,0 +1,112 @@
+{
+  "experiment": "Exp809_f58rv_Ring_and_Quire8_Neighbor_Bridge_Audit",
+  "ring_breakdown": {
+    "R1_Outer_54": {
+      "n_multichar_types": 33,
+      "f58rv_word_pct": 11.87,
+      "q20_word_pct": 6.15,
+      "word_or": 2.056,
+      "word_p": 2.3867775005290045e-08,
+      "f58rv_stem_pct": 38.0,
+      "q20_stem_pct": 29.12,
+      "stem_or": 1.492,
+      "stem_p": 5.329626473272651e-07
+    },
+    "R3_Mid_30": {
+      "n_multichar_types": 20,
+      "f58rv_word_pct": 5.6,
+      "q20_word_pct": 4.13,
+      "word_or": 1.376,
+      "word_p": 0.06009439246703016,
+      "f58rv_stem_pct": 32.8,
+      "q20_stem_pct": 28.68,
+      "stem_or": 1.214,
+      "stem_p": 0.01761639832867992
+    },
+    "R4_Inner_33": {
+      "n_multichar_types": 7,
+      "f58rv_word_pct": 5.6,
+      "q20_word_pct": 3.72,
+      "word_or": 1.536,
+      "word_p": 0.01360977758050452,
+      "f58rv_stem_pct": 18.53,
+      "q20_stem_pct": 18.05,
+      "stem_or": 1.033,
+      "stem_p": 0.7314372535491774
+    }
+  },
+  "quire8_scan": [
+    {
+      "folio": "f57r",
+      "H": "5",
+      "L": "B",
+      "I": "H",
+      "n_tok": 87,
+      "D1_va_pct": 26.2,
+      "f57v_word_pct": 9.2,
+      "f57v_stem_pct": 39.08
+    },
+    {
+      "folio": "f58r",
+      "H": "3",
+      "L": "A",
+      "I": "S",
+      "n_tok": 377,
+      "D1_va_pct": 89.3,
+      "f57v_word_pct": 13.26,
+      "f57v_stem_pct": 41.38
+    },
+    {
+      "folio": "f58v",
+      "H": "3",
+      "L": "A",
+      "I": "S",
+      "n_tok": 373,
+      "D1_va_pct": 81.2,
+      "f57v_word_pct": 16.35,
+      "f57v_stem_pct": 51.21
+    },
+    {
+      "folio": "f65v",
+      "H": "3",
+      "L": "?",
+      "I": "H",
+      "n_tok": 45,
+      "D1_va_pct": 31.2,
+      "f57v_word_pct": 11.11,
+      "f57v_stem_pct": 40.0
+    },
+    {
+      "folio": "f66r",
+      "H": "5",
+      "L": "B",
+      "I": "T",
+      "n_tok": 294,
+      "D1_va_pct": 46.9,
+      "f57v_word_pct": 9.18,
+      "f57v_stem_pct": 35.71
+    },
+    {
+      "folio": "f66v",
+      "H": "5",
+      "L": "B",
+      "I": "H",
+      "n_tok": 114,
+      "D1_va_pct": 67.9,
+      "f57v_word_pct": 12.28,
+      "f57v_stem_pct": 43.86
+    }
+  ],
+  "f58rv_vs_other_q8": {
+    "f58rv_word_pct": 14.8,
+    "other_q8_word_pct": 10.0,
+    "or": 1.563,
+    "p": 0.011224999982942097
+  },
+  "within_f58rv_localization": {
+    "init_l0_pct": 8.33,
+    "body_pct": 15.75,
+    "or": 0.486,
+    "p": 0.06396749548567088
+  }
+}

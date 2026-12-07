@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 808,
-  "n_edges": 1178,
+  "n_nodes": 811,
+  "n_edges": 1181,
   "status_counts": {
     "refuted": 43,
-    "supported": 665,
+    "supported": 668,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 938,
+    "derived_from": 940,
     "refutes": 19,
-    "synthesizes": 182,
+    "synthesizes": 183,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -27176,7 +27176,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp809",
+          "exp_num": 809,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp807",
@@ -27201,7 +27207,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp810",
+          "exp_num": 810,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp808",
@@ -27221,6 +27233,82 @@
         {
           "exp_id": "Exp805",
           "exp_num": 805,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp811",
+          "exp_num": 811,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp809",
+      "exp_num": 809,
+      "title": "Exp809_f58rv_Ring_and_Quire8_Neighbor_Bridge_Audit",
+      "headline": "Exp809 (Solid 1 — Track A): Ring-by-Ring f57v Bridge & Full Quire-8 ($Q=H) Spatial Mapping of f58r/f58v",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 256",
+      "script": "src/exp809_f58rv_ring_and_quire8_neighbor_bridge_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp806",
+          "exp_num": 806,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp810",
+      "exp_num": 810,
+      "title": "Exp810_Cross_Scribe_Shared_SameBase_Va_Ve_Flippers_Atlas",
+      "headline": "Exp810 (Solid 2 — Track A): Cross-Scribe Shared Same-Base V:a <-> V:e Flippers Atlas (Hand 1, Hand 3 & Hand 4 Zodiac) + Exact Suffix-Pair Decomposition",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 256",
+      "script": "src/exp810_cross_scribe_shared_samebase_va_ve_flippers_atlas.py",
+      "parents": [
+        {
+          "exp_id": "Exp807",
+          "exp_num": 807,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp811",
+      "exp_num": 811,
+      "title": "Exp811_810Exp_Milestone_108Entry_Morpheme_Volvelle_MS408_vs_Natural_Languages",
+      "headline": "Exp811 (Core Bet — 810-Experiment Milestone, Track B): 108-Entry 1-Sheet Morpheme-Slot 3-Ring Volvelle Showdown — MS 408 vs Medieval Latin, Old Italian",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 256",
+      "script": "src/exp811_810exp_milestone_108entry_morpheme_volvelle_ms408_vs_natural_languages.py",
+      "parents": [
+        {
+          "exp_id": "Exp808",
+          "exp_num": 808,
           "relation": "synthesizes"
         }
       ],
@@ -37828,6 +37916,33 @@
       "target_num": 808,
       "relation": "synthesizes",
       "note": "255-Fig Milestone: f57v R2 (4x13) has 11/13 4/4-invariant slots + clean 2-hemicycle [f,f,p,p] split at Slot #9 beside R3=30; meanwhile a zero-leakage 1-sheet 108-entry Morpheme-Slot 3-Ring Volvelle (18Pre x 72Stem x 18Suf) covers 82.02% of blind Even prose (z=+32.44) & 99.35% of bigrams",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp806",
+      "target": "Exp809",
+      "source_num": 806,
+      "target_num": 809,
+      "relation": "derived_from",
+      "note": "Ring-by-ring f57v bridge & full Quire-8 scan: Outer Ring 1 (54 tokens) drives the f58r/f58v bridge (OR=2.06, p=2.4e-8; stems OR=1.49, p=5.3e-7), beating other Quire-8 folios (14.80% vs 10.00%, p=0.011) and peaking on f58v (16.35% words / 51.21% stems)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp807",
+      "target": "Exp810",
+      "source_num": 807,
+      "target_num": 810,
+      "relation": "derived_from",
+      "note": "Cross-scribe same-base flippers atlas: Hand 1 (@Lf/@Lc vs Herbal_A) and Hand 3 (f58r/v vs Q20) flip exact same bases in lockstep (Spearman r=+0.7171, p=0.0008), led by universal 4/4 flippers #1 otV (720t, Zod +42.9pp) & #2 okV (711t, Zod +40.0pp) with -ar always up & -edy/-ey down",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp808",
+      "target": "Exp811",
+      "source_num": 808,
+      "target_num": 811,
+      "relation": "synthesizes",
+      "note": "810-Exp Milestone unsupervised 108-entry volvelle showdown: MS408 (81.88% / CurB 84.33% at 4.8-5.0c) crushes ALL 4 full European languages (Macer 39.69%, Celsus 47.41%, Apicius 52.63%, Old Italian 66.91%), while shorter 3.58c Abjad Latin also reaches 81.10% at K108 (MS408 leads K54 64.29% vs 53.15%)",
       "evidence_source": "curated"
     }
   ]

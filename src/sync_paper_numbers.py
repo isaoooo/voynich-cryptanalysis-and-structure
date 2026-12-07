@@ -686,6 +686,9 @@ def sync_paper_numbers() -> Path:
     r806 = load("exp806_quire8_f58rv_forensic_bridge_audit_beside_f57v.json")
     r807 = load("exp807_same_stem_within_scribe_d1_va_ve_flip_audit_h1_to_h4.json")
     r808 = load("exp808_f57v_4x13_calendar_audit_and_morpheme_slot_volvelle_wordgen.json")
+    r809 = load("exp809_f58rv_ring_and_quire8_neighbor_bridge_audit.json")
+    r810 = load("exp810_cross_scribe_shared_samebase_va_ve_flippers_atlas.json")
+    r811 = load("exp811_810exp_milestone_108entry_morpheme_volvelle_ms408_vs_natural_languages.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1539,6 +1542,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightZeroSixWordOr}}{{{r806['f57v_bridge_test']['word_or']:.2f}}}",
         f"\\newcommand{{\\ExpEightZeroSevenCmhPass}}{{{r807['summary']['n_pass_cmh_of_5']}}}",
         f"\\newcommand{{\\ExpEightZeroEightVolvCov}}{{{r808['part_b_morpheme_volvelle']['results']['BlindEven_Prose']['volvelle_word_cov_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpEightZeroNineROneOr}}{{{r809['ring_breakdown']['R1_Outer_54']['word_or']:.2f}}}",
+        f"\\newcommand{{\\ExpEightOneZeroCrossR}}{{{r810['cross_contrast_correlations']['H1_vs_H3_f58']['r']:+.3f}}}",
+        f"\\newcommand{{\\ExpEightOneOneMsCov}}{{{r811['summary']['ms408_k108_cov_pct']:.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

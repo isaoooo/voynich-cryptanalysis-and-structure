@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 808,
+  "n_experiments_indexed": 811,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Quire8_f58rv_Ring_and_Neighbor_Bridge_Audit",
-      "title_ja": "疑問1：【堅実1・方針A】`Exp806` で `f58r/f58v`（書記3・Currier A）が隣接する `f57v` と有意に語を共有（`OR=1.87, p=6.2e-8`）することが判明したため、その共有語は `f57v` のどの輪（`Ring 1 / Ring 3 / Ring 4`）および第8折丁の他葉（`f57r`, `f59r`〜`f65v`）と結びついているか？（W3）",
-      "why_new_ja": "`f57v` 円盤のどの輪が直後の `f58r/f58v` 本文に直接引き継がれているかを空間的・語彙的に特定できる。"
+      "id": "Q1_f57v_Ring1_Shared_Words_with_f58rv_and_Codex_Distribution",
+      "title_ja": "疑問1：【堅実1・方針A】`Exp809` で `f57v` 外輪 `Ring 1`（54語）が `f58r/f58v` との語共有（`OR=2.06, p=2.4e-8`, `f58v` で語幹 `51.2%`）の主因と判明したため、`Ring 1` から `f58r/f58v` へ渡っている具体的な共有語リストを抽出し、`otV/okV/chV` 乾極語彙や黄道・宇宙・ロゼッタとの連動を特定する。（W3）",
+      "why_new_ja": "`f57v` 外輪のどの具体的語群が直後の `f58r/f58v` 本文に組み込まれているかを単語単位で可視化できる。"
     },
     {
-      "id": "Q2_Cross_Scribe_Shared_SameBase_Va_Ve_Flippers_Atlas",
-      "title_ja": "疑問2：【堅実2・方針A】`Exp807` で書記1（`CMH OR=59.5`）と書記3（`CMH OR=5.87 / 2.75`）の内部で同一母音中立語幹が `V:a ↔ V:e` を切り替えることが確定したが、書記1・書記3・書記4（黄道 `@Lz`）の間で「全く同じ語幹群」が共通の母音切替パラダイムを担っているか？（W3）",
-      "why_new_ja": "写本全体で共有される具体的な「乾/夏 ↔ 湿/冬」切替語幹コアと、切替を担う正確な語尾対（`-al/-ar/-aiin` vs `-edy/-ey`）を特定できる。"
+      "id": "Q2_Universal_otV_okV_Paradigm_12Month_Solar_and_6Label_Test",
+      "title_ja": "疑問2：【堅実2・方針A】`Exp810` で書記1・3・4（黄道）を横断する最強の `4/4` 共通切替語幹として `#1 otV`（`720`語・黄道 `+42.9pp`）と `#2 okV`（`711`語・黄道 `+40.0pp`）が浮上したため、`otV / okV` 単独で黄道12ヶ月太陽赤緯カーブおよび全6図版ラベル極性を再現できるか、また `ot-` と `ok-` の図版機能差を直接検証する。（W3）",
+      "why_new_ja": "全書記横断の最小共通切替コア（`otV / okV`）が中世天文・薬学のどの体系を直接担っているかを1対1で検証できる。"
     },
     {
-      "id": "Q3_108Entry_Morpheme_Volvelle_MS408_vs_Medieval_Latin_and_Old_Italian",
-      "title_ja": "疑問3：【本丸・810実験節目・方針B】`Exp808` で1枚・108項目の形態素スロット3重円盤（`18接頭辞×72語幹×18接尾辞`）が未知偶数葉のMS 408散文の `82.02%`（`z=+32.44`）をカバーしたが、全く同じ108項目・3重円盤手続きを本物の中世ラテン語（*Macer*・*Celsus*・*Apicius*）および古イタリア語に適用した場合の未知偶数カバー率と直接対決させる。（W2/W3）",
-      "why_new_ja": "1枚108項目の回転円盤への圧縮率（`82%`）が自然言語でも普通に起きるのか、MS 408 特有の「1枚道具サイズへの人工的圧縮」なのかを決定的に分離できる。"
+      "id": "Q3_Length_Matched_5Char_Volvelle_and_Slot_Independence_vs_Abjad_Latin",
+      "title_ja": "疑問3：【本丸・方針B】`Exp811` で `MS 408`（`4.8–5.0`字・`K108=81.9–84.3%`）が全4自然言語（`39.7–66.9%`）を圧倒した一方、より短い `3.58`字アブジャドラテン語も `K108=81.1%` に達したため、**厳密な5文字語長一致条件** での `K54/K108` 圧縮率と「接頭辞⊥語幹⊥接尾辞のスロット独立性・未知語生成精度」で MS 408 とアブジャドラテン語を完全分離できるかを検証する。（W2/W3）",
+      "why_new_ja": "語長差交絡を100%排除した上で、MS 408 の1枚3重円盤圧縮がアブジャド自然言語と本質的に別物（結合スロット円盤）であるかを決着できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -22967,6 +22967,87 @@
           "survives_fdr_005": true
         }
       ]
+    },
+    {
+      "exp_num": 809,
+      "exp_id": "Exp809",
+      "script": "src/exp809_f58rv_ring_and_quire8_neighbor_bridge_audit.py",
+      "result_json": "results/exp809_f58rv_ring_and_quire8_neighbor_bridge_audit.json",
+      "figure": "Fig. 256",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp809_f58rv_Ring_and_Quire8_Neighbor_Bridge_Audit",
+      "headline": "Exp809 (Solid 1 — Track A): Ring-by-Ring f57v Bridge & Full Quire-8 ($Q=H) Spatial Mapping of f58r/f58v",
+      "fdr_tests": [
+        {
+          "test_id": "exp809_f58rv_r1_outer_word_bridge_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.3867775005290045e-08,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp809_f58rv_vs_other_q8_word_bridge_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.011224999982942097,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 810,
+      "exp_id": "Exp810",
+      "script": "src/exp810_cross_scribe_shared_samebase_va_ve_flippers_atlas.py",
+      "result_json": "results/exp810_cross_scribe_shared_samebase_va_ve_flippers_atlas.json",
+      "figure": "Fig. 256",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp810_Cross_Scribe_Shared_SameBase_Va_Ve_Flippers_Atlas",
+      "headline": "Exp810 (Solid 2 — Track A): Cross-Scribe Shared Same-Base V:a <-> V:e Flippers Atlas (Hand 1, Hand 3 & Hand 4 Zodiac) + Exact Suffix-Pair Decomposition",
+      "fdr_tests": [
+        {
+          "test_id": "exp810_h1_vs_h3_f58_samebase_delta_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.000809679521625968,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp810_h3_f58_vs_h3_hb_samebase_delta_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.034484691486631365,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp810_h4_zod_vs_h3_f58_samebase_null",
+          "role": "null_control",
+          "raw_p": 0.9067474830267169,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 811,
+      "exp_id": "Exp811",
+      "script": "src/exp811_810exp_milestone_108entry_morpheme_volvelle_ms408_vs_natural_languages.py",
+      "result_json": "results/exp811_810exp_milestone_108entry_morpheme_volvelle_ms408_vs_natural_languages.json",
+      "figure": "Fig. 256",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp811_810Exp_Milestone_108Entry_Morpheme_Volvelle_MS408_vs_Natural_Languages",
+      "headline": "Exp811 (Core Bet — 810-Experiment Milestone, Track B): 108-Entry 1-Sheet Morpheme-Slot 3-Ring Volvelle Showdown — MS 408 vs Medieval Latin, Old Italian",
+      "fdr_tests": []
     }
   ]
 }

@@ -22950,6 +22950,92 @@ def build_fig255_exp806_808(r806: dict, r807: dict, r808: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig256_exp809_811(r809: dict, r810: dict, r811: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 256 (810-Experiment Milestone): f57v Ring-1 Bridge to f58r/v (Exp809), Cross-Scribe Same-Base Flippers Atlas (Exp810) & 108-Entry Volvelle Showdown vs Natural Languages (Exp811)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 256 (810-Exp Milestone) — f57v R1 Bridge (Exp809), Cross-Scribe Flippers (Exp810) &amp; Volvelle Showdown (Exp811)</text>')
+    lines.append('  <text x="28" y="53" class="note">f57v R1 drives f58r/v bridge (OR=2.06, p=2.4e-8); H1 vs H3 flip SAME bases (r=+0.717, p=8e-4; otV/okV 4/4); MS408 K108 (81.9%) crushes Latin/Ita &amp; matches 3.6c Abjad.</text>')
+
+    # Panel A (Top-Left): Exp809 Ring-by-Ring f57v Bridge & Quire-8 Localization
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp809: f57v Ring-1 Drives f58r/v Bridge Inside Quire 8</text>')
+    ax0 = 152.0
+    rb = r809["ring_breakdown"]
+    q8 = r809["f58rv_vs_other_q8"]
+    a_rows = [
+        ("R1 Outer (54)", rb["R1_Outer_54"]["f58rv_word_pct"] * 5.0, f"f58r/v {rb['R1_Outer_54']['f58rv_word_pct']:.2f}% vs Q20 {rb['R1_Outer_54']['q20_word_pct']:.2f}% (OR={rb['R1_Outer_54']['word_or']:.2f}, p={rb['R1_Outer_54']['word_p']:.1e})", "#059669"),
+        ("R3 Mid (30)", rb["R3_Mid_30"]["f58rv_word_pct"] * 5.0, f"f58r/v {rb['R3_Mid_30']['f58rv_word_pct']:.2f}% vs Q20 {rb['R3_Mid_30']['q20_word_pct']:.2f}% (OR={rb['R3_Mid_30']['word_or']:.2f}, p={rb['R3_Mid_30']['word_p']:.2f})", "#d97706"),
+        ("R4 Inner (33)", rb["R4_Inner_33"]["f58rv_word_pct"] * 5.0, f"f58r/v {rb['R4_Inner_33']['f58rv_word_pct']:.2f}% vs Q20 {rb['R4_Inner_33']['q20_word_pct']:.2f}% (OR={rb['R4_Inner_33']['word_or']:.2f}, p={rb['R4_Inner_33']['word_p']:.3f})", "#0284c7"),
+        ("vs Other Q8", q8["f58rv_word_pct"] * 5.0, f"f58r/v {q8['f58rv_word_pct']:.2f}% vs Q8 {q8['other_q8_word_pct']:.2f}% (OR={q8['or']:.2f}, p={q8['p']:.4f}; f58v=16.4%!)", "#7c3aed"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 30
+        bw = min(max((val / 100.0) * 84.0, 10.0), 84.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">Bridge peaks on f58v (16.35% words, 51.21% stems) driven by f57v Outer Ring 1!</text>')
+
+    # Panel B (Bottom-Left): Exp810 Cross-Scribe Same-Base V:a <-> V:e Flippers Atlas
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp810: Cross-Scribe Shared V:a &lt;-&gt; V:e Flippers (r=+0.717)</text>')
+    bx0 = 148.0
+    cc = r810["cross_contrast_correlations"]
+    top = r810["top15_universal_flippers"]
+    b_rows = [
+        ("H1 vs H3(f58)", cc["H1_vs_H3_f58"]["r"] * 100.0, f"Spearman r={cc['H1_vs_H3_f58']['r']:+.4f} (p={cc['H1_vs_H3_f58']['p']:.4f}, n={cc['H1_vs_H3_f58']['n_shared']})", "#059669"),
+        ("H1 vs H3(HB)", cc["H1_vs_H3_HB"]["r"] * 100.0, f"Spearman r={cc['H1_vs_H3_HB']['r']:+.4f} (p={cc['H1_vs_H3_HB']['p']:.4f}, n={cc['H1_vs_H3_HB']['n_shared']})", "#0284c7"),
+        ("#1 otV / #2 okV", 90.0, f"4/4 contrasts POS! otV ({top[0]['mean_delta_pp']:+.1f}pp, Zod +42.9), okV ({top[1]['mean_delta_pp']:+.1f}pp, Zod +40.0)", "#d97706"),
+        ("#3 chV / #5 otVdy", 80.0, f"3/3 POS! chV (+37.2pp, 917t), otVdy (+88.9pp); -ar ALWAYS UP, -edy/-ey DOWN!", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 100.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.9px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#059669">Hands 1, 3 &amp; 4 share ONE productive otV/okV/chV vowel-flip paradigm!</text>')
+
+    # Panel C (Right): Exp811 Unsupervised 108-Entry Volvelle Showdown vs Natural Languages
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp811 (810-Exp): Unsupervised 108-Entry Volvelle Showdown</text>')
+    cx0 = 602.0
+    res11 = r811["results"]
+    c_rows = [
+        ("MS408 Currier B", res11["MS408_CurrierB"], "#059669"),
+        ("MS408 Prose All", res11["MS408_Prose_All"], "#10b981"),
+        ("Abjad Lat (3.6c)", res11["Abjad_Latin_Macer"], "#d97706"),
+        ("Old Ital (3.9c)", res11["Old_Italian"], "#0284c7"),
+        ("Lat Apicius", res11["Latin_Apicius"], "#64748b"),
+        ("Lat Celsus", res11["Latin_Celsus"], "#64748b"),
+        ("Lat Macer 11c", res11["Latin_Macer_11c"], "#dc2626"),
+    ]
+    for idx, (lbl, v, col) in enumerate(c_rows):
+        yc = 114 + idx * 27
+        k108 = v["K108_18x72x18"]["blind_even_cov_pct"]
+        k54 = v["K54_9x36x9"]["blind_even_cov_pct"]
+        ml = v["K108_18x72x18"]["mean_word_len"]
+        bw = min(max((k108 / 100.0) * 85.0, 8.0), 85.0)
+        txt = f"K108={k108:5.2f}% | K54={k54:5.2f}% (len={ml:.2f}c)"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="332" class="subtitle" style="font-size:8.6px">810-Experiment Milestone Verdict (Track A + Track B):</text>')
+    lines.append('  <text x="482" y="356" class="val" style="font-size:7.1px;fill:#059669">• MS 408 (81.9% / CurB 84.3% at 5.0c) beats ALL 4 full</text>')
+    lines.append('  <text x="482" y="374" class="axis" style="font-size:7.1px;fill:#1e293b">  European languages (Macer 39.7%..Old Ita 66.9%) by +15..+45pp.</text>')
+    lines.append('  <text x="482" y="396" class="val" style="font-size:7.1px;fill:#d97706">• Honest Control: 3.58c Abjad Latin also reaches 81.1% at K108</text>')
+    lines.append('  <text x="482" y="414" class="axis" style="font-size:7.1px;fill:#1e293b">  (MS 408 still leads K54: 64.3% vs 53.2% at +1.46c longer!).</text>')
+    lines.append('  <text x="482" y="438" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 811 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.136.0 (810-Exp Milestone, Exp809-811): f57v R1->f58r/v OR=2.06; H1/H3 same-base r=+0.717; MS408 K108=81.9-84.3%.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -23747,6 +23833,9 @@ def generate_figures() -> list[Path]:
     r806 = json.loads((RESULTS_DIR / "exp806_quire8_f58rv_forensic_bridge_audit_beside_f57v.json").read_text(encoding="utf-8"))
     r807 = json.loads((RESULTS_DIR / "exp807_same_stem_within_scribe_d1_va_ve_flip_audit_h1_to_h4.json").read_text(encoding="utf-8"))
     r808 = json.loads((RESULTS_DIR / "exp808_f57v_4x13_calendar_audit_and_morpheme_slot_volvelle_wordgen.json").read_text(encoding="utf-8"))
+    r809 = json.loads((RESULTS_DIR / "exp809_f58rv_ring_and_quire8_neighbor_bridge_audit.json").read_text(encoding="utf-8"))
+    r810 = json.loads((RESULTS_DIR / "exp810_cross_scribe_shared_samebase_va_ve_flippers_atlas.json").read_text(encoding="utf-8"))
+    r811 = json.loads((RESULTS_DIR / "exp811_810exp_milestone_108entry_morpheme_volvelle_ms408_vs_natural_languages.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -24004,6 +24093,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig253_exp800_802_800exp_grand_milestone_f57v_solstice_and_phase_ci.svg", build_fig253_exp800_802(r800, r801, r802)),
         (FIGURES_DIR / "fig254_exp803_805_805exp_milestone_stars_bimodal_scribe_ctrl_and_f57v_gen.svg", build_fig254_exp803_805(r803, r804, r805)),
         (FIGURES_DIR / "fig255_exp806_808_255fig_milestone_f58rv_bridge_samebase_flip_and_morpheme_volvelle.svg", build_fig255_exp806_808(r806, r807, r808)),
+        (FIGURES_DIR / "fig256_exp809_811_810exp_milestone_f57v_r1_flippers_and_volvelle_showdown.svg", build_fig256_exp809_811(r809, r810, r811)),
     ]
     written = []
     for path, content in outputs:

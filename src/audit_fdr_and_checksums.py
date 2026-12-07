@@ -756,6 +756,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r806 = load("exp806_quire8_f58rv_forensic_bridge_audit_beside_f57v.json")
     r807 = load("exp807_same_stem_within_scribe_d1_va_ve_flip_audit_h1_to_h4.json")
     r808 = load("exp808_f57v_4x13_calendar_audit_and_morpheme_slot_volvelle_wordgen.json")
+    r809 = load("exp809_f58rv_ring_and_quire8_neighbor_bridge_audit.json")
+    r810 = load("exp810_cross_scribe_shared_samebase_va_ve_flippers_atlas.json")
+    r811 = load("exp811_810exp_milestone_108entry_morpheme_volvelle_ms408_vs_natural_languages.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2168,6 +2171,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp807_h3_f58rv_vs_q20_same_base_wilc", "positive_claim", float(r807["contrasts"]["H3_f58rv_vs_Q20Stars"]["wilcoxon_p_greater"])),
         ("exp807_h2_herbalb_vs_balneo_same_base_null", "null_control", float(r807["contrasts"]["H2_HerbalB_vs_Balneo"]["cmh_p"])),
         ("exp808_morpheme_volvelle_blindeven_wordcov_mc", "positive_claim", float(r808["part_b_morpheme_volvelle"]["results"]["BlindEven_Prose"]["word_p"])),
+        ("exp809_f58rv_r1_outer_word_bridge_fisher", "positive_claim", float(r809["ring_breakdown"]["R1_Outer_54"]["word_p"])),
+        ("exp809_f58rv_vs_other_q8_word_bridge_fisher", "positive_claim", float(r809["f58rv_vs_other_q8"]["p"])),
+        ("exp810_h1_vs_h3_f58_samebase_delta_spearman", "positive_claim", float(r810["cross_contrast_correlations"]["H1_vs_H3_f58"]["p"])),
+        ("exp810_h3_f58_vs_h3_hb_samebase_delta_spearman", "positive_claim", float(r810["cross_contrast_correlations"]["H3_f58_vs_H3_HB"]["p"])),
+        ("exp810_h4_zod_vs_h3_f58_samebase_null", "null_control", float(r810["cross_contrast_correlations"]["H4_Zod_vs_H3_f58"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

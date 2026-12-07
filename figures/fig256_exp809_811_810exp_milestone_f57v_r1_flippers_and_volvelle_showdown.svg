@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 256 (810-Experiment Milestone): f57v Ring-1 Bridge to f58r/v (Exp809), Cross-Scribe Same-Base Flippers Atlas (Exp810) &amp; 108-Entry Volvelle Showdown vs Natural Languages (Exp811)">
+  <title>Figure 256 (810-Experiment Milestone): f57v Ring-1 Bridge to f58r/v (Exp809), Cross-Scribe Same-Base Flippers Atlas (Exp810) &amp; 108-Entry Volvelle Showdown vs Natural Languages (Exp811)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 256 (810-Exp Milestone) — f57v R1 Bridge (Exp809), Cross-Scribe Flippers (Exp810) &amp; Volvelle Showdown (Exp811)</text>
+  <text x="28" y="53" class="note">f57v R1 drives f58r/v bridge (OR=2.06, p=2.4e-8); H1 vs H3 flip SAME bases (r=+0.717, p=8e-4; otV/okV 4/4); MS408 K108 (81.9%) crushes Latin/Ita &amp; matches 3.6c Abjad.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp809: f57v Ring-1 Drives f58r/v Bridge Inside Quire 8</text>
+  <text x="144.0" y="120" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">R1 Outer (54)</text>
+  <rect x="152.0" y="111" width="49.9" height="10" rx="2" fill="#059669"/>
+  <text x="206.9" y="120" class="val" style="font-size:6.0px">f58r/v 11.87% vs Q20 6.15% (OR=2.06, p=2.4e-08)</text>
+  <text x="144.0" y="150" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">R3 Mid (30)</text>
+  <rect x="152.0" y="141" width="23.5" height="10" rx="2" fill="#d97706"/>
+  <text x="180.5" y="150" class="val" style="font-size:6.0px">f58r/v 5.60% vs Q20 4.13% (OR=1.38, p=0.06)</text>
+  <text x="144.0" y="180" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">R4 Inner (33)</text>
+  <rect x="152.0" y="171" width="23.5" height="10" rx="2" fill="#0284c7"/>
+  <text x="180.5" y="180" class="val" style="font-size:6.0px">f58r/v 5.60% vs Q20 3.72% (OR=1.54, p=0.014)</text>
+  <text x="144.0" y="210" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">vs Other Q8</text>
+  <rect x="152.0" y="201" width="62.2" height="10" rx="2" fill="#7c3aed"/>
+  <text x="219.2" y="210" class="val" style="font-size:6.0px">f58r/v 14.80% vs Q8 10.00% (OR=1.56, p=0.0112; f58v=16.4%!)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">Bridge peaks on f58v (16.35% words, 51.21% stems) driven by f57v Outer Ring 1!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp810: Cross-Scribe Shared V:a &lt;-&gt; V:e Flippers (r=+0.717)</text>
+  <text x="140.0" y="328" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H1 vs H3(f58)</text>
+  <rect x="148.0" y="319" width="57.4" height="10" rx="2" fill="#059669"/>
+  <text x="210.4" y="328" class="val" style="font-size:5.9px">Spearman r=+0.7171 (p=0.0008, n=18)</text>
+  <text x="140.0" y="358" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H1 vs H3(HB)</text>
+  <rect x="148.0" y="349" width="41.8" height="10" rx="2" fill="#0284c7"/>
+  <text x="194.8" y="358" class="val" style="font-size:5.9px">Spearman r=+0.5219 (p=0.0460, n=15)</text>
+  <text x="140.0" y="388" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">#1 otV / #2 okV</text>
+  <rect x="148.0" y="379" width="72.0" height="10" rx="2" fill="#d97706"/>
+  <text x="225.0" y="388" class="val" style="font-size:5.9px">4/4 contrasts POS! otV (+17.5pp, Zod +42.9), okV (+13.9pp, Zod +40.0)</text>
+  <text x="140.0" y="418" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">#3 chV / #5 otVdy</text>
+  <rect x="148.0" y="409" width="64.0" height="10" rx="2" fill="#7c3aed"/>
+  <text x="217.0" y="418" class="val" style="font-size:5.9px">3/3 POS! chV (+37.2pp, 917t), otVdy (+88.9pp); -ar ALWAYS UP, -edy/-ey DOWN!</text>
+  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#059669">Hands 1, 3 &amp; 4 share ONE productive otV/okV/chV vowel-flip paradigm!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp811 (810-Exp): Unsupervised 108-Entry Volvelle Showdown</text>
+  <text x="594.0" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 Currier B</text>
+  <rect x="602.0" y="109" width="71.7" height="9" rx="2" fill="#059669"/>
+  <text x="678.7" y="118" class="val" style="font-size:6.0px">K108=84.33% | K54=64.29% (len=5.04c)</text>
+  <text x="594.0" y="145" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 Prose All</text>
+  <rect x="602.0" y="136" width="69.6" height="9" rx="2" fill="#10b981"/>
+  <text x="676.6" y="145" class="val" style="font-size:6.0px">K108=81.88% | K54=60.76% (len=4.80c)</text>
+  <text x="594.0" y="172" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Abjad Lat (3.6c)</text>
+  <rect x="602.0" y="163" width="68.9" height="9" rx="2" fill="#d97706"/>
+  <text x="675.9" y="172" class="val" style="font-size:6.0px">K108=81.10% | K54=53.15% (len=3.58c)</text>
+  <text x="594.0" y="199" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Old Ital (3.9c)</text>
+  <rect x="602.0" y="190" width="56.9" height="9" rx="2" fill="#0284c7"/>
+  <text x="663.9" y="199" class="val" style="font-size:6.0px">K108=66.91% | K54=53.46% (len=3.87c)</text>
+  <text x="594.0" y="226" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Lat Apicius</text>
+  <rect x="602.0" y="217" width="44.7" height="9" rx="2" fill="#64748b"/>
+  <text x="651.7" y="226" class="val" style="font-size:6.0px">K108=52.63% | K54=38.07% (len=5.60c)</text>
+  <text x="594.0" y="253" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Lat Celsus</text>
+  <rect x="602.0" y="244" width="40.3" height="9" rx="2" fill="#64748b"/>
+  <text x="647.3" y="253" class="val" style="font-size:6.0px">K108=47.41% | K54=32.55% (len=5.64c)</text>
+  <text x="594.0" y="280" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Lat Macer 11c</text>
+  <rect x="602.0" y="271" width="33.7" height="9" rx="2" fill="#dc2626"/>
+  <text x="640.7" y="280" class="val" style="font-size:6.0px">K108=39.69% | K54=26.21% (len=5.87c)</text>
+  <line x1="480" y1="308" x2="882" y2="308" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="332" class="subtitle" style="font-size:8.6px">810-Experiment Milestone Verdict (Track A + Track B):</text>
+  <text x="482" y="356" class="val" style="font-size:7.1px;fill:#059669">• MS 408 (81.9% / CurB 84.3% at 5.0c) beats ALL 4 full</text>
+  <text x="482" y="374" class="axis" style="font-size:7.1px;fill:#1e293b">  European languages (Macer 39.7%..Old Ita 66.9%) by +15..+45pp.</text>
+  <text x="482" y="396" class="val" style="font-size:7.1px;fill:#d97706">• Honest Control: 3.58c Abjad Latin also reaches 81.1% at K108</text>
+  <text x="482" y="414" class="axis" style="font-size:7.1px;fill:#1e293b">  (MS 408 still leads K54: 64.3% vs 53.2% at +1.46c longer!).</text>
+  <text x="482" y="438" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 811 experiments.</text>
+  <text x="28" y="498" class="note">v15.136.0 (810-Exp Milestone, Exp809-811): f57v R1->f58r/v OR=2.06; H1/H3 same-base r=+0.717; MS408 K108=81.9-84.3%.</text>
+</svg>

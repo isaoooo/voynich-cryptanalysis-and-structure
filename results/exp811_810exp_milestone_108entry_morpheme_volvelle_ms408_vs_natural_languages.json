@@ -1,0 +1,151 @@
+{
+  "experiment": "Exp811_810Exp_Milestone_108Entry_Morpheme_Volvelle_MS408_vs_Natural_Languages",
+  "results": {
+    "MS408_Prose_All": {
+      "K54_9x36x9": {
+        "n_even_tok": 8000,
+        "mean_word_len": 4.8,
+        "vocab_gen": 2796,
+        "blind_even_cov_pct": 60.76
+      },
+      "K108_18x72x18": {
+        "n_even_tok": 8000,
+        "mean_word_len": 4.8,
+        "vocab_gen": 20739,
+        "blind_even_cov_pct": 81.88
+      },
+      "K216_24x168x24": {
+        "n_even_tok": 8000,
+        "mean_word_len": 4.8,
+        "vocab_gen": 84374,
+        "blind_even_cov_pct": 89.8
+      }
+    },
+    "MS408_CurrierB": {
+      "K54_9x36x9": {
+        "n_even_tok": 8000,
+        "mean_word_len": 5.04,
+        "vocab_gen": 2788,
+        "blind_even_cov_pct": 64.29
+      },
+      "K108_18x72x18": {
+        "n_even_tok": 8000,
+        "mean_word_len": 5.04,
+        "vocab_gen": 20493,
+        "blind_even_cov_pct": 84.33
+      },
+      "K216_24x168x24": {
+        "n_even_tok": 8000,
+        "mean_word_len": 5.04,
+        "vocab_gen": 83845,
+        "blind_even_cov_pct": 91.94
+      }
+    },
+    "Latin_Macer_11c": {
+      "K54_9x36x9": {
+        "n_even_tok": 7040,
+        "mean_word_len": 5.87,
+        "vocab_gen": 2861,
+        "blind_even_cov_pct": 26.21
+      },
+      "K108_18x72x18": {
+        "n_even_tok": 7040,
+        "mean_word_len": 5.87,
+        "vocab_gen": 22718,
+        "blind_even_cov_pct": 39.69
+      },
+      "K216_24x168x24": {
+        "n_even_tok": 7040,
+        "mean_word_len": 5.87,
+        "vocab_gen": 91328,
+        "blind_even_cov_pct": 54.43
+      }
+    },
+    "Latin_Celsus": {
+      "K54_9x36x9": {
+        "n_even_tok": 8000,
+        "mean_word_len": 5.64,
+        "vocab_gen": 2853,
+        "blind_even_cov_pct": 32.55
+      },
+      "K108_18x72x18": {
+        "n_even_tok": 8000,
+        "mean_word_len": 5.64,
+        "vocab_gen": 22363,
+        "blind_even_cov_pct": 47.41
+      },
+      "K216_24x168x24": {
+        "n_even_tok": 8000,
+        "mean_word_len": 5.64,
+        "vocab_gen": 91039,
+        "blind_even_cov_pct": 58.99
+      }
+    },
+    "Latin_Apicius": {
+      "K54_9x36x9": {
+        "n_even_tok": 1655,
+        "mean_word_len": 5.6,
+        "vocab_gen": 2874,
+        "blind_even_cov_pct": 38.07
+      },
+      "K108_18x72x18": {
+        "n_even_tok": 1655,
+        "mean_word_len": 5.6,
+        "vocab_gen": 22689,
+        "blind_even_cov_pct": 52.63
+      },
+      "K216_24x168x24": {
+        "n_even_tok": 1655,
+        "mean_word_len": 5.6,
+        "vocab_gen": 91866,
+        "blind_even_cov_pct": 66.59
+      }
+    },
+    "Old_Italian": {
+      "K54_9x36x9": {
+        "n_even_tok": 8000,
+        "mean_word_len": 3.87,
+        "vocab_gen": 2811,
+        "blind_even_cov_pct": 53.46
+      },
+      "K108_18x72x18": {
+        "n_even_tok": 8000,
+        "mean_word_len": 3.87,
+        "vocab_gen": 21576,
+        "blind_even_cov_pct": 66.91
+      },
+      "K216_24x168x24": {
+        "n_even_tok": 8000,
+        "mean_word_len": 3.87,
+        "vocab_gen": 90166,
+        "blind_even_cov_pct": 75.89
+      }
+    },
+    "Abjad_Latin_Macer": {
+      "K54_9x36x9": {
+        "n_even_tok": 6382,
+        "mean_word_len": 3.58,
+        "vocab_gen": 2686,
+        "blind_even_cov_pct": 53.15
+      },
+      "K108_18x72x18": {
+        "n_even_tok": 6382,
+        "mean_word_len": 3.58,
+        "vocab_gen": 20587,
+        "blind_even_cov_pct": 81.1
+      },
+      "K216_24x168x24": {
+        "n_even_tok": 6382,
+        "mean_word_len": 3.58,
+        "vocab_gen": 85835,
+        "blind_even_cov_pct": 91.07
+      }
+    }
+  },
+  "summary": {
+    "ms408_k108_cov_pct": 81.88,
+    "ms408_curB_k108_cov_pct": 84.33,
+    "max_natural_k108_cov_pct": 81.1,
+    "ratio_ms408_over_max_natural": 1.01
+  }
+}

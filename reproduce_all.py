@@ -824,6 +824,9 @@ from exp805_805exp_milestone_operational_wordgen_test_of_literal_f57v import run
 from exp806_quire8_f58rv_forensic_bridge_audit_beside_f57v import run_exp806
 from exp807_same_stem_within_scribe_d1_va_ve_flip_audit_h1_to_h4 import run_exp807
 from exp808_f57v_4x13_calendar_audit_and_morpheme_slot_volvelle_wordgen import run_exp808
+from exp809_f58rv_ring_and_quire8_neighbor_bridge_audit import run_exp809
+from exp810_cross_scribe_shared_samebase_va_ve_flippers_atlas import run_exp810
+from exp811_810exp_milestone_108entry_morpheme_volvelle_ms408_vs_natural_languages import run_exp811
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -833,7 +836,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.135.0 — 808 Experiments, 255 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.136.0 — 811 Experiments, 256 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1659,6 +1662,9 @@ def main():
     r806 = run_exp806()
     r807 = run_exp807()
     r808 = run_exp808()
+    r809 = run_exp809()
+    r810 = run_exp810()
+    r811 = run_exp811()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2677,6 +2683,9 @@ def main():
             "exp806_f58rv_f57v_word_or": r806["f57v_bridge_test"]["word_or"],
             "exp807_same_base_cmh_pass": r807["summary"]["n_pass_cmh_of_5"],
             "exp808_volvelle_blindeven_cov": r808["part_b_morpheme_volvelle"]["results"]["BlindEven_Prose"]["volvelle_word_cov_pct"],
+            "exp809_f57v_r1_word_or": r809["ring_breakdown"]["R1_Outer_54"]["word_or"],
+            "exp810_h1_h3_samebase_r": r810["cross_contrast_correlations"]["H1_vs_H3_f58"]["r"],
+            "exp811_ms408_k108_cov": r811["summary"]["ms408_k108_cov_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
