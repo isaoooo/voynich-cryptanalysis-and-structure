@@ -734,6 +734,9 @@ def sync_paper_numbers() -> Path:
     r854 = load("exp854_adjacent_word_3ring_transition_domino_mapping.json")
     r855 = load("exp855_222folio_4quadrant_d1_d2_extreme_outlier_codicology_audit.json")
     r856 = load("exp856_855exp_milestone_layer4_bilingual_crib_power_curve_on_41_core_stems.json")
+    r857 = load("exp857_same_leaf_rv_vs_facing_spread_d1_d2_dial_lock_audit.json")
+    r858 = load("exp858_18x18_r3_to_r1_seam_domino_matrix_cross_scribe_universality.json")
+    r859 = load("exp859_108slot_volvelle_parse_of_top4_extreme_quadrant_exemplar_folios.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1635,6 +1638,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightFiveFourSeamZ}}{{{r854['seam_r3_to_r1_z']:+.1f}}}",
         f"\\newcommand{{\\ExpEightFiveFiveQuadV}}{{{r855['section_x_4quadrant_chi2']['cramers_v']:.3f}}}",
         f"\\newcommand{{\\ExpEightFiveSixKStar}}{{{r856['k_star_clean_80pct_p1e4']}}}",
+        f"\\newcommand{{\\ExpEightFiveSevenRvD}}{{{r857['within_same_section']['d1']['same_leaf_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpEightFiveEightSeamR}}{{{r858['cross_scribe_pmi']['H2_vs_H3']['spearman_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpEightFiveNineParse}}{{{r859['summary']['mean_zeroshot_with_2part_pct']:.2f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

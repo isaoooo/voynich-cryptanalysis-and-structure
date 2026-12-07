@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 272: Same-Leaf R/V vs Facing-Spread Dial Audit (Exp857), Cross-Scribe 18x18 R3-&gt;R1 Seam Domino Universality (Exp858) &amp; Zero-Shot 108-Slot Volvelle Parse of 6 Extreme Quadrant Folios (Exp859)">
+  <title>Figure 272: Same-Leaf R/V vs Facing-Spread Dial Audit (Exp857), Cross-Scribe 18x18 R3-&gt;R1 Seam Domino Universality (Exp858) &amp; Zero-Shot 108-Slot Volvelle Parse of 6 Extreme Quadrant Folios (Exp859)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 272 — R/V vs Facing Dials (Exp857), 18x18 Cross-Scribe Seam Matrix (Exp858) &amp; 6 Extreme Folios Parse (Exp859)</text>
+  <text x="28" y="53" class="note">18x18 R3-&gt;R1 seam matrix replicates across H1/H2/H3 (r=+0.59..+0.81, p=1.4e-58!); 6/6 extreme folios hit 97.95% +2P (f40r 100.0%) &amp; 6/6 Seam z=+3.1..+5.8!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp857: Same-Leaf R&lt;-&gt;V vs Facing-Spread Dial Lock</text>
+  <text x="144.0" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">D1 R&lt;-&gt;V (88p)</text>
+  <rect x="152.0" y="109" width="53.5" height="10" rx="2" fill="#059669"/>
+  <text x="210.5" y="118" class="val" style="font-size:5.7px">r=+0.652 (p=5.8e-12) | |Δ|=12.4pp</text>
+  <text x="144.0" y="148" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">D1 Facing (78p)</text>
+  <rect x="152.0" y="139" width="40.7" height="10" rx="2" fill="#0284c7"/>
+  <text x="197.7" y="148" class="val" style="font-size:5.7px">r=+0.496 (p=3.9e-6) | |Δ|=15.1pp (MW p=0.12)</text>
+  <text x="144.0" y="178" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">D1 SameSec RV</text>
+  <rect x="152.0" y="169" width="55.3" height="10" rx="2" fill="#059669"/>
+  <text x="212.3" y="178" class="val" style="font-size:5.7px">r=+0.674 (p=2.1e-12) vs Face r=+0.586</text>
+  <text x="144.0" y="208" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">D2 SameSec RV</text>
+  <rect x="152.0" y="199" width="15.0" height="10" rx="2" fill="#d97706"/>
+  <text x="172.0" y="208" class="val" style="font-size:5.7px">r=+0.183 (p=0.21 NULL) — D2 varies page-by-page!</text>
+  <text x="40" y="254" class="axis" style="font-size:6.8px;fill:#0284c7">D1 is quire/leaf-coherent (r=+0.67), while D2 switches freely page-by-page!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp858: Cross-Scribe 18x18 R3-&gt;R1 Seam PMI Matrix</text>
+  <text x="144.0" y="326" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H2 vs H3 (242c)</text>
+  <rect x="152.0" y="317" width="63.5" height="9" rx="2" fill="#059669"/>
+  <text x="220.5" y="326" class="val" style="font-size:5.6px">r=+0.8141 (p=1.4e-58) | Sign=77.3%</text>
+  <text x="144.0" y="351" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H1 vs H2 (222c)</text>
+  <rect x="152.0" y="342" width="47.8" height="9" rx="2" fill="#0284c7"/>
+  <text x="204.8" y="351" class="val" style="font-size:5.6px">r=+0.6132 (p=2.6e-24) | Sign=72.1%</text>
+  <text x="144.0" y="376" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H1 vs H3 (216c)</text>
+  <rect x="152.0" y="367" width="45.8" height="9" rx="2" fill="#0284c7"/>
+  <text x="202.8" y="376" class="val" style="font-size:5.6px">r=+0.5873 (p=2.0e-21) | Sign=71.3%</text>
+  <text x="144.0" y="401" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Top Attractors</text>
+  <rect x="152.0" y="392" width="58.5" height="9" rx="2" fill="#7c3aed"/>
+  <text x="215.5" y="401" class="val" style="font-size:5.6px">r-&gt;a (+1.15b), bare-&gt;a (+1.13b), or-&gt;she (+1.07b), dy-&gt;qok</text>
+  <text x="144.0" y="426" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Top Repellors</text>
+  <rect x="152.0" y="417" width="66.3" height="9" rx="2" fill="#dc2626"/>
+  <text x="223.3" y="426" class="val" style="font-size:5.6px">y-&gt;a (-3.16b), hey-&gt;a (-2.84b), hy-&gt;a (-2.36b), ol-&gt;a</text>
+  <text x="40" y="462" class="axis" style="font-size:6.8px;fill:#059669">122/203 (60.1%) shared cells are 100% unanimous across H1, H2 &amp; H3!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp859: Zero-Shot 108-Slot Parse of 6 Extreme Folios</text>
+  <text x="584.0" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f40r (Q1)</text>
+  <rect x="592.0" y="109" width="76.0" height="10" rx="2" fill="#059669"/>
+  <text x="673.0" y="118" class="val" style="font-size:5.6px">&lt;=L1 98.0% | +2P 100.0% (u=0) | Seam z=+3.75</text>
+  <text x="584.0" y="150" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f40v (Q1)</text>
+  <rect x="592.0" y="141" width="75.2" height="10" rx="2" fill="#059669"/>
+  <text x="672.2" y="150" class="val" style="font-size:5.6px">&lt;=L1 98.1% | +2P 99.0% (u=1) | Seam z=+3.99</text>
+  <text x="584.0" y="182" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f22v (Q2)</text>
+  <rect x="592.0" y="173" width="75.0" height="10" rx="2" fill="#0284c7"/>
+  <text x="672.0" y="182" class="val" style="font-size:5.6px">&lt;=L1 93.5% | +2P 98.7% (u=1) | Seam z=+3.13</text>
+  <text x="584.0" y="214" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f102r2 (Q3)</text>
+  <rect x="592.0" y="205" width="71.1" height="10" rx="2" fill="#7c3aed"/>
+  <text x="668.1" y="214" class="val" style="font-size:5.6px">&lt;=L1 91.4% | +2P 93.5% (u=9) | Seam z=+5.80</text>
+  <text x="584.0" y="246" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f102v2 (Q3)</text>
+  <rect x="592.0" y="237" width="74.3" height="10" rx="2" fill="#7c3aed"/>
+  <text x="671.3" y="246" class="val" style="font-size:5.6px">&lt;=L1 95.1% | +2P 97.8% (u=4) | Seam z=+4.32</text>
+  <text x="584.0" y="278" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f85r2 (Q4)</text>
+  <rect x="592.0" y="269" width="75.0" height="10" rx="2" fill="#d97706"/>
+  <text x="672.0" y="278" class="val" style="font-size:5.6px">&lt;=L1 96.1% | +2P 98.7% (u=2) | Seam z=+4.36</text>
+  <line x1="480" y1="316" x2="882" y2="316" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="340" class="subtitle" style="font-size:8.6px">Zero-Shot Extreme-Corner Audit Verdict:</text>
+  <text x="482" y="366" class="val" style="font-size:7.1px;fill:#059669">• 6/6 Extreme Folios: Mean &lt;=L1=95.37%, +2-Part=97.95%</text>
+  <text x="482" y="386" class="axis" style="font-size:7.1px;fill:#1e293b">  f40r reaches 100.0% (0/102 unexplained!) strictly zero-shot.</text>
+  <text x="482" y="408" class="val" style="font-size:7.1px;fill:#0284c7">• 6/6 Strongly Positive R3-&gt;R1 Seam Compliance (z=+3.13..+5.80)</text>
+  <text x="482" y="434" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer 4 remains 0% (0 historical plaintext words claimed).</text>
+  <text x="28" y="498" class="note">v15.152.0 (Exp857-859): D1 vs D2 leaf lock dissociation, H1/H2/H3 18x18 seam matrix (r=+0.81) &amp; 97.95% zero-shot parse of 6 extreme folios.</text>
+</svg>

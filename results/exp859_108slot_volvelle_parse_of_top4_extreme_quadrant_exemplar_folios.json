@@ -1,0 +1,224 @@
+{
+  "experiment": "Exp859_108Slot_Volvelle_Parse_of_Top4_Extreme_Quadrant_Exemplar_Folios",
+  "folio_reports": {
+    "f40r": {
+      "quadrant_role": "Q1_Dry_Compound",
+      "folio": "f40r",
+      "scribe": "H2",
+      "quire": "E",
+      "n_tok": 102,
+      "d1_pct": 78.9,
+      "d2_pct": 95.0,
+      "exact_pct": 83.3,
+      "lev1_pct": 98.0,
+      "with_2part_pct": 100.0,
+      "core68_exact_pct": 66.7,
+      "n_unexplained": 0,
+      "unexplained_words": [],
+      "top3_r1": [
+        "ok",
+        "<bare>",
+        "o"
+      ],
+      "top3_r2": [
+        "a",
+        "r",
+        "d"
+      ],
+      "top3_r3": [
+        "<bare>",
+        "iin",
+        "r"
+      ],
+      "seam_pmi_mean": 0.167,
+      "seam_pmi_z": 3.75
+    },
+    "f40v": {
+      "quadrant_role": "Q1_SameLeaf_Partner",
+      "folio": "f40v",
+      "scribe": "H2",
+      "quire": "E",
+      "n_tok": 105,
+      "d1_pct": 65.2,
+      "d2_pct": 93.3,
+      "exact_pct": 82.9,
+      "lev1_pct": 98.1,
+      "with_2part_pct": 99.0,
+      "core68_exact_pct": 67.6,
+      "n_unexplained": 1,
+      "unexplained_words": [
+        "faimy"
+      ],
+      "top3_r1": [
+        "<bare>",
+        "qok",
+        "ok"
+      ],
+      "top3_r2": [
+        "a",
+        "l",
+        "o"
+      ],
+      "top3_r3": [
+        "<bare>",
+        "iin",
+        "y"
+      ],
+      "seam_pmi_mean": 0.172,
+      "seam_pmi_z": 3.99
+    },
+    "f22v": {
+      "quadrant_role": "Q2_Dry_Raw",
+      "folio": "f22v",
+      "scribe": "H1",
+      "quire": "C",
+      "n_tok": 77,
+      "d1_pct": 100.0,
+      "d2_pct": 25.0,
+      "exact_pct": 79.2,
+      "lev1_pct": 93.5,
+      "with_2part_pct": 98.7,
+      "core68_exact_pct": 62.3,
+      "n_unexplained": 1,
+      "unexplained_words": [
+        "pysaiinor"
+      ],
+      "top3_r1": [
+        "<bare>",
+        "ot",
+        "da"
+      ],
+      "top3_r2": [
+        "y",
+        "i",
+        "o"
+      ],
+      "top3_r3": [
+        "<bare>",
+        "hy",
+        "y"
+      ],
+      "seam_pmi_mean": 0.157,
+      "seam_pmi_z": 3.13
+    },
+    "f102r2": {
+      "quadrant_role": "Q3_Wet_Compound",
+      "folio": "f102r2",
+      "scribe": "H1",
+      "quire": "S",
+      "n_tok": 139,
+      "d1_pct": 28.6,
+      "d2_pct": 87.5,
+      "exact_pct": 79.1,
+      "lev1_pct": 91.4,
+      "with_2part_pct": 93.5,
+      "core68_exact_pct": 61.9,
+      "n_unexplained": 9,
+      "unexplained_words": [
+        "kodaiig",
+        "azg",
+        "opolkod",
+        "skeekyd",
+        "kockhas",
+        "loeekadag",
+        "soefchocphy",
+        "koldarod"
+      ],
+      "top3_r1": [
+        "<bare>",
+        "o",
+        "ok"
+      ],
+      "top3_r2": [
+        "o",
+        "e",
+        "y"
+      ],
+      "top3_r3": [
+        "<bare>",
+        "y",
+        "l"
+      ],
+      "seam_pmi_mean": 0.24,
+      "seam_pmi_z": 5.8
+    },
+    "f102v2": {
+      "quadrant_role": "Q3_SameLeaf_Partner",
+      "folio": "f102v2",
+      "scribe": "H1",
+      "quire": "S",
+      "n_tok": 185,
+      "d1_pct": 31.0,
+      "d2_pct": 88.9,
+      "exact_pct": 81.1,
+      "lev1_pct": 95.1,
+      "with_2part_pct": 97.8,
+      "core68_exact_pct": 64.9,
+      "n_unexplained": 4,
+      "unexplained_words": [
+        "porshols",
+        "soaimy",
+        "podeesho",
+        "eoikhy"
+      ],
+      "top3_r1": [
+        "<bare>",
+        "ok",
+        "o"
+      ],
+      "top3_r2": [
+        "e",
+        "o",
+        "r"
+      ],
+      "top3_r3": [
+        "<bare>",
+        "y",
+        "or"
+      ],
+      "seam_pmi_mean": 0.116,
+      "seam_pmi_z": 4.32
+    },
+    "f85r2": {
+      "quadrant_role": "Q4_Wet_Raw",
+      "folio": "f85r2",
+      "scribe": "H2",
+      "quire": "N",
+      "n_tok": 155,
+      "d1_pct": 59.4,
+      "d2_pct": 9.1,
+      "exact_pct": 75.5,
+      "lev1_pct": 96.1,
+      "with_2part_pct": 98.7,
+      "core68_exact_pct": 60.0,
+      "n_unexplained": 2,
+      "unexplained_words": [
+        "chcphdar",
+        "roseer"
+      ],
+      "top3_r1": [
+        "o",
+        "ot",
+        "a"
+      ],
+      "top3_r2": [
+        "r",
+        "d",
+        "i"
+      ],
+      "top3_r3": [
+        "<bare>",
+        "iin",
+        "edy"
+      ],
+      "seam_pmi_mean": 0.194,
+      "seam_pmi_z": 4.36
+    }
+  },
+  "summary": {
+    "mean_zeroshot_lev1_pct": 95.37,
+    "mean_zeroshot_with_2part_pct": 97.95,
+    "n_folios_positive_seam_z": 6,
+    "historical_plaintext_words_claimed": 0
+  }
+}

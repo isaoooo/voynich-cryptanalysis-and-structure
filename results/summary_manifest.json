@@ -1,5 +1,5 @@
 {
-  "version": "15.151.0",
+  "version": "15.152.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1044,6 +1044,9 @@
     "exp853_total_engraved_slots": 108,
     "exp854_seam_r3_r1_z": 275.34,
     "exp855_sec_x_4quad_v": 0.41,
-    "exp856_kstar_clean_p1e4": 20
+    "exp856_kstar_clean_p1e4": 20,
+    "exp857_same_sec_rv_d1_r": 0.674,
+    "exp858_18x18_seam_h2_h3_r": 0.8141,
+    "exp859_6folio_zeroshot_2p_pct": 97.95
   }
 }

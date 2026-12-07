@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 856,
-  "n_edges": 1269,
+  "n_nodes": 859,
+  "n_edges": 1272,
   "status_counts": {
     "refuted": 44,
-    "supported": 712,
+    "supported": 715,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 993,
+    "derived_from": 995,
     "refutes": 19,
-    "synthesizes": 218,
+    "synthesizes": 219,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -28991,7 +28991,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp858",
+          "exp_num": 858,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp855",
@@ -29014,7 +29020,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp857",
+          "exp_num": 857,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp859",
+          "exp_num": 859,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp856",
@@ -29045,6 +29062,77 @@
         {
           "exp_id": "Exp850",
           "exp_num": 850,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp857",
+      "exp_num": 857,
+      "title": "Exp857_Same_Leaf_RV_vs_Facing_Spread_D1_D2_Dial_Lock_Audit",
+      "headline": "Exp857 (Solid 1 — Track A): Same-Leaf Recto<->Verso vs Facing-Spread D1 x D2 Dial-Lock Audit Across MS 408",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 272",
+      "script": "src/exp857_same_leaf_rv_vs_facing_spread_d1_d2_dial_lock_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp855",
+          "exp_num": 855,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp858",
+      "exp_num": 858,
+      "title": "Exp858_18x18_R3_to_R1_Seam_Domino_Matrix_Cross_Scribe_Universality",
+      "headline": "Exp858 (Solid 2 — Track B): Cross-Scribe Universality of the 18x18 Ring-3(t) -> Ring-1(t+1) Seam Domino Transition Matrix (H1 vs H2 vs H3)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "B_Line_Structure",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 272",
+      "script": "src/exp858_18x18_r3_to_r1_seam_domino_matrix_cross_scribe_universality.py",
+      "parents": [
+        {
+          "exp_id": "Exp854",
+          "exp_num": 854,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp859",
+      "exp_num": 859,
+      "title": "Exp859_108Slot_Volvelle_Parse_of_Top4_Extreme_Quadrant_Exemplar_Folios",
+      "headline": "Exp859 (Core Bet — Track A + Track B): Full 108-Slot Concentric Volvelle Parse of the Top-4 Extreme Quadrant Exemplar Folios (f40r, f22v, f102r2,",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 272",
+      "script": "src/exp859_108slot_volvelle_parse_of_top4_extreme_quadrant_exemplar_folios.py",
+      "parents": [
+        {
+          "exp_id": "Exp855",
+          "exp_num": 855,
           "relation": "synthesizes"
         }
       ],
@@ -40471,6 +40559,33 @@
       "target_num": 855,
       "relation": "derived_from",
       "note": "160-folio 4-quadrant D1 x D2 extreme outlier codicology audit: D1 & D2 orthogonal (r=-0.089, p=0.264), 6-Sec x 4-Quad chi2=80.80 (p=4.99e-11, V=0.410), surfacing same-leaf pairs f40r/v (Q1) and f102r2/v2 (Q3)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp854",
+      "target": "Exp858",
+      "source_num": 854,
+      "target_num": 858,
+      "relation": "derived_from",
+      "note": "Cross-scribe 18x18 R3(t)->R1(t+1) seam domino matrix: H2 vs H3 r=+0.8141 (p=1.43e-58), H1 vs H2 r=+0.6132 (p=2.6e-24), H1 vs H3 r=+0.5873 (p=2.0e-21); 122/203 (60.1%) shared cells 100% unanimous across H1/H2/H3",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp855",
+      "target": "Exp857",
+      "source_num": 855,
+      "target_num": 857,
+      "relation": "derived_from",
+      "note": "Same-leaf R<->V vs facing-spread dial audit: D1 is strongly leaf/quire-coherent (within-sec r=+0.674, p=2.1e-12), whereas D2 varies page-by-page within each section (r=+0.183, p=0.207 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp855",
+      "target": "Exp859",
+      "source_num": 855,
+      "target_num": 859,
+      "relation": "synthesizes",
+      "note": "Zero-shot 108-slot volvelle parse of 6 extreme quadrant exemplar folios (f40r/v, f22v, f102r2/v2, f85r2): Mean <=L1=95.37%, Mean +2-Part=97.95% (f40r 100.0%, 0/102 unexp!) & 6/6 positive R3->R1 seam compliance (z=+3.13..+5.80)",
       "evidence_source": "curated"
     }
   ]

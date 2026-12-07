@@ -791,6 +791,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r852 = load("exp852_codex_quire_order_q1_to_q20_d1_d2_dial_reset_trajectory.json")
     r854 = load("exp854_adjacent_word_3ring_transition_domino_mapping.json")
     r855 = load("exp855_222folio_4quadrant_d1_d2_extreme_outlier_codicology_audit.json")
+    r857 = load("exp857_same_leaf_rv_vs_facing_spread_d1_d2_dial_lock_audit.json")
+    r858 = load("exp858_18x18_r3_to_r1_seam_domino_matrix_cross_scribe_universality.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2285,6 +2287,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp854_stem_r2_to_r2_within_line_perm", "positive_claim", float(r854["matrix_3x3"]["R2_to_R2"]["within_line"]["p"])),
         ("exp855_6section_x_4quadrant_chi2", "positive_claim", float(r855["section_x_4quadrant_chi2"]["p"])),
         ("exp855_160folio_d1_d2_orthogonality_null", "null_control", float(r855["orthogonality"]["p"])),
+        ("exp857_same_leaf_rv_d1_spearman", "positive_claim", float(r857["all_codex"]["d1"]["same_leaf_p"])),
+        ("exp857_same_leaf_rv_vs_facing_d1_mw_null", "null_control", float(r857["all_codex"]["d1"]["rv_tighter_mw_p"])),
+        ("exp857_same_leaf_rv_d2_within_sec_null", "null_control", float(r857["within_same_section"]["d2"]["same_leaf_p"])),
+        ("exp858_18x18_seam_pmi_h1_vs_h2_spearman", "positive_claim", float(r858["cross_scribe_pmi"]["H1_vs_H2"]["p"])),
+        ("exp858_18x18_seam_pmi_h1_vs_h3_spearman", "positive_claim", float(r858["cross_scribe_pmi"]["H1_vs_H3"]["p"])),
+        ("exp858_18x18_seam_pmi_h2_vs_h3_spearman", "positive_claim", float(r858["cross_scribe_pmi"]["H2_vs_H3"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

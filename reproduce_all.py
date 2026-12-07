@@ -872,6 +872,9 @@ from exp853_270fig_grand_milestone_concentric_volvelle_operating_spec import run
 from exp854_adjacent_word_3ring_transition_domino_mapping import run_exp854
 from exp855_222folio_4quadrant_d1_d2_extreme_outlier_codicology_audit import run_exp855
 from exp856_855exp_milestone_layer4_bilingual_crib_power_curve_on_41_core_stems import run_exp856
+from exp857_same_leaf_rv_vs_facing_spread_d1_d2_dial_lock_audit import run_exp857
+from exp858_18x18_r3_to_r1_seam_domino_matrix_cross_scribe_universality import run_exp858
+from exp859_108slot_volvelle_parse_of_top4_extreme_quadrant_exemplar_folios import run_exp859
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1755,6 +1758,9 @@ def main():
     r854 = run_exp854()
     r855 = run_exp855()
     r856 = run_exp856()
+    r857 = run_exp857()
+    r858 = run_exp858()
+    r859 = run_exp859()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2821,6 +2827,9 @@ def main():
             "exp854_seam_r3_r1_z": r854["seam_r3_to_r1_z"],
             "exp855_sec_x_4quad_v": r855["section_x_4quadrant_chi2"]["cramers_v"],
             "exp856_kstar_clean_p1e4": r856["k_star_clean_80pct_p1e4"],
+            "exp857_same_sec_rv_d1_r": r857["within_same_section"]["d1"]["same_leaf_r"],
+            "exp858_18x18_seam_h2_h3_r": r858["cross_scribe_pmi"]["H2_vs_H3"]["spearman_r"],
+            "exp859_6folio_zeroshot_2p_pct": r859["summary"]["mean_zeroshot_with_2part_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

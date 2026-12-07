@@ -24262,6 +24262,81 @@ def build_fig271_exp854_856(r854: dict, r855: dict, r856: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig272_exp857_859(r857: dict, r858: dict, r859: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 272: Same-Leaf R/V vs Facing-Spread Dial Audit (Exp857), Cross-Scribe 18x18 R3->R1 Seam Domino Universality (Exp858) & Zero-Shot 108-Slot Volvelle Parse of 6 Extreme Quadrant Folios (Exp859)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 272 — R/V vs Facing Dials (Exp857), 18x18 Cross-Scribe Seam Matrix (Exp858) &amp; 6 Extreme Folios Parse (Exp859)</text>')
+    lines.append('  <text x="28" y="53" class="note">18x18 R3-&gt;R1 seam matrix replicates across H1/H2/H3 (r=+0.59..+0.81, p=1.4e-58!); 6/6 extreme folios hit 97.95% +2P (f40r 100.0%) &amp; 6/6 Seam z=+3.1..+5.8!</text>')
+
+    # Panel A (Top-Left): Exp857 Same-Leaf R<->V vs Facing-Spread D1/D2 Audit
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp857: Same-Leaf R&lt;-&gt;V vs Facing-Spread Dial Lock</text>')
+    ax0 = 152.0
+    a57 = r857["all_codex"]
+    s57 = r857["within_same_section"]
+    a_rows = [
+        ("D1 R<->V (88p)", a57["d1"]["same_leaf_r"] * 100.0, f"r={a57['d1']['same_leaf_r']:+.3f} (p=5.8e-12) | |Δ|={a57['d1']['same_leaf_mean_abs_diff_pp']:.1f}pp", "#059669"),
+        ("D1 Facing (78p)", a57["d1"]["facing_r"] * 100.0, f"r={a57['d1']['facing_r']:+.3f} (p=3.9e-6) | |Δ|={a57['d1']['facing_mean_abs_diff_pp']:.1f}pp (MW p=0.12)", "#0284c7"),
+        ("D1 SameSec RV", s57["d1"]["same_leaf_r"] * 100.0, f"r={s57['d1']['same_leaf_r']:+.3f} (p=2.1e-12) vs Face r={s57['d1']['facing_r']:+.3f}", "#059669"),
+        ("D2 SameSec RV", s57["d2"]["same_leaf_r"] * 100.0, f"r={s57['d2']['same_leaf_r']:+.3f} (p=0.21 NULL) — D2 varies page-by-page!", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 30
+        bw = min(max((rv / 100.0) * 82.0, 10.0), 82.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.8px;fill:#0284c7">D1 is quire/leaf-coherent (r=+0.67), while D2 switches freely page-by-page!</text>')
+
+    # Panel B (Bottom-Left): Exp858 Cross-Scribe 18x18 R3->R1 Seam Domino Matrix
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp858: Cross-Scribe 18x18 R3-&gt;R1 Seam PMI Matrix</text>')
+    bx0 = 152.0
+    cs = r858["cross_scribe_pmi"]
+    b_rows = [
+        ("H2 vs H3 (242c)", cs["H2_vs_H3"]["spearman_r"] * 100.0, f"r={cs['H2_vs_H3']['spearman_r']:+.4f} (p=1.4e-58) | Sign={cs['H2_vs_H3']['sign_agreement_pct']:.1f}%", "#059669"),
+        ("H1 vs H2 (222c)", cs["H1_vs_H2"]["spearman_r"] * 100.0, f"r={cs['H1_vs_H2']['spearman_r']:+.4f} (p=2.6e-24) | Sign={cs['H1_vs_H2']['sign_agreement_pct']:.1f}%", "#0284c7"),
+        ("H1 vs H3 (216c)", cs["H1_vs_H3"]["spearman_r"] * 100.0, f"r={cs['H1_vs_H3']['spearman_r']:+.4f} (p=2.0e-21) | Sign={cs['H1_vs_H3']['sign_agreement_pct']:.1f}%", "#0284c7"),
+        ("Top Attractors", 75.0, "r->a (+1.15b), bare->a (+1.13b), or->she (+1.07b), dy->qok", "#7c3aed"),
+        ("Top Repellors", 85.0, "y->a (-3.16b), hey->a (-2.84b), hy->a (-2.36b), ol->a", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((rv / 100.0) * 78.0, 10.0), 78.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.8px;fill:#059669">122/203 (60.1%) shared cells are 100% unanimous across H1, H2 &amp; H3!</text>')
+
+    # Panel C (Right): Exp859 Zero-Shot 108-Slot Volvelle Parse of 6 Extreme Quadrant Folios
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp859: Zero-Shot 108-Slot Parse of 6 Extreme Folios</text>')
+    cx0 = 592.0
+    fr = r859["folio_reports"]
+    order = [("f40r (Q1)", "f40r", "#059669"), ("f40v (Q1)", "f40v", "#059669"), ("f22v (Q2)", "f22v", "#0284c7"), ("f102r2 (Q3)", "f102r2", "#7c3aed"), ("f102v2 (Q3)", "f102v2", "#7c3aed"), ("f85r2 (Q4)", "f85r2", "#d97706")]
+    for idx, (lbl, fk, col) in enumerate(order):
+        yc = 114 + idx * 32
+        d = fr[fk]
+        bw = min(max((d["with_2part_pct"] / 100.0) * 76.0, 10.0), 76.0)
+        txt = f"<=L1 {d['lev1_pct']:.1f}% | +2P {d['with_2part_pct']:.1f}% (u={d['n_unexplained']}) | Seam z={d['seam_pmi_z']:+.2f}"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="316" x2="882" y2="316" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="340" class="subtitle" style="font-size:8.6px">Zero-Shot Extreme-Corner Audit Verdict:</text>')
+    lines.append('  <text x="482" y="366" class="val" style="font-size:7.1px;fill:#059669">• 6/6 Extreme Folios: Mean &lt;=L1=95.37%, +2-Part=97.95%</text>')
+    lines.append('  <text x="482" y="386" class="axis" style="font-size:7.1px;fill:#1e293b">  f40r reaches 100.0% (0/102 unexplained!) strictly zero-shot.</text>')
+    lines.append('  <text x="482" y="408" class="val" style="font-size:7.1px;fill:#0284c7">• 6/6 Strongly Positive R3-&gt;R1 Seam Compliance (z=+3.13..+5.80)</text>')
+    lines.append('  <text x="482" y="434" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer 4 remains 0% (0 historical plaintext words claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.152.0 (Exp857-859): D1 vs D2 leaf lock dissociation, H1/H2/H3 18x18 seam matrix (r=+0.81) &amp; 97.95% zero-shot parse of 6 extreme folios.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -25107,6 +25182,9 @@ def generate_figures() -> list[Path]:
     r854 = json.loads((RESULTS_DIR / "exp854_adjacent_word_3ring_transition_domino_mapping.json").read_text(encoding="utf-8"))
     r855 = json.loads((RESULTS_DIR / "exp855_222folio_4quadrant_d1_d2_extreme_outlier_codicology_audit.json").read_text(encoding="utf-8"))
     r856 = json.loads((RESULTS_DIR / "exp856_855exp_milestone_layer4_bilingual_crib_power_curve_on_41_core_stems.json").read_text(encoding="utf-8"))
+    r857 = json.loads((RESULTS_DIR / "exp857_same_leaf_rv_vs_facing_spread_d1_d2_dial_lock_audit.json").read_text(encoding="utf-8"))
+    r858 = json.loads((RESULTS_DIR / "exp858_18x18_r3_to_r1_seam_domino_matrix_cross_scribe_universality.json").read_text(encoding="utf-8"))
+    r859 = json.loads((RESULTS_DIR / "exp859_108slot_volvelle_parse_of_top4_extreme_quadrant_exemplar_folios.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -25380,6 +25458,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig269_exp848_850_850exp_grand_milestone_hub_flexibility_12diag_atlas_and_108blueprint.svg", build_fig269_exp848_850(r848, r849, r850)),
         (FIGURES_DIR / "fig270_exp851_853_270fig_grand_milestone_concentric_volvelle_diagram.svg", build_fig270_exp851_853(r851, r852, r853)),
         (FIGURES_DIR / "fig271_exp854_856_855exp_milestone_3x3_domino_4quad_outliers_and_crib_power.svg", build_fig271_exp854_856(r854, r855, r856)),
+        (FIGURES_DIR / "fig272_exp857_859_rv_dial_lock_cross_scribe_18x18_seam_and_6folio_parse.svg", build_fig272_exp857_859(r857, r858, r859)),
     ]
     written = []
     for path, content in outputs:

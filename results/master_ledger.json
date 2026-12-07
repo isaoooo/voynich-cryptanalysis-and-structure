@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 856,
+  "n_experiments_indexed": 859,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_SameLeaf_RV_vs_FacingSpread_D1_D2_Dial_Lock_Audit",
-      "title_ja": "疑問1：【堅実1・方針A】`Exp855` の4象限極端葉に同一葉の表裏ペア（`f40r/v`・`f102r2/v2`）が揃って現れた。全葉ペアで「同一葉の表裏（`R↔V`）」対「見開き（`Nv↔(N+1)r`）」の `D1`・`D2` ダイヤル相関を直接比較し、ダイヤル設定が「1枚の葉単位」で固定されているかを検証する。（W3）",
-      "why_new_ja": "書記が1枚の羊皮紙の表裏を仕上げる間、物理ダイヤルを固定していたかを全写本レベルで直接検証できる。"
+      "id": "Q1_860Exp_Milestone_V5_Plus_18x18_Seam_Unified_Simulation",
+      "title_ja": "疑問1：【堅実1・860実験節目・方針B】`Exp858` の全3書記共通 `18×18` `R3(t)→R1(t+1)` 継ぎ目規則を実動1枚円盤 `V5` に統合し、語内の `I(R1;R3)=0.38b` と語間の `R3→R1=+0.154b`（改行リセット）を1つの単一物理円盤モデルで同時再現できるかを検証する。（W2/W3）",
+      "why_new_ja": "語内構造と語間ドミノ結合の両方を1枚の物理円盤操作で同時説明する完全閉鎖テストとなる。"
     },
     {
-      "id": "Q2_18x18_R3_to_R1_Seam_Domino_Matrix_CrossScribe_Universality",
-      "title_ja": "疑問2：【堅実2・方針B】`Exp854` で特定した最大ドミノ経路 `R3(t) → R1(t+1)`（`z = +275`, 改行保持 `8.7%`）の `18×18` 遷移PMI行列が、書記1・書記2・書記3のあいだでどれほど一致するかを直接検証し、書記共通の円盤送り規則を抽出する。（W2/W3）",
-      "why_new_ja": "全書記が同じ108項目円盤だけでなく、同じ「語間リング送り規則」も共有していたかを定量検証できる。"
+      "id": "Q2_WithinSection_PageByPage_D2_Driver_Audit_HerbalA_and_Balneo",
+      "title_ja": "疑問2：【堅実2・方針A】`Exp857` で「`D1` は葉・折丁単位で持続するが、`D2` はセクション内でページごとに独立変動する（`p=0.207`）」と判明した。薬草A・浴場セクション内でページごとの `D2 (ok-/ot-)` を決める要因（語数・段落数・Line-0見出し・図版要素）を直接監査する。（W3）",
+      "why_new_ja": "なぜ `D2` ダイヤルだけがページ単位で自由に切り替わるのか、その具体的な引き金を特定できる。"
     },
     {
-      "id": "Q3_108Slot_Volvelle_Parse_of_Top4_Extreme_Quadrant_Exemplar_Folios",
-      "title_ja": "疑問3：【本丸・方針A＋B】`Exp855` で特定した4象限の代表極端葉（`f40r`・`f22v`・`f102r2`・`f85r2`）の実本文を `108` 項目同心円盤で全語分解し、リング使用率・`D1/D2` ダイヤル設定・`R3→R1` 継ぎ目遵守率・残余孤立語の実態を対比監査する。（W2/W3）",
-      "why_new_ja": "統計要約ではなく実際の4葉のテキスト上で、1枚物理円盤と2ダイヤルがどう動作しているかを具体的に検証できる。"
+      "id": "Q3_1500Test_Grand_Milestone_CrossFamily_FDR_and_Epistemic_Audit",
+      "title_ja": "疑問3：【本丸・1,500検定大節目・方針A＋B】主要統計検定が `1,500` 件を突破する節目として、全5検定ファミリーの BH-FDR・Holm 生存率、盲検 Odd→Even / LOSO / LOFO 再現率、および層1〜4の収束台帳を総括監査する。（W2/W3）",
+      "why_new_ja": "860超の実験と1,500超の主要検定の再現性・多重検定耐性を一望する決定版の品質監査となる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
     }
   ],
   "experiments": [
@@ -24269,6 +24269,94 @@
       "status_reason": "Falsification / elimination test",
       "title": "Exp856_855Exp_Milestone_Layer4_Bilingual_Crib_Power_Curve_on_41_Core_Stems",
       "headline": "Exp856 (Core Bet — 855-Experiment Milestone, Track A + Track B) Layer-3 -> Layer-4 Bilingual Crib Power Curve & Falsifiability Protocol",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 857,
+      "exp_id": "Exp857",
+      "script": "src/exp857_same_leaf_rv_vs_facing_spread_d1_d2_dial_lock_audit.py",
+      "result_json": "results/exp857_same_leaf_rv_vs_facing_spread_d1_d2_dial_lock_audit.json",
+      "figure": "Fig. 272",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp857_Same_Leaf_RV_vs_Facing_Spread_D1_D2_Dial_Lock_Audit",
+      "headline": "Exp857 (Solid 1 — Track A): Same-Leaf Recto<->Verso vs Facing-Spread D1 x D2 Dial-Lock Audit Across MS 408",
+      "fdr_tests": [
+        {
+          "test_id": "exp857_same_leaf_rv_d1_spearman",
+          "role": "positive_claim",
+          "raw_p": 5.758389344275017e-12,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp857_same_leaf_rv_vs_facing_d1_mw_null",
+          "role": "null_control",
+          "raw_p": 0.12303757507919388,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp857_same_leaf_rv_d2_within_sec_null",
+          "role": "null_control",
+          "raw_p": 0.20715541735760423,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 858,
+      "exp_id": "Exp858",
+      "script": "src/exp858_18x18_r3_to_r1_seam_domino_matrix_cross_scribe_universality.py",
+      "result_json": "results/exp858_18x18_r3_to_r1_seam_domino_matrix_cross_scribe_universality.json",
+      "figure": "Fig. 272",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "B_Line_Structure",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp858_18x18_R3_to_R1_Seam_Domino_Matrix_Cross_Scribe_Universality",
+      "headline": "Exp858 (Solid 2 — Track B): Cross-Scribe Universality of the 18x18 Ring-3(t) -> Ring-1(t+1) Seam Domino Transition Matrix (H1 vs H2 vs H3)",
+      "fdr_tests": [
+        {
+          "test_id": "exp858_18x18_seam_pmi_h1_vs_h2_spearman",
+          "role": "positive_claim",
+          "raw_p": 2.58998367702367e-24,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp858_18x18_seam_pmi_h1_vs_h3_spearman",
+          "role": "positive_claim",
+          "raw_p": 2.0280650278066368e-21,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp858_18x18_seam_pmi_h2_vs_h3_spearman",
+          "role": "positive_claim",
+          "raw_p": 1.4335855612917874e-58,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 859,
+      "exp_id": "Exp859",
+      "script": "src/exp859_108slot_volvelle_parse_of_top4_extreme_quadrant_exemplar_folios.py",
+      "result_json": "results/exp859_108slot_volvelle_parse_of_top4_extreme_quadrant_exemplar_folios.json",
+      "figure": "Fig. 272",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp859_108Slot_Volvelle_Parse_of_Top4_Extreme_Quadrant_Exemplar_Folios",
+      "headline": "Exp859 (Core Bet — Track A + Track B): Full 108-Slot Concentric Volvelle Parse of the Top-4 Extreme Quadrant Exemplar Folios (f40r, f22v, f102r2,",
       "fdr_tests": []
     }
   ]

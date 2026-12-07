@@ -476,6 +476,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (851, 854, "derived_from", "3x3 adjacent-word ring-transition domino & line-wrap reset audit: #1 R3(t)->R1(t+1) seam dominates (+0.1540b, z=+275.34, 1.87x R2->R2) and collapses to 8.7% retention at line wraps"),
     (852, 855, "derived_from", "160-folio 4-quadrant D1 x D2 extreme outlier codicology audit: D1 & D2 orthogonal (r=-0.089, p=0.264), 6-Sec x 4-Quad chi2=80.80 (p=4.99e-11, V=0.410), surfacing same-leaf pairs f40r/v (Q1) and f102r2/v2 (Q3)"),
     (850, 856, "synthesizes", "855-Exp Milestone Layer-3->Layer-4 bilingual crib power curve on 41 invariant stems (2000x MC): k=3 has 16.3% false p<1e-4, whereas k*=10 clean cribs hit 81.8% power (p<0.01, AUROC 0.991) and k*=20 hit 91.3% decisive power (p<1e-4, AUROC 1.000; 0 plaintext words claimed)"),
+    (855, 857, "derived_from", "Same-leaf R<->V vs facing-spread dial audit: D1 is strongly leaf/quire-coherent (within-sec r=+0.674, p=2.1e-12), whereas D2 varies page-by-page within each section (r=+0.183, p=0.207 NULL)"),
+    (854, 858, "derived_from", "Cross-scribe 18x18 R3(t)->R1(t+1) seam domino matrix: H2 vs H3 r=+0.8141 (p=1.43e-58), H1 vs H2 r=+0.6132 (p=2.6e-24), H1 vs H3 r=+0.5873 (p=2.0e-21); 122/203 (60.1%) shared cells 100% unanimous across H1/H2/H3"),
+    (855, 859, "synthesizes", "Zero-shot 108-slot volvelle parse of 6 extreme quadrant exemplar folios (f40r/v, f22v, f102r2/v2, f85r2): Mean <=L1=95.37%, Mean +2-Part=97.95% (f40r 100.0%, 0/102 unexp!) & 6/6 positive R3->R1 seam compliance (z=+3.13..+5.80)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

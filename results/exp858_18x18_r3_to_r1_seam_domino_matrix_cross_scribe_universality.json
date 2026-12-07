@@ -1,0 +1,131 @@
+{
+  "experiment": "Exp858_18x18_R3_to_R1_Seam_Domino_Matrix_Cross_Scribe_Universality",
+  "scribe_pair_counts": {
+    "H1": 9004,
+    "H2": 9578,
+    "H3": 10517
+  },
+  "cross_scribe_pmi": {
+    "H1_vs_H2": {
+      "n_powered_cells": 222,
+      "spearman_r": 0.6132,
+      "p": 2.58998367702367e-24,
+      "sign_agreement_pct": 72.1
+    },
+    "H1_vs_H3": {
+      "n_powered_cells": 216,
+      "spearman_r": 0.5873,
+      "p": 2.0280650278066368e-21,
+      "sign_agreement_pct": 71.3
+    },
+    "H2_vs_H3": {
+      "n_powered_cells": 242,
+      "spearman_r": 0.8141,
+      "p": 1.4335855612917874e-58,
+      "sign_agreement_pct": 77.3
+    }
+  },
+  "n_shared3_cells": 203,
+  "n_unanimous_attractors": 55,
+  "n_unanimous_repellors": 67,
+  "top6_universal_attractors": [
+    {
+      "r3": "r",
+      "r1": "a",
+      "mean_pmi": 1.149,
+      "H1": 0.71,
+      "H2": 1.23,
+      "H3": 1.51
+    },
+    {
+      "r3": "<bare>",
+      "r1": "a",
+      "mean_pmi": 1.125,
+      "H1": 1.05,
+      "H2": 1.42,
+      "H3": 0.9
+    },
+    {
+      "r3": "or",
+      "r1": "she",
+      "mean_pmi": 1.069,
+      "H1": 1.0,
+      "H2": 0.72,
+      "H3": 1.48
+    },
+    {
+      "r3": "dy",
+      "r1": "qok",
+      "mean_pmi": 0.989,
+      "H1": 1.47,
+      "H2": 0.55,
+      "H3": 0.95
+    },
+    {
+      "r3": "dy",
+      "r1": "qo",
+      "mean_pmi": 0.957,
+      "H1": 1.18,
+      "H2": 0.57,
+      "H3": 1.12
+    },
+    {
+      "r3": "hey",
+      "r1": "qok",
+      "mean_pmi": 0.795,
+      "H1": 0.71,
+      "H2": 0.9,
+      "H3": 0.78
+    }
+  ],
+  "top6_universal_repellors": [
+    {
+      "r3": "y",
+      "r1": "a",
+      "mean_pmi": -3.155,
+      "H1": -3.01,
+      "H2": -2.59,
+      "H3": -3.88
+    },
+    {
+      "r3": "hey",
+      "r1": "a",
+      "mean_pmi": -2.839,
+      "H1": -3.67,
+      "H2": -2.72,
+      "H3": -2.13
+    },
+    {
+      "r3": "hy",
+      "r1": "a",
+      "mean_pmi": -2.359,
+      "H1": -2.68,
+      "H2": -1.66,
+      "H3": -2.74
+    },
+    {
+      "r3": "dy",
+      "r1": "a",
+      "mean_pmi": -2.209,
+      "H1": -1.77,
+      "H2": -2.83,
+      "H3": -2.02
+    },
+    {
+      "r3": "ol",
+      "r1": "a",
+      "mean_pmi": -2.191,
+      "H1": -2.63,
+      "H2": -2.4,
+      "H3": -1.55
+    },
+    {
+      "r3": "hey",
+      "r1": "ch",
+      "mean_pmi": -1.883,
+      "H1": -1.33,
+      "H2": -3.06,
+      "H3": -1.26
+    }
+  ]
+}
