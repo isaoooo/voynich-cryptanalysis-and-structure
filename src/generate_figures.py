@@ -25033,6 +25033,82 @@ def build_fig281_exp884_886(r884: dict, r885: dict, r886: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig282_exp887_889(r887: dict, r888: dict, r889: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 282: Pharma->Herbal-A Rare-Stem Bridge (Exp887), Herbal-A P0_w0 64.9% Folio-Specific Stems (Exp888) & Honest Zodiac Wraparound Check (Exp889)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 282 — Pharma-&gt;Herbal-A Bridge (Exp887), Herbal-A P0_w0 64.9% Rare (Exp888) &amp; Zodiac Wraparound Catch (Exp889)</text>')
+    lines.append('  <text x="28" y="53" class="note">11/12 Pharma matched stems hit Herbal-A (OR=27.7, multi-plant); Herbal-A P0_w0 64.9% rare (OR=18.2); Zodiac Pisces=96% catches non-wrap step shift!</text>')
+
+    # Panel A (Top-Left): Exp887 Pharma Matched Rare Stems -> Herbal-A
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp887 [Hole L2-1]: Pharma Rare Stems -&gt; Herbal-A (OR=27.7)</text>')
+    ax0 = 152.0
+    hp = r887["herbalA_presence"]
+    hs = r887["herbalA_span"]
+    a_rows = [
+        ("Matched in HA", hp["matched_pct"], f"{hp['matched_in_ha']}/12 ({hp['matched_pct']:.1f}%) vs Unmatched {hp['unmatched_pct']:.1f}% (OR={hp['or']:.1f}, p=2e-5)", "#059669"),
+        ("Mean HA Span", hs["matched_mean_folios"] * 10.0, f"{hs['matched_mean_folios']:.2f} folios (med {hs['matched_median_folios']:.0f}f) vs Unm {hs['unmatched_mean_folios']:.2f}f (p=0.0055)", "#0284c7"),
+        ("General (>=5f)", 70.0, f"7/11 stems span >=5 Herbal-A folios (shared botanical terms)", "#7c3aed"),
+        ("Specific (<=2f)", 12.0, f"Only 1/11 (doldam: f99v <-> f3r) is <=2 folios", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 31
+        bw = min(max((rv / 100.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#0284c7">Pharma->Prose bridge stems are general multi-plant terms, not 1:1 species!</text>')
+
+    # Panel B (Bottom-Left): Exp888 Herbal-A Folio-Specific Rare Stems
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp888 [Hole L2-2]: Herbal-A Folio-Specific Stems (&lt;=3f)</text>')
+    bx0 = 152.0
+    r8 = r888["results"]
+    b_rows = [
+        ("P0_w0 (ParaInit)", r8["P0_w0_ParaInit"]["rare_le3f_all"], "#dc2626"),
+        ("W_last (LineEnd)", r8["W_last_LineEnd"]["rare_le3f_all"], "#0284c7"),
+        ("Line_w0 (Cont)", r8["Line_w0_Cont"]["rare_le3f_all"], "#7c3aed"),
+        ("PreGap (&lt;-&gt;)", r8["PreGap_TouchDraw"]["rare_le3f_all"], "#059669"),
+        ("PostGap (&lt;-&gt;)", r8["PostGap_TouchDraw"]["rare_le3f_all"], "#64748b"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((d["hit_pct"] / 70.0) * 76.0, 10.0), 76.0)
+        txt = f"{d['hit_pct']:.2f}% vs Int {d['base_pct']:.2f}% (OR={d['or']:.2f}, p={d['p']:.1e})"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.5px;fill:#dc2626">64.9% of Herbal-A P0_w0 carry folio-specific stems (gallows check next!)</text>')
+
+    # Panel C (Right): Exp889 Honest Zodiac Wraparound Check
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp889 [Hole L2-3]: Zodiac @Lz vs @Cc Honest Wraparound Audit</text>')
+    cx0 = 590.0
+    for idx, row in enumerate(r889["folios"]):
+        yc = 112 + idx * 20
+        lz = row["lz_d1_pct"]
+        bw = min(max((lz / 100.0) * 86.0, 6.0), 86.0)
+        col = "#059669" if idx < 7 else ("#d97706" if idx < 9 else "#dc2626")
+        lbl = f"{row['idx']:2d}. {row['folio']} ({row['sign'][:4]})"
+        txt = f"Lz={lz:5.1f}% | Cc={row['cc_d1_pct']:4.1f}% | d={row['delta_lz_minus_cc']:+5.1f}pp"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 4}" width="{bw:.1f}" height="8" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:5.3px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="358" x2="882" y2="358" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="380" class="subtitle" style="font-size:8.4px">Honest Self-Correction (Zero Overclaiming):</text>')
+    lines.append('  <text x="482" y="402" class="val" style="font-size:6.9px;fill:#dc2626">• Pisces (f70v2) is 96.0% (HIGH), NOT low like Winter (41.2%)!</text>')
+    lines.append('  <text x="482" y="422" class="axis" style="font-size:6.9px;fill:#1e293b">• Raw @Lz: Linear R2=0.734 == SolarDecl R2=0.726 (tied!).</text>')
+    lines.append('  <text x="482" y="442" class="axis" style="font-size:6.9px;fill:#1e293b">• Same-page @Cc rings show ZERO drift (r=+0.084), so @Lz shift</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#1e293b">  is real (f70v2-f72r3 ~93% -&gt; f72v1-f73v ~38%), not cyclic wrap.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.162.0 (Exp887-889): Pharma-&gt;HA General Terms (11/12), Herbal-A P0_w0 64.9% Rare &amp; Zodiac Step-Shift Catch.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -25908,6 +25984,9 @@ def generate_figures() -> list[Path]:
     r884 = json.loads((RESULTS_DIR / "exp884_pharma_stem_overlap_rare_content_vs_common_dialect_dissection.json").read_text(encoding="utf-8"))
     r885 = json.loads((RESULTS_DIR / "exp885_illustration_gap_left_vs_right_stem_topic_continuity_test.json").read_text(encoding="utf-8"))
     r886 = json.loads((RESULTS_DIR / "exp886_adjacent_line_lev1_echo_inflection_vs_stem_mutation_anatomy.json").read_text(encoding="utf-8"))
+    r887 = json.loads((RESULTS_DIR / "exp887_pharma_rare_matched_stems_inventory_and_herbal_folio_concentration.json").read_text(encoding="utf-8"))
+    r888 = json.loads((RESULTS_DIR / "exp888_herbalA_drawing_wrap_and_p0w0_folio_specific_rare_stem_test.json").read_text(encoding="utf-8"))
+    r889 = json.loads((RESULTS_DIR / "exp889_zodiac_12month_cyclic_wraparound_vs_linear_folio_drift_decider.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -26191,6 +26270,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig279_exp878_880_880exp_grand_milestone_k4_guilds_5scribe_rotation_and_10audit.svg", build_fig279_exp878_880(r878, r879, r880)),
         (FIGURES_DIR / "fig280_exp881_883_pharma_1to1_gap_collision_and_4mech_elimination.svg", build_fig280_exp881_883(r881, r882, r883)),
         (FIGURES_DIR / "fig281_exp884_886_pharma_rare_stems_gap_continuity_and_lev1_anatomy.svg", build_fig281_exp884_886(r884, r885, r886)),
+        (FIGURES_DIR / "fig282_exp887_889_pharma_herbal_bridge_p0w0_unique_and_zodiac_honest_check.svg", build_fig282_exp887_889(r887, r888, r889)),
     ]
     written = []
     for path, content in outputs:

@@ -1,5 +1,5 @@
 {
-  "version": "15.161.0",
+  "version": "15.162.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1074,6 +1074,9 @@
     "exp883_ms408_para_drop_ratio": 0.243,
     "exp884_pharma_notop20_fol_exc_pp": 4.92,
     "exp885_gap_stem_continuity_ret_pct": 49.6,
-    "exp886_inpara_diff_stem_share_pct": 64.9
+    "exp886_inpara_diff_stem_share_pct": 64.9,
+    "exp887_pharma_matched_in_ha_pct": 91.7,
+    "exp888_herbalA_p0w0_rare_pct": 64.89,
+    "exp889_zodiac_pisces_lz_pct": 96.0
   }
 }

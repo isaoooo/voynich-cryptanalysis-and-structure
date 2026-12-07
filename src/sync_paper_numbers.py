@@ -764,6 +764,9 @@ def sync_paper_numbers() -> Path:
     r884 = load("exp884_pharma_stem_overlap_rare_content_vs_common_dialect_dissection.json")
     r885 = load("exp885_illustration_gap_left_vs_right_stem_topic_continuity_test.json")
     r886 = load("exp886_adjacent_line_lev1_echo_inflection_vs_stem_mutation_anatomy.json")
+    r887 = load("exp887_pharma_rare_matched_stems_inventory_and_herbal_folio_concentration.json")
+    r888 = load("exp888_herbalA_drawing_wrap_and_p0w0_folio_specific_rare_stem_test.json")
+    r889 = load("exp889_zodiac_12month_cyclic_wraparound_vs_linear_folio_drift_decider.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1695,6 +1698,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightEightFourFolExc}}{{{r884['results']['02_Drop_Top20_Content']['same_folio']['excess_pp']:+.2f}}}",
         f"\\newcommand{{\\ExpEightEightFiveGapRet}}{{{r885['all_stems']['stem_continuity_retention_pct']:.1f}}}",
         f"\\newcommand{{\\ExpEightEightSixMutShare}}{{{r886['ms408_in_para_diff_stem_share_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpEightEightSevenHaPct}}{{{r887['herbalA_presence']['matched_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpEightEightEightPZeroRare}}{{{r888['results']['P0_w0_ParaInit']['rare_le3f_all']['hit_pct']:.2f}}}",
+        f"\\newcommand{{\\ExpEightEightNinePisces}}{{{r889['wraparound_lz']['pisces_f70v2_pct']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

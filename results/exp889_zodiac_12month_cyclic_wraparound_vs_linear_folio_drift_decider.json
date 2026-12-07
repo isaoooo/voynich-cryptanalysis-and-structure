@@ -1,0 +1,157 @@
+{
+  "experiment": "Exp889_Zodiac_12Month_Cyclic_Wraparound_vs_Linear_Folio_Drift_Decider",
+  "folios": [
+    {
+      "idx": 1,
+      "folio": "f70v2",
+      "sign": "Pisces",
+      "solar_decl": -0.2588190451025207,
+      "lz_d1_pct": 96.0,
+      "cc_d1_pct": 60.9,
+      "delta_lz_minus_cc": 35.1
+    },
+    {
+      "idx": 2,
+      "folio": "f70v1",
+      "sign": "Aries_1",
+      "solar_decl": 0.25881904510252074,
+      "lz_d1_pct": 90.0,
+      "cc_d1_pct": 59.5,
+      "delta_lz_minus_cc": 30.5
+    },
+    {
+      "idx": 3,
+      "folio": "f71r",
+      "sign": "Aries_2",
+      "solar_decl": 0.7071067811865475,
+      "lz_d1_pct": 85.7,
+      "cc_d1_pct": 55.0,
+      "delta_lz_minus_cc": 30.7
+    },
+    {
+      "idx": 4,
+      "folio": "f71v",
+      "sign": "Taurus_1",
+      "solar_decl": 0.7071067811865475,
+      "lz_d1_pct": 100.0,
+      "cc_d1_pct": 69.8,
+      "delta_lz_minus_cc": 30.2
+    },
+    {
+      "idx": 5,
+      "folio": "f72r1",
+      "sign": "Taurus_2",
+      "solar_decl": 0.9659258262890683,
+      "lz_d1_pct": 94.7,
+      "cc_d1_pct": 70.2,
+      "delta_lz_minus_cc": 24.6
+    },
+    {
+      "idx": 6,
+      "folio": "f72r2",
+      "sign": "Gemini",
+      "solar_decl": 0.9659258262890683,
+      "lz_d1_pct": 96.2,
+      "cc_d1_pct": 69.5,
+      "delta_lz_minus_cc": 26.7
+    },
+    {
+      "idx": 7,
+      "folio": "f72r3",
+      "sign": "Cancer",
+      "solar_decl": 0.7071067811865476,
+      "lz_d1_pct": 90.0,
+      "cc_d1_pct": 49.3,
+      "delta_lz_minus_cc": 40.7
+    },
+    {
+      "idx": 8,
+      "folio": "f72v3",
+      "sign": "Leo",
+      "solar_decl": 0.258819045102521,
+      "lz_d1_pct": 65.4,
+      "cc_d1_pct": 37.3,
+      "delta_lz_minus_cc": 28.1
+    },
+    {
+      "idx": 9,
+      "folio": "f72v2",
+      "sign": "Virgo",
+      "solar_decl": -0.2588190451025208,
+      "lz_d1_pct": 64.7,
+      "cc_d1_pct": 54.9,
+      "delta_lz_minus_cc": 9.8
+    },
+    {
+      "idx": 10,
+      "folio": "f72v1",
+      "sign": "Libra",
+      "solar_decl": -0.7071067811865475,
+      "lz_d1_pct": 31.2,
+      "cc_d1_pct": 78.2,
+      "delta_lz_minus_cc": -46.9
+    },
+    {
+      "idx": 11,
+      "folio": "f73r",
+      "sign": "Scorpio",
+      "solar_decl": -0.9659258262890683,
+      "lz_d1_pct": 43.5,
+      "cc_d1_pct": 60.8,
+      "delta_lz_minus_cc": -17.3
+    },
+    {
+      "idx": 12,
+      "folio": "f73v",
+      "sign": "Sagittarius",
+      "solar_decl": -0.9659258262890684,
+      "lz_d1_pct": 38.9,
+      "cc_d1_pct": 56.4,
+      "delta_lz_minus_cc": -17.5
+    }
+  ],
+  "raw_lz_models": {
+    "M0_LinearOrder": {
+      "r2": 0.7337,
+      "aicc": 65.67
+    },
+    "M1_SolarDecl": {
+      "r2": 0.7262,
+      "aicc": 66.0
+    },
+    "M2_Quadratic": {
+      "r2": 0.849,
+      "aicc": 62.53
+    }
+  },
+  "delta_lz_minus_cc_models": {
+    "M0_LinearOrder": {
+      "r2": 0.5704,
+      "aicc": 73.44
+    },
+    "M1_SolarDecl": {
+      "r2": 0.6162,
+      "aicc": 72.09
+    },
+    "M2_Quadratic": {
+      "r2": 0.6806,
+      "aicc": 73.55
+    }
+  },
+  "delta_vs_solar_decl_r": 0.5439,
+  "delta_vs_solar_decl_perm_p": 0.0335,
+  "delta_vs_linear_order_r": -0.7832,
+  "delta_vs_linear_order_perm_p": 0.0033,
+  "cc_rings_vs_solar_decl_r": 0.0842,
+  "wraparound_lz": {
+    "pisces_f70v2_pct": 96.0,
+    "summer_p4_7_pct": 95.2,
+    "winter_p11_12_pct": 41.2
+  },
+  "wraparound_delta": {
+    "pisces_f70v2_pp": 35.1,
+    "summer_p4_7_pp": 30.5,
+    "winter_p11_12_pp": -17.4
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 886,
-  "n_edges": 1319,
+  "n_nodes": 889,
+  "n_edges": 1322,
   "status_counts": {
     "refuted": 46,
-    "supported": 739,
+    "supported": 742,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1022,
+    "derived_from": 1024,
     "refutes": 21,
     "synthesizes": 236,
-    "narrows": 40
+    "narrows": 41
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -26924,6 +26924,11 @@
           "exp_id": "Exp823",
           "exp_num": 823,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp889",
+          "exp_num": 889,
+          "relation": "narrows"
         }
       ]
     },
@@ -30017,6 +30022,11 @@
           "exp_id": "Exp885",
           "exp_num": 885,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp888",
+          "exp_num": 888,
+          "relation": "derived_from"
         }
       ]
     },
@@ -30071,7 +30081,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp887",
+          "exp_num": 887,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp885",
@@ -30116,6 +30132,78 @@
           "exp_id": "Exp883",
           "exp_num": 883,
           "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp887",
+      "exp_num": 887,
+      "title": "Exp887_Pharma_Rare_Matched_Stems_Inventory_and_HerbalA_Folio_Concentration",
+      "headline": "Exp887 ([Hole L2-1 Deepening]): Complete Extraction of Pharma Rare-Stem Label->Prose Matches (Drop Top-50) & Reverse-Lookup Concentration in Herbal-A",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 282",
+      "script": "src/exp887_pharma_rare_matched_stems_inventory_and_herbal_folio_concentration.py",
+      "parents": [
+        {
+          "exp_id": "Exp884",
+          "exp_num": 884,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp888",
+      "exp_num": 888,
+      "title": "Exp888_HerbalA_Drawing_Wrap_and_P0w0_FolioSpecific_Rare_Stem_Test",
+      "headline": "Exp888 ([Hole L2-2]): Herbal-A (f1r-f66v) Folio-Specific Rare Stem Enrichment at Visual Anchors — Paragraph-Initial P0_w0, Drawing-Wrap (<->) & W_last",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 282",
+      "script": "src/exp888_herbalA_drawing_wrap_and_p0w0_folio_specific_rare_stem_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp882",
+          "exp_num": 882,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp889",
+      "exp_num": 889,
+      "title": "Exp889_Zodiac_12Month_Cyclic_Wraparound_vs_Linear_Folio_Drift_Decider",
+      "headline": "Exp889 ([Hole L2-3]): Zodiac 12-Month Solar Wave — True Cyclic Year Wraparound (Pisces f70v2 <-> Sagittarius f73v) vs Linear Folio-Order Scribal Drift",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 282",
+      "script": "src/exp889_zodiac_12month_cyclic_wraparound_vs_linear_folio_drift_decider.py",
+      "parents": [
+        {
+          "exp_id": "Exp797",
+          "exp_num": 797,
+          "relation": "narrows"
         }
       ],
       "children": []
@@ -40707,6 +40795,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp797",
+      "target": "Exp889",
+      "source_num": 797,
+      "target_num": 889,
+      "relation": "narrows",
+      "note": "[Hole L2-3 Honest Self-Correction] Zodiac page 1 (Pisces f70v2=96.0%) does NOT wrap back down to Winter (41.2%); Linear Order (R2=0.734) ties SolarDecl (0.726) while same-page @Cc rings show zero drift (r=+0.084)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp798",
       "target": "Exp801",
       "source_num": 798,
@@ -41985,12 +42082,30 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp882",
+      "target": "Exp888",
+      "source_num": 882,
+      "target_num": 888,
+      "relation": "derived_from",
+      "note": "[Hole L2-2] Herbal-A P0_w0 paragraph openers carry 64.89% folio-specific (<=3f) stems (OR=18.20, p=2.2e-38; Unique 1f OR=20.38); drawing-touching PreGap len>=5 OR=2.58 (p=9.1e-8)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp883",
       "target": "Exp886",
       "source_num": 883,
       "target_num": 886,
       "relation": "derived_from",
       "note": "[Hole L3-1 Resolution] MS 408 adjacent-line Lev=1 echo is 64.9% 1-char stem mutation (+1.81pp z=+6.35) + 35.1% same-stem inflection (+0.98pp z=+4.88), BOTH dropping to zero at paragraph breaks (z=-0.75/-0.51)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp884",
+      "target": "Exp887",
+      "source_num": 884,
+      "target_num": 887,
+      "relation": "derived_from",
+      "note": "[Hole L2-1 Deepening] 11/12 (91.7%) Pharma rare matched stems also appear in Herbal-A (OR=27.66, p=2.5e-5), spanning mean 5.55 folios (general botanical terms, not 1:1 species)",
       "evidence_source": "curated"
     }
   ]

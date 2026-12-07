@@ -902,6 +902,9 @@ from exp883_4_competing_mechanisms_discriminative_elimination_audit import run_e
 from exp884_pharma_stem_overlap_rare_content_vs_common_dialect_dissection import run_exp884
 from exp885_illustration_gap_left_vs_right_stem_topic_continuity_test import run_exp885
 from exp886_adjacent_line_lev1_echo_inflection_vs_stem_mutation_anatomy import run_exp886
+from exp887_pharma_rare_matched_stems_inventory_and_herbal_folio_concentration import run_exp887
+from exp888_herbalA_drawing_wrap_and_p0w0_folio_specific_rare_stem_test import run_exp888
+from exp889_zodiac_12month_cyclic_wraparound_vs_linear_folio_drift_decider import run_exp889
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1815,6 +1818,9 @@ def main():
     r884 = run_exp884()
     r885 = run_exp885()
     r886 = run_exp886()
+    r887 = run_exp887()
+    r888 = run_exp888()
+    r889 = run_exp889()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2911,6 +2917,9 @@ def main():
             "exp884_pharma_notop20_fol_exc_pp": r884["results"]["02_Drop_Top20_Content"]["same_folio"]["excess_pp"],
             "exp885_gap_stem_continuity_ret_pct": r885["all_stems"]["stem_continuity_retention_pct"],
             "exp886_inpara_diff_stem_share_pct": r886["ms408_in_para_diff_stem_share_pct"],
+            "exp887_pharma_matched_in_ha_pct": r887["herbalA_presence"]["matched_pct"],
+            "exp888_herbalA_p0w0_rare_pct": r888["results"]["P0_w0_ParaInit"]["rare_le3f_all"]["hit_pct"],
+            "exp889_zodiac_pisces_lz_pct": r889["wraparound_lz"]["pisces_f70v2_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

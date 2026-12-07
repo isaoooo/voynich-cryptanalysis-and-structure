@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 282: Pharma-&gt;Herbal-A Rare-Stem Bridge (Exp887), Herbal-A P0_w0 64.9% Folio-Specific Stems (Exp888) &amp; Honest Zodiac Wraparound Check (Exp889)">
+  <title>Figure 282: Pharma-&gt;Herbal-A Rare-Stem Bridge (Exp887), Herbal-A P0_w0 64.9% Folio-Specific Stems (Exp888) &amp; Honest Zodiac Wraparound Check (Exp889)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 282 — Pharma-&gt;Herbal-A Bridge (Exp887), Herbal-A P0_w0 64.9% Rare (Exp888) &amp; Zodiac Wraparound Catch (Exp889)</text>
+  <text x="28" y="53" class="note">11/12 Pharma matched stems hit Herbal-A (OR=27.7, multi-plant); Herbal-A P0_w0 64.9% rare (OR=18.2); Zodiac Pisces=96% catches non-wrap step shift!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp887 [Hole L2-1]: Pharma Rare Stems -&gt; Herbal-A (OR=27.7)</text>
+  <text x="144.0" y="120" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Matched in HA</text>
+  <rect x="152.0" y="111" width="69.7" height="10" rx="2" fill="#059669"/>
+  <text x="226.7" y="120" class="val" style="font-size:5.5px">11/12 (91.7%) vs Unmatched 28.5% (OR=27.7, p=2e-5)</text>
+  <text x="144.0" y="151" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Mean HA Span</text>
+  <rect x="152.0" y="142" width="42.2" height="10" rx="2" fill="#0284c7"/>
+  <text x="199.2" y="151" class="val" style="font-size:5.5px">5.55 folios (med 6f) vs Unm 3.51f (p=0.0055)</text>
+  <text x="144.0" y="182" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">General (&gt;=5f)</text>
+  <rect x="152.0" y="173" width="53.2" height="10" rx="2" fill="#7c3aed"/>
+  <text x="210.2" y="182" class="val" style="font-size:5.5px">7/11 stems span &gt;=5 Herbal-A folios (shared botanical terms)</text>
+  <text x="144.0" y="213" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Specific (&lt;=2f)</text>
+  <rect x="152.0" y="204" width="10.0" height="10" rx="2" fill="#d97706"/>
+  <text x="167.0" y="213" class="val" style="font-size:5.5px">Only 1/11 (doldam: f99v &lt;-&gt; f3r) is &lt;=2 folios</text>
+  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#0284c7">Pharma->Prose bridge stems are general multi-plant terms, not 1:1 species!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp888 [Hole L2-2]: Herbal-A Folio-Specific Stems (&lt;=3f)</text>
+  <text x="144.0" y="326" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">P0_w0 (ParaInit)</text>
+  <rect x="152.0" y="317" width="70.5" height="9" rx="2" fill="#dc2626"/>
+  <text x="227.5" y="326" class="val" style="font-size:5.5px">64.89% vs Int 9.22% (OR=18.20, p=2.2e-38)</text>
+  <text x="144.0" y="351" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">W_last (LineEnd)</text>
+  <rect x="152.0" y="342" width="21.9" height="9" rx="2" fill="#0284c7"/>
+  <text x="178.9" y="351" class="val" style="font-size:5.5px">20.16% vs Int 9.22% (OR=2.49, p=8.2e-23)</text>
+  <text x="144.0" y="376" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Line_w0 (Cont)</text>
+  <rect x="152.0" y="367" width="18.2" height="9" rx="2" fill="#7c3aed"/>
+  <text x="175.2" y="376" class="val" style="font-size:5.5px">16.76% vs Int 9.22% (OR=1.98, p=7.8e-12)</text>
+  <text x="144.0" y="401" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">PreGap (&lt;-&gt;)</text>
+  <rect x="152.0" y="392" width="17.8" height="9" rx="2" fill="#059669"/>
+  <text x="174.8" y="401" class="val" style="font-size:5.5px">16.37% vs Int 9.22% (OR=1.93, p=1.8e-05)</text>
+  <text x="144.0" y="426" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">PostGap (&lt;-&gt;)</text>
+  <rect x="152.0" y="417" width="13.3" height="9" rx="2" fill="#64748b"/>
+  <text x="170.3" y="426" class="val" style="font-size:5.5px">12.28% vs Int 9.22% (OR=1.38, p=5.8e-02)</text>
+  <text x="40" y="462" class="axis" style="font-size:6.5px;fill:#dc2626">64.9% of Herbal-A P0_w0 carry folio-specific stems (gallows check next!)</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp889 [Hole L2-3]: Zodiac @Lz vs @Cc Honest Wraparound Audit</text>
+  <text x="582.0" y="115" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b"> 1. f70v2 (Pisc)</text>
+  <rect x="590.0" y="108" width="82.6" height="8" rx="2" fill="#059669"/>
+  <text x="677.6" y="115" class="val" style="font-size:5.3px">Lz= 96.0% | Cc=60.9% | d=+35.1pp</text>
+  <text x="582.0" y="135" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b"> 2. f70v1 (Arie)</text>
+  <rect x="590.0" y="128" width="77.4" height="8" rx="2" fill="#059669"/>
+  <text x="672.4" y="135" class="val" style="font-size:5.3px">Lz= 90.0% | Cc=59.5% | d=+30.5pp</text>
+  <text x="582.0" y="155" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b"> 3. f71r (Arie)</text>
+  <rect x="590.0" y="148" width="73.7" height="8" rx="2" fill="#059669"/>
+  <text x="668.7" y="155" class="val" style="font-size:5.3px">Lz= 85.7% | Cc=55.0% | d=+30.7pp</text>
+  <text x="582.0" y="175" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b"> 4. f71v (Taur)</text>
+  <rect x="590.0" y="168" width="86.0" height="8" rx="2" fill="#059669"/>
+  <text x="681.0" y="175" class="val" style="font-size:5.3px">Lz=100.0% | Cc=69.8% | d=+30.2pp</text>
+  <text x="582.0" y="195" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b"> 5. f72r1 (Taur)</text>
+  <rect x="590.0" y="188" width="81.4" height="8" rx="2" fill="#059669"/>
+  <text x="676.4" y="195" class="val" style="font-size:5.3px">Lz= 94.7% | Cc=70.2% | d=+24.6pp</text>
+  <text x="582.0" y="215" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b"> 6. f72r2 (Gemi)</text>
+  <rect x="590.0" y="208" width="82.7" height="8" rx="2" fill="#059669"/>
+  <text x="677.7" y="215" class="val" style="font-size:5.3px">Lz= 96.2% | Cc=69.5% | d=+26.7pp</text>
+  <text x="582.0" y="235" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b"> 7. f72r3 (Canc)</text>
+  <rect x="590.0" y="228" width="77.4" height="8" rx="2" fill="#059669"/>
+  <text x="672.4" y="235" class="val" style="font-size:5.3px">Lz= 90.0% | Cc=49.3% | d=+40.7pp</text>
+  <text x="582.0" y="255" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b"> 8. f72v3 (Leo)</text>
+  <rect x="590.0" y="248" width="56.2" height="8" rx="2" fill="#d97706"/>
+  <text x="651.2" y="255" class="val" style="font-size:5.3px">Lz= 65.4% | Cc=37.3% | d=+28.1pp</text>
+  <text x="582.0" y="275" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b"> 9. f72v2 (Virg)</text>
+  <rect x="590.0" y="268" width="55.6" height="8" rx="2" fill="#d97706"/>
+  <text x="650.6" y="275" class="val" style="font-size:5.3px">Lz= 64.7% | Cc=54.9% | d= +9.8pp</text>
+  <text x="582.0" y="295" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">10. f72v1 (Libr)</text>
+  <rect x="590.0" y="288" width="26.8" height="8" rx="2" fill="#dc2626"/>
+  <text x="621.8" y="295" class="val" style="font-size:5.3px">Lz= 31.2% | Cc=78.2% | d=-46.9pp</text>
+  <text x="582.0" y="315" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">11. f73r (Scor)</text>
+  <rect x="590.0" y="308" width="37.4" height="8" rx="2" fill="#dc2626"/>
+  <text x="632.4" y="315" class="val" style="font-size:5.3px">Lz= 43.5% | Cc=60.8% | d=-17.3pp</text>
+  <text x="582.0" y="335" text-anchor="end" class="axis" style="font-size:5.9px;fill:#1e293b">12. f73v (Sagi)</text>
+  <rect x="590.0" y="328" width="33.5" height="8" rx="2" fill="#dc2626"/>
+  <text x="628.5" y="335" class="val" style="font-size:5.3px">Lz= 38.9% | Cc=56.4% | d=-17.5pp</text>
+  <line x1="480" y1="358" x2="882" y2="358" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="380" class="subtitle" style="font-size:8.4px">Honest Self-Correction (Zero Overclaiming):</text>
+  <text x="482" y="402" class="val" style="font-size:6.9px;fill:#dc2626">• Pisces (f70v2) is 96.0% (HIGH), NOT low like Winter (41.2%)!</text>
+  <text x="482" y="422" class="axis" style="font-size:6.9px;fill:#1e293b">• Raw @Lz: Linear R2=0.734 == SolarDecl R2=0.726 (tied!).</text>
+  <text x="482" y="442" class="axis" style="font-size:6.9px;fill:#1e293b">• Same-page @Cc rings show ZERO drift (r=+0.084), so @Lz shift</text>
+  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#1e293b">  is real (f70v2-f72r3 ~93% -&gt; f72v1-f73v ~38%), not cyclic wrap.</text>
+  <text x="28" y="498" class="note">v15.162.0 (Exp887-889): Pharma-&gt;HA General Terms (11/12), Herbal-A P0_w0 64.9% Rare &amp; Zodiac Step-Shift Catch.</text>
+</svg>

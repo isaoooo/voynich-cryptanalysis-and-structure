@@ -1,0 +1,242 @@
+{
+  "experiment": "Exp887_Pharma_Rare_Matched_Stems_Inventory_and_HerbalA_Folio_Concentration",
+  "n_match_instances": 14,
+  "n_unique_matched_stems": 12,
+  "n_unique_unmatched_rare_label_stems": 123,
+  "herbalA_presence": {
+    "matched_in_ha": 11,
+    "matched_pct": 91.7,
+    "unmatched_in_ha": 35,
+    "unmatched_pct": 28.5,
+    "or": 27.657,
+    "p": 2.6517228178366027e-05
+  },
+  "herbalA_span": {
+    "matched_mean_folios": 5.55,
+    "matched_median_folios": 6.0,
+    "unmatched_mean_folios": 3.51,
+    "matched_le2_folios_n": 1,
+    "matched_ge5_folios_n": 7,
+    "mw_p": 0.005533557207392294
+  },
+  "matched_records": [
+    {
+      "folio": "f100r",
+      "stem": "ock",
+      "label_word": "shockhey",
+      "prose_matches": [
+        "cheockhy"
+      ],
+      "global_freq": 30,
+      "herbalA_n_folios": 4,
+      "herbalA_top_folios": [
+        "f96r",
+        "f28r",
+        "f53v",
+        "f87v"
+      ]
+    },
+    {
+      "folio": "f100r",
+      "stem": "ols",
+      "label_word": "okols",
+      "prose_matches": [
+        "cheols"
+      ],
+      "global_freq": 25,
+      "herbalA_n_folios": 5,
+      "herbalA_top_folios": [
+        "f3r",
+        "f36r",
+        "f42v",
+        "f87r"
+      ]
+    },
+    {
+      "folio": "f102v2",
+      "stem": "eos",
+      "label_word": "okeos",
+      "prose_matches": [
+        "qokeos"
+      ],
+      "global_freq": 58,
+      "herbalA_n_folios": 3,
+      "herbalA_top_folios": [
+        "f90r1",
+        "f21r",
+        "f87v"
+      ]
+    },
+    {
+      "folio": "f102v2",
+      "stem": "ock",
+      "label_word": "okockhy",
+      "prose_matches": [
+        "sheockhey"
+      ],
+      "global_freq": 30,
+      "herbalA_n_folios": 4,
+      "herbalA_top_folios": [
+        "f96r",
+        "f28r",
+        "f53v",
+        "f87v"
+      ]
+    },
+    {
+      "folio": "f88r",
+      "stem": "ld",
+      "label_word": "oldar",
+      "prose_matches": [
+        "oldal"
+      ],
+      "global_freq": 48,
+      "herbalA_n_folios": 6,
+      "herbalA_top_folios": [
+        "f87v",
+        "f6v",
+        "f11v",
+        "f22r"
+      ]
+    },
+    {
+      "folio": "f89r2",
+      "stem": "pche",
+      "label_word": "opcheor",
+      "prose_matches": [
+        "opcheol",
+        "opcheor"
+      ],
+      "global_freq": 43,
+      "herbalA_n_folios": 7,
+      "herbalA_top_folios": [
+        "f3r",
+        "f42r",
+        "f51r",
+        "f52v"
+      ]
+    },
+    {
+      "folio": "f89v2",
+      "stem": "ees",
+      "label_word": "choeesy",
+      "prose_matches": [
+        "otees"
+      ],
+      "global_freq": 69,
+      "herbalA_n_folios": 8,
+      "herbalA_top_folios": [
+        "f6v",
+        "f1v",
+        "f3v",
+        "f19v"
+      ]
+    },
+    {
+      "folio": "f89v2",
+      "stem": "kam",
+      "label_word": "chokam",
+      "prose_matches": [
+        "chkam",
+        "ykam"
+      ],
+      "global_freq": 21,
+      "herbalA_n_folios": 4,
+      "herbalA_top_folios": [
+        "f8r",
+        "f18v",
+        "f28r",
+        "f52r"
+      ]
+    },
+    {
+      "folio": "f89v2",
+      "stem": "or",
+      "label_word": "otory",
+      "prose_matches": [
+        "qokorar"
+      ],
+      "global_freq": 37,
+      "herbalA_n_folios": 11,
+      "herbalA_top_folios": [
+        "f19r",
+        "f4v",
+        "f8v",
+        "f11v"
+      ]
+    },
+    {
+      "folio": "f99r",
+      "stem": "kee",
+      "label_word": "skeeal",
+      "prose_matches": [
+        "keear"
+      ],
+      "global_freq": 60,
+      "herbalA_n_folios": 6,
+      "herbalA_top_folios": [
+        "f17v",
+        "f30r",
+        "f90v1",
+        "f56v"
+      ]
+    },
+    {
+      "folio": "f99r",
+      "stem": "eol",
+      "label_word": "okeoly",
+      "prose_matches": [
+        "okeoly"
+      ],
+      "global_freq": 22,
+      "herbalA_n_folios": 0,
+      "herbalA_top_folios": []
+    },
+    {
+      "folio": "f99v",
+      "stem": "ols",
+      "label_word": "otolsar",
+      "prose_matches": [
+        "cheols"
+      ],
+      "global_freq": 25,
+      "herbalA_n_folios": 5,
+      "herbalA_top_folios": [
+        "f3r",
+        "f36r",
+        "f42v",
+        "f87r"
+      ]
+    },
+    {
+      "folio": "f99v",
+      "stem": "eod",
+      "label_word": "okeodor",
+      "prose_matches": [
+        "okeodal"
+      ],
+      "global_freq": 52,
+      "herbalA_n_folios": 6,
+      "herbalA_top_folios": [
+        "f49v",
+        "f54r",
+        "f87r",
+        "f87v"
+      ]
+    },
+    {
+      "folio": "f99v",
+      "stem": "oldam",
+      "label_word": "doldam",
+      "prose_matches": [
+        "doldam"
+      ],
+      "global_freq": 4,
+      "herbalA_n_folios": 1,
+      "herbalA_top_folios": [
+        "f3r"
+      ]
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

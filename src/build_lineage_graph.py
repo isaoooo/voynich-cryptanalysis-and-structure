@@ -506,6 +506,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (881, 884, "derived_from", "[Hole L2-1 Resolution] Pharma label->prose stem overlap survives dropping Top-20 (1.61x, p=0.036; folio 1.45x p=0.007) & Top-50 rare stems (1.97x, p=0.048; CurA-only folio 1.65x p=0.016)"),
     (882, 885, "derived_from", "[Hole L3-2 Deepening] Mid-line drawing gaps (<->) cut Left-vs-Right stem continuity in half vs unbroken lines (49.6% retention, p=0.0383; boundary same-stem 4.18% vs 6.44%)"),
     (883, 886, "derived_from", "[Hole L3-1 Resolution] MS 408 adjacent-line Lev=1 echo is 64.9% 1-char stem mutation (+1.81pp z=+6.35) + 35.1% same-stem inflection (+0.98pp z=+4.88), BOTH dropping to zero at paragraph breaks (z=-0.75/-0.51)"),
+    (884, 887, "derived_from", "[Hole L2-1 Deepening] 11/12 (91.7%) Pharma rare matched stems also appear in Herbal-A (OR=27.66, p=2.5e-5), spanning mean 5.55 folios (general botanical terms, not 1:1 species)"),
+    (882, 888, "derived_from", "[Hole L2-2] Herbal-A P0_w0 paragraph openers carry 64.89% folio-specific (<=3f) stems (OR=18.20, p=2.2e-38; Unique 1f OR=20.38); drawing-touching PreGap len>=5 OR=2.58 (p=9.1e-8)"),
+    (797, 889, "narrows", "[Hole L2-3 Honest Self-Correction] Zodiac page 1 (Pisces f70v2=96.0%) does NOT wrap back down to Winter (41.2%); Linear Order (R2=0.734) ties SolarDecl (0.726) while same-page @Cc rings show zero drift (r=+0.084)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

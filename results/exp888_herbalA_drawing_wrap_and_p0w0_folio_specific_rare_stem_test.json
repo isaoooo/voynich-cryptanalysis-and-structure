@@ -1,0 +1,123 @@
+{
+  "experiment": "Exp888_HerbalA_Drawing_Wrap_and_P0w0_FolioSpecific_Rare_Stem_Test",
+  "n_herbalA_folios": 95,
+  "n_interior_baseline": 4654,
+  "results": {
+    "P0_w0_ParaInit": {
+      "rare_le3f_all": {
+        "n": 94,
+        "hit_pct": 64.89,
+        "base_pct": 9.22,
+        "or": 18.205,
+        "p": 2.214562402449697e-38
+      },
+      "rare_le3f_len5": {
+        "n": 80,
+        "hit_pct": 73.75,
+        "base_pct": 16.46,
+        "or": 14.264,
+        "p": 2.889806238045258e-28
+      },
+      "unique_1f_all": {
+        "n": 94,
+        "hit_pct": 54.26,
+        "base_pct": 5.5,
+        "or": 20.376,
+        "p": 3.818990978915558e-37
+      }
+    },
+    "Line_w0_Cont": {
+      "rare_le3f_all": {
+        "n": 1062,
+        "hit_pct": 16.76,
+        "base_pct": 9.22,
+        "or": 1.983,
+        "p": 7.77249751498616e-12
+      },
+      "rare_le3f_len5": {
+        "n": 716,
+        "hit_pct": 24.02,
+        "base_pct": 16.46,
+        "or": 1.605,
+        "p": 7.534638426535543e-06
+      },
+      "unique_1f_all": {
+        "n": 1062,
+        "hit_pct": 10.17,
+        "base_pct": 5.5,
+        "or": 1.945,
+        "p": 9.789011741324476e-08
+      }
+    },
+    "PreGap_TouchDraw": {
+      "rare_le3f_all": {
+        "n": 391,
+        "hit_pct": 16.37,
+        "base_pct": 9.22,
+        "or": 1.928,
+        "p": 1.8286842254348447e-05
+      },
+      "rare_le3f_len5": {
+        "n": 175,
+        "hit_pct": 33.71,
+        "base_pct": 16.46,
+        "or": 2.582,
+        "p": 9.052169772461363e-08
+      },
+      "unique_1f_all": {
+        "n": 391,
+        "hit_pct": 11.76,
+        "base_pct": 5.5,
+        "or": 2.291,
+        "p": 6.028505013716785e-06
+      }
+    },
+    "PostGap_TouchDraw": {
+      "rare_le3f_all": {
+        "n": 391,
+        "hit_pct": 12.28,
+        "base_pct": 9.22,
+        "or": 1.378,
+        "p": 0.05810376596295977
+      },
+      "rare_le3f_len5": {
+        "n": 237,
+        "hit_pct": 19.41,
+        "base_pct": 16.46,
+        "or": 1.223,
+        "p": 0.2371127659953936
+      },
+      "unique_1f_all": {
+        "n": 391,
+        "hit_pct": 8.44,
+        "base_pct": 5.5,
+        "or": 1.584,
+        "p": 0.022691908331068246
+      }
+    },
+    "W_last_LineEnd": {
+      "rare_le3f_all": {
+        "n": 1156,
+        "hit_pct": 20.16,
+        "base_pct": 9.22,
+        "or": 2.486,
+        "p": 8.223018096993074e-23
+      },
+      "rare_le3f_len5": {
+        "n": 632,
+        "hit_pct": 30.7,
+        "base_pct": 16.46,
+        "or": 2.249,
+        "p": 1.3407789210528924e-14
+      },
+      "unique_1f_all": {
+        "n": 1156,
+        "hit_pct": 13.49,
+        "base_pct": 5.5,
+        "or": 2.68,
+        "p": 1.753895881040351e-18
+      }
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}
