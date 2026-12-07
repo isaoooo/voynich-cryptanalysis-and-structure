@@ -1,0 +1,166 @@
+{
+  "experiment": "Exp844_18x72x18_Ring_Cardinality_vs_15c_Vademecum_Inventories",
+  "ms408_entropy_profile": {
+    "n_tokens": 38190,
+    "n_types": 7919,
+    "H_word_bits": 10.369,
+    "eff_word_perplexity": 1322.6,
+    "ring1_all": {
+      "types": 18,
+      "H_bits": 3.942,
+      "eff_slots_2H": 15.37,
+      "wheel108_H": 3.942,
+      "wheel108_eff": 15.37,
+      "wheel108_mass_pct": 100.0
+    },
+    "ring2_all": {
+      "types": 3110,
+      "H_bits": 6.826,
+      "eff_slots_2H": 113.48,
+      "wheel108_H": 4.893,
+      "wheel108_eff": 29.71,
+      "wheel108_mass_pct": 78.78
+    },
+    "ring3_all": {
+      "types": 18,
+      "H_bits": 3.682,
+      "eff_slots_2H": 12.84,
+      "wheel108_H": 3.682,
+      "wheel108_eff": 12.84,
+      "wheel108_mass_pct": 100.0
+    },
+    "sum_ring_H_bits": 14.45,
+    "MI_R1_R2_bits": 1.728,
+    "MI_R2_R3_bits": 2.087,
+    "MI_R1_R3_bits": 0.384,
+    "theoretical_108_capacity_bits": 14.51,
+    "observed_utilization_pct_of_108_bits": 71.5
+  },
+  "latin_control_profile": {
+    "corpus": "celsus_latin_words.txt",
+    "n_tokens": 38190,
+    "n_types": 8012,
+    "H_word_bits": 10.601,
+    "eff_word_perplexity": 1553.5,
+    "ring1": {
+      "types": 17,
+      "H_bits": 3.938,
+      "eff_slots_2H": 15.32,
+      "top18_mass_pct": 100.0
+    },
+    "ring2": {
+      "types": 5603,
+      "H_bits": 9.402,
+      "eff_slots_2H": 676.46,
+      "top72_mass_pct": 48.41
+    },
+    "ring3": {
+      "types": 18,
+      "H_bits": 3.741,
+      "eff_slots_2H": 13.37,
+      "top18_mass_pct": 100.0
+    }
+  },
+  "vademecum_inventory_comparison": {
+    "Ring1_Prefix_vs_15c_Indices": {
+      "ms408_pareto_slots": 18,
+      "ms408_eff_2H": 15.37,
+      "ms408_H_bits": 3.942,
+      "historical_benchmarks": [
+        {
+          "name": "12 Zodiac Signs (Calendrical)",
+          "N": 12,
+          "max_H_bits": 3.585,
+          "delta_bits": 0.357
+        },
+        {
+          "name": "16 Signs + 4 Humors (Vademecum Index)",
+          "N": 16,
+          "max_H_bits": 4.0,
+          "delta_bits": 0.058
+        },
+        {
+          "name": "18 Llullian Ars Magna Principles",
+          "N": 18,
+          "max_H_bits": 4.17,
+          "delta_bits": 0.228
+        },
+        {
+          "name": "24 Planetary Hours",
+          "N": 24,
+          "max_H_bits": 4.585,
+          "delta_bits": 0.643
+        }
+      ]
+    },
+    "Ring2_Stem_vs_15c_Inventories": {
+      "ms408_pareto_slots": 72,
+      "ms408_eff_2H": 29.71,
+      "ms408_H_bits": 4.893,
+      "historical_benchmarks": [
+        {
+          "name": "28 Lunar Mansions",
+          "N": 28,
+          "max_H_bits": 4.807,
+          "delta_bits": 0.085
+        },
+        {
+          "name": "64 Core Herb Families (Macer/Circa)",
+          "N": 64,
+          "max_H_bits": 6.0,
+          "delta_bits": 1.107
+        },
+        {
+          "name": "72 Astrological Decans / Llull Pairs",
+          "N": 72,
+          "max_H_bits": 6.17,
+          "delta_bits": 1.277
+        },
+        {
+          "name": "Open-Class Latin Stems (Control)",
+          "N": 5603,
+          "max_H_bits": 9.402,
+          "delta_bits": 4.509
+        }
+      ]
+    },
+    "Ring3_Suffix_vs_15c_Qualifiers": {
+      "ms408_pareto_slots": 18,
+      "ms408_eff_2H": 12.84,
+      "ms408_H_bits": 3.682,
+      "historical_benchmarks": [
+        {
+          "name": "4 Humoral Qualities",
+          "N": 4,
+          "max_H_bits": 2.0,
+          "delta_bits": 1.682
+        },
+        {
+          "name": "7 Classical Planets",
+          "N": 7,
+          "max_H_bits": 2.807,
+          "delta_bits": 0.875
+        },
+        {
+          "name": "12 Months / Houses",
+          "N": 12,
+          "max_H_bits": 3.585,
+          "delta_bits": 0.097
+        },
+        {
+          "name": "16 Galenic 4x4 Degrees",
+          "N": 16,
+          "max_H_bits": 4.0,
+          "delta_bits": 0.318
+        }
+      ]
+    }
+  },
+  "key_contrasts": {
+    "ring2_entropy_reduction_vs_latin_bits": 2.576,
+    "ring2_top72_mass_advantage_pp": 30.37,
+    "ring1_top18_mass_advantage_pp": 0.0,
+    "ring3_top18_mass_advantage_pp": 0.0,
+    "zero_plaintext_words_claimed": 0
+  }
+}

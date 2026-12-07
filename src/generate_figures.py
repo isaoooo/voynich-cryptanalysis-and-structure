@@ -23849,6 +23849,87 @@ def build_fig266_exp839_841(r839: dict, r840: dict, r841: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig267_exp842_844(r842: dict, r843: dict, r844: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 267: Ring-by-Ring H1/H2/H3 Volvelle Overlap (Exp842), Astro Lunar/Solar f68-f69 Dry Label Pole (Exp843) & 18x72x18 Ring Entropy vs 15c Vademecum & Celsus Latin (Exp844)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 267 — Scribe Ring Overlap (Exp842), Astro f68-f69 Layers (Exp843) &amp; 15c Vademecum Ring Entropy (Exp844)</text>')
+    lines.append('  <text x="28" y="53" class="note">H2/H3 share 17/18 prefixes &amp; 17/18 suffixes (p=2e-33); f68-f69 Labels lock Dry (72.3% vs Rings 40.4%, p=1.2e-4); MS 408 R2=6.83b vs Celsus Latin 9.40b (+30.4pp top-72)!</text>')
+
+    # Panel A (Top-Left): Exp842 Ring-by-Ring H1/H2/H3 Overlap
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp842: Ring-by-Ring H1/H2/H3 K*=108 Overlap</text>')
+    ax0 = 152.0
+    rg = r842["rings"]
+    a_rows = [
+        ("Ring 1 (18 Pre)", rg["R1"]["core3_pct_of_ring"], f"3-Way {rg['R1']['core3_count']}/18 (77.8%) | H2∩H3=17/18 (p=2e-33)", "#059669"),
+        ("Ring 2 (72 Stm)", rg["R2"]["core3_pct_of_ring"], f"3-Way {rg['R2']['core3_count']}/72 (56.9%) | H2∩H3=54/72 (p=1e-84)", "#0284c7"),
+        ("Ring 3 (18 Suf)", rg["R3"]["core3_pct_of_ring"], f"3-Way {rg['R3']['core3_count']}/18 (72.2%) | H2∩H3=17/18 (p=3e-33)", "#059669"),
+        ("68-Slot Core", 67.8, f"Exact Mass: H1 62.1% | H2 67.8% | H3 60.8%", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 30
+        bw = min(max((rv / 100.0) * 82.0, 10.0), 82.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.8px;fill:#059669">CurA-only R3: [chy,hol,hor,o,or] vs CurB-only R3: [ain,al,edy,eey]!</text>')
+
+    # Panel B (Bottom-Left): Exp843 Astro Lunar/Solar f68-f69 Folio & Layer D1 Audit
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp843: Astro Lunar/Solar f68-f69 Dry Label Pole</text>')
+    bx0 = 152.0
+    bc = r843["by_locus_class"]
+    b_rows = [
+        ("f68-69 Labels L", bc["L"]["d1_va_pct"], f"D1={bc['L']['d1_va_pct']:.1f}% (34/47) — DRY LABEL POLE!", "#059669"),
+        ("f68-69 Rings C", bc["C"]["d1_va_pct"], f"D1={bc['C']['d1_va_pct']:.1f}% (67/166) | L vs C OR=3.86 (p=1.2e-4)", "#dc2626"),
+        ("f68-69 Prose P", bc["P"]["d1_va_pct"], f"D1={bc['P']['d1_va_pct']:.1f}% (46/108) | L vs Non-L OR=3.21 (p=5.5e-4)", "#d97706"),
+        ("f68-69 Radial R", bc["R"]["d1_va_pct"], f"D1={bc['R']['d1_va_pct']:.1f}% (63/118) | D2 ok-={bc['R']['d2_ok_pct']:.1f}%", "#0284c7"),
+        ("f69r &amp; f68r3 L", 81.0, "f69r L=81.0% vs C=37.5% | f68r3 L=100% vs C=40.9%", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((rv / 100.0) * 82.0, 10.0), 82.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.8px;fill:#0284c7">Lunar/solar f68-f69 replicates the Astro/f57v/fRos Dry Label Pole (p=1.2e-4)!</text>')
+
+    # Panel C (Right): Exp844 18x72x18 Ring Entropy vs 15c Vademecum & Celsus Latin
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp844: 18x72x18 Entropy vs 15c Vademecum &amp; Latin</text>')
+    cx0 = 610.0
+    vm = r844["ms408_entropy_profile"]
+    lm = r844["latin_control_profile"]
+    c_rows = [
+        ("MS408 R1 (Pre)", vm["ring1_all"]["H_bits"], f"H={vm['ring1_all']['H_bits']:.2f}b (2^H=15.4) ~= 16 Signs+Humors (4.00b)", "#059669"),
+        ("MS408 R3 (Suf)", vm["ring3_all"]["H_bits"], f"H={vm['ring3_all']['H_bits']:.2f}b (2^H=12.8) ~= 12 Months/Houses (3.58b)", "#059669"),
+        ("MS408 R2 (72)", vm["ring2_all"]["H_bits"], f"H={vm['ring2_all']['H_bits']:.2f}b (2^H=113.5, top72=78.8%) CLOSED!", "#0284c7"),
+        ("Celsus Lat R2", lm["ring2"]["H_bits"], f"H={lm['ring2']['H_bits']:.2f}b (2^H=676.5, top72=48.4%) OPEN!", "#dc2626"),
+        ("MI(R1;R2) &amp; R2;3", vm["MI_R2_R3_bits"], f"I(R1;R2)=1.73b, I(R2;R3)=2.09b (hub coupling)", "#7c3aed"),
+        ("MI(R1;R3) Free", vm["MI_R1_R3_bits"], f"I(R1;R3)=0.38b (R1 &amp; R3 nearly independent!)", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 114 + idx * 32
+        bw = min(max((rv / 10.0) * 78.0, 6.0), 78.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="316" x2="882" y2="316" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="340" class="subtitle" style="font-size:8.6px">Structural Capacity Verdict (Zero Plaintext Claimed):</text>')
+    lines.append('  <text x="482" y="366" class="val" style="font-size:7.1px;fill:#0284c7">• Ring-2 Stem Space: MS 408 is 6.0x tighter than Celsus Latin</text>')
+    lines.append('  <text x="482" y="384" class="axis" style="font-size:7.1px;fill:#1e293b">  (-2.58 bits; +30.37pp top-72 mass), matching 64-72 closed terms.</text>')
+    lines.append('  <text x="482" y="406" class="val" style="font-size:7.1px;fill:#059669">• Concentric Volvelle MI Signature: I(R1;R3)=0.38b &lt;&lt; I(R2;*)</text>')
+    lines.append('  <text x="482" y="424" class="axis" style="font-size:7.1px;fill:#1e293b">  Outer rings couple through the 72-stem center, not directly.</text>')
+    lines.append('  <text x="482" y="448" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer 4 remains 0% (0 historical plaintext words claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.147.0 (Exp842-844): 17/18 H2/H3 ring lock, f68-69 Dry Label Pole (p=1.2e-4), and 6.0x closed-class R2 compression vs Celsus Latin.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -24679,6 +24760,9 @@ def generate_figures() -> list[Path]:
     r839 = json.loads((RESULTS_DIR / "exp839_f67r2_12_radial_sectors_cyclic_d1_d2_wave_test.json").read_text(encoding="utf-8"))
     r840 = json.loads((RESULTS_DIR / "exp840_840exp_grand_milestone_loso_single_k108_volvelle_transfer.json").read_text(encoding="utf-8"))
     r841 = json.loads((RESULTS_DIR / "exp841_840exp_grand_milestone_10pillar_synthesis_and_layer4_roadmap.json").read_text(encoding="utf-8"))
+    r842 = json.loads((RESULTS_DIR / "exp842_ring_by_ring_h1_h2_h3_k108_volvelle_slot_overlap.json").read_text(encoding="utf-8"))
+    r843 = json.loads((RESULTS_DIR / "exp843_astro_lunar_solar_f68_f69_folio_ring_d1_d2_audit.json").read_text(encoding="utf-8"))
+    r844 = json.loads((RESULTS_DIR / "exp844_18x72x18_ring_cardinality_vs_15c_vademecum_inventories.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -24947,6 +25031,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig264_exp833_835_835exp_milestone_final29_astro_cmh_and_workshop_economy.svg", build_fig264_exp833_835(r833, r834, r835)),
         (FIGURES_DIR / "fig265_exp836_838_265fig_milestone_otv_meta_f67r2_12plus27_and_pareto_knee.svg", build_fig265_exp836_838(r836, r837, r838)),
         (FIGURES_DIR / "fig266_exp839_841_840exp_grand_milestone_f67r2_loso_5scribes_and_10pillars.svg", build_fig266_exp839_841(r839, r840, r841)),
+        (FIGURES_DIR / "fig267_exp842_844_scribe_ring_overlap_f68_f69_and_vademecum_entropy.svg", build_fig267_exp842_844(r842, r843, r844)),
     ]
     written = []
     for path, content in outputs:

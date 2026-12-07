@@ -1,5 +1,5 @@
 {
-  "version": "15.146.0",
+  "version": "15.147.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1029,6 +1029,9 @@
     "exp838_pareto_knee_k": 108,
     "exp839_f67r2_harm_p": 0.077,
     "exp840_mean_loso_with_2part": 97.49,
-    "exp841_pillars_verified": 10
+    "exp841_pillars_verified": 10,
+    "exp842_h2_h3_r1_overlap": 17,
+    "exp843_f68_f69_labels_d1_pct": 72.3,
+    "exp844_r2_top72_adv_vs_latin_pp": 30.37
   }
 }

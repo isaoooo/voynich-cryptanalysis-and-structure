@@ -781,6 +781,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r834 = load("exp834_astro_f67_f70_same_base_label_vs_ring_d1_audit.json")
     r836 = load("exp836_cross_codex_meta_audit_of_universal_otv_okv_switch.json")
     r839 = load("exp839_f67r2_12_radial_sectors_cyclic_d1_d2_wave_test.json")
+    r842 = load("exp842_ring_by_ring_h1_h2_h3_k108_volvelle_slot_overlap.json")
+    r843 = load("exp843_astro_lunar_solar_f68_f69_folio_ring_d1_d2_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2246,6 +2248,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp836_10suffix_ot_vs_ok_lockstep_spearman", "positive_claim", float(r836["suffix_conversion_lockstep"]["p"])),
         ("exp839_f67r2_12sector_harmonic_d1_null", "null_control", float(r839["clockwise_12sector_harmonic"]["perm_p"])),
         ("exp839_f67r2_labels_vs_prose_d1_null", "null_control", float(r839["labels_vs_prose_d1"]["p"])),
+        ("exp842_ring1_h1_h2_overlap_hypergeom", "positive_claim", float(r842["rings"]["R1"]["hypergeom_p_h1_h2"])),
+        ("exp842_ring2_h1_h2_overlap_hypergeom", "positive_claim", float(r842["rings"]["R2"]["hypergeom_p_h1_h2"])),
+        ("exp842_ring3_h1_h2_overlap_hypergeom", "positive_claim", float(r842["rings"]["R3"]["hypergeom_p_h1_h2"])),
+        ("exp842_ring2_h2_h3_overlap_hypergeom", "positive_claim", float(r842["rings"]["R2"]["hypergeom_p_h2_h3"])),
+        ("exp843_f68_f69_labels_vs_nonlabels_d1_fisher", "positive_claim", float(r843["tests"]["labels_vs_nonlabels_d1"]["p"])),
+        ("exp843_f68_f69_labels_vs_rings_d1_fisher", "positive_claim", float(r843["tests"]["labels_vs_rings_d1"]["p"])),
+        ("exp843_f68_f69_labels_vs_nonlabels_d2_null", "null_control", float(r843["tests"]["labels_vs_nonlabels_d2"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

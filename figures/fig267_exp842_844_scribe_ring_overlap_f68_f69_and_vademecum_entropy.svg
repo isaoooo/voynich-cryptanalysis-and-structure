@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 267: Ring-by-Ring H1/H2/H3 Volvelle Overlap (Exp842), Astro Lunar/Solar f68-f69 Dry Label Pole (Exp843) &amp; 18x72x18 Ring Entropy vs 15c Vademecum &amp; Celsus Latin (Exp844)">
+  <title>Figure 267: Ring-by-Ring H1/H2/H3 Volvelle Overlap (Exp842), Astro Lunar/Solar f68-f69 Dry Label Pole (Exp843) &amp; 18x72x18 Ring Entropy vs 15c Vademecum &amp; Celsus Latin (Exp844)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 267 — Scribe Ring Overlap (Exp842), Astro f68-f69 Layers (Exp843) &amp; 15c Vademecum Ring Entropy (Exp844)</text>
+  <text x="28" y="53" class="note">H2/H3 share 17/18 prefixes &amp; 17/18 suffixes (p=2e-33); f68-f69 Labels lock Dry (72.3% vs Rings 40.4%, p=1.2e-4); MS 408 R2=6.83b vs Celsus Latin 9.40b (+30.4pp top-72)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp842: Ring-by-Ring H1/H2/H3 K*=108 Overlap</text>
+  <text x="144.0" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Ring 1 (18 Pre)</text>
+  <rect x="152.0" y="109" width="63.8" height="10" rx="2" fill="#059669"/>
+  <text x="220.8" y="118" class="val" style="font-size:5.8px">3-Way 14/18 (77.8%) | H2∩H3=17/18 (p=2e-33)</text>
+  <text x="144.0" y="148" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Ring 2 (72 Stm)</text>
+  <rect x="152.0" y="139" width="46.7" height="10" rx="2" fill="#0284c7"/>
+  <text x="203.7" y="148" class="val" style="font-size:5.8px">3-Way 41/72 (56.9%) | H2∩H3=54/72 (p=1e-84)</text>
+  <text x="144.0" y="178" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Ring 3 (18 Suf)</text>
+  <rect x="152.0" y="169" width="59.2" height="10" rx="2" fill="#059669"/>
+  <text x="216.2" y="178" class="val" style="font-size:5.8px">3-Way 13/18 (72.2%) | H2∩H3=17/18 (p=3e-33)</text>
+  <text x="144.0" y="208" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">68-Slot Core</text>
+  <rect x="152.0" y="199" width="55.6" height="10" rx="2" fill="#7c3aed"/>
+  <text x="212.6" y="208" class="val" style="font-size:5.8px">Exact Mass: H1 62.1% | H2 67.8% | H3 60.8%</text>
+  <text x="40" y="254" class="axis" style="font-size:6.8px;fill:#059669">CurA-only R3: [chy,hol,hor,o,or] vs CurB-only R3: [ain,al,edy,eey]!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp843: Astro Lunar/Solar f68-f69 Dry Label Pole</text>
+  <text x="144.0" y="326" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f68-69 Labels L</text>
+  <rect x="152.0" y="317" width="59.3" height="9" rx="2" fill="#059669"/>
+  <text x="216.3" y="326" class="val" style="font-size:5.7px">D1=72.3% (34/47) — DRY LABEL POLE!</text>
+  <text x="144.0" y="351" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f68-69 Rings C</text>
+  <rect x="152.0" y="342" width="33.1" height="9" rx="2" fill="#dc2626"/>
+  <text x="190.1" y="351" class="val" style="font-size:5.7px">D1=40.4% (67/166) | L vs C OR=3.86 (p=1.2e-4)</text>
+  <text x="144.0" y="376" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f68-69 Prose P</text>
+  <rect x="152.0" y="367" width="34.9" height="9" rx="2" fill="#d97706"/>
+  <text x="191.9" y="376" class="val" style="font-size:5.7px">D1=42.6% (46/108) | L vs Non-L OR=3.21 (p=5.5e-4)</text>
+  <text x="144.0" y="401" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f68-69 Radial R</text>
+  <rect x="152.0" y="392" width="43.8" height="9" rx="2" fill="#0284c7"/>
+  <text x="200.8" y="401" class="val" style="font-size:5.7px">D1=53.4% (63/118) | D2 ok-=68.8%</text>
+  <text x="144.0" y="426" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f69r &amp; f68r3 L</text>
+  <rect x="152.0" y="417" width="66.4" height="9" rx="2" fill="#7c3aed"/>
+  <text x="223.4" y="426" class="val" style="font-size:5.7px">f69r L=81.0% vs C=37.5% | f68r3 L=100% vs C=40.9%</text>
+  <text x="40" y="462" class="axis" style="font-size:6.8px;fill:#0284c7">Lunar/solar f68-f69 replicates the Astro/f57v/fRos Dry Label Pole (p=1.2e-4)!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp844: 18x72x18 Entropy vs 15c Vademecum &amp; Latin</text>
+  <text x="602.0" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 R1 (Pre)</text>
+  <rect x="610.0" y="109" width="30.7" height="10" rx="2" fill="#059669"/>
+  <text x="645.7" y="118" class="val" style="font-size:5.7px">H=3.94b (2^H=15.4) ~= 16 Signs+Humors (4.00b)</text>
+  <text x="602.0" y="150" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 R3 (Suf)</text>
+  <rect x="610.0" y="141" width="28.7" height="10" rx="2" fill="#059669"/>
+  <text x="643.7" y="150" class="val" style="font-size:5.7px">H=3.68b (2^H=12.8) ~= 12 Months/Houses (3.58b)</text>
+  <text x="602.0" y="182" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS408 R2 (72)</text>
+  <rect x="610.0" y="173" width="53.2" height="10" rx="2" fill="#0284c7"/>
+  <text x="668.2" y="182" class="val" style="font-size:5.7px">H=6.83b (2^H=113.5, top72=78.8%) CLOSED!</text>
+  <text x="602.0" y="214" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Celsus Lat R2</text>
+  <rect x="610.0" y="205" width="73.3" height="10" rx="2" fill="#dc2626"/>
+  <text x="688.3" y="214" class="val" style="font-size:5.7px">H=9.40b (2^H=676.5, top72=48.4%) OPEN!</text>
+  <text x="602.0" y="246" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MI(R1;R2) &amp; R2;3</text>
+  <rect x="610.0" y="237" width="16.3" height="10" rx="2" fill="#7c3aed"/>
+  <text x="631.3" y="246" class="val" style="font-size:5.7px">I(R1;R2)=1.73b, I(R2;R3)=2.09b (hub coupling)</text>
+  <text x="602.0" y="278" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MI(R1;R3) Free</text>
+  <rect x="610.0" y="269" width="6.0" height="10" rx="2" fill="#d97706"/>
+  <text x="621.0" y="278" class="val" style="font-size:5.7px">I(R1;R3)=0.38b (R1 &amp;amp; R3 nearly independent!)</text>
+  <line x1="480" y1="316" x2="882" y2="316" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="340" class="subtitle" style="font-size:8.6px">Structural Capacity Verdict (Zero Plaintext Claimed):</text>
+  <text x="482" y="366" class="val" style="font-size:7.1px;fill:#0284c7">• Ring-2 Stem Space: MS 408 is 6.0x tighter than Celsus Latin</text>
+  <text x="482" y="384" class="axis" style="font-size:7.1px;fill:#1e293b">  (-2.58 bits; +30.37pp top-72 mass), matching 64-72 closed terms.</text>
+  <text x="482" y="406" class="val" style="font-size:7.1px;fill:#059669">• Concentric Volvelle MI Signature: I(R1;R3)=0.38b &lt;&lt; I(R2;*)</text>
+  <text x="482" y="424" class="axis" style="font-size:7.1px;fill:#1e293b">  Outer rings couple through the 72-stem center, not directly.</text>
+  <text x="482" y="448" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer 4 remains 0% (0 historical plaintext words claimed).</text>
+  <text x="28" y="498" class="note">v15.147.0 (Exp842-844): 17/18 H2/H3 ring lock, f68-69 Dry Label Pole (p=1.2e-4), and 6.0x closed-class R2 compression vs Celsus Latin.</text>
+</svg>

@@ -1,0 +1,393 @@
+{
+  "experiment": "Exp843_Astro_Lunar_Solar_f68_f69_Folio_Ring_D1_D2_Audit",
+  "folios": {
+    "f68r1": {
+      "all": {
+        "n_tok": 63,
+        "va": 12,
+        "ve": 15,
+        "d1_va_pct": 44.4,
+        "ok": 12,
+        "ot": 11,
+        "d2_ok_pct": 52.2
+      },
+      "by_class": {
+        "C": {
+          "n_tok": 4,
+          "va": 1,
+          "ve": 0,
+          "d1_va_pct": 100.0,
+          "ok": 3,
+          "ot": 0,
+          "d2_ok_pct": 100.0
+        },
+        "L": {
+          "n_tok": 28,
+          "va": 6,
+          "ve": 4,
+          "d1_va_pct": 60.0,
+          "ok": 6,
+          "ot": 9,
+          "d2_ok_pct": 40.0
+        },
+        "P": {
+          "n_tok": 31,
+          "va": 5,
+          "ve": 11,
+          "d1_va_pct": 31.2,
+          "ok": 3,
+          "ot": 2,
+          "d2_ok_pct": 60.0
+        }
+      }
+    },
+    "f68r2": {
+      "all": {
+        "n_tok": 80,
+        "va": 17,
+        "ve": 19,
+        "d1_va_pct": 47.2,
+        "ok": 16,
+        "ot": 7,
+        "d2_ok_pct": 69.6
+      },
+      "by_class": {
+        "C": {
+          "n_tok": 19,
+          "va": 2,
+          "ve": 4,
+          "d1_va_pct": 33.3,
+          "ok": 10,
+          "ot": 0,
+          "d2_ok_pct": 100.0
+        },
+        "L": {
+          "n_tok": 24,
+          "va": 7,
+          "ve": 5,
+          "d1_va_pct": 58.3,
+          "ok": 3,
+          "ot": 5,
+          "d2_ok_pct": 37.5
+        },
+        "P": {
+          "n_tok": 37,
+          "va": 8,
+          "ve": 10,
+          "d1_va_pct": 44.4,
+          "ok": 3,
+          "ot": 2,
+          "d2_ok_pct": 60.0
+        }
+      }
+    },
+    "f68r3": {
+      "all": {
+        "n_tok": 104,
+        "va": 17,
+        "ve": 25,
+        "d1_va_pct": 40.5,
+        "ok": 13,
+        "ot": 14,
+        "d2_ok_pct": 48.1
+      },
+      "by_class": {
+        "C": {
+          "n_tok": 47,
+          "va": 9,
+          "ve": 13,
+          "d1_va_pct": 40.9,
+          "ok": 5,
+          "ot": 8,
+          "d2_ok_pct": 38.5
+        },
+        "L": {
+          "n_tok": 16,
+          "va": 4,
+          "ve": 0,
+          "d1_va_pct": 100.0,
+          "ok": 4,
+          "ot": 2,
+          "d2_ok_pct": 66.7
+        },
+        "R": {
+          "n_tok": 41,
+          "va": 4,
+          "ve": 12,
+          "d1_va_pct": 25.0,
+          "ok": 4,
+          "ot": 4,
+          "d2_ok_pct": 50.0
+        }
+      }
+    },
+    "f68v1": {
+      "all": {
+        "n_tok": 96,
+        "va": 16,
+        "ve": 29,
+        "d1_va_pct": 35.6,
+        "ok": 9,
+        "ot": 12,
+        "d2_ok_pct": 42.9
+      },
+      "by_class": {
+        "C": {
+          "n_tok": 77,
+          "va": 9,
+          "ve": 24,
+          "d1_va_pct": 27.3,
+          "ok": 7,
+          "ot": 8,
+          "d2_ok_pct": 46.7
+        },
+        "R": {
+          "n_tok": 19,
+          "va": 7,
+          "ve": 5,
+          "d1_va_pct": 58.3,
+          "ok": 2,
+          "ot": 4,
+          "d2_ok_pct": 33.3
+        }
+      }
+    },
+    "f68v2": {
+      "all": {
+        "n_tok": 102,
+        "va": 24,
+        "ve": 37,
+        "d1_va_pct": 39.3,
+        "ok": 8,
+        "ot": 11,
+        "d2_ok_pct": 42.1
+      },
+      "by_class": {
+        "C": {
+          "n_tok": 33,
+          "va": 6,
+          "ve": 14,
+          "d1_va_pct": 30.0,
+          "ok": 4,
+          "ot": 6,
+          "d2_ok_pct": 40.0
+        },
+        "P": {
+          "n_tok": 44,
+          "va": 8,
+          "ve": 17,
+          "d1_va_pct": 32.0,
+          "ok": 4,
+          "ot": 0,
+          "d2_ok_pct": 100.0
+        },
+        "R": {
+          "n_tok": 25,
+          "va": 10,
+          "ve": 6,
+          "d1_va_pct": 62.5,
+          "ok": 0,
+          "ot": 5,
+          "d2_ok_pct": 0.0
+        }
+      }
+    },
+    "f68v3": {
+      "all": {
+        "n_tok": 167,
+        "va": 26,
+        "ve": 43,
+        "d1_va_pct": 37.7,
+        "ok": 21,
+        "ot": 13,
+        "d2_ok_pct": 61.8
+      },
+      "by_class": {
+        "C": {
+          "n_tok": 65,
+          "va": 10,
+          "ve": 16,
+          "d1_va_pct": 38.5,
+          "ok": 9,
+          "ot": 9,
+          "d2_ok_pct": 50.0
+        },
+        "L": {
+          "n_tok": 2,
+          "va": 0,
+          "ve": 0,
+          "d1_va_pct": null,
+          "ok": 0,
+          "ot": 1,
+          "d2_ok_pct": 0.0
+        },
+        "P": {
+          "n_tok": 55,
+          "va": 12,
+          "ve": 13,
+          "d1_va_pct": 48.0,
+          "ok": 0,
+          "ot": 3,
+          "d2_ok_pct": 0.0
+        },
+        "R": {
+          "n_tok": 45,
+          "va": 4,
+          "ve": 14,
+          "d1_va_pct": 22.2,
+          "ok": 12,
+          "ot": 0,
+          "d2_ok_pct": 100.0
+        }
+      }
+    },
+    "f69r": {
+      "all": {
+        "n_tok": 157,
+        "va": 64,
+        "ve": 30,
+        "d1_va_pct": 68.1,
+        "ok": 20,
+        "ot": 11,
+        "d2_ok_pct": 64.5
+      },
+      "by_class": {
+        "C": {
+          "n_tok": 9,
+          "va": 3,
+          "ve": 5,
+          "d1_va_pct": 37.5,
+          "ok": 2,
+          "ot": 1,
+          "d2_ok_pct": 66.7
+        },
+        "L": {
+          "n_tok": 47,
+          "va": 17,
+          "ve": 4,
+          "d1_va_pct": 81.0,
+          "ok": 2,
+          "ot": 4,
+          "d2_ok_pct": 33.3
+        },
+        "P": {
+          "n_tok": 35,
+          "va": 13,
+          "ve": 11,
+          "d1_va_pct": 54.2,
+          "ok": 3,
+          "ot": 3,
+          "d2_ok_pct": 50.0
+        },
+        "R": {
+          "n_tok": 66,
+          "va": 31,
+          "ve": 10,
+          "d1_va_pct": 75.6,
+          "ok": 13,
+          "ot": 3,
+          "d2_ok_pct": 81.2
+        }
+      }
+    },
+    "f69v": {
+      "all": {
+        "n_tok": 136,
+        "va": 34,
+        "ve": 31,
+        "d1_va_pct": 52.3,
+        "ok": 23,
+        "ot": 16,
+        "d2_ok_pct": 59.0
+      },
+      "by_class": {
+        "C": {
+          "n_tok": 103,
+          "va": 27,
+          "ve": 23,
+          "d1_va_pct": 54.0,
+          "ok": 10,
+          "ot": 12,
+          "d2_ok_pct": 45.5
+        },
+        "R": {
+          "n_tok": 33,
+          "va": 7,
+          "ve": 8,
+          "d1_va_pct": 46.7,
+          "ok": 13,
+          "ot": 4,
+          "d2_ok_pct": 76.5
+        }
+      }
+    }
+  },
+  "by_locus_class": {
+    "C": {
+      "n_tok": 357,
+      "va": 67,
+      "ve": 99,
+      "d1_va_pct": 40.4,
+      "ok": 50,
+      "ot": 44,
+      "d2_ok_pct": 53.2
+    },
+    "L": {
+      "n_tok": 117,
+      "va": 34,
+      "ve": 13,
+      "d1_va_pct": 72.3,
+      "ok": 15,
+      "ot": 21,
+      "d2_ok_pct": 41.7
+    },
+    "P": {
+      "n_tok": 202,
+      "va": 46,
+      "ve": 62,
+      "d1_va_pct": 42.6,
+      "ok": 13,
+      "ot": 10,
+      "d2_ok_pct": 56.5
+    },
+    "R": {
+      "n_tok": 229,
+      "va": 63,
+      "ve": 55,
+      "d1_va_pct": 53.4,
+      "ok": 44,
+      "ot": 20,
+      "d2_ok_pct": 68.8
+    }
+  },
+  "non_label_pooled": {
+    "n_tok": 788,
+    "va": 176,
+    "ve": 216,
+    "d1_va_pct": 44.9,
+    "ok": 107,
+    "ot": 74,
+    "d2_ok_pct": 59.1
+  },
+  "tests": {
+    "labels_vs_nonlabels_d1": {
+      "or": 3.21,
+      "p": 0.0005515404062171219
+    },
+    "labels_vs_nonlabels_d2": {
+      "or": 0.494,
+      "p": 0.06608895359346928
+    },
+    "labels_vs_rings_d1": {
+      "or": 3.865,
+      "p": 0.0001226977901204626
+    }
+  },
+  "summary": {
+    "n_folios": 8,
+    "n_folios_with_labels": 4,
+    "n_folios_labels_dry_ge65": 2,
+    "labels_d1_pct": 72.3,
+    "rings_d1_pct": 40.4
+  }
+}

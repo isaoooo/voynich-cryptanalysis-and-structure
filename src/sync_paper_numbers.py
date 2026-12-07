@@ -719,6 +719,9 @@ def sync_paper_numbers() -> Path:
     r839 = load("exp839_f67r2_12_radial_sectors_cyclic_d1_d2_wave_test.json")
     r840 = load("exp840_840exp_grand_milestone_loso_single_k108_volvelle_transfer.json")
     r841 = load("exp841_840exp_grand_milestone_10pillar_synthesis_and_layer4_roadmap.json")
+    r842 = load("exp842_ring_by_ring_h1_h2_h3_k108_volvelle_slot_overlap.json")
+    r843 = load("exp843_astro_lunar_solar_f68_f69_folio_ring_d1_d2_audit.json")
+    r844 = load("exp844_18x72x18_ring_cardinality_vs_15c_vademecum_inventories.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1605,6 +1608,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightThreeNineHarmP}}{{{r839['clockwise_12sector_harmonic']['perm_p']:.4f}}}",
         f"\\newcommand{{\\ExpEightFourZeroLoso}}{{{r840['summary']['mean_loso_with_2part_pct']:.2f}\\%}}",
         f"\\newcommand{{\\ExpEightFourOnePillars}}{{{r841['n_pillars_verified']}}}",
+        f"\\newcommand{{\\ExpEightFourTwoOverlap}}{{{r842['rings']['R1']['h2_cap_h3']}}}",
+        f"\\newcommand{{\\ExpEightFourThreeLblD}}{{{r843['summary']['labels_d1_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpEightFourFourGap}}{{{r844['key_contrasts']['ring2_top72_mass_advantage_pp']:.2f}pp}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

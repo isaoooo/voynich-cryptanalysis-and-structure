@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 841,
+  "n_experiments_indexed": 844,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_RingByRing_Overlap_of_Independent_H1_H2_H3_K108_Volvelles",
-      "title_ja": "疑問1：【堅実1・方針B】`Exp840` で全5書記が単一の `K*=108` 物理円盤を共有することが実証された。書記1（Currier A）・書記2（Currier B）・書記3（Currier B）から個別に抽出した `Ring 1 (18)`・`Ring 2 (72)`・`Ring 3 (18)` の一致率をリング別に比較し、「全書記不変の固定円盤項目」と「方言A/Bで切り替わるダイヤル項目」を1項目単位で分離する。（W2/W3）",
-      "why_new_ja": "108項目円盤のうちどのリングが全書記固定で、どのリングが方言・テーマ切替を担うのかを完全に可視化できる。"
+      "id": "Q1_68Slot_Invariant_Core_D1_D2_and_Zodiac_Preservation",
+      "title_ja": "疑問1：【堅実1・方針B】`Exp842` で抽出した全3書記不変の `68` 項目コア（`14×41×13`）だけを残し、書記固有の周辺項目をすべて除去しても、直交 `2×2` 薬草調合平面と黄道12ヶ月回帰夏至サイン波がそのまま保存されるかを検証する。（W2/W3）",
+      "why_new_ja": "「中核の物理刻印68項目だけで図版・暦法連動が完結しているか、それとも周辺40項目が必要か」を直接切り分けられる。"
     },
     {
-      "id": "Q2_Astro_f68r1_28_f68r2_23_f68r3_12_Lunar_Solar_Dial_Audit",
-      "title_ja": "疑問2：【堅実2・方針A】`Exp829` で15世紀医療暦の暦法整数に一致した天文図版 `f68r1`（28星＝太陰星宿）・`f68r2`（23＝24時間-1）・`f68r3`（12セクタ）および `f69r/v` の各葉を `D1 × D2` 平面上で個別監査し、太陰暦図版と太陽暦図版でダイヤル設定が異なるかを検証する。（W3）",
-      "why_new_ja": "黄道以外の天文図版群における太陰暦・太陽暦・時間盤の機能分化を定量確認できる。"
+      "id": "Q2_Unified_All_Circular_Diagrams_Dry_Label_vs_Ring_Pole",
+      "title_ja": "疑問2：【堅実2・方針A】`Exp843` の `f68–f69`（ラベル `72.3%` vs 円環 `40.4%`, `p=1.2e-4`）を、`f57v`・`f67–f70`・ロゼッタ `<fRos>`・黄道 `f70v–f73v` の全円形図版へ統合し、「円形図版のラベルは乾極（D1>70%）・円環テキストは湿/中立極」という法則が写本全域で成立するかを層別メタ分析する。（W3）",
+      "why_new_ja": "MS 408 の全円形図版（天文・宇宙・黄道・ロゼッタ）を一貫した1つの図版ラベル規則で統一検証できる。"
     },
     {
-      "id": "Q3_15c_Vademecum_ClosedClass_Concept_Cardinality_vs_18x72x18",
-      "title_ja": "疑問3：【本丸・方針A＋B】15世紀欧州の折りたたみ医療暦（*Vademecum*）に実在する閉じた概念体系（12星座・7惑星・4体液・28太陰星宿・薬草部位/調合操作など計〜70概念）の項目数構造と、MS 408 の `18 × 72 × 18` 3重円盤の容量・エントロピー・語幹分布を定量照合する。（W2/W3）",
-      "why_new_ja": "中世医療暦の実在概念セットと MS 408 の72中核語幹の規模・情報量が構造的に整合するかを直接検証できる。"
+      "id": "Q3_V5_Live_Volvelle_3Ring_Entropy_and_Outer_Independence_Test",
+      "title_ja": "疑問3：【本丸・845実験節目・方針B】`Exp844` で発見した「Ring-2 の 6.0倍閉クラス圧縮（`6.83b` vs ケルススラテン語 `9.40b`）」と「外輪間の条件付き独立性（`I(R1;R3)=0.38b << I(R1;R2)=1.73b, I(R2;R3)=2.09b`）」を、実動1枚円盤シミュレータ `V5` がゼロ調整で再現できるか検証する。（W2/W3）",
+      "why_new_ja": "同心3重円盤という物理構造の決定的な情報理論的指紋（外輪どうしの低相互情報量）を実動モデルと自然言語・ランダム袋で直接対決できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -23843,6 +23843,98 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp841_840Exp_Grand_Milestone_10Pillar_Synthesis_and_Layer4_Roadmap",
       "headline": "Exp841 (Core Bet — 840-Experiment Grand Milestone, Track A + Track B) 10-Pillar Grand Synthesis (Exp1-Exp840) & Formal Layer-4 Crib Roadmap",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 842,
+      "exp_id": "Exp842",
+      "script": "src/exp842_ring_by_ring_h1_h2_h3_k108_volvelle_slot_overlap.py",
+      "result_json": "results/exp842_ring_by_ring_h1_h2_h3_k108_volvelle_slot_overlap.json",
+      "figure": "Fig. 267",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "title": "Exp842_Ring_By_Ring_H1_H2_H3_K108_Volvelle_Slot_Overlap",
+      "headline": "Exp842 (Solid 1 — Track B): Ring-by-Ring Slot Overlap Audit of Independently Extracted H1, H2, and H3 K*=108 (18 x 72 x 18) Volvelles",
+      "fdr_tests": [
+        {
+          "test_id": "exp842_ring1_h1_h2_overlap_hypergeom",
+          "role": "positive_claim",
+          "raw_p": 8.132298458413972e-24,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp842_ring2_h1_h2_overlap_hypergeom",
+          "role": "positive_claim",
+          "raw_p": 4.836767363110544e-67,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp842_ring3_h1_h2_overlap_hypergeom",
+          "role": "positive_claim",
+          "raw_p": 5.0092107596179344e-21,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp842_ring2_h2_h3_overlap_hypergeom",
+          "role": "positive_claim",
+          "raw_p": 1.3946189448469298e-84,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 843,
+      "exp_id": "Exp843",
+      "script": "src/exp843_astro_lunar_solar_f68_f69_folio_ring_d1_d2_audit.py",
+      "result_json": "results/exp843_astro_lunar_solar_f68_f69_folio_ring_d1_d2_audit.json",
+      "figure": "Fig. 267",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp843_Astro_Lunar_Solar_f68_f69_Folio_Ring_D1_D2_Audit",
+      "headline": "Exp843 (Solid 2 — Track A): Folio-by-Folio & Layer D1 x D2 Audit of Astronomical Lunar/Solar Diagrams f68r1-f69v",
+      "fdr_tests": [
+        {
+          "test_id": "exp843_f68_f69_labels_vs_nonlabels_d1_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0005515404062171219,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp843_f68_f69_labels_vs_rings_d1_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0001226977901204626,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp843_f68_f69_labels_vs_nonlabels_d2_null",
+          "role": "null_control",
+          "raw_p": 0.06608895359346928,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 844,
+      "exp_id": "Exp844",
+      "script": "src/exp844_18x72x18_ring_cardinality_vs_15c_vademecum_inventories.py",
+      "result_json": "results/exp844_18x72x18_ring_cardinality_vs_15c_vademecum_inventories.json",
+      "figure": "Fig. 267",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp844_18x72x18_Ring_Cardinality_vs_15c_Vademecum_Inventories",
+      "headline": "Exp844 (Core Bet — Track A+B): Quantitative Comparison of MS 408's 18x72x18 Volvelle Ring Cardinality & Entropy vs Documented 15th-Century Vademecum",
       "fdr_tests": []
     }
   ]

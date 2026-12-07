@@ -857,6 +857,9 @@ from exp838_265fig_milestone_pareto_knee_of_1sheet_volvelle_k36_to_k144 import r
 from exp839_f67r2_12_radial_sectors_cyclic_d1_d2_wave_test import run_exp839
 from exp840_840exp_grand_milestone_loso_single_k108_volvelle_transfer import run_exp840
 from exp841_840exp_grand_milestone_10pillar_synthesis_and_layer4_roadmap import run_exp841
+from exp842_ring_by_ring_h1_h2_h3_k108_volvelle_slot_overlap import run_exp842
+from exp843_astro_lunar_solar_f68_f69_folio_ring_d1_d2_audit import run_exp843
+from exp844_18x72x18_ring_cardinality_vs_15c_vademecum_inventories import run_exp844
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1725,6 +1728,9 @@ def main():
     r839 = run_exp839()
     r840 = run_exp840()
     r841 = run_exp841()
+    r842 = run_exp842()
+    r843 = run_exp843()
+    r844 = run_exp844()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2776,6 +2782,9 @@ def main():
             "exp839_f67r2_harm_p": r839["clockwise_12sector_harmonic"]["perm_p"],
             "exp840_mean_loso_with_2part": r840["summary"]["mean_loso_with_2part_pct"],
             "exp841_pillars_verified": r841["n_pillars_verified"],
+            "exp842_h2_h3_r1_overlap": r842["rings"]["R1"]["h2_cap_h3"],
+            "exp843_f68_f69_labels_d1_pct": r843["summary"]["labels_d1_pct"],
+            "exp844_r2_top72_adv_vs_latin_pp": r844["key_contrasts"]["ring2_top72_mass_advantage_pp"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
