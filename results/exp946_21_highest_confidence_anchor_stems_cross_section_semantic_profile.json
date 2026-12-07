@@ -1,0 +1,315 @@
+{
+  "experiment": "Exp946_21_Highest_Confidence_Anchor_Stems_CrossSection_Profile",
+  "n_anchors": 21,
+  "role_breakdown": {
+    "Universal_CrossCodex_Hub": 15,
+    "CurB_Recipe_HerbalB_Specialist": 4,
+    "Dual_CurAB_Bridge": 1,
+    "CurA_Herbal_Pharma_Specialist": 1
+  },
+  "anchor_profiles": [
+    {
+      "stem": "iin",
+      "anchor_source": "Stars_Atomic_9",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 15,
+      "n_prose_tokens": 14,
+      "n_label_tokens": 4,
+      "n_sections": 4,
+      "sec_counts": {
+        "H_A": 3,
+        "H_B": 1,
+        "S": 8
+      }
+    },
+    {
+      "stem": "pol",
+      "anchor_source": "Stars_Atomic_9",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 10,
+      "n_prose_tokens": 12,
+      "n_label_tokens": 0,
+      "n_sections": 4,
+      "sec_counts": {
+        "P": 1,
+        "B": 1,
+        "S": 8
+      }
+    },
+    {
+      "stem": "polch",
+      "anchor_source": "Stars_Atomic_9",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 10,
+      "n_prose_tokens": 12,
+      "n_label_tokens": 0,
+      "n_sections": 4,
+      "sec_counts": {
+        "H_B": 1,
+        "B": 3,
+        "S": 7
+      }
+    },
+    {
+      "stem": "pola",
+      "anchor_source": "Stars_Atomic_9",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 7,
+      "n_prose_tokens": 10,
+      "n_label_tokens": 0,
+      "n_sections": 4,
+      "sec_counts": {
+        "P": 1,
+        "B": 1,
+        "S": 7
+      }
+    },
+    {
+      "stem": "lot",
+      "anchor_source": "Stars_Atomic_9",
+      "role_class": "CurB_Recipe_HerbalB_Specialist",
+      "n_folios": 4,
+      "n_prose_tokens": 7,
+      "n_label_tokens": 0,
+      "n_sections": 2,
+      "sec_counts": {
+        "H_B": 1,
+        "S": 6
+      }
+    },
+    {
+      "stem": "iir",
+      "anchor_source": "Stars_Atomic_9",
+      "role_class": "Dual_CurAB_Bridge",
+      "n_folios": 5,
+      "n_prose_tokens": 6,
+      "n_label_tokens": 0,
+      "n_sections": 2,
+      "sec_counts": {
+        "H_A": 1,
+        "S": 5
+      }
+    },
+    {
+      "stem": "lkeec",
+      "anchor_source": "Stars_Atomic_9",
+      "role_class": "CurB_Recipe_HerbalB_Specialist",
+      "n_folios": 4,
+      "n_prose_tokens": 5,
+      "n_label_tokens": 0,
+      "n_sections": 2,
+      "sec_counts": {
+        "H_B": 1,
+        "S": 4
+      }
+    },
+    {
+      "stem": "iral",
+      "anchor_source": "Stars_Atomic_9",
+      "role_class": "CurB_Recipe_HerbalB_Specialist",
+      "n_folios": 2,
+      "n_prose_tokens": 3,
+      "n_label_tokens": 0,
+      "n_sections": 2,
+      "sec_counts": {
+        "S": 2
+      }
+    },
+    {
+      "stem": "paic",
+      "anchor_source": "Stars_Atomic_9",
+      "role_class": "CurB_Recipe_HerbalB_Specialist",
+      "n_folios": 1,
+      "n_prose_tokens": 2,
+      "n_label_tokens": 0,
+      "n_sections": 1,
+      "sec_counts": {
+        "S": 2
+      }
+    },
+    {
+      "stem": "ees",
+      "anchor_source": "Pharma_Bridge_12",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 48,
+      "n_prose_tokens": 66,
+      "n_label_tokens": 3,
+      "n_sections": 8,
+      "sec_counts": {
+        "H_A": 9,
+        "H_B": 7,
+        "P": 1,
+        "B": 2,
+        "S": 16
+      }
+    },
+    {
+      "stem": "eod",
+      "anchor_source": "Pharma_Bridge_12",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 39,
+      "n_prose_tokens": 48,
+      "n_label_tokens": 4,
+      "n_sections": 7,
+      "sec_counts": {
+        "H_A": 6,
+        "H_B": 3,
+        "P": 6,
+        "S": 12
+      }
+    },
+    {
+      "stem": "eol",
+      "anchor_source": "Pharma_Bridge_12",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 16,
+      "n_prose_tokens": 15,
+      "n_label_tokens": 7,
+      "n_sections": 5,
+      "sec_counts": {
+        "H_B": 2,
+        "P": 3,
+        "B": 2,
+        "S": 2
+      }
+    },
+    {
+      "stem": "eos",
+      "anchor_source": "Pharma_Bridge_12",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 37,
+      "n_prose_tokens": 51,
+      "n_label_tokens": 7,
+      "n_sections": 7,
+      "sec_counts": {
+        "H_A": 4,
+        "H_B": 6,
+        "P": 6,
+        "S": 7
+      }
+    },
+    {
+      "stem": "kam",
+      "anchor_source": "Pharma_Bridge_12",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 19,
+      "n_prose_tokens": 20,
+      "n_label_tokens": 1,
+      "n_sections": 6,
+      "sec_counts": {
+        "H_A": 4,
+        "H_B": 6,
+        "P": 2,
+        "B": 3,
+        "S": 4
+      }
+    },
+    {
+      "stem": "kee",
+      "anchor_source": "Pharma_Bridge_12",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 42,
+      "n_prose_tokens": 57,
+      "n_label_tokens": 3,
+      "n_sections": 7,
+      "sec_counts": {
+        "H_A": 9,
+        "H_B": 4,
+        "P": 12,
+        "B": 5,
+        "S": 21
+      }
+    },
+    {
+      "stem": "ld",
+      "anchor_source": "Pharma_Bridge_12",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 37,
+      "n_prose_tokens": 47,
+      "n_label_tokens": 1,
+      "n_sections": 6,
+      "sec_counts": {
+        "H_A": 7,
+        "H_B": 13,
+        "P": 7,
+        "B": 5,
+        "S": 9
+      }
+    },
+    {
+      "stem": "ock",
+      "anchor_source": "Pharma_Bridge_12",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 24,
+      "n_prose_tokens": 28,
+      "n_label_tokens": 2,
+      "n_sections": 7,
+      "sec_counts": {
+        "H_A": 5,
+        "H_B": 2,
+        "P": 9,
+        "S": 8
+      }
+    },
+    {
+      "stem": "oldam",
+      "anchor_source": "Pharma_Bridge_12",
+      "role_class": "CurA_Herbal_Pharma_Specialist",
+      "n_folios": 3,
+      "n_prose_tokens": 3,
+      "n_label_tokens": 1,
+      "n_sections": 2,
+      "sec_counts": {
+        "H_A": 1,
+        "P": 1
+      }
+    },
+    {
+      "stem": "ols",
+      "anchor_source": "Pharma_Bridge_12",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 23,
+      "n_prose_tokens": 20,
+      "n_label_tokens": 5,
+      "n_sections": 7,
+      "sec_counts": {
+        "H_A": 5,
+        "H_B": 2,
+        "P": 4,
+        "B": 2,
+        "S": 3
+      }
+    },
+    {
+      "stem": "or",
+      "anchor_source": "Pharma_Bridge_12",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 32,
+      "n_prose_tokens": 29,
+      "n_label_tokens": 8,
+      "n_sections": 6,
+      "sec_counts": {
+        "H_A": 12,
+        "P": 7,
+        "B": 2,
+        "S": 3
+      }
+    },
+    {
+      "stem": "pche",
+      "anchor_source": "Pharma_Bridge_12",
+      "role_class": "Universal_CrossCodex_Hub",
+      "n_folios": 31,
+      "n_prose_tokens": 42,
+      "n_label_tokens": 1,
+      "n_sections": 5,
+      "sec_counts": {
+        "H_A": 7,
+        "P": 4,
+        "B": 5,
+        "S": 23
+      }
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

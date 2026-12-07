@@ -1,5 +1,5 @@
 {
-  "version": "15.180.0",
+  "version": "15.181.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1131,6 +1131,9 @@
     "exp940_post_reset_plaintext_words": 0,
     "exp941_ms408_nondest_inflected_pct": 70.5,
     "exp942_3layer_probe_gates_passed": 6,
-    "exp943_300fig_plaintext_words": 0
+    "exp943_300fig_plaintext_words": 0,
+    "exp944_ms408_core18_prefix_varies_pct": 62.5,
+    "exp945_calibrated_metrics_matched": 7,
+    "exp946_universal_hub_anchors_n": 15
   }
 }

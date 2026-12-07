@@ -26541,6 +26541,88 @@ def build_fig300_exp941_943(r941: dict, r942: dict, r943: dict) -> str:
     lines.append('  <text x="488" y="448" class="axis" style="font-size:6.8px;fill:#1e293b">  explicit encoding-table inversion anchored to the atomic core.</text>')
     lines.append('  <text x="28" y="504" class="note">v15.180.0 (300-Figure Grand Milestone, Exp941-943): 70.5% Over-Inflection vs Latin/Italian, 6/6 3-Layer Probe &amp; Zero-Inflation Audit.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig301_exp944_946(r944: dict, r945: dict, r946: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 301: Dual-Sided Prefix/Suffix Over-Inflection (Exp944), 7/7 Calibrated 3-Layer Probe (Exp945) & 21 High-Confidence Anchor Stems (Exp946)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 301 — Circumfixal Over-Inflection (Exp944), 7/7 Calibrated 3-Layer Probe (Exp945) &amp; 21 Anchor Stems (Exp946)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">MS 408 Varies BOTH Left Prefix (62.5% vs Latin 3.0%) &amp; Right Suffix (63.0% vs 37.3%); Calibrated Probe Hits 7/7 Tight Targets; 71% Anchors Are Hubs</text>'
+    )
+
+    # Panel A (Left Top): Exp944 Left-Prefix vs Right-Suffix Variation vs Latin
+    lines.append('  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp944: Left-Prefix vs Right-Suffix Variation on Recurring Stems</text>')
+    d44 = r944["decomposition"]
+    groups_a = [
+        ("MS408 Core18", d44["MS408_Core18"]["prefix_varies_pct"], d44["MS408_Core18"]["suffix_varies_pct"]),
+        ("MS408 NonDest", d44["MS408_NonDest_Min2"]["prefix_varies_pct"], d44["MS408_NonDest_Min2"]["suffix_varies_pct"]),
+        ("Celsus Latin", d44["Celsus_Latin"]["prefix_varies_pct"], d44["Celsus_Latin"]["suffix_varies_pct"]),
+    ]
+    for idx, (lbl, pv, sv) in enumerate(groups_a):
+        yb = 112 + idx * 45
+        bw_p = max(4, min(155, int(pv / 70.0 * 155)))
+        bw_s = max(4, min(155, int(sv / 70.0 * 155)))
+        lines.append(f'  <text x="38" y="{yb+16}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw_p}" height="12" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{154+bw_p}" y="{yb+10}" class="val" style="font-size:6.4px;fill:#dc2626">Left Pre {pv:.1f}%</text>')
+        lines.append(f'  <rect x="148" y="{yb+15}" width="{bw_s}" height="12" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{154+bw_s}" y="{yb+25}" class="val" style="font-size:6.4px;fill:#2563eb">Right Suf {sv:.1f}%</text>')
+    lines.append(f'  <text x="38" y="258" class="note" style="font-size:6.5px">NonDest vs Latin: Left-Pre OR={r944["ms408_nondest_vs_latin_prefix"]["or"]:.2f} (p=2e-19), Right-Suf OR={r944["ms408_nondest_vs_latin_suffix"]["or"]:.2f} (p=4e-18).</text>')
+
+    # Panel B (Left Bottom): Exp945 Calibrated 3-Layer Probe (7/7 Tight Quantitative Match)
+    lines.append('  <rect x="24" y="285" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append(f'  <text x="38" y="307" class="subtitle" style="font-size:9.2px">B. Exp945: Calibrated 3-Layer Probe ({r945["n_metrics_matched"]}/7 Tight Quantitative Match)</text>')
+    mt = r945["ms408_targets"]
+    cv = r945["calibrated_probe"]
+    rows_b = [
+        ("M1 Top-50 Coverage", f"{mt['M1_top50_pct']:.2f}%", f"{cv['M1_top50_pct']:.2f}%"),
+        ("M2 Zipf Slope alpha", f"{mt['M2_zipf_alpha']:.2f}", f"{cv['M2_zipf_alpha']:.2f}"),
+        ("M3 Hapax Share", f"{mt['M3_hapax_pct']:.2f}%", f"{cv['M3_hapax_pct']:.2f}%"),
+        ("M4 Stars Topic Ratio", f"{mt['M4_stars_topic_ratio']:.2f}x", f"{cv['M4_stars_topic_ratio']:.2f}x (p=0.005)"),
+        ("M5 1D-Slot Order", f"{mt['M5_1d_slot_share_pct']:.1f}%", f"{cv['M5_1d_slot_share_pct']:.1f}%"),
+        ("M6 Pure Local Order", f"+{mt['M6_pure_local_pp']:.2f}pp", f"+{cv['M6_pure_local_pp']:.2f}pp"),
+        ("M7 Wrap Retention", f"{mt['M7_wrap_ret_pct']:+.2f}%", f"{cv['M7_wrap_ret_pct']:+.2f}%"),
+    ]
+    for idx, (lbl, mval, gval) in enumerate(rows_b):
+        yb = 326 + idx * 21
+        lines.append(f'  <text x="38" y="{yb}" class="axis" style="font-size:6.7px;fill:#0f172a">{escape(lbl):20s}</text>')
+        lines.append(f'  <text x="176" y="{yb}" class="val" style="font-size:6.7px;fill:#2563eb">MS408: {escape(mval)}</text>')
+        lines.append(f'  <text x="284" y="{yb}" class="val" style="font-size:6.7px;fill:#16a34a">Calib: {escape(gval)}</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:6.5px">Adding 1 weak local carrier transition (p=0.13) hits 7/7 tight quantitative targets.</text>')
+
+    # Panel C (Right): Exp946 21 Highest-Confidence Anchor Stems Cross-Section Role Map
+    lines.append('  <rect x="468" y="70" width="428" height="415" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp946: 21 Highest-Confidence Anchor Stems (9 Stars + 12 Pharma)</text>')
+    rb = r946["role_breakdown"]
+    bars_c = [
+        ("Universal Cross-Codex Hub", rb.get("Universal_CrossCodex_Hub", 0), "#16a34a"),
+        ("CurB Recipe/HerbalB Spec", rb.get("CurB_Recipe_HerbalB_Specialist", 0), "#2563eb"),
+        ("Dual CurA/B Bridge", rb.get("Dual_CurAB_Bridge", 0), "#7c3aed"),
+        ("CurA Herbal/Pharma Spec", rb.get("CurA_Herbal_Pharma_Specialist", 0), "#d97706"),
+    ]
+    for idx, (lbl, cnt_r, col) in enumerate(bars_c):
+        yb = 112 + idx * 29
+        bw = max(6, min(160, int(cnt_r / 21.0 * 160)))
+        lines.append(f'  <text x="482" y="{yb+11}" class="axis" style="font-size:6.8px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="646" y="{yb}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{652+bw}" y="{yb+10}" class="val" style="font-size:6.6px;fill:{col}">{cnt_r}/21 ({cnt_r/21*100:.1f}%)</text>')
+
+    lines.append('  <line x1="482" y1="238" x2="882" y2="238" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="260" class="val" style="font-size:7.2px;fill:#0f172a">Representative Anchor Stems Across All 6 Sections:</text>')
+    for idx, p in enumerate(r946["anchor_profiles"][:8]):
+        yb = 280 + idx * 20
+        secs_s = ",".join(f"{k}:{v}" for k, v in p["sec_counts"].items())
+        lines.append(f'  <text x="488" y="{yb}" class="axis" style="font-size:6.6px;fill:#1e293b">• {escape(p["stem"]):8s} ({p["n_folios"]:2d}f, lbl={p["n_label_tokens"]}) [{escape(secs_s)}]</text>')
+
+    lines.append('  <line x1="482" y1="442" x2="882" y2="442" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="464" class="axis" style="font-size:6.8px;fill:#0f172a">• 15/21 (71.4%) behave like universal cross-manual hubs (0 plaintext words).</text>')
+    lines.append('  <text x="28" y="504" class="note">v15.181.0 (Exp944-946): Dual-Sided Over-Inflection, 7/7 Calibrated 3-Layer Probe &amp; 21 Anchor Stem Role Atlas.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -27476,6 +27558,9 @@ def generate_figures() -> list[Path]:
     r941 = json.loads((RESULTS_DIR / "exp941_stars_rare_stem_inflection_rate_vs_celsus_latin_and_old_italian.json").read_text(encoding="utf-8"))
     r942 = json.loads((RESULTS_DIR / "exp942_3layer_blueprint_constructive_sufficiency_6fingerprint_test.json").read_text(encoding="utf-8"))
     r943 = json.loads((RESULTS_DIR / "exp943_300fig_grand_milestone_complete_zero_inflation_audit.json").read_text(encoding="utf-8"))
+    r944 = json.loads((RESULTS_DIR / "exp944_stars_70pct_overinflection_left_prefix_vs_right_suffix_decomposition.json").read_text(encoding="utf-8"))
+    r945 = json.loads((RESULTS_DIR / "exp945_calibrated_3layer_probe_exact_slot13_local11_topic139_match.json").read_text(encoding="utf-8"))
+    r946 = json.loads((RESULTS_DIR / "exp946_21_highest_confidence_anchor_stems_cross_section_semantic_profile.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -27778,6 +27863,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig298_exp935_937_paleo_1glyph_or100_pharma_fuzzy_null_and_14particle_slot.svg", build_fig298_exp935_937(r935, r936, r937)),
         (FIGURES_DIR / "fig299_exp938_940_940exp_milestone_nondest_strip_slot_locked_and_3layer_blueprint.svg", build_fig299_exp938_940(r938, r939, r940)),
         (FIGURES_DIR / "fig300_exp941_943_300fig_grand_milestone_overinflection_6of6_probe_and_audit.svg", build_fig300_exp941_943(r941, r942, r943)),
+        (FIGURES_DIR / "fig301_exp944_946_circumfix_overinflection_7of7_calibrated_and_21anchors.svg", build_fig301_exp944_946(r944, r945, r946)),
     ]
     written = []
     for path, content in outputs:

@@ -851,6 +851,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r938 = load("exp938_nondestructive_min2glyph_strip_zipf_and_word_order_recheck.json")
     r941 = load("exp941_stars_rare_stem_inflection_rate_vs_celsus_latin_and_old_italian.json")
     r942 = load("exp942_3layer_blueprint_constructive_sufficiency_6fingerprint_test.json")
+    r944 = load("exp944_stars_70pct_overinflection_left_prefix_vs_right_suffix_decomposition.json")
+    r945 = load("exp945_calibrated_3layer_probe_exact_slot13_local11_topic139_match.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2465,6 +2467,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp941_ms408_overinflection_vs_latin_fisher", "positive_claim", float(r941["ms408_nondest_vs_latin"]["p"])),
         ("exp941_ms408_overinflection_vs_italian_fisher", "positive_claim", float(r941["ms408_nondest_vs_italian"]["p"])),
         ("exp942_3layer_probe_stars_topic_perm", "positive_claim", float(r942["probe_stars_cohesion"]["perm_p"])),
+        ("exp944_ms408_left_prefix_overinflection_vs_latin", "positive_claim", float(r944["ms408_nondest_vs_latin_prefix"]["p"])),
+        ("exp944_ms408_right_suffix_overinflection_vs_latin", "positive_claim", float(r944["ms408_nondest_vs_latin_suffix"]["p"])),
+        ("exp945_calibrated_3layer_probe_topic_perm", "positive_claim", float(r945["probe_stars_cohesion"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -564,6 +564,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (938, 941, "derived_from", "[Hole L4-1] Stars same-folio rare-stem inflection rate (NonDest 70.5%, Core18 83.7%) vastly exceeds Celsus Latin (38.4%, OR=3.83, p=1.0e-27) & Old Italian (26.6%, OR=6.57, p=4.0e-45), confirming online re-wrapping"),
     (940, 942, "derived_from", "[Hole L3-1/L4-2] Zero-memorization 3-Layer constructive probe reproduces all 6/6 post-reset fingerprints simultaneously (Top-50 61.9%, Zipf a=1.39, Hapax 73.0%, Topic p=0.005, 1D-Slot 82.7%, Wrap -0.2%)"),
     (942, 943, "synthesizes", "[300-Figure Grand Milestone] Audits 943 experiments / 300 figures / 63 post-reset hole-attack experiments (0 historical plaintext words claimed)"),
+    (941, 944, "derived_from", "[Hole L4-1/L4-2] Dual-sided over-inflection: MS 408 varies BOTH Left Prefix (NonDest 17.9% OR=7.01; Core18 62.5% = 20.8x Latin 3.0%) & Right Suffix (63.0% vs Latin 37.3%, OR=2.85)"),
+    (942, 945, "derived_from", "[Hole L3-1/L4-2] Adding 1 weak local carrier transition (p=0.13) to the 3-Layer probe hits all 7/7 tight quantitative targets (Top-50 65.08%, Zipf 1.40, Topic 1.37x, Pure Local +10.51pp, Wrap -0.16%)"),
+    (929, 946, "derived_from", "[Hole L4-1/L4-2] Profiles all 21 highest-confidence anchor stems (9 Stars Atomic + 12 Pharma Bridges): 15/21 (71.4%) are universal cross-codex hubs (>=4 sections; 0 plaintext words claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

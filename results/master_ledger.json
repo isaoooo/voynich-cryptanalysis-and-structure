@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 943,
+  "n_experiments_indexed": 946,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -26466,6 +26466,74 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp943 ([300-Figure Grand Milestone Audit])",
       "headline": "Exp943 ([300-Figure Grand Milestone Audit]) Complete 943-Experiment / 300-Figure Zero-Inflation State of the Art",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 944,
+      "exp_id": "Exp944",
+      "script": "src/exp944_stars_70pct_overinflection_left_prefix_vs_right_suffix_decomposition.py",
+      "result_json": "results/exp944_stars_70pct_overinflection_left_prefix_vs_right_suffix_decomposition.json",
+      "figure": "Fig. 301",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp944_Stars_OverInflection_LeftPrefix_vs_RightSuffix_Decomposition",
+      "headline": "Exp944 ([Hole L4-1 / L4-2]): Left-Prefix vs Right-Suffix Decomposition of MS 408's 70.5%-83.7% Same-Folio Rare-Stem Over-Inflection (vs Celsus Latin)",
+      "fdr_tests": [
+        {
+          "test_id": "exp944_ms408_left_prefix_overinflection_vs_latin",
+          "role": "positive_claim",
+          "raw_p": 1.7665850216273524e-19,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp944_ms408_right_suffix_overinflection_vs_latin",
+          "role": "positive_claim",
+          "raw_p": 3.7740133342584484e-18,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 945,
+      "exp_id": "Exp945",
+      "script": "src/exp945_calibrated_3layer_probe_exact_slot13_local11_topic139_match.py",
+      "result_json": "results/exp945_calibrated_3layer_probe_exact_slot13_local11_topic139_match.json",
+      "figure": "Fig. 301",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp945_Calibrated_3Layer_Probe_Exact_7Metric_Match",
+      "headline": "Exp945 ([Hole L3-1 / L4-2]): Precision Calibration of the 3-Layer Constructive Probe — Matching MS 408's Exact (1D-Slot 13.4%, Pure Local +11.6pp, Topic 1.39x)",
+      "fdr_tests": [
+        {
+          "test_id": "exp945_calibrated_3layer_probe_topic_perm",
+          "role": "positive_claim",
+          "raw_p": 0.005,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 946,
+      "exp_id": "Exp946",
+      "script": "src/exp946_21_highest_confidence_anchor_stems_cross_section_semantic_profile.py",
+      "result_json": "results/exp946_21_highest_confidence_anchor_stems_cross_section_semantic_profile.json",
+      "figure": "Fig. 301",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp946_21_Highest_Confidence_Anchor_Stems_CrossSection_Profile",
+      "headline": "Exp946 ([Hole L4-1 / L4-2]): Cross-Section Structural Profile of MS 408's 21 Highest-Confidence Rare Anchor Stems (9 Stars Atomic + 12 Pharma Bridges)",
       "fdr_tests": []
     }
   ]

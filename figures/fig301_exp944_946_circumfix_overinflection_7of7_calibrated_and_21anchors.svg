@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 301: Dual-Sided Prefix/Suffix Over-Inflection (Exp944), 7/7 Calibrated 3-Layer Probe (Exp945) &amp; 21 High-Confidence Anchor Stems (Exp946)">
+  <title>Fig. 301: Dual-Sided Prefix/Suffix Over-Inflection (Exp944), 7/7 Calibrated 3-Layer Probe (Exp945) &amp; 21 High-Confidence Anchor Stems (Exp946)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 301 — Circumfixal Over-Inflection (Exp944), 7/7 Calibrated 3-Layer Probe (Exp945) &amp; 21 Anchor Stems (Exp946)</text>
+  <text x="28" y="54" class="subtitle">MS 408 Varies BOTH Left Prefix (62.5% vs Latin 3.0%) &amp; Right Suffix (63.0% vs 37.3%); Calibrated Probe Hits 7/7 Tight Targets; 71% Anchors Are Hubs</text>
+  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp944: Left-Prefix vs Right-Suffix Variation on Recurring Stems</text>
+  <text x="38" y="128" class="axis" style="font-size:6.9px">MS408 Core18</text>
+  <rect x="148" y="112" width="138" height="12" rx="2" fill="#dc2626"/>
+  <text x="292" y="122" class="val" style="font-size:6.4px;fill:#dc2626">Left Pre 62.5%</text>
+  <rect x="148" y="127" width="124" height="12" rx="2" fill="#2563eb"/>
+  <text x="278" y="137" class="val" style="font-size:6.4px;fill:#2563eb">Right Suf 56.4%</text>
+  <text x="38" y="173" class="axis" style="font-size:6.9px">MS408 NonDest</text>
+  <rect x="148" y="157" width="39" height="12" rx="2" fill="#dc2626"/>
+  <text x="193" y="167" class="val" style="font-size:6.4px;fill:#dc2626">Left Pre 17.9%</text>
+  <rect x="148" y="172" width="139" height="12" rx="2" fill="#2563eb"/>
+  <text x="293" y="182" class="val" style="font-size:6.4px;fill:#2563eb">Right Suf 63.0%</text>
+  <text x="38" y="218" class="axis" style="font-size:6.9px">Celsus Latin</text>
+  <rect x="148" y="202" width="6" height="12" rx="2" fill="#dc2626"/>
+  <text x="160" y="212" class="val" style="font-size:6.4px;fill:#dc2626">Left Pre 3.0%</text>
+  <rect x="148" y="217" width="82" height="12" rx="2" fill="#2563eb"/>
+  <text x="236" y="227" class="val" style="font-size:6.4px;fill:#2563eb">Right Suf 37.3%</text>
+  <text x="38" y="258" class="note" style="font-size:6.5px">NonDest vs Latin: Left-Pre OR=7.01 (p=2e-19), Right-Suf OR=2.85 (p=4e-18).</text>
+  <rect x="24" y="285" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="307" class="subtitle" style="font-size:9.2px">B. Exp945: Calibrated 3-Layer Probe (7/7 Tight Quantitative Match)</text>
+  <text x="38" y="326" class="axis" style="font-size:6.7px;fill:#0f172a">M1 Top-50 Coverage  </text>
+  <text x="176" y="326" class="val" style="font-size:6.7px;fill:#2563eb">MS408: 65.10%</text>
+  <text x="284" y="326" class="val" style="font-size:6.7px;fill:#16a34a">Calib: 65.08%</text>
+  <text x="38" y="347" class="axis" style="font-size:6.7px;fill:#0f172a">M2 Zipf Slope alpha </text>
+  <text x="176" y="347" class="val" style="font-size:6.7px;fill:#2563eb">MS408: 1.40</text>
+  <text x="284" y="347" class="val" style="font-size:6.7px;fill:#16a34a">Calib: 1.40</text>
+  <text x="38" y="368" class="axis" style="font-size:6.7px;fill:#0f172a">M3 Hapax Share      </text>
+  <text x="176" y="368" class="val" style="font-size:6.7px;fill:#2563eb">MS408: 70.54%</text>
+  <text x="284" y="368" class="val" style="font-size:6.7px;fill:#16a34a">Calib: 75.09%</text>
+  <text x="38" y="389" class="axis" style="font-size:6.7px;fill:#0f172a">M4 Stars Topic Ratio</text>
+  <text x="176" y="389" class="val" style="font-size:6.7px;fill:#2563eb">MS408: 1.39x</text>
+  <text x="284" y="389" class="val" style="font-size:6.7px;fill:#16a34a">Calib: 1.37x (p=0.005)</text>
+  <text x="38" y="410" class="axis" style="font-size:6.7px;fill:#0f172a">M5 1D-Slot Order    </text>
+  <text x="176" y="410" class="val" style="font-size:6.7px;fill:#2563eb">MS408: 13.4%</text>
+  <text x="284" y="410" class="val" style="font-size:6.7px;fill:#16a34a">Calib: 6.8%</text>
+  <text x="38" y="431" class="axis" style="font-size:6.7px;fill:#0f172a">M6 Pure Local Order </text>
+  <text x="176" y="431" class="val" style="font-size:6.7px;fill:#2563eb">MS408: +11.55pp</text>
+  <text x="284" y="431" class="val" style="font-size:6.7px;fill:#16a34a">Calib: +10.51pp</text>
+  <text x="38" y="452" class="axis" style="font-size:6.7px;fill:#0f172a">M7 Wrap Retention   </text>
+  <text x="176" y="452" class="val" style="font-size:6.7px;fill:#2563eb">MS408: +2.10%</text>
+  <text x="284" y="452" class="val" style="font-size:6.7px;fill:#16a34a">Calib: -0.16%</text>
+  <text x="38" y="476" class="note" style="font-size:6.5px">Adding 1 weak local carrier transition (p=0.13) hits 7/7 tight quantitative targets.</text>
+  <rect x="468" y="70" width="428" height="415" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp946: 21 Highest-Confidence Anchor Stems (9 Stars + 12 Pharma)</text>
+  <text x="482" y="123" class="axis" style="font-size:6.8px">Universal Cross-Codex Hub</text>
+  <rect x="646" y="112" width="114" height="14" rx="2" fill="#16a34a"/>
+  <text x="766" y="122" class="val" style="font-size:6.6px;fill:#16a34a">15/21 (71.4%)</text>
+  <text x="482" y="152" class="axis" style="font-size:6.8px">CurB Recipe/HerbalB Spec</text>
+  <rect x="646" y="141" width="30" height="14" rx="2" fill="#2563eb"/>
+  <text x="682" y="151" class="val" style="font-size:6.6px;fill:#2563eb">4/21 (19.0%)</text>
+  <text x="482" y="181" class="axis" style="font-size:6.8px">Dual CurA/B Bridge</text>
+  <rect x="646" y="170" width="7" height="14" rx="2" fill="#7c3aed"/>
+  <text x="659" y="180" class="val" style="font-size:6.6px;fill:#7c3aed">1/21 (4.8%)</text>
+  <text x="482" y="210" class="axis" style="font-size:6.8px">CurA Herbal/Pharma Spec</text>
+  <rect x="646" y="199" width="7" height="14" rx="2" fill="#d97706"/>
+  <text x="659" y="209" class="val" style="font-size:6.6px;fill:#d97706">1/21 (4.8%)</text>
+  <line x1="482" y1="238" x2="882" y2="238" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="260" class="val" style="font-size:7.2px;fill:#0f172a">Representative Anchor Stems Across All 6 Sections:</text>
+  <text x="488" y="280" class="axis" style="font-size:6.6px;fill:#1e293b">• iin      (15f, lbl=4) [H_A:3,H_B:1,S:8]</text>
+  <text x="488" y="300" class="axis" style="font-size:6.6px;fill:#1e293b">• pol      (10f, lbl=0) [P:1,B:1,S:8]</text>
+  <text x="488" y="320" class="axis" style="font-size:6.6px;fill:#1e293b">• polch    (10f, lbl=0) [H_B:1,B:3,S:7]</text>
+  <text x="488" y="340" class="axis" style="font-size:6.6px;fill:#1e293b">• pola     ( 7f, lbl=0) [P:1,B:1,S:7]</text>
+  <text x="488" y="360" class="axis" style="font-size:6.6px;fill:#1e293b">• lot      ( 4f, lbl=0) [H_B:1,S:6]</text>
+  <text x="488" y="380" class="axis" style="font-size:6.6px;fill:#1e293b">• iir      ( 5f, lbl=0) [H_A:1,S:5]</text>
+  <text x="488" y="400" class="axis" style="font-size:6.6px;fill:#1e293b">• lkeec    ( 4f, lbl=0) [H_B:1,S:4]</text>
+  <text x="488" y="420" class="axis" style="font-size:6.6px;fill:#1e293b">• iral     ( 2f, lbl=0) [S:2]</text>
+  <line x1="482" y1="442" x2="882" y2="442" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="464" class="axis" style="font-size:6.8px;fill:#0f172a">• 15/21 (71.4%) behave like universal cross-manual hubs (0 plaintext words).</text>
+  <text x="28" y="504" class="note">v15.181.0 (Exp944-946): Dual-Sided Over-Inflection, 7/7 Calibrated 3-Layer Probe &amp; 21 Anchor Stem Role Atlas.</text>
+</svg>

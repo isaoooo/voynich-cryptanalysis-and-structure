@@ -1,0 +1,47 @@
+{
+  "experiment": "Exp944_Stars_OverInflection_LeftPrefix_vs_RightSuffix_Decomposition",
+  "decomposition": {
+    "MS408_NonDest_Min2": {
+      "n_instances": 413,
+      "prefix_varies_n": 74,
+      "prefix_varies_pct": 17.9,
+      "suffix_varies_n": 260,
+      "suffix_varies_pct": 63.0,
+      "both_vary_pct": 10.4,
+      "prefix_only_pct": 7.5,
+      "suffix_only_pct": 52.5,
+      "neither_varies_pct": 29.5
+    },
+    "MS408_Core18": {
+      "n_instances": 264,
+      "prefix_varies_n": 165,
+      "prefix_varies_pct": 62.5,
+      "suffix_varies_n": 149,
+      "suffix_varies_pct": 56.4,
+      "both_vary_pct": 35.2,
+      "prefix_only_pct": 27.3,
+      "suffix_only_pct": 21.2,
+      "neither_varies_pct": 16.3
+    },
+    "Celsus_Latin": {
+      "n_instances": 927,
+      "prefix_varies_n": 28,
+      "prefix_varies_pct": 3.0,
+      "suffix_varies_n": 346,
+      "suffix_varies_pct": 37.3,
+      "both_vary_pct": 1.9,
+      "prefix_only_pct": 1.1,
+      "suffix_only_pct": 35.4,
+      "neither_varies_pct": 61.6
+    }
+  },
+  "ms408_nondest_vs_latin_prefix": {
+    "or": 7.01,
+    "p": 1.7665850216273524e-19
+  },
+  "ms408_nondest_vs_latin_suffix": {
+    "or": 2.85,
+    "p": 3.7740133342584484e-18
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -821,6 +821,9 @@ def sync_paper_numbers() -> Path:
     r941 = load("exp941_stars_rare_stem_inflection_rate_vs_celsus_latin_and_old_italian.json")
     r942 = load("exp942_3layer_blueprint_constructive_sufficiency_6fingerprint_test.json")
     r943 = load("exp943_300fig_grand_milestone_complete_zero_inflation_audit.json")
+    r944 = load("exp944_stars_70pct_overinflection_left_prefix_vs_right_suffix_decomposition.json")
+    r945 = load("exp945_calibrated_3layer_probe_exact_slot13_local11_topic139_match.json")
+    r946 = load("exp946_21_highest_confidence_anchor_stems_cross_section_semantic_profile.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1809,6 +1812,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineFourOneInflectPct}}{{{r941['comparisons']['MS408_Stars_NonDest_Min2']['inflected_ge2_pct']:.1f}}}",
         f"\\newcommand{{\\ExpNineFourTwoGates}}{{{r942['n_gates_passed']}}}",
         f"\\newcommand{{\\ExpNineFourThreePlaintext}}{{{r943['historical_plaintext_words_claimed']}}}",
+        f"\\newcommand{{\\ExpNineFourFourCorePrePct}}{{{r944['decomposition']['MS408_Core18']['prefix_varies_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineFourFiveMatched}}{{{r945['n_metrics_matched']}}}",
+        f"\\newcommand{{\\ExpNineFourSixHubs}}{{{r946['role_breakdown'].get('Universal_CrossCodex_Hub', 0)}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)
