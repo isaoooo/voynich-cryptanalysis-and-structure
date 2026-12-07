@@ -806,6 +806,9 @@ def sync_paper_numbers() -> Path:
     r926 = load("exp926_rare_lev2plus_compound_decomposition_and_stars_cohesion_survival.json")
     r927 = load("exp927_stars_leaf_cohesion_header_edge_vs_strict_interior_body_test.json")
     r928 = load("exp928_within_folio_25pct_core_seam_unstripped_affix_vs_top50_carrier_test.json")
+    r929 = load("exp929_stars_393x_atomic_rare_stems_inventory_and_cross_section_comparison.json")
+    r930 = load("exp930_930exp_milestone_atomic_vs_compound_across_pharma_and_herbalA_anchors.json")
+    r931 = load("exp931_top50_carrier_core_directed_transition_grammar_and_asymmetry.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1779,6 +1782,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineTwoSixAtomicRatio}}{{{r926['stars_cohesion_by_class']['Strictly_Atomic_NonComp']['ratio']:.2f}}}",
         f"\\newcommand{{\\ExpNineTwoSevenInteriorRatio}}{{{r927['slot_stratified_cohesion']['04_Strict_Interior_Body']['ratio']:.2f}}}",
         f"\\newcommand{{\\ExpNineTwoEightTopFiftyMI}}{{{r928['within_folio_ablations']['02_Core18_Top50_Only']['pct_of_raw_wf_mi']:.1f}}}",
+        f"\\newcommand{{\\ExpNineTwoNineAtomicOtherPct}}{{{r929['atomic_shared_summary']['other_prose_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineThreeZeroPharmaAtomicPct}}{{{r930['four_domain_label_composition']['Pharma_LfLc']['Rare_Atomic_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineThreeOneTopFiftyAsym}}{{{r931['ms408_top50_antisymmetry']['excess_pp']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

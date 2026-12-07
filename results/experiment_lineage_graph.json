@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 928,
-  "n_edges": 1375,
+  "n_nodes": 931,
+  "n_edges": 1380,
   "status_counts": {
     "refuted": 47,
-    "supported": 780,
+    "supported": 783,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1069,
+    "derived_from": 1072,
     "refutes": 22,
-    "synthesizes": 242,
+    "synthesizes": 244,
     "narrows": 42
   },
   "theme_labels_ja": {
@@ -30116,6 +30116,11 @@
           "exp_id": "Exp891",
           "exp_num": 891,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp930",
+          "exp_num": 930,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -30293,6 +30298,11 @@
           "exp_id": "Exp897",
           "exp_num": 897,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp930",
+          "exp_num": 930,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -31428,7 +31438,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp929",
+          "exp_num": 929,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp930",
+          "exp_num": 930,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp927",
@@ -31471,6 +31492,91 @@
         {
           "exp_id": "Exp923",
           "exp_num": 923,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp931",
+          "exp_num": 931,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp929",
+      "exp_num": 929,
+      "title": "Exp929_Stars_393x_Atomic_Rare_Stems_Inventory_and_CrossSection",
+      "headline": "Exp929 ([Hole L4-1]): Complete Inventory & Cross-Section Anatomy of Stars' 3.933x Strictly Atomic Rare Core Stems vs Top-100 Compound Rare Stems",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 296",
+      "script": "src/exp929_stars_393x_atomic_rare_stems_inventory_and_cross_section_comparison.py",
+      "parents": [
+        {
+          "exp_id": "Exp926",
+          "exp_num": 926,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp930",
+      "exp_num": 930,
+      "title": "Exp930_930Exp_Milestone_Atomic_vs_Compound_Pharma_HerbalA_Labels",
+      "headline": "Exp930 ([930-Experiment Milestone — Hole L4-1 / L2-1 / L2-2]) Atomic vs Top-100 Compound Split Across Pharma Label Bridges, Herbal-A P0_w0",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 296",
+      "script": "src/exp930_930exp_milestone_atomic_vs_compound_across_pharma_and_herbalA_anchors.py",
+      "parents": [
+        {
+          "exp_id": "Exp884",
+          "exp_num": 884,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp890",
+          "exp_num": 890,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp926",
+          "exp_num": 926,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp931",
+      "exp_num": 931,
+      "title": "Exp931_Top50_Carrier_Core_Directed_Transition_Grammar",
+      "headline": "Exp931 ([Hole L4-2 / L3-1]): Directedness & Finite-State Asymmetry of MS 408's Top-50 -> Top-50 Carrier Core Transition Graph vs Celsus Latin Top-50 Stems",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 296",
+      "script": "src/exp931_top50_carrier_core_directed_transition_grammar_and_asymmetry.py",
+      "parents": [
+        {
+          "exp_id": "Exp928",
+          "exp_num": 928,
           "relation": "derived_from"
         }
       ],
@@ -43431,6 +43537,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp884",
+      "target": "Exp930",
+      "source_num": 884,
+      "target_num": 930,
+      "relation": "synthesizes",
+      "note": "Cited in Exp930 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp886",
       "target": "Exp892",
       "source_num": 886,
@@ -43482,6 +43597,15 @@
       "target_num": 897,
       "relation": "derived_from",
       "note": "Cited in Exp897 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp890",
+      "target": "Exp930",
+      "source_num": 890,
+      "target_num": 930,
+      "relation": "synthesizes",
+      "note": "Cited in Exp930 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -43851,6 +43975,33 @@
       "target_num": 927,
       "relation": "derived_from",
       "note": "[Hole L4-1] Deleting 100% of Line 0, W_0 & W_last still leaves 1.541x (p=0.0033) Stars topic cohesion strictly in interior body words, plus cross-slot Edge(Pi)<->Interior(Pj) bridging (1.310x, p=0.0066)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp926",
+      "target": "Exp929",
+      "source_num": 926,
+      "target_num": 929,
+      "relation": "derived_from",
+      "note": "[Hole L4-1] Inventories Stars 9 folio-shared strictly atomic rare stems (iin, pol, polch, pola, lot, iir, lkeec...): 77.8% (7/9) exist in other sections (OR=14.28, p=3.5e-4) & 88.9% inflect",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp926",
+      "target": "Exp930",
+      "source_num": 926,
+      "target_num": 930,
+      "relation": "derived_from",
+      "note": "[930-Exp Milestone] All 4 physical diagram label domains surge 2.5-5.8x in Rare_Atomic stems (Pharma 27.4%, Herbal-A P0_w0 40.2% OR=11.72), while Pharma local bridge (1.71x) is strictly Rare_Lev1 (Atomic=0.0% NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp928",
+      "target": "Exp931",
+      "source_num": 928,
+      "target_num": 931,
+      "relation": "derived_from",
+      "note": "[Hole L4-2/L3-1] Top-50 bare-core transition graph is genuinely directed L->R (+10.42pp, z=+21.5; r->i 77%, s->i 82%, i->m 100%) with wrap NULL (p=0.098), yet 4.7x weaker than Latin Top-50 (+48.63pp)",
       "evidence_source": "curated"
     }
   ]

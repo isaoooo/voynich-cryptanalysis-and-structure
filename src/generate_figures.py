@@ -26150,6 +26150,88 @@ def build_fig295_exp926_928(r926: dict, r927: dict, r928: dict) -> str:
     lines.append('  <text x="482" y="462" class="axis" style="font-size:6.8px;fill:#0f172a">• Driven by -r/-s-&gt;i- (2.6-3.1x) &amp; -e-&gt;e- (0 plaintext words claimed).</text>')
     lines.append('  <text x="28" y="504" class="note">v15.175.0 (Exp926-928): 35x Compound Rate + 3.93x Atomic Topic, Strict Interior 1.54x &amp; True Top-50 Carrier Seam.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig296_exp929_931(r929: dict, r930: dict, r931: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 296 (930-Exp Milestone): Stars Atomic 77.8% Cross-Section (Exp929), 4-Domain Label Atomic Surge (Exp930) & Top-50 Directed Core (Exp931)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 296 (930-Exp Milestone) — Stars Atomic Stems (Exp929), 4-Domain Label Atomic Map (Exp930) &amp; Top-50 Directedness (Exp931)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">Stars Shared Atomic Stems Hit 77.8% Cross-Section (OR=14.3); Labels Surge 2.5-5.8x in Atomic Core; Top-50 Core Is Directed Yet 4.7x Below Latin</text>'
+    )
+
+    # Panel A (Left Top): Exp929 Stars Atomic Shared vs Unshared Cross-Section & Inflection
+    lines.append('  <rect x="24" y="70" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp929: Stars 3.93x Atomic Shared Stems (n=9) vs Unshared (n=442)</text>')
+    sa = r929["atomic_shared_summary"]
+    sc = r929["compound_shared_summary"]
+    su = r929["atomic_unshared_summary"]
+    bars_a = [
+        ("Atomic Shared (n=9)", sa["other_prose_pct"], f"Inflect {sa['same_folio_inflected_pct']:.0f}%", "#16a34a"),
+        ("Compound Shared (n=24)", sc["other_prose_pct"], f"Inflect {sc['same_folio_inflected_pct']:.0f}%", "#2563eb"),
+        ("Atomic Unshared (n=442)", su["other_prose_pct"], "Stars-only ctrl", "#64748b"),
+    ]
+    for idx, (lbl, pct, note, col) in enumerate(bars_a):
+        yb = 110 + idx * 34
+        bw = max(6, min(160, int(pct / 100.0 * 160)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="172" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{178+bw}" y="{yb+11}" class="val" style="font-size:6.6px;fill:{col}">{pct:.1f}% OtherSec ({escape(note)})</text>')
+    lines.append('  <text x="38" y="228" class="axis" style="font-size:6.8px;fill:#0f172a">Examples: iin (f105r/107r), pol (f111v/112v), pola (f113v 4p), lot (f103r 4p)</text>')
+    lines.append(f'  <text x="38" y="250" class="note" style="font-size:6.6px">Shared vs Unshared Atomic Cross-Section OR={r929["atomic_shared_vs_unshared_other_prose"]["or"]:.2f} (p={r929["atomic_shared_vs_unshared_other_prose"]["p"]:.1e}).</text>')
+
+    # Panel B (Left Bottom): Exp930 4-Domain Physical Labels & Herbal-A P0_w0 Atomic Share
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="302" class="subtitle" style="font-size:9.2px">B. Exp930: Rare_Atomic Share Across Prose, Labels &amp; Herbal-A P0_w0</text>')
+    lm = r930["four_domain_label_composition"]
+    hp = r930["herbalA_p0w0_vs_body"]
+    pb = r930["pharma_label_to_prose_bridge"]
+    bars_b = [
+        ("All Prose (n=34,826)", lm["All_Prose"]["Rare_Atomic_pct"], "#64748b"),
+        ("Balneo @Ln/@Lt", lm["Balneo_LnLt"]["Rare_Atomic_pct"], "#0284c7"),
+        ("Astro/Cosmo @L", lm["AstroCosmo_L"]["Rare_Atomic_pct"], "#2563eb"),
+        ("Zodiac @Lz", lm["Zodiac_Lz"]["Rare_Atomic_pct"], "#7c3aed"),
+        ("Pharma @Lf/@Lc", lm["Pharma_LfLc"]["Rare_Atomic_pct"], "#d97706"),
+        ("Herbal-A P0_w0", hp["Rare_Atomic"]["p0w0_pct"], "#dc2626"),
+    ]
+    for idx, (lbl, pct, col) in enumerate(bars_b):
+        yb = 316 + idx * 23
+        bw = max(6, min(185, int(pct / 45.0 * 185)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.8px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="162" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{168+bw}" y="{yb+10}" class="val" style="font-size:6.5px;fill:{col}">{pct:.1f}% Atomic</text>')
+    lines.append(f'  <text x="38" y="472" class="note" style="font-size:6.5px">Pharma local bridge is Lev1 ({pb["Rare_Lev1"]["ratio"]:.2f}x, p={pb["Rare_Lev1"]["fisher_p"]:.3f}); Atomic labels=0.0% in Pharma prose!</text>')
+
+    # Panel C (Right): Exp931 Top-50 Carrier Core Directedness vs Celsus Latin
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp931: Top-50 Bare-Core Directedness vs Celsus Latin Top-50</text>')
+    ma = r931["ms408_top50_antisymmetry"]
+    la = r931["latin_top50_antisymmetry"]
+    mi = r931["ms408_top50_stem_mi"]
+    bw_m = max(6, min(175, int(ma["excess_pp"] / 55.0 * 175)))
+    bw_l = max(6, min(175, int(la["excess_pp"] / 55.0 * 175)))
+    lines.append('  <text x="482" y="118" class="val" style="font-size:7.2px;fill:#0f172a">Within-Line Bigram Antisymmetry (Excess Above Shuffle):</text>')
+    lines.append('  <text x="488" y="142" class="axis" style="font-size:7.0px">MS 408 Top-50</text>')
+    lines.append(f'  <rect x="596" y="130" width="{bw_m}" height="16" rx="2" fill="#2563eb"/>')
+    lines.append(f'  <text x="{602+bw_m}" y="142" class="val" style="font-size:6.8px;fill:#2563eb">+{ma["excess_pp"]:.2f}pp (z={ma["z"]:+.1f})</text>')
+    lines.append('  <text x="488" y="168" class="axis" style="font-size:7.0px">Latin Top-50</text>')
+    lines.append(f'  <rect x="596" y="156" width="{bw_l}" height="16" rx="2" fill="#16a34a"/>')
+    lines.append(f'  <text x="{602+bw_l}" y="168" class="val" style="font-size:6.8px;fill:#16a34a">+{la["excess_pp"]:.2f}pp (z={la["z"]:+.1f})</text>')
+
+    lines.append('  <line x1="482" y1="192" x2="882" y2="192" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="214" class="val" style="font-size:7.2px;fill:#0f172a">Top-8 Most Strongly Directed MS 408 Top-50 Core Bigrams:</text>')
+    for idx, row in enumerate(r931["top_directed_pairs"][:8]):
+        yb = 234 + idx * 21
+        lines.append(f'  <text x="490" y="{yb}" class="axis" style="font-size:6.8px;fill:#1e293b">• {escape(row["pair"]):10s} {row["fwd"]:3d} vs {row["rev"]:3d} ({row["fwd_pct"]:5.1f}%, {row["ratio"]:4.1f}x, p={row["binom_p"]:.1e})</text>')
+
+    lines.append('  <line x1="482" y1="408" x2="882" y2="408" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="430" class="axis" style="font-size:6.8px;fill:#0f172a">• 50x50 Stem WF-InLine MI={mi["inline"]["wf_excess_mi"]:.4f}b (z={mi["inline"]["wf_z"]:+.1f}) vs Wrap p={mi["wrap"]["wf_p"]:.3f} NULL.</text>')
+    lines.append('  <text x="482" y="448" class="axis" style="font-size:6.8px;fill:#0f172a">• Real L-&gt;R carrier grammar (+10.4pp), yet 4.7x weaker than Latin (0 words).</text>')
+    lines.append('  <text x="28" y="504" class="note">v15.176.0 (930-Exp Milestone, Exp929-931): Atomic 77.8% Cross-Section, 4-Domain Label Atomic Surge &amp; Top-50 Directed Core.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -27070,6 +27152,9 @@ def generate_figures() -> list[Path]:
     r926 = json.loads((RESULTS_DIR / "exp926_rare_lev2plus_compound_decomposition_and_stars_cohesion_survival.json").read_text(encoding="utf-8"))
     r927 = json.loads((RESULTS_DIR / "exp927_stars_leaf_cohesion_header_edge_vs_strict_interior_body_test.json").read_text(encoding="utf-8"))
     r928 = json.loads((RESULTS_DIR / "exp928_within_folio_25pct_core_seam_unstripped_affix_vs_top50_carrier_test.json").read_text(encoding="utf-8"))
+    r929 = json.loads((RESULTS_DIR / "exp929_stars_393x_atomic_rare_stems_inventory_and_cross_section_comparison.json").read_text(encoding="utf-8"))
+    r930 = json.loads((RESULTS_DIR / "exp930_930exp_milestone_atomic_vs_compound_across_pharma_and_herbalA_anchors.json").read_text(encoding="utf-8"))
+    r931 = json.loads((RESULTS_DIR / "exp931_top50_carrier_core_directed_transition_grammar_and_asymmetry.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -27367,6 +27452,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig293_exp920_922_920exp_milestone_residual_seam_core_zipf_and_layer4_wall.svg", build_fig293_exp920_922(r920, r921, r922)),
         (FIGURES_DIR / "fig294_exp923_925_wf_core_reset_bimodal_slot_split_and_encoding_showdown.svg", build_fig294_exp923_925(r923, r924, r925)),
         (FIGURES_DIR / "fig295_exp926_928_atomic_393x_interior_154x_and_top50_core_seam.svg", build_fig295_exp926_928(r926, r927, r928)),
+        (FIGURES_DIR / "fig296_exp929_931_930exp_milestone_atomic_inventory_label_map_and_top50_directed.svg", build_fig296_exp929_931(r929, r930, r931)),
     ]
     written = []
     for path, content in outputs:

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 928,
+  "n_experiments_indexed": 931,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -26128,6 +26128,87 @@
       "title": "Exp928_WithinFolio_25pct_Core_Seam_Affix_vs_Top50_Carrier",
       "headline": "Exp928 ([Hole L4-2 / L3-1]): Dissecting Exp923's Within-Folio 25.1% Pure-Core Seam MI — Residual Affixes vs True Top-50 Carrier-to-Carrier Coupling",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 929,
+      "exp_id": "Exp929",
+      "script": "src/exp929_stars_393x_atomic_rare_stems_inventory_and_cross_section_comparison.py",
+      "result_json": "results/exp929_stars_393x_atomic_rare_stems_inventory_and_cross_section_comparison.json",
+      "figure": "Fig. 296",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp929_Stars_393x_Atomic_Rare_Stems_Inventory_and_CrossSection",
+      "headline": "Exp929 ([Hole L4-1]): Complete Inventory & Cross-Section Anatomy of Stars' 3.933x Strictly Atomic Rare Core Stems vs Top-100 Compound Rare Stems",
+      "fdr_tests": [
+        {
+          "test_id": "exp929_stars_atomic_shared_other_prose_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0003521248655375563,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 930,
+      "exp_id": "Exp930",
+      "script": "src/exp930_930exp_milestone_atomic_vs_compound_across_pharma_and_herbalA_anchors.py",
+      "result_json": "results/exp930_930exp_milestone_atomic_vs_compound_across_pharma_and_herbalA_anchors.json",
+      "figure": "Fig. 296",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp930_930Exp_Milestone_Atomic_vs_Compound_Pharma_HerbalA_Labels",
+      "headline": "Exp930 ([930-Experiment Milestone — Hole L4-1 / L2-1 / L2-2]) Atomic vs Top-100 Compound Split Across Pharma Label Bridges, Herbal-A P0_w0",
+      "fdr_tests": [
+        {
+          "test_id": "exp930_pharma_lev1_bridge_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.02837,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp930_pharma_atomic_bridge_null",
+          "role": "null_control",
+          "raw_p": 1.0,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp930_herbalA_p0w0_atomic_fisher",
+          "role": "positive_claim",
+          "raw_p": 3.407240104085736e-41,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 931,
+      "exp_id": "Exp931",
+      "script": "src/exp931_top50_carrier_core_directed_transition_grammar_and_asymmetry.py",
+      "result_json": "results/exp931_top50_carrier_core_directed_transition_grammar_and_asymmetry.json",
+      "figure": "Fig. 296",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp931_Top50_Carrier_Core_Directed_Transition_Grammar",
+      "headline": "Exp931 ([Hole L4-2 / L3-1]): Directedness & Finite-State Asymmetry of MS 408's Top-50 -> Top-50 Carrier Core Transition Graph vs Celsus Latin Top-50 Stems",
+      "fdr_tests": [
+        {
+          "test_id": "exp931_top50_r_to_i_binom",
+          "role": "positive_claim",
+          "raw_p": 2.3501184320480395e-21,
+          "survives_fdr_005": true
+        }
+      ]
     }
   ]
 }

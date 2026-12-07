@@ -1,0 +1,193 @@
+{
+  "experiment": "Exp929_Stars_393x_Atomic_Rare_Stems_Inventory_and_CrossSection",
+  "atomic_shared_summary": {
+    "n_stems": 9,
+    "other_prose_n": 7,
+    "other_prose_pct": 77.8,
+    "herbal_A_pct": 22.2,
+    "herbal_B_pct": 44.4,
+    "balneo_pct": 33.3,
+    "any_label_pct": 11.1,
+    "has_gallows_pct": 66.7,
+    "mean_core_len": 3.78,
+    "same_folio_inflected_pct": 88.9
+  },
+  "compound_shared_summary": {
+    "n_stems": 24,
+    "other_prose_n": 21,
+    "other_prose_pct": 87.5,
+    "herbal_A_pct": 37.5,
+    "herbal_B_pct": 50.0,
+    "balneo_pct": 29.2,
+    "any_label_pct": 12.5,
+    "has_gallows_pct": 58.3,
+    "mean_core_len": 4.71,
+    "same_folio_inflected_pct": 87.5
+  },
+  "atomic_unshared_summary": {
+    "n_stems": 442,
+    "other_prose_n": 87,
+    "other_prose_pct": 19.7,
+    "herbal_A_pct": 8.4,
+    "herbal_B_pct": 6.1,
+    "balneo_pct": 6.8,
+    "any_label_pct": 3.8,
+    "has_gallows_pct": 71.9,
+    "mean_core_len": 5.14,
+    "same_folio_inflected_pct": null
+  },
+  "atomic_shared_vs_unshared_other_prose": {
+    "or": 14.282,
+    "p": 0.0003521248655375563
+  },
+  "atomic_shared_inventory": [
+    {
+      "core_stem": "iin",
+      "global_freq": 14,
+      "stars_shared_folios": [
+        "f105r(2p)",
+        "f107r(3p)"
+      ],
+      "other_prose_sections": [
+        "C",
+        "H_A",
+        "H_B",
+        "T"
+      ],
+      "label_sections": [
+        "A",
+        "P",
+        "Z"
+      ],
+      "stars_surface_forms": [
+        "aiinal",
+        "daiinar",
+        "daiindy",
+        "oiinal"
+      ]
+    },
+    {
+      "core_stem": "pol",
+      "global_freq": 11,
+      "stars_shared_folios": [
+        "f111v(2p)",
+        "f112v(2p)"
+      ],
+      "other_prose_sections": [
+        "B",
+        "P",
+        "T"
+      ],
+      "label_sections": [],
+      "stars_surface_forms": [
+        "polar",
+        "polor",
+        "poly"
+      ]
+    },
+    {
+      "core_stem": "polch",
+      "global_freq": 11,
+      "stars_shared_folios": [
+        "f108r(2p)"
+      ],
+      "other_prose_sections": [
+        "B",
+        "H_B"
+      ],
+      "label_sections": [],
+      "stars_surface_forms": [
+        "polchal",
+        "polchedy"
+      ]
+    },
+    {
+      "core_stem": "pola",
+      "global_freq": 9,
+      "stars_shared_folios": [
+        "f113v(4p)"
+      ],
+      "other_prose_sections": [
+        "B",
+        "P"
+      ],
+      "label_sections": [],
+      "stars_surface_forms": [
+        "polaiin"
+      ]
+    },
+    {
+      "core_stem": "lot",
+      "global_freq": 7,
+      "stars_shared_folios": [
+        "f103r(4p)"
+      ],
+      "other_prose_sections": [
+        "H_B"
+      ],
+      "label_sections": [],
+      "stars_surface_forms": [
+        "lotar",
+        "lotor",
+        "loty"
+      ]
+    },
+    {
+      "core_stem": "iir",
+      "global_freq": 6,
+      "stars_shared_folios": [
+        "f106r(2p)"
+      ],
+      "other_prose_sections": [
+        "H_A"
+      ],
+      "label_sections": [],
+      "stars_surface_forms": [
+        "aiiry",
+        "daiiral"
+      ]
+    },
+    {
+      "core_stem": "lkeec",
+      "global_freq": 5,
+      "stars_shared_folios": [
+        "f104r(2p)"
+      ],
+      "other_prose_sections": [
+        "H_B"
+      ],
+      "label_sections": [],
+      "stars_surface_forms": [
+        "olkeechey",
+        "olkeechy"
+      ]
+    },
+    {
+      "core_stem": "iral",
+      "global_freq": 2,
+      "stars_shared_folios": [
+        "f58r(2p)"
+      ],
+      "other_prose_sections": [],
+      "label_sections": [],
+      "stars_surface_forms": [
+        "airaldy",
+        "airaly"
+      ]
+    },
+    {
+      "core_stem": "paic",
+      "global_freq": 2,
+      "stars_shared_folios": [
+        "f107r(2p)"
+      ],
+      "other_prose_sections": [],
+      "label_sections": [],
+      "stars_surface_forms": [
+        "opaichy",
+        "paichy"
+      ]
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

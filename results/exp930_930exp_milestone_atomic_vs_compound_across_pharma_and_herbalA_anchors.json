@@ -1,0 +1,93 @@
+{
+  "experiment": "Exp930_930Exp_Milestone_Atomic_vs_Compound_Pharma_HerbalA_Labels",
+  "pharma_label_to_prose_bridge": {
+    "Rare_Lev1": {
+      "n_label_stems": 53,
+      "same_folio_hit_pct": 30.19,
+      "diff_folio_hit_pct": 17.65,
+      "ratio": 1.71,
+      "fisher_or": 2.02,
+      "fisher_p": 0.02837
+    },
+    "Rare_Compound": {
+      "n_label_stems": 38,
+      "same_folio_hit_pct": 2.63,
+      "diff_folio_hit_pct": 0.94,
+      "ratio": 2.8,
+      "fisher_or": 2.85,
+      "fisher_p": 0.34022
+    },
+    "Rare_Atomic": {
+      "n_label_stems": 66,
+      "same_folio_hit_pct": 0.0,
+      "diff_folio_hit_pct": 0.11,
+      "ratio": 0.0,
+      "fisher_or": 0.0,
+      "fisher_p": 1.0
+    }
+  },
+  "herbalA_p0w0_vs_body": {
+    "Top50": {
+      "p0w0_pct": 21.23,
+      "body_pct": 73.87,
+      "fisher_or": 0.1,
+      "fisher_p": 1.462422106346304e-47
+    },
+    "Rare_Lev1": {
+      "p0w0_pct": 21.79,
+      "body_pct": 14.66,
+      "fisher_or": 1.62,
+      "fisher_p": 0.010522987166781943
+    },
+    "Rare_Compound": {
+      "p0w0_pct": 16.76,
+      "body_pct": 6.03,
+      "fisher_or": 3.13,
+      "fisher_p": 6.030322068984197e-07
+    },
+    "Rare_Atomic": {
+      "p0w0_pct": 40.22,
+      "body_pct": 5.43,
+      "fisher_or": 11.72,
+      "fisher_p": 3.407240104085736e-41
+    }
+  },
+  "four_domain_label_composition": {
+    "All_Prose": {
+      "n_tokens": 34826,
+      "Top50_pct": 76.44,
+      "Rare_Lev1_pct": 13.27,
+      "Rare_Compound_pct": 5.58,
+      "Rare_Atomic_pct": 4.71
+    },
+    "Pharma_LfLc": {
+      "n_tokens": 241,
+      "Top50_pct": 34.85,
+      "Rare_Lev1_pct": 21.99,
+      "Rare_Compound_pct": 15.77,
+      "Rare_Atomic_pct": 27.39
+    },
+    "Zodiac_Lz": {
+      "n_tokens": 344,
+      "Top50_pct": 42.15,
+      "Rare_Lev1_pct": 28.78,
+      "Rare_Compound_pct": 13.08,
+      "Rare_Atomic_pct": 15.99
+    },
+    "Balneo_LnLt": {
+      "n_tokens": 126,
+      "Top50_pct": 60.32,
+      "Rare_Lev1_pct": 18.25,
+      "Rare_Compound_pct": 9.52,
+      "Rare_Atomic_pct": 11.9
+    },
+    "AstroCosmo_L": {
+      "n_tokens": 210,
+      "Top50_pct": 48.1,
+      "Rare_Lev1_pct": 25.24,
+      "Rare_Compound_pct": 11.43,
+      "Rare_Atomic_pct": 15.24
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

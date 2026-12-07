@@ -840,6 +840,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r924 = load("exp924_bimodal_core_top50_carrier_vs_rare_tail_slot_and_morphology_anatomy.json")
     r926 = load("exp926_rare_lev2plus_compound_decomposition_and_stars_cohesion_survival.json")
     r927 = load("exp927_stars_leaf_cohesion_header_edge_vs_strict_interior_body_test.json")
+    r929 = load("exp929_stars_393x_atomic_rare_stems_inventory_and_cross_section_comparison.json")
+    r930 = load("exp930_930exp_milestone_atomic_vs_compound_across_pharma_and_herbalA_anchors.json")
+    r931 = load("exp931_top50_carrier_core_directed_transition_grammar_and_asymmetry.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2440,6 +2443,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp926_stars_compound_rare_cohesion_perm", "positive_claim", float(r926["stars_cohesion_by_class"]["Compounds_Top100_AB_or_A1B"]["perm_p"])),
         ("exp927_stars_strict_interior_body_perm", "positive_claim", float(r927["slot_stratified_cohesion"]["04_Strict_Interior_Body"]["perm_p"])),
         ("exp927_stars_cross_slot_edge_to_int_perm", "positive_claim", float(r927["cross_slot_edge_to_interior_bridge"]["perm_p"])),
+        ("exp929_stars_atomic_shared_other_prose_fisher", "positive_claim", float(r929["atomic_shared_vs_unshared_other_prose"]["p"])),
+        ("exp930_pharma_lev1_bridge_fisher", "positive_claim", float(r930["pharma_label_to_prose_bridge"]["Rare_Lev1"]["fisher_p"])),
+        ("exp930_pharma_atomic_bridge_null", "null_control", float(r930["pharma_label_to_prose_bridge"]["Rare_Atomic"]["fisher_p"])),
+        ("exp930_herbalA_p0w0_atomic_fisher", "positive_claim", float(r930["herbalA_p0w0_vs_body"]["Rare_Atomic"]["fisher_p"])),
+        ("exp931_top50_r_to_i_binom", "positive_claim", float(r931["top_directed_pairs"][0]["binom_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

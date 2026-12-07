@@ -549,6 +549,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (924, 926, "derived_from", "[Hole L4-1/L4-2] 45.9% of MS 408 Rare Lev>=2 core types (54.3% toks) are Top-100 2-part compounds (35x Latin 1.3%), yet the strictly indivisible atomic half surges to 3.933x (p=0.0033) in Stars"),
     (924, 927, "derived_from", "[Hole L4-1] Deleting 100% of Line 0, W_0 & W_last still leaves 1.541x (p=0.0033) Stars topic cohesion strictly in interior body words, plus cross-slot Edge(Pi)<->Interior(Pj) bridging (1.310x, p=0.0066)"),
     (923, 928, "derived_from", "[Hole L4-2/L3-1] Exp923 within-folio 25% core seam is NOT residual rare affixes: Top50->Top50 pairs alone hit 29.1% (z=+36.6, -r/-s->i- 2.6-3.1x) and recursive 36x36 stripping still retains 20.7%"),
+    (926, 929, "derived_from", "[Hole L4-1] Inventories Stars 9 folio-shared strictly atomic rare stems (iin, pol, polch, pola, lot, iir, lkeec...): 77.8% (7/9) exist in other sections (OR=14.28, p=3.5e-4) & 88.9% inflect"),
+    (926, 930, "derived_from", "[930-Exp Milestone] All 4 physical diagram label domains surge 2.5-5.8x in Rare_Atomic stems (Pharma 27.4%, Herbal-A P0_w0 40.2% OR=11.72), while Pharma local bridge (1.71x) is strictly Rare_Lev1 (Atomic=0.0% NULL)"),
+    (928, 931, "derived_from", "[Hole L4-2/L3-1] Top-50 bare-core transition graph is genuinely directed L->R (+10.42pp, z=+21.5; r->i 77%, s->i 82%, i->m 100%) with wrap NULL (p=0.098), yet 4.7x weaker than Latin Top-50 (+48.63pp)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

@@ -944,6 +944,9 @@ from exp925_historical_encoding_classes_bimodal_core_showdown import run_exp925
 from exp926_rare_lev2plus_compound_decomposition_and_stars_cohesion_survival import run_exp926
 from exp927_stars_leaf_cohesion_header_edge_vs_strict_interior_body_test import run_exp927
 from exp928_within_folio_25pct_core_seam_unstripped_affix_vs_top50_carrier_test import run_exp928
+from exp929_stars_393x_atomic_rare_stems_inventory_and_cross_section_comparison import run_exp929
+from exp930_930exp_milestone_atomic_vs_compound_across_pharma_and_herbalA_anchors import run_exp930
+from exp931_top50_carrier_core_directed_transition_grammar_and_asymmetry import run_exp931
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1899,6 +1902,9 @@ def main():
     r926 = run_exp926()
     r927 = run_exp927()
     r928 = run_exp928()
+    r929 = run_exp929()
+    r930 = run_exp930()
+    r931 = run_exp931()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3037,6 +3043,9 @@ def main():
             "exp926_stars_atomic_rare_ratio": r926["stars_cohesion_by_class"]["Strictly_Atomic_NonComp"]["ratio"],
             "exp927_stars_strict_interior_ratio": r927["slot_stratified_cohesion"]["04_Strict_Interior_Body"]["ratio"],
             "exp928_top50_only_wf_mi_pct": r928["within_folio_ablations"]["02_Core18_Top50_Only"]["pct_of_raw_wf_mi"],
+            "exp929_stars_atomic_shared_other_pct": r929["atomic_shared_summary"]["other_prose_pct"],
+            "exp930_pharma_label_atomic_pct": r930["four_domain_label_composition"]["Pharma_LfLc"]["Rare_Atomic_pct"],
+            "exp931_top50_antisym_excess_pp": r931["ms408_top50_antisymmetry"]["excess_pp"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
