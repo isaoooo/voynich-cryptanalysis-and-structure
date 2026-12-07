@@ -1,0 +1,56 @@
+{
+  "experiment": "Exp839_f67r2_12_Radial_Sectors_Cyclic_D1_D2_Wave_Test",
+  "layers": {
+    "L:Ls": {
+      "n_tok": 17,
+      "va": 9,
+      "ve": 0,
+      "d1_va_pct": 100.0,
+      "ok": 1,
+      "ot": 2,
+      "d2_ok_pct": 33.3
+    },
+    "L:L0": {
+      "n_tok": 47,
+      "va": 17,
+      "ve": 5,
+      "d1_va_pct": 77.3,
+      "ok": 6,
+      "ot": 0,
+      "d2_ok_pct": 100.0
+    },
+    "P:Prose": {
+      "n_tok": 126,
+      "va": 50,
+      "ve": 15,
+      "d1_va_pct": 76.9,
+      "ok": 6,
+      "ot": 2,
+      "d2_ok_pct": 75.0
+    }
+  },
+  "labels_vs_prose_d1": {
+    "or": 1.56,
+    "p": 0.5925291380094786
+  },
+  "clockwise_12sector_harmonic": {
+    "n_powered_sectors": 12,
+    "sector_d1_pcts": [
+      75.0,
+      83.3,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      50.0,
+      100.0,
+      75.0,
+      75.0,
+      56.5
+    ],
+    "harmonic_r2": 0.4239,
+    "perm_p": 0.077,
+    "verdict": "AZIMUTHALLY_UNIFORM"
+  }
+}

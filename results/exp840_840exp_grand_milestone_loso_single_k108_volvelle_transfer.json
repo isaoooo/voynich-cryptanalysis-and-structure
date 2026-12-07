@@ -1,0 +1,67 @@
+{
+  "experiment": "Exp840_840Exp_Grand_Milestone_LOSO_Single_K108_Volvelle_Transfer",
+  "loso_by_scribe": {
+    "H1": {
+      "n_test": 10927,
+      "exact_pct": 74.53,
+      "lev1_pct": 93.88,
+      "with_2part_pct": 97.22
+    },
+    "H2": {
+      "n_test": 11128,
+      "exact_pct": 84.18,
+      "lev1_pct": 96.35,
+      "with_2part_pct": 98.75
+    },
+    "H3": {
+      "n_test": 11708,
+      "exact_pct": 77.72,
+      "lev1_pct": 94.19,
+      "with_2part_pct": 97.63
+    },
+    "H4": {
+      "n_test": 3042,
+      "exact_pct": 66.5,
+      "lev1_pct": 90.73,
+      "with_2part_pct": 95.92
+    },
+    "H5": {
+      "n_test": 925,
+      "exact_pct": 75.24,
+      "lev1_pct": 94.05,
+      "with_2part_pct": 97.95
+    }
+  },
+  "cross_dialect_1scribe": {
+    "H1_to_H2": {
+      "n_test": 11128,
+      "exact_pct": 76.41,
+      "lev1_pct": 94.66,
+      "with_2part_pct": 97.87
+    },
+    "H1_to_H3": {
+      "n_test": 11708,
+      "exact_pct": 70.22,
+      "lev1_pct": 91.83,
+      "with_2part_pct": 96.56
+    },
+    "H3_to_H1": {
+      "n_test": 10927,
+      "exact_pct": 70.5,
+      "lev1_pct": 93.08,
+      "with_2part_pct": 96.61
+    },
+    "H2_to_H3": {
+      "n_test": 11708,
+      "exact_pct": 76.91,
+      "lev1_pct": 94.31,
+      "with_2part_pct": 97.32
+    }
+  },
+  "summary": {
+    "n_scribes_ge90_lev1": 5,
+    "mean_loso_exact_pct": 75.63,
+    "mean_loso_lev1_pct": 93.84,
+    "mean_loso_with_2part_pct": 97.49
+  }
+}

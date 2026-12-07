@@ -780,6 +780,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r831 = load("exp831_astro_f67_f70_and_rosettes_on_orthogonal_2x2_plane.json")
     r834 = load("exp834_astro_f67_f70_same_base_label_vs_ring_d1_audit.json")
     r836 = load("exp836_cross_codex_meta_audit_of_universal_otv_okv_switch.json")
+    r839 = load("exp839_f67r2_12_radial_sectors_cyclic_d1_d2_wave_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2243,6 +2244,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp836_5stratum_otv_cmh_meta", "positive_claim", float(r836["meta_cmh"]["ot_cmh_p"])),
         ("exp836_5stratum_okv_cmh_meta", "positive_claim", float(r836["meta_cmh"]["ok_cmh_p"])),
         ("exp836_10suffix_ot_vs_ok_lockstep_spearman", "positive_claim", float(r836["suffix_conversion_lockstep"]["p"])),
+        ("exp839_f67r2_12sector_harmonic_d1_null", "null_control", float(r839["clockwise_12sector_harmonic"]["perm_p"])),
+        ("exp839_f67r2_labels_vs_prose_d1_null", "null_control", float(r839["labels_vs_prose_d1"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

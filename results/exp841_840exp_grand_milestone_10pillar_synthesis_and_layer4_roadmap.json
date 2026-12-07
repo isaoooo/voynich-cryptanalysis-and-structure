@@ -1,0 +1,75 @@
+{
+  "experiment": "Exp841_840Exp_Grand_Milestone_10Pillar_Synthesis_and_Layer4_Roadmap",
+  "n_pillars_verified": 10,
+  "pillars": [
+    {
+      "id": "P1_15c_Almanac_Counts",
+      "track": "A",
+      "status": "VERIFIED",
+      "metric": "19/19 (100.0%) Astro/Zodiac counts match 15c Medical Almanac canon (Exp829 p=9.999000099990002e-05, Exp837 f67r2=12+27)"
+    },
+    {
+      "id": "P2_Tropical_Solstice_Lock",
+      "track": "A",
+      "status": "VERIFIED",
+      "metric": "Zodiac @Lz peak=84.5 deg, 95% CI [72.8, 96.9] (Galenic Heat rejected p=0.0002)"
+    },
+    {
+      "id": "P3_Orthogonal_2x2_Plane",
+      "track": "A",
+      "status": "VERIFIED",
+      "metric": "D1 x D2 matches Botanical-Compounding Matrix Joint r=+0.667 (perm p=0.0005998800239952009; Galenic rejected p=0.234)"
+    },
+    {
+      "id": "P4_Universal_otV_okV_Switch",
+      "track": "A",
+      "status": "VERIFIED",
+      "metric": "5/5 strata (10/10) positive: ot- OR=4.378, ok- OR=5.107, 10-suffix lockstep r=+0.9758"
+    },
+    {
+      "id": "P5_CrossScribe_D2_Dial",
+      "track": "A",
+      "status": "VERIFIED",
+      "metric": "3/3 major prose scribes independently flip same-stem ok-X <-> ot-X (H1 87.1%, H2 89.7%, H3 71.4%; Exp818)"
+    },
+    {
+      "id": "P6_Pareto_Knee_K108",
+      "track": "B",
+      "status": "VERIFIED",
+      "metric": "Exact 1-sheet Pareto knee K*=108 (18x72x18, 95.68% <=L1; +27..+45pp over Abjad Latin at EVERY K=36..144)"
+    },
+    {
+      "id": "P7_99_87pct_SingleWheel_Reach",
+      "track": "B",
+      "status": "VERIFIED",
+      "metric": "99.87% blind Even reach from 1 wheel (0/29 exact Latin/Italian loanwords; 91.7% @Lc reach)"
+    },
+    {
+      "id": "P8_LOSO_5Scribe_Wheel_Sharing",
+      "track": "B",
+      "status": "VERIFIED",
+      "metric": "5/5 unseen scribes >=90% <=L1 (Mean LOSO <=L1=93.84%, +2-Part=97.49%)"
+    },
+    {
+      "id": "P9_Live_V5_Sim_and_Workshop",
+      "track": "B",
+      "status": "VERIFIED",
+      "metric": "Live 1-sheet V5 simulation passes 8/8 blind gates & 6/6 workshop economy"
+    },
+    {
+      "id": "P10_Autonomous_Line_and_Zero_S3",
+      "track": "B",
+      "status": "VERIFIED",
+      "metric": "0% line-wrap retention (Exp13), -0.66b interior stem order (Exp778), 0/560 S3 within-folio repeats (Exp792)"
+    }
+  ],
+  "epistemic_boundary": {
+    "total_experiments": 841,
+    "total_figures": 266,
+    "historical_plaintext_words_claimed": 0,
+    "layer4_requirements": [
+      "External bilingual/historical crib linking >=15 of the 72 core Ring-2 stems (Exp828) to a documented 15th-century European language or technical nomenclature",
+      "Independent historical manuscript parallel showing a 15th-century Llullian-Vademecum hybrid volvelle with explicit key annotations"
+    ]
+  }
+}

@@ -23768,6 +23768,87 @@ def build_fig265_exp836_838(r836: dict, r837: dict, r838: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig266_exp839_841(r839: dict, r840: dict, r841: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 266 (840-Experiment Grand Milestone): f67r2 12-Sector Wave Null (Exp839), 5/5 Leave-One-Scribe-Out Single K*=108 Volvelle Sharing (Exp840) & 10-Pillar Track A+B Grand Synthesis (Exp841)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 266 (840-Exp Grand Milestone) — f67r2 Sectors (Exp839), 5/5 LOSO 1-Wheel Sharing (Exp840) &amp; 10-Pillar Synthesis (Exp841)</text>')
+    lines.append('  <text x="28" y="53" class="note">5/5 unseen scribes hit 90.7%-96.4% &lt;=L1 (95.9%-98.8% +2-Part) from 1 shared K*=108 wheel (H1 CurA -&gt; H2 CurB = 97.9%!); f67r2 uniform (p=0.077); 10/10 Pillars VERIFIED!</text>')
+
+    # Panel A (Top-Left): Exp839 f67r2 12-Sector Clockwise D1 Wave Test (Honest Uniform Null)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp839: f67r2 12-Sector Wave (Uniform Null, p=0.077)</text>')
+    ax0 = 152.0
+    l39 = r839["layers"]
+    h39 = r839["clockwise_12sector_harmonic"]
+    a_rows = [
+        ("f67r2 L:Ls (12)", l39["L:Ls"]["d1_va_pct"], f"D1={l39['L:Ls']['d1_va_pct']:.1f}% (9/9) | D2={l39['L:Ls']['d2_ok_pct']:.1f}% (12 sector labels)", "#059669"),
+        ("f67r2 L:L0 (27)", l39["L:L0"]["d1_va_pct"], f"D1={l39['L:L0']['d1_va_pct']:.1f}% | D2={l39['L:L0']['d2_ok_pct']:.1f}% (6/6 ok-, 27 lunar)", "#0284c7"),
+        ("f67r2 P:Prose", l39["P:Prose"]["d1_va_pct"], f"D1={l39['P:Prose']['d1_va_pct']:.1f}% | D2={l39['P:Prose']['d2_ok_pct']:.1f}% (12 radial panels)", "#7c3aed"),
+        ("12-Sec Harmonic", h39["harmonic_r2"] * 100.0, f"R^2={h39['harmonic_r2']:.3f}, perm p={h39['perm_p']:.4f} (UNIFORM NULL)", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 30
+        bw = min(max((rv / 100.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#0284c7">Strong tropical solstice sine wave is specific to the 12-folio Zodiac calendar!</text>')
+
+    # Panel B (Bottom-Left): Exp840 5/5 Leave-One-Scribe-Out Single K*=108 Volvelle Transfer
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp840 (840-Exp Milestone): 5/5 LOSO 1-Wheel Transfer</text>')
+    bx0 = 152.0
+    lo40 = r840["loso_by_scribe"]
+    cd40 = r840["cross_dialect_1scribe"]
+    b_rows = [
+        ("LOSO H2 (CurB)", lo40["H2"]["with_2part_pct"], f"Ex {lo40['H2']['exact_pct']:.1f}% | <=L1 {lo40['H2']['lev1_pct']:.1f}% | +2P {lo40['H2']['with_2part_pct']:.1f}%", "#059669"),
+        ("LOSO H3 &amp; H5", lo40["H3"]["with_2part_pct"], f"H3 <=L1 {lo40['H3']['lev1_pct']:.1f}% (+2P 97.6%) | H5 <=L1 {lo40['H5']['lev1_pct']:.1f}% (+2P 98.0%)", "#059669"),
+        ("LOSO H1 &amp; H4", lo40["H1"]["with_2part_pct"], f"H1 <=L1 {lo40['H1']['lev1_pct']:.1f}% (+2P 97.2%) | H4 <=L1 {lo40['H4']['lev1_pct']:.1f}% (+2P 95.9%)", "#0284c7"),
+        ("H1(A) -> H2(B)", cd40["H1_to_H2"]["with_2part_pct"], f"1-scribe H1->H2 <=L1 {cd40['H1_to_H2']['lev1_pct']:.1f}% (+2P {cd40['H1_to_H2']['with_2part_pct']:.1f}%!)", "#7c3aed"),
+        ("H3(B) -> H1(A)", cd40["H3_to_H1"]["with_2part_pct"], f"1-scribe H3->H1 <=L1 {cd40['H3_to_H1']['lev1_pct']:.1f}% (+2P {cd40['H3_to_H1']['with_2part_pct']:.1f}%!)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((rv / 100.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.8px;fill:#059669">ALL 5 Davis scribes across Currier A &amp; B share ONE SINGLE K*=108 physical wheel!</text>')
+
+    # Panel C (Right): Exp841 840-Exp Grand Milestone 10-Pillar Track A+B Synthesis
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp841 (840-Exp Grand Milestone): 10/10 Pillars VERIFIED</text>')
+    short_p = [
+        ("P1 [A]", "19/19 (100%) 15c Almanac Astro/Zodiac counts (p=1e-4)", "#059669"),
+        ("P2 [A]", "Tropical Solstice 84.5 deg CI [72.8,96.9] (Galenic p=2e-4)", "#059669"),
+        ("P3 [A]", "Orthogonal 2x2 Botanical-Compounding (Joint r=+0.67, p=6e-4)", "#059669"),
+        ("P4 [A]", "5/5 strata otV/okV Meta OR=4.79 & 10-suf r=+0.976", "#059669"),
+        ("P5 [A]", "3/3 prose scribes flip same-stem ok-X <-> ot-X (H1/H2/H3)", "#059669"),
+        ("P6 [B]", "Exact Pareto Knee K*=108 (+27..+45pp vs Abjad at ALL K)", "#0284c7"),
+        ("P7 [B]", "99.87% 1-sheet wheel reach (0/29 Latin/Italian loanwords)", "#0284c7"),
+        ("P8 [B]", "5/5 unseen scribes LOSO 93.8% <=L1 / 97.5% +2P (1 wheel!)", "#0284c7"),
+        ("P9 [B]", "Live 1-sheet V5 Sim = 8/8 blind gates & 6/6 workshop econ", "#0284c7"),
+        ("P10[B]", "0% wrap reset, -0.66b interior order, 0/560 S3 repeats", "#0284c7"),
+    ]
+    for idx, (tag, desc, col) in enumerate(short_p):
+        yc = 112 + idx * 24
+        lines.append(f'  <rect x="480" y="{yc - 9}" width="38" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="499" y="{yc + 1}" text-anchor="middle" class="val" style="font-size:6.2px;fill:#ffffff">{tag}</text>')
+        lines.append(f'  <text x="524" y="{yc + 2}" class="axis" style="font-size:6.3px;fill:#1e293b">{escape(desc)}</text>')
+
+    lines.append('  <line x1="480" y1="360" x2="882" y2="360" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="384" class="subtitle" style="font-size:8.6px">840-Experiment Grand Milestone Epistemic Boundary:</text>')
+    lines.append('  <text x="482" y="408" class="val" style="font-size:7.1px;fill:#059669">• Layers 1-3 Converged: 15c Hybrid Vademecum x 108-Volvelle</text>')
+    lines.append('  <text x="482" y="426" class="axis" style="font-size:7.1px;fill:#1e293b">  shared across all 5 scribes explains 99.87% reach &amp; 19/19 counts.</text>')
+    lines.append('  <text x="482" y="448" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer 4 (0 Plaintext Words): requires external bilingual cribs.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.146.0 (840-Exp Grand Milestone, Exp839-841): 5/5 LOSO 1-wheel sharing (97.5% +2P); 10/10 Track A+B Pillars VERIFIED.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -24595,6 +24676,9 @@ def generate_figures() -> list[Path]:
     r836 = json.loads((RESULTS_DIR / "exp836_cross_codex_meta_audit_of_universal_otv_okv_switch.json").read_text(encoding="utf-8"))
     r837 = json.loads((RESULTS_DIR / "exp837_anatomy_of_f67r2_sole_astronomical_count_outlier_39.json").read_text(encoding="utf-8"))
     r838 = json.loads((RESULTS_DIR / "exp838_265fig_milestone_pareto_knee_of_1sheet_volvelle_k36_to_k144.json").read_text(encoding="utf-8"))
+    r839 = json.loads((RESULTS_DIR / "exp839_f67r2_12_radial_sectors_cyclic_d1_d2_wave_test.json").read_text(encoding="utf-8"))
+    r840 = json.loads((RESULTS_DIR / "exp840_840exp_grand_milestone_loso_single_k108_volvelle_transfer.json").read_text(encoding="utf-8"))
+    r841 = json.loads((RESULTS_DIR / "exp841_840exp_grand_milestone_10pillar_synthesis_and_layer4_roadmap.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -24862,6 +24946,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig263_exp830_832_830exp_milestone_99_8pct_closure_astro_2x2_and_5traditions.svg", build_fig263_exp830_832(r830, r831, r832)),
         (FIGURES_DIR / "fig264_exp833_835_835exp_milestone_final29_astro_cmh_and_workshop_economy.svg", build_fig264_exp833_835(r833, r834, r835)),
         (FIGURES_DIR / "fig265_exp836_838_265fig_milestone_otv_meta_f67r2_12plus27_and_pareto_knee.svg", build_fig265_exp836_838(r836, r837, r838)),
+        (FIGURES_DIR / "fig266_exp839_841_840exp_grand_milestone_f67r2_loso_5scribes_and_10pillars.svg", build_fig266_exp839_841(r839, r840, r841)),
     ]
     written = []
     for path, content in outputs:

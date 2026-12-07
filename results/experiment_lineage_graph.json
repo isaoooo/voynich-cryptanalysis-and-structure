@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 838,
-  "n_edges": 1237,
+  "n_nodes": 841,
+  "n_edges": 1242,
   "status_counts": {
     "refuted": 43,
-    "supported": 695,
+    "supported": 698,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 974,
+    "derived_from": 978,
     "refutes": 19,
-    "synthesizes": 205,
+    "synthesizes": 206,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -114,6 +114,11 @@
           "exp_id": "Exp692",
           "exp_num": 692,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp841",
+          "exp_num": 841,
+          "relation": "derived_from"
         }
       ]
     },
@@ -28298,6 +28303,11 @@
           "exp_id": "Exp838",
           "exp_num": 838,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp840",
+          "exp_num": 840,
+          "relation": "derived_from"
         }
       ]
     },
@@ -28360,7 +28370,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp839",
+          "exp_num": 839,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp838",
@@ -28385,6 +28401,97 @@
         {
           "exp_id": "Exp835",
           "exp_num": 835,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp840",
+          "exp_num": 840,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp839",
+      "exp_num": 839,
+      "title": "Exp839_f67r2_12_Radial_Sectors_Cyclic_D1_D2_Wave_Test",
+      "headline": "Exp839 (Solid 1 — Track A): Clockwise 12-Sector Cyclic D1/D2 Wave Test on f67r2 =============================================================================",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 266",
+      "script": "src/exp839_f67r2_12_radial_sectors_cyclic_d1_d2_wave_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp837",
+          "exp_num": 837,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp840",
+      "exp_num": 840,
+      "title": "Exp840_840Exp_Grand_Milestone_LOSO_Single_K108_Volvelle_Transfer",
+      "headline": "Exp840 (Solid 2 — 840-Experiment Grand Milestone, Track B) Leave-One-Scribe-Out (LOSO) Zero-Shot Single-Sheet K*=108 Volvelle Sharing",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 266",
+      "script": "src/exp840_840exp_grand_milestone_loso_single_k108_volvelle_transfer.py",
+      "parents": [
+        {
+          "exp_id": "Exp835",
+          "exp_num": 835,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp838",
+          "exp_num": 838,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp841",
+          "exp_num": 841,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp841",
+      "exp_num": 841,
+      "title": "Exp841_840Exp_Grand_Milestone_10Pillar_Synthesis_and_Layer4_Roadmap",
+      "headline": "Exp841 (Core Bet — 840-Experiment Grand Milestone, Track A + Track B) 10-Pillar Grand Synthesis (Exp1-Exp840) & Formal Layer-4 Crib Roadmap",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 266",
+      "script": "src/exp841_840exp_grand_milestone_10pillar_synthesis_and_layer4_roadmap.py",
+      "parents": [
+        {
+          "exp_id": "Exp1",
+          "exp_num": 1,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp840",
+          "exp_num": 840,
           "relation": "synthesizes"
         }
       ],
@@ -28525,6 +28632,15 @@
       "target_num": 692,
       "relation": "synthesizes",
       "note": "Cited in Exp692 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1",
+      "target": "Exp841",
+      "source_num": 1,
+      "target_num": 841,
+      "relation": "derived_from",
+      "note": "Cited in Exp841 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -39523,6 +39639,42 @@
       "target_num": 838,
       "relation": "synthesizes",
       "note": "265-Fig Milestone 1-sheet volvelle Pareto knee sweep (K=36..144): pinpoints exact Pareto optimal knee at K*=108 (18x72x18, 95.68% <=L1, diminishing returns <1.0pp/+18 beyond) while beating Abjad Celsus Latin by +27.2pp..+45.2pp at EVERY K",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp835",
+      "target": "Exp840",
+      "source_num": 835,
+      "target_num": 840,
+      "relation": "derived_from",
+      "note": "Cited in Exp840 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp837",
+      "target": "Exp839",
+      "source_num": 837,
+      "target_num": 839,
+      "relation": "derived_from",
+      "note": "f67r2 12-sector clockwise harmonic D1 wave test: azimuthally uniform (R^2=0.424, perm p=0.077 NULL; L:Ls 100% D1, L:L0 100% D2 ok-), confirming the strong tropical solstice sine wave is Zodiac-specific",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp838",
+      "target": "Exp840",
+      "source_num": 838,
+      "target_num": 840,
+      "relation": "derived_from",
+      "note": "840-Exp Grand Milestone Leave-One-Scribe-Out (LOSO) single K*=108 volvelle transfer across all 5 Davis scribes: 5/5 unseen scribes hit 90.73-96.35% <=L1 (mean 93.84%) & 95.92-98.75% +2-Part (mean 97.49%), and 1-scribe H1 (CurA) covers unseen H2 (CurB) at 94.66% <=L1 / 97.87% +2-Part",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp840",
+      "target": "Exp841",
+      "source_num": 840,
+      "target_num": 841,
+      "relation": "synthesizes",
+      "note": "840-Exp Grand Milestone 10-pillar Track A+B synthesis: 10/10 empirical pillars verified across 841 experiments (19/19 almanac counts, 84.5 deg solstice, 2x2 botanical-compounding, K*=108 knee, 99.87% reach, 5/5 LOSO sharing, 8/8 live V5 sim), with 0 historical plaintext words claimed",
       "evidence_source": "curated"
     }
   ]

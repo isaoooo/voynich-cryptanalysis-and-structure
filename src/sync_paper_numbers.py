@@ -716,6 +716,9 @@ def sync_paper_numbers() -> Path:
     r836 = load("exp836_cross_codex_meta_audit_of_universal_otv_okv_switch.json")
     r837 = load("exp837_anatomy_of_f67r2_sole_astronomical_count_outlier_39.json")
     r838 = load("exp838_265fig_milestone_pareto_knee_of_1sheet_volvelle_k36_to_k144.json")
+    r839 = load("exp839_f67r2_12_radial_sectors_cyclic_d1_d2_wave_test.json")
+    r840 = load("exp840_840exp_grand_milestone_loso_single_k108_volvelle_transfer.json")
+    r841 = load("exp841_840exp_grand_milestone_10pillar_synthesis_and_layer4_roadmap.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1599,6 +1602,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightThreeSixSufR}}{{{r836['suffix_conversion_lockstep']['spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpEightThreeSevenLs}}{{{r837['subtype_loci_counts']['L:Ls']}}}",
         f"\\newcommand{{\\ExpEightThreeEightKnee}}{{{r838['pareto_knee_K']}}}",
+        f"\\newcommand{{\\ExpEightThreeNineHarmP}}{{{r839['clockwise_12sector_harmonic']['perm_p']:.4f}}}",
+        f"\\newcommand{{\\ExpEightFourZeroLoso}}{{{r840['summary']['mean_loso_with_2part_pct']:.2f}\\%}}",
+        f"\\newcommand{{\\ExpEightFourOnePillars}}{{{r841['n_pillars_verified']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)
