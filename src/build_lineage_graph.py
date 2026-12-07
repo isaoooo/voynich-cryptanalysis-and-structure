@@ -643,6 +643,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (1013, 1016, "derived_from", "[Layer-4 Pivot Decider] 2.02-bit free wrapper channel shows real 4-tier spatial coherence strictly within same mode (SamePara 20.4% OR=1.37 p=2.0e-5 > SameLeaf 17.6% OR=1.14 p=9.2e-6 > SameMode 15.8% > DiffMode 13.2%), yet ~80% still varies freely"),
     (1013, 1017, "derived_from", "[Layer-4 Pivot] Prefix & Suffix are 91.9%-96.2% independent sub-dials (NMI=0.081|Stem, 0.038|Frame) with sharp role split: Prefix owns Seam (5.1x), Slot (2.9x) & Leaf MI (1.4x), while Suffix owns Mode 1<->2 (1.5x) & Zodiac Solstice"),
     (1015, 1018, "synthesizes", "[325-Figure Milestone] Two-Dial Factorized Combinatorial Code wins #1 on 8D (d8D=0.586, PR60=15.9, FrameH=1.73b, Asym=20.1%) beating Llull (0.822), Ledger (1.098), Cappelli (1.188), Celsus (1.477) & Galenic 4x4 (1.751)"),
+    (1017, 1019, "derived_from", "[Layer-4 Pivot] Left-18 Prefix Dial within-folio paragraph burstiness across 292 Stars paras: 11/18 prefixes bursty p<0.05 (ch 1.46x, ot 1.44x, a 1.36x, che 1.35x; O->E corr r=+0.156 p=0.055)"),
+    (1017, 1020, "derived_from", "[1,020-Exp Milestone] Right-18 Suffix Dial across 5 domains (Zodiac 12m, Stars/HA/HB Modes, Labels): PC1=38.7%/PC2=24.4%, Zodiac<->Stars NULL (r=+0.228 p=0.36) & HA<->HB inverted (r=-0.505 p=0.033) -> multi-axis dial"),
+    (1020, 1021, "synthesizes", "[Layer-4 Pivot Synthesis] Exports open machine-readable 86-slot 3-Independent-Dial Code Specification CSV (data/ms408_3dial_code_specification.csv) & verifies 14/14 zero-plaintext assertions (Exp1007-1020)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

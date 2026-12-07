@@ -28389,6 +28389,87 @@ def build_fig325_exp1016_1018(r1016: dict, r1017: dict, r1018: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig326_exp1019_1021(r1019: dict, r1020: dict, r1021: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 326 (1,020-Exp Milestone): Left-18 Para Burstiness (exp1019), Right-18 Multi-Axis Audit (exp1020) & 86-Slot 3-Dial Spec (exp1021)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 326 (1,020-Exp Milestone) — Left-18 Para Burstiness, Right-18 Multi-Axis Audit &amp; 86-Slot 3-Dial Spec</text>')
+    lines.append('  <text x="28" y="53" class="note">11/18 prefixes burst within-folio across Stars paras (ch 1.46x, ot 1.44x); Right-18 is multi-axis (PC1=38.7%, HA vs HB r=-0.505); 86-slot CSV exported!</text>')
+
+    # Panel A (Top-Left): Exp1019 Left-18 Prefix Within-Folio Paragraph Burstiness
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append(f'  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1019: Left-18 Prefix Para Burstiness ({r1019["n_sig_bursty_prefixes_p05"]}/18 sig)</text>')
+    oe = r1019["blind_odd_even_corr_matrix"]
+    lines.append(f'  <text x="38" y="109" class="note" style="font-size:5.9px">Within-folio demeaned Stars paras (N={r1019["n_stars_paragraphs"]}) | O-&gt;E 18x18 corr r={oe["spearman_r"]:+.3f} (p={oe["p_value"]:.3f})</text>')
+    for idx, x in enumerate(r1019["prefix_burstiness_ranked"][:6]):
+        yb = 120 + idx * 22
+        bw = max(8, min(140, int((x["within_folio_var_ratio"] - 1.0) / 0.55 * 140)))
+        col = "#16a34a" if x["perm_p"] <= 0.005 else "#2563eb"
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.1px">{x["prefix"]:6s} ({x["mean_pct"]:4.1f}%)</text>')
+        lines.append(f'  <rect x="130" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{136+bw}" y="{yb+10}" class="val" style="font-size:5.7px;fill:#0f172a">Var={x["within_folio_var_ratio"]:.3f}x (z={x["perm_z"]:+.2f}, p={x["perm_p"]:.4f})</text>')
+    lines.append('  <text x="38" y="264" class="note" style="font-size:5.8px">Top trade-offs: a&lt;-&gt;qo (-0.29), o&lt;-&gt;BARE (-0.26), a&lt;-&gt;qok (-0.23), ot&lt;-&gt;BARE (-0.23), che&lt;-&gt;she (-0.20).</text>')
+
+    # Panel B (Bottom-Left): Exp1020 Right-18 Suffix Multi-Axis Alignment
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1020 (1,020-Exp): Right-18 Suffix Axis Alignment</text>')
+    ev = r1020["pca_var_explained_pct"]
+    lines.append(f'  <text x="38" y="322" class="note" style="font-size:5.9px">5-Domain x 18-Suffix PCA: PC1={ev[0]:.1f}%, PC2={ev[1]:.1f}%, PC3={ev[2]:.1f}% -&gt; Multi-axis (NOT 1D slider!)</text>')
+    key_pairs = [
+        r1020["pairwise_alignments"][6],  # Stars vs Labels (+0.397)
+        r1020["pairwise_alignments"][2],  # Zodiac vs HB (+0.294)
+        r1020["pairwise_alignments"][0],  # Zodiac vs Stars (+0.228)
+        r1020["pairwise_alignments"][4],  # Stars vs HA (+0.238)
+        r1020["pairwise_alignments"][7],  # HA vs HB (-0.505*)
+    ]
+    for idx, row in enumerate(key_pairs):
+        yb = 334 + idx * 25
+        rv = row["spearman_r"]
+        bw = max(6, min(95, int(abs(rv) / 0.6 * 95)))
+        col = "#dc2626" if rv < 0 else ("#16a34a" if rv > 0.35 else "#2563eb")
+        short = row["pair"].replace("_Mode2_vs_1", "").replace("_12m_Decl", "").replace("_vs_Prose", "").replace("V1_", "").replace("V2_", "").replace("V3_", "").replace("V4_", "").replace("V5_", "")
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:5.9px">{escape(short[:24])}</text>')
+        lines.append(f'  <rect x="192" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{198+bw}" y="{yb+10}" class="val" style="font-size:5.7px;fill:#0f172a">r={rv:+.3f} (p={row["p_value"]:.2f})</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:5.8px">Honest finding: Each section uses a distinct subset of the 18 suffixes (HA vs HB r=-0.505, p=0.033)!</text>')
+
+    # Panel C (Right): Exp1021 86-Slot 3-Independent-Dial Code Specification
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1021: Open 86-Slot 3-Independent-Dial Specification</text>')
+    lines.append(f'  <text x="482" y="114" class="note" style="font-size:6.1px">Exported data/ms408_3dial_code_specification.csv ({r1021["n_slots_exported"]} slots) | Audit: {r1021["zero_plaintext_assertions_verified"]}/{r1021["layer4_pivot_jsons_audited"]} zero-plaintext</text>')
+    boxes = [
+        ("DIAL 1: LEFT PREFIX (18 Slots)", "#2563eb", [
+            "• 91.9%-96.2% independent of Right Suffix (NMI=0.038-0.081)",
+            "• Owns L->R Seam (5.08x), Line Slot (2.93x), Stars Leaf MI (1.44x)",
+            "• 11/18 bursty across paragraphs within same folio (ch, ot, a, che)",
+        ]),
+        ("DIAL 2: CENTER CORE STEM (50 Slots)", "#16a34a", [
+            "• K*=6 guilds (z=+7.02): C3 Line0 (78%), C1 W0 (27%), C6 Wlast (70%)",
+            "• C4 Moist (13) vs C5 Dry (17): 30x25 Fill 23.5% = 3.3x Latin",
+            "• 60.3% of 151 forbidden cells are legal yet Polarity-filtered (OR=2.28)",
+        ]),
+        ("DIAL 3: RIGHT SUFFIX (18 Slots)", "#d97706", [
+            "• Owns Bifolium Mode 1<->2 (1.46x) & Zodiac 12m Solar Declination",
+            "• Multi-dimensional across sections (PC1=38.7%, PC2=24.4%)",
+            "• 5/5 bimodal sections factorize Stem x Wrapper (Wrap/Stem=1.13x)",
+        ]),
+    ]
+    for idx, (title, col, bullets) in enumerate(boxes):
+        yb = 128 + idx * 96
+        lines.append(f'  <rect x="482" y="{yb}" width="400" height="84" rx="6" fill="#ffffff" stroke="{col}" stroke-width="1.2"/>')
+        lines.append(f'  <text x="494" y="{yb+19}" class="val" style="font-size:7.1px;fill:{col}">{title}</text>')
+        for bi, btxt in enumerate(bullets):
+            lines.append(f'  <text x="494" y="{yb+37+bi*16}" class="axis" style="font-size:5.9px;fill:#0f172a">{escape(btxt)}</text>')
+
+    lines.append('  <text x="484" y="438" class="val" style="font-size:6.6px;fill:#0f766e">Layer-4 Pivot Ready: 22 Open SHA-256 CSV Ledgers (64 hashed files)</text>')
+    lines.append('  <text x="484" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,021 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.206.0 (Exp1019-1021, Fig. 326 — 1,020-Exp Milestone): Left-18 Burstiness, Right-18 Multi-Axis &amp; 86-Slot 3-Dial Spec.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -29396,6 +29477,9 @@ def generate_figures() -> list[Path]:
     r1016 = json.loads((RESULTS_DIR / "exp1016_free_wrapper_channel_2bit_within_para_and_leaf_coherence_decider.json").read_text(encoding="utf-8"))
     r1017 = json.loads((RESULTS_DIR / "exp1017_prefix_dial_vs_suffix_dial_independence_and_information_role_split.json").read_text(encoding="utf-8"))
     r1018 = json.loads((RESULTS_DIR / "exp1018_325fig_milestone_two_dial_factorized_combinatorial_code_8d_closure.json").read_text(encoding="utf-8"))
+    r1019 = json.loads((RESULTS_DIR / "exp1019_left_prefix_dial_18_within_paragraph_topic_clusters_stars.json").read_text(encoding="utf-8"))
+    r1020 = json.loads((RESULTS_DIR / "exp1020_1020exp_milestone_right_suffix_dial_18_zodiac_vs_bifolium_modes_alignment.json").read_text(encoding="utf-8"))
+    r1021 = json.loads((RESULTS_DIR / "exp1021_layer4_pivot_3independent_dial_code_specification_and_atlas_export.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -29723,6 +29807,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig323_exp1010_1012_1010exp_milestone_c4c5_matrix_6label_atlas_and_minimal_pairs.svg", build_fig323_exp1010_1012(r1010, r1011, r1012)),
         (FIGURES_DIR / "fig324_exp1013_1015_wrapper_2bit_freedom_forbidden_cells_and_codex_2dial.svg", build_fig324_exp1013_1015(r1013, r1014, r1015)),
         (FIGURES_DIR / "fig325_exp1016_1018_325fig_milestone_wrapper_coherence_pref_suf_and_8d_closure.svg", build_fig325_exp1016_1018(r1016, r1017, r1018)),
+        (FIGURES_DIR / "fig326_exp1019_1021_1020exp_milestone_left18_right18_and_3dial_86slot_spec.svg", build_fig326_exp1019_1021(r1019, r1020, r1021)),
     ]
     written = []
     for path, content in outputs:

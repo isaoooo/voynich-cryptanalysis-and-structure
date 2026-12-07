@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 326 (1,020-Exp Milestone): Left-18 Para Burstiness (exp1019), Right-18 Multi-Axis Audit (exp1020) &amp; 86-Slot 3-Dial Spec (exp1021)">
+  <title>Figure 326 (1,020-Exp Milestone): Left-18 Para Burstiness (exp1019), Right-18 Multi-Axis Audit (exp1020) &amp; 86-Slot 3-Dial Spec (exp1021)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 326 (1,020-Exp Milestone) — Left-18 Para Burstiness, Right-18 Multi-Axis Audit &amp; 86-Slot 3-Dial Spec</text>
+  <text x="28" y="53" class="note">11/18 prefixes burst within-folio across Stars paras (ch 1.46x, ot 1.44x); Right-18 is multi-axis (PC1=38.7%, HA vs HB r=-0.505); 86-slot CSV exported!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1019: Left-18 Prefix Para Burstiness (11/18 sig)</text>
+  <text x="38" y="109" class="note" style="font-size:5.9px">Within-folio demeaned Stars paras (N=292) | O-&gt;E 18x18 corr r=+0.156 (p=0.055)</text>
+  <text x="38" y="130" class="axis" style="font-size:6.1px">ch     ( 4.1%)</text>
+  <rect x="130" y="120" width="115" height="11" rx="2" fill="#16a34a"/>
+  <text x="251" y="130" class="val" style="font-size:5.7px;fill:#0f172a">Var=1.455x (z=+4.68, p=0.0050)</text>
+  <text x="38" y="152" class="axis" style="font-size:6.1px">ot     ( 7.2%)</text>
+  <rect x="130" y="142" width="111" height="11" rx="2" fill="#16a34a"/>
+  <text x="247" y="152" class="val" style="font-size:5.7px;fill:#0f172a">Var=1.439x (z=+4.57, p=0.0050)</text>
+  <text x="38" y="174" class="axis" style="font-size:6.1px">a      ( 8.2%)</text>
+  <rect x="130" y="164" width="92" height="11" rx="2" fill="#2563eb"/>
+  <text x="228" y="174" class="val" style="font-size:5.7px;fill:#0f172a">Var=1.363x (z=+3.58, p=0.0100)</text>
+  <text x="38" y="196" class="axis" style="font-size:6.1px">che    ( 8.9%)</text>
+  <rect x="130" y="186" width="88" height="11" rx="2" fill="#16a34a"/>
+  <text x="224" y="196" class="val" style="font-size:5.7px;fill:#0f172a">Var=1.349x (z=+3.69, p=0.0050)</text>
+  <text x="38" y="218" class="axis" style="font-size:6.1px">BARE   (19.2%)</text>
+  <rect x="130" y="208" width="76" height="11" rx="2" fill="#16a34a"/>
+  <text x="212" y="218" class="val" style="font-size:5.7px;fill:#0f172a">Var=1.300x (z=+3.59, p=0.0050)</text>
+  <text x="38" y="240" class="axis" style="font-size:6.1px">qok    ( 9.7%)</text>
+  <rect x="130" y="230" width="74" height="11" rx="2" fill="#2563eb"/>
+  <text x="210" y="240" class="val" style="font-size:5.7px;fill:#0f172a">Var=1.294x (z=+2.87, p=0.0100)</text>
+  <text x="38" y="264" class="note" style="font-size:5.8px">Top trade-offs: a&lt;-&gt;qo (-0.29), o&lt;-&gt;BARE (-0.26), a&lt;-&gt;qok (-0.23), ot&lt;-&gt;BARE (-0.23), che&lt;-&gt;she (-0.20).</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1020 (1,020-Exp): Right-18 Suffix Axis Alignment</text>
+  <text x="38" y="322" class="note" style="font-size:5.9px">5-Domain x 18-Suffix PCA: PC1=38.7%, PC2=24.4%, PC3=17.8% -&gt; Multi-axis (NOT 1D slider!)</text>
+  <text x="38" y="344" class="axis" style="font-size:5.9px">Stars &lt;-&gt; Labels</text>
+  <rect x="192" y="334" width="62" height="11" rx="2" fill="#16a34a"/>
+  <text x="260" y="344" class="val" style="font-size:5.7px;fill:#0f172a">r=+0.397 (p=0.10)</text>
+  <text x="38" y="369" class="axis" style="font-size:5.9px">Zodiac &lt;-&gt; HerbalB</text>
+  <rect x="192" y="359" width="46" height="11" rx="2" fill="#2563eb"/>
+  <text x="244" y="369" class="val" style="font-size:5.7px;fill:#0f172a">r=+0.294 (p=0.24)</text>
+  <text x="38" y="394" class="axis" style="font-size:5.9px">Zodiac &lt;-&gt; Stars</text>
+  <rect x="192" y="384" width="36" height="11" rx="2" fill="#2563eb"/>
+  <text x="234" y="394" class="val" style="font-size:5.7px;fill:#0f172a">r=+0.228 (p=0.36)</text>
+  <text x="38" y="419" class="axis" style="font-size:5.9px">Stars &lt;-&gt; HerbalA</text>
+  <rect x="192" y="409" width="37" height="11" rx="2" fill="#2563eb"/>
+  <text x="235" y="419" class="val" style="font-size:5.7px;fill:#0f172a">r=+0.238 (p=0.34)</text>
+  <text x="38" y="444" class="axis" style="font-size:5.9px">HerbalA &lt;-&gt; HerbalB</text>
+  <rect x="192" y="434" width="79" height="11" rx="2" fill="#dc2626"/>
+  <text x="277" y="444" class="val" style="font-size:5.7px;fill:#0f172a">r=-0.505 (p=0.03)</text>
+  <text x="38" y="476" class="note" style="font-size:5.8px">Honest finding: Each section uses a distinct subset of the 18 suffixes (HA vs HB r=-0.505, p=0.033)!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1021: Open 86-Slot 3-Independent-Dial Specification</text>
+  <text x="482" y="114" class="note" style="font-size:6.1px">Exported data/ms408_3dial_code_specification.csv (86 slots) | Audit: 14/14 zero-plaintext</text>
+  <rect x="482" y="128" width="400" height="84" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="494" y="147" class="val" style="font-size:7.1px;fill:#2563eb">DIAL 1: LEFT PREFIX (18 Slots)</text>
+  <text x="494" y="165" class="axis" style="font-size:5.9px;fill:#0f172a">• 91.9%-96.2% independent of Right Suffix (NMI=0.038-0.081)</text>
+  <text x="494" y="181" class="axis" style="font-size:5.9px;fill:#0f172a">• Owns L-&gt;R Seam (5.08x), Line Slot (2.93x), Stars Leaf MI (1.44x)</text>
+  <text x="494" y="197" class="axis" style="font-size:5.9px;fill:#0f172a">• 11/18 bursty across paragraphs within same folio (ch, ot, a, che)</text>
+  <rect x="482" y="224" width="400" height="84" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="494" y="243" class="val" style="font-size:7.1px;fill:#16a34a">DIAL 2: CENTER CORE STEM (50 Slots)</text>
+  <text x="494" y="261" class="axis" style="font-size:5.9px;fill:#0f172a">• K*=6 guilds (z=+7.02): C3 Line0 (78%), C1 W0 (27%), C6 Wlast (70%)</text>
+  <text x="494" y="277" class="axis" style="font-size:5.9px;fill:#0f172a">• C4 Moist (13) vs C5 Dry (17): 30x25 Fill 23.5% = 3.3x Latin</text>
+  <text x="494" y="293" class="axis" style="font-size:5.9px;fill:#0f172a">• 60.3% of 151 forbidden cells are legal yet Polarity-filtered (OR=2.28)</text>
+  <rect x="482" y="320" width="400" height="84" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.2"/>
+  <text x="494" y="339" class="val" style="font-size:7.1px;fill:#d97706">DIAL 3: RIGHT SUFFIX (18 Slots)</text>
+  <text x="494" y="357" class="axis" style="font-size:5.9px;fill:#0f172a">• Owns Bifolium Mode 1&lt;-&gt;2 (1.46x) &amp; Zodiac 12m Solar Declination</text>
+  <text x="494" y="373" class="axis" style="font-size:5.9px;fill:#0f172a">• Multi-dimensional across sections (PC1=38.7%, PC2=24.4%)</text>
+  <text x="494" y="389" class="axis" style="font-size:5.9px;fill:#0f172a">• 5/5 bimodal sections factorize Stem x Wrapper (Wrap/Stem=1.13x)</text>
+  <text x="484" y="438" class="val" style="font-size:6.6px;fill:#0f766e">Layer-4 Pivot Ready: 22 Open SHA-256 CSV Ledgers (64 hashed files)</text>
+  <text x="484" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,021 experiments).</text>
+  <text x="28" y="505" class="note">v15.206.0 (Exp1019-1021, Fig. 326 — 1,020-Exp Milestone): Left-18 Burstiness, Right-18 Multi-Axis &amp; 86-Slot 3-Dial Spec.</text>
+</svg>

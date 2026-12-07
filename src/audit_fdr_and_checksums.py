@@ -891,6 +891,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r1014 = load("exp1014_c4_c5_151_forbidden_cells_phonotactic_vs_functional_constraint_audit.json")
     r1016 = load("exp1016_free_wrapper_channel_2bit_within_para_and_leaf_coherence_decider.json")
     r1017 = load("exp1017_prefix_dial_vs_suffix_dial_independence_and_information_role_split.json")
+    r1019 = load("exp1019_left_prefix_dial_18_within_paragraph_topic_clusters_stars.json")
+    r1020 = load("exp1020_1020exp_milestone_right_suffix_dial_18_zodiac_vs_bifolium_modes_alignment.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2591,6 +2593,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1016_curB_3stem_same_mode_vs_diff_fisher", "positive_claim", float(r1016["currier_b_3stem_frames"]["same_mode_vs_diff_mode_p"])),
         ("exp1017_stars_pref_leaf_mi_given_stem_perm", "positive_claim", float(r1017["stars_leaf_mi_given_stem"]["prefix"]["p"])),
         ("exp1017_stars_suf_leaf_mi_given_stem_perm", "positive_claim", float(r1017["stars_leaf_mi_given_stem"]["suffix"]["p"])),
+        ("exp1019_left18_ch_within_folio_para_burst_perm", "positive_claim", float(r1019["prefix_burstiness_ranked"][0]["perm_p"])),
+        ("exp1019_left18_ot_within_folio_para_burst_perm", "positive_claim", float(r1019["prefix_burstiness_ranked"][1]["perm_p"])),
+        ("exp1020_right18_zodiac_vs_stars_1d_null", "null_control", float(r1020["pairwise_alignments"][0]["p_value"])),
+        ("exp1020_right18_herbalA_vs_herbalB_inv_spearman", "positive_claim", float(r1020["pairwise_alignments"][7]["p_value"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

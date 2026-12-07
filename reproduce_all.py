@@ -1034,6 +1034,9 @@ from exp1015_codex_wide_bifolium_mode_stem_x_wrapper_factorization_universality 
 from exp1016_free_wrapper_channel_2bit_within_para_and_leaf_coherence_decider import run_exp1016
 from exp1017_prefix_dial_vs_suffix_dial_independence_and_information_role_split import run_exp1017
 from exp1018_325fig_milestone_two_dial_factorized_combinatorial_code_8d_closure import run_exp1018
+from exp1019_left_prefix_dial_18_within_paragraph_topic_clusters_stars import run_exp1019
+from exp1020_1020exp_milestone_right_suffix_dial_18_zodiac_vs_bifolium_modes_alignment import run_exp1020
+from exp1021_layer4_pivot_3independent_dial_code_specification_and_atlas_export import run_exp1021
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2079,6 +2082,9 @@ def main():
     r1016 = run_exp1016()
     r1017 = run_exp1017()
     r1018 = run_exp1018()
+    r1019 = run_exp1019()
+    r1020 = run_exp1020()
+    r1021 = run_exp1021()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3307,6 +3313,9 @@ def main():
             "exp1016_same_para_wrap_or": r1016["stars_single_stem_highpower"]["same_para_vs_same_mode_or"],
             "exp1017_pref_suf_frame_nmi": r1017["pref_suf_given_3stem_frame"]["nmi_cond"],
             "exp1018_2dial_code_d8d": r1018["ranked_systems_8d"][1]["d_8d"],
+            "exp1019_n_sig_bursty_prefixes": r1019["n_sig_bursty_prefixes_p05"],
+            "exp1020_right18_pc1_pct": r1020["pca_var_explained_pct"][0],
+            "exp1021_3dial_slots_exported": r1021["n_slots_exported"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

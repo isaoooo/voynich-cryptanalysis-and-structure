@@ -1,0 +1,228 @@
+{
+  "experiment": "Exp1019_Left_Prefix_Dial_18_Within_Paragraph_Topic_Clusters_Stars",
+  "n_stars_paragraphs": 292,
+  "n_sig_bursty_prefixes_p05": 11,
+  "prefix_burstiness_ranked": [
+    {
+      "prefix": "ch",
+      "total_count": 486,
+      "mean_pct": 4.07,
+      "within_folio_var_ratio": 1.455,
+      "perm_z": 4.68,
+      "perm_p": 0.005
+    },
+    {
+      "prefix": "ot",
+      "total_count": 835,
+      "mean_pct": 7.23,
+      "within_folio_var_ratio": 1.439,
+      "perm_z": 4.57,
+      "perm_p": 0.005
+    },
+    {
+      "prefix": "a",
+      "total_count": 973,
+      "mean_pct": 8.17,
+      "within_folio_var_ratio": 1.363,
+      "perm_z": 3.58,
+      "perm_p": 0.01
+    },
+    {
+      "prefix": "che",
+      "total_count": 1067,
+      "mean_pct": 8.9,
+      "within_folio_var_ratio": 1.349,
+      "perm_z": 3.69,
+      "perm_p": 0.005
+    },
+    {
+      "prefix": "BARE",
+      "total_count": 2174,
+      "mean_pct": 19.18,
+      "within_folio_var_ratio": 1.3,
+      "perm_z": 3.59,
+      "perm_p": 0.005
+    },
+    {
+      "prefix": "qok",
+      "total_count": 1161,
+      "mean_pct": 9.71,
+      "within_folio_var_ratio": 1.294,
+      "perm_z": 2.87,
+      "perm_p": 0.01
+    },
+    {
+      "prefix": "she",
+      "total_count": 559,
+      "mean_pct": 4.72,
+      "within_folio_var_ratio": 1.272,
+      "perm_z": 2.47,
+      "perm_p": 0.0149
+    },
+    {
+      "prefix": "qo",
+      "total_count": 755,
+      "mean_pct": 7.07,
+      "within_folio_var_ratio": 1.268,
+      "perm_z": 2.75,
+      "perm_p": 0.01
+    },
+    {
+      "prefix": "o",
+      "total_count": 946,
+      "mean_pct": 8.38,
+      "within_folio_var_ratio": 1.239,
+      "perm_z": 2.74,
+      "perm_p": 0.01
+    },
+    {
+      "prefix": "ok",
+      "total_count": 808,
+      "mean_pct": 6.95,
+      "within_folio_var_ratio": 1.22,
+      "perm_z": 2.15,
+      "perm_p": 0.0249
+    },
+    {
+      "prefix": "d",
+      "total_count": 149,
+      "mean_pct": 1.26,
+      "within_folio_var_ratio": 1.194,
+      "perm_z": 1.43,
+      "perm_p": 0.0846
+    },
+    {
+      "prefix": "sh",
+      "total_count": 293,
+      "mean_pct": 2.63,
+      "within_folio_var_ratio": 1.193,
+      "perm_z": 1.49,
+      "perm_p": 0.0896
+    },
+    {
+      "prefix": "cho",
+      "total_count": 322,
+      "mean_pct": 2.95,
+      "within_folio_var_ratio": 1.183,
+      "perm_z": 1.63,
+      "perm_p": 0.0846
+    },
+    {
+      "prefix": "q",
+      "total_count": 53,
+      "mean_pct": 0.47,
+      "within_folio_var_ratio": 1.169,
+      "perm_z": 1.19,
+      "perm_p": 0.1542
+    },
+    {
+      "prefix": "c",
+      "total_count": 60,
+      "mean_pct": 0.47,
+      "within_folio_var_ratio": 1.163,
+      "perm_z": 1.05,
+      "perm_p": 0.1493
+    },
+    {
+      "prefix": "da",
+      "total_count": 397,
+      "mean_pct": 3.21,
+      "within_folio_var_ratio": 1.162,
+      "perm_z": 1.54,
+      "perm_p": 0.0498
+    },
+    {
+      "prefix": "y",
+      "total_count": 347,
+      "mean_pct": 2.95,
+      "within_folio_var_ratio": 1.055,
+      "perm_z": 0.52,
+      "perm_p": 0.2786
+    },
+    {
+      "prefix": "s",
+      "total_count": 201,
+      "mean_pct": 1.71,
+      "within_folio_var_ratio": 0.896,
+      "perm_z": -0.82,
+      "perm_p": 0.8209
+    }
+  ],
+  "blind_odd_even_corr_matrix": {
+    "n_active_prefixes": 18,
+    "n_pairs": 153,
+    "spearman_r": 0.1557,
+    "p_value": 0.05458
+  },
+  "top5_tradeoff_pairs": [
+    {
+      "pair": "a <-> qo",
+      "r_within_folio": -0.288
+    },
+    {
+      "pair": "o <-> BARE",
+      "r_within_folio": -0.259
+    },
+    {
+      "pair": "a <-> qok",
+      "r_within_folio": -0.231
+    },
+    {
+      "pair": "ot <-> BARE",
+      "r_within_folio": -0.225
+    },
+    {
+      "pair": "che <-> she",
+      "r_within_folio": -0.199
+    }
+  ],
+  "top5_cooccurring_pairs": [
+    {
+      "pair": "c <-> sh",
+      "r_within_folio": 0.2
+    },
+    {
+      "pair": "c <-> q",
+      "r_within_folio": 0.14
+    },
+    {
+      "pair": "d <-> da",
+      "r_within_folio": 0.122
+    },
+    {
+      "pair": "cho <-> qo",
+      "r_within_folio": 0.121
+    },
+    {
+      "pair": "ok <-> s",
+      "r_within_folio": 0.116
+    }
+  ],
+  "k3_prefix_guilds": {
+    "PCluster_1": [
+      "a",
+      "c",
+      "ch",
+      "o",
+      "ok",
+      "s",
+      "sh",
+      "she",
+      "y"
+    ],
+    "PCluster_2": [
+      "che",
+      "q",
+      "qok",
+      "BARE"
+    ],
+    "PCluster_3": [
+      "cho",
+      "d",
+      "da",
+      "ot",
+      "qo"
+    ]
+  },
+  "plaintext_words_claimed": 0
+}

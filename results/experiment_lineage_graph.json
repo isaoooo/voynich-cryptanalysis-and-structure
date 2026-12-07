@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1018,
-  "n_edges": 1539,
+  "n_nodes": 1021,
+  "n_edges": 1545,
   "status_counts": {
     "refuted": 48,
-    "supported": 868,
+    "supported": 871,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1188,
+    "derived_from": 1193,
     "refutes": 22,
-    "synthesizes": 275,
+    "synthesizes": 276,
     "narrows": 54
   },
   "theme_labels_ja": {
@@ -34473,6 +34473,11 @@
           "exp_id": "Exp1018",
           "exp_num": 1018,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1021",
+          "exp_num": 1021,
+          "relation": "derived_from"
         }
       ]
     },
@@ -34613,7 +34618,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1020",
+          "exp_num": 1020,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1012",
@@ -34759,7 +34770,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1019",
+          "exp_num": 1019,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1017",
@@ -34787,6 +34804,16 @@
           "exp_id": "Exp1018",
           "exp_num": 1018,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1019",
+          "exp_num": 1019,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1020",
+          "exp_num": 1020,
+          "relation": "derived_from"
         }
       ]
     },
@@ -34823,6 +34850,99 @@
         {
           "exp_id": "Exp1017",
           "exp_num": 1017,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1019",
+      "exp_num": 1019,
+      "title": "Exp1019_Left_Prefix_Dial_18_Within_Paragraph_Topic_Clusters_Stars",
+      "headline": "Exp1019 (Layer-4 Pivot — Left Prefix Dial 18 Within-Paragraph Topic Clusters) Dissecting Pure Within-Folio Paragraph-Level Prefix Competition & Burstiness in Stars (292 Paragraphs).",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 326",
+      "script": "src/exp1019_left_prefix_dial_18_within_paragraph_topic_clusters_stars.py",
+      "parents": [
+        {
+          "exp_id": "Exp1016",
+          "exp_num": 1016,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1017",
+          "exp_num": 1017,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1020",
+      "exp_num": 1020,
+      "title": "Exp1020_1020Exp_Milestone_Right_Suffix_Dial_18_Zodiac_vs_Bifolium_Modes_Alignment",
+      "headline": "Exp1020 (1,020-Experiment Milestone — Right Suffix Dial 18 Unified Coordinate Test) Do Zodiac 12-Month Solar Declination, Bifolium Modes (Stars/Herbal-A/Herbal-B) & Physical Labels",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 326",
+      "script": "src/exp1020_1020exp_milestone_right_suffix_dial_18_zodiac_vs_bifolium_modes_alignment.py",
+      "parents": [
+        {
+          "exp_id": "Exp1011",
+          "exp_num": 1011,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1017",
+          "exp_num": 1017,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1021",
+          "exp_num": 1021,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp1021",
+      "exp_num": 1021,
+      "title": "Exp1021_Layer4_Pivot_3Independent_Dial_Code_Specification_and_Atlas_Export",
+      "headline": "Exp1021 (Layer-4 Pivot Synthesis & Open Code-Table Export) Machine-Readable 3-Independent-Dial Code Specification (Left-18 x Center-50 x Right-18 = 86 Slots)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 326",
+      "script": "src/exp1021_layer4_pivot_3independent_dial_code_specification_and_atlas_export.py",
+      "parents": [
+        {
+          "exp_id": "Exp1007",
+          "exp_num": 1007,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1020",
+          "exp_num": 1020,
           "relation": "synthesizes"
         }
       ],
@@ -48574,6 +48694,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1007",
+      "target": "Exp1021",
+      "source_num": 1007,
+      "target_num": 1021,
+      "relation": "derived_from",
+      "note": "Cited in Exp1021 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1008",
       "target": "Exp1011",
       "source_num": 1008,
@@ -48637,6 +48766,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1011",
+      "target": "Exp1020",
+      "source_num": 1011,
+      "target_num": 1020,
+      "relation": "derived_from",
+      "note": "Cited in Exp1020 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1012",
       "target": "Exp1013",
       "source_num": 1012,
@@ -48673,6 +48811,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1016",
+      "target": "Exp1019",
+      "source_num": 1016,
+      "target_num": 1019,
+      "relation": "derived_from",
+      "note": "Cited in Exp1019 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1017",
       "target": "Exp1018",
       "source_num": 1017,
@@ -48680,6 +48827,33 @@
       "relation": "synthesizes",
       "note": "Cited in Exp1018 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1017",
+      "target": "Exp1019",
+      "source_num": 1017,
+      "target_num": 1019,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Left-18 Prefix Dial within-folio paragraph burstiness across 292 Stars paras: 11/18 prefixes bursty p<0.05 (ch 1.46x, ot 1.44x, a 1.36x, che 1.35x; O->E corr r=+0.156 p=0.055)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1017",
+      "target": "Exp1020",
+      "source_num": 1017,
+      "target_num": 1020,
+      "relation": "derived_from",
+      "note": "[1,020-Exp Milestone] Right-18 Suffix Dial across 5 domains (Zodiac 12m, Stars/HA/HB Modes, Labels): PC1=38.7%/PC2=24.4%, Zodiac<->Stars NULL (r=+0.228 p=0.36) & HA<->HB inverted (r=-0.505 p=0.033) -> multi-axis dial",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1020",
+      "target": "Exp1021",
+      "source_num": 1020,
+      "target_num": 1021,
+      "relation": "synthesizes",
+      "note": "[Layer-4 Pivot Synthesis] Exports open machine-readable 86-slot 3-Independent-Dial Code Specification CSV (data/ms408_3dial_code_specification.csv) & verifies 14/14 zero-plaintext assertions (Exp1007-1020)",
+      "evidence_source": "curated"
     }
   ]
 }

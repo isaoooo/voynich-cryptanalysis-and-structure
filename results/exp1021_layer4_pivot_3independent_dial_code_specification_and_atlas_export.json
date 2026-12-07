@@ -1,0 +1,19 @@
+{
+  "experiment": "Exp1021_Layer4_Pivot_3Independent_Dial_Code_Specification_and_Atlas_Export",
+  "csv_exported": "data/ms408_3dial_code_specification.csv",
+  "n_slots_exported": 86,
+  "dial_counts": {
+    "LEFT_PREFIX_18": 18,
+    "CENTER_STEM_50": 50,
+    "RIGHT_SUFFIX_18": 18
+  },
+  "layer4_pivot_jsons_audited": 14,
+  "zero_plaintext_assertions_verified": 14,
+  "three_dial_architecture_summary": {
+    "left_prefix_18": "Seam (5.08x), Line Slot (2.93x), Stars Leaf MI (1.44x), Within-Para Burstiness",
+    "center_stem_50": "6 Positional/Register Guilds (C1 W0, C2 Mid, C3 Line0, C4 Moist, C5 Dry, C6 Wlast)",
+    "right_suffix_18": "Bifolium Mode 1<->2 (1.46x), Zodiac 12m Solar Declination, Label vs Prose Dry Pole",
+    "prefix_suffix_independence": "91.9%-96.2% independent (NMI=0.038-0.081); Stem x Wrapper 100% factorized across 5/5 bimodal sections"
+  },
+  "plaintext_words_claimed": 0
+}

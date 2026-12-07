@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1018,
+  "n_experiments_indexed": 1021,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -28241,6 +28241,83 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp1018_325Fig_Milestone_Two_Dial_Factorized_Combinatorial_Code_8D_Closure",
       "headline": "Exp1018 (325-Figure Milestone — Layer-4 Pivot Synthesis) Two-Dial Factorized Combinatorial Code (Llull-Ledger Hybrid) 8D Structural Closure Showdown.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1019,
+      "exp_id": "Exp1019",
+      "script": "src/exp1019_left_prefix_dial_18_within_paragraph_topic_clusters_stars.py",
+      "result_json": "results/exp1019_left_prefix_dial_18_within_paragraph_topic_clusters_stars.json",
+      "figure": "Fig. 326",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp1019_Left_Prefix_Dial_18_Within_Paragraph_Topic_Clusters_Stars",
+      "headline": "Exp1019 (Layer-4 Pivot — Left Prefix Dial 18 Within-Paragraph Topic Clusters) Dissecting Pure Within-Folio Paragraph-Level Prefix Competition & Burstiness in Stars (292 Paragraphs).",
+      "fdr_tests": [
+        {
+          "test_id": "exp1019_left18_ch_within_folio_para_burst_perm",
+          "role": "positive_claim",
+          "raw_p": 0.005,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1019_left18_ot_within_folio_para_burst_perm",
+          "role": "positive_claim",
+          "raw_p": 0.005,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1020,
+      "exp_id": "Exp1020",
+      "script": "src/exp1020_1020exp_milestone_right_suffix_dial_18_zodiac_vs_bifolium_modes_alignment.py",
+      "result_json": "results/exp1020_1020exp_milestone_right_suffix_dial_18_zodiac_vs_bifolium_modes_alignment.json",
+      "figure": "Fig. 326",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp1020_1020Exp_Milestone_Right_Suffix_Dial_18_Zodiac_vs_Bifolium_Modes_Alignment",
+      "headline": "Exp1020 (1,020-Experiment Milestone — Right Suffix Dial 18 Unified Coordinate Test) Do Zodiac 12-Month Solar Declination, Bifolium Modes (Stars/Herbal-A/Herbal-B) & Physical Labels",
+      "fdr_tests": [
+        {
+          "test_id": "exp1020_right18_zodiac_vs_stars_1d_null",
+          "role": "null_control",
+          "raw_p": 0.3627,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1020_right18_herbalA_vs_herbalB_inv_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.03269,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1021,
+      "exp_id": "Exp1021",
+      "script": "src/exp1021_layer4_pivot_3independent_dial_code_specification_and_atlas_export.py",
+      "result_json": "results/exp1021_layer4_pivot_3independent_dial_code_specification_and_atlas_export.json",
+      "figure": "Fig. 326",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp1021_Layer4_Pivot_3Independent_Dial_Code_Specification_and_Atlas_Export",
+      "headline": "Exp1021 (Layer-4 Pivot Synthesis & Open Code-Table Export) Machine-Readable 3-Independent-Dial Code Specification (Left-18 x Center-50 x Right-18 = 86 Slots)",
       "fdr_tests": []
     }
   ]

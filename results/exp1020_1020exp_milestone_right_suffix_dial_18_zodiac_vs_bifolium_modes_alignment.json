@@ -1,0 +1,209 @@
+{
+  "experiment": "Exp1020_1020Exp_Milestone_Right_Suffix_Dial_18_Zodiac_vs_Bifolium_Modes_Alignment",
+  "pca_var_explained_pct": [
+    38.7,
+    24.4,
+    17.8,
+    11.5,
+    7.6
+  ],
+  "pairwise_alignments": [
+    {
+      "pair": "V1_Zodiac_12m_Decl <-> V2_Stars_Mode2_vs_1",
+      "spearman_r": 0.2281,
+      "p_value": 0.3627
+    },
+    {
+      "pair": "V1_Zodiac_12m_Decl <-> V3_HerbalA_Mode2_vs_1",
+      "spearman_r": -0.2859,
+      "p_value": 0.2502
+    },
+    {
+      "pair": "V1_Zodiac_12m_Decl <-> V4_HerbalB_Mode2_vs_1",
+      "spearman_r": 0.2941,
+      "p_value": 0.2361
+    },
+    {
+      "pair": "V1_Zodiac_12m_Decl <-> V5_Labels_vs_Prose",
+      "spearman_r": -0.1269,
+      "p_value": 0.6157
+    },
+    {
+      "pair": "V2_Stars_Mode2_vs_1 <-> V3_HerbalA_Mode2_vs_1",
+      "spearman_r": 0.2384,
+      "p_value": 0.3408
+    },
+    {
+      "pair": "V2_Stars_Mode2_vs_1 <-> V4_HerbalB_Mode2_vs_1",
+      "spearman_r": 0.0712,
+      "p_value": 0.7789
+    },
+    {
+      "pair": "V2_Stars_Mode2_vs_1 <-> V5_Labels_vs_Prose",
+      "spearman_r": 0.3973,
+      "p_value": 0.1025
+    },
+    {
+      "pair": "V3_HerbalA_Mode2_vs_1 <-> V4_HerbalB_Mode2_vs_1",
+      "spearman_r": -0.5046,
+      "p_value": 0.03269
+    },
+    {
+      "pair": "V3_HerbalA_Mode2_vs_1 <-> V5_Labels_vs_Prose",
+      "spearman_r": 0.3168,
+      "p_value": 0.2002
+    },
+    {
+      "pair": "V4_HerbalB_Mode2_vs_1 <-> V5_Labels_vs_Prose",
+      "spearman_r": -0.2921,
+      "p_value": 0.2396
+    }
+  ],
+  "suffix_18_coordinates": [
+    {
+      "suffix": "iin",
+      "V1_zodiac_r": 0.239,
+      "V2_stars_log2_or": 1.181,
+      "V3_herbalA_log2_or": -0.58,
+      "V4_herbalB_log2_or": 1.45,
+      "V5_label_log2_or": -1.02
+    },
+    {
+      "suffix": "r",
+      "V1_zodiac_r": 0.435,
+      "V2_stars_log2_or": 1.047,
+      "V3_herbalA_log2_or": 0.287,
+      "V4_herbalB_log2_or": 0.57,
+      "V5_label_log2_or": -0.35
+    },
+    {
+      "suffix": "ol",
+      "V1_zodiac_r": 0.164,
+      "V2_stars_log2_or": 0.493,
+      "V3_herbalA_log2_or": 0.729,
+      "V4_herbalB_log2_or": -1.404,
+      "V5_label_log2_or": -0.013
+    },
+    {
+      "suffix": "or",
+      "V1_zodiac_r": -0.211,
+      "V2_stars_log2_or": 0.473,
+      "V3_herbalA_log2_or": -0.068,
+      "V4_herbalB_log2_or": 0.786,
+      "V5_label_log2_or": -0.079
+    },
+    {
+      "suffix": "dy",
+      "V1_zodiac_r": -0.508,
+      "V2_stars_log2_or": 0.269,
+      "V3_herbalA_log2_or": 0.301,
+      "V4_herbalB_log2_or": -0.708,
+      "V5_label_log2_or": 0.586
+    },
+    {
+      "suffix": "ar",
+      "V1_zodiac_r": 0.334,
+      "V2_stars_log2_or": 0.253,
+      "V3_herbalA_log2_or": 1.818,
+      "V4_herbalB_log2_or": 0.494,
+      "V5_label_log2_or": 0.849
+    },
+    {
+      "suffix": "BARE",
+      "V1_zodiac_r": 0.042,
+      "V2_stars_log2_or": 0.245,
+      "V3_herbalA_log2_or": 0.27,
+      "V4_herbalB_log2_or": 0.056,
+      "V5_label_log2_or": 0.384
+    },
+    {
+      "suffix": "l",
+      "V1_zodiac_r": -0.44,
+      "V2_stars_log2_or": 0.155,
+      "V3_herbalA_log2_or": 0.943,
+      "V4_herbalB_log2_or": 0.828,
+      "V5_label_log2_or": -0.334
+    },
+    {
+      "suffix": "al",
+      "V1_zodiac_r": 0.141,
+      "V2_stars_log2_or": -0.081,
+      "V3_herbalA_log2_or": 1.258,
+      "V4_herbalB_log2_or": -0.794,
+      "V5_label_log2_or": 1.337
+    },
+    {
+      "suffix": "hey",
+      "V1_zodiac_r": -0.037,
+      "V2_stars_log2_or": -0.242,
+      "V3_herbalA_log2_or": -0.107,
+      "V4_herbalB_log2_or": -0.562,
+      "V5_label_log2_or": -1.693
+    },
+    {
+      "suffix": "y",
+      "V1_zodiac_r": -0.14,
+      "V2_stars_log2_or": -0.322,
+      "V3_herbalA_log2_or": -0.683,
+      "V4_herbalB_log2_or": -0.363,
+      "V5_label_log2_or": 0.982
+    },
+    {
+      "suffix": "hy",
+      "V1_zodiac_r": 0.155,
+      "V2_stars_log2_or": -0.372,
+      "V3_herbalA_log2_or": -0.83,
+      "V4_herbalB_log2_or": -0.194,
+      "V5_label_log2_or": -0.13
+    },
+    {
+      "suffix": "in",
+      "V1_zodiac_r": 0.551,
+      "V2_stars_log2_or": -0.372,
+      "V3_herbalA_log2_or": -1.188,
+      "V4_herbalB_log2_or": 0.73,
+      "V5_label_log2_or": -2.262
+    },
+    {
+      "suffix": "eey",
+      "V1_zodiac_r": 0.257,
+      "V2_stars_log2_or": -0.442,
+      "V3_herbalA_log2_or": 0.066,
+      "V4_herbalB_log2_or": 0.027,
+      "V5_label_log2_or": -1.872
+    },
+    {
+      "suffix": "edy",
+      "V1_zodiac_r": -0.694,
+      "V2_stars_log2_or": -0.525,
+      "V3_herbalA_log2_or": 3.951,
+      "V4_herbalB_log2_or": -1.191,
+      "V5_label_log2_or": -2.012
+    },
+    {
+      "suffix": "ain",
+      "V1_zodiac_r": 0.0,
+      "V2_stars_log2_or": -0.789,
+      "V3_herbalA_log2_or": -0.305,
+      "V4_herbalB_log2_or": 1.257,
+      "V5_label_log2_or": -1.234
+    },
+    {
+      "suffix": "ey",
+      "V1_zodiac_r": -0.416,
+      "V2_stars_log2_or": -1.746,
+      "V3_herbalA_log2_or": 0.409,
+      "V4_herbalB_log2_or": -2.128,
+      "V5_label_log2_or": -0.293
+    },
+    {
+      "suffix": "n",
+      "V1_zodiac_r": 0.054,
+      "V2_stars_log2_or": -1.932,
+      "V3_herbalA_log2_or": -0.897,
+      "V4_herbalB_log2_or": 1.717,
+      "V5_label_log2_or": -0.371
+    }
+  ],
+  "plaintext_words_claimed": 0
+}
