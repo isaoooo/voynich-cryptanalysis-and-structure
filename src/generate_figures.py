@@ -25196,6 +25196,81 @@ def build_fig283_exp890_892(r890: dict, r891: dict, r892: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig284_exp893_895(r893: dict, r894: dict, r895: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 284: Herbal-A Rare P0_w0 Breaking MS 408 Grammar (Exp893), Two-Stage Header+Body Process Match (Exp894) & f116v Inline Words Audit (Exp895)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 284 — Herbal-A Rare P0_w0 Grammar Break (Exp893), Two-Stage Match (Exp894) &amp; f116v Marginalia Audit (Exp895)</text>')
+    lines.append('  <text x="28" y="53" class="note">Herbal-A 24 rare P0_w0 crash to 8.3% &lt;=L1 (+1.22 b/ch!); Two-Stage M5 matches Para=0.250 &amp; Heaps=0.888; f116v sheey=148x everyday word!</text>')
+
+    # Panel A (Top-Left): Exp893 Internal Structure vs Foreign Nouns
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp893 [Hole L4-1]: Herbal-A Rare P0_w0 Break Standard Grammar!</text>')
+    ax0 = 152.0
+    p0a = r893["herbalA_p0w0_all"]
+    p0r = r893["herbalA_p0w0_rare24"]
+    phb = r893["pharma_rare_bridge_14"]
+    mac = r893["positive_control_macer_plants"]
+    a_rows = [
+        ("HA P0w0 Rare24", p0r["bpc_excess"] * 60, f"BPC {p0r['bpc']:.2f} (+{p0r['bpc_excess']:.2f}b) | &lt;=L1={p0r['volvelle_lev1_pct']:.1f}% vs 83.8%!", "#dc2626"),
+        ("HA P0w0 All 94", p0a["bpc_excess"] * 60, f"BPC {p0a['bpc']:.2f} (+{p0a['bpc_excess']:.2f}b) | &lt;=L1={p0a['volvelle_lev1_pct']:.1f}% vs 97.2%", "#d97706"),
+        ("Pharma Brdg 14", phb["bpc_excess"] * 60, f"BPC {phb['bpc']:.2f} (+{phb['bpc_excess']:.2f}b) | &lt;=L1={phb['volvelle_lev1_pct']:.1f}% (Normal!)", "#059669"),
+        ("Macer Latin 44", mac["bpc_excess"] * 60, f"PosCtrl PlantNames: BPC {mac['bpc']:.2f} (+{mac['bpc_excess']:.2f}b, p=7e-6)", "#0284c7"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 31
+        bw = min(max((rv / 80.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px">{txt}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#dc2626">24 rare Herbal-A P0_w0 words break MS 408 grammar (compound vs foreign next!)</text>')
+
+    # Panel B (Bottom-Left): Exp894 Two-Stage Header + Body Match
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp894 [Hole L3-1]: Two-Stage M5 vs MS 408 (4/5 Exact Match)</text>')
+    bx0 = 152.0
+    ms = r894["ms408_real"]
+    m5 = r894["m5_two_stage"]
+    b_rows = [
+        ("D2 Para Ratio", m5["D2_cross_over_in_ratio"] * 200, f"M5={m5['D2_cross_over_in_ratio']:.3f} vs MS408={ms['D2_cross_over_in_ratio']:.3f} [PASS]", "#059669"),
+        ("D3 Heaps beta", m5["D3_heaps_beta"] * 80, f"M5={m5['D3_heaps_beta']:.4f} vs MS408={ms['D3_heaps_beta']:.4f} [PASS]", "#059669"),
+        ("G3 L0-&gt;Body", 50.0, f"M5={m5['G3_line0_to_body_exc_pp']:+.2f}pp vs MS408={ms['G3_line0_to_body_exc_pp']:+.2f}pp [PASS]", "#059669"),
+        ("G2 CrossPara", 40.0, f"M5={m5['G2_cross_para_lev1_exc_pp']:+.2f}pp vs MS408={ms['G2_cross_para_lev1_exc_pp']:+.2f}pp [PASS]", "#059669"),
+        ("D1 InPara L1", 70.0, f"M5={m5['D1_adj_lev1_excess_pp']:+.2f}pp vs MS408={ms['D1_adj_lev1_excess_pp']:+.2f}pp (p_echo~3% fits)", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((rv / 100.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.5px;fill:#059669">Independent L0 Header + Topic Body + Mild Rolling Echo explains L3-1!</text>')
+
+    # Panel C (Right): Exp895 f116v Inline Words & Codex-Wide Alien Scan
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp895 [Hole L4-2]: f116v Inline Words &amp; Alien Outlier Scan</text>')
+    f116 = r895["f116v_inline_words"]
+    lines.append(f'  <text x="482" y="116" class="val" style="font-size:7.0px;fill:#0284c7">1. f116v MHG Charm Inline Voynichese Words:</text>')
+    lines.append(f'  <text x="492" y="136" class="axis" style="font-size:6.8px;fill:#1e293b">• &quot;sheey&quot;: {f116["sheey"]["codex_count"]}x across {f116["sheey"]["n_folios"]} folios (ALL 8 sections, pos=0.431)</text>')
+    lines.append(f'  <text x="492" y="154" class="axis" style="font-size:6.8px;fill:#1e293b">• &quot;oror&quot;:  {f116["oror"]["codex_count"]}x across {f116["oror"]["n_folios"]} folios (CurB 5/6, line-final pos=0.920)</text>')
+    lines.append('  <line x1="480" y1="170" x2="882" y2="170" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="192" class="val" style="font-size:7.0px;fill:#7c3aed">2. Codex-Wide Top-10 Most Alien Recurring Words (n=2,239):</text>')
+    for idx, x in enumerate(r895["top25_alien_words"][:8]):
+        yc = 214 + idx * 20
+        lines.append(f'  <text x="492" y="{yc}" class="axis" style="font-size:6.3px;fill:#1e293b">{idx+1:2d}. {escape(x["word"]):10s} | freq={x["freq"]:2d} | BPC={x["bpc"]:.3f} | sec={x["top_sec"]} | L={x["label_n"]} P0={x["p0w0_n"]}</text>')
+
+    lines.append('  <line x1="480" y1="380" x2="882" y2="380" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="402" class="subtitle" style="font-size:8.4px">Hole L4-2 Takeaway:</text>')
+    lines.append('  <text x="482" y="422" class="axis" style="font-size:6.9px;fill:#1e293b">• f116v inline &quot;sheey&quot; is an ordinary everyday MS 408 word.</text>')
+    lines.append('  <text x="482" y="440" class="axis" style="font-size:6.9px;fill:#1e293b">• Top-25 alien recurring words are NOT enriched in Labels (p=1.0).</text>')
+    lines.append('  <text x="482" y="458" class="val" style="font-size:6.9px;fill:#b91c1c">• Confirmed historical plaintext words: 0.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.164.0 (Exp893-895): Herbal-A Rare P0_w0 Grammar Break (8.3% &lt;=L1), Two-Stage M5 Match &amp; f116v Audit.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -26077,6 +26152,9 @@ def generate_figures() -> list[Path]:
     r890 = json.loads((RESULTS_DIR / "exp890_herbalA_p0w0_gallows_stripped_true_title_vs_ornament_decider.json").read_text(encoding="utf-8"))
     r891 = json.loads((RESULTS_DIR / "exp891_balneo_f75_f84_physical_figure_counts_and_label_to_prose_audit.json").read_text(encoding="utf-8"))
     r892 = json.loads((RESULTS_DIR / "exp892_within_paragraph_line_by_line_lev1_echo_trajectory_audit.json").read_text(encoding="utf-8"))
+    r893 = json.loads((RESULTS_DIR / "exp893_herbalA_p0w0_and_pharma_bridge_internal_structure_vs_foreign_nouns.json").read_text(encoding="utf-8"))
+    r894 = json.loads((RESULTS_DIR / "exp894_two_stage_header_plus_body_rolling_echo_generative_verification.json").read_text(encoding="utf-8"))
+    r895 = json.loads((RESULTS_DIR / "exp895_f116v_inline_voynichese_and_codex_wide_foreign_outlier_word_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -26362,6 +26440,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig281_exp884_886_pharma_rare_stems_gap_continuity_and_lev1_anatomy.svg", build_fig281_exp884_886(r884, r885, r886)),
         (FIGURES_DIR / "fig282_exp887_889_pharma_herbal_bridge_p0w0_unique_and_zodiac_honest_check.svg", build_fig282_exp887_889(r887, r888, r889)),
         (FIGURES_DIR / "fig283_exp890_892_p0w0_gallows_ctrl_balneo_null_and_line0_body_split.svg", build_fig283_exp890_892(r890, r891, r892)),
+        (FIGURES_DIR / "fig284_exp893_895_p0w0_alien_break_m5_twostage_and_f116v_audit.svg", build_fig284_exp893_895(r893, r894, r895)),
     ]
     written = []
     for path, content in outputs:

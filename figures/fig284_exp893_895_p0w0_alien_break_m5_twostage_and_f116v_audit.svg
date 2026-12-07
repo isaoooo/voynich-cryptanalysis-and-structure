@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 284: Herbal-A Rare P0_w0 Breaking MS 408 Grammar (Exp893), Two-Stage Header+Body Process Match (Exp894) &amp; f116v Inline Words Audit (Exp895)">
+  <title>Figure 284: Herbal-A Rare P0_w0 Breaking MS 408 Grammar (Exp893), Two-Stage Header+Body Process Match (Exp894) &amp; f116v Inline Words Audit (Exp895)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 284 — Herbal-A Rare P0_w0 Grammar Break (Exp893), Two-Stage Match (Exp894) &amp; f116v Marginalia Audit (Exp895)</text>
+  <text x="28" y="53" class="note">Herbal-A 24 rare P0_w0 crash to 8.3% &lt;=L1 (+1.22 b/ch!); Two-Stage M5 matches Para=0.250 &amp; Heaps=0.888; f116v sheey=148x everyday word!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp893 [Hole L4-1]: Herbal-A Rare P0_w0 Break Standard Grammar!</text>
+  <text x="144.0" y="120" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">HA P0w0 Rare24</text>
+  <rect x="152.0" y="111" width="69.3" height="10" rx="2" fill="#dc2626"/>
+  <text x="226.3" y="120" class="val" style="font-size:5.4px">BPC 3.65 (+1.22b) | &lt;=L1=8.3% vs 83.8%!</text>
+  <text x="144.0" y="151" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">HA P0w0 All 94</text>
+  <rect x="152.0" y="142" width="48.5" height="10" rx="2" fill="#d97706"/>
+  <text x="205.5" y="151" class="val" style="font-size:5.4px">BPC 3.20 (+0.85b) | &lt;=L1=61.7% vs 97.2%</text>
+  <text x="144.0" y="182" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Pharma Brdg 14</text>
+  <rect x="152.0" y="173" width="24.0" height="10" rx="2" fill="#059669"/>
+  <text x="181.0" y="182" class="val" style="font-size:5.4px">BPC 2.77 (+0.42b) | &lt;=L1=92.9% (Normal!)</text>
+  <text x="144.0" y="213" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Macer Latin 44</text>
+  <rect x="152.0" y="204" width="13.1" height="10" rx="2" fill="#0284c7"/>
+  <text x="170.1" y="213" class="val" style="font-size:5.4px">PosCtrl PlantNames: BPC 3.56 (+0.23b, p=7e-6)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#dc2626">24 rare Herbal-A P0_w0 words break MS 408 grammar (compound vs foreign next!)</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp894 [Hole L3-1]: Two-Stage M5 vs MS 408 (4/5 Exact Match)</text>
+  <text x="144.0" y="326" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">D2 Para Ratio</text>
+  <rect x="152.0" y="317" width="38.0" height="9" rx="2" fill="#059669"/>
+  <text x="195.0" y="326" class="val" style="font-size:5.4px">M5=0.250 vs MS408=0.243 [PASS]</text>
+  <text x="144.0" y="351" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">D3 Heaps beta</text>
+  <rect x="152.0" y="342" width="54.0" height="9" rx="2" fill="#059669"/>
+  <text x="211.0" y="351" class="val" style="font-size:5.4px">M5=0.8879 vs MS408=0.8780 [PASS]</text>
+  <text x="144.0" y="376" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">G3 L0-&gt;Body</text>
+  <rect x="152.0" y="367" width="38.0" height="9" rx="2" fill="#059669"/>
+  <text x="195.0" y="376" class="val" style="font-size:5.4px">M5=-3.18pp vs MS408=-2.79pp [PASS]</text>
+  <text x="144.0" y="401" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">G2 CrossPara</text>
+  <rect x="152.0" y="392" width="30.4" height="9" rx="2" fill="#059669"/>
+  <text x="187.4" y="401" class="val" style="font-size:5.4px">M5=-1.76pp vs MS408=-2.64pp [PASS]</text>
+  <text x="144.0" y="426" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">D1 InPara L1</text>
+  <rect x="152.0" y="417" width="53.2" height="9" rx="2" fill="#d97706"/>
+  <text x="210.2" y="426" class="val" style="font-size:5.4px">M5=+7.39pp vs MS408=+2.61pp (p_echo~3% fits)</text>
+  <text x="40" y="462" class="axis" style="font-size:6.5px;fill:#059669">Independent L0 Header + Topic Body + Mild Rolling Echo explains L3-1!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp895 [Hole L4-2]: f116v Inline Words &amp; Alien Outlier Scan</text>
+  <text x="482" y="116" class="val" style="font-size:7.0px;fill:#0284c7">1. f116v MHG Charm Inline Voynichese Words:</text>
+  <text x="492" y="136" class="axis" style="font-size:6.8px;fill:#1e293b">• &quot;sheey&quot;: 148x across 79 folios (ALL 8 sections, pos=0.431)</text>
+  <text x="492" y="154" class="axis" style="font-size:6.8px;fill:#1e293b">• &quot;oror&quot;:  6x across 6 folios (CurB 5/6, line-final pos=0.920)</text>
+  <line x1="480" y1="170" x2="882" y2="170" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="192" class="val" style="font-size:7.0px;fill:#7c3aed">2. Codex-Wide Top-10 Most Alien Recurring Words (n=2,239):</text>
+  <text x="492" y="214" class="axis" style="font-size:6.3px;fill:#1e293b"> 1. tedo       | freq= 2 | BPC=4.099 | sec=H | L=0 P0=1</text>
+  <text x="492" y="234" class="axis" style="font-size:6.3px;fill:#1e293b"> 2. lchg       | freq= 2 | BPC=3.788 | sec=S | L=0 P0=0</text>
+  <text x="492" y="254" class="axis" style="font-size:6.3px;fill:#1e293b"> 3. dlchd      | freq= 2 | BPC=3.739 | sec=S | L=0 P0=0</text>
+  <text x="492" y="274" class="axis" style="font-size:6.3px;fill:#1e293b"> 4. dyky       | freq= 5 | BPC=3.735 | sec=H | L=0 P0=0</text>
+  <text x="492" y="294" class="axis" style="font-size:6.3px;fill:#1e293b"> 5. dyty       | freq= 3 | BPC=3.729 | sec=H | L=0 P0=0</text>
+  <text x="492" y="314" class="axis" style="font-size:6.3px;fill:#1e293b"> 6. alys       | freq= 2 | BPC=3.704 | sec=H | L=0 P0=0</text>
+  <text x="492" y="334" class="axis" style="font-size:6.3px;fill:#1e293b"> 7. ddor       | freq= 2 | BPC=3.624 | sec=H | L=0 P0=0</text>
+  <text x="492" y="354" class="axis" style="font-size:6.3px;fill:#1e293b"> 8. foar       | freq= 2 | BPC=3.589 | sec=H | L=0 P0=1</text>
+  <line x1="480" y1="380" x2="882" y2="380" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="402" class="subtitle" style="font-size:8.4px">Hole L4-2 Takeaway:</text>
+  <text x="482" y="422" class="axis" style="font-size:6.9px;fill:#1e293b">• f116v inline &quot;sheey&quot; is an ordinary everyday MS 408 word.</text>
+  <text x="482" y="440" class="axis" style="font-size:6.9px;fill:#1e293b">• Top-25 alien recurring words are NOT enriched in Labels (p=1.0).</text>
+  <text x="482" y="458" class="val" style="font-size:6.9px;fill:#b91c1c">• Confirmed historical plaintext words: 0.</text>
+  <text x="28" y="498" class="note">v15.164.0 (Exp893-895): Herbal-A Rare P0_w0 Grammar Break (8.3% &lt;=L1), Two-Stage M5 Match &amp; f116v Audit.</text>
+</svg>

@@ -1,5 +1,5 @@
 {
-  "version": "15.163.0",
+  "version": "15.164.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1080,6 +1080,9 @@
     "exp889_zodiac_pisces_lz_pct": 96.0,
     "exp890_gallows_free_p0w0_or": 6.54,
     "exp891_balneo_fdr_survivors": 0,
-    "exp892_l1_to_l2_exc_pp": 4.92
+    "exp892_l1_to_l2_exc_pp": 4.92,
+    "exp893_p0w0_rare24_lev1_pct": 8.3,
+    "exp894_m5_para_drop_ratio": 0.25,
+    "exp895_f116v_sheey_count": 148
   }
 }

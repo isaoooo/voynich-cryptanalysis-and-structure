@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 892,
-  "n_edges": 1325,
+  "n_nodes": 895,
+  "n_edges": 1331,
   "status_counts": {
     "refuted": 46,
-    "supported": 745,
+    "supported": 748,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1027,
+    "derived_from": 1032,
     "refutes": 21,
-    "synthesizes": 236,
+    "synthesizes": 237,
     "narrows": 41
   },
   "theme_labels_ja": {
@@ -30056,6 +30056,11 @@
           "exp_id": "Exp886",
           "exp_num": 886,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp894",
+          "exp_num": 894,
+          "relation": "derived_from"
         }
       ]
     },
@@ -30144,6 +30149,11 @@
           "exp_id": "Exp892",
           "exp_num": 892,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp894",
+          "exp_num": 894,
+          "relation": "derived_from"
         }
       ]
     },
@@ -30168,7 +30178,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp893",
+          "exp_num": 893,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp888",
@@ -30247,7 +30263,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp893",
+          "exp_num": 893,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp891",
@@ -30290,6 +30312,103 @@
         {
           "exp_id": "Exp886",
           "exp_num": 886,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp894",
+          "exp_num": 894,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp893",
+      "exp_num": 893,
+      "title": "Exp893_HerbalA_P0w0_and_Pharma_Bridge_Internal_Structure_vs_Foreign_Nouns",
+      "headline": "Exp893 ([Hole L4-1]): Are Herbal-A Folio-Specific P0_w0 Headings (Exp890) & Pharma Rare Bridge Words (Exp887) Alien/Foreign Proper Nouns OR Built From",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 284",
+      "script": "src/exp893_herbalA_p0w0_and_pharma_bridge_internal_structure_vs_foreign_nouns.py",
+      "parents": [
+        {
+          "exp_id": "Exp887",
+          "exp_num": 887,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp890",
+          "exp_num": 890,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp895",
+          "exp_num": 895,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp894",
+      "exp_num": 894,
+      "title": "Exp894_TwoStage_Header_Plus_Body_Rolling_Echo_Generative_Verification",
+      "headline": "Exp894 ([Hole L3-1 Complete Resolution]): Minimal Two-Stage Process (Independent Line-0 Header + Topic-Scoped Body Rolling Lev==1 Echo)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 284",
+      "script": "src/exp894_two_stage_header_plus_body_rolling_echo_generative_verification.py",
+      "parents": [
+        {
+          "exp_id": "Exp883",
+          "exp_num": 883,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp886",
+          "exp_num": 886,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp892",
+          "exp_num": 892,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp895",
+      "exp_num": 895,
+      "title": "Exp895_f116v_Inline_Voynichese_and_CodexWide_Foreign_Outlier_Word_Audit",
+      "headline": "Exp895 ([Hole L4-2 First External/Marginalia Audit]): Audit of f116v Inline Voynichese Words ('oror', 'sheey') & Codex-Wide Non-Voynichese Outlier Scan",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 284",
+      "script": "src/exp895_f116v_inline_voynichese_and_codex_wide_foreign_outlier_word_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp893",
+          "exp_num": 893,
           "relation": "derived_from"
         }
       ],
@@ -42187,6 +42306,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp883",
+      "target": "Exp894",
+      "source_num": 883,
+      "target_num": 894,
+      "relation": "derived_from",
+      "note": "Cited in Exp894 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp884",
       "target": "Exp887",
       "source_num": 884,
@@ -42214,12 +42342,57 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp886",
+      "target": "Exp894",
+      "source_num": 886,
+      "target_num": 894,
+      "relation": "derived_from",
+      "note": "Cited in Exp894 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp887",
+      "target": "Exp893",
+      "source_num": 887,
+      "target_num": 893,
+      "relation": "derived_from",
+      "note": "Cited in Exp893 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp888",
       "target": "Exp890",
       "source_num": 888,
       "target_num": 890,
       "relation": "derived_from",
       "note": "[Hole L2-2 Resolution] After stripping ALL p/f/t/k gallows, 25.53% of Herbal-A P0_w0 still carry folio-specific cores (OR=6.54, p=5.4e-11) without echoing in own-page body (p=0.37 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp890",
+      "target": "Exp893",
+      "source_num": 890,
+      "target_num": 893,
+      "relation": "derived_from",
+      "note": "[Hole L4-1] Herbal-A 24 gallows-free folio-specific P0_w0 headings (7.62c) break MS 408 standard 3-part grammar (<=L1=8.3% vs 83.8%, BPC +1.216 b/ch), whereas Pharma rare bridge words are standard (92.9%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp892",
+      "target": "Exp894",
+      "source_num": 892,
+      "target_num": 894,
+      "relation": "synthesizes",
+      "note": "[Hole L3-1 Resolution] Two-Stage M5 process (independent Line-0 header + topic-scoped body with mild 1-line echo) simultaneously matches D2=0.250 vs 0.243, D3=0.888 vs 0.878, L0->Body=-3.18 vs -2.79pp & CrossPara=-1.76 vs -2.64pp",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp893",
+      "target": "Exp895",
+      "source_num": 893,
+      "target_num": 895,
+      "relation": "derived_from",
+      "note": "[Hole L4-2] f116v inline 'sheey' is an everyday MS 408 word (148x across 79 folios) & 'oror' occurs 6x line-finally; Top-25 alien recurring words are NOT enriched in Labels (p=1.00)",
       "evidence_source": "curated"
     }
   ]

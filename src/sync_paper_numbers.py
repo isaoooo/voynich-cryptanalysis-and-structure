@@ -770,6 +770,9 @@ def sync_paper_numbers() -> Path:
     r890 = load("exp890_herbalA_p0w0_gallows_stripped_true_title_vs_ornament_decider.json")
     r891 = load("exp891_balneo_f75_f84_physical_figure_counts_and_label_to_prose_audit.json")
     r892 = load("exp892_within_paragraph_line_by_line_lev1_echo_trajectory_audit.json")
+    r893 = load("exp893_herbalA_p0w0_and_pharma_bridge_internal_structure_vs_foreign_nouns.json")
+    r894 = load("exp894_two_stage_header_plus_body_rolling_echo_generative_verification.json")
+    r895 = load("exp895_f116v_inline_voynichese_and_codex_wide_foreign_outlier_word_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1707,6 +1710,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightNineZeroOr}}{{{r890['gallows_stripped_core']['or']:.2f}}}",
         f"\\newcommand{{\\ExpEightNineOneFdr}}{{{r891['n_figure_x_prose_fdr_survivors']}}}",
         f"\\newcommand{{\\ExpEightNineTwoLTwo}}{{{r892['adjacent_line_trajectory'][1]['excess_pp']:+.2f}}}",
+        f"\\newcommand{{\\ExpEightNineThreeRareCov}}{{{r893['herbalA_p0w0_rare24']['volvelle_lev1_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpEightNineFourPara}}{{{r894['m5_two_stage']['D2_cross_over_in_ratio']:.3f}}}",
+        f"\\newcommand{{\\ExpEightNineFiveSheey}}{{{r895['f116v_inline_words']['sheey']['codex_count']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

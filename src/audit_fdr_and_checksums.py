@@ -816,6 +816,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r889 = load("exp889_zodiac_12month_cyclic_wraparound_vs_linear_folio_drift_decider.json")
     r890 = load("exp890_herbalA_p0w0_gallows_stripped_true_title_vs_ornament_decider.json")
     r891 = load("exp891_balneo_f75_f84_physical_figure_counts_and_label_to_prose_audit.json")
+    r893 = load("exp893_herbalA_p0w0_and_pharma_bridge_internal_structure_vs_foreign_nouns.json")
+    r895 = load("exp895_f116v_inline_voynichese_and_codex_wide_foreign_outlier_word_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2369,6 +2371,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp890_herbalA_p0w0_gallows_stripped_rare_fisher", "positive_claim", float(r890["gallows_stripped_core"]["p"])),
         ("exp890_herbalA_p0w0_own_page_echo_null", "null_control", float(r890["same_page_body_echo"]["p"])),
         ("exp891_balneo_label_to_prose_bridge_null", "null_control", float(r891["same_folio_bridge"]["drop_top20"]["p"])),
+        ("exp893_herbalA_p0w0_rare24_bpc_excess_mw", "positive_claim", max(float(r893["herbalA_p0w0_rare24"]["mw_p"]), 1e-300)),
+        ("exp893_pharma_bridge14_bpc_excess_mw", "positive_claim", float(r893["pharma_rare_bridge_14"]["mw_p"])),
+        ("exp895_top25_alien_words_in_labels_null", "null_control", float(r895["top25_vs_rest_labels"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

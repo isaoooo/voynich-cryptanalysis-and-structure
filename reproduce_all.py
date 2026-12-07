@@ -908,6 +908,9 @@ from exp889_zodiac_12month_cyclic_wraparound_vs_linear_folio_drift_decider impor
 from exp890_herbalA_p0w0_gallows_stripped_true_title_vs_ornament_decider import run_exp890
 from exp891_balneo_f75_f84_physical_figure_counts_and_label_to_prose_audit import run_exp891
 from exp892_within_paragraph_line_by_line_lev1_echo_trajectory_audit import run_exp892
+from exp893_herbalA_p0w0_and_pharma_bridge_internal_structure_vs_foreign_nouns import run_exp893
+from exp894_two_stage_header_plus_body_rolling_echo_generative_verification import run_exp894
+from exp895_f116v_inline_voynichese_and_codex_wide_foreign_outlier_word_audit import run_exp895
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1827,6 +1830,9 @@ def main():
     r890 = run_exp890()
     r891 = run_exp891()
     r892 = run_exp892()
+    r893 = run_exp893()
+    r894 = run_exp894()
+    r895 = run_exp895()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2929,6 +2935,9 @@ def main():
             "exp890_gallows_free_p0w0_or": r890["gallows_stripped_core"]["or"],
             "exp891_balneo_fdr_survivors": r891["n_figure_x_prose_fdr_survivors"],
             "exp892_l1_to_l2_exc_pp": r892["adjacent_line_trajectory"][1]["excess_pp"],
+            "exp893_p0w0_rare24_lev1_pct": r893["herbalA_p0w0_rare24"]["volvelle_lev1_pct"],
+            "exp894_m5_para_drop_ratio": r894["m5_two_stage"]["D2_cross_over_in_ratio"],
+            "exp895_f116v_sheey_count": r895["f116v_inline_words"]["sheey"]["codex_count"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

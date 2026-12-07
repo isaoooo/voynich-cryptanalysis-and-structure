@@ -1,0 +1,265 @@
+{
+  "experiment": "Exp895_f116v_Inline_Voynichese_and_CodexWide_Foreign_Outlier_Word_Audit",
+  "f116v_inline_words": {
+    "oror": {
+      "codex_count": 6,
+      "n_folios": 6,
+      "sections": {
+        "B": 3,
+        "P": 1,
+        "S": 2
+      },
+      "languages": {
+        "B": 5,
+        "A": 1
+      },
+      "locus_classes": {
+        "P": 5,
+        "L": 1
+      },
+      "mean_line_pos": 0.92
+    },
+    "sheey": {
+      "codex_count": 148,
+      "n_folios": 79,
+      "sections": {
+        "H": 26,
+        "S": 53,
+        "A": 1,
+        "C": 10,
+        "Z": 1,
+        "B": 28,
+        "T": 11,
+        "P": 18
+      },
+      "languages": {
+        "A": 42,
+        "B": 99,
+        "?": 7
+      },
+      "locus_classes": {
+        "P": 144,
+        "L": 1,
+        "C": 3
+      },
+      "mean_line_pos": 0.431
+    }
+  },
+  "n_recurring_words_scored": 2239,
+  "median_bpc": 2.099,
+  "top25_vs_rest_labels": {
+    "top25_n": 3,
+    "rest_pct": 14.1,
+    "or": 0.831,
+    "p": 1.0
+  },
+  "top25_vs_rest_p0w0": {
+    "top25_n": 2,
+    "rest_pct": 3.7,
+    "or": 2.233,
+    "p": 0.24491370041640262
+  },
+  "top25_alien_words": [
+    {
+      "word": "tedo",
+      "freq": 2,
+      "bpc": 4.099,
+      "label_n": 0,
+      "p0w0_n": 1,
+      "top_sec": "H"
+    },
+    {
+      "word": "lchg",
+      "freq": 2,
+      "bpc": 3.788,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "S"
+    },
+    {
+      "word": "dlchd",
+      "freq": 2,
+      "bpc": 3.739,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "S"
+    },
+    {
+      "word": "dyky",
+      "freq": 5,
+      "bpc": 3.735,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "dyty",
+      "freq": 3,
+      "bpc": 3.729,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "alys",
+      "freq": 2,
+      "bpc": 3.704,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "ddor",
+      "freq": 2,
+      "bpc": 3.624,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "foar",
+      "freq": 2,
+      "bpc": 3.589,
+      "label_n": 0,
+      "p0w0_n": 1,
+      "top_sec": "H"
+    },
+    {
+      "word": "chso",
+      "freq": 3,
+      "bpc": 3.581,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "P"
+    },
+    {
+      "word": "ctos",
+      "freq": 2,
+      "bpc": 3.58,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "kshd",
+      "freq": 2,
+      "bpc": 3.549,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "T"
+    },
+    {
+      "word": "eees",
+      "freq": 8,
+      "bpc": 3.513,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "S"
+    },
+    {
+      "word": "odas",
+      "freq": 2,
+      "bpc": 3.508,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "arodl",
+      "freq": 2,
+      "bpc": 3.499,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "alod",
+      "freq": 2,
+      "bpc": 3.489,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "loty",
+      "freq": 4,
+      "bpc": 3.458,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "S"
+    },
+    {
+      "word": "chop",
+      "freq": 2,
+      "bpc": 3.434,
+      "label_n": 1,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "chtl",
+      "freq": 2,
+      "bpc": 3.43,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "S"
+    },
+    {
+      "word": "dydy",
+      "freq": 3,
+      "bpc": 3.428,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "chko",
+      "freq": 2,
+      "bpc": 3.415,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "ypaim",
+      "freq": 2,
+      "bpc": 3.397,
+      "label_n": 1,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "toky",
+      "freq": 2,
+      "bpc": 3.394,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    },
+    {
+      "word": "oraro",
+      "freq": 2,
+      "bpc": 3.393,
+      "label_n": 1,
+      "p0w0_n": 0,
+      "top_sec": "P"
+    },
+    {
+      "word": "shok",
+      "freq": 5,
+      "bpc": 3.38,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "S"
+    },
+    {
+      "word": "keoy",
+      "freq": 2,
+      "bpc": 3.374,
+      "label_n": 0,
+      "p0w0_n": 0,
+      "top_sec": "H"
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

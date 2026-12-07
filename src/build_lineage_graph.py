@@ -512,6 +512,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (888, 890, "derived_from", "[Hole L2-2 Resolution] After stripping ALL p/f/t/k gallows, 25.53% of Herbal-A P0_w0 still carry folio-specific cores (OR=6.54, p=5.4e-11) without echoing in own-page body (p=0.37 NULL)"),
     (884, 891, "derived_from", "[Hole L2-3 Balneo] Clean NULL: Balneo label->prose bridge (p=0.26-0.35) and figure-count x prose (0/15 BH-FDR, min q=0.565) show zero local correspondence"),
     (886, 892, "derived_from", "[Hole L3-1 Deepening] Line 0 is a separate header register (zero/negative Lev=1 echo into Body L1..L5+, z=-0.66..-7.24), whereas Body Lines (L1->L2..L5+) roll a local 1-line echo (+2.97..+5.17pp)"),
+    (890, 893, "derived_from", "[Hole L4-1] Herbal-A 24 gallows-free folio-specific P0_w0 headings (7.62c) break MS 408 standard 3-part grammar (<=L1=8.3% vs 83.8%, BPC +1.216 b/ch), whereas Pharma rare bridge words are standard (92.9%)"),
+    (892, 894, "synthesizes", "[Hole L3-1 Resolution] Two-Stage M5 process (independent Line-0 header + topic-scoped body with mild 1-line echo) simultaneously matches D2=0.250 vs 0.243, D3=0.888 vs 0.878, L0->Body=-3.18 vs -2.79pp & CrossPara=-1.76 vs -2.64pp"),
+    (893, 895, "derived_from", "[Hole L4-2] f116v inline 'sheey' is an everyday MS 408 word (148x across 79 folios) & 'oror' occurs 6x line-finally; Top-25 alien recurring words are NOT enriched in Labels (p=1.00)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

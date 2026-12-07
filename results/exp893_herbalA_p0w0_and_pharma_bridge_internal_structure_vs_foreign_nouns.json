@@ -1,0 +1,41 @@
+{
+  "experiment": "Exp893_HerbalA_P0w0_and_Pharma_Bridge_Internal_Structure_vs_Foreign_Nouns",
+  "herbalA_p0w0_all": {
+    "n": 94,
+    "mean_len": 6.23,
+    "bpc": 3.1969,
+    "base_bpc": 2.346,
+    "bpc_excess": 0.8509,
+    "mw_p": 4.9359361576501e-23,
+    "volvelle_lev1_pct": 61.7,
+    "base_lev1_pct": 97.2
+  },
+  "herbalA_p0w0_rare24": {
+    "n": 24,
+    "mean_len": 7.62,
+    "bpc": 3.6462,
+    "base_bpc": 2.4299,
+    "bpc_excess": 1.2164,
+    "mw_p": 4.442880479914035e-11,
+    "volvelle_lev1_pct": 8.3,
+    "base_lev1_pct": 83.8
+  },
+  "pharma_rare_bridge_14": {
+    "n": 14,
+    "mean_len": 6.21,
+    "bpc": 2.7666,
+    "base_bpc": 2.346,
+    "bpc_excess": 0.4206,
+    "mw_p": 0.007432338821438711,
+    "volvelle_lev1_pct": 92.9,
+    "base_lev1_pct": 97.2
+  },
+  "positive_control_macer_plants": {
+    "n": 44,
+    "bpc": 3.558,
+    "base_bpc": 3.329,
+    "bpc_excess": 0.229,
+    "mw_p": 7.079126924430422e-06
+  },
+  "historical_plaintext_words_claimed": 0
+}

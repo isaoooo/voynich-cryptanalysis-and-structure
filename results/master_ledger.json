@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 892,
+  "n_experiments_indexed": 895,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -701,7 +701,7 @@
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877/880/883/886/889/892が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877/880/883/886/889/892/895が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
     }
   ],
   "experiments": [
@@ -25237,6 +25237,75 @@
       "title": "Exp892_WithinParagraph_LineByLine_Lev1_Echo_Trajectory_Audit",
       "headline": "Exp892 ([Hole L3-1 Deepening]): Line-by-Line Trajectory of Within-Paragraph Lev==1 Echo (Line k-1 -> Line k) & Line-0 Anchor Decay (Line 0 -> Line k)",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 893,
+      "exp_id": "Exp893",
+      "script": "src/exp893_herbalA_p0w0_and_pharma_bridge_internal_structure_vs_foreign_nouns.py",
+      "result_json": "results/exp893_herbalA_p0w0_and_pharma_bridge_internal_structure_vs_foreign_nouns.json",
+      "figure": "Fig. 284",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp893_HerbalA_P0w0_and_Pharma_Bridge_Internal_Structure_vs_Foreign_Nouns",
+      "headline": "Exp893 ([Hole L4-1]): Are Herbal-A Folio-Specific P0_w0 Headings (Exp890) & Pharma Rare Bridge Words (Exp887) Alien/Foreign Proper Nouns OR Built From",
+      "fdr_tests": [
+        {
+          "test_id": "exp893_herbalA_p0w0_rare24_bpc_excess_mw",
+          "role": "positive_claim",
+          "raw_p": 4.442880479914035e-11,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp893_pharma_bridge14_bpc_excess_mw",
+          "role": "positive_claim",
+          "raw_p": 0.007432338821438711,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 894,
+      "exp_id": "Exp894",
+      "script": "src/exp894_two_stage_header_plus_body_rolling_echo_generative_verification.py",
+      "result_json": "results/exp894_two_stage_header_plus_body_rolling_echo_generative_verification.json",
+      "figure": "Fig. 284",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp894_TwoStage_Header_Plus_Body_Rolling_Echo_Generative_Verification",
+      "headline": "Exp894 ([Hole L3-1 Complete Resolution]): Minimal Two-Stage Process (Independent Line-0 Header + Topic-Scoped Body Rolling Lev==1 Echo)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 895,
+      "exp_id": "Exp895",
+      "script": "src/exp895_f116v_inline_voynichese_and_codex_wide_foreign_outlier_word_audit.py",
+      "result_json": "results/exp895_f116v_inline_voynichese_and_codex_wide_foreign_outlier_word_audit.json",
+      "figure": "Fig. 284",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp895_f116v_Inline_Voynichese_and_CodexWide_Foreign_Outlier_Word_Audit",
+      "headline": "Exp895 ([Hole L4-2 First External/Marginalia Audit]): Audit of f116v Inline Voynichese Words ('oror', 'sheey') & Codex-Wide Non-Voynichese Outlier Scan",
+      "fdr_tests": [
+        {
+          "test_id": "exp895_top25_alien_words_in_labels_null",
+          "role": "null_control",
+          "raw_p": 1.0,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }
