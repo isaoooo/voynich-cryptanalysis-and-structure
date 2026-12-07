@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 904,
-  "n_edges": 1344,
+  "n_nodes": 907,
+  "n_edges": 1347,
   "status_counts": {
     "refuted": 46,
-    "supported": 757,
+    "supported": 760,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1042,
+    "derived_from": 1045,
     "refutes": 22,
     "synthesizes": 239,
     "narrows": 41
@@ -30665,7 +30665,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp905",
+          "exp_num": 905,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp906",
+          "exp_num": 906,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp903",
@@ -30688,7 +30699,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp907",
+          "exp_num": 907,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp904",
@@ -30710,6 +30727,75 @@
         {
           "exp_id": "Exp899",
           "exp_num": 899,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp905",
+      "exp_num": 905,
+      "title": "Exp905_Stars_Leaf_Cohesion_OrthoDistant_Lev2_Lev3_vs_Lev1_Variants",
+      "headline": "Exp905 ([Hole L4-1]): Is Stars' Leaf-Locked Rare-Stem Cohesion (Exp902) Driven by Orthographically Distant Independent Stems (Lev >= 2/3 from Top-50) or Only by",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 288",
+      "script": "src/exp905_stars_leaf_cohesion_ortho_distant_lev3_vs_lev2_family_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp902",
+          "exp_num": 902,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp906",
+      "exp_num": 906,
+      "title": "Exp906_HerbalA_Different_Plants_RV_vs_FacingSpread_Session_Acid_Test",
+      "headline": "Exp906 ([Hole L4-1 / L3-2]): Acid Test on Herbal-A (Different Plants on Recto vs Verso) Does Same-Leaf R/V Rare-Stem Cohesion Happen Even When R & V Depict DIFFERENT Plants?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 288",
+      "script": "src/exp906_herbalA_different_plants_rv_vs_facing_spread_session_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp902",
+          "exp_num": 902,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp907",
+      "exp_num": 907,
+      "title": "Exp907_ClearSpace_s_aiin_or_aiin_vs_Fused_saiin_oraiin_Equivalence",
+      "headline": "Exp907 ([Hole L4-2]): Split Clear-Space `s . aiin / or . aiin` vs Fused Single Words `saiin / oraiin / daiin` — Are They Word-Spacing Variants or Distinct Grammar Frames?",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 288",
+      "script": "src/exp907_clear_space_s_aiin_or_aiin_vs_fused_saiin_oraiin_context_equivalence.py",
+      "parents": [
+        {
+          "exp_id": "Exp903",
+          "exp_num": 903,
           "relation": "derived_from"
         }
       ],
@@ -42811,6 +42897,33 @@
       "target_num": 903,
       "relation": "derived_from",
       "note": "[Hole L4-2] Clear-dot s/or -> aiin concentrates 3-5x harder onto aiin (16.8%/11.4%) & -in (27.5%-29.5%) than Latin prepositions in/et/ad (2.8%-6.0%), behaving like a split particle",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp902",
+      "target": "Exp905",
+      "source_num": 902,
+      "target_num": 905,
+      "relation": "derived_from",
+      "note": "[Hole L4-1] Stars cross-paragraph cohesion escalates sharply on orthographically distant rare stems: Lev=1 1.33x -> Lev>=2 Dist3+ 2.60x (p=6.3e-6, beating Celsus 1.89x) -> Lev>=3 SameAll 4.59x (p=1.6e-5) / Dist3+ 4.37x vs Spread 0.40x",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp902",
+      "target": "Exp906",
+      "source_num": 902,
+      "target_num": 906,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L3-2] Acid test on Herbal-A (different plants on r/v): Herbal-A R/V is NULL on Drop Top-50 & Lev>=2 (p=0.31-0.61) while Stars R/V is sig (1.48x, p=0.017), ruling out generic 1-leaf session artifacts",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp903",
+      "target": "Exp907",
+      "source_num": 903,
+      "target_num": 907,
+      "relation": "derived_from",
+      "note": "[Hole L4-2] Clear-dot s.aiin (pos 0.584, W0 0.0% vs saiin 0.380, W0 39.9%, p=0.0079), or.aiin (p=0.037) & ar.aiin (p=0.011) occupy distinct line-position slots from fused forms",
       "evidence_source": "curated"
     }
   ]

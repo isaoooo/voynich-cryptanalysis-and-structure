@@ -1,0 +1,106 @@
+{
+  "experiment": "Exp906_HerbalA_Different_Plants_RV_vs_FacingSpread_Session_Acid_Test",
+  "results": {
+    "Herbal_A": {
+      "Drop_Top20": {
+        "n_rv": 45,
+        "n_spread": 32,
+        "rv_mean": 0.08371,
+        "spread_mean": 0.07748,
+        "dist_mean": 0.0709,
+        "rv_ratio": 1.181,
+        "spread_ratio": 1.093,
+        "p_rv_vs_dist": 0.015879253074115897,
+        "p_rv_vs_spread": 0.3358266382496219,
+        "p_spread_vs_dist": 0.12771039866046863
+      },
+      "Drop_Top50": {
+        "n_rv": 45,
+        "n_spread": 32,
+        "rv_mean": 0.0393,
+        "spread_mean": 0.04118,
+        "dist_mean": 0.03088,
+        "rv_ratio": 1.273,
+        "spread_ratio": 1.334,
+        "p_rv_vs_dist": 0.1406665692545221,
+        "p_rv_vs_spread": 0.6049954659760775,
+        "p_spread_vs_dist": 0.10760524666995308
+      },
+      "Near_Top50_Lev1": {
+        "n_rv": 45,
+        "n_spread": 32,
+        "rv_mean": 0.07001,
+        "spread_mean": 0.07236,
+        "dist_mean": 0.05366,
+        "rv_ratio": 1.305,
+        "spread_ratio": 1.348,
+        "p_rv_vs_dist": 0.10939165491907243,
+        "p_rv_vs_spread": 0.5125202302307725,
+        "p_spread_vs_dist": 0.10887608411043442
+      },
+      "Distant_Lev2plus": {
+        "n_rv": 45,
+        "n_spread": 32,
+        "rv_mean": 0.00832,
+        "spread_mean": 0.0071,
+        "dist_mean": 0.00697,
+        "rv_ratio": 1.194,
+        "spread_ratio": 1.018,
+        "p_rv_vs_dist": 0.19868399726932828,
+        "p_rv_vs_spread": 0.30873089177179924,
+        "p_spread_vs_dist": 0.5273395902343752
+      }
+    },
+    "Stars": {
+      "Drop_Top20": {
+        "n_rv": 12,
+        "n_spread": 10,
+        "rv_mean": 0.16856,
+        "spread_mean": 0.1422,
+        "dist_mean": 0.14111,
+        "rv_ratio": 1.195,
+        "spread_ratio": 1.008,
+        "p_rv_vs_dist": 0.0017263897628253002,
+        "p_rv_vs_spread": 0.009621218469853974,
+        "p_spread_vs_dist": 0.4077035826208425
+      },
+      "Drop_Top50": {
+        "n_rv": 12,
+        "n_spread": 10,
+        "rv_mean": 0.09829,
+        "spread_mean": 0.0799,
+        "dist_mean": 0.07777,
+        "rv_ratio": 1.264,
+        "spread_ratio": 1.027,
+        "p_rv_vs_dist": 0.005196678105696448,
+        "p_rv_vs_spread": 0.020444352250801223,
+        "p_spread_vs_dist": 0.30955090816655756
+      },
+      "Near_Top50_Lev1": {
+        "n_rv": 12,
+        "n_spread": 10,
+        "rv_mean": 0.16974,
+        "spread_mean": 0.13958,
+        "dist_mean": 0.13837,
+        "rv_ratio": 1.227,
+        "spread_ratio": 1.009,
+        "p_rv_vs_dist": 0.007969037883557035,
+        "p_rv_vs_spread": 0.022037047208088842,
+        "p_spread_vs_dist": 0.3812768666686049
+      },
+      "Distant_Lev2plus": {
+        "n_rv": 12,
+        "n_spread": 10,
+        "rv_mean": 0.03543,
+        "spread_mean": 0.02478,
+        "dist_mean": 0.02388,
+        "rv_ratio": 1.484,
+        "spread_ratio": 1.037,
+        "p_rv_vs_dist": 0.01662565456344132,
+        "p_rv_vs_spread": 0.09356225512404209,
+        "p_spread_vs_dist": 0.39149868604194227
+      }
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

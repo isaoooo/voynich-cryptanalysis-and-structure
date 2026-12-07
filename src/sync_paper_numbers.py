@@ -782,6 +782,9 @@ def sync_paper_numbers() -> Path:
     r902 = load("exp902_stars_cross_paragraph_distance_decay_vs_folio_topic_and_rv.json")
     r903 = load("exp903_clear_space_s_or_aiin_syntax_frame_vs_latin_prepositions.json")
     r904 = load("exp904_stars_vs_balneo_cross_paragraph_cohesion_gap_root_cause.json")
+    r905 = load("exp905_stars_leaf_cohesion_ortho_distant_lev3_vs_lev2_family_test.json")
+    r906 = load("exp906_herbalA_different_plants_rv_vs_facing_spread_session_test.json")
+    r907 = load("exp907_clear_space_s_aiin_or_aiin_vs_fused_saiin_oraiin_context_equivalence.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1731,6 +1734,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineZeroTwoDistThree}}{{{r902['ms408_stars']['Drop_Top50']['SameFolio_Dist3plus']['ratio_vs_distant']:.2f}}}",
         f"\\newcommand{{\\ExpNineZeroThreeTopFive}}{{{r903['ms_s_or_mean_top5_right_pct']:.1f}}}",
         f"\\newcommand{{\\ExpNineZeroFourBalPool}}{{{r904['section_vocab_concentration']['Balneo']['top20_of_rare_share_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineZeroFiveLevThree}}{{{r905['ms408_stars_strata']['Distant_Lev3plus']['SameFolio_All_ratio']:.2f}}}",
+        f"\\newcommand{{\\ExpNineZeroSixStarsRv}}{{{r906['results']['Stars']['Distant_Lev2plus']['rv_ratio']:.2f}}}",
+        f"\\newcommand{{\\ExpNineZeroSevenSaiinWZero}}{{{r907['pair_comparisons']['s.aiin_vs_saiin']['fused']['w0_pct']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -920,6 +920,9 @@ from exp901_zero_inflation_evidence_balance_meaningful_vs_nonlinguistic_ledger i
 from exp902_stars_cross_paragraph_distance_decay_vs_folio_topic_and_rv import run_exp902
 from exp903_clear_space_s_or_aiin_syntax_frame_vs_latin_prepositions import run_exp903
 from exp904_stars_vs_balneo_cross_paragraph_cohesion_gap_root_cause import run_exp904
+from exp905_stars_leaf_cohesion_ortho_distant_lev3_vs_lev2_family_test import run_exp905
+from exp906_herbalA_different_plants_rv_vs_facing_spread_session_test import run_exp906
+from exp907_clear_space_s_aiin_or_aiin_vs_fused_saiin_oraiin_context_equivalence import run_exp907
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1851,6 +1854,9 @@ def main():
     r902 = run_exp902()
     r903 = run_exp903()
     r904 = run_exp904()
+    r905 = run_exp905()
+    r906 = run_exp906()
+    r907 = run_exp907()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2965,6 +2971,9 @@ def main():
             "exp902_stars_dist3plus_drop50_ratio": r902["ms408_stars"]["Drop_Top50"]["SameFolio_Dist3plus"]["ratio_vs_distant"],
             "exp903_ms_s_or_top5_right_pct": r903["ms_s_or_mean_top5_right_pct"],
             "exp904_balneo_top20_rare_share_pct": r904["section_vocab_concentration"]["Balneo"]["top20_of_rare_share_pct"],
+            "exp905_stars_lev3_sameall_ratio": r905["ms408_stars_strata"]["Distant_Lev3plus"]["SameFolio_All_ratio"],
+            "exp906_herbalA_lev2_rv_vs_spread_p": r906["results"]["Herbal_A"]["Distant_Lev2plus"]["p_rv_vs_spread"],
+            "exp907_s_aiin_vs_saiin_pos_p": r907["pair_comparisons"]["s.aiin_vs_saiin"]["pos_mw_p"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 904,
+  "n_experiments_indexed": 907,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -25517,6 +25517,93 @@
           "role": "null_control",
           "raw_p": 0.7124304688298573,
           "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 905,
+      "exp_id": "Exp905",
+      "script": "src/exp905_stars_leaf_cohesion_ortho_distant_lev3_vs_lev2_family_test.py",
+      "result_json": "results/exp905_stars_leaf_cohesion_ortho_distant_lev3_vs_lev2_family_test.json",
+      "figure": "Fig. 288",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp905_Stars_Leaf_Cohesion_OrthoDistant_Lev2_Lev3_vs_Lev1_Variants",
+      "headline": "Exp905 ([Hole L4-1]): Is Stars' Leaf-Locked Rare-Stem Cohesion (Exp902) Driven by Orthographically Distant Independent Stems (Lev >= 2/3 from Top-50) or Only by",
+      "fdr_tests": [
+        {
+          "test_id": "exp905_stars_distant_lev2plus_dist3plus_mw",
+          "role": "positive_claim",
+          "raw_p": 6.2747706103450435e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp905_stars_distant_lev3plus_sameall_mw",
+          "role": "positive_claim",
+          "raw_p": 1.5635516159612165e-05,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 906,
+      "exp_id": "Exp906",
+      "script": "src/exp906_herbalA_different_plants_rv_vs_facing_spread_session_test.py",
+      "result_json": "results/exp906_herbalA_different_plants_rv_vs_facing_spread_session_test.json",
+      "figure": "Fig. 288",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp906_HerbalA_Different_Plants_RV_vs_FacingSpread_Session_Acid_Test",
+      "headline": "Exp906 ([Hole L4-1 / L3-2]): Acid Test on Herbal-A (Different Plants on Recto vs Verso) Does Same-Leaf R/V Rare-Stem Cohesion Happen Even When R & V Depict DIFFERENT Plants?",
+      "fdr_tests": [
+        {
+          "test_id": "exp906_herbalA_distant_lev2plus_rv_vs_spread_null",
+          "role": "null_control",
+          "raw_p": 0.30873089177179924,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp906_stars_drop50_rv_vs_spread_mw",
+          "role": "positive_claim",
+          "raw_p": 0.020444352250801223,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 907,
+      "exp_id": "Exp907",
+      "script": "src/exp907_clear_space_s_aiin_or_aiin_vs_fused_saiin_oraiin_context_equivalence.py",
+      "result_json": "results/exp907_clear_space_s_aiin_or_aiin_vs_fused_saiin_oraiin_context_equivalence.json",
+      "figure": "Fig. 288",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp907_ClearSpace_s_aiin_or_aiin_vs_Fused_saiin_oraiin_Equivalence",
+      "headline": "Exp907 ([Hole L4-2]): Split Clear-Space `s . aiin / or . aiin` vs Fused Single Words `saiin / oraiin / daiin` — Are They Word-Spacing Variants or Distinct Grammar Frames?",
+      "fdr_tests": [
+        {
+          "test_id": "exp907_s_aiin_vs_saiin_pos_mw",
+          "role": "positive_claim",
+          "raw_p": 0.007928436474412092,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp907_ar_aiin_vs_araiin_pos_mw",
+          "role": "positive_claim",
+          "raw_p": 0.010849427704954744,
+          "survives_fdr_005": true
         }
       ]
     }

@@ -25510,6 +25510,88 @@ def build_fig287_exp902_904(r902: dict, r903: dict, r904: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig288_exp905_907(r905: dict, r906: dict, r907: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(w, h, "Fig. 288: Stars Lev>=3 4.59x Cohesion, Herbal-A R/V Null & Split vs Fused aiin (Exp905-907)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 288 — Stars Ortho-Distant 4.59x Cohesion (Exp905), Herbal-A R/V Control (Exp906) &amp; Split vs Fused (Exp907)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">Refuting 1-Char Spelling Habit &amp; Generic Leaf-Session Confounds + Proving Clear-Space Structural Contrast</text>'
+    )
+
+    # Panel A (Left Top): Exp905 Stars Cohesion Escalation with Orthographic Distance
+    lines.append('  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.3px">A. Exp905: Stars Same-Folio (Dist 3+) Cohesion by Edit Distance</text>')
+    st = r905["ms408_stars_strata"]
+    bars_a = [
+        ("Near Top-50 (Lev=1)", st["Near_Top50_Lev1"]["SameFolio_Dist3plus_ratio"], st["Near_Top50_Lev1"]["SameFolio_Dist3plus_p"], "#64748b"),
+        ("Distant (Lev&gt;=2)", st["Distant_Lev2plus"]["SameFolio_Dist3plus_ratio"], st["Distant_Lev2plus"]["SameFolio_Dist3plus_p"], "#2563eb"),
+        ("Far Rare (Lev&gt;=3)", st["Distant_Lev3plus"]["SameFolio_Dist3plus_ratio"], st["Distant_Lev3plus"]["SameFolio_Dist3plus_p"], "#16a34a"),
+        ("Celsus Latin (Lev&gt;=2)", r905["celsus_latin_distant_lev2plus"]["Dist3plus_ratio"], r905["celsus_latin_distant_lev2plus"]["Dist3plus_p"], "#d97706"),
+    ]
+    for idx, (lbl, val, pv, col) in enumerate(bars_a):
+        yb = 114 + idx * 34
+        bw = max(6, min(180, int(val / 4.8 * 180)))
+        lines.append(f'  <text x="38" y="{yb+14}" class="axis" style="font-size:7.2px">{lbl}</text>')
+        lines.append(f'  <rect x="160" y="{yb}" width="{bw}" height="18" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{166+bw}" y="{yb+13}" class="val" style="font-size:7.0px;fill:{col}">{val:.2f}x (p={pv:.1e})</text>')
+    lines.append('  <text x="38" y="262" class="note" style="font-size:6.8px">More distant/rare stems = STRONGER cohesion (1.33x-&gt;2.60x-&gt;4.37x; SameAll 4.59x)!</text>')
+
+    # Panel B (Left Bottom): Exp906 Herbal-A (Diff Plants R/V) vs Stars R/V Acid Test
+    lines.append('  <rect x="24" y="285" width="430" height="195" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="307" class="subtitle" style="font-size:9.3px">B. Exp906: SameLeaf R/V vs FacingSpread (Herbal-A vs Stars)</text>')
+    ha = r906["results"]["Herbal_A"]
+    ss = r906["results"]["Stars"]
+    rows_b = [
+        ("Herbal-A Top50 RV vs Spr", ha["Drop_Top50"]["rv_ratio"], ha["Drop_Top50"]["spread_ratio"], ha["Drop_Top50"]["p_rv_vs_spread"], "#94a3b8"),
+        ("Herbal-A Lev&gt;=2 RV vs Spr", ha["Distant_Lev2plus"]["rv_ratio"], ha["Distant_Lev2plus"]["spread_ratio"], ha["Distant_Lev2plus"]["p_rv_vs_spread"], "#94a3b8"),
+        ("Stars Top50 RV vs Spr", ss["Drop_Top50"]["rv_ratio"], ss["Drop_Top50"]["spread_ratio"], ss["Drop_Top50"]["p_rv_vs_spread"], "#16a34a"),
+        ("Stars Lev&gt;=2 RV vs Spr", ss["Distant_Lev2plus"]["rv_ratio"], ss["Distant_Lev2plus"]["spread_ratio"], ss["Distant_Lev2plus"]["p_rv_vs_spread"], "#2563eb"),
+    ]
+    for idx, (lbl, rv_r, sp_r, pv, col) in enumerate(rows_b):
+        yb = 324 + idx * 32
+        bw = max(6, min(155, int(rv_r / 1.7 * 155)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:7.0px">{lbl}</text>')
+        lines.append(f'  <rect x="180" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{186+bw}" y="{yb+11}" class="val" style="font-size:6.7px;fill:{col}">RV {rv_r:.2f}x / Spr {sp_r:.2f}x (p={pv:.2f})</text>')
+    lines.append('  <text x="38" y="466" class="note" style="font-size:6.8px">Herbal-A diff-plant R/V is NULL (p=0.31-0.61) vs Stars R/V sig (1.48x, p=0.017)!</text>')
+
+    # Panel C (Right): Exp907 Split Clear-Dot vs Fused Single Words
+    lines.append('  <rect x="468" y="70" width="428" height="410" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.3px">C. Exp907: Split Clear-Dot vs Fused Single Words (Position &amp; W0)</text>')
+    pc = r907["pair_comparisons"]
+    items_c = [
+        ("s.aiin vs saiin", pc["s.aiin_vs_saiin"]),
+        ("or.aiin vs oraiin", pc["or.aiin_vs_oraiin"]),
+        ("ar.aiin vs araiin", pc["ar.aiin_vs_araiin"]),
+        ("ol.aiin vs olaiin", pc["ol.aiin_vs_olaiin"]),
+    ]
+    for idx, (lbl, obj) in enumerate(items_c):
+        yb = 114 + idx * 62
+        sp_p = obj["split"]["mean_pos"]
+        fu_p = obj["fused"]["mean_pos"]
+        pv = obj["pos_mw_p"]
+        lines.append(f'  <text x="482" y="{yb+10}" class="val" style="font-size:7.5px;fill:#0f172a">{escape(lbl)} (pos p={pv:.3f})</text>')
+        bw1 = max(6, min(180, int(sp_p * 240)))
+        bw2 = max(6, min(180, int(fu_p * 240)))
+        lines.append(f'  <text x="488" y="{yb+27}" class="axis" style="font-size:6.8px">Split</text>')
+        lines.append(f'  <rect x="528" y="{yb+17}" width="{bw1}" height="12" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{534+bw1}" y="{yb+27}" class="val" style="font-size:6.6px;fill:#dc2626">pos={sp_p:.3f} W0={obj["split"]["w0_pct"]:.0f}% (n={obj["split"]["n"]})</text>')
+        lines.append(f'  <text x="488" y="{yb+44}" class="axis" style="font-size:6.8px">Fused</text>')
+        lines.append(f'  <rect x="528" y="{yb+34}" width="{bw2}" height="12" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{534+bw2}" y="{yb+44}" class="val" style="font-size:6.6px;fill:#2563eb">pos={fu_p:.3f} W0={obj["fused"]["w0_pct"]:.0f}% (n={obj["fused"]["n"]})</text>')
+
+    lines.append('  <line x1="482" y1="368" x2="882" y2="368" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="392" class="subtitle" style="font-size:8.4px">Cycle Takeaway (Major Layer-4 Advance):</text>')
+    lines.append('  <text x="482" y="414" class="axis" style="font-size:7.0px;fill:#1e293b">• Stars Dist3+ surges to 4.37x (SameAll 4.59x) on far rare stems.</text>')
+    lines.append('  <text x="482" y="432" class="axis" style="font-size:7.0px;fill:#1e293b">• Herbal-A diff-plant R/V is NULL, ruling out generic leaf session.</text>')
+    lines.append('  <text x="482" y="450" class="axis" style="font-size:7.0px;fill:#1e293b">• s.aiin/or.aiin/ar.aiin occupy opposite slots from fused forms.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.168.0 (Exp905-907): Stars Far-Rare 4.59x, Herbal-A R/V Null &amp; Clear-Dot Split vs Fused Position Contrast.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -26403,6 +26485,9 @@ def generate_figures() -> list[Path]:
     r902 = json.loads((RESULTS_DIR / "exp902_stars_cross_paragraph_distance_decay_vs_folio_topic_and_rv.json").read_text(encoding="utf-8"))
     r903 = json.loads((RESULTS_DIR / "exp903_clear_space_s_or_aiin_syntax_frame_vs_latin_prepositions.json").read_text(encoding="utf-8"))
     r904 = json.loads((RESULTS_DIR / "exp904_stars_vs_balneo_cross_paragraph_cohesion_gap_root_cause.json").read_text(encoding="utf-8"))
+    r905 = json.loads((RESULTS_DIR / "exp905_stars_leaf_cohesion_ortho_distant_lev3_vs_lev2_family_test.json").read_text(encoding="utf-8"))
+    r906 = json.loads((RESULTS_DIR / "exp906_herbalA_different_plants_rv_vs_facing_spread_session_test.json").read_text(encoding="utf-8"))
+    r907 = json.loads((RESULTS_DIR / "exp907_clear_space_s_aiin_or_aiin_vs_fused_saiin_oraiin_context_equivalence.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -26692,6 +26777,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig285_exp896_898_p0w0_compound_5sec_control_and_top12_roles.svg", build_fig285_exp896_898(r896, r897, r898)),
         (FIGURES_DIR / "fig286_exp899_901_900exp_milestone_crosspara_cohesion_comma_ctrl_and_ledger.svg", build_fig286_exp899_901(r899, r900, r901)),
         (FIGURES_DIR / "fig287_exp902_904_stars_leaf_cliff_sor_aiin_frame_and_balneo_pool.svg", build_fig287_exp902_904(r902, r903, r904)),
+        (FIGURES_DIR / "fig288_exp905_907_stars_lev3_459x_herbal_rv_null_and_split_vs_fused.svg", build_fig288_exp905_907(r905, r906, r907)),
     ]
     written = []
     for path, content in outputs:

@@ -525,6 +525,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (899, 902, "derived_from", "[Hole L4-1] Stars rare-stem cohesion shows zero within-page decay (Drop Top-50 D1 1.45x == D3+ 1.47x, p=0.254), persists across same-leaf R/V (1.29x, p=8.1e-16), and cliffs to 0.95x/0.88x across leaves (FacingSpread)"),
     (900, 903, "derived_from", "[Hole L4-2] Clear-dot s/or -> aiin concentrates 3-5x harder onto aiin (16.8%/11.4%) & -in (27.5%-29.5%) than Latin prepositions in/et/ad (2.8%-6.0%), behaving like a split particle"),
     (899, 904, "derived_from", "[Hole L3-2/L4-1] Rules out sample power (Stars n=174 = 1.331x, 74% sig) and drawing gaps (Low-Gap Balneo 1.005x p=0.712), tracing Balneo's 1.04x NULL to its closed vocabulary pool (88.7 rare/1k, Top-20=36.2%)"),
+    (902, 905, "derived_from", "[Hole L4-1] Stars cross-paragraph cohesion escalates sharply on orthographically distant rare stems: Lev=1 1.33x -> Lev>=2 Dist3+ 2.60x (p=6.3e-6, beating Celsus 1.89x) -> Lev>=3 SameAll 4.59x (p=1.6e-5) / Dist3+ 4.37x vs Spread 0.40x"),
+    (902, 906, "derived_from", "[Hole L4-1/L3-2] Acid test on Herbal-A (different plants on r/v): Herbal-A R/V is NULL on Drop Top-50 & Lev>=2 (p=0.31-0.61) while Stars R/V is sig (1.48x, p=0.017), ruling out generic 1-leaf session artifacts"),
+    (903, 907, "derived_from", "[Hole L4-2] Clear-dot s.aiin (pos 0.584, W0 0.0% vs saiin 0.380, W0 39.9%, p=0.0079), or.aiin (p=0.037) & ar.aiin (p=0.011) occupy distinct line-position slots from fused forms"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

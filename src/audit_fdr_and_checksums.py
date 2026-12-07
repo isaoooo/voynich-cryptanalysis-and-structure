@@ -823,6 +823,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r899 = load("exp899_within_folio_cross_paragraph_rare_stem_cohesion_vs_latin.json")
     r902 = load("exp902_stars_cross_paragraph_distance_decay_vs_folio_topic_and_rv.json")
     r904 = load("exp904_stars_vs_balneo_cross_paragraph_cohesion_gap_root_cause.json")
+    r905 = load("exp905_stars_leaf_cohesion_ortho_distant_lev3_vs_lev2_family_test.json")
+    r906 = load("exp906_herbalA_different_plants_rv_vs_facing_spread_session_test.json")
+    r907 = load("exp907_clear_space_s_aiin_or_aiin_vs_fused_saiin_oraiin_context_equivalence.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2389,6 +2392,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp902_stars_dist3plus_notop50_vs_distant_mw", "positive_claim", float(r902["ms408_stars"]["Drop_Top50"]["SameFolio_Dist3plus"]["p_vs_distant"])),
         ("exp902_stars_sameleaf_rv_notop20_vs_distant_mw", "positive_claim", float(r902["ms408_stars"]["Drop_Top20"]["SameLeaf_RV"]["p_vs_distant"])),
         ("exp904_balneo_lowgap_samefolio_null", "null_control", float(r904["balneo_gap_split"]["Low_Gap_Folios"]["p"])),
+        ("exp905_stars_distant_lev2plus_dist3plus_mw", "positive_claim", float(r905["ms408_stars_strata"]["Distant_Lev2plus"]["SameFolio_Dist3plus_p"])),
+        ("exp905_stars_distant_lev3plus_sameall_mw", "positive_claim", float(r905["ms408_stars_strata"]["Distant_Lev3plus"]["SameFolio_All_p"])),
+        ("exp906_herbalA_distant_lev2plus_rv_vs_spread_null", "null_control", float(r906["results"]["Herbal_A"]["Distant_Lev2plus"]["p_rv_vs_spread"])),
+        ("exp906_stars_drop50_rv_vs_spread_mw", "positive_claim", float(r906["results"]["Stars"]["Drop_Top50"]["p_rv_vs_spread"])),
+        ("exp907_s_aiin_vs_saiin_pos_mw", "positive_claim", float(r907["pair_comparisons"]["s.aiin_vs_saiin"]["pos_mw_p"])),
+        ("exp907_ar_aiin_vs_araiin_pos_mw", "positive_claim", float(r907["pair_comparisons"]["ar.aiin_vs_araiin"]["pos_mw_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
