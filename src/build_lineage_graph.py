@@ -607,6 +607,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (981, 983, "derived_from", "[Hole L4-1/L4-2] Stars 25-Leaf Multi-Channel Lock: Wrapper<->Top50 Mantel r=+0.618 (z=+10.1, p=0.0005), Wrapper<->Rare r=+0.493 (z=+8.0), folio-order NULL (p=0.70), Same-Leaf R/V lock p<1e-4 -> 1 unified leaf mode"),
     (982, 984, "derived_from", "[Hole L4-1 5/5 Codex Law] All 5 MS 408 prose sections (HA/HB/P/B/S) show 73.4%-93.6% Top-50 & <=0.6% Pure Atomic Rare (4/5 literally 0% NULL), diametric opposite of 3/3 Euro prose (Italian 38.0%, Celsus 58.1%, Macer 70.4%)"),
     (984, 985, "derived_from", "[Hole L4-1/L4-2] 60-Leaf SVD Effective Dimensionality: MS 408 All (PR=15.84, Top3=34.6%) & Currier B alone (PR=16.82, Top3=33.1%) are 1.5x-1.8x lower-dimensional than Celsus (25.47), Macer (27.75) & Old Italian (29.88)"),
+    (985, 986, "derived_from", "[Hole L4-1/L4-2] Currier B PC1-PC3 Anatomy: PC1 (16.8%) tracks Section R2=70.9% (p=2.7e-14) + Same-Leaf R/V r=+0.905; PC2 (9.1%) tracks Section 62.0% + Scribe 32.9%; PC3 (7.1%) is a pure within-Stars register dial (Section p=0.186 NULL)"),
+    (985, 987, "derived_from", "[Hole L3-1/L4-1] 3D Parametric-Code Showdown (Top50%, Atomic%, PR60): Timm-Schinner (#1 d3D=0.672) mimics closed-vocab PR (while failing 8D wrap reset), whereas Greshko Naibbe wipes out leaf Topic MI (0.0024b, d3D=2.335)"),
+    (983, 988, "derived_from", "[Hole L4-1/L4-2 Breakthrough] Stars 25-Leaf Discrete Bimodality: K=2 Silhouette=0.191 vs 0.053 (z=+15.3, p=0.005), PC1 Ashman's D=4.479, and 12/12 (100.0%) Same-Leaf R/V pairs lock to the exact same mode (OR=inf, p=0.0004)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

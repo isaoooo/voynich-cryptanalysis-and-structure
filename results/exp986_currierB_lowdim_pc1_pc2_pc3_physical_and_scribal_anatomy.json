@@ -1,0 +1,102 @@
+{
+  "experiment": "Exp986_CurrierB_LowDim_PC1_PC2_PC3_Physical_and_Scribal_Anatomy",
+  "n_folios": 60,
+  "n_rv_pairs": 25,
+  "top3_cum_var_pct": 33.06,
+  "pcs": [
+    {
+      "pc": "PC1",
+      "var_explained_pct": 16.83,
+      "section_anova": {
+        "r2_pct": 70.9,
+        "f_stat": 42.23,
+        "p_value": 2.702e-14
+      },
+      "scribe_anova": {
+        "r2_pct": 14.6,
+        "f_stat": 4.69,
+        "p_value": 0.01305
+      },
+      "same_leaf_rv_spearman_r": 0.9046,
+      "same_leaf_rv_p": 5.469e-10,
+      "within_stars_sd_ratio": 0.643,
+      "top5_pos_features": [
+        "W:a|in",
+        "W:a|",
+        "S:i",
+        "W:|iin",
+        "S:ka"
+      ],
+      "top5_neg_features": [
+        "W:she|y",
+        "S:lsh",
+        "S:l",
+        "S:e",
+        "S:lch"
+      ]
+    },
+    {
+      "pc": "PC2",
+      "var_explained_pct": 9.15,
+      "section_anova": {
+        "r2_pct": 62.0,
+        "f_stat": 29.71,
+        "p_value": 1.491e-11
+      },
+      "scribe_anova": {
+        "r2_pct": 32.9,
+        "f_stat": 13.63,
+        "p_value": 1.498e-05
+      },
+      "same_leaf_rv_spearman_r": 0.7608,
+      "same_leaf_rv_p": 1.012e-05,
+      "within_stars_sd_ratio": 0.526,
+      "top5_pos_features": [
+        "W:qok|iin",
+        "S:lka",
+        "W:|iin",
+        "S:ta",
+        "S:eeo"
+      ],
+      "top5_neg_features": [
+        "W:ch|hy",
+        "S:k",
+        "W:da|",
+        "S:r",
+        "W:|dy"
+      ]
+    },
+    {
+      "pc": "PC3",
+      "var_explained_pct": 7.07,
+      "section_anova": {
+        "r2_pct": 8.3,
+        "f_stat": 1.66,
+        "p_value": 0.18606
+      },
+      "scribe_anova": {
+        "r2_pct": 10.9,
+        "f_stat": 3.15,
+        "p_value": 0.05063
+      },
+      "same_leaf_rv_spearman_r": 0.1677,
+      "same_leaf_rv_p": 0.423,
+      "within_stars_sd_ratio": 0.894,
+      "top5_pos_features": [
+        "W:qok|r",
+        "S:a",
+        "W:qok|in",
+        "S:lka",
+        "S:l"
+      ],
+      "top5_neg_features": [
+        "S:ed",
+        "W:|edy",
+        "S:ee",
+        "S:ke",
+        "S:te"
+      ]
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

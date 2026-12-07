@@ -870,6 +870,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r973 = load("exp973_29x29_integrated_anchor_graph_centrality_and_optimal_5crib_seeding.json")
     r974 = load("exp974_ms408_bottom8_peripheral_specialist_anchors_precision_anatomy.json")
     r983 = load("exp983_stars_25leaves_wrapper_0198b_vs_top50_stem_0109b_coupling_mantel.json")
+    r986 = load("exp986_currierB_lowdim_pc1_pc2_pc3_physical_and_scribal_anatomy.json")
+    r988 = load("exp988_stars_25leaves_unified_mode_discrete_clusters_vs_continuous_gradient.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2516,6 +2518,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp983_stars_wrapper_vs_top50_mantel", "positive_claim", float(r983["mantel_2000x"]["wrapper_vs_top50"]["perm_p"])),
         ("exp983_stars_wrapper_vs_rare_mantel", "positive_claim", float(r983["mantel_2000x"]["wrapper_vs_rare"]["perm_p"])),
         ("exp983_stars_pc1_vs_folio_order_null", "null_control", float(r983["folio_order_pc1_spearman"]["wrapper_p"])),
+        ("exp986_curB_pc1_section_anova", "positive_claim", float(r986["pcs"][0]["section_anova"]["p_value"])),
+        ("exp986_curB_pc1_same_leaf_rv_spearman", "positive_claim", float(r986["pcs"][0]["same_leaf_rv_p"])),
+        ("exp988_stars_k2_silhouette_perm", "positive_claim", float(r988["silhouette_sweep"][0]["perm_p"])),
+        ("exp988_stars_k2_same_leaf_rv_100pct_fisher", "positive_claim", float(r988["k2_same_leaf_rv_concordance"]["fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

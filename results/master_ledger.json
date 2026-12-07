@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 985,
+  "n_experiments_indexed": 988,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -27357,6 +27357,80 @@
       "title": "Exp985_Effective_Dimensionality_SVD_Spectrum_MS408_vs_Latin_and_Italian",
       "headline": "Exp985 ([Hole L4-1 / L4-2]): Effective Dimensionality (SVD Eigenvalue Spectrum & Participation Ratio) of Leaf-Level Stem+Wrapper Space (MS 408 vs Latin/Italian)",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 986,
+      "exp_id": "Exp986",
+      "script": "src/exp986_currierB_lowdim_pc1_pc2_pc3_physical_and_scribal_anatomy.py",
+      "result_json": "results/exp986_currierB_lowdim_pc1_pc2_pc3_physical_and_scribal_anatomy.json",
+      "figure": "Fig. 315",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp986_CurrierB_LowDim_PC1_PC2_PC3_Physical_and_Scribal_Anatomy",
+      "headline": "Exp986 ([Hole L4-1 / L4-2]): Physical, Sectional & Scribal Anatomy of Currier B's Low-Dimensional Manifold (PC1, PC2, PC3 Explaining 33.1%)",
+      "fdr_tests": [
+        {
+          "test_id": "exp986_curB_pc1_section_anova",
+          "role": "positive_claim",
+          "raw_p": 2.702e-14,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp986_curB_pc1_same_leaf_rv_spearman",
+          "role": "positive_claim",
+          "raw_p": 5.469e-10,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 987,
+      "exp_id": "Exp987",
+      "script": "src/exp987_lowdim_parametric_plane_showdown_ms408_vs_ciphers_generators_and_languages.py",
+      "result_json": "results/exp987_lowdim_parametric_plane_showdown_ms408_vs_ciphers_generators_and_languages.json",
+      "figure": "Fig. 315",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp987_LowDim_Parametric_Plane_Showdown_MS408_vs_Ciphers_Generators_and_Languages",
+      "headline": "Exp987 ([Hole L3-1 / L4-1]): 3D Parametric-Code Fingerprint Showdown (MS 408 vs Natural Languages, Classical Ciphers, Self-Citation & Lossy 100-Class)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 988,
+      "exp_id": "Exp988",
+      "script": "src/exp988_stars_25leaves_unified_mode_discrete_clusters_vs_continuous_gradient.py",
+      "result_json": "results/exp988_stars_25leaves_unified_mode_discrete_clusters_vs_continuous_gradient.json",
+      "figure": "Fig. 315",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp988_Stars_25Leaves_Unified_Mode_Discrete_Clusters_vs_Continuous_Gradient",
+      "headline": "Exp988 ([Hole L4-1 / L4-2]): Stars 25-Leaf Unified Mode — Discrete Clusters (K=2,3,4 Recipe Types) vs Continuous Parametric Gradient?",
+      "fdr_tests": [
+        {
+          "test_id": "exp988_stars_k2_silhouette_perm",
+          "role": "positive_claim",
+          "raw_p": 0.005,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp988_stars_k2_same_leaf_rv_100pct_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.00043,
+          "survives_fdr_005": true
+        }
+      ]
     }
   ]
 }

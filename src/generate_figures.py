@@ -27597,6 +27597,78 @@ def build_fig314_exp983_985(r983: dict, r984: dict, r985: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig315_exp986_988(r986: dict, r987: dict, r988: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 315 (315-Figure Milestone): Currier B PC1-PC3 Anatomy, 3D Parametric Showdown & Stars 12/12 (100%) R/V Bimodality (Exp986-988)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.3px">Fig. 315 (315-Fig Milestone) — Currier B PC1-3, 3D Parametric Showdown &amp; Stars 12/12 R/V Bimodality</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp986: PC1 Sec R2=70.9% (R/V r=+0.91), PC3 pure Stars dial | Exp987: Timm-Schinner #1 (0.672), Naibbe wipes TopicMI | Exp988: 12/12 (100%) R/V lock!</text>')
+
+    # Panel A (Left Top): Exp986 Currier B PC1-PC3 Anatomy
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp986: Currier B Top-3 PCs (33.1% Var) — Section vs Scribe vs R/V</text>')
+    for idx, pc in enumerate(r986["pcs"]):
+        yb = 110 + idx * 45
+        b_sec = max(6, int(pc["section_anova"]["r2_pct"] / 80.0 * 130))
+        b_scr = max(6, int(pc["scribe_anova"]["r2_pct"] / 80.0 * 130))
+        lines.append(f'  <text x="38" y="{yb+9}" class="val" style="font-size:6.6px;fill:#0f172a">{pc["pc"]} ({pc["var_explained_pct"]:.1f}%): R/V r={pc["same_leaf_rv_spearman_r"]:+.2f} | StarsSD={pc["within_stars_sd_ratio"]:.2f}</text>')
+        lines.append(f'  <rect x="38" y="{yb+14}" width="{b_sec}" height="9" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{44+b_sec}" y="{yb+22}" class="axis" style="font-size:5.8px">Section R2={pc["section_anova"]["r2_pct"]:.1f}%</text>')
+        lines.append(f'  <rect x="224" y="{yb+14}" width="{b_scr}" height="9" rx="2" fill="#d97706"/>')
+        lines.append(f'  <text x="{230+b_scr}" y="{yb+22}" class="axis" style="font-size:5.8px">Scribe R2={pc["scribe_anova"]["r2_pct"]:.1f}%</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:6.2px">PC1/PC2 track Section (71%/62%) + R/V (+0.91/+0.76); PC3 is pure within-Stars dial!</text>')
+
+    # Panel B (Left Bottom): Exp987 3D Parametric-Code Showdown
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp987: 3D Parametric-Code Plane Distance to MS 408</text>')
+    ranks = [r for r in r987["ranked_models"] if r["name"] != "MS408_CurrierB_Target"]
+    for idx, r in enumerate(ranks):
+        yb = 314 + idx * 25
+        bw = max(8, min(145, int(r["d_3d"] / 2.5 * 145)))
+        col = "#d97706" if "Timm" in r["name"] else ("#dc2626" if "Naibbe" in r["name"] else "#2563eb")
+        short = r["name"].replace("_Latin", "").replace("_Prose", "").replace("Lossy_100Class_Wrap_", "Lossy100 ")
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:6.1px">{escape(short[:19])}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+9}" class="val" style="font-size:5.9px;fill:#0f172a">d3D={r["d_3d"]:.3f} (T50={r["top50_topic_share_pct"]:.0f}%, PR={r["svd_pr_60"]:.1f})</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:6.1px">Honest nuance: Self-Cit mimics closed-vocab PR (0.672) yet fails 8D reset (7.28); Naibbe MI=0.002b!</text>')
+
+    # Panel C (Right): Exp988 Stars 25-Leaf Discrete Bimodality (12/12 = 100% Same-Leaf R/V Lock!)
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp988: Stars 25-Leaf Discrete Bimodality (12/12 R/V!)</text>')
+    lines.append('  <text x="482" y="114" class="val" style="font-size:7.0px;fill:#16a34a">1. Ward Clustering Silhouette vs 200x Feature-Permuted Null:</text>')
+    for idx, row in enumerate(r988["silhouette_sweep"]):
+        yb = 128 + idx * 32
+        b_obs = max(8, int(row["obs_silhouette"] / 0.25 * 145))
+        b_nul = max(4, int(row["null_mean_silhouette"] / 0.25 * 145))
+        lines.append(f'  <text x="488" y="{yb+10}" class="val" style="font-size:6.4px">K={row["k"]}</text>')
+        lines.append(f'  <rect x="524" y="{yb}" width="{b_obs}" height="10" rx="2" fill="#16a34a"/>')
+        lines.append(f'  <rect x="524" y="{yb+12}" width="{b_nul}" height="7" rx="2" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{530+b_obs}" y="{yb+10}" class="val" style="font-size:6.1px;fill:#0f172a">Sil={row["obs_silhouette"]:.3f} vs {row["null_mean_silhouette"]:.3f} (z={row["z_score"]:+.1f}, p={row["perm_p"]:.3f})</text>')
+
+    lines.append('  <line x1="482" y1="236" x2="882" y2="236" stroke="#cbd5e1" stroke-width="1"/>')
+    bm = r988["pc1_bimodality"]
+    rv = r988["k2_same_leaf_rv_concordance"]
+    lines.append(f'  <text x="482" y="258" class="val" style="font-size:7.2px;fill:#7c3aed">2. PC1 Bimodality: Ashman\'s D = {bm["ashman_d"]:.3f} (&gt;&gt; 2.0 threshold!)</text>')
+    lines.append(f'  <text x="488" y="276" class="axis" style="font-size:6.4px;fill:#0f172a">Mode 1 (n=16 pages, mean={bm["mean2"]:+.2f}) vs Mode 2 (n=9 pages, mean={bm["mean1"]:+.2f})</text>')
+
+    lines.append('  <line x1="482" y1="296" x2="882" y2="296" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="318" class="val" style="font-size:7.2px;fill:#16a34a">3. Physical Leaf Concordance at K=2 (Zero Split Leaves!):</text>')
+    lines.append('  <text x="488" y="342" class="axis" style="font-size:6.5px">Same-Leaf R/V</text>')
+    lines.append('  <rect x="578" y="330" width="160" height="14" rx="2" fill="#16a34a"/>')
+    lines.append(f'  <text x="744" y="341" class="val" style="font-size:6.5px;fill:#16a34a">{rv["same_leaf_match"]}/{rv["same_leaf_total"]} (100.0%!)</text>')
+    lines.append('  <text x="488" y="366" class="axis" style="font-size:6.5px">Diff-Leaf Pairs</text>')
+    lines.append('  <rect x="578" y="354" width="80" height="14" rx="2" fill="#94a3b8"/>')
+    lines.append(f'  <text x="664" y="365" class="val" style="font-size:6.4px;fill:#0f172a">{rv["diff_leaf_pct"]:.1f}% (Fisher p={rv["fisher_p"]:.4f})</text>')
+
+    lines.append('  <line x1="482" y1="392" x2="882" y2="392" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="412" class="val" style="font-size:6.9px;fill:#0f172a">Breakthrough Physical Discovery (Exp988):</text>')
+    lines.append('  <text x="488" y="428" class="axis" style="font-size:6.3px;fill:#0f172a">• Stars splits cleanly into 2 discrete modes (D=4.48, z=+15.3).</text>')
+    lines.append('  <text x="488" y="444" class="axis" style="font-size:6.3px;fill:#0f172a">• 12/12 physical leaves stay 100% locked to 1 mode across Recto &amp; Verso!</text>')
+    lines.append('  <text x="488" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 988 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.195.0 (315-Fig Milestone · Exp986-988, Fig. 315): Currier B PC1-3, 3D Parametric Showdown &amp; Stars 12/12 R/V Bimodality.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28571,6 +28643,9 @@ def generate_figures() -> list[Path]:
     r983 = json.loads((RESULTS_DIR / "exp983_stars_25leaves_wrapper_0198b_vs_top50_stem_0109b_coupling_mantel.json").read_text(encoding="utf-8"))
     r984 = json.loads((RESULTS_DIR / "exp984_all_5_sections_topic_source_inversion_top50_vs_atomic_universality.json").read_text(encoding="utf-8"))
     r985 = json.loads((RESULTS_DIR / "exp985_effective_dimensionality_svd_spectrum_ms408_vs_latin_and_italian.json").read_text(encoding="utf-8"))
+    r986 = json.loads((RESULTS_DIR / "exp986_currierB_lowdim_pc1_pc2_pc3_physical_and_scribal_anatomy.json").read_text(encoding="utf-8"))
+    r987 = json.loads((RESULTS_DIR / "exp987_lowdim_parametric_plane_showdown_ms408_vs_ciphers_generators_and_languages.json").read_text(encoding="utf-8"))
+    r988 = json.loads((RESULTS_DIR / "exp988_stars_25leaves_unified_mode_discrete_clusters_vs_continuous_gradient.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28887,6 +28962,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig312_exp977_979_information_capacity_3part_wrapper_and_25leaf_topic_mi.svg", build_fig312_exp977_979(r977, r978, r979)),
         (FIGURES_DIR / "fig313_exp980_982_980exp_milestone_lossy100_wrapper_budget_and_topic_inversion.svg", build_fig313_exp980_982(r980, r981, r982)),
         (FIGURES_DIR / "fig314_exp983_985_stars_wrapper_stem_lock_5sec_inversion_and_svd_dim.svg", build_fig314_exp983_985(r983, r984, r985)),
+        (FIGURES_DIR / "fig315_exp986_988_curB_pc123_3d_parametric_showdown_and_stars_100pct_rv_bimodality.svg", build_fig315_exp986_988(r986, r987, r988)),
     ]
     written = []
     for path, content in outputs:

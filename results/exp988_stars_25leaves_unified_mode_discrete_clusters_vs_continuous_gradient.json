@@ -1,0 +1,88 @@
+{
+  "experiment": "Exp988_Stars_25Leaves_Unified_Mode_Discrete_Clusters_vs_Continuous_Gradient",
+  "n_stars_folios": 25,
+  "silhouette_sweep": [
+    {
+      "k": 2,
+      "obs_silhouette": 0.1908,
+      "null_mean_silhouette": 0.0534,
+      "z_score": 15.3,
+      "perm_p": 0.005,
+      "cluster_sizes": [
+        16,
+        9
+      ]
+    },
+    {
+      "k": 3,
+      "obs_silhouette": 0.1902,
+      "null_mean_silhouette": 0.0506,
+      "z_score": 11.26,
+      "perm_p": 0.005,
+      "cluster_sizes": [
+        14,
+        9,
+        2
+      ]
+    },
+    {
+      "k": 4,
+      "obs_silhouette": 0.2018,
+      "null_mean_silhouette": 0.054,
+      "z_score": 12.48,
+      "perm_p": 0.005,
+      "cluster_sizes": [
+        14,
+        5,
+        4,
+        2
+      ]
+    }
+  ],
+  "pc1_bimodality": {
+    "ashman_d": 4.479,
+    "mean1": -5.707,
+    "mean2": 1.784
+  },
+  "k2_same_leaf_rv_concordance": {
+    "same_leaf_match": 12,
+    "same_leaf_total": 12,
+    "same_leaf_pct": 100.0,
+    "diff_leaf_pct": 50.0,
+    "fisher_or": Infinity,
+    "fisher_p": 0.00043
+  },
+  "k2_clusters": {
+    "cluster_1_folios": [
+      "f103r",
+      "f103v",
+      "f108r",
+      "f108v",
+      "f111r",
+      "f111v",
+      "f112r",
+      "f112v",
+      "f116r"
+    ],
+    "cluster_2_folios": [
+      "f104r",
+      "f104v",
+      "f105r",
+      "f105v",
+      "f106r",
+      "f106v",
+      "f107r",
+      "f107v",
+      "f113r",
+      "f113v",
+      "f114r",
+      "f114v",
+      "f115r",
+      "f115v",
+      "f58r",
+      "f58v"
+    ]
+  },
+  "verdict": "DISCRETE_MODES (K=2, Sil=0.191, p=0.0050, AshmanD=4.479)",
+  "plaintext_words_claimed": 0
+}

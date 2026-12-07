@@ -1001,6 +1001,9 @@ from exp982_stars_0148bit_leaf_topic_mi_source_decomposition_top50_vs_compound_v
 from exp983_stars_25leaves_wrapper_0198b_vs_top50_stem_0109b_coupling_mantel import run_exp983
 from exp984_all_5_sections_topic_source_inversion_top50_vs_atomic_universality import run_exp984
 from exp985_effective_dimensionality_svd_spectrum_ms408_vs_latin_and_italian import run_exp985
+from exp986_currierB_lowdim_pc1_pc2_pc3_physical_and_scribal_anatomy import run_exp986
+from exp987_lowdim_parametric_plane_showdown_ms408_vs_ciphers_generators_and_languages import run_exp987
+from exp988_stars_25leaves_unified_mode_discrete_clusters_vs_continuous_gradient import run_exp988
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2013,6 +2016,9 @@ def main():
     r983 = run_exp983()
     r984 = run_exp984()
     r985 = run_exp985()
+    r986 = run_exp986()
+    r987 = run_exp987()
+    r988 = run_exp988()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3208,6 +3214,9 @@ def main():
             "exp983_stars_wrap_top50_mantel_r": r983["mantel_2000x"]["wrapper_vs_top50"]["r"],
             "exp984_ms5sec_atomic_lt5_n": r984["ms408_5sections_atomic_lt5_count"],
             "exp985_curB_svd_pr": r985["profiles"][1]["participation_ratio"],
+            "exp986_pc1_section_r2_pct": r986["pcs"][0]["section_anova"]["r2_pct"],
+            "exp987_ts_d3d": r987["ranked_models"][1]["d_3d"],
+            "exp988_stars_k2_rv_pct": r988["k2_same_leaf_rv_concordance"]["same_leaf_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

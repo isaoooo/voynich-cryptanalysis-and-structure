@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 985,
-  "n_edges": 1480,
+  "n_nodes": 988,
+  "n_edges": 1486,
   "status_counts": {
     "refuted": 48,
-    "supported": 835,
+    "supported": 838,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1140,
+    "derived_from": 1144,
     "refutes": 22,
-    "synthesizes": 265,
+    "synthesizes": 267,
     "narrows": 53
   },
   "theme_labels_ja": {
@@ -33423,7 +33423,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp987",
+          "exp_num": 987,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp981",
@@ -33536,6 +33542,16 @@
           "exp_id": "Exp985",
           "exp_num": 985,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp986",
+          "exp_num": 986,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp988",
+          "exp_num": 988,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33565,6 +33581,11 @@
           "exp_id": "Exp985",
           "exp_num": 985,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp987",
+          "exp_num": 987,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -33601,6 +33622,101 @@
         {
           "exp_id": "Exp984",
           "exp_num": 984,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp986",
+          "exp_num": 986,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp987",
+          "exp_num": 987,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp986",
+      "exp_num": 986,
+      "title": "Exp986_CurrierB_LowDim_PC1_PC2_PC3_Physical_and_Scribal_Anatomy",
+      "headline": "Exp986 ([Hole L4-1 / L4-2]): Physical, Sectional & Scribal Anatomy of Currier B's Low-Dimensional Manifold (PC1, PC2, PC3 Explaining 33.1%)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 315",
+      "script": "src/exp986_currierB_lowdim_pc1_pc2_pc3_physical_and_scribal_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp983",
+          "exp_num": 983,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp985",
+          "exp_num": 985,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp987",
+      "exp_num": 987,
+      "title": "Exp987_LowDim_Parametric_Plane_Showdown_MS408_vs_Ciphers_Generators_and_Languages",
+      "headline": "Exp987 ([Hole L3-1 / L4-1]): 3D Parametric-Code Fingerprint Showdown (MS 408 vs Natural Languages, Classical Ciphers, Self-Citation & Lossy 100-Class)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 315",
+      "script": "src/exp987_lowdim_parametric_plane_showdown_ms408_vs_ciphers_generators_and_languages.py",
+      "parents": [
+        {
+          "exp_id": "Exp980",
+          "exp_num": 980,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp984",
+          "exp_num": 984,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp985",
+          "exp_num": 985,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp988",
+      "exp_num": 988,
+      "title": "Exp988_Stars_25Leaves_Unified_Mode_Discrete_Clusters_vs_Continuous_Gradient",
+      "headline": "Exp988 ([Hole L4-1 / L4-2]): Stars 25-Leaf Unified Mode — Discrete Clusters (K=2,3,4 Recipe Types) vs Continuous Parametric Gradient?",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 315",
+      "script": "src/exp988_stars_25leaves_unified_mode_discrete_clusters_vs_continuous_gradient.py",
+      "parents": [
+        {
+          "exp_id": "Exp983",
+          "exp_num": 983,
           "relation": "derived_from"
         }
       ],
@@ -46866,6 +46982,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp980",
+      "target": "Exp987",
+      "source_num": 980,
+      "target_num": 987,
+      "relation": "synthesizes",
+      "note": "Cited in Exp987 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp981",
       "target": "Exp983",
       "source_num": 981,
@@ -46920,12 +47045,57 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp983",
+      "target": "Exp986",
+      "source_num": 983,
+      "target_num": 986,
+      "relation": "derived_from",
+      "note": "Cited in Exp986 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp983",
+      "target": "Exp988",
+      "source_num": 983,
+      "target_num": 988,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2 Breakthrough] Stars 25-Leaf Discrete Bimodality: K=2 Silhouette=0.191 vs 0.053 (z=+15.3, p=0.005), PC1 Ashman's D=4.479, and 12/12 (100.0%) Same-Leaf R/V pairs lock to the exact same mode (OR=inf, p=0.0004)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp984",
       "target": "Exp985",
       "source_num": 984,
       "target_num": 985,
       "relation": "derived_from",
       "note": "[Hole L4-1/L4-2] 60-Leaf SVD Effective Dimensionality: MS 408 All (PR=15.84, Top3=34.6%) & Currier B alone (PR=16.82, Top3=33.1%) are 1.5x-1.8x lower-dimensional than Celsus (25.47), Macer (27.75) & Old Italian (29.88)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp984",
+      "target": "Exp987",
+      "source_num": 984,
+      "target_num": 987,
+      "relation": "synthesizes",
+      "note": "Cited in Exp987 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp985",
+      "target": "Exp986",
+      "source_num": 985,
+      "target_num": 986,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] Currier B PC1-PC3 Anatomy: PC1 (16.8%) tracks Section R2=70.9% (p=2.7e-14) + Same-Leaf R/V r=+0.905; PC2 (9.1%) tracks Section 62.0% + Scribe 32.9%; PC3 (7.1%) is a pure within-Stars register dial (Section p=0.186 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp985",
+      "target": "Exp987",
+      "source_num": 985,
+      "target_num": 987,
+      "relation": "derived_from",
+      "note": "[Hole L3-1/L4-1] 3D Parametric-Code Showdown (Top50%, Atomic%, PR60): Timm-Schinner (#1 d3D=0.672) mimics closed-vocab PR (while failing 8D wrap reset), whereas Greshko Naibbe wipes out leaf Topic MI (0.0024b, d3D=2.335)",
       "evidence_source": "curated"
     }
   ]
