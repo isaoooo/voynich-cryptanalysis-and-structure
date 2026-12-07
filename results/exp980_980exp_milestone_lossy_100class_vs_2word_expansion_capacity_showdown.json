@@ -1,0 +1,74 @@
+{
+  "experiment": "Exp980_980Exp_Milestone_Lossy_100Class_vs_2Word_Expansion_Capacity_Showdown",
+  "metrics_4d": [
+    "h1_core_bits",
+    "wrap_given_core_pct",
+    "leaf_topic_excess_mi_bits",
+    "heldout_bigram_gain_bits"
+  ],
+  "ranked_models": [
+    {
+      "d_4d": 0.0,
+      "model": "MS408_Real_Target",
+      "h1_core_bits": 6.673,
+      "wrap_given_core_pct": 32.3,
+      "leaf_topic_excess_mi_bits": 0.1479,
+      "heldout_bigram_gain_bits": -0.361
+    },
+    {
+      "d_4d": 0.515,
+      "model": "Lossy_100Class_Wrap_Celsus",
+      "h1_core_bits": 6.954,
+      "wrap_given_core_pct": 44.4,
+      "leaf_topic_excess_mi_bits": 0.1034,
+      "heldout_bigram_gain_bits": -0.326,
+      "leaf_topic_z": 20.44
+    },
+    {
+      "d_4d": 1.061,
+      "model": "Lossy_100Class_Wrap_Macer",
+      "h1_core_bits": 6.862,
+      "wrap_given_core_pct": 45.0,
+      "leaf_topic_excess_mi_bits": 0.0363,
+      "heldout_bigram_gain_bits": -0.037,
+      "leaf_topic_z": 8.22
+    },
+    {
+      "d_4d": 1.452,
+      "model": "Unmodified_Celsus_Latin",
+      "h1_core_bits": 9.804,
+      "wrap_given_core_pct": 5.2,
+      "leaf_topic_excess_mi_bits": 0.2125,
+      "heldout_bigram_gain_bits": -0.35,
+      "leaf_topic_z": 48.49
+    },
+    {
+      "d_4d": 1.474,
+      "model": "Unmodified_Macer_Latin",
+      "h1_core_bits": 9.866,
+      "wrap_given_core_pct": 5.4,
+      "leaf_topic_excess_mi_bits": 0.0893,
+      "heldout_bigram_gain_bits": 0.138,
+      "leaf_topic_z": 15.66
+    },
+    {
+      "d_4d": 1.586,
+      "model": "Lossless_2Word_Celsus",
+      "h1_core_bits": 9.238,
+      "wrap_given_core_pct": 0.0,
+      "leaf_topic_excess_mi_bits": 0.1103,
+      "heldout_bigram_gain_bits": 1.265,
+      "leaf_topic_z": 21.24
+    },
+    {
+      "d_4d": 2.118,
+      "model": "Lossless_2Word_Macer",
+      "h1_core_bits": 9.442,
+      "wrap_given_core_pct": 0.0,
+      "leaf_topic_excess_mi_bits": 0.0428,
+      "heldout_bigram_gain_bits": 2.091,
+      "leaf_topic_z": 8.0
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

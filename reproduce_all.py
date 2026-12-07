@@ -995,6 +995,9 @@ from exp976_cross_author_29x29_seeded_qap_limit_test_celsus_vs_pliny_macer_apici
 from exp977_information_capacity_and_invertibility_bound_ms408_vs_latin_recipes import run_exp977
 from exp978_three_part_word_entropy_decomposition_prefix_stem_suffix_vs_latin import run_exp978
 from exp979_stars_25leaves_topic_mutual_information_vs_apicius_celsus_and_4comp import run_exp979
+from exp980_980exp_milestone_lossy_100class_vs_2word_expansion_capacity_showdown import run_exp980
+from exp981_wrapper_entropy_312bits_complete_conditional_budget_decomposition import run_exp981
+from exp982_stars_0148bit_leaf_topic_mi_source_decomposition_top50_vs_compound_vs_atomic import run_exp982
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2001,6 +2004,9 @@ def main():
     r977 = run_exp977()
     r978 = run_exp978()
     r979 = run_exp979()
+    r980 = run_exp980()
+    r981 = run_exp981()
+    r982 = run_exp982()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3190,6 +3196,9 @@ def main():
             "exp977_core18_vs_celsus_deficit_b": r977["invertibility_deficits_bits"]["core18_vs_celsus_stem"],
             "exp978_wrap_share_vs_euro_ratio": r978["ms408_vs_euro_ratios"]["wrap_given_stem_share_ratio"],
             "exp979_stars_excess_topic_mi_b": r979["corpora"][0]["all_stems"]["excess_mi_bits"],
+            "exp980_lossy100_d4d": r980["ranked_models"][1]["d_4d"],
+            "exp981_stars_wrapper_leaf_mi_b": r981["excess_mi_predictors"]["stars_25leaf_wrapper"]["excess_mi_bits"],
+            "exp982_stars_top50_topic_share_pct": r982["corpora"][0]["strata"]["1_Top50_Carrier"]["share_of_total_topic_mi_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

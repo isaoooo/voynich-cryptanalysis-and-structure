@@ -1,0 +1,99 @@
+{
+  "experiment": "Exp982_Stars_0148Bit_Leaf_Topic_MI_Source_Decomposition",
+  "corpora": [
+    {
+      "corpus": "MS408_Stars_25fols",
+      "total_excess_mi_bits": 0.1484,
+      "stratum_choice_excess_mi_bits": 0.0173,
+      "strata": {
+        "1_Top50_Carrier": {
+          "n_tokens": 8745,
+          "token_share_pct": 75.5,
+          "within_stratum_excess_mi_bits": 0.1446,
+          "within_stratum_z": 49.1,
+          "weighted_contribution_bits": 0.1091,
+          "share_of_total_topic_mi_pct": 73.5
+        },
+        "2_Compound_or_Lev1": {
+          "n_tokens": 2283,
+          "token_share_pct": 19.7,
+          "within_stratum_excess_mi_bits": 0.1344,
+          "within_stratum_z": 11.24,
+          "weighted_contribution_bits": 0.0265,
+          "share_of_total_topic_mi_pct": 17.8
+        },
+        "3_Pure_Atomic_Rare": {
+          "n_tokens": 558,
+          "token_share_pct": 4.8,
+          "within_stratum_excess_mi_bits": 0.0166,
+          "within_stratum_z": 2.43,
+          "weighted_contribution_bits": 0.0008,
+          "share_of_total_topic_mi_pct": 0.5
+        }
+      }
+    },
+    {
+      "corpus": "Celsus_Medical_25ch",
+      "total_excess_mi_bits": 0.2871,
+      "stratum_choice_excess_mi_bits": 0.0036,
+      "strata": {
+        "1_Top50_Carrier": {
+          "n_tokens": 3881,
+          "token_share_pct": 33.5,
+          "within_stratum_excess_mi_bits": 0.2413,
+          "within_stratum_z": 21.53,
+          "weighted_contribution_bits": 0.0809,
+          "share_of_total_topic_mi_pct": 28.2
+        },
+        "2_Compound_or_Lev1": {
+          "n_tokens": 1270,
+          "token_share_pct": 11.0,
+          "within_stratum_excess_mi_bits": 0.3399,
+          "within_stratum_z": 16.8,
+          "weighted_contribution_bits": 0.0373,
+          "share_of_total_topic_mi_pct": 13.0
+        },
+        "3_Pure_Atomic_Rare": {
+          "n_tokens": 6424,
+          "token_share_pct": 55.5,
+          "within_stratum_excess_mi_bits": 0.3004,
+          "within_stratum_z": 50.53,
+          "weighted_contribution_bits": 0.1667,
+          "share_of_total_topic_mi_pct": 58.1
+        }
+      }
+    },
+    {
+      "corpus": "Macer_Herbal_25ch",
+      "total_excess_mi_bits": 0.0963,
+      "stratum_choice_excess_mi_bits": 0.0033,
+      "strata": {
+        "1_Top50_Carrier": {
+          "n_tokens": 3401,
+          "token_share_pct": 29.4,
+          "within_stratum_excess_mi_bits": 0.0495,
+          "within_stratum_z": 4.93,
+          "weighted_contribution_bits": 0.0145,
+          "share_of_total_topic_mi_pct": 15.1
+        },
+        "2_Compound_or_Lev1": {
+          "n_tokens": 1118,
+          "token_share_pct": 9.7,
+          "within_stratum_excess_mi_bits": 0.1147,
+          "within_stratum_z": 5.4,
+          "weighted_contribution_bits": 0.0111,
+          "share_of_total_topic_mi_pct": 11.5
+        },
+        "3_Pure_Atomic_Rare": {
+          "n_tokens": 7056,
+          "token_share_pct": 61.0,
+          "within_stratum_excess_mi_bits": 0.1112,
+          "within_stratum_z": 17.06,
+          "weighted_contribution_bits": 0.0678,
+          "share_of_total_topic_mi_pct": 70.4
+        }
+      }
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

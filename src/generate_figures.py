@@ -27456,6 +27456,77 @@ def build_fig312_exp977_979(r977: dict, r978: dict, r979: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig313_exp980_982(r980: dict, r981: dict, r982: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 313 (980-Experiment Milestone): Lossy 100-Class Victory, Wrapper Budget & Stars Topic-Source Inversion (Exp980-982)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.4px">Fig. 313 (980-Exp Milestone) — Lossy 100-Class #1, Wrapper Leaf-MI (0.198b) &amp; Topic Inversion</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp980: Lossy 100-Class d4D=0.515 beats 2-Word Split 1.59-2.12 | Exp981: Wrapper carries 0.198b/leaf | Exp982: 73.5% Top-50 vs Latin 58-70% Atomic!</text>')
+
+    # Panel A (Left Top): Exp980 4D Distance Showdown (Lossy 100-Class vs Lossless 2-Word)
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp980 (980-Exp): 4D Info-Capacity Showdown vs MS 408</text>')
+    ranks = [r for r in r980["ranked_models"] if r["model"] != "MS408_Real_Target"]
+    for idx, r in enumerate(ranks):
+        yb = 106 + idx * 24
+        bw = max(8, min(140, int(r["d_4d"] / 2.2 * 140)))
+        col = "#16a34a" if "Lossy_100Class_Wrap_Celsus" in r["model"] else ("#2563eb" if "Lossy" in r["model"] else "#dc2626")
+        short = r["model"].replace("Lossy_100Class_Wrap_", "Lossy100+Wrap ").replace("Lossless_2Word_", "2WordSplit ").replace("Unmodified_", "Raw ")
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:6.1px">{escape(short)}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+9}" class="val" style="font-size:5.9px;fill:#0f172a">d4D={r["d_4d"]:.3f} (BiGain={r["heldout_bigram_gain_bits"]:+.2f}b)</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:6.2px">2-Word Split FALSIFIED (+1.27..+2.09b BiGain vs MS -0.36b); Lossy 100-Class wins 3.1x!</text>')
+
+    # Panel B (Left Bottom): Exp981 Wrapper Conditional Information Budget
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp981: Wrapper Entropy Budget (H(Wrap|Stem)=3.53b)</text>')
+    cd = r981["chain_decomposition_given_stem_bits"]
+    ep = r981["excess_mi_predictors"]
+    rows_b = [
+        ("I(Wrap ; Stem)", ep["stem"]["excess_mi_bits"], "#2563eb", f"{ep['stem']['excess_mi_bits']:.3f}b (z={ep['stem']['z_score']:+.0f})"),
+        ("I(Wrap ; Slot+Prev)", ep["slot_prevend"]["excess_mi_bits"], "#7c3aed", f"{ep['slot_prevend']['excess_mi_bits']:.3f}b (Pref {ep['slot_prevend_prefix_only']['excess_mi_bits']:.2f}b)"),
+        ("I(Wrap ; Section)", ep["section"]["excess_mi_bits"], "#d97706", f"{ep['section']['excess_mi_bits']:.3f}b (z={ep['section']['z_score']:+.0f})"),
+        ("Stars I(Wrap ; Leaf)", ep["stars_25leaf_wrapper"]["excess_mi_bits"], "#16a34a", f"{ep['stars_25leaf_wrapper']['excess_mi_bits']:.3f}b (z={ep['stars_25leaf_wrapper']['z_score']:+.1f} &gt; Stems!)"),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(rows_b):
+        yb = 318 + idx * 30
+        bw = max(8, min(145, int(val / 2.2 * 145)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.3px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+10}" class="val" style="font-size:6.1px;fill:#0f172a">{escape(txt)}</text>')
+    lines.append(f'  <text x="38" y="454" class="note" style="font-size:6.2px">Chain: Pref|Stem={cd["h_pref_given_stem"]:.2f}b ({cd["h_pref_share_pct"]:.0f}%) + Suf|Stem,Pref={cd["h_suf_given_stem_pref"]:.2f}b ({cd["h_suf_share_pct"]:.0f}%).</text>')
+    lines.append(f'  <text x="38" y="470" class="note" style="font-size:6.2px">Wrapper is NOT pure noise: carries 0.198b/leaf inside Stars (Pref 0.097b, Suf 0.089b)!</text>')
+
+    # Panel C (Right): Exp982 Source Decomposition of 25-Leaf Topic MI (Total Inversion!)
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp982: Where Does 25-Leaf Topic MI Live? (Inversion!)</text>')
+    lines.append('  <text x="482" y="114" class="note" style="font-size:6.4px">Share of total leaf topic MI: Top-50 Carrier [Blue] | Cmpd/Lev1 [Amber] | Pure Atomic [Red]</text>')
+    for idx, corp in enumerate(r982["corpora"]):
+        yb = 136 + idx * 78
+        st = corp["strata"]
+        p1 = st["1_Top50_Carrier"]["share_of_total_topic_mi_pct"]
+        p2 = st["2_Compound_or_Lev1"]["share_of_total_topic_mi_pct"]
+        p3 = st["3_Pure_Atomic_Rare"]["share_of_total_topic_mi_pct"]
+        w_tot = 340.0
+        b1 = max(2, int(p1 / 100.0 * w_tot))
+        b2 = max(2, int(p2 / 100.0 * w_tot))
+        b3 = max(2, int(p3 / 100.0 * w_tot))
+        lines.append(f'  <text x="488" y="{yb}" class="val" style="font-size:7.1px;fill:#0f172a">{escape(corp["corpus"])} (Total={corp["total_excess_mi_bits"]:.4f}b)</text>')
+        lines.append(f'  <rect x="488" y="{yb+8}" width="{b1}" height="18" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <rect x="{488+b1}" y="{yb+8}" width="{b2}" height="18" rx="2" fill="#d97706"/>')
+        lines.append(f'  <rect x="{488+b1+b2}" y="{yb+8}" width="{b3}" height="18" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="488" y="{yb+42}" class="axis" style="font-size:6.3px;fill:#334155">Top-50: {p1:4.1f}%  |  Cmpd/Lev1: {p2:4.1f}%  |  Pure Atomic Rare: {p3:4.1f}%</text>')
+
+    lines.append('  <line x1="482" y1="380" x2="882" y2="380" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="400" class="val" style="font-size:7.0px;fill:#dc2626">Decisive Structural Inversion (Exp982):</text>')
+    lines.append('  <text x="488" y="418" class="axis" style="font-size:6.4px;fill:#0f172a">• Real Latin (Macer 70.4%, Celsus 58.1%) puts leaf topic in Atomic Rare stems.</text>')
+    lines.append('  <text x="488" y="434" class="axis" style="font-size:6.4px;fill:#0f172a">• MS 408 Stars puts 73.5% in Top-50 Carriers + 0.198b in Wrapper, only 0.5% Atomic!</text>')
+    lines.append('  <text x="488" y="450" class="axis" style="font-size:6.4px;fill:#0f172a">• Signature of a CLOSED-CLASS PARAMETRIC / TAXONOMIC CODE (not open prose).</text>')
+    lines.append('  <text x="488" y="470" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 982 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.193.0 (980-Exp Milestone · Exp980-982, Fig. 313): Lossy 100-Class #1, Wrapper Leaf-MI &amp; Topic-Source Inversion.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28424,6 +28495,9 @@ def generate_figures() -> list[Path]:
     r977 = json.loads((RESULTS_DIR / "exp977_information_capacity_and_invertibility_bound_ms408_vs_latin_recipes.json").read_text(encoding="utf-8"))
     r978 = json.loads((RESULTS_DIR / "exp978_three_part_word_entropy_decomposition_prefix_stem_suffix_vs_latin.json").read_text(encoding="utf-8"))
     r979 = json.loads((RESULTS_DIR / "exp979_stars_25leaves_topic_mutual_information_vs_apicius_celsus_and_4comp.json").read_text(encoding="utf-8"))
+    r980 = json.loads((RESULTS_DIR / "exp980_980exp_milestone_lossy_100class_vs_2word_expansion_capacity_showdown.json").read_text(encoding="utf-8"))
+    r981 = json.loads((RESULTS_DIR / "exp981_wrapper_entropy_312bits_complete_conditional_budget_decomposition.json").read_text(encoding="utf-8"))
+    r982 = json.loads((RESULTS_DIR / "exp982_stars_0148bit_leaf_topic_mi_source_decomposition_top50_vs_compound_vs_atomic.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28738,6 +28812,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig310_exp971_973_pharma16d_null_zodiac26_rings_and_optimal_5crib_seeding.svg", build_fig310_exp971_973(r971, r972, r973)),
         (FIGURES_DIR / "fig311_exp974_976_peripheral_anatomy_29x29_topology_and_cross_author_qap_limit.svg", build_fig311_exp974_976(r974, r975, r976)),
         (FIGURES_DIR / "fig312_exp977_979_information_capacity_3part_wrapper_and_25leaf_topic_mi.svg", build_fig312_exp977_979(r977, r978, r979)),
+        (FIGURES_DIR / "fig313_exp980_982_980exp_milestone_lossy100_wrapper_budget_and_topic_inversion.svg", build_fig313_exp980_982(r980, r981, r982)),
     ]
     written = []
     for path, content in outputs:

@@ -601,6 +601,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (921, 977, "derived_from", "[Hole L4-1/L4-2] Matched-N Information Capacity & Invertibility Bound: MS 408 raw surface mimics Latin (10.11b vs Celsus 10.40b), yet Core18 collapses to 6.67b (EffV=102.0 = 11.4% of Celsus stems 9.80b, -3.13b deficit), ruling out 1:1 lossless Latin word cipher"),
     (944, 978, "derived_from", "[Hole L4-1/L4-2] Exact 3-Part Word Entropy Split H(W)=H(Stem)+H(Wrap|Stem): MS 408 puts 32.3% (3.12b) into H(Wrap|Stem) = 5.05x Euro prose mean (6.4% = 0.61b across Apicius/Celsus/Italian), with 1.94x higher contextual wrapper MI (0.568b)"),
     (967, 979, "derived_from", "[Hole L4-1] 25-Leaf Topic Mutual Information I_excess(Stem;Leaf): MS 408 Stars carries 0.1479b/tok (z=+37.7; Rare 0.1069b, z=+13.7), EXCEEDING authentic 11c Macer Floridus (0.0950b) & Old Italian (0.0672b) and reaching 51.3% of Celsus (0.2881b)"),
+    (977, 980, "derived_from", "[980-Exp Milestone] 4D Info-Capacity Showdown: Lossy 100-Class Taxonomic Code + Wrapper (#1 d4D=0.515, BiGain=-0.326b) beats Lossless 2-Word Expansion (1.586-2.118, falsified by +1.27..+2.09b BiGain) by 3.1x-4.1x"),
+    (978, 981, "derived_from", "[Hole L4-1/L4-2] Complete Wrapper Entropy Budget (H(Wrap|Stem)=3.533b = 62.3% Pref + 37.7% Suf): Stars 25-Leaf Wrapper carries I_excess(Wrap;Leaf)=0.1982b (z=+35.6; Pref 0.097b, Suf 0.089b) — MORE leaf MI than stems!"),
+    (979, 982, "derived_from", "[Hole L4-1 Decisive Inversion] Source Decomposition of 25-Leaf Topic MI: Latin puts 58-70% in Pure Atomic Rare stems (Macer 70.4%, Celsus 58.1%), whereas MS 408 Stars puts 73.5% in Top-50 Carriers & only 0.5% in Atomic Rare!"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

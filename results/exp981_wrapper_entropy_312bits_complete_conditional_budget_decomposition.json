@@ -1,0 +1,74 @@
+{
+  "experiment": "Exp981_Wrapper_Entropy_312Bits_Complete_Conditional_Budget_Decomposition",
+  "n_tokens": 34826,
+  "marginal_entropies_bits": {
+    "h_wrap": 7.227,
+    "h_prefix": 3.939,
+    "h_suffix": 3.701
+  },
+  "chain_decomposition_given_stem_bits": {
+    "h_wrap_given_stem": 3.533,
+    "h_pref_given_stem": 2.2,
+    "h_pref_share_pct": 62.3,
+    "h_suf_given_stem_pref": 1.333,
+    "h_suf_share_pct": 37.7,
+    "h_wrap_given_stem_slot_prevend": 2.831
+  },
+  "excess_mi_predictors": {
+    "stem": {
+      "obs_mi_bits": 3.8805,
+      "null_mi_bits": 1.7752,
+      "excess_mi_bits": 2.1053,
+      "z_score": 296.7
+    },
+    "slot_prevend": {
+      "obs_mi_bits": 0.5726,
+      "null_mi_bits": 0.2721,
+      "excess_mi_bits": 0.3005,
+      "z_score": 66.27
+    },
+    "slot_prevend_prefix_only": {
+      "obs_mi_bits": 0.2802,
+      "null_mi_bits": 0.0321,
+      "excess_mi_bits": 0.2482,
+      "z_score": 161.79
+    },
+    "slot_prevend_suffix_only": {
+      "obs_mi_bits": 0.0941,
+      "null_mi_bits": 0.0309,
+      "excess_mi_bits": 0.0632,
+      "z_score": 36.66
+    },
+    "section": {
+      "obs_mi_bits": 0.3861,
+      "null_mi_bits": 0.123,
+      "excess_mi_bits": 0.2631,
+      "z_score": 77.3
+    },
+    "stars_25leaf_wrapper": {
+      "n_tokens": 11586,
+      "n_leaves": 25,
+      "obs_mi_bits": 0.6155,
+      "null_mi_bits": 0.4173,
+      "excess_mi_bits": 0.1982,
+      "z_score": 35.6
+    },
+    "stars_25leaf_prefix": {
+      "n_tokens": 11586,
+      "n_leaves": 25,
+      "obs_mi_bits": 0.1225,
+      "null_mi_bits": 0.0257,
+      "excess_mi_bits": 0.0968,
+      "z_score": 55.94
+    },
+    "stars_25leaf_suffix": {
+      "n_tokens": 11586,
+      "n_leaves": 25,
+      "obs_mi_bits": 0.1145,
+      "null_mi_bits": 0.0255,
+      "excess_mi_bits": 0.0889,
+      "z_score": 57.14
+    }
+  },
+  "plaintext_words_claimed": 0
+}

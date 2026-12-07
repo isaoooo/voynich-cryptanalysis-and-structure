@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 979,
+  "n_experiments_indexed": 982,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -27239,6 +27239,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp979_Stars_25Leaves_Topic_Mutual_Information_vs_Apicius_Celsus_Macer",
       "headline": "Exp979 ([Hole L4-1]): Leaf-Level Topic Mutual Information I(Stem ; Leaf) Across 25 Equal Leaves (MS 408 Stars / Herbal-A / Balneo vs Apicius /",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 980,
+      "exp_id": "Exp980",
+      "script": "src/exp980_980exp_milestone_lossy_100class_vs_2word_expansion_capacity_showdown.py",
+      "result_json": "results/exp980_980exp_milestone_lossy_100class_vs_2word_expansion_capacity_showdown.json",
+      "figure": "Fig. 313",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp980_980Exp_Milestone_Lossy_100Class_vs_2Word_Expansion_Capacity_Showdown",
+      "headline": "Exp980 (980-Experiment Milestone — [Hole L4-1 / L4-2]): Lossless 2-Word Expansion vs Lossy 100-Class Taxonomic Compression Showdown on the 4D",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 981,
+      "exp_id": "Exp981",
+      "script": "src/exp981_wrapper_entropy_312bits_complete_conditional_budget_decomposition.py",
+      "result_json": "results/exp981_wrapper_entropy_312bits_complete_conditional_budget_decomposition.json",
+      "figure": "Fig. 313",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp981_Wrapper_Entropy_312Bits_Complete_Conditional_Budget_Decomposition",
+      "headline": "Exp981 ([Hole L4-1 / L4-2]): Complete Conditional Information Budget of MS 408's +3.12 bits/word Circumfix Wrapper Entropy",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 982,
+      "exp_id": "Exp982",
+      "script": "src/exp982_stars_0148bit_leaf_topic_mi_source_decomposition_top50_vs_compound_vs_atomic.py",
+      "result_json": "results/exp982_stars_0148bit_leaf_topic_mi_source_decomposition_top50_vs_compound_vs_atomic.json",
+      "figure": "Fig. 313",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp982_Stars_0148Bit_Leaf_Topic_MI_Source_Decomposition",
+      "headline": "Exp982 ([Hole L4-1]): Source Decomposition of Stars' 0.1479 bits/token Leaf Topic Mutual Information (Top-50 Carrier vs Compound/Lev1 vs Pure Atomic)",
       "fdr_tests": []
     }
   ]

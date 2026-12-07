@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 979,
-  "n_edges": 1467,
+  "n_nodes": 982,
+  "n_edges": 1473,
   "status_counts": {
     "refuted": 48,
-    "supported": 829,
+    "supported": 832,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1129,
+    "derived_from": 1133,
     "refutes": 22,
-    "synthesizes": 263,
+    "synthesizes": 265,
     "narrows": 53
   },
   "theme_labels_ja": {
@@ -31524,6 +31524,11 @@
           "exp_id": "Exp930",
           "exp_num": 930,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp982",
+          "exp_num": 982,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33306,7 +33311,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp980",
+          "exp_num": 980,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp978",
@@ -33329,7 +33340,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp980",
+          "exp_num": 980,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp981",
+          "exp_num": 981,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp979",
@@ -33354,6 +33376,101 @@
         {
           "exp_id": "Exp967",
           "exp_num": 967,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp980",
+          "exp_num": 980,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp982",
+          "exp_num": 982,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp980",
+      "exp_num": 980,
+      "title": "Exp980_980Exp_Milestone_Lossy_100Class_vs_2Word_Expansion_Capacity_Showdown",
+      "headline": "Exp980 (980-Experiment Milestone — [Hole L4-1 / L4-2]): Lossless 2-Word Expansion vs Lossy 100-Class Taxonomic Compression Showdown on the 4D",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 313",
+      "script": "src/exp980_980exp_milestone_lossy_100class_vs_2word_expansion_capacity_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp977",
+          "exp_num": 977,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp978",
+          "exp_num": 978,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp979",
+          "exp_num": 979,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp981",
+      "exp_num": 981,
+      "title": "Exp981_Wrapper_Entropy_312Bits_Complete_Conditional_Budget_Decomposition",
+      "headline": "Exp981 ([Hole L4-1 / L4-2]): Complete Conditional Information Budget of MS 408's +3.12 bits/word Circumfix Wrapper Entropy",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 313",
+      "script": "src/exp981_wrapper_entropy_312bits_complete_conditional_budget_decomposition.py",
+      "parents": [
+        {
+          "exp_id": "Exp978",
+          "exp_num": 978,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp982",
+      "exp_num": 982,
+      "title": "Exp982_Stars_0148Bit_Leaf_Topic_MI_Source_Decomposition",
+      "headline": "Exp982 ([Hole L4-1]): Source Decomposition of Stars' 0.1479 bits/token Leaf Topic Mutual Information (Top-50 Carrier vs Compound/Lev1 vs Pure Atomic)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 313",
+      "script": "src/exp982_stars_0148bit_leaf_topic_mi_source_decomposition_top50_vs_compound_vs_atomic.py",
+      "parents": [
+        {
+          "exp_id": "Exp926",
+          "exp_num": 926,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp979",
+          "exp_num": 979,
           "relation": "derived_from"
         }
       ],
@@ -45908,6 +46025,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp926",
+      "target": "Exp982",
+      "source_num": 926,
+      "target_num": 982,
+      "relation": "derived_from",
+      "note": "Cited in Exp982 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp928",
       "target": "Exp931",
       "source_num": 928,
@@ -46563,6 +46689,51 @@
       "relation": "derived_from",
       "note": "Cited in Exp977 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp977",
+      "target": "Exp980",
+      "source_num": 977,
+      "target_num": 980,
+      "relation": "derived_from",
+      "note": "[980-Exp Milestone] 4D Info-Capacity Showdown: Lossy 100-Class Taxonomic Code + Wrapper (#1 d4D=0.515, BiGain=-0.326b) beats Lossless 2-Word Expansion (1.586-2.118, falsified by +1.27..+2.09b BiGain) by 3.1x-4.1x",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp978",
+      "target": "Exp980",
+      "source_num": 978,
+      "target_num": 980,
+      "relation": "synthesizes",
+      "note": "Cited in Exp980 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp978",
+      "target": "Exp981",
+      "source_num": 978,
+      "target_num": 981,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] Complete Wrapper Entropy Budget (H(Wrap|Stem)=3.533b = 62.3% Pref + 37.7% Suf): Stars 25-Leaf Wrapper carries I_excess(Wrap;Leaf)=0.1982b (z=+35.6; Pref 0.097b, Suf 0.089b) — MORE leaf MI than stems!",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp979",
+      "target": "Exp980",
+      "source_num": 979,
+      "target_num": 980,
+      "relation": "synthesizes",
+      "note": "Cited in Exp980 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp979",
+      "target": "Exp982",
+      "source_num": 979,
+      "target_num": 982,
+      "relation": "derived_from",
+      "note": "[Hole L4-1 Decisive Inversion] Source Decomposition of 25-Leaf Topic MI: Latin puts 58-70% in Pure Atomic Rare stems (Macer 70.4%, Celsus 58.1%), whereas MS 408 Stars puts 73.5% in Top-50 Carriers & only 0.5% in Atomic Rare!",
+      "evidence_source": "curated"
     }
   ]
 }

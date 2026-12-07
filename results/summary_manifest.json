@@ -1,5 +1,5 @@
 {
-  "version": "15.192.0",
+  "version": "15.193.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1167,6 +1167,9 @@
     "exp977_core18_vs_celsus_deficit_b": 3.13,
     "exp978_wrap_share_vs_euro_ratio": 5.05,
     "exp979_stars_excess_topic_mi_b": 0.1479,
+    "exp980_lossy100_d4d": 0.515,
+    "exp981_stars_wrapper_leaf_mi_b": 0.1982,
+    "exp982_stars_top50_topic_share_pct": 73.5,
     "audit_positive_claims_surviving_bh_fdr_005": 1147
   }
 }

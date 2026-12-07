@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 313 (980-Experiment Milestone): Lossy 100-Class Victory, Wrapper Budget &amp; Stars Topic-Source Inversion (Exp980-982)">
+  <title>Figure 313 (980-Experiment Milestone): Lossy 100-Class Victory, Wrapper Budget &amp; Stars Topic-Source Inversion (Exp980-982)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:12.4px">Fig. 313 (980-Exp Milestone) — Lossy 100-Class #1, Wrapper Leaf-MI (0.198b) &amp; Topic Inversion</text>
+  <text x="28" y="53" class="note">Exp980: Lossy 100-Class d4D=0.515 beats 2-Word Split 1.59-2.12 | Exp981: Wrapper carries 0.198b/leaf | Exp982: 73.5% Top-50 vs Latin 58-70% Atomic!</text>
+  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp980 (980-Exp): 4D Info-Capacity Showdown vs MS 408</text>
+  <text x="38" y="115" class="axis" style="font-size:6.1px">Lossy100+Wrap Celsus</text>
+  <rect x="148" y="106" width="32" height="11" rx="2" fill="#16a34a"/>
+  <text x="186" y="115" class="val" style="font-size:5.9px;fill:#0f172a">d4D=0.515 (BiGain=-0.33b)</text>
+  <text x="38" y="139" class="axis" style="font-size:6.1px">Lossy100+Wrap Macer</text>
+  <rect x="148" y="130" width="67" height="11" rx="2" fill="#2563eb"/>
+  <text x="221" y="139" class="val" style="font-size:5.9px;fill:#0f172a">d4D=1.061 (BiGain=-0.04b)</text>
+  <text x="38" y="163" class="axis" style="font-size:6.1px">Raw Celsus_Latin</text>
+  <rect x="148" y="154" width="92" height="11" rx="2" fill="#dc2626"/>
+  <text x="246" y="163" class="val" style="font-size:5.9px;fill:#0f172a">d4D=1.452 (BiGain=-0.35b)</text>
+  <text x="38" y="187" class="axis" style="font-size:6.1px">Raw Macer_Latin</text>
+  <rect x="148" y="178" width="93" height="11" rx="2" fill="#dc2626"/>
+  <text x="247" y="187" class="val" style="font-size:5.9px;fill:#0f172a">d4D=1.474 (BiGain=+0.14b)</text>
+  <text x="38" y="211" class="axis" style="font-size:6.1px">2WordSplit Celsus</text>
+  <rect x="148" y="202" width="100" height="11" rx="2" fill="#dc2626"/>
+  <text x="254" y="211" class="val" style="font-size:5.9px;fill:#0f172a">d4D=1.586 (BiGain=+1.26b)</text>
+  <text x="38" y="235" class="axis" style="font-size:6.1px">2WordSplit Macer</text>
+  <rect x="148" y="226" width="134" height="11" rx="2" fill="#dc2626"/>
+  <text x="288" y="235" class="val" style="font-size:5.9px;fill:#0f172a">d4D=2.118 (BiGain=+2.09b)</text>
+  <text x="38" y="256" class="note" style="font-size:6.2px">2-Word Split FALSIFIED (+1.27..+2.09b BiGain vs MS -0.36b); Lossy 100-Class wins 3.1x!</text>
+  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp981: Wrapper Entropy Budget (H(Wrap|Stem)=3.53b)</text>
+  <text x="38" y="328" class="axis" style="font-size:6.3px">I(Wrap ; Stem)</text>
+  <rect x="148" y="318" width="138" height="12" rx="2" fill="#2563eb"/>
+  <text x="292" y="328" class="val" style="font-size:6.1px;fill:#0f172a">2.105b (z=+297)</text>
+  <text x="38" y="358" class="axis" style="font-size:6.3px">I(Wrap ; Slot+Prev)</text>
+  <rect x="148" y="348" width="19" height="12" rx="2" fill="#7c3aed"/>
+  <text x="173" y="358" class="val" style="font-size:6.1px;fill:#0f172a">0.300b (Pref 0.25b)</text>
+  <text x="38" y="388" class="axis" style="font-size:6.3px">I(Wrap ; Section)</text>
+  <rect x="148" y="378" width="17" height="12" rx="2" fill="#d97706"/>
+  <text x="171" y="388" class="val" style="font-size:6.1px;fill:#0f172a">0.263b (z=+77)</text>
+  <text x="38" y="418" class="axis" style="font-size:6.3px">Stars I(Wrap ; Leaf)</text>
+  <rect x="148" y="408" width="13" height="12" rx="2" fill="#16a34a"/>
+  <text x="167" y="418" class="val" style="font-size:6.1px;fill:#0f172a">0.198b (z=+35.6 &amp;gt; Stems!)</text>
+  <text x="38" y="454" class="note" style="font-size:6.2px">Chain: Pref|Stem=2.20b (62%) + Suf|Stem,Pref=1.33b (38%).</text>
+  <text x="38" y="470" class="note" style="font-size:6.2px">Wrapper is NOT pure noise: carries 0.198b/leaf inside Stars (Pref 0.097b, Suf 0.089b)!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp982: Where Does 25-Leaf Topic MI Live? (Inversion!)</text>
+  <text x="482" y="114" class="note" style="font-size:6.4px">Share of total leaf topic MI: Top-50 Carrier [Blue] | Cmpd/Lev1 [Amber] | Pure Atomic [Red]</text>
+  <text x="488" y="136" class="val" style="font-size:7.1px;fill:#0f172a">MS408_Stars_25fols (Total=0.1484b)</text>
+  <rect x="488" y="144" width="249" height="18" rx="2" fill="#2563eb"/>
+  <rect x="737" y="144" width="60" height="18" rx="2" fill="#d97706"/>
+  <rect x="797" y="144" width="2" height="18" rx="2" fill="#dc2626"/>
+  <text x="488" y="178" class="axis" style="font-size:6.3px;fill:#334155">Top-50: 73.5%  |  Cmpd/Lev1: 17.8%  |  Pure Atomic Rare:  0.5%</text>
+  <text x="488" y="214" class="val" style="font-size:7.1px;fill:#0f172a">Celsus_Medical_25ch (Total=0.2871b)</text>
+  <rect x="488" y="222" width="95" height="18" rx="2" fill="#2563eb"/>
+  <rect x="583" y="222" width="44" height="18" rx="2" fill="#d97706"/>
+  <rect x="627" y="222" width="197" height="18" rx="2" fill="#dc2626"/>
+  <text x="488" y="256" class="axis" style="font-size:6.3px;fill:#334155">Top-50: 28.2%  |  Cmpd/Lev1: 13.0%  |  Pure Atomic Rare: 58.1%</text>
+  <text x="488" y="292" class="val" style="font-size:7.1px;fill:#0f172a">Macer_Herbal_25ch (Total=0.0963b)</text>
+  <rect x="488" y="300" width="51" height="18" rx="2" fill="#2563eb"/>
+  <rect x="539" y="300" width="39" height="18" rx="2" fill="#d97706"/>
+  <rect x="578" y="300" width="239" height="18" rx="2" fill="#dc2626"/>
+  <text x="488" y="334" class="axis" style="font-size:6.3px;fill:#334155">Top-50: 15.1%  |  Cmpd/Lev1: 11.5%  |  Pure Atomic Rare: 70.4%</text>
+  <line x1="482" y1="380" x2="882" y2="380" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="400" class="val" style="font-size:7.0px;fill:#dc2626">Decisive Structural Inversion (Exp982):</text>
+  <text x="488" y="418" class="axis" style="font-size:6.4px;fill:#0f172a">• Real Latin (Macer 70.4%, Celsus 58.1%) puts leaf topic in Atomic Rare stems.</text>
+  <text x="488" y="434" class="axis" style="font-size:6.4px;fill:#0f172a">• MS 408 Stars puts 73.5% in Top-50 Carriers + 0.198b in Wrapper, only 0.5% Atomic!</text>
+  <text x="488" y="450" class="axis" style="font-size:6.4px;fill:#0f172a">• Signature of a CLOSED-CLASS PARAMETRIC / TAXONOMIC CODE (not open prose).</text>
+  <text x="488" y="470" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 982 experiments).</text>
+  <text x="28" y="505" class="note">v15.193.0 (980-Exp Milestone · Exp980-982, Fig. 313): Lossy 100-Class #1, Wrapper Leaf-MI &amp; Topic-Source Inversion.</text>
+</svg>
