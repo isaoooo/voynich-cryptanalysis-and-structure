@@ -534,6 +534,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (908, 911, "narrows", "[Hole L4-1] Honest NULL for multi-stem 1-to-1 Stars x Herbal-B folio concentration (Top-10 0.0568 vs 0.0524, p=0.133; Max p=0.312), even though 15/17 stems hit <=2 Herbal-B folios"),
     (908, 912, "derived_from", "[Hole L4-1] 49/58 (84.5%) of Stars shared rare-stem folio instances inflect into >=2 surface forms across paragraphs (59.4% Body, W0 37.6% vs Top-50 7.1%)"),
     (910, 913, "derived_from", "[Hole L4-2 · 290-Fig Milestone] Out-of-sample codex-wide onset sandhi law (excl. aiin): s- (7/7, p=6.2e-69) & d- (13/14, p=1.2e-60) strip after -r and attach at W0/after -y, while control o- (42 pairs) flips strictly opposite"),
+    (913, 914, "derived_from", "[Hole L4-2] Complete 15-prefix taxonomy: W0+Y buffers (p/s/t/d), Y-only medial buffers (r +55.1pp / l +43.8pp / k / qo), pure W0-only (y +24.5pp, p=6.2e-51), and anti-W0 (o/ch)"),
+    (914, 915, "derived_from", "[Hole L4-2] Collapsing 3,964 attested s-/d-/y- buffer tokens (12.5% of corpus, -6.1% V) preserves and slightly lifts within-line word-order antisymmetry (+13.76 -> +14.18pp, z=+10.5)"),
+    (914, 916, "derived_from", "[Hole L4-2/L3-1] MS 408 onset sandhi (9/9 at f>=10, 11/13 PrevEnd p=1.3e-59 & 7/13 W0 at f>=3) is 50+ orders of magnitude sharper than Celsus Latin (0/11 W0) & Old Italian (0/16 W0)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

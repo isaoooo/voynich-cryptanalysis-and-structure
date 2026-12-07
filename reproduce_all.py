@@ -929,6 +929,9 @@ from exp910_910exp_milestone_aiin_family_split_vs_fused_role_grammar_atlas impor
 from exp911_stars_33_shared_rare_stems_herbalB_specific_plant_link_test import run_exp911
 from exp912_stars_33_shared_rare_stems_paragraph_and_line_slot_profile import run_exp912
 from exp913_290fig_milestone_prev_ending_r_vs_y_bare_vs_sd_onset_alternation_codex_wide import run_exp913
+from exp914_all_12_onset_prefixes_context_sandhi_classification_matrix import run_exp914
+from exp915_onset_buffer_stripped_corpus_vocab_compression_and_word_order_audit import run_exp915
+from exp916_ms408_onset_sandhi_magnitude_vs_latin_and_old_italian_corpora import run_exp916
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1869,6 +1872,9 @@ def main():
     r911 = run_exp911()
     r912 = run_exp912()
     r913 = run_exp913()
+    r914 = run_exp914()
+    r915 = run_exp915()
+    r916 = run_exp916()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2992,6 +2998,9 @@ def main():
             "exp911_stars_hb_top10_perm_p": r911["stars_x_herbalB_concentration"]["top10_perm_p"],
             "exp912_samefol_inflected_pct": r912["same_folio_inflected_pct"],
             "exp913_prefix_s_w0_pct": r913["prefix_s"]["pooled_pref_w0_pct"],
+            "exp914_n_sandhi_buffer_prefixes": len(r914["sandhi_buffer_prefixes"]),
+            "exp915_sdy_antisym_delta_pp": r915["sdy_antisym_delta_pp"],
+            "exp916_ms408_f3_sig_prev_prefs": r916["relaxed_f3_p3"]["MS408"]["n_sig_prev_1e4"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

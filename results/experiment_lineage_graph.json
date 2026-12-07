@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 913,
-  "n_edges": 1354,
+  "n_nodes": 916,
+  "n_edges": 1359,
   "status_counts": {
     "refuted": 46,
-    "supported": 766,
+    "supported": 769,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1051,
+    "derived_from": 1056,
     "refutes": 22,
     "synthesizes": 239,
     "narrows": 42
@@ -30984,6 +30984,112 @@
           "relation": "derived_from"
         }
       ],
+      "children": [
+        {
+          "exp_id": "Exp914",
+          "exp_num": 914,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp915",
+          "exp_num": 915,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp916",
+          "exp_num": 916,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp914",
+      "exp_num": 914,
+      "title": "Exp914_All_15_Onset_Prefixes_Context_Sandhi_Classification_Matrix",
+      "headline": "Exp914 ([Hole L4-2]): Complete Classification of All 15 Onset Prefixes (s-, d-, y-, l-, r-, o-, k-, t-, p-, f-, ch-, sh-, qo-, ok-, ot-)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 291",
+      "script": "src/exp914_all_12_onset_prefixes_context_sandhi_classification_matrix.py",
+      "parents": [
+        {
+          "exp_id": "Exp913",
+          "exp_num": 913,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp915",
+          "exp_num": 915,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp916",
+          "exp_num": 916,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp915",
+      "exp_num": 915,
+      "title": "Exp915_Onset_Buffer_Stripped_Vocab_Compression_and_WordOrder_Audit",
+      "headline": "Exp915 ([Hole L4-2]): Stripping Verified Context-Buffer Onsets (s-, d-, y-, ...) Impact on Vocabulary Compression, Word-Order Antisymmetry & Stars Cohesion",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 291",
+      "script": "src/exp915_onset_buffer_stripped_corpus_vocab_compression_and_word_order_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp913",
+          "exp_num": 913,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp914",
+          "exp_num": 914,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp916",
+      "exp_num": 916,
+      "title": "Exp916_MS408_Onset_Sandhi_Magnitude_vs_Latin_and_Old_Italian",
+      "headline": "Exp916 ([Hole L4-2 / L3-1]): How Extreme Is MS 408's `s-/d-` vs `o-` Onset Alternation Compared to Authentic Medieval Latin & Old Italian Corpora?",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 291",
+      "script": "src/exp916_ms408_onset_sandhi_magnitude_vs_latin_and_old_italian_corpora.py",
+      "parents": [
+        {
+          "exp_id": "Exp913",
+          "exp_num": 913,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp914",
+          "exp_num": 914,
+          "relation": "derived_from"
+        }
+      ],
       "children": []
     }
   ],
@@ -43172,6 +43278,51 @@
       "target_num": 913,
       "relation": "derived_from",
       "note": "[Hole L4-2 · 290-Fig Milestone] Out-of-sample codex-wide onset sandhi law (excl. aiin): s- (7/7, p=6.2e-69) & d- (13/14, p=1.2e-60) strip after -r and attach at W0/after -y, while control o- (42 pairs) flips strictly opposite",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp913",
+      "target": "Exp914",
+      "source_num": 913,
+      "target_num": 914,
+      "relation": "derived_from",
+      "note": "[Hole L4-2] Complete 15-prefix taxonomy: W0+Y buffers (p/s/t/d), Y-only medial buffers (r +55.1pp / l +43.8pp / k / qo), pure W0-only (y +24.5pp, p=6.2e-51), and anti-W0 (o/ch)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp913",
+      "target": "Exp915",
+      "source_num": 913,
+      "target_num": 915,
+      "relation": "derived_from",
+      "note": "Cited in Exp915 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp913",
+      "target": "Exp916",
+      "source_num": 913,
+      "target_num": 916,
+      "relation": "derived_from",
+      "note": "Cited in Exp916 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp914",
+      "target": "Exp915",
+      "source_num": 914,
+      "target_num": 915,
+      "relation": "derived_from",
+      "note": "[Hole L4-2] Collapsing 3,964 attested s-/d-/y- buffer tokens (12.5% of corpus, -6.1% V) preserves and slightly lifts within-line word-order antisymmetry (+13.76 -> +14.18pp, z=+10.5)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp914",
+      "target": "Exp916",
+      "source_num": 914,
+      "target_num": 916,
+      "relation": "derived_from",
+      "note": "[Hole L4-2/L3-1] MS 408 onset sandhi (9/9 at f>=10, 11/13 PrevEnd p=1.3e-59 & 7/13 W0 at f>=3) is 50+ orders of magnitude sharper than Celsus Latin (0/11 W0) & Old Italian (0/16 W0)",
       "evidence_source": "curated"
     }
   ]

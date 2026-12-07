@@ -25747,6 +25747,79 @@ def build_fig290_exp911_913(r911: dict, r912: dict, r913: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig291_exp914_916(r914: dict, r915: dict, r916: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(w, h, "Fig. 291: 15-Prefix Onset Sandhi Matrix, Buffer-Stripped Order & Latin/Italian Showdown (Exp914-916)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 291 — 15-Prefix Onset Taxonomy (Exp914), Buffer-Stripped Order (Exp915) &amp; Latin/Italian Contrast (Exp916)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">4-Class Onset Architecture (W0+Y, Y-Only, W0-Only, Anti-W0), 12.5% Lossless Strip &amp; 11/13 vs 1/11 Latin / 3/16 Italian</text>'
+    )
+
+    # Panel A (Left): Exp914 15-Prefix Matrix (W0 diff & Prev -y diff)
+    lines.append('  <rect x="24" y="70" width="430" height="410" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.3px">A. Exp914: 4-Class Onset Taxonomy (W0 Shift &amp; Prev -y Shift)</text>')
+    mat = r914["matrix"]
+    order_a = ["p", "s", "t", "d", "y", "r", "l", "k", "qo", "sh", "ot", "ok", "ch", "o"]
+    for idx, k in enumerate(order_a):
+        obj = mat.get(k, {})
+        if "w0_diff_pp" not in obj:
+            continue
+        yb = 108 + idx * 25
+        w0d = obj["w0_diff_pp"]
+        pyd = obj["prev_y_diff_pp"]
+        role = obj["role"]
+        col = "#16a34a" if role == "SANDHI_BUFFER_W0_Y" else ("#ea580c" if pyd >= 30 else ("#7c3aed" if k == "y" else "#64748b"))
+        bw = max(4, min(145, int(abs(pyd) / 60.0 * 145)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:7.1px">{k}- (n={obj["n_pairs"]})</text>')
+        lines.append(f'  <rect x="116" y="{yb}" width="{bw}" height="13" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{122+bw}" y="{yb+10}" class="val" style="font-size:6.5px;fill:{col}">W0 {w0d:+.1f}pp | -y {pyd:+.1f}pp</text>')
+    lines.append('  <text x="38" y="466" class="note" style="font-size:6.7px">Green=W0+Y (p/s/t/d); Orange=Y-only (r/l/k/qo); Purple=W0-only (y); Gray=Anti/Lex (o/ch).</text>')
+
+    # Panel B (Right Top): Exp915 Buffer-Stripped Vocab & Word-Order Antisymmetry
+    lines.append('  <rect x="468" y="70" width="428" height="195" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.3px">B. Exp915: Stripping s-/d-/y-/t- Buffers Preserves Word-Order Signal</text>')
+    cfgs = r915["configs"]
+    bars_b = [
+        ("Raw ClearDot (V=7648)", cfgs["00_Raw_ClearDot"]["word_order_antisym"]["excess_pp"], cfgs["00_Raw_ClearDot"]["word_order_antisym"]["z"], "#64748b"),
+        ("Strip s/d (-9.3% tok)", cfgs["01_Strip_sd"]["word_order_antisym"]["excess_pp"], cfgs["01_Strip_sd"]["word_order_antisym"]["z"], "#2563eb"),
+        ("Strip s/d/y (-12.5%)", cfgs["02_Strip_sdy"]["word_order_antisym"]["excess_pp"], cfgs["02_Strip_sdy"]["word_order_antisym"]["z"], "#16a34a"),
+        ("Strip s/d/y/t (-14.1%)", cfgs["03_Strip_sdyt"]["word_order_antisym"]["excess_pp"], cfgs["03_Strip_sdyt"]["word_order_antisym"]["z"], "#7c3aed"),
+    ]
+    for idx, (lbl, exc, zv, col) in enumerate(bars_b):
+        yb = 110 + idx * 32
+        bw = max(6, min(160, int(exc / 18.0 * 160)))
+        lines.append(f'  <text x="482" y="{yb+12}" class="axis" style="font-size:7.0px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="618" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{624+bw}" y="{yb+11}" class="val" style="font-size:6.8px;fill:{col}">+{exc:.2f}pp (z={zv:+.1f})</text>')
+    lines.append('  <text x="482" y="252" class="note" style="font-size:6.7px">Collapsing 3,964 buffer tokens (-6.1% V) lifts antisymmetry +13.76 -&gt; +14.18pp!</text>')
+
+    # Panel C (Right Bottom): Exp916 MS 408 vs Celsus Latin & Old Italian
+    lines.append('  <rect x="468" y="275" width="428" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="297" class="subtitle" style="font-size:9.3px">C. Exp916: Onset Sandhi (p &lt; 1e-4) — MS 408 vs Latin &amp; Old Italian</text>')
+    r3 = r916["relaxed_f3_p3"]
+    r10 = r916["strict_f10_p5"]
+    rows_c = [
+        ("MS 408 (f&gt;=10 strict)", f"9/9 Prev (p=3e-48) | 6/9 W0 (p=3e-97)", "#16a34a", 100.0),
+        ("Latin / Italian (f&gt;=10)", "0/0 tested (NO productive 1-char prefixes!)", "#94a3b8", 2.0),
+        ("MS 408 (f&gt;=3 relaxed)", f"11/13 Prev (p=1e-59) | 7/13 W0 (p=7e-115)", "#2563eb", 84.6),
+        ("Celsus Latin (f&gt;=3)", f"1/11 Prev (p=5e-4) | 0/11 W0 (p=0.41)", "#ea580c", 9.1),
+        ("Old Italian (f&gt;=3)", f"3/16 Prev (p=9e-4) | 0/16 W0 (p=0.13)", "#dc2626", 18.8),
+    ]
+    for idx, (lbl, txt, col, pct) in enumerate(rows_c):
+        yb = 313 + idx * 28
+        bw = max(3, min(85, int(pct / 100.0 * 85)))
+        lines.append(f'  <text x="482" y="{yb+11}" class="axis" style="font-size:6.8px">{lbl}</text>')
+        lines.append(f'  <rect x="606" y="{yb}" width="{bw}" height="13" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{611+bw}" y="{yb+10}" class="val" style="font-size:6.3px;fill:{col}">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="466" class="note" style="font-size:6.7px">MS 408 onset sandhi is 50+ orders of magnitude sharper than Latin/Italian (0 plaintext).</text>')
+
+    lines.append('  <text x="28" y="498" class="note">v15.171.0 (Exp914-916): 4-Class Onset Taxonomy, Lossless 12.5% Buffer Strip &amp; MS 408 vs Latin/Italian Sandhi.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -26649,6 +26722,9 @@ def generate_figures() -> list[Path]:
     r911 = json.loads((RESULTS_DIR / "exp911_stars_33_shared_rare_stems_herbalB_specific_plant_link_test.json").read_text(encoding="utf-8"))
     r912 = json.loads((RESULTS_DIR / "exp912_stars_33_shared_rare_stems_paragraph_and_line_slot_profile.json").read_text(encoding="utf-8"))
     r913 = json.loads((RESULTS_DIR / "exp913_290fig_milestone_prev_ending_r_vs_y_bare_vs_sd_onset_alternation_codex_wide.json").read_text(encoding="utf-8"))
+    r914 = json.loads((RESULTS_DIR / "exp914_all_12_onset_prefixes_context_sandhi_classification_matrix.json").read_text(encoding="utf-8"))
+    r915 = json.loads((RESULTS_DIR / "exp915_onset_buffer_stripped_corpus_vocab_compression_and_word_order_audit.json").read_text(encoding="utf-8"))
+    r916 = json.loads((RESULTS_DIR / "exp916_ms408_onset_sandhi_magnitude_vs_latin_and_old_italian_corpora.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -26941,6 +27017,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig288_exp905_907_stars_lev3_459x_herbal_rv_null_and_split_vs_fused.svg", build_fig288_exp905_907(r905, r906, r907)),
         (FIGURES_DIR / "fig289_exp908_910_910exp_milestone_stars_bridge_88pct_islands_and_aiin_atlas.svg", build_fig289_exp908_910(r908, r909, r910)),
         (FIGURES_DIR / "fig290_exp911_913_290fig_milestone_stars_hb_null_inflection_and_sd_vs_o_alternation.svg", build_fig290_exp911_913(r911, r912, r913)),
+        (FIGURES_DIR / "fig291_exp914_916_15prefix_sandhi_matrix_stripped_order_and_latin_italian_contrast.svg", build_fig291_exp914_916(r914, r915, r916)),
     ]
     written = []
     for path, content in outputs:

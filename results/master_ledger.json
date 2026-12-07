@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 913,
+  "n_experiments_indexed": 916,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -25762,6 +25762,86 @@
           "role": "positive_claim",
           "raw_p": 2.3049119204314648e-32,
           "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 914,
+      "exp_id": "Exp914",
+      "script": "src/exp914_all_12_onset_prefixes_context_sandhi_classification_matrix.py",
+      "result_json": "results/exp914_all_12_onset_prefixes_context_sandhi_classification_matrix.json",
+      "figure": "Fig. 291",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp914_All_15_Onset_Prefixes_Context_Sandhi_Classification_Matrix",
+      "headline": "Exp914 ([Hole L4-2]): Complete Classification of All 15 Onset Prefixes (s-, d-, y-, l-, r-, o-, k-, t-, p-, f-, ch-, sh-, qo-, ok-, ot-)",
+      "fdr_tests": [
+        {
+          "test_id": "exp914_prefix_y_w0_only_fisher",
+          "role": "positive_claim",
+          "raw_p": 6.194846276498429e-51,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp914_prefix_t_w0_sandhi_fisher",
+          "role": "positive_claim",
+          "raw_p": 4.820429546810117e-71,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp914_prefix_r_prev_y_sandhi_fisher",
+          "role": "positive_claim",
+          "raw_p": 3.026572418370354e-48,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 915,
+      "exp_id": "Exp915",
+      "script": "src/exp915_onset_buffer_stripped_corpus_vocab_compression_and_word_order_audit.py",
+      "result_json": "results/exp915_onset_buffer_stripped_corpus_vocab_compression_and_word_order_audit.json",
+      "figure": "Fig. 291",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp915_Onset_Buffer_Stripped_Vocab_Compression_and_WordOrder_Audit",
+      "headline": "Exp915 ([Hole L4-2]): Stripping Verified Context-Buffer Onsets (s-, d-, y-, ...) Impact on Vocabulary Compression, Word-Order Antisymmetry & Stars Cohesion",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 916,
+      "exp_id": "Exp916",
+      "script": "src/exp916_ms408_onset_sandhi_magnitude_vs_latin_and_old_italian_corpora.py",
+      "result_json": "results/exp916_ms408_onset_sandhi_magnitude_vs_latin_and_old_italian_corpora.json",
+      "figure": "Fig. 291",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp916_MS408_Onset_Sandhi_Magnitude_vs_Latin_and_Old_Italian",
+      "headline": "Exp916 ([Hole L4-2 / L3-1]): How Extreme Is MS 408's `s-/d-` vs `o-` Onset Alternation Compared to Authentic Medieval Latin & Old Italian Corpora?",
+      "fdr_tests": [
+        {
+          "test_id": "exp916_ms408_f3_best_prev_end_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.3039489486691517e-59,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp916_latin_f3_best_w0_null",
+          "role": "null_control",
+          "raw_p": 0.409140372711399,
+          "survives_fdr_005": false
         }
       ]
     }

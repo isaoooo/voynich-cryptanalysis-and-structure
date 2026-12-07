@@ -1,5 +1,5 @@
 {
-  "version": "15.170.0",
+  "version": "15.171.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1101,6 +1101,9 @@
     "exp910_saiin_daiin_w0_pct": 23.76,
     "exp911_stars_hb_top10_perm_p": 0.1329,
     "exp912_samefol_inflected_pct": 84.5,
-    "exp913_prefix_s_w0_pct": 48.26
+    "exp913_prefix_s_w0_pct": 48.26,
+    "exp914_n_sandhi_buffer_prefixes": 4,
+    "exp915_sdy_antisym_delta_pp": 0.42,
+    "exp916_ms408_f3_sig_prev_prefs": 11
   }
 }
