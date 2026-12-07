@@ -434,6 +434,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (809, 812, "derived_from", "Exact f57v Ring-1 word inventory in f58r/v: 13/33 Ring-1 types cross into f58r/v led by ar (OR=2.67), okal (OR=5.12, p=2.8e-6), dal (OR=6.44, p=1.0e-5) with 91.5% D1(V:a) purity; f58r/v ranks #1 codex-wide (11.87%)"),
     (810, 813, "derived_from", "Direct astronomical & section test of otV/okV: ot-/ok- ALONE tracks 12-month Solar Declination (r=+0.592, p=0.0424) while prose ot- vs ok- dissociates massively (chi2=101.0, p=6.2e-21, Pharma 78.6% ok- vs Hand-1 Herbal_A 52.4% ot-)"),
     (811, 814, "synthesizes", "Strict len==5 exact-length-matched 108-entry volvelle & zero-shot OOV recall showdown: collapses Abjad Latin K108 to 56.0-58.7% while MS408 hits 93.3% CurB / 91.0% All, and MS408 OOV combinatorial recall hits 63.32% vs Abjad Celsus 29.95% (OR=4.04, p=3.68e-21) & Full Latin 16-18%"),
+    (813, 815, "derived_from", "Within-Hand-1 same-stem control: 27/31 (87.1%) shared stems flip ot-X (Herbal_A) -> ok-X (Pharma) (+28.0pp, CMH OR=4.09, p=5.31e-10, Wilc p=7.83e-5; 13/16 Pharma folios >50%, MW p=9.57e-5), isolating a 2nd productive same-stem prefix dial"),
+    (813, 816, "derived_from", "Complete 5-prefix (ot/ok/ch/sh/qo) x Zodiac 12m x 6-label x 5-prose map: ot- internal V:a alone tracks 12m Solar Declination (r=+0.698, p=0.0366); labels are 70-93% ot-/ok- (chi2=40.65, p=4.1e-3); prose chi2=1089.1 (p=9.0e-222)"),
+    (814, 817, "synthesizes", "815-Exp Milestone full-spectrum L=3..8 exact-length-matched 108-entry volvelle showdown & 1-sheet blueprint: MS408 CurB wins ALL 5 non-trivial lengths (L=4..8) on OOV recall (L6 30.9% vs Abjad 15.3%, p=2.78e-7; 8.4x-17.4x Latin at L=6..8) with 81.03% all-length blind Even coverage"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

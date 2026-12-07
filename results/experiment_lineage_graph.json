@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 814,
-  "n_edges": 1185,
+  "n_nodes": 817,
+  "n_edges": 1188,
   "status_counts": {
     "refuted": 43,
-    "supported": 671,
+    "supported": 674,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 943,
+    "derived_from": 945,
     "refutes": 19,
-    "synthesizes": 184,
+    "synthesizes": 185,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -27387,7 +27387,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp815",
+          "exp_num": 815,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp816",
+          "exp_num": 816,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp814",
@@ -27407,6 +27418,83 @@
         {
           "exp_id": "Exp811",
           "exp_num": 811,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp817",
+          "exp_num": 817,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp815",
+      "exp_num": 815,
+      "title": "Exp815_Within_Hand1_Pharma_ok_vs_HerbalA_ot_Same_Stem_Audit",
+      "headline": "Exp815 (Solid 1 — Track A): Within-Hand-1 Forensic Dissection of Pharma Prose 78.6% ok- vs Herbal_A 52.4% ot- (Same-Stem CMH & Folio Consistency)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 258",
+      "script": "src/exp815_within_hand1_pharma_ok_vs_herbalA_ot_same_stem_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp813",
+          "exp_num": 813,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp816",
+      "exp_num": 816,
+      "title": "Exp816_Five_Prefix_Families_x_Zodiac_12Month_and_6Diagram_Classes",
+      "headline": "Exp816 (Solid 2 — Track A): Complete 5-Prefix Family (ot-, ok-, ch-, sh-, qo-) x Zodiac 12-Month Solar Declination x 6 Diagram Classes x 5 Prose Sections Map",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/2)",
+      "figure": "Fig. 258",
+      "script": "src/exp816_five_prefix_families_x_zodiac_12month_and_6diagram_classes.py",
+      "parents": [
+        {
+          "exp_id": "Exp813",
+          "exp_num": 813,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp817",
+      "exp_num": 817,
+      "title": "Exp817_815Exp_Milestone_All_Lengths_L3_to_L8_108Entry_Volvelle_Blueprint",
+      "headline": "Exp817 (Core Bet — 815-Experiment Milestone, Track B): Full-Spectrum (L=3..8) Exact-Length-Matched 108-Entry Volvelle Showdown & Concrete 1-Sheet Blueprint",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 258",
+      "script": "src/exp817_815exp_milestone_all_lengths_l3_to_l8_108entry_volvelle_blueprint.py",
+      "parents": [
+        {
+          "exp_id": "Exp814",
+          "exp_num": 814,
           "relation": "synthesizes"
         }
       ],
@@ -38077,6 +38165,33 @@
       "target_num": 814,
       "relation": "synthesizes",
       "note": "Strict len==5 exact-length-matched 108-entry volvelle & zero-shot OOV recall showdown: collapses Abjad Latin K108 to 56.0-58.7% while MS408 hits 93.3% CurB / 91.0% All, and MS408 OOV combinatorial recall hits 63.32% vs Abjad Celsus 29.95% (OR=4.04, p=3.68e-21) & Full Latin 16-18%",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp813",
+      "target": "Exp815",
+      "source_num": 813,
+      "target_num": 815,
+      "relation": "derived_from",
+      "note": "Within-Hand-1 same-stem control: 27/31 (87.1%) shared stems flip ot-X (Herbal_A) -> ok-X (Pharma) (+28.0pp, CMH OR=4.09, p=5.31e-10, Wilc p=7.83e-5; 13/16 Pharma folios >50%, MW p=9.57e-5), isolating a 2nd productive same-stem prefix dial",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp813",
+      "target": "Exp816",
+      "source_num": 813,
+      "target_num": 816,
+      "relation": "derived_from",
+      "note": "Complete 5-prefix (ot/ok/ch/sh/qo) x Zodiac 12m x 6-label x 5-prose map: ot- internal V:a alone tracks 12m Solar Declination (r=+0.698, p=0.0366); labels are 70-93% ot-/ok- (chi2=40.65, p=4.1e-3); prose chi2=1089.1 (p=9.0e-222)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp814",
+      "target": "Exp817",
+      "source_num": 814,
+      "target_num": 817,
+      "relation": "synthesizes",
+      "note": "815-Exp Milestone full-spectrum L=3..8 exact-length-matched 108-entry volvelle showdown & 1-sheet blueprint: MS408 CurB wins ALL 5 non-trivial lengths (L=4..8) on OOV recall (L6 30.9% vs Abjad 15.3%, p=2.78e-7; 8.4x-17.4x Latin at L=6..8) with 81.03% all-length blind Even coverage",
       "evidence_source": "curated"
     }
   ]

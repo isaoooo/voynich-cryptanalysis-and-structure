@@ -830,6 +830,9 @@ from exp811_810exp_milestone_108entry_morpheme_volvelle_ms408_vs_natural_languag
 from exp812_f57v_ring1_shared_words_with_f58rv_and_codex_distribution import run_exp812
 from exp813_universal_otv_okv_paradigm_12month_solar_and_6label_test import run_exp813
 from exp814_length_matched_5char_volvelle_and_slot_independence_vs_abjad import run_exp814
+from exp815_within_hand1_pharma_ok_vs_herbalA_ot_same_stem_audit import run_exp815
+from exp816_five_prefix_families_x_zodiac_12month_and_6diagram_classes import run_exp816
+from exp817_815exp_milestone_all_lengths_l3_to_l8_108entry_volvelle_blueprint import run_exp817
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -839,7 +842,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.137.0 — 814 Experiments, 257 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.138.0 — 817 Experiments, 258 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1671,6 +1674,9 @@ def main():
     r812 = run_exp812()
     r813 = run_exp813()
     r814 = run_exp814()
+    r815 = run_exp815()
+    r816 = run_exp816()
+    r817 = run_exp817()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2695,6 +2701,9 @@ def main():
             "exp812_f57v_r1_va_pct": r812["shared_tokens_va_purity"]["va_pct"],
             "exp813_prose_ot_ok_chi2": r813["ot_vs_ok_dissociation"]["prose_chi2"],
             "exp814_len5_curB_oov_recall": r814["ms408_curB_vs_abjad_celsus_oov"]["ms408_oov_recall_pct"],
+            "exp815_hand1_ok_cmh_or": r815["same_stem_control"]["cmh_or"],
+            "exp816_ot_solar_r": r816["zodiac_12m_by_prefix"]["ot"]["va_vs_decl_r"],
+            "exp817_ms408_oov_wins_of_6": r817["summary"]["ms408_wins_oov_of_6"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1,0 +1,354 @@
+{
+  "experiment": "Exp817_815Exp_Milestone_All_Lengths_L3_to_L8_108Entry_Volvelle_Blueprint",
+  "spectrum_L3_to_L8": {
+    "MS408_CurrierB": {
+      "L3": {
+        "n_even": 940,
+        "k108_cov_pct": 98.09,
+        "oov_recall_pct": 68.97,
+        "oov_hits": 40,
+        "n_oov": 58
+      },
+      "L4": {
+        "n_even": 1500,
+        "k108_cov_pct": 97.8,
+        "oov_recall_pct": 76.43,
+        "oov_hits": 107,
+        "n_oov": 140
+      },
+      "L5": {
+        "n_even": 1500,
+        "k108_cov_pct": 94.47,
+        "oov_recall_pct": 66.52,
+        "oov_hits": 147,
+        "n_oov": 221
+      },
+      "L6": {
+        "n_even": 1500,
+        "k108_cov_pct": 82.67,
+        "oov_recall_pct": 30.87,
+        "oov_hits": 92,
+        "n_oov": 298
+      },
+      "L7": {
+        "n_even": 1440,
+        "k108_cov_pct": 69.38,
+        "oov_recall_pct": 18.32,
+        "oov_hits": 85,
+        "n_oov": 464
+      },
+      "L8": {
+        "n_even": 537,
+        "k108_cov_pct": 47.67,
+        "oov_recall_pct": 19.14,
+        "oov_hits": 62,
+        "n_oov": 324
+      }
+    },
+    "MS408_Prose_All": {
+      "L3": {
+        "n_even": 1500,
+        "k108_cov_pct": 99.73,
+        "oov_recall_pct": 94.94,
+        "oov_hits": 75,
+        "n_oov": 79
+      },
+      "L4": {
+        "n_even": 1500,
+        "k108_cov_pct": 97.27,
+        "oov_recall_pct": 76.1,
+        "oov_hits": 121,
+        "n_oov": 159
+      },
+      "L5": {
+        "n_even": 1500,
+        "k108_cov_pct": 89.93,
+        "oov_recall_pct": 51.33,
+        "oov_hits": 135,
+        "n_oov": 263
+      },
+      "L6": {
+        "n_even": 1500,
+        "k108_cov_pct": 76.8,
+        "oov_recall_pct": 26.89,
+        "oov_hits": 110,
+        "n_oov": 409
+      },
+      "L7": {
+        "n_even": 1500,
+        "k108_cov_pct": 62.33,
+        "oov_recall_pct": 16.3,
+        "oov_hits": 90,
+        "n_oov": 552
+      },
+      "L8": {
+        "n_even": 793,
+        "k108_cov_pct": 45.65,
+        "oov_recall_pct": 17.68,
+        "oov_hits": 84,
+        "n_oov": 475
+      }
+    },
+    "Abjad_Celsus_Lat": {
+      "L3": {
+        "n_even": 1500,
+        "k108_cov_pct": 100.0,
+        "oov_recall_pct": 100.0,
+        "oov_hits": 145,
+        "n_oov": 145
+      },
+      "L4": {
+        "n_even": 1500,
+        "k108_cov_pct": 83.87,
+        "oov_recall_pct": 62.54,
+        "oov_hits": 217,
+        "n_oov": 347
+      },
+      "L5": {
+        "n_even": 1500,
+        "k108_cov_pct": 54.73,
+        "oov_recall_pct": 30.46,
+        "oov_hits": 159,
+        "n_oov": 522
+      },
+      "L6": {
+        "n_even": 1500,
+        "k108_cov_pct": 44.47,
+        "oov_recall_pct": 15.29,
+        "oov_hits": 78,
+        "n_oov": 510
+      },
+      "L7": {
+        "n_even": 1347,
+        "k108_cov_pct": 45.29,
+        "oov_recall_pct": 13.43,
+        "oov_hits": 56,
+        "n_oov": 417
+      },
+      "L8": {
+        "n_even": 360,
+        "k108_cov_pct": 50.0,
+        "oov_recall_pct": 12.94,
+        "oov_hits": 22,
+        "n_oov": 170
+      }
+    },
+    "Old_Italian": {
+      "L3": {
+        "n_even": 1500,
+        "k108_cov_pct": 99.47,
+        "oov_recall_pct": 75.76,
+        "oov_hits": 25,
+        "n_oov": 33
+      },
+      "L4": {
+        "n_even": 1500,
+        "k108_cov_pct": 86.73,
+        "oov_recall_pct": 54.08,
+        "oov_hits": 106,
+        "n_oov": 196
+      },
+      "L5": {
+        "n_even": 1500,
+        "k108_cov_pct": 59.8,
+        "oov_recall_pct": 21.3,
+        "oov_hits": 85,
+        "n_oov": 399
+      },
+      "L6": {
+        "n_even": 1500,
+        "k108_cov_pct": 42.4,
+        "oov_recall_pct": 5.5,
+        "oov_hits": 29,
+        "n_oov": 527
+      },
+      "L7": {
+        "n_even": 1500,
+        "k108_cov_pct": 31.93,
+        "oov_recall_pct": 2.43,
+        "oov_hits": 16,
+        "n_oov": 658
+      },
+      "L8": {
+        "n_even": 1500,
+        "k108_cov_pct": 25.8,
+        "oov_recall_pct": 2.3,
+        "oov_hits": 17,
+        "n_oov": 740
+      }
+    },
+    "Latin_Celsus": {
+      "L3": {
+        "n_even": 1500,
+        "k108_cov_pct": 99.73,
+        "oov_recall_pct": 86.67,
+        "oov_hits": 26,
+        "n_oov": 30
+      },
+      "L4": {
+        "n_even": 1500,
+        "k108_cov_pct": 90.8,
+        "oov_recall_pct": 31.31,
+        "oov_hits": 31,
+        "n_oov": 99
+      },
+      "L5": {
+        "n_even": 1500,
+        "k108_cov_pct": 63.87,
+        "oov_recall_pct": 14.34,
+        "oov_hits": 35,
+        "n_oov": 244
+      },
+      "L6": {
+        "n_even": 1500,
+        "k108_cov_pct": 49.93,
+        "oov_recall_pct": 3.66,
+        "oov_hits": 13,
+        "n_oov": 355
+      },
+      "L7": {
+        "n_even": 1500,
+        "k108_cov_pct": 36.0,
+        "oov_recall_pct": 1.58,
+        "oov_hits": 7,
+        "n_oov": 444
+      },
+      "L8": {
+        "n_even": 1500,
+        "k108_cov_pct": 31.47,
+        "oov_recall_pct": 1.09,
+        "oov_hits": 6,
+        "n_oov": 552
+      }
+    }
+  },
+  "summary": {
+    "ms408_wins_k108_of_6": 4,
+    "ms408_wins_oov_of_6": 5,
+    "L6_ms408_oov_pct": 30.87,
+    "L6_abjad_oov_pct": 15.29,
+    "L6_oov_or": 2.473,
+    "L6_oov_p": 2.7782243610920037e-07
+  },
+  "concrete_108entry_blueprint": {
+    "ring1_18_prefixes": [
+      "",
+      "c",
+      "o",
+      "q",
+      "ch",
+      "qo",
+      "s",
+      "d",
+      "qok",
+      "sh",
+      "che",
+      "ok",
+      "ot",
+      "da",
+      "y",
+      "she",
+      "k",
+      "a"
+    ],
+    "ring2_72_stems": [
+      "a",
+      "o",
+      "e",
+      "i",
+      "d",
+      "t",
+      "l",
+      "k",
+      "ch",
+      "s",
+      "h",
+      "ta",
+      "ck",
+      "da",
+      "c",
+      "ee",
+      "r",
+      "y",
+      "te",
+      "lch",
+      "pch",
+      "ra",
+      "ct",
+      "tch",
+      "lk",
+      "lke",
+      "lka",
+      "tc",
+      "sh",
+      "che",
+      "ka",
+      "oda",
+      "eo",
+      "ai",
+      "ot",
+      "ok",
+      "th",
+      "p",
+      "ke",
+      "la",
+      "al",
+      "lc",
+      "ol",
+      "od",
+      "pc",
+      "lsh",
+      "ek",
+      "ed",
+      "ckh",
+      "she",
+      "lche",
+      "ii",
+      "fch",
+      "q",
+      "lo",
+      "eeo",
+      "to",
+      "eda",
+      "kh",
+      "cth",
+      "oka",
+      "ls",
+      "tsh",
+      "the",
+      "ea",
+      "ock",
+      "cho",
+      "cha",
+      "pche",
+      "or",
+      "kch",
+      "ar"
+    ],
+    "ring3_18_suffixes": [
+      "",
+      "y",
+      "n",
+      "in",
+      "l",
+      "r",
+      "dy",
+      "iin",
+      "ey",
+      "edy",
+      "hy",
+      "ol",
+      "ar",
+      "o",
+      "or",
+      "hey",
+      "m",
+      "s"
+    ],
+    "total_entries": 108,
+    "blind_even_all_len_cov_pct": 81.03,
+    "blind_even_all_len_oov_recall_pct": 24.09,
+    "oov_hits": 730,
+    "n_oov": 3030
+  }
+}

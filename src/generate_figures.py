@@ -23120,6 +23120,88 @@ def build_fig257_exp812_814(r812: dict, r813: dict, r814: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig258_exp815_817(r815: dict, r816: dict, r817: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 258 (815-Experiment Milestone): Within-Hand-1 Same-Stem ot-X -> ok-X Pharma Flip (Exp815), 5-Prefix x Zodiac x 6-Label Map (Exp816) & Full-Spectrum L=3..8 108-Entry Volvelle Blueprint (Exp817)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 258 (815-Exp Milestone) — Same-Stem ok- Flip (Exp815), 5-Prefix Map (Exp816) &amp; L=3..8 Volvelle Blueprint (Exp817)</text>')
+    lines.append('  <text x="28" y="53" class="note">Hand-1 Pharma flips 87.1% of exact same stems ot-X -&gt; ok-X (CMH OR=4.09, p=5.3e-10); Labels are 70-93% ot-/ok-; MS 408 wins 5/6 lengths (L=4..8) on OOV Volvelle recall!</text>')
+
+    # Panel A (Top-Left): Exp815 Within-Hand-1 Same-Stem ot-X -> ok-X Flip in Pharma
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp815: Within-Hand-1 Same-Stem ot-X -&gt; ok-X Flip (87.1%)</text>')
+    ax0 = 140.0
+    sc = r815["same_stem_control"]
+    fc = r815["folio_consistency"]
+    a_rows = [
+        ("Same-Stem CMH", sc["pos_pct"], f"{sc['n_pos']}/{sc['n_nz']} ({sc['pos_pct']:.1f}%) +{sc['mean_delta_ok_pp']:.1f}pp | CMH OR={sc['cmh_or']:.2f} (p={sc['cmh_p']:.1e})", "#059669"),
+        ("X=eol / eey", 86.1, "okeol 86.1% vs 53.8% (+32.3pp) | okeey 82.1% vs 50.0% (+32.1pp)", "#0284c7"),
+        ("X=ol / chol", 73.9, "okol 73.9% vs 42.3% (+31.6pp) | okchol 66.7% vs 21.9% (+44.8pp)", "#7c3aed"),
+        ("Folio Consist.", fc["pharma_mean_ok_pct"], f"13/16 Pharma fols &gt;50% (mean {fc['pharma_mean_ok_pct']:.1f}% vs HA {fc['herbalA_mean_ok_pct']:.1f}%, p={fc['mw_p']:.1e})", "#d97706"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 30
+        bw = min(max((val / 100.0) * 84.0, 10.0), 84.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">Productive 2nd dial: same Hand-1 stems flip ot-X (Herbal_A) -&gt; ok-X (Pharma/@Lc)!</text>')
+
+    # Panel B (Bottom-Left): Exp816 5-Prefix Family Map Across Zodiac, 6 Labels & 5 Prose Sections
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp816: 5-Prefix Map (Labels p=4.1e-3, Prose p=9.0e-222)</text>')
+    bx0 = 148.0
+    lp = r816["labels_6x5"]["profiles_pct"]
+    sp = r816["prose_5x5"]["profiles_pct"]
+    zo = r816["zodiac_12m_by_prefix"]["ot"]
+    b_rows = [
+        ("ot- Solar Decl", zo["va_vs_decl_r"] * 100.0, f"ot- internal V:a vs 12m Solar Decl r={zo['va_vs_decl_r']:+.3f} (p={zo['va_vs_decl_p']:.4f})", "#059669"),
+        ("@Lc / @Ln Jars", lp["Lc"]["ok"], f"ok- peaks in @Lc Jars ({lp['Lc']['ok']:.0f}%) &amp; @Ln ({lp['Ln']['ok']:.0f}%) | qo- = 0-7%", "#7c3aed"),
+        ("@Lt / @Lz / @Ls", lp["Lt"]["ot"], f"ot- leads @Lt ({lp['Lt']['ot']:.0f}%), @Lz ({lp['Lz']['ot']:.0f}%) &amp; @Ls ({lp['Ls']['ot']:.0f}%) | 70-93% ot/ok", "#0284c7"),
+        ("Prose Leaders", sp["Balneo"]["qo"], f"Balneo qo-={sp['Balneo']['qo']:.1f}% | HA ch-={sp['Herbal_A']['ch']:.1f}% | Pharma/HB ok-={sp['Pharma']['ok']:.1f}%", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((rv / 100.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#0284c7">Diagram labels are 70-93% ot-/ok-; prose divides into ch- (HA), ok- (P), qo- (Bal).</text>')
+
+    # Panel C (Right): Exp817 Full-Spectrum L=3..8 Zero-Shot OOV Combinatorial Recall
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp817 (815-Exp): L=3..8 Zero-Shot OOV Volvelle Recall</text>')
+    cx0 = 560.0
+    sp17 = r817["spectrum_L3_to_L8"]
+    for idx, L in enumerate([4, 5, 6, 7, 8]):
+        yc = 118 + idx * 35
+        lk = f"L{L}"
+        ms_o = sp17["MS408_CurrierB"][lk]["oov_recall_pct"]
+        ab_o = sp17["Abjad_Celsus_Lat"][lk]["oov_recall_pct"]
+        la_o = sp17["Latin_Celsus"][lk]["oov_recall_pct"]
+        ms_k = sp17["MS408_CurrierB"][lk]["k108_cov_pct"]
+        bw = min(max((ms_o / 100.0) * 95.0, 10.0), 95.0)
+        txt = f"MS408={ms_o:4.1f}% (K108 {ms_k:4.1f}%) | Abj={ab_o:4.1f}% | Lat={la_o:4.1f}%"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">len == {L}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="302" x2="882" y2="302" stroke="#cbd5e1" stroke-width="1"/>')
+    bp = r817["concrete_108entry_blueprint"]
+    lines.append('  <text x="482" y="328" class="subtitle" style="font-size:8.6px">815-Experiment Milestone Verdict (Track A + Track B):</text>')
+    lines.append('  <text x="482" y="354" class="val" style="font-size:7.1px;fill:#059669">• MS 408 wins ALL 5 non-trivial lengths (L=4..8) on OOV</text>')
+    lines.append('  <text x="482" y="372" class="axis" style="font-size:7.1px;fill:#1e293b">  Volvelle Recall (L=6: 30.9% vs Abjad 15.3%, p=2.8e-7;</text>')
+    lines.append('  <text x="482" y="390" class="axis" style="font-size:7.1px;fill:#1e293b">  8.4x to 17.4x higher than Latin at L=6..8!).</text>')
+    lines.append(f'  <text x="482" y="414" class="val" style="font-size:7.1px;fill:#0284c7">• 1-Sheet 108-Entry Blueprint: {bp["blind_even_all_len_cov_pct"]:.1f}% blind Even cov &amp;</text>')
+    lines.append(f'  <text x="482" y="432" class="axis" style="font-size:7.1px;fill:#1e293b">  {bp["blind_even_all_len_oov_recall_pct"]:.1f}% ({bp["oov_hits"]}/{bp["n_oov"]}) all-length unseen OOV recall!</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 817 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.138.0 (815-Exp Milestone, Exp815-817): Hand-1 ot-&gt;ok 87.1% CMH p=5.3e-10; 5-Prefix map; L=4..8 Volvelle 5/5 OOV win.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -23923,6 +24005,9 @@ def generate_figures() -> list[Path]:
     r812 = json.loads((RESULTS_DIR / "exp812_f57v_ring1_shared_words_with_f58rv_and_codex_distribution.json").read_text(encoding="utf-8"))
     r813 = json.loads((RESULTS_DIR / "exp813_universal_otv_okv_paradigm_12month_solar_and_6label_test.json").read_text(encoding="utf-8"))
     r814 = json.loads((RESULTS_DIR / "exp814_length_matched_5char_volvelle_and_slot_independence_vs_abjad.json").read_text(encoding="utf-8"))
+    r815 = json.loads((RESULTS_DIR / "exp815_within_hand1_pharma_ok_vs_herbalA_ot_same_stem_audit.json").read_text(encoding="utf-8"))
+    r816 = json.loads((RESULTS_DIR / "exp816_five_prefix_families_x_zodiac_12month_and_6diagram_classes.json").read_text(encoding="utf-8"))
+    r817 = json.loads((RESULTS_DIR / "exp817_815exp_milestone_all_lengths_l3_to_l8_108entry_volvelle_blueprint.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -24182,6 +24267,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig255_exp806_808_255fig_milestone_f58rv_bridge_samebase_flip_and_morpheme_volvelle.svg", build_fig255_exp806_808(r806, r807, r808)),
         (FIGURES_DIR / "fig256_exp809_811_810exp_milestone_f57v_r1_flippers_and_volvelle_showdown.svg", build_fig256_exp809_811(r809, r810, r811)),
         (FIGURES_DIR / "fig257_exp812_814_f57v_r1_words_otok_pharma_and_len5_volvelle_oov.svg", build_fig257_exp812_814(r812, r813, r814)),
+        (FIGURES_DIR / "fig258_exp815_817_815exp_milestone_ok_flip_5prefix_and_l3_8_volvelle_blueprint.svg", build_fig258_exp815_817(r815, r816, r817)),
     ]
     written = []
     for path, content in outputs:

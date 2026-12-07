@@ -1,0 +1,133 @@
+{
+  "experiment": "Exp816_Five_Prefix_Families_x_Zodiac_12Month_and_6Diagram_Classes",
+  "zodiac_12m_by_prefix": {
+    "ot": {
+      "share_vs_decl_r": 0.2211,
+      "share_vs_decl_p": 0.4899204476475655,
+      "va_n_folios": 9,
+      "va_vs_decl_r": 0.6978,
+      "va_vs_decl_p": 0.03660909022930978
+    },
+    "ok": {
+      "share_vs_decl_r": -0.4288,
+      "share_vs_decl_p": 0.16423237225040987,
+      "va_n_folios": 10,
+      "va_vs_decl_r": 0.4939,
+      "va_vs_decl_p": 0.14684472726313522
+    },
+    "ch": {
+      "share_vs_decl_r": 0.1021,
+      "share_vs_decl_p": 0.7521681045024907,
+      "va_n_folios": 3,
+      "va_vs_decl_r": 0.0,
+      "va_vs_decl_p": 1.0
+    },
+    "sh": {
+      "share_vs_decl_r": 0.1856,
+      "share_vs_decl_p": 0.5636871703655363,
+      "va_n_folios": 0,
+      "va_vs_decl_r": 0.0,
+      "va_vs_decl_p": 1.0
+    },
+    "qo": {
+      "share_vs_decl_r": -0.4821,
+      "share_vs_decl_p": 0.11248863621863751,
+      "va_n_folios": 0,
+      "va_vs_decl_r": 0.0,
+      "va_vs_decl_p": 1.0
+    }
+  },
+  "labels_6x5": {
+    "n_tokens": 394,
+    "chi2": 40.65,
+    "p": 0.004124239441656378,
+    "cramers_v": 0.161,
+    "profiles_pct": {
+      "Lc": {
+        "ot": 33.3,
+        "ok": 60.0,
+        "ch": 6.7,
+        "sh": 0.0,
+        "qo": 0.0
+      },
+      "Lf": {
+        "ot": 38.2,
+        "ok": 31.5,
+        "ch": 27.0,
+        "sh": 3.4,
+        "qo": 0.0
+      },
+      "Lz": {
+        "ot": 43.7,
+        "ok": 40.5,
+        "ch": 11.1,
+        "sh": 4.2,
+        "qo": 0.5
+      },
+      "Ls": {
+        "ot": 42.9,
+        "ok": 33.3,
+        "ch": 16.7,
+        "sh": 4.8,
+        "qo": 2.4
+      },
+      "Lt": {
+        "ot": 51.7,
+        "ok": 37.9,
+        "ch": 3.4,
+        "sh": 3.4,
+        "qo": 3.4
+      },
+      "Ln": {
+        "ot": 27.6,
+        "ok": 58.6,
+        "ch": 0.0,
+        "sh": 6.9,
+        "qo": 6.9
+      }
+    }
+  },
+  "prose_5x5": {
+    "n_tokens": 16165,
+    "chi2": 1089.13,
+    "p": 8.972020169620729e-222,
+    "cramers_v": 0.13,
+    "profiles_pct": {
+      "Herbal_A": {
+        "ot": 9.2,
+        "ok": 8.3,
+        "ch": 43.8,
+        "sh": 19.7,
+        "qo": 19.0
+      },
+      "Pharma": {
+        "ot": 4.7,
+        "ok": 17.0,
+        "ch": 37.6,
+        "sh": 16.2,
+        "qo": 24.6
+      },
+      "Herbal_B": {
+        "ot": 10.5,
+        "ok": 17.5,
+        "ch": 35.4,
+        "sh": 16.2,
+        "qo": 20.3
+      },
+      "Balneo": {
+        "ot": 7.6,
+        "ok": 8.3,
+        "ch": 20.9,
+        "sh": 19.7,
+        "qo": 43.5
+      },
+      "Stars": {
+        "ot": 13.3,
+        "ok": 12.9,
+        "ch": 29.8,
+        "sh": 13.6,
+        "qo": 30.5
+      }
+    }
+  }
+}

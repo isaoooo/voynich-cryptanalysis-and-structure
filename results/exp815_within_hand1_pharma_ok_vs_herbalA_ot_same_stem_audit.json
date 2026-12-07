@@ -1,0 +1,109 @@
+{
+  "experiment": "Exp815_Within_Hand1_Pharma_ok_vs_HerbalA_ot_Same_Stem_Audit",
+  "pooled_hand1": {
+    "pharma_ok_pct": 78.5,
+    "herbalA_ok_pct": 47.5,
+    "or": 4.05,
+    "p": 1.7369147698804533e-17
+  },
+  "same_stem_control": {
+    "n_shared_x": 39,
+    "n_pos": 27,
+    "n_nz": 31,
+    "pos_pct": 87.1,
+    "mean_delta_ok_pp": 27.98,
+    "cmh_or": 4.087,
+    "cmh_p": 5.310449857631738e-10,
+    "wilcoxon_p": 7.831096480613444e-05,
+    "top8_shared_x": [
+      {
+        "stem_X": "y",
+        "ph_ok": 5,
+        "ph_ot": 1,
+        "ha_ok": 35,
+        "ha_ot": 39,
+        "ph_ok_pct": 83.3,
+        "ha_ok_pct": 47.3,
+        "delta_ok_pp": 36.0
+      },
+      {
+        "stem_X": "ol",
+        "ph_ok": 17,
+        "ph_ot": 6,
+        "ha_ok": 22,
+        "ha_ot": 30,
+        "ph_ok_pct": 73.9,
+        "ha_ok_pct": 42.3,
+        "delta_ok_pp": 31.6
+      },
+      {
+        "stem_X": "aiin",
+        "ph_ok": 4,
+        "ph_ot": 3,
+        "ha_ok": 28,
+        "ha_ot": 26,
+        "ph_ok_pct": 57.1,
+        "ha_ok_pct": 51.9,
+        "delta_ok_pp": 5.3
+      },
+      {
+        "stem_X": "eol",
+        "ph_ok": 31,
+        "ph_ot": 5,
+        "ha_ok": 7,
+        "ha_ot": 6,
+        "ph_ok_pct": 86.1,
+        "ha_ok_pct": 53.8,
+        "delta_ok_pp": 32.3
+      },
+      {
+        "stem_X": "eey",
+        "ph_ok": 23,
+        "ph_ot": 5,
+        "ha_ok": 7,
+        "ha_ot": 7,
+        "ph_ok_pct": 82.1,
+        "ha_ok_pct": 50.0,
+        "delta_ok_pp": 32.1
+      },
+      {
+        "stem_X": "chy",
+        "ph_ok": 1,
+        "ph_ot": 0,
+        "ha_ok": 12,
+        "ha_ot": 28,
+        "ph_ok_pct": 100.0,
+        "ha_ok_pct": 30.0,
+        "delta_ok_pp": 70.0
+      },
+      {
+        "stem_X": "chol",
+        "ph_ok": 4,
+        "ph_ot": 2,
+        "ha_ok": 7,
+        "ha_ot": 25,
+        "ph_ok_pct": 66.7,
+        "ha_ok_pct": 21.9,
+        "delta_ok_pp": 44.8
+      },
+      {
+        "stem_X": "al",
+        "ph_ok": 5,
+        "ph_ot": 3,
+        "ha_ok": 16,
+        "ha_ot": 10,
+        "ph_ok_pct": 62.5,
+        "ha_ok_pct": 61.5,
+        "delta_ok_pp": 1.0
+      }
+    ]
+  },
+  "folio_consistency": {
+    "n_pharma_folios": 16,
+    "n_pharma_gt50": 13,
+    "pharma_mean_ok_pct": 71.3,
+    "n_herbalA_folios": 80,
+    "herbalA_mean_ok_pct": 46.9,
+    "mw_p": 9.574796507096265e-05
+  }
+}

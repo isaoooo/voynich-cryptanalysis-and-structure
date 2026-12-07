@@ -762,6 +762,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r812 = load("exp812_f57v_ring1_shared_words_with_f58rv_and_codex_distribution.json")
     r813 = load("exp813_universal_otv_okv_paradigm_12month_solar_and_6label_test.json")
     r814 = load("exp814_length_matched_5char_volvelle_and_slot_independence_vs_abjad.json")
+    r815 = load("exp815_within_hand1_pharma_ok_vs_herbalA_ot_same_stem_audit.json")
+    r816 = load("exp816_five_prefix_families_x_zodiac_12month_and_6diagram_classes.json")
+    r817 = load("exp817_815exp_milestone_all_lengths_l3_to_l8_108entry_volvelle_blueprint.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2184,6 +2187,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp813_ot_vs_ok_5prose_sections_chi2", "positive_claim", float(r813["ot_vs_ok_dissociation"]["prose_p"])),
         ("exp813_ot_vs_ok_6labels_null", "null_control", float(r813["ot_vs_ok_dissociation"]["labels_p"])),
         ("exp814_len5_oov_volvelle_ms408_vs_abjad_fisher", "positive_claim", float(r814["ms408_curB_vs_abjad_celsus_oov"]["p"])),
+        ("exp815_hand1_pharma_vs_herbalA_same_stem_ok_cmh", "positive_claim", float(r815["same_stem_control"]["cmh_p"])),
+        ("exp815_hand1_pharma_vs_herbalA_folio_ok_mw", "positive_claim", float(r815["folio_consistency"]["mw_p"])),
+        ("exp816_ot_internal_va_zodiac_12m_solar_spearman", "positive_claim", float(r816["zodiac_12m_by_prefix"]["ot"]["va_vs_decl_p"])),
+        ("exp816_6labels_x_5prefixes_chi2", "positive_claim", float(r816["labels_6x5"]["p"])),
+        ("exp817_len6_oov_volvelle_ms408_vs_abjad_fisher", "positive_claim", float(r817["summary"]["L6_oov_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

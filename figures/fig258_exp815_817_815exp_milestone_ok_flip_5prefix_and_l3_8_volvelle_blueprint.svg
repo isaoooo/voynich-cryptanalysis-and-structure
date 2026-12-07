@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 258 (815-Experiment Milestone): Within-Hand-1 Same-Stem ot-X -&gt; ok-X Pharma Flip (Exp815), 5-Prefix x Zodiac x 6-Label Map (Exp816) &amp; Full-Spectrum L=3..8 108-Entry Volvelle Blueprint (Exp817)">
+  <title>Figure 258 (815-Experiment Milestone): Within-Hand-1 Same-Stem ot-X -&gt; ok-X Pharma Flip (Exp815), 5-Prefix x Zodiac x 6-Label Map (Exp816) &amp; Full-Spectrum L=3..8 108-Entry Volvelle Blueprint (Exp817)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 258 (815-Exp Milestone) — Same-Stem ok- Flip (Exp815), 5-Prefix Map (Exp816) &amp; L=3..8 Volvelle Blueprint (Exp817)</text>
+  <text x="28" y="53" class="note">Hand-1 Pharma flips 87.1% of exact same stems ot-X -&gt; ok-X (CMH OR=4.09, p=5.3e-10); Labels are 70-93% ot-/ok-; MS 408 wins 5/6 lengths (L=4..8) on OOV Volvelle recall!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp815: Within-Hand-1 Same-Stem ot-X -&gt; ok-X Flip (87.1%)</text>
+  <text x="132.0" y="120" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Same-Stem CMH</text>
+  <rect x="140.0" y="111" width="73.2" height="10" rx="2" fill="#059669"/>
+  <text x="218.2" y="120" class="val" style="font-size:6.0px">27/31 (87.1%) +28.0pp | CMH OR=4.09 (p=5.3e-10)</text>
+  <text x="132.0" y="150" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">X=eol / eey</text>
+  <rect x="140.0" y="141" width="72.3" height="10" rx="2" fill="#0284c7"/>
+  <text x="217.3" y="150" class="val" style="font-size:6.0px">okeol 86.1% vs 53.8% (+32.3pp) | okeey 82.1% vs 50.0% (+32.1pp)</text>
+  <text x="132.0" y="180" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">X=ol / chol</text>
+  <rect x="140.0" y="171" width="62.1" height="10" rx="2" fill="#7c3aed"/>
+  <text x="207.1" y="180" class="val" style="font-size:6.0px">okol 73.9% vs 42.3% (+31.6pp) | okchol 66.7% vs 21.9% (+44.8pp)</text>
+  <text x="132.0" y="210" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Folio Consist.</text>
+  <rect x="140.0" y="201" width="59.9" height="10" rx="2" fill="#d97706"/>
+  <text x="204.9" y="210" class="val" style="font-size:6.0px">13/16 Pharma fols &amp;gt;50% (mean 71.3% vs HA 46.9%, p=9.6e-05)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">Productive 2nd dial: same Hand-1 stems flip ot-X (Herbal_A) -&gt; ok-X (Pharma/@Lc)!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp816: 5-Prefix Map (Labels p=4.1e-3, Prose p=9.0e-222)</text>
+  <text x="140.0" y="328" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">ot- Solar Decl</text>
+  <rect x="148.0" y="319" width="55.8" height="10" rx="2" fill="#059669"/>
+  <text x="208.8" y="328" class="val" style="font-size:6.0px">ot- internal V:a vs 12m Solar Decl r=+0.698 (p=0.0366)</text>
+  <text x="140.0" y="358" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">@Lc / @Ln Jars</text>
+  <rect x="148.0" y="349" width="48.0" height="10" rx="2" fill="#7c3aed"/>
+  <text x="201.0" y="358" class="val" style="font-size:6.0px">ok- peaks in @Lc Jars (60%) &amp;amp; @Ln (59%) | qo- = 0-7%</text>
+  <text x="140.0" y="388" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">@Lt / @Lz / @Ls</text>
+  <rect x="148.0" y="379" width="41.4" height="10" rx="2" fill="#0284c7"/>
+  <text x="194.4" y="388" class="val" style="font-size:6.0px">ot- leads @Lt (52%), @Lz (44%) &amp;amp; @Ls (43%) | 70-93% ot/ok</text>
+  <text x="140.0" y="418" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Prose Leaders</text>
+  <rect x="148.0" y="409" width="34.8" height="10" rx="2" fill="#d97706"/>
+  <text x="187.8" y="418" class="val" style="font-size:6.0px">Balneo qo-=43.5% | HA ch-=43.8% | Pharma/HB ok-=17.0%</text>
+  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#0284c7">Diagram labels are 70-93% ot-/ok-; prose divides into ch- (HA), ok- (P), qo- (Bal).</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp817 (815-Exp): L=3..8 Zero-Shot OOV Volvelle Recall</text>
+  <text x="552.0" y="122" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">len == 4</text>
+  <rect x="560.0" y="113" width="72.6" height="10" rx="2" fill="#059669"/>
+  <text x="637.6" y="122" class="val" style="font-size:6.0px">MS408=76.4% (K108 97.8%) | Abj=62.5% | Lat=31.3%</text>
+  <text x="552.0" y="157" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">len == 5</text>
+  <rect x="560.0" y="148" width="63.2" height="10" rx="2" fill="#059669"/>
+  <text x="628.2" y="157" class="val" style="font-size:6.0px">MS408=66.5% (K108 94.5%) | Abj=30.5% | Lat=14.3%</text>
+  <text x="552.0" y="192" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">len == 6</text>
+  <rect x="560.0" y="183" width="29.3" height="10" rx="2" fill="#059669"/>
+  <text x="594.3" y="192" class="val" style="font-size:6.0px">MS408=30.9% (K108 82.7%) | Abj=15.3% | Lat= 3.7%</text>
+  <text x="552.0" y="227" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">len == 7</text>
+  <rect x="560.0" y="218" width="17.4" height="10" rx="2" fill="#059669"/>
+  <text x="582.4" y="227" class="val" style="font-size:6.0px">MS408=18.3% (K108 69.4%) | Abj=13.4% | Lat= 1.6%</text>
+  <text x="552.0" y="262" text-anchor="end" class="axis" style="font-size:7.0px;fill:#1e293b">len == 8</text>
+  <rect x="560.0" y="253" width="18.2" height="10" rx="2" fill="#059669"/>
+  <text x="583.2" y="262" class="val" style="font-size:6.0px">MS408=19.1% (K108 47.7%) | Abj=12.9% | Lat= 1.1%</text>
+  <line x1="480" y1="302" x2="882" y2="302" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="328" class="subtitle" style="font-size:8.6px">815-Experiment Milestone Verdict (Track A + Track B):</text>
+  <text x="482" y="354" class="val" style="font-size:7.1px;fill:#059669">• MS 408 wins ALL 5 non-trivial lengths (L=4..8) on OOV</text>
+  <text x="482" y="372" class="axis" style="font-size:7.1px;fill:#1e293b">  Volvelle Recall (L=6: 30.9% vs Abjad 15.3%, p=2.8e-7;</text>
+  <text x="482" y="390" class="axis" style="font-size:7.1px;fill:#1e293b">  8.4x to 17.4x higher than Latin at L=6..8!).</text>
+  <text x="482" y="414" class="val" style="font-size:7.1px;fill:#0284c7">• 1-Sheet 108-Entry Blueprint: 81.0% blind Even cov &amp;</text>
+  <text x="482" y="432" class="axis" style="font-size:7.1px;fill:#1e293b">  24.1% (730/3030) all-length unseen OOV recall!</text>
+  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 817 experiments.</text>
+  <text x="28" y="498" class="note">v15.138.0 (815-Exp Milestone, Exp815-817): Hand-1 ot-&gt;ok 87.1% CMH p=5.3e-10; 5-Prefix map; L=4..8 Volvelle 5/5 OOV win.</text>
+</svg>

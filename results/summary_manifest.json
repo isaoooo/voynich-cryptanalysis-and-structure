@@ -1,5 +1,5 @@
 {
-  "version": "15.137.0",
+  "version": "15.138.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1002,6 +1002,9 @@
     "exp811_ms408_k108_cov": 81.88,
     "exp812_f57v_r1_va_pct": 91.5,
     "exp813_prose_ot_ok_chi2": 100.95,
-    "exp814_len5_curB_oov_recall": 63.32
+    "exp814_len5_curB_oov_recall": 63.32,
+    "exp815_hand1_ok_cmh_or": 4.088,
+    "exp816_ot_solar_r": 0.698,
+    "exp817_ms408_oov_wins_of_6": 5
   }
 }

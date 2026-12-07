@@ -692,6 +692,9 @@ def sync_paper_numbers() -> Path:
     r812 = load("exp812_f57v_ring1_shared_words_with_f58rv_and_codex_distribution.json")
     r813 = load("exp813_universal_otv_okv_paradigm_12month_solar_and_6label_test.json")
     r814 = load("exp814_length_matched_5char_volvelle_and_slot_independence_vs_abjad.json")
+    r815 = load("exp815_within_hand1_pharma_ok_vs_herbalA_ot_same_stem_audit.json")
+    r816 = load("exp816_five_prefix_families_x_zodiac_12month_and_6diagram_classes.json")
+    r817 = load("exp817_815exp_milestone_all_lengths_l3_to_l8_108entry_volvelle_blueprint.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1551,6 +1554,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightOneTwoVaPct}}{{{r812['shared_tokens_va_purity']['va_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpEightOneThreeChiSq}}{{{r813['ot_vs_ok_dissociation']['prose_chi2']:.1f}}}",
         f"\\newcommand{{\\ExpEightOneFourOovRec}}{{{r814['ms408_curB_vs_abjad_celsus_oov']['ms408_oov_recall_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpEightOneFiveCmhOr}}{{{r815['same_stem_control']['cmh_or']:.2f}}}",
+        f"\\newcommand{{\\ExpEightOneSixOtSolR}}{{{r816['zodiac_12m_by_prefix']['ot']['va_vs_decl_r']:+.3f}}}",
+        f"\\newcommand{{\\ExpEightOneSevenOovW}}{{{r817['summary']['ms408_wins_oov_of_6']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)
