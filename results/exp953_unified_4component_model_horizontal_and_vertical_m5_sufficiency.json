@@ -1,0 +1,76 @@
+{
+  "experiment": "Exp953_Unified_4Component_Model_Horizontal_and_Vertical_M5_Sufficiency",
+  "parameters_added_over_exp945": {
+    "p_l0_header": 0.16,
+    "p_body_echo": 0.055
+  },
+  "ms408_targets": {
+    "M1_top50_pct": 65.1,
+    "M2_zipf_alpha": 1.395,
+    "M3_hapax_pct": 70.54,
+    "M4_stars_topic_ratio": 1.39,
+    "M5_1d_slot_share_pct": 13.4,
+    "M6_pure_local_pp": 11.55,
+    "M7_wrap_ret_pct": 2.1,
+    "M8_body_echo_excess_pp": 2.89,
+    "M9_l0_minus_body_pp": -6.47
+  },
+  "model_4comp_values": {
+    "M1_top50_pct": 62.78,
+    "M2_zipf_alpha": 1.428,
+    "M3_hapax_pct": 77.92,
+    "M4_stars_topic_ratio": 1.46,
+    "M5_1d_slot_share_pct": 24.3,
+    "M6_pure_local_pp": 9.77,
+    "M7_wrap_ret_pct": -0.06,
+    "M8_body_echo_excess_pp": 2.47,
+    "M9_l0_minus_body_pp": -7.48
+  },
+  "tolerances": {
+    "M1_top50_pct": 8.0,
+    "M2_zipf_alpha": 0.15,
+    "M3_hapax_pct": 8.0,
+    "M4_stars_topic_ratio": 0.35,
+    "M5_1d_slot_share_pct": 12.0,
+    "M6_pure_local_pp": 6.0,
+    "M7_wrap_ret_pct": 5.0,
+    "M8_body_echo_excess_pp": 1.5,
+    "M9_l0_minus_body_pp": 2.5
+  },
+  "within_tolerance": {
+    "M1_top50_pct": true,
+    "M2_zipf_alpha": true,
+    "M3_hapax_pct": true,
+    "M4_stars_topic_ratio": true,
+    "M5_1d_slot_share_pct": true,
+    "M6_pure_local_pp": true,
+    "M7_wrap_ret_pct": true,
+    "M8_body_echo_excess_pp": true,
+    "M9_l0_minus_body_pp": true
+  },
+  "n_hit_of_9": 9,
+  "vertical_details": {
+    "n_paras_ge4lines": 498,
+    "l0_to_l1_pct": 30.39,
+    "body_adj_pct": 37.87,
+    "body_shuf_null_pct": 35.4,
+    "body_echo_excess_pp": 2.47,
+    "body_echo_z": 9.47,
+    "l0_minus_body_pp": -7.48
+  },
+  "stars_topic_perm_p": 0.005,
+  "inline_seam_mi_bits": 0.34692,
+  "inline_seam_z": 2896.51,
+  "oos_stars_over_inflection": {
+    "n_repeated_rare_stems": 266,
+    "left_prefix_pct": 66.54,
+    "right_suffix_pct": 80.45,
+    "any_surface_pct": 94.36,
+    "ms408_core18_ref": {
+      "left_prefix_pct": 62.5,
+      "right_suffix_pct": 63.0,
+      "any_surface_pct": 83.7
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

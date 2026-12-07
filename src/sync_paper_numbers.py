@@ -830,6 +830,9 @@ def sync_paper_numbers() -> Path:
     r950 = load("exp950_950exp_grand_milestone_15hubs_vs_latin_ingredients_blind_qap_test.json")
     r951 = load("exp951_calibrated_3layer_probe_adversarial_stress_test_line0_and_lev1_echo.json")
     r952 = load("exp952_950exp_grand_milestone_72exp_post_reset_zero_inflation_ledger.json")
+    r953 = load("exp953_unified_4component_model_horizontal_and_vertical_m5_sufficiency.json")
+    r954 = load("exp954_external_historical_genre_and_synthetic_cipher_8d_showdown.json")
+    r955 = load("exp955_seeded_crib_power_and_minimum_bilingual_anchor_threshold_13x13.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1827,6 +1830,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineFiveZeroQapP}}{{{r950['blind_target_ms408_vs_latin']['perm_p']:.4f}}}",
         f"\\newcommand{{\\ExpNineFiveOneLZeroGap}}{{{r951['real_ms408']['l0_minus_body_pp']:.2f}}}",
         f"\\newcommand{{\\ExpNineFiveTwoPlaintext}}{{{r952['historical_plaintext_words_claimed']}}}",
+        f"\\newcommand{{\\ExpNineFiveThreeNineOfNine}}{{{r953['n_hit_of_9']}}}",
+        f"\\newcommand{{\\ExpNineFiveFourFourCompDist}}{{{r954['ranked_models_and_corpora'][0]['d_8D_norm']:.3f}}}",
+        f"\\newcommand{{\\ExpNineFiveFiveSevenCribAcc}}{{{r955['crib_power_curve'][-1]['pos_ctrl_free_recovery_acc_pct']:.1f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

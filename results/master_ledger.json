@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 952,
+  "n_experiments_indexed": 955,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -26663,6 +26663,61 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp952 ([950-Experiment Grand Milestone Ledger])",
       "headline": "Exp952 ([950-Experiment Grand Milestone Ledger]) 72-Experiment Post-Reset Zero-Inflation Synthesis (Exp881–Exp952)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 953,
+      "exp_id": "Exp953",
+      "script": "src/exp953_unified_4component_model_horizontal_and_vertical_m5_sufficiency.py",
+      "result_json": "results/exp953_unified_4component_model_horizontal_and_vertical_m5_sufficiency.json",
+      "figure": "Fig. 304",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp953_Unified_4Component_Model_Horizontal_and_Vertical_M5_Sufficiency",
+      "headline": "Exp953 ([Hole L3-1]): Unified 4-Component Constructive Sufficiency Test (Horizontal 3-Layer + Vertical M5: Independent Line-0 Header & 1-Line Body Echo)",
+      "fdr_tests": [
+        {
+          "test_id": "exp953_unified_4comp_stars_topic_cohesion_perm",
+          "role": "positive_claim",
+          "raw_p": 0.005,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 954,
+      "exp_id": "Exp954",
+      "script": "src/exp954_external_historical_genre_and_synthetic_cipher_8d_showdown.py",
+      "result_json": "results/exp954_external_historical_genre_and_synthetic_cipher_8d_showdown.json",
+      "figure": "Fig. 304",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp954_External_Historical_Genre_and_Synthetic_Cipher_8D_Showdown",
+      "headline": "Exp954 ([Hole L3-1 / L4-2]): External Historical-Genre & Synthetic-Cipher Showdown on the Unified 8-Dimensional Horizontal + Vertical Fingerprint Plane",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 955,
+      "exp_id": "Exp955",
+      "script": "src/exp955_seeded_crib_power_and_minimum_bilingual_anchor_threshold_13x13.py",
+      "result_json": "results/exp955_seeded_crib_power_and_minimum_bilingual_anchor_threshold_13x13.json",
+      "figure": "Fig. 304",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp955_Seeded_Crib_Power_and_Minimum_Bilingual_Anchor_Threshold_13x13",
+      "headline": "Exp955 ([Hole L4-2]): Exact Seeded Crib-Power & Minimum Bilingual Anchor Requirement on the 13x13 Hub Co-Occurrence Network (Celsus Positive Control",
       "fdr_tests": []
     }
   ]

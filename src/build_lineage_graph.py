@@ -573,6 +573,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (948, 950, "derived_from", "[950-Exp Grand Milestone] Blind 13x13 QAP passes PosCtrl (Latin Odd<->Even r=0.729, z=+4.26, p=0.0244) yet MS 408 13 Hubs <-> Latin 13 Ingredients is honest NULL (r=0.623 vs null 0.611, p=0.3171)"),
     (945, 951, "narrows", "[Hole L3-1] Adversarial vertical stress test of Exp945 7/7 probe exposes missing 4th component: independent Line-0 header (MS 408 -6.47pp vs Probe -0.46pp) + 2.2x stronger body Lev<=1 echo (+2.89pp vs +1.33pp)"),
     (950, 952, "synthesizes", "[950-Exp Grand Milestone] Consolidates all 72 post-reset hole-attack experiments (Exp881-Exp952) into the 4-component architecture & exact Layer-4 wall (0 historical plaintext words claimed)"),
+    (951, 953, "derived_from", "[Hole L3-1] Adds minimal Vertical M5 (p_l0_header=0.16, p_body_echo=0.055) to Exp945 3-Layer probe -> Unified 4-Component Model hits 9/9 tight H+V targets (BodyEcho +2.47pp z=+9.47, L0-Body -7.48pp) + untuned OOS LeftPre 66.5%"),
+    (953, 954, "derived_from", "[Hole L3-1/L4-2] 8D Horizontal+Vertical Showdown: Unified 4-Comp (d8D=0.539, 8/8) is 10x closer to MS 408 than Apicius (5.42), Pliny/Celsus/Macer/Italian (6.78-7.68), Greshko Naibbe (7.23, 2/8) & Timm-Schinner (7.28, 3/8)"),
+    (950, 955, "narrows", "[Hole L4-2] Seeded 13x13 Crib-Power Curve on Celsus PosCtrl: blind k=0 has 0% power@p<.01; k=5 gives 33.5% free recovery (z=+2.11) and k=7 gives 47.3% (100% power), while MS 408 false seeds stay <= null (0 plaintext words claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 304: Unified 4-Component 9/9 Model, External 8D Genre Showdown &amp; Seeded Crib-Power Curve (Exp953-955)">
+  <title>Figure 304: Unified 4-Component 9/9 Model, External 8D Genre Showdown &amp; Seeded Crib-Power Curve (Exp953-955)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:13.2px">Fig. 304 — Unified 4-Component Model (9/9), External 8D Genre Showdown &amp; Layer-4 Crib Power</text>
+  <text x="28" y="53" class="note">Exp953: 9/9 H+V match + OOS LeftPre 66.5% | Exp954: 10x closer than 7 external genres/ciphers | Exp955: k&gt;=5-7 cribs required.</text>
+  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp953: Unified 4-Component Model (9/9 Tight Targets + OOS)</text>
+  <text x="38" y="118" class="axis" style="font-size:6.6px">Top-50 Core Cov (%)</text>
+  <rect x="172" y="106" width="117" height="8" rx="2" fill="#dc2626"/>
+  <rect x="172" y="115" width="113" height="8" rx="2" fill="#16a34a"/>
+  <text x="295" y="118" class="val" style="font-size:6.3px;fill:#0f172a">MS=65.1 | 4C=62.8</text>
+  <text x="38" y="147" class="axis" style="font-size:6.6px">Pure Local Order (pp)</text>
+  <rect x="172" y="135" width="83" height="8" rx="2" fill="#dc2626"/>
+  <rect x="172" y="144" width="70" height="8" rx="2" fill="#16a34a"/>
+  <text x="261" y="147" class="val" style="font-size:6.3px;fill:#0f172a">MS=11.6 | 4C=9.8</text>
+  <text x="38" y="176" class="axis" style="font-size:6.6px">Body Lev&lt;=1 Echo (pp)</text>
+  <rect x="172" y="164" width="83" height="8" rx="2" fill="#dc2626"/>
+  <rect x="172" y="173" width="71" height="8" rx="2" fill="#16a34a"/>
+  <text x="261" y="176" class="val" style="font-size:6.3px;fill:#0f172a">MS=2.9 | 4C=2.5</text>
+  <text x="38" y="205" class="axis" style="font-size:6.6px">|Line-0 - Body| (pp)</text>
+  <rect x="172" y="193" width="93" height="8" rx="2" fill="#dc2626"/>
+  <rect x="172" y="202" width="108" height="8" rx="2" fill="#16a34a"/>
+  <text x="286" y="205" class="val" style="font-size:6.3px;fill:#0f172a">MS=6.5 | 4C=7.5</text>
+  <text x="38" y="234" class="axis" style="font-size:6.6px">OOS LeftPre Inflect (%)</text>
+  <rect x="172" y="222" width="113" height="8" rx="2" fill="#dc2626"/>
+  <rect x="172" y="231" width="120" height="8" rx="2" fill="#16a34a"/>
+  <text x="298" y="234" class="val" style="font-size:6.3px;fill:#0f172a">MS=62.5 | 4C=66.5</text>
+  <text x="38" y="263" class="note" style="font-size:6.4px">Red=Real MS 408 | Green=4-Comp (p_l0=0.16, p_echo=0.055): 9/9 PASS (Body z=+9.47, Topic p=0.005).</text>
+  <rect x="24" y="285" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.2px">B. Exp954: 8D Normalized Distance from MS 408 (Lower = Closer)</text>
+  <text x="38" y="328" class="axis" style="font-size:6.5px">4-Comp Model (Exp953)</text>
+  <rect x="178" y="319" width="11" height="11" rx="2" fill="#16a34a"/>
+  <text x="195" y="328" class="val" style="font-size:6.3px;fill:#0f172a">d8D=0.54 (8/8)</text>
+  <text x="38" y="347" class="axis" style="font-size:6.5px">Apicius Recipe Latin</text>
+  <rect x="178" y="338" width="111" height="11" rx="2" fill="#64748b"/>
+  <text x="295" y="347" class="val" style="font-size:6.3px;fill:#0f172a">d8D=5.42 (1/8)</text>
+  <text x="38" y="366" class="axis" style="font-size:6.5px">Pliny Botanical Latin</text>
+  <rect x="178" y="357" width="139" height="11" rx="2" fill="#64748b"/>
+  <text x="323" y="366" class="val" style="font-size:6.3px;fill:#0f172a">d8D=6.78 (1/8)</text>
+  <text x="38" y="385" class="axis" style="font-size:6.5px">Celsus Latin Medical</text>
+  <rect x="178" y="376" width="146" height="11" rx="2" fill="#64748b"/>
+  <text x="330" y="385" class="val" style="font-size:6.3px;fill:#0f172a">d8D=7.12 (1/8)</text>
+  <text x="38" y="404" class="axis" style="font-size:6.5px">Macer 11c Herbal Latin</text>
+  <rect x="178" y="395" width="147" height="11" rx="2" fill="#64748b"/>
+  <text x="331" y="404" class="val" style="font-size:6.3px;fill:#0f172a">d8D=7.17 (1/8)</text>
+  <text x="38" y="423" class="axis" style="font-size:6.5px">Greshko Naibbe Cipher</text>
+  <rect x="178" y="414" width="149" height="11" rx="2" fill="#f59e0b"/>
+  <text x="333" y="423" class="val" style="font-size:6.3px;fill:#0f172a">d8D=7.23 (2/8)</text>
+  <text x="38" y="442" class="axis" style="font-size:6.5px">Timm Schinner SelfCit</text>
+  <rect x="178" y="433" width="150" height="11" rx="2" fill="#f59e0b"/>
+  <text x="334" y="442" class="val" style="font-size:6.3px;fill:#0f172a">d8D=7.28 (3/8)</text>
+  <text x="38" y="461" class="axis" style="font-size:6.5px">Old Italian Prose</text>
+  <rect x="178" y="452" width="158" height="11" rx="2" fill="#64748b"/>
+  <text x="342" y="461" class="val" style="font-size:6.3px;fill:#0f172a">d8D=7.68 (0/8)</text>
+  <text x="38" y="478" class="note" style="font-size:6.4px">4-Comp (0.54) is 10x closer than Apicius (5.42), Latin/Italian (6.78-7.68), Naibbe (7.23) &amp; Timm-Schinner (7.28).</text>
+  <rect x="468" y="70" width="428" height="417" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.5px">C. Exp955: Layer-4 Seeded Crib-Power Curve (13x13 Hub Network)</text>
+  <text x="482" y="114" class="note" style="font-size:6.7px">Positive Control (Celsus Odd&lt;-&gt;Even) Free-Node Exact Recovery vs Chance:</text>
+  <text x="482" y="139" class="val" style="font-size:6.8px">k=0 (13 free)</text>
+  <rect x="556" y="128" width="51" height="10" rx="2" fill="#2563eb"/>
+  <rect x="556" y="140" width="27" height="7" rx="2" fill="#cbd5e1"/>
+  <text x="613" y="138" class="val" style="font-size:6.3px;fill:#1e3a8a">14.5% (1.88x) | Pow=0%</text>
+  <text x="562" y="156" class="axis" style="font-size:6.1px;fill:#64748b">PosCtrl r=0.741 vs Null=0.736 (z=+0.37) | MS408 FalseSeed r=0.621</text>
+  <text x="482" y="175" class="val" style="font-size:6.8px">k=1 (12 free)</text>
+  <rect x="556" y="164" width="62" height="10" rx="2" fill="#2563eb"/>
+  <rect x="556" y="176" width="29" height="7" rx="2" fill="#cbd5e1"/>
+  <text x="624" y="174" class="val" style="font-size:6.3px;fill:#1e3a8a">17.7% (2.12x) | Pow=20%</text>
+  <text x="562" y="192" class="axis" style="font-size:6.1px;fill:#64748b">PosCtrl r=0.722 vs Null=0.673 (z=+0.76) | MS408 FalseSeed r=0.567</text>
+  <text x="482" y="211" class="val" style="font-size:6.8px">k=2 (11 free)</text>
+  <rect x="556" y="200" width="60" height="10" rx="2" fill="#2563eb"/>
+  <rect x="556" y="212" width="32" height="7" rx="2" fill="#cbd5e1"/>
+  <text x="622" y="210" class="val" style="font-size:6.3px;fill:#1e3a8a">17.1% (1.88x) | Pow=48%</text>
+  <text x="562" y="228" class="axis" style="font-size:6.1px;fill:#64748b">PosCtrl r=0.694 vs Null=0.620 (z=+1.02) | MS408 FalseSeed r=0.533</text>
+  <text x="482" y="247" class="val" style="font-size:6.8px">k=3 (10 free)</text>
+  <rect x="556" y="236" width="93" height="10" rx="2" fill="#2563eb"/>
+  <rect x="556" y="248" width="35" height="7" rx="2" fill="#cbd5e1"/>
+  <text x="655" y="246" class="val" style="font-size:6.3px;fill:#1e3a8a">26.4% (2.64x) | Pow=36%</text>
+  <text x="562" y="264" class="axis" style="font-size:6.1px;fill:#64748b">PosCtrl r=0.668 vs Null=0.533 (z=+1.32) | MS408 FalseSeed r=0.483</text>
+  <text x="482" y="283" class="val" style="font-size:6.8px">k=5 (8 free)</text>
+  <rect x="556" y="272" width="118" height="10" rx="2" fill="#2563eb"/>
+  <rect x="556" y="284" width="44" height="7" rx="2" fill="#cbd5e1"/>
+  <text x="680" y="282" class="val" style="font-size:6.3px;fill:#1e3a8a">33.5% (2.68x) | Pow=44%</text>
+  <text x="562" y="300" class="axis" style="font-size:6.1px;fill:#64748b">PosCtrl r=0.614 vs Null=0.387 (z=+2.11) | MS408 FalseSeed r=0.380</text>
+  <text x="482" y="319" class="val" style="font-size:6.8px">k=7 (6 free)</text>
+  <rect x="556" y="308" width="167" height="10" rx="2" fill="#2563eb"/>
+  <rect x="556" y="320" width="59" height="7" rx="2" fill="#cbd5e1"/>
+  <text x="729" y="318" class="val" style="font-size:6.3px;fill:#1e3a8a">47.3% (2.84x) | Pow=100%</text>
+  <text x="562" y="336" class="axis" style="font-size:6.1px;fill:#64748b">PosCtrl r=0.571 vs Null=0.286 (z=+1.82) | MS408 FalseSeed r=0.274</text>
+  <line x1="482" y1="354" x2="882" y2="354" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="376" class="val" style="font-size:7.4px;fill:#dc2626">Quantitative Layer-4 Decipherment Threshold:</text>
+  <text x="488" y="396" class="axis" style="font-size:6.8px;fill:#0f172a">• Blind QAP (k=0): 0.0% power at p&lt;0.01 even on Latin Odd&lt;-&gt;Even.</text>
+  <text x="488" y="416" class="axis" style="font-size:6.8px;fill:#0f172a">• k=5 cribs: 33.5% free recovery (z=+2.11); k=7: 47.3% (100% power).</text>
+  <text x="488" y="436" class="axis" style="font-size:6.8px;fill:#0f172a">• MS 408 false seeds stay &lt;= null (0.274 vs 0.286) -&gt; zero inflation.</text>
+  <text x="488" y="456" class="axis" style="font-size:6.8px;fill:#0f172a">• Historical Plaintext Words Claimed: 0 (across 955 experiments).</text>
+  <text x="28" y="505" class="note">v15.184.0 (Exp953-955, Fig. 304): Unified 4-Component 9/9 Sufficiency, 8D Historical/Cipher Showdown &amp; Seeded Crib-Power Threshold.</text>
+</svg>

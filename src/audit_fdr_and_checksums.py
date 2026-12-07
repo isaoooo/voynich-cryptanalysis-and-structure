@@ -856,6 +856,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r948 = load("exp948_15_universal_hub_anchors_vs_celsus_latin_base_ingredients_and_operators.json")
     r949 = load("exp949_currierA_vs_currierB_dual_sided_overinflection_comparison.json")
     r950 = load("exp950_950exp_grand_milestone_15hubs_vs_latin_ingredients_blind_qap_test.json")
+    r953 = load("exp953_unified_4component_model_horizontal_and_vertical_m5_sufficiency.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2478,6 +2479,7 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp949_curA_vs_curB_left_prefix_invariant_null", "null_control", float(r949["curA_vs_curB_core18_prefix"]["p"])),
         ("exp950_latin_oddeven_13x13_qap_posctrl_perm", "positive_claim", float(r950["positive_control_latin_odd_even"]["perm_p"])),
         ("exp950_ms408_vs_latin_13x13_blind_qap_null", "null_control", float(r950["blind_target_ms408_vs_latin"]["perm_p"])),
+        ("exp953_unified_4comp_stars_topic_cohesion_perm", "positive_claim", float(r953["stars_topic_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

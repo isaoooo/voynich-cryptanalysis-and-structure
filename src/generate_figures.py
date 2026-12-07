@@ -26781,6 +26781,81 @@ def build_fig303_exp950_952(r950: dict, r951: dict, r952: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig304_exp953_955(r953: dict, r954: dict, r955: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 304: Unified 4-Component 9/9 Model, External 8D Genre Showdown & Seeded Crib-Power Curve (Exp953-955)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:13.2px">Fig. 304 — Unified 4-Component Model (9/9), External 8D Genre Showdown &amp; Layer-4 Crib Power</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp953: 9/9 H+V match + OOS LeftPre 66.5% | Exp954: 10x closer than 7 external genres/ciphers | Exp955: k&gt;=5-7 cribs required.</text>')
+
+    # Panel A (Left Top): Exp953 Unified 4-Component Model 9/9 Key Targets
+    lines.append('  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp953: Unified 4-Component Model (9/9 Tight Targets + OOS)</text>')
+    ms_t = r953["ms408_targets"]
+    m4 = r953["model_4comp_values"]
+    oos = r953["oos_stars_over_inflection"]
+    rows_a = [
+        ("Top-50 Core Cov (%)", ms_t["M1_top50_pct"], m4["M1_top50_pct"], 80.0),
+        ("Pure Local Order (pp)", ms_t["M6_pure_local_pp"], m4["M6_pure_local_pp"], 20.0),
+        ("Body Lev<=1 Echo (pp)", ms_t["M8_body_echo_excess_pp"], m4["M8_body_echo_excess_pp"], 5.0),
+        ("|Line-0 - Body| (pp)", abs(ms_t["M9_l0_minus_body_pp"]), abs(m4["M9_l0_minus_body_pp"]), 10.0),
+        ("OOS LeftPre Inflect (%)", 62.5, oos["left_prefix_pct"], 80.0),
+    ]
+    for idx, (lbl, vm, v4, sc) in enumerate(rows_a):
+        yb = 106 + idx * 29
+        bm = max(6, min(145, int(vm / sc * 145)))
+        b4 = max(6, min(145, int(v4 / sc * 145)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:6.6px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="172" y="{yb}" width="{bm}" height="8" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <rect x="172" y="{yb+9}" width="{b4}" height="8" rx="2" fill="#16a34a"/>')
+        lines.append(f'  <text x="{178+max(bm,b4)}" y="{yb+12}" class="val" style="font-size:6.3px;fill:#0f172a">MS={vm:.1f} | 4C={v4:.1f}</text>')
+    lines.append('  <text x="38" y="263" class="note" style="font-size:6.4px">Red=Real MS 408 | Green=4-Comp (p_l0=0.16, p_echo=0.055): 9/9 PASS (Body z=+9.47, Topic p=0.005).</text>')
+
+    # Panel B (Left Bottom): Exp954 8D Distance Showdown vs 7 External Genres & Ciphers
+    lines.append('  <rect x="24" y="285" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.2px">B. Exp954: 8D Normalized Distance from MS 408 (Lower = Closer)</text>')
+    ranked = r954["ranked_models_and_corpora"]
+    for idx, item in enumerate(ranked):
+        yb = 318 + idx * 19
+        d8 = item["d_8D_norm"]
+        h8 = item["hits_of_8"]
+        bw = max(6, min(165, int(d8 / 8.0 * 165)))
+        col = "#16a34a" if idx == 0 else ("#f59e0b" if "Naibbe" in item["name"] or "Timm" in item["name"] else "#64748b")
+        short_name = item["name"].replace("Unified_4Comp_Model_Exp953", "4-Comp Model (Exp953)").replace("_", " ")
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.5px">{escape(short_name)}</text>')
+        lines.append(f'  <rect x="178" y="{yb+1}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{184+bw}" y="{yb+10}" class="val" style="font-size:6.3px;fill:#0f172a">d8D={d8:.2f} ({h8}/8)</text>')
+    lines.append('  <text x="38" y="478" class="note" style="font-size:6.4px">4-Comp (0.54) is 10x closer than Apicius (5.42), Latin/Italian (6.78-7.68), Naibbe (7.23) &amp; Timm-Schinner (7.28).</text>')
+
+    # Panel C (Right): Exp955 Seeded Crib-Power Curve (k=0..7)
+    lines.append('  <rect x="468" y="70" width="428" height="417" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.5px">C. Exp955: Layer-4 Seeded Crib-Power Curve (13x13 Hub Network)</text>')
+    curve = r955["crib_power_curve"]
+    lines.append('  <text x="482" y="114" class="note" style="font-size:6.7px">Positive Control (Celsus Odd&lt;-&gt;Even) Free-Node Exact Recovery vs Chance:</text>')
+    for idx, row in enumerate(curve):
+        yb = 128 + idx * 36
+        kc = row["k_cribs"]
+        acc = row["pos_ctrl_free_recovery_acc_pct"]
+        ch = row["chance_acc_pct"]
+        pw = row["power_p_lt_01_pct"]
+        b_acc = max(6, min(195, int(acc / 55.0 * 195)))
+        b_ch = max(4, min(195, int(ch / 55.0 * 195)))
+        lines.append(f'  <text x="482" y="{yb+11}" class="val" style="font-size:6.8px">k={kc} ({row["n_free_nodes"]} free)</text>')
+        lines.append(f'  <rect x="556" y="{yb}" width="{b_acc}" height="10" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <rect x="556" y="{yb+12}" width="{b_ch}" height="7" rx="2" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{562+b_acc}" y="{yb+10}" class="val" style="font-size:6.3px;fill:#1e3a8a">{acc:.1f}% ({row["acc_lift_over_chance"]:.2f}x) | Pow={pw:.0f}%</text>')
+        lines.append(f'  <text x="562" y="{yb+28}" class="axis" style="font-size:6.1px;fill:#64748b">PosCtrl r={row["pos_ctrl_mean_r"]:.3f} vs Null={row["null_mean_r"]:.3f} (z={row["pos_ctrl_z_vs_null"]:+.2f}) | MS408 FalseSeed r={row["neg_ctrl_ms408_false_seed_r"]:.3f}</text>')
+
+    lines.append('  <line x1="482" y1="354" x2="882" y2="354" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="376" class="val" style="font-size:7.4px;fill:#dc2626">Quantitative Layer-4 Decipherment Threshold:</text>')
+    lines.append('  <text x="488" y="396" class="axis" style="font-size:6.8px;fill:#0f172a">• Blind QAP (k=0): 0.0% power at p&lt;0.01 even on Latin Odd&lt;-&gt;Even.</text>')
+    lines.append('  <text x="488" y="416" class="axis" style="font-size:6.8px;fill:#0f172a">• k=5 cribs: 33.5% free recovery (z=+2.11); k=7: 47.3% (100% power).</text>')
+    lines.append('  <text x="488" y="436" class="axis" style="font-size:6.8px;fill:#0f172a">• MS 408 false seeds stay &lt;= null (0.274 vs 0.286) -&gt; zero inflation.</text>')
+    lines.append('  <text x="488" y="456" class="axis" style="font-size:6.8px;fill:#0f172a">• Historical Plaintext Words Claimed: 0 (across 955 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.184.0 (Exp953-955, Fig. 304): Unified 4-Component 9/9 Sufficiency, 8D Historical/Cipher Showdown &amp; Seeded Crib-Power Threshold.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -27722,6 +27797,9 @@ def generate_figures() -> list[Path]:
     r950 = json.loads((RESULTS_DIR / "exp950_950exp_grand_milestone_15hubs_vs_latin_ingredients_blind_qap_test.json").read_text(encoding="utf-8"))
     r951 = json.loads((RESULTS_DIR / "exp951_calibrated_3layer_probe_adversarial_stress_test_line0_and_lev1_echo.json").read_text(encoding="utf-8"))
     r952 = json.loads((RESULTS_DIR / "exp952_950exp_grand_milestone_72exp_post_reset_zero_inflation_ledger.json").read_text(encoding="utf-8"))
+    r953 = json.loads((RESULTS_DIR / "exp953_unified_4component_model_horizontal_and_vertical_m5_sufficiency.json").read_text(encoding="utf-8"))
+    r954 = json.loads((RESULTS_DIR / "exp954_external_historical_genre_and_synthetic_cipher_8d_showdown.json").read_text(encoding="utf-8"))
+    r955 = json.loads((RESULTS_DIR / "exp955_seeded_crib_power_and_minimum_bilingual_anchor_threshold_13x13.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28027,6 +28105,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig301_exp944_946_circumfix_overinflection_7of7_calibrated_and_21anchors.svg", build_fig301_exp944_946(r944, r945, r946)),
         (FIGURES_DIR / "fig302_exp947_949_oos_overinflection_bursty_hubs_and_curAB_invariance.svg", build_fig302_exp947_949(r947, r948, r949)),
         (FIGURES_DIR / "fig303_exp950_952_950exp_grand_milestone_qap_null_vertical_stress_and_ledger.svg", build_fig303_exp950_952(r950, r951, r952)),
+        (FIGURES_DIR / "fig304_exp953_955_unified_4comp_9of9_8d_genre_showdown_and_crib_power.svg", build_fig304_exp953_955(r953, r954, r955)),
     ]
     written = []
     for path, content in outputs:

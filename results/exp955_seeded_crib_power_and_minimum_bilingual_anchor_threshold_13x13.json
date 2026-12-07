@@ -1,0 +1,85 @@
+{
+  "experiment": "Exp955_Seeded_Crib_Power_and_Minimum_Bilingual_Anchor_Threshold_13x13",
+  "celsus_true_identity_r": 0.5112,
+  "crib_power_curve": [
+    {
+      "k_cribs": 0,
+      "n_free_nodes": 13,
+      "chance_acc_pct": 7.69,
+      "pos_ctrl_free_recovery_acc_pct": 14.46,
+      "acc_lift_over_chance": 1.88,
+      "pos_ctrl_mean_r": 0.7412,
+      "null_mean_r": 0.7361,
+      "null_sd_r": 0.014,
+      "pos_ctrl_z_vs_null": 0.37,
+      "power_p_lt_01_pct": 0.0,
+      "neg_ctrl_ms408_false_seed_r": 0.6209
+    },
+    {
+      "k_cribs": 1,
+      "n_free_nodes": 12,
+      "chance_acc_pct": 8.33,
+      "pos_ctrl_free_recovery_acc_pct": 17.67,
+      "acc_lift_over_chance": 2.12,
+      "pos_ctrl_mean_r": 0.7221,
+      "null_mean_r": 0.6733,
+      "null_sd_r": 0.0639,
+      "pos_ctrl_z_vs_null": 0.76,
+      "power_p_lt_01_pct": 20.0,
+      "neg_ctrl_ms408_false_seed_r": 0.5668
+    },
+    {
+      "k_cribs": 2,
+      "n_free_nodes": 11,
+      "chance_acc_pct": 9.09,
+      "pos_ctrl_free_recovery_acc_pct": 17.09,
+      "acc_lift_over_chance": 1.88,
+      "pos_ctrl_mean_r": 0.6941,
+      "null_mean_r": 0.6195,
+      "null_sd_r": 0.0728,
+      "pos_ctrl_z_vs_null": 1.02,
+      "power_p_lt_01_pct": 48.0,
+      "neg_ctrl_ms408_false_seed_r": 0.533
+    },
+    {
+      "k_cribs": 3,
+      "n_free_nodes": 10,
+      "chance_acc_pct": 10.0,
+      "pos_ctrl_free_recovery_acc_pct": 26.4,
+      "acc_lift_over_chance": 2.64,
+      "pos_ctrl_mean_r": 0.6685,
+      "null_mean_r": 0.5335,
+      "null_sd_r": 0.1023,
+      "pos_ctrl_z_vs_null": 1.32,
+      "power_p_lt_01_pct": 36.0,
+      "neg_ctrl_ms408_false_seed_r": 0.4832
+    },
+    {
+      "k_cribs": 5,
+      "n_free_nodes": 8,
+      "chance_acc_pct": 12.5,
+      "pos_ctrl_free_recovery_acc_pct": 33.5,
+      "acc_lift_over_chance": 2.68,
+      "pos_ctrl_mean_r": 0.6136,
+      "null_mean_r": 0.3872,
+      "null_sd_r": 0.1073,
+      "pos_ctrl_z_vs_null": 2.11,
+      "power_p_lt_01_pct": 44.0,
+      "neg_ctrl_ms408_false_seed_r": 0.3804
+    },
+    {
+      "k_cribs": 7,
+      "n_free_nodes": 6,
+      "chance_acc_pct": 16.67,
+      "pos_ctrl_free_recovery_acc_pct": 47.33,
+      "acc_lift_over_chance": 2.84,
+      "pos_ctrl_mean_r": 0.5707,
+      "null_mean_r": 0.2862,
+      "null_sd_r": 0.156,
+      "pos_ctrl_z_vs_null": 1.82,
+      "power_p_lt_01_pct": 100.0,
+      "neg_ctrl_ms408_false_seed_r": 0.2742
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

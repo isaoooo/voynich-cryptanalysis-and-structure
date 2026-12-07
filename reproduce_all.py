@@ -968,6 +968,9 @@ from exp949_currierA_vs_currierB_dual_sided_overinflection_comparison import run
 from exp950_950exp_grand_milestone_15hubs_vs_latin_ingredients_blind_qap_test import run_exp950
 from exp951_calibrated_3layer_probe_adversarial_stress_test_line0_and_lev1_echo import run_exp951
 from exp952_950exp_grand_milestone_72exp_post_reset_zero_inflation_ledger import run_exp952
+from exp953_unified_4component_model_horizontal_and_vertical_m5_sufficiency import run_exp953
+from exp954_external_historical_genre_and_synthetic_cipher_8d_showdown import run_exp954
+from exp955_seeded_crib_power_and_minimum_bilingual_anchor_threshold_13x13 import run_exp955
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1947,6 +1950,9 @@ def main():
     r950 = run_exp950()
     r951 = run_exp951()
     r952 = run_exp952()
+    r953 = run_exp953()
+    r954 = run_exp954()
+    r955 = run_exp955()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3109,6 +3115,9 @@ def main():
             "exp950_ms408_vs_latin_qap_p": r950["blind_target_ms408_vs_latin"]["perm_p"],
             "exp951_real_l0_minus_body_pp": r951["real_ms408"]["l0_minus_body_pp"],
             "exp952_950exp_plaintext_words": r952["historical_plaintext_words_claimed"],
+            "exp953_4comp_hits_of_9": r953["n_hit_of_9"],
+            "exp954_4comp_8d_dist": r954["ranked_models_and_corpora"][0]["d_8D_norm"],
+            "exp955_7crib_free_acc_pct": r955["crib_power_curve"][-1]["pos_ctrl_free_recovery_acc_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

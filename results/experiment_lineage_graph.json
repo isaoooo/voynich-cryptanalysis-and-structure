@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 952,
-  "n_edges": 1413,
+  "n_nodes": 955,
+  "n_edges": 1417,
   "status_counts": {
     "refuted": 47,
-    "supported": 804,
+    "supported": 807,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1098,
+    "derived_from": 1101,
     "refutes": 22,
     "synthesizes": 249,
-    "narrows": 44
+    "narrows": 45
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -32095,6 +32095,11 @@
           "exp_id": "Exp951",
           "exp_num": 951,
           "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp953",
+          "exp_num": 953,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32243,6 +32248,11 @@
           "exp_id": "Exp952",
           "exp_num": 952,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp955",
+          "exp_num": 955,
+          "relation": "narrows"
         }
       ]
     },
@@ -32277,6 +32287,11 @@
           "exp_id": "Exp952",
           "exp_num": 952,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp953",
+          "exp_num": 953,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32309,6 +32324,86 @@
           "exp_id": "Exp951",
           "exp_num": 951,
           "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp953",
+      "exp_num": 953,
+      "title": "Exp953_Unified_4Component_Model_Horizontal_and_Vertical_M5_Sufficiency",
+      "headline": "Exp953 ([Hole L3-1]): Unified 4-Component Constructive Sufficiency Test (Horizontal 3-Layer + Vertical M5: Independent Line-0 Header & 1-Line Body Echo)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 304",
+      "script": "src/exp953_unified_4component_model_horizontal_and_vertical_m5_sufficiency.py",
+      "parents": [
+        {
+          "exp_id": "Exp945",
+          "exp_num": 945,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp951",
+          "exp_num": 951,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp954",
+          "exp_num": 954,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp954",
+      "exp_num": 954,
+      "title": "Exp954_External_Historical_Genre_and_Synthetic_Cipher_8D_Showdown",
+      "headline": "Exp954 ([Hole L3-1 / L4-2]): External Historical-Genre & Synthetic-Cipher Showdown on the Unified 8-Dimensional Horizontal + Vertical Fingerprint Plane",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 304",
+      "script": "src/exp954_external_historical_genre_and_synthetic_cipher_8d_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp953",
+          "exp_num": 953,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp955",
+      "exp_num": 955,
+      "title": "Exp955_Seeded_Crib_Power_and_Minimum_Bilingual_Anchor_Threshold_13x13",
+      "headline": "Exp955 ([Hole L4-2]): Exact Seeded Crib-Power & Minimum Bilingual Anchor Requirement on the 13x13 Hub Co-Occurrence Network (Celsus Positive Control",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 304",
+      "script": "src/exp955_seeded_crib_power_and_minimum_bilingual_anchor_threshold_13x13.py",
+      "parents": [
+        {
+          "exp_id": "Exp950",
+          "exp_num": 950,
+          "relation": "narrows"
         }
       ],
       "children": []
@@ -44997,6 +45092,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp945",
+      "target": "Exp953",
+      "source_num": 945,
+      "target_num": 953,
+      "relation": "derived_from",
+      "note": "Cited in Exp953 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp946",
       "target": "Exp948",
       "source_num": 946,
@@ -45024,6 +45128,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp950",
+      "target": "Exp955",
+      "source_num": 950,
+      "target_num": 955,
+      "relation": "narrows",
+      "note": "[Hole L4-2] Seeded 13x13 Crib-Power Curve on Celsus PosCtrl: blind k=0 has 0% power@p<.01; k=5 gives 33.5% free recovery (z=+2.11) and k=7 gives 47.3% (100% power), while MS 408 false seeds stay <= null (0 plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp951",
       "target": "Exp952",
       "source_num": 951,
@@ -45031,6 +45144,24 @@
       "relation": "synthesizes",
       "note": "Cited in Exp952 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp951",
+      "target": "Exp953",
+      "source_num": 951,
+      "target_num": 953,
+      "relation": "derived_from",
+      "note": "[Hole L3-1] Adds minimal Vertical M5 (p_l0_header=0.16, p_body_echo=0.055) to Exp945 3-Layer probe -> Unified 4-Component Model hits 9/9 tight H+V targets (BodyEcho +2.47pp z=+9.47, L0-Body -7.48pp) + untuned OOS LeftPre 66.5%",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp953",
+      "target": "Exp954",
+      "source_num": 953,
+      "target_num": 954,
+      "relation": "derived_from",
+      "note": "[Hole L3-1/L4-2] 8D Horizontal+Vertical Showdown: Unified 4-Comp (d8D=0.539, 8/8) is 10x closer to MS 408 than Apicius (5.42), Pliny/Celsus/Macer/Italian (6.78-7.68), Greshko Naibbe (7.23, 2/8) & Timm-Schinner (7.28, 3/8)",
+      "evidence_source": "curated"
     }
   ]
 }
