@@ -1007,6 +1007,9 @@ from exp988_stars_25leaves_unified_mode_discrete_clusters_vs_continuous_gradient
 from exp989_stars_16vs9_discrete_modes_bifolio_codicology_and_lexical_anatomy import run_exp989
 from exp990_990exp_milestone_all_sections_discrete_sheet_modes_and_rv_lock_census import run_exp990
 from exp991_leaf_mode_coupled_4comp_model_joint_8d_and_3d_parametric_closure import run_exp991
+from exp992_herbalA_95pct_rv_mode_anatomy_quire_bifolio_scribe_and_visual16d import run_exp992
+from exp993_within_leaf_r_vs_v_residual_page_specific_topic_mi_vs_latin import run_exp993
+from exp994_stars_mode1_vs_mode2_33_physical_anchors_distribution_audit import run_exp994
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2025,6 +2028,9 @@ def main():
     r989 = run_exp989()
     r990 = run_exp990()
     r991 = run_exp991()
+    r992 = run_exp992()
+    r993 = run_exp993()
+    r994 = run_exp994()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3226,6 +3232,9 @@ def main():
             "exp989_stars_mode_fdr_hits": r989["feature_80_scan"]["n_bh_fdr_lt_05"],
             "exp990_herbalA_k2_rv_pct": r990["sections_and_controls"][3]["same_leaf_rv_pct"],
             "exp991_leafmode_d11d": r991["joint_11d_leaderboard"][0]["d_11d_joint"],
+            "exp992_herbalA_bif_pct": r992["conjoint_bifolium_test"]["bif_pct"],
+            "exp993_herbalB_rareside_b": r993["results"][2]["rare_mi_side_given_leaf_bits"],
+            "exp994_stars_all33_mode_or": r994["group_tests"]["All_33_Anchors"]["or_m1_vs_m2"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

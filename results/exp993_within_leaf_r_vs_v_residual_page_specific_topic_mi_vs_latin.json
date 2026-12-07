@@ -1,0 +1,84 @@
+{
+  "experiment": "Exp993_Within_Leaf_R_vs_V_Residual_Page_Specific_Topic_MI_vs_Latin",
+  "results": [
+    {
+      "name": "MS408_Herbal_A",
+      "n_leaves": 45,
+      "n_tokens": 7598,
+      "mi_folio_bits": 0.1095,
+      "mi_leaf_bits": 0.0969,
+      "mi_side_given_leaf_bits": 0.0292,
+      "z_side_given_leaf": 5.62,
+      "leaf_share_of_folio_pct": 88.5,
+      "side_share_of_folio_pct": 26.7,
+      "rare_mi_side_given_leaf_bits": 0.0111,
+      "z_rare_side": 2.3
+    },
+    {
+      "name": "MS408_Stars",
+      "n_leaves": 12,
+      "n_tokens": 11041,
+      "mi_folio_bits": 0.146,
+      "mi_leaf_bits": 0.1368,
+      "mi_side_given_leaf_bits": 0.0209,
+      "z_side_given_leaf": 6.73,
+      "leaf_share_of_folio_pct": 93.7,
+      "side_share_of_folio_pct": 14.3,
+      "rare_mi_side_given_leaf_bits": 0.0269,
+      "z_rare_side": 3.57
+    },
+    {
+      "name": "MS408_Herbal_B",
+      "n_leaves": 13,
+      "n_tokens": 2905,
+      "mi_folio_bits": 0.093,
+      "mi_leaf_bits": 0.0905,
+      "mi_side_given_leaf_bits": 0.007,
+      "z_side_given_leaf": 1.1,
+      "leaf_share_of_folio_pct": 97.4,
+      "side_share_of_folio_pct": 7.5,
+      "rare_mi_side_given_leaf_bits": 0.0,
+      "z_rare_side": -0.02
+    },
+    {
+      "name": "MS408_Balneo",
+      "n_leaves": 9,
+      "n_tokens": 5842,
+      "mi_folio_bits": 0.0791,
+      "mi_leaf_bits": 0.0555,
+      "mi_side_given_leaf_bits": 0.0282,
+      "z_side_given_leaf": 8.1,
+      "leaf_share_of_folio_pct": 70.1,
+      "side_share_of_folio_pct": 35.6,
+      "rare_mi_side_given_leaf_bits": 0.0246,
+      "z_rare_side": 1.91
+    },
+    {
+      "name": "Ctrl_Celsus_12L",
+      "n_leaves": 12,
+      "n_tokens": 8400,
+      "mi_folio_bits": 0.1884,
+      "mi_leaf_bits": 0.2025,
+      "mi_side_given_leaf_bits": 0.0486,
+      "z_side_given_leaf": 10.75,
+      "leaf_share_of_folio_pct": 107.5,
+      "side_share_of_folio_pct": 25.8,
+      "rare_mi_side_given_leaf_bits": 0.0532,
+      "z_rare_side": 6.64
+    },
+    {
+      "name": "Ctrl_Macer_12L",
+      "n_leaves": 12,
+      "n_tokens": 8400,
+      "mi_folio_bits": 0.0719,
+      "mi_leaf_bits": 0.0725,
+      "mi_side_given_leaf_bits": 0.0241,
+      "z_side_given_leaf": 5.31,
+      "leaf_share_of_folio_pct": 100.8,
+      "side_share_of_folio_pct": 33.5,
+      "rare_mi_side_given_leaf_bits": 0.03,
+      "z_rare_side": 4.96
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

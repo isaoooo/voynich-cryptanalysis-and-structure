@@ -614,6 +614,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (988, 990, "derived_from", "[990-Exp Milestone] Codex-Wide K=2 Same-Leaf R/V Lock Census: Stars 12/12 (100%, p=3.2e-4), Herbal-A 40/42 (95.2%, p=4.5e-7 even across different plants!) & Herbal-B 12/15 (80.0%, p=0.012) lock R/V, while Balneo (5/9, p=0.718) & Macer (7/12, p=0.331) are NULL"),
     (987, 991, "derived_from", "[Hole L3-1/L4-1] Leaf-Mode-Coupled 4-Component Model achieves joint 11D closure: beats Timm-Schinner on 3D plane (d3D=0.547 vs 0.672, TopicMI=0.1484b==MS408) AND preserves 8D wrap-reset (d8D=1.591, wrap=3.7% vs Ext 7.12-7.68) -> #1 d11D=1.387 (4.4x-4.8x closer)"),
     (954, 991, "synthesizes", "Combines Exp954 8D horizontal+vertical benchmark with Exp987 3D parametric plane into Exp991 joint 11D closure"),
+    (990, 992, "derived_from", "[Hole L4-1/L2-2 Breakthrough] Herbal-A 95.2% R/V Mode Lock Anatomy: all 90 folios are Scribe 1, 0/16 botanical visual features (min q=0.41 NULL), while 8/8 (100.0%) intact conjoint bifolia lock to the same mode (vs 50.0% non-bif, OR=inf, p=0.0074; Quire p=3.0e-5)"),
+    (990, 993, "derived_from", "[Hole L4-1] Within-Leaf R-vs-V Residual Page-Specific Topic MI: Herbal-B is 97.4% sheet-level (Side|Leaf z=+1.1 NULL, RareSide 0.000b!), Stars 93.7% (0.021b), Herbal-A 88.5% (RareSide 0.011b vs Macer 0.030b & Celsus 0.053b)"),
+    (989, 994, "derived_from", "[Hole L4-1/L4-2] 33 Physical Anchors segregate into Stars Mode 2 (V:a/-a): All-33 2.25% vs 1.33% (OR=0.59, p=3.5e-4), Zodiac-26 p=0.0086, Pharma-12 p=0.0226; top anchor 'pa' 14 vs 0 (BH-FDR q=0.031)"),
+    (961, 994, "derived_from", "Maps Exp961 frozen 33-anchor benchmark onto Stars Mode 1 vs Mode 2"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

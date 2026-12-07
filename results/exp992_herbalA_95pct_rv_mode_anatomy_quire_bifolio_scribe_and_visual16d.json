@@ -1,0 +1,215 @@
+{
+  "experiment": "Exp992_HerbalA_95pct_RV_Mode_Anatomy_Quire_Bifolium_Scribe_and_Visual16D",
+  "mode1_n_folios": 67,
+  "mode2_n_folios": 23,
+  "mode2_folios": [
+    "f17r",
+    "f17v",
+    "f24r",
+    "f24v",
+    "f38v",
+    "f3r",
+    "f3v",
+    "f51r",
+    "f51v",
+    "f52v",
+    "f53v",
+    "f54r",
+    "f54v",
+    "f6r",
+    "f6v",
+    "f87r",
+    "f87v",
+    "f90v1",
+    "f90v2",
+    "f93r",
+    "f93v",
+    "f96r",
+    "f96v"
+  ],
+  "quire_test": {
+    "chi2": 34.73,
+    "p_value": 2.99e-05,
+    "by_quire": {
+      "A": [
+        10,
+        4
+      ],
+      "B": [
+        13,
+        0
+      ],
+      "C": [
+        12,
+        4
+      ],
+      "D": [
+        11,
+        0
+      ],
+      "E": [
+        6,
+        1
+      ],
+      "F": [
+        8,
+        0
+      ],
+      "G": [
+        6,
+        6
+      ],
+      "O": [
+        1,
+        4
+      ],
+      "Q": [
+        0,
+        4
+      ]
+    }
+  },
+  "scribe_test": {
+    "p_value": 1.0,
+    "by_hand": {
+      "1": [
+        67,
+        23
+      ]
+    }
+  },
+  "conjoint_bifolium_test": {
+    "bif_match": 8,
+    "bif_total": 8,
+    "bif_pct": 100.0,
+    "nonbif_pct": 50.0,
+    "fisher_or": Infinity,
+    "fisher_p": 0.007405
+  },
+  "visual_16d_audit": {
+    "n_bh_fdr_lt_05": 0,
+    "min_bh_q": 0.4058,
+    "top4": [
+      {
+        "feature": "leaf_edge_serration_ratio",
+        "m1_mean": 33.8107,
+        "m2_mean": 38.5269,
+        "mw_p": 0.03437,
+        "bh_q": 0.4058
+      },
+      {
+        "feature": "horizontal_paint_std",
+        "m1_mean": 0.2572,
+        "m2_mean": 0.2821,
+        "mw_p": 0.08735,
+        "bh_q": 0.4058
+      },
+      {
+        "feature": "top_canopy_paint_pct",
+        "m1_mean": 9.7356,
+        "m2_mean": 11.342,
+        "mw_p": 0.09832,
+        "bh_q": 0.4058
+      },
+      {
+        "feature": "canopy_blossom_color_pct",
+        "m1_mean": 5.3201,
+        "m2_mean": 6.3368,
+        "mw_p": 0.132,
+        "bh_q": 0.4058
+      }
+    ]
+  },
+  "lexical_80_scan": {
+    "n_bh_fdr_lt_05": 23,
+    "top6_mode1": [
+      {
+        "feature": "S:tc",
+        "m1_pct": 2.094,
+        "m2_pct": 0.432,
+        "mw_p": 1.223e-06,
+        "bh_q": 4.957e-05
+      },
+      {
+        "feature": "S:y",
+        "m1_pct": 8.311,
+        "m2_pct": 4.147,
+        "mw_p": 5.944e-06,
+        "bh_q": 0.0001585
+      },
+      {
+        "feature": "S:i",
+        "m1_pct": 8.438,
+        "m2_pct": 4.775,
+        "mw_p": 1.803e-05,
+        "bh_q": 0.0003606
+      },
+      {
+        "feature": "W:da|in",
+        "m1_pct": 5.892,
+        "m2_pct": 2.711,
+        "mw_p": 4.242e-05,
+        "bh_q": 0.0004242
+      },
+      {
+        "feature": "S:c",
+        "m1_pct": 2.728,
+        "m2_pct": 0.923,
+        "mw_p": 7.98e-05,
+        "bh_q": 0.0006384
+      },
+      {
+        "feature": "W:|hy",
+        "m1_pct": 1.513,
+        "m2_pct": 0.447,
+        "mw_p": 0.0006842,
+        "bh_q": 0.004976
+      }
+    ],
+    "top6_mode2": [
+      {
+        "feature": "S:che",
+        "m1_pct": 0.074,
+        "m2_pct": 0.735,
+        "mw_p": 1.239e-06,
+        "bh_q": 4.957e-05
+      },
+      {
+        "feature": "S:kh",
+        "m1_pct": 0.143,
+        "m2_pct": 0.98,
+        "mw_p": 3.137e-05,
+        "bh_q": 0.0004242
+      },
+      {
+        "feature": "W:o|",
+        "m1_pct": 1.794,
+        "m2_pct": 4.704,
+        "mw_p": 3.482e-05,
+        "bh_q": 0.0004242
+      },
+      {
+        "feature": "S:e",
+        "m1_pct": 1.349,
+        "m2_pct": 3.702,
+        "mw_p": 3.875e-05,
+        "bh_q": 0.0004242
+      },
+      {
+        "feature": "S:s",
+        "m1_pct": 2.134,
+        "m2_pct": 4.155,
+        "mw_p": 7.746e-05,
+        "bh_q": 0.0006384
+      },
+      {
+        "feature": "S:am",
+        "m1_pct": 0.137,
+        "m2_pct": 0.755,
+        "mw_p": 0.001312,
+        "bh_q": 0.008748
+      }
+    ]
+  },
+  "plaintext_words_claimed": 0
+}

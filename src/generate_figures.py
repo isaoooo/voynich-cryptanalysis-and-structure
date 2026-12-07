@@ -27736,6 +27736,75 @@ def build_fig316_exp989_991(r989: dict, r990: dict, r991: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig317_exp992_994(r992: dict, r993: dict, r994: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 317: Herbal-A 8/8 (100%) Conjoint Bifolium Lock, Within-Leaf R/V Residual MI & 33 Anchors in Stars Mode 2 (Exp992-994)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.1px">Fig. 317 — Herbal-A 8/8 Bifolium Lock, Within-Leaf R/V Residual MI &amp; Anchors in Stars Mode 2</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp992: Scribe-1 Herbal-A 8/8 (100%) bifolium lock (0/16 visual) | Exp993: HB Side|Leaf NULL (0.000b rare) | Exp994: Anchor33 1.7x in Stars Mode 2!</text>')
+
+    # Panel A (Left Top): Exp992 Herbal-A 95.2% R/V Mode Anatomy
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp992: Herbal-A Mode Lock (All Scribe 1, 67 vs 23 fols)</text>')
+    bf = r992["conjoint_bifolium_test"]
+    v16 = r992["visual_16d_audit"]
+    rows_a = [
+        ("Same-Leaf R/V", 95.2, "40/42 (95.2%, p=4.5e-7)", "#16a34a"),
+        ("Conjoint Bifolia", bf["bif_pct"], f'{bf["bif_match"]}/{bf["bif_total"]} (100.0%, p={bf["fisher_p"]:.4f}!)', "#16a34a"),
+        ("Non-Bif SameQuire", bf["nonbif_pct"], f'24/48 ({bf["nonbif_pct"]:.1f}% baseline)', "#94a3b8"),
+        ("16D Plant Visuals", 0.0, f'{v16["n_bh_fdr_lt_05"]}/16 BH-FDR (min q={v16["min_bh_q"]:.2f} NULL)', "#dc2626"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(rows_a):
+        yb = 112 + idx * 30
+        bw = max(5, int(pct / 100.0 * 145))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.2px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="142" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{148+bw}" y="{yb+10}" class="val" style="font-size:6.0px;fill:#0f172a">{escape(txt)}</text>')
+    lines.append('  <text x="38" y="254" class="note" style="font-size:6.1px">Quire Chi2=34.7 (p=3.0e-5) | 23/80 lexical BH-FDR (tc/y/da|in vs che/kh/o|/e): Bifolium switch!</text>')
+
+    # Panel B (Left Bottom): Exp993 Within-Leaf R vs V Residual Page-Specific MI
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp993: Within-Leaf R-vs-V Residual MI (RareSide bits)</text>')
+    for idx, row in enumerate(r993["results"]):
+        yb = 314 + idx * 25
+        bw = max(4, min(145, int(row["rare_mi_side_given_leaf_bits"] / 0.06 * 145)))
+        col = "#dc2626" if row["name"] == "MS408_Herbal_B" else ("#d97706" if row["name"].startswith("MS408") else "#2563eb")
+        short = row["name"].replace("MS408_", "").replace("Ctrl_", "Ctrl ")
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:6.1px">{escape(short[:16])}</text>')
+        lines.append(f'  <rect x="128" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{134+bw}" y="{yb+9}" class="val" style="font-size:5.7px;fill:#0f172a">RareSide={row["rare_mi_side_given_leaf_bits"]:.4f}b (z={row["z_rare_side"]:+.1f}) | Leaf={row["leaf_share_of_folio_pct"]:.0f}%</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:6.0px">Herbal-B: 97.4% sheet-level, RareSide=0.000b NULL! Herbal-A: 88.5% sheet-level (0.011b vs Latin 0.03-0.05b)!</text>')
+
+    # Panel C (Right): Exp994 33 Physical Anchors Across Stars Mode 1 (V:e) vs Mode 2 (V:a)
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp994: 33 Physical Anchors in Stars Mode 1 vs Mode 2</text>')
+    lines.append('  <text x="482" y="114" class="note" style="font-size:6.4px">Token rate (%) in Mode 1 (V:e/-edy, 9p) [Blue] vs Mode 2 (V:a/-a, 16p) [Red]:</text>')
+    gt = r994["group_tests"]
+    for idx, gname in enumerate(["All_33_Anchors", "Zodiac_26", "Pharma_12", "Dual_5"]):
+        row = gt[gname]
+        yb = 128 + idx * 36
+        b1 = max(6, int(row["m1_rate_pct"] / 2.6 * 135))
+        b2 = max(6, int(row["m2_rate_pct"] / 2.6 * 135))
+        lines.append(f'  <text x="484" y="{yb+12}" class="axis" style="font-size:6.2px">{escape(gname.replace("_", " "))}</text>')
+        lines.append(f'  <rect x="596" y="{yb}" width="{b1}" height="9" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{602+b1}" y="{yb+8}" class="val" style="font-size:5.8px;fill:#2563eb">M1={row["m1_rate_pct"]:.2f}% ({row["m1_count"]})</text>')
+        lines.append(f'  <rect x="596" y="{yb+11}" width="{b2}" height="9" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{602+b2}" y="{yb+19}" class="val" style="font-size:5.8px;fill:#dc2626">M2={row["m2_rate_pct"]:.2f}% ({row["m2_count"]}, p={row["fisher_p"]:.4g})</text>')
+
+    lines.append('  <line x1="482" y1="286" x2="882" y2="286" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="308" class="val" style="font-size:7.0px;fill:#dc2626">Top Mode-2 (V:a) Anchors in Stars (1/22 BH-FDR &lt; 0.05):</text>')
+    for idx, row in enumerate(r994["per_anchor_scan"]["anchors"][:5]):
+        yb = 326 + idx * 17
+        lines.append(f'  <text x="488" y="{yb}" class="axis" style="font-size:6.3px;fill:#0f172a">• {row["stem"]:5s}: Mode 1 = {row["m1_count"]:2d} vs Mode 2 = {row["m2_count"]:2d} (p={row["fisher_p"]:.4g}, q={row["bh_q"]:.4g})</text>')
+
+    lines.append('  <line x1="482" y1="414" x2="882" y2="414" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="488" y="434" class="axis" style="font-size:6.3px;fill:#0f172a">• Stars Mode 2 (V:a) is 1.7x enriched in Pharma+Zodiac physical anchors (p=3.5e-4)!</text>')
+    lines.append('  <text x="488" y="450" class="axis" style="font-size:6.3px;fill:#0f172a">• Connects diagram-label V:a polarity directly to Stars discrete leaf modes.</text>')
+    lines.append('  <text x="488" y="470" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 994 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.197.0 (Exp992-994, Fig. 317): Herbal-A 8/8 Bifolium Lock, Within-Leaf R/V Residual MI &amp; Stars Anchor Segregation.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28716,6 +28785,9 @@ def generate_figures() -> list[Path]:
     r989 = json.loads((RESULTS_DIR / "exp989_stars_16vs9_discrete_modes_bifolio_codicology_and_lexical_anatomy.json").read_text(encoding="utf-8"))
     r990 = json.loads((RESULTS_DIR / "exp990_990exp_milestone_all_sections_discrete_sheet_modes_and_rv_lock_census.json").read_text(encoding="utf-8"))
     r991 = json.loads((RESULTS_DIR / "exp991_leaf_mode_coupled_4comp_model_joint_8d_and_3d_parametric_closure.json").read_text(encoding="utf-8"))
+    r992 = json.loads((RESULTS_DIR / "exp992_herbalA_95pct_rv_mode_anatomy_quire_bifolio_scribe_and_visual16d.json").read_text(encoding="utf-8"))
+    r993 = json.loads((RESULTS_DIR / "exp993_within_leaf_r_vs_v_residual_page_specific_topic_mi_vs_latin.json").read_text(encoding="utf-8"))
+    r994 = json.loads((RESULTS_DIR / "exp994_stars_mode1_vs_mode2_33_physical_anchors_distribution_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -29034,6 +29106,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig314_exp983_985_stars_wrapper_stem_lock_5sec_inversion_and_svd_dim.svg", build_fig314_exp983_985(r983, r984, r985)),
         (FIGURES_DIR / "fig315_exp986_988_curB_pc123_3d_parametric_showdown_and_stars_100pct_rv_bimodality.svg", build_fig315_exp986_988(r986, r987, r988)),
         (FIGURES_DIR / "fig316_exp989_991_990exp_milestone_mode_anatomy_rv_census_and_11d_closure.svg", build_fig316_exp989_991(r989, r990, r991)),
+        (FIGURES_DIR / "fig317_exp992_994_herbalA_bifolium_lock_within_leaf_mi_and_stars_anchors.svg", build_fig317_exp992_994(r992, r993, r994)),
     ]
     written = []
     for path, content in outputs:

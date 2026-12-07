@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 991,
+  "n_experiments_indexed": 994,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -27517,6 +27517,94 @@
       "title": "Exp991_Leaf_Mode_Coupled_4Comp_Model_Joint_8D_and_3D_Parametric_Closure",
       "headline": "Exp991 ([Hole L3-1 / L4-1]): Leaf-Mode-Coupled 4-Component Model — Joint Closure on BOTH the 8D Horizontal/Vertical Plane (Exp954) AND the 3D Parametric Plane",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 992,
+      "exp_id": "Exp992",
+      "script": "src/exp992_herbalA_95pct_rv_mode_anatomy_quire_bifolio_scribe_and_visual16d.py",
+      "result_json": "results/exp992_herbalA_95pct_rv_mode_anatomy_quire_bifolio_scribe_and_visual16d.json",
+      "figure": "Fig. 317",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp992_HerbalA_95pct_RV_Mode_Anatomy_Quire_Bifolium_Scribe_and_Visual16D",
+      "headline": "Exp992 ([Hole L4-1 / L2-2]): Anatomy of Herbal-A's 95.2% (40/42) Same-Leaf R/V Discrete Mode Lock — Quire, Conjoint Bifolium, Scribe & 16D Botanical Visuals",
+      "fdr_tests": [
+        {
+          "test_id": "exp992_herbalA_quire_mode_chi2",
+          "role": "positive_claim",
+          "raw_p": 2.99e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp992_herbalA_conjoint_bifolium_100pct_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.007405,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp992_herbalA_16d_visual_min_q_null",
+          "role": "null_control",
+          "raw_p": 0.4058,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 993,
+      "exp_id": "Exp993",
+      "script": "src/exp993_within_leaf_r_vs_v_residual_page_specific_topic_mi_vs_latin.py",
+      "result_json": "results/exp993_within_leaf_r_vs_v_residual_page_specific_topic_mi_vs_latin.json",
+      "figure": "Fig. 317",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp993_Within_Leaf_R_vs_V_Residual_Page_Specific_Topic_MI_vs_Latin",
+      "headline": "Exp993 ([Hole L4-1 Decisive Test]): Within-Leaf Recto-vs-Verso Residual Page-Specific Topic MI I_excess(Stem ; Side | Leaf) vs Total Folio MI",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 994,
+      "exp_id": "Exp994",
+      "script": "src/exp994_stars_mode1_vs_mode2_33_physical_anchors_distribution_audit.py",
+      "result_json": "results/exp994_stars_mode1_vs_mode2_33_physical_anchors_distribution_audit.json",
+      "figure": "Fig. 317",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp994_Stars_Mode1_vs_Mode2_33_Physical_Anchors_Distribution_Audit",
+      "headline": "Exp994 ([Hole L4-1 / L4-2]): Do the 33 Physical Anchors (Pharma-12 & Zodiac-26) Segregate Between Stars' Mode 1 (V:e/-edy) vs Mode 2 (V:a/-a)?",
+      "fdr_tests": [
+        {
+          "test_id": "exp994_stars_all33_anchors_mode2_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0003451,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp994_stars_zodiac26_anchors_mode2_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.008607,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp994_stars_pharma12_anchors_mode2_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0226,
+          "survives_fdr_005": true
+        }
+      ]
     }
   ]
 }

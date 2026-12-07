@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 991,
-  "n_edges": 1490,
+  "n_nodes": 994,
+  "n_edges": 1495,
   "status_counts": {
     "refuted": 48,
-    "supported": 841,
+    "supported": 844,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1147,
+    "derived_from": 1152,
     "refutes": 22,
     "synthesizes": 268,
     "narrows": 53
@@ -32810,6 +32810,11 @@
           "exp_id": "Exp972",
           "exp_num": 972,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp994",
+          "exp_num": 994,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33741,6 +33746,11 @@
           "exp_id": "Exp990",
           "exp_num": 990,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp994",
+          "exp_num": 994,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33765,7 +33775,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp994",
+          "exp_num": 994,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp990",
@@ -33788,7 +33804,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp992",
+          "exp_num": 992,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp993",
+          "exp_num": 993,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp991",
@@ -33813,6 +33840,87 @@
         {
           "exp_id": "Exp987",
           "exp_num": 987,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp992",
+      "exp_num": 992,
+      "title": "Exp992_HerbalA_95pct_RV_Mode_Anatomy_Quire_Bifolium_Scribe_and_Visual16D",
+      "headline": "Exp992 ([Hole L4-1 / L2-2]): Anatomy of Herbal-A's 95.2% (40/42) Same-Leaf R/V Discrete Mode Lock — Quire, Conjoint Bifolium, Scribe & 16D Botanical Visuals",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 317",
+      "script": "src/exp992_herbalA_95pct_rv_mode_anatomy_quire_bifolio_scribe_and_visual16d.py",
+      "parents": [
+        {
+          "exp_id": "Exp990",
+          "exp_num": 990,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp993",
+      "exp_num": 993,
+      "title": "Exp993_Within_Leaf_R_vs_V_Residual_Page_Specific_Topic_MI_vs_Latin",
+      "headline": "Exp993 ([Hole L4-1 Decisive Test]): Within-Leaf Recto-vs-Verso Residual Page-Specific Topic MI I_excess(Stem ; Side | Leaf) vs Total Folio MI",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 317",
+      "script": "src/exp993_within_leaf_r_vs_v_residual_page_specific_topic_mi_vs_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp990",
+          "exp_num": 990,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp994",
+      "exp_num": 994,
+      "title": "Exp994_Stars_Mode1_vs_Mode2_33_Physical_Anchors_Distribution_Audit",
+      "headline": "Exp994 ([Hole L4-1 / L4-2]): Do the 33 Physical Anchors (Pharma-12 & Zodiac-26) Segregate Between Stars' Mode 1 (V:e/-edy) vs Mode 2 (V:a/-a)?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 317",
+      "script": "src/exp994_stars_mode1_vs_mode2_33_physical_anchors_distribution_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp988",
+          "exp_num": 988,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp989",
+          "exp_num": 989,
           "relation": "derived_from"
         }
       ],
@@ -46907,6 +47015,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp961",
+      "target": "Exp994",
+      "source_num": 961,
+      "target_num": 994,
+      "relation": "derived_from",
+      "note": "Maps Exp961 frozen 33-anchor benchmark onto Stars Mode 1 vs Mode 2",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp962",
       "target": "Exp965",
       "source_num": 962,
@@ -47228,6 +47345,42 @@
       "target_num": 990,
       "relation": "derived_from",
       "note": "[990-Exp Milestone] Codex-Wide K=2 Same-Leaf R/V Lock Census: Stars 12/12 (100%, p=3.2e-4), Herbal-A 40/42 (95.2%, p=4.5e-7 even across different plants!) & Herbal-B 12/15 (80.0%, p=0.012) lock R/V, while Balneo (5/9, p=0.718) & Macer (7/12, p=0.331) are NULL",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp988",
+      "target": "Exp994",
+      "source_num": 988,
+      "target_num": 994,
+      "relation": "derived_from",
+      "note": "Cited in Exp994 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp989",
+      "target": "Exp994",
+      "source_num": 989,
+      "target_num": 994,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] 33 Physical Anchors segregate into Stars Mode 2 (V:a/-a): All-33 2.25% vs 1.33% (OR=0.59, p=3.5e-4), Zodiac-26 p=0.0086, Pharma-12 p=0.0226; top anchor 'pa' 14 vs 0 (BH-FDR q=0.031)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp990",
+      "target": "Exp992",
+      "source_num": 990,
+      "target_num": 992,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L2-2 Breakthrough] Herbal-A 95.2% R/V Mode Lock Anatomy: all 90 folios are Scribe 1, 0/16 botanical visual features (min q=0.41 NULL), while 8/8 (100.0%) intact conjoint bifolia lock to the same mode (vs 50.0% non-bif, OR=inf, p=0.0074; Quire p=3.0e-5)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp990",
+      "target": "Exp993",
+      "source_num": 990,
+      "target_num": 993,
+      "relation": "derived_from",
+      "note": "[Hole L4-1] Within-Leaf R-vs-V Residual Page-Specific Topic MI: Herbal-B is 97.4% sheet-level (Side|Leaf z=+1.1 NULL, RareSide 0.000b!), Stars 93.7% (0.021b), Herbal-A 88.5% (RareSide 0.011b vs Macer 0.030b & Celsus 0.053b)",
       "evidence_source": "curated"
     }
   ]
