@@ -27527,6 +27527,76 @@ def build_fig313_exp980_982(r980: dict, r981: dict, r982: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig314_exp983_985(r983: dict, r984: dict, r985: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 314: Stars Wrapper<->Top50 Lock (r=+0.62), 5/5 Codex Topic Inversion & Low-Dim SVD Spectrum (Exp983-985)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.4px">Fig. 314 — Stars Wrapper&lt;-&gt;Top50 Lock (r=+0.62), 5/5 Codex Topic Inversion &amp; SVD Spectrum</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp983: Wrapper&lt;-&gt;Top50 r=+0.618 (z=+10.1), Order NULL | Exp984: 5/5 sections Top50 73-94%, Atomic &lt;=0.6% | Exp985: CurB PR=16.8 vs Euro 25.5-29.9.</text>')
+
+    # Panel A (Left Top): Exp983 Stars 25-Leaf Coupling & Same-Leaf R/V Lock
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp983: Stars 25-Leaf Multi-Channel Coupling (Mantel 2,000x)</text>')
+    m83 = r983["mantel_2000x"]
+    ord83 = r983["folio_order_pc1_spearman"]
+    rows_a = [
+        ("Wrap <-> Top-50", m83["wrapper_vs_top50"]["r"], "#16a34a", f"r={m83['wrapper_vs_top50']['r']:+.3f} (z={m83['wrapper_vs_top50']['z']:+.1f}, p=0.0005)"),
+        ("Wrap <-> Rare", m83["wrapper_vs_rare"]["r"], "#2563eb", f"r={m83['wrapper_vs_rare']['r']:+.3f} (z={m83['wrapper_vs_rare']['z']:+.1f}, p=0.0005)"),
+        ("Top-50 <-> Rare", m83["top50_vs_rare"]["r"], "#7c3aed", f"r={m83['top50_vs_rare']['r']:+.3f} (z={m83['top50_vs_rare']['z']:+.1f}, p=0.0005)"),
+        ("PC1 vs PageOrder", ord83["wrapper_abs_r"], "#94a3b8", f"Wrap |r|={ord83['wrapper_abs_r']:.3f} (p={ord83['wrapper_p']:.2f}) | Top50 {ord83['top50_abs_r']:.3f} NULL"),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(rows_a):
+        yb = 110 + idx * 30
+        bw = max(8, min(140, int(abs(val) / 0.70 * 140)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.3px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="134" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{140+bw}" y="{yb+10}" class="val" style="font-size:6.0px;fill:#0f172a">{escape(txt)}</text>')
+    lines.append('  <text x="38" y="254" class="note" style="font-size:6.2px">Same-Leaf R/V Lock: Wrap +0.350 (p&lt;1e-4), Top50 +0.503 (p&lt;1e-4) -&gt; 1 unified leaf mode!</text>')
+
+    # Panel B (Left Bottom): Exp985 Effective Dimensionality (Participation Ratio, 60 leaves)
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp985: 60-Leaf Effective Dimensionality (Participation Ratio)</text>')
+    for idx, row in enumerate(r985["profiles"]):
+        yb = 316 + idx * 25
+        bw = max(8, min(145, int(row["participation_ratio"] / 32.0 * 145)))
+        is_ms = row["corpus"].startswith("MS408")
+        col = "#dc2626" if "AllProse" in row["corpus"] or "CurrierB" in row["corpus"] else ("#d97706" if is_ms else "#2563eb")
+        short = row["corpus"].replace("_60f", "").replace("_60ch", "")
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:6.2px">{escape(short)}</text>')
+        lines.append(f'  <rect x="142" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{148+bw}" y="{yb+9}" class="val" style="font-size:6.0px;fill:#0f172a">PR={row["participation_ratio"]:.2f} | Top3={row["top3_var_pct"]:.1f}% | Top5={row["top5_var_pct"]:.1f}%</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:6.2px">Even within Currier B alone, PR=16.82 is 1.5x-1.8x lower-dimensional than Latin/Italian!</text>')
+
+    # Panel C (Right): Exp984 5/5 Codex-Wide Universal Topic-Source Inversion
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp984: 5/5 Codex-Wide Topic-Source Inversion vs Euro</text>')
+    lines.append('  <text x="482" y="114" class="note" style="font-size:6.4px">Share of leaf topic MI: Top-50 Carrier [Blue] vs Pure Atomic Rare [Red]:</text>')
+    # Combine 5 MS408 sections + Old Italian + Celsus/Macer refs from Exp982
+    bars = []
+    for r in r984["sections_and_controls"]:
+        st = r["strata"]
+        bars.append((r["corpus"], st["1_Top50_Carrier"]["share_of_total_topic_mi_pct"], max(0.0, st["3_Pure_Atomic_Rare"]["share_of_total_topic_mi_pct"])))
+    bars.append(("Celsus_Latin (Exp982)", 28.2, 58.1))
+    bars.append(("Macer_Latin (Exp982)", 15.1, 70.4))
+    for idx, (lbl, p_top, p_at) in enumerate(bars):
+        yb = 128 + idx * 32
+        b_top = max(3, min(145, int(p_top / 100.0 * 145)))
+        b_at = max(2, min(145, int(p_at / 100.0 * 145)))
+        lines.append(f'  <text x="484" y="{yb+12}" class="axis" style="font-size:6.1px">{escape(lbl[:21])}</text>')
+        lines.append(f'  <rect x="606" y="{yb}" width="{b_top}" height="8" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{612+b_top}" y="{yb+7}" class="val" style="font-size:5.7px">Top50 {p_top:.1f}%</text>')
+        lines.append(f'  <rect x="606" y="{yb+10}" width="{b_at}" height="8" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{612+b_at}" y="{yb+17}" class="axis" style="font-size:5.7px">Atomic {p_at:.1f}%</text>')
+
+    lines.append('  <line x1="482" y1="394" x2="882" y2="394" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="414" class="val" style="font-size:7.0px;fill:#16a34a">5/5 Unanimous Codex-Wide Universal Law (Exp984):</text>')
+    lines.append('  <text x="488" y="432" class="axis" style="font-size:6.3px;fill:#0f172a">• 5/5 MS 408 sections: Top-50 = 73.4%-93.6%, Atomic Rare &lt;= 0.6% (4/5 NULL).</text>')
+    lines.append('  <text x="488" y="448" class="axis" style="font-size:6.3px;fill:#0f172a">• 3/3 European corpora: Atomic Rare = 38.0%-70.4% (completely opposite!).</text>')
+    lines.append('  <text x="488" y="470" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 985 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.194.0 (Exp983-985, Fig. 314): Stars Wrapper&lt;-&gt;Top50 Lock, 5/5 Codex Topic Inversion &amp; SVD Dimensionality.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28498,6 +28568,9 @@ def generate_figures() -> list[Path]:
     r980 = json.loads((RESULTS_DIR / "exp980_980exp_milestone_lossy_100class_vs_2word_expansion_capacity_showdown.json").read_text(encoding="utf-8"))
     r981 = json.loads((RESULTS_DIR / "exp981_wrapper_entropy_312bits_complete_conditional_budget_decomposition.json").read_text(encoding="utf-8"))
     r982 = json.loads((RESULTS_DIR / "exp982_stars_0148bit_leaf_topic_mi_source_decomposition_top50_vs_compound_vs_atomic.json").read_text(encoding="utf-8"))
+    r983 = json.loads((RESULTS_DIR / "exp983_stars_25leaves_wrapper_0198b_vs_top50_stem_0109b_coupling_mantel.json").read_text(encoding="utf-8"))
+    r984 = json.loads((RESULTS_DIR / "exp984_all_5_sections_topic_source_inversion_top50_vs_atomic_universality.json").read_text(encoding="utf-8"))
+    r985 = json.loads((RESULTS_DIR / "exp985_effective_dimensionality_svd_spectrum_ms408_vs_latin_and_italian.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28813,6 +28886,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig311_exp974_976_peripheral_anatomy_29x29_topology_and_cross_author_qap_limit.svg", build_fig311_exp974_976(r974, r975, r976)),
         (FIGURES_DIR / "fig312_exp977_979_information_capacity_3part_wrapper_and_25leaf_topic_mi.svg", build_fig312_exp977_979(r977, r978, r979)),
         (FIGURES_DIR / "fig313_exp980_982_980exp_milestone_lossy100_wrapper_budget_and_topic_inversion.svg", build_fig313_exp980_982(r980, r981, r982)),
+        (FIGURES_DIR / "fig314_exp983_985_stars_wrapper_stem_lock_5sec_inversion_and_svd_dim.svg", build_fig314_exp983_985(r983, r984, r985)),
     ]
     written = []
     for path, content in outputs:

@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 982,
-  "n_edges": 1473,
+  "n_nodes": 985,
+  "n_edges": 1480,
   "status_counts": {
     "refuted": 48,
-    "supported": 832,
+    "supported": 835,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1133,
+    "derived_from": 1140,
     "refutes": 22,
     "synthesizes": 265,
     "narrows": 53
@@ -33446,7 +33446,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp983",
+          "exp_num": 983,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp985",
+          "exp_num": 985,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp982",
@@ -33471,6 +33482,125 @@
         {
           "exp_id": "Exp979",
           "exp_num": 979,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp983",
+          "exp_num": 983,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp984",
+          "exp_num": 984,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp985",
+          "exp_num": 985,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp983",
+      "exp_num": 983,
+      "title": "Exp983_Stars_25Leaves_Wrapper_vs_Top50_Stem_Coupling_Mantel",
+      "headline": "Exp983 ([Hole L4-1 / L4-2]): Stars 25-Leaf Coupling Test — Are Wrapper (0.198b) and Top-50 Stems (0.109b) One Unified Mode or Two Orthogonal Axes?",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "B_Line_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 314",
+      "script": "src/exp983_stars_25leaves_wrapper_0198b_vs_top50_stem_0109b_coupling_mantel.py",
+      "parents": [
+        {
+          "exp_id": "Exp981",
+          "exp_num": 981,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp982",
+          "exp_num": 982,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp985",
+          "exp_num": 985,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp984",
+      "exp_num": 984,
+      "title": "Exp984_All_5_Sections_Topic_Source_Inversion_Top50_vs_Atomic_Universality",
+      "headline": "Exp984 ([Hole L4-1]): Codex-Wide Universality of the Topic-Source Inversion (All 5 MS 408 Prose Sections vs Celsus, Macer & Old Italian)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 314",
+      "script": "src/exp984_all_5_sections_topic_source_inversion_top50_vs_atomic_universality.py",
+      "parents": [
+        {
+          "exp_id": "Exp982",
+          "exp_num": 982,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp985",
+          "exp_num": 985,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp985",
+      "exp_num": 985,
+      "title": "Exp985_Effective_Dimensionality_SVD_Spectrum_MS408_vs_Latin_and_Italian",
+      "headline": "Exp985 ([Hole L4-1 / L4-2]): Effective Dimensionality (SVD Eigenvalue Spectrum & Participation Ratio) of Leaf-Level Stem+Wrapper Space (MS 408 vs Latin/Italian)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 314",
+      "script": "src/exp985_effective_dimensionality_svd_spectrum_ms408_vs_latin_and_italian.py",
+      "parents": [
+        {
+          "exp_id": "Exp981",
+          "exp_num": 981,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp982",
+          "exp_num": 982,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp983",
+          "exp_num": 983,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp984",
+          "exp_num": 984,
           "relation": "derived_from"
         }
       ],
@@ -46733,6 +46863,69 @@
       "target_num": 982,
       "relation": "derived_from",
       "note": "[Hole L4-1 Decisive Inversion] Source Decomposition of 25-Leaf Topic MI: Latin puts 58-70% in Pure Atomic Rare stems (Macer 70.4%, Celsus 58.1%), whereas MS 408 Stars puts 73.5% in Top-50 Carriers & only 0.5% in Atomic Rare!",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp981",
+      "target": "Exp983",
+      "source_num": 981,
+      "target_num": 983,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] Stars 25-Leaf Multi-Channel Lock: Wrapper<->Top50 Mantel r=+0.618 (z=+10.1, p=0.0005), Wrapper<->Rare r=+0.493 (z=+8.0), folio-order NULL (p=0.70), Same-Leaf R/V lock p<1e-4 -> 1 unified leaf mode",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp981",
+      "target": "Exp985",
+      "source_num": 981,
+      "target_num": 985,
+      "relation": "derived_from",
+      "note": "Cited in Exp985 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp982",
+      "target": "Exp983",
+      "source_num": 982,
+      "target_num": 983,
+      "relation": "derived_from",
+      "note": "Cited in Exp983 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp982",
+      "target": "Exp984",
+      "source_num": 982,
+      "target_num": 984,
+      "relation": "derived_from",
+      "note": "[Hole L4-1 5/5 Codex Law] All 5 MS 408 prose sections (HA/HB/P/B/S) show 73.4%-93.6% Top-50 & <=0.6% Pure Atomic Rare (4/5 literally 0% NULL), diametric opposite of 3/3 Euro prose (Italian 38.0%, Celsus 58.1%, Macer 70.4%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp982",
+      "target": "Exp985",
+      "source_num": 982,
+      "target_num": 985,
+      "relation": "derived_from",
+      "note": "Cited in Exp985 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp983",
+      "target": "Exp985",
+      "source_num": 983,
+      "target_num": 985,
+      "relation": "derived_from",
+      "note": "Cited in Exp985 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp984",
+      "target": "Exp985",
+      "source_num": 984,
+      "target_num": 985,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] 60-Leaf SVD Effective Dimensionality: MS 408 All (PR=15.84, Top3=34.6%) & Currier B alone (PR=16.82, Top3=33.1%) are 1.5x-1.8x lower-dimensional than Celsus (25.47), Macer (27.75) & Old Italian (29.88)",
       "evidence_source": "curated"
     }
   ]

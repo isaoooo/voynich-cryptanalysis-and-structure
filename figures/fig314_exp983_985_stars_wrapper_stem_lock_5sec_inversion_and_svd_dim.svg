@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 314: Stars Wrapper&lt;-&gt;Top50 Lock (r=+0.62), 5/5 Codex Topic Inversion &amp; Low-Dim SVD Spectrum (Exp983-985)">
+  <title>Figure 314: Stars Wrapper&lt;-&gt;Top50 Lock (r=+0.62), 5/5 Codex Topic Inversion &amp; Low-Dim SVD Spectrum (Exp983-985)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:12.4px">Fig. 314 — Stars Wrapper&lt;-&gt;Top50 Lock (r=+0.62), 5/5 Codex Topic Inversion &amp; SVD Spectrum</text>
+  <text x="28" y="53" class="note">Exp983: Wrapper&lt;-&gt;Top50 r=+0.618 (z=+10.1), Order NULL | Exp984: 5/5 sections Top50 73-94%, Atomic &lt;=0.6% | Exp985: CurB PR=16.8 vs Euro 25.5-29.9.</text>
+  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp983: Stars 25-Leaf Multi-Channel Coupling (Mantel 2,000x)</text>
+  <text x="38" y="120" class="axis" style="font-size:6.3px">Wrap &lt;-&gt; Top-50</text>
+  <rect x="134" y="110" width="123" height="12" rx="2" fill="#16a34a"/>
+  <text x="263" y="120" class="val" style="font-size:6.0px;fill:#0f172a">r=+0.618 (z=+10.1, p=0.0005)</text>
+  <text x="38" y="150" class="axis" style="font-size:6.3px">Wrap &lt;-&gt; Rare</text>
+  <rect x="134" y="140" width="98" height="12" rx="2" fill="#2563eb"/>
+  <text x="238" y="150" class="val" style="font-size:6.0px;fill:#0f172a">r=+0.493 (z=+8.0, p=0.0005)</text>
+  <text x="38" y="180" class="axis" style="font-size:6.3px">Top-50 &lt;-&gt; Rare</text>
+  <rect x="134" y="170" width="70" height="12" rx="2" fill="#7c3aed"/>
+  <text x="210" y="180" class="val" style="font-size:6.0px;fill:#0f172a">r=+0.354 (z=+5.7, p=0.0005)</text>
+  <text x="38" y="210" class="axis" style="font-size:6.3px">PC1 vs PageOrder</text>
+  <rect x="134" y="200" width="16" height="12" rx="2" fill="#94a3b8"/>
+  <text x="156" y="210" class="val" style="font-size:6.0px;fill:#0f172a">Wrap |r|=0.081 (p=0.70) | Top50 0.130 NULL</text>
+  <text x="38" y="254" class="note" style="font-size:6.2px">Same-Leaf R/V Lock: Wrap +0.350 (p&lt;1e-4), Top50 +0.503 (p&lt;1e-4) -&gt; 1 unified leaf mode!</text>
+  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp985: 60-Leaf Effective Dimensionality (Participation Ratio)</text>
+  <text x="38" y="325" class="axis" style="font-size:6.2px">MS408_AllProse</text>
+  <rect x="142" y="316" width="71" height="11" rx="2" fill="#dc2626"/>
+  <text x="219" y="325" class="val" style="font-size:6.0px;fill:#0f172a">PR=15.84 | Top3=34.6% | Top5=45.3%</text>
+  <text x="38" y="350" class="axis" style="font-size:6.2px">MS408_CurrierB</text>
+  <rect x="142" y="341" width="76" height="11" rx="2" fill="#dc2626"/>
+  <text x="224" y="350" class="val" style="font-size:6.0px;fill:#0f172a">PR=16.82 | Top3=33.1% | Top5=44.0%</text>
+  <text x="38" y="375" class="axis" style="font-size:6.2px">MS408_CurrierA</text>
+  <rect x="142" y="366" width="108" height="11" rx="2" fill="#d97706"/>
+  <text x="256" y="375" class="val" style="font-size:6.0px;fill:#0f172a">PR=23.99 | Top3=24.3% | Top5=33.5%</text>
+  <text x="38" y="400" class="axis" style="font-size:6.2px">Celsus_Medical</text>
+  <rect x="142" y="391" width="115" height="11" rx="2" fill="#2563eb"/>
+  <text x="263" y="400" class="val" style="font-size:6.0px;fill:#0f172a">PR=25.47 | Top3=23.2% | Top5=33.6%</text>
+  <text x="38" y="425" class="axis" style="font-size:6.2px">Macer_Herbal</text>
+  <rect x="142" y="416" width="125" height="11" rx="2" fill="#2563eb"/>
+  <text x="273" y="425" class="val" style="font-size:6.0px;fill:#0f172a">PR=27.75 | Top3=20.4% | Top5=30.0%</text>
+  <text x="38" y="450" class="axis" style="font-size:6.2px">Old_Italian</text>
+  <rect x="142" y="441" width="135" height="11" rx="2" fill="#2563eb"/>
+  <text x="283" y="450" class="val" style="font-size:6.0px;fill:#0f172a">PR=29.88 | Top3=19.2% | Top5=28.0%</text>
+  <text x="38" y="476" class="note" style="font-size:6.2px">Even within Currier B alone, PR=16.82 is 1.5x-1.8x lower-dimensional than Latin/Italian!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp984: 5/5 Codex-Wide Topic-Source Inversion vs Euro</text>
+  <text x="482" y="114" class="note" style="font-size:6.4px">Share of leaf topic MI: Top-50 Carrier [Blue] vs Pure Atomic Rare [Red]:</text>
+  <text x="484" y="140" class="axis" style="font-size:6.1px">MS408_Herbal_A(95f)</text>
+  <rect x="606" y="128" width="132" height="8" rx="2" fill="#2563eb"/>
+  <text x="744" y="135" class="val" style="font-size:5.7px">Top50 91.5%</text>
+  <rect x="606" y="138" width="2" height="8" rx="2" fill="#dc2626"/>
+  <text x="614" y="145" class="axis" style="font-size:5.7px">Atomic 0.0%</text>
+  <text x="484" y="172" class="axis" style="font-size:6.1px">MS408_Herbal_B(33f)</text>
+  <rect x="606" y="160" width="132" height="8" rx="2" fill="#2563eb"/>
+  <text x="744" y="167" class="val" style="font-size:5.7px">Top50 91.5%</text>
+  <rect x="606" y="170" width="2" height="8" rx="2" fill="#dc2626"/>
+  <text x="614" y="177" class="axis" style="font-size:5.7px">Atomic 0.0%</text>
+  <text x="484" y="204" class="axis" style="font-size:6.1px">MS408_Pharma(16f)</text>
+  <rect x="606" y="192" width="106" height="8" rx="2" fill="#2563eb"/>
+  <text x="718" y="199" class="val" style="font-size:5.7px">Top50 73.4%</text>
+  <rect x="606" y="202" width="2" height="8" rx="2" fill="#dc2626"/>
+  <text x="614" y="209" class="axis" style="font-size:5.7px">Atomic 0.0%</text>
+  <text x="484" y="236" class="axis" style="font-size:6.1px">MS408_Balneo(19f)</text>
+  <rect x="606" y="224" width="135" height="8" rx="2" fill="#2563eb"/>
+  <text x="747" y="231" class="val" style="font-size:5.7px">Top50 93.6%</text>
+  <rect x="606" y="234" width="2" height="8" rx="2" fill="#dc2626"/>
+  <text x="614" y="241" class="axis" style="font-size:5.7px">Atomic 0.0%</text>
+  <text x="484" y="268" class="axis" style="font-size:6.1px">MS408_Stars(25f)</text>
+  <rect x="606" y="256" width="106" height="8" rx="2" fill="#2563eb"/>
+  <text x="718" y="263" class="val" style="font-size:5.7px">Top50 73.5%</text>
+  <rect x="606" y="266" width="2" height="8" rx="2" fill="#dc2626"/>
+  <text x="614" y="273" class="axis" style="font-size:5.7px">Atomic 0.6%</text>
+  <text x="484" y="300" class="axis" style="font-size:6.1px">Old_Italian_25ch</text>
+  <rect x="606" y="288" width="44" height="8" rx="2" fill="#2563eb"/>
+  <text x="656" y="295" class="val" style="font-size:5.7px">Top50 30.6%</text>
+  <rect x="606" y="298" width="55" height="8" rx="2" fill="#dc2626"/>
+  <text x="667" y="305" class="axis" style="font-size:5.7px">Atomic 38.0%</text>
+  <text x="484" y="332" class="axis" style="font-size:6.1px">Celsus_Latin (Exp982)</text>
+  <rect x="606" y="320" width="40" height="8" rx="2" fill="#2563eb"/>
+  <text x="652" y="327" class="val" style="font-size:5.7px">Top50 28.2%</text>
+  <rect x="606" y="330" width="84" height="8" rx="2" fill="#dc2626"/>
+  <text x="696" y="337" class="axis" style="font-size:5.7px">Atomic 58.1%</text>
+  <text x="484" y="364" class="axis" style="font-size:6.1px">Macer_Latin (Exp982)</text>
+  <rect x="606" y="352" width="21" height="8" rx="2" fill="#2563eb"/>
+  <text x="633" y="359" class="val" style="font-size:5.7px">Top50 15.1%</text>
+  <rect x="606" y="362" width="102" height="8" rx="2" fill="#dc2626"/>
+  <text x="714" y="369" class="axis" style="font-size:5.7px">Atomic 70.4%</text>
+  <line x1="482" y1="394" x2="882" y2="394" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="414" class="val" style="font-size:7.0px;fill:#16a34a">5/5 Unanimous Codex-Wide Universal Law (Exp984):</text>
+  <text x="488" y="432" class="axis" style="font-size:6.3px;fill:#0f172a">• 5/5 MS 408 sections: Top-50 = 73.4%-93.6%, Atomic Rare &lt;= 0.6% (4/5 NULL).</text>
+  <text x="488" y="448" class="axis" style="font-size:6.3px;fill:#0f172a">• 3/3 European corpora: Atomic Rare = 38.0%-70.4% (completely opposite!).</text>
+  <text x="488" y="470" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 985 experiments).</text>
+  <text x="28" y="505" class="note">v15.194.0 (Exp983-985, Fig. 314): Stars Wrapper&lt;-&gt;Top50 Lock, 5/5 Codex Topic Inversion &amp; SVD Dimensionality.</text>
+</svg>

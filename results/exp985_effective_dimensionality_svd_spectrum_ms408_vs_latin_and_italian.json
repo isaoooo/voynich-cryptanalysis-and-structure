@@ -1,0 +1,67 @@
+{
+  "experiment": "Exp985_Effective_Dimensionality_SVD_Spectrum_MS408_vs_Latin_and_Italian",
+  "n_features": 80,
+  "profiles": [
+    {
+      "corpus": "MS408_AllProse_60f",
+      "n_leaves": 60,
+      "participation_ratio": 15.84,
+      "spectral_eff_dim_expH": 26.7,
+      "pc1_var_pct": 17.7,
+      "top3_var_pct": 34.6,
+      "top5_var_pct": 45.3,
+      "top10_var_pct": 62.6
+    },
+    {
+      "corpus": "MS408_CurrierB_60f",
+      "n_leaves": 60,
+      "participation_ratio": 16.82,
+      "spectral_eff_dim_expH": 27.6,
+      "pc1_var_pct": 16.8,
+      "top3_var_pct": 33.1,
+      "top5_var_pct": 44.0,
+      "top10_var_pct": 61.2
+    },
+    {
+      "corpus": "MS408_CurrierA_60f",
+      "n_leaves": 60,
+      "participation_ratio": 23.99,
+      "spectral_eff_dim_expH": 34.2,
+      "pc1_var_pct": 12.4,
+      "top3_var_pct": 24.3,
+      "top5_var_pct": 33.5,
+      "top10_var_pct": 51.7
+    },
+    {
+      "corpus": "Celsus_Medical_60ch",
+      "n_leaves": 60,
+      "participation_ratio": 25.47,
+      "spectral_eff_dim_expH": 34.75,
+      "pc1_var_pct": 10.4,
+      "top3_var_pct": 23.2,
+      "top5_var_pct": 33.6,
+      "top10_var_pct": 51.8
+    },
+    {
+      "corpus": "Macer_Herbal_60ch",
+      "n_leaves": 56,
+      "participation_ratio": 27.75,
+      "spectral_eff_dim_expH": 35.59,
+      "pc1_var_pct": 9.2,
+      "top3_var_pct": 20.4,
+      "top5_var_pct": 30.0,
+      "top10_var_pct": 48.8
+    },
+    {
+      "corpus": "Old_Italian_60ch",
+      "n_leaves": 60,
+      "participation_ratio": 29.88,
+      "spectral_eff_dim_expH": 38.13,
+      "pc1_var_pct": 8.1,
+      "top3_var_pct": 19.2,
+      "top5_var_pct": 28.0,
+      "top10_var_pct": 46.9
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

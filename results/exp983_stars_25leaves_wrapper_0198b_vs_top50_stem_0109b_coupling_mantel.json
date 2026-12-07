@@ -1,0 +1,45 @@
+{
+  "experiment": "Exp983_Stars_25Leaves_Wrapper_vs_Top50_Stem_Coupling_Mantel",
+  "n_stars_folios": 25,
+  "mantel_2000x": {
+    "wrapper_vs_top50": {
+      "r": 0.6178,
+      "z": 10.14,
+      "perm_p": 0.0005
+    },
+    "wrapper_vs_rare": {
+      "r": 0.4926,
+      "z": 8.04,
+      "perm_p": 0.0005
+    },
+    "top50_vs_rare": {
+      "r": 0.3537,
+      "z": 5.65,
+      "perm_p": 0.0005
+    }
+  },
+  "folio_order_pc1_spearman": {
+    "wrapper_abs_r": 0.0808,
+    "wrapper_p": 0.70113,
+    "top50_abs_r": 0.13,
+    "top50_p": 0.53568
+  },
+  "same_leaf_rv_coherence": {
+    "wrapper": {
+      "same_leaf_mean": 0.3504,
+      "diff_leaf_mean": -0.0558,
+      "mw_p": 0.0
+    },
+    "top50": {
+      "same_leaf_mean": 0.5028,
+      "diff_leaf_mean": -0.0618,
+      "mw_p": 4e-05
+    },
+    "rare": {
+      "same_leaf_mean": 0.0564,
+      "diff_leaf_mean": -0.0446,
+      "mw_p": 0.0001
+    }
+  },
+  "plaintext_words_claimed": 0
+}

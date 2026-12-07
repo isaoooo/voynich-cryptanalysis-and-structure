@@ -1,0 +1,194 @@
+{
+  "experiment": "Exp984_All_5_Sections_Topic_Source_Inversion_Top50_vs_Atomic_Universality",
+  "ms408_5sections_top50_gt50_count": 5,
+  "ms408_5sections_atomic_lt5_count": 5,
+  "sections_and_controls": [
+    {
+      "corpus": "MS408_Herbal_A(95f)",
+      "total_excess_mi_bits": 0.1135,
+      "stratum_choice_excess_mi_bits": 0.0168,
+      "strata": {
+        "1_Top50_Carrier": {
+          "n_tokens": 6085,
+          "token_share_pct": 76.4,
+          "within_stratum_excess_mi_bits": 0.1359,
+          "within_stratum_z": 13.88,
+          "weighted_contribution_bits": 0.1038,
+          "share_of_total_topic_mi_pct": 91.5
+        },
+        "2_Compound_or_Lev1": {
+          "n_tokens": 1519,
+          "token_share_pct": 19.1,
+          "within_stratum_excess_mi_bits": 0.0417,
+          "within_stratum_z": 6.08,
+          "weighted_contribution_bits": 0.008,
+          "share_of_total_topic_mi_pct": 7.0
+        },
+        "3_Pure_Atomic_Rare": {
+          "n_tokens": 363,
+          "token_share_pct": 4.6,
+          "within_stratum_excess_mi_bits": -0.0014,
+          "within_stratum_z": -0.51,
+          "weighted_contribution_bits": -0.0001,
+          "share_of_total_topic_mi_pct": -0.1
+        }
+      }
+    },
+    {
+      "corpus": "MS408_Herbal_B(33f)",
+      "total_excess_mi_bits": 0.1025,
+      "stratum_choice_excess_mi_bits": 0.0053,
+      "strata": {
+        "1_Top50_Carrier": {
+          "n_tokens": 2717,
+          "token_share_pct": 77.5,
+          "within_stratum_excess_mi_bits": 0.121,
+          "within_stratum_z": 9.63,
+          "weighted_contribution_bits": 0.0937,
+          "share_of_total_topic_mi_pct": 91.5
+        },
+        "2_Compound_or_Lev1": {
+          "n_tokens": 648,
+          "token_share_pct": 18.5,
+          "within_stratum_excess_mi_bits": 0.0268,
+          "within_stratum_z": 1.84,
+          "weighted_contribution_bits": 0.005,
+          "share_of_total_topic_mi_pct": 4.8
+        },
+        "3_Pure_Atomic_Rare": {
+          "n_tokens": 142,
+          "token_share_pct": 4.0,
+          "within_stratum_excess_mi_bits": -0.0028,
+          "within_stratum_z": -0.5,
+          "weighted_contribution_bits": -0.0001,
+          "share_of_total_topic_mi_pct": -0.1
+        }
+      }
+    },
+    {
+      "corpus": "MS408_Pharma(16f)",
+      "total_excess_mi_bits": 0.09,
+      "stratum_choice_excess_mi_bits": 0.0121,
+      "strata": {
+        "1_Top50_Carrier": {
+          "n_tokens": 1805,
+          "token_share_pct": 78.3,
+          "within_stratum_excess_mi_bits": 0.0844,
+          "within_stratum_z": 6.59,
+          "weighted_contribution_bits": 0.0661,
+          "share_of_total_topic_mi_pct": 73.4
+        },
+        "2_Compound_or_Lev1": {
+          "n_tokens": 384,
+          "token_share_pct": 16.7,
+          "within_stratum_excess_mi_bits": 0.0665,
+          "within_stratum_z": 3.39,
+          "weighted_contribution_bits": 0.0111,
+          "share_of_total_topic_mi_pct": 12.3
+        },
+        "3_Pure_Atomic_Rare": {
+          "n_tokens": 117,
+          "token_share_pct": 5.1,
+          "within_stratum_excess_mi_bits": -0.0026,
+          "within_stratum_z": -0.42,
+          "weighted_contribution_bits": -0.0001,
+          "share_of_total_topic_mi_pct": -0.1
+        }
+      }
+    },
+    {
+      "corpus": "MS408_Balneo(19f)",
+      "total_excess_mi_bits": 0.0761,
+      "stratum_choice_excess_mi_bits": 0.0024,
+      "strata": {
+        "1_Top50_Carrier": {
+          "n_tokens": 5422,
+          "token_share_pct": 86.9,
+          "within_stratum_excess_mi_bits": 0.082,
+          "within_stratum_z": 16.58,
+          "weighted_contribution_bits": 0.0713,
+          "share_of_total_topic_mi_pct": 93.6
+        },
+        "2_Compound_or_Lev1": {
+          "n_tokens": 697,
+          "token_share_pct": 11.2,
+          "within_stratum_excess_mi_bits": 0.0594,
+          "within_stratum_z": 3.31,
+          "weighted_contribution_bits": 0.0066,
+          "share_of_total_topic_mi_pct": 8.7
+        },
+        "3_Pure_Atomic_Rare": {
+          "n_tokens": 121,
+          "token_share_pct": 1.9,
+          "within_stratum_excess_mi_bits": -0.013,
+          "within_stratum_z": -0.89,
+          "weighted_contribution_bits": -0.0003,
+          "share_of_total_topic_mi_pct": -0.3
+        }
+      }
+    },
+    {
+      "corpus": "MS408_Stars(25f)",
+      "total_excess_mi_bits": 0.1478,
+      "stratum_choice_excess_mi_bits": 0.0172,
+      "strata": {
+        "1_Top50_Carrier": {
+          "n_tokens": 8745,
+          "token_share_pct": 75.5,
+          "within_stratum_excess_mi_bits": 0.144,
+          "within_stratum_z": 40.47,
+          "weighted_contribution_bits": 0.1087,
+          "share_of_total_topic_mi_pct": 73.5
+        },
+        "2_Compound_or_Lev1": {
+          "n_tokens": 2283,
+          "token_share_pct": 19.7,
+          "within_stratum_excess_mi_bits": 0.1301,
+          "within_stratum_z": 9.14,
+          "weighted_contribution_bits": 0.0256,
+          "share_of_total_topic_mi_pct": 17.3
+        },
+        "3_Pure_Atomic_Rare": {
+          "n_tokens": 558,
+          "token_share_pct": 4.8,
+          "within_stratum_excess_mi_bits": 0.0175,
+          "within_stratum_z": 2.67,
+          "weighted_contribution_bits": 0.0008,
+          "share_of_total_topic_mi_pct": 0.6
+        }
+      }
+    },
+    {
+      "corpus": "Old_Italian_25ch",
+      "total_excess_mi_bits": 0.0658,
+      "stratum_choice_excess_mi_bits": 0.0018,
+      "strata": {
+        "1_Top50_Carrier": {
+          "n_tokens": 4818,
+          "token_share_pct": 48.2,
+          "within_stratum_excess_mi_bits": 0.0418,
+          "within_stratum_z": 6.1,
+          "weighted_contribution_bits": 0.0201,
+          "share_of_total_topic_mi_pct": 30.6
+        },
+        "2_Compound_or_Lev1": {
+          "n_tokens": 1252,
+          "token_share_pct": 12.5,
+          "within_stratum_excess_mi_bits": 0.1512,
+          "within_stratum_z": 6.9,
+          "weighted_contribution_bits": 0.0189,
+          "share_of_total_topic_mi_pct": 28.8
+        },
+        "3_Pure_Atomic_Rare": {
+          "n_tokens": 3930,
+          "token_share_pct": 39.3,
+          "within_stratum_excess_mi_bits": 0.0636,
+          "within_stratum_z": 8.64,
+          "weighted_contribution_bits": 0.025,
+          "share_of_total_topic_mi_pct": 38.0
+        }
+      }
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

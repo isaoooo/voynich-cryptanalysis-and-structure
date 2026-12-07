@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 982,
+  "n_experiments_indexed": 985,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -27287,6 +27287,75 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp982_Stars_0148Bit_Leaf_Topic_MI_Source_Decomposition",
       "headline": "Exp982 ([Hole L4-1]): Source Decomposition of Stars' 0.1479 bits/token Leaf Topic Mutual Information (Top-50 Carrier vs Compound/Lev1 vs Pure Atomic)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 983,
+      "exp_id": "Exp983",
+      "script": "src/exp983_stars_25leaves_wrapper_0198b_vs_top50_stem_0109b_coupling_mantel.py",
+      "result_json": "results/exp983_stars_25leaves_wrapper_0198b_vs_top50_stem_0109b_coupling_mantel.json",
+      "figure": "Fig. 314",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "B_Line_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp983_Stars_25Leaves_Wrapper_vs_Top50_Stem_Coupling_Mantel",
+      "headline": "Exp983 ([Hole L4-1 / L4-2]): Stars 25-Leaf Coupling Test — Are Wrapper (0.198b) and Top-50 Stems (0.109b) One Unified Mode or Two Orthogonal Axes?",
+      "fdr_tests": [
+        {
+          "test_id": "exp983_stars_wrapper_vs_top50_mantel",
+          "role": "positive_claim",
+          "raw_p": 0.0005,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp983_stars_wrapper_vs_rare_mantel",
+          "role": "positive_claim",
+          "raw_p": 0.0005,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp983_stars_pc1_vs_folio_order_null",
+          "role": "null_control",
+          "raw_p": 0.70113,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 984,
+      "exp_id": "Exp984",
+      "script": "src/exp984_all_5_sections_topic_source_inversion_top50_vs_atomic_universality.py",
+      "result_json": "results/exp984_all_5_sections_topic_source_inversion_top50_vs_atomic_universality.json",
+      "figure": "Fig. 314",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp984_All_5_Sections_Topic_Source_Inversion_Top50_vs_Atomic_Universality",
+      "headline": "Exp984 ([Hole L4-1]): Codex-Wide Universality of the Topic-Source Inversion (All 5 MS 408 Prose Sections vs Celsus, Macer & Old Italian)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 985,
+      "exp_id": "Exp985",
+      "script": "src/exp985_effective_dimensionality_svd_spectrum_ms408_vs_latin_and_italian.py",
+      "result_json": "results/exp985_effective_dimensionality_svd_spectrum_ms408_vs_latin_and_italian.json",
+      "figure": "Fig. 314",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp985_Effective_Dimensionality_SVD_Spectrum_MS408_vs_Latin_and_Italian",
+      "headline": "Exp985 ([Hole L4-1 / L4-2]): Effective Dimensionality (SVD Eigenvalue Spectrum & Participation Ratio) of Leaf-Level Stem+Wrapper Space (MS 408 vs Latin/Italian)",
       "fdr_tests": []
     }
   ]

@@ -604,6 +604,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (977, 980, "derived_from", "[980-Exp Milestone] 4D Info-Capacity Showdown: Lossy 100-Class Taxonomic Code + Wrapper (#1 d4D=0.515, BiGain=-0.326b) beats Lossless 2-Word Expansion (1.586-2.118, falsified by +1.27..+2.09b BiGain) by 3.1x-4.1x"),
     (978, 981, "derived_from", "[Hole L4-1/L4-2] Complete Wrapper Entropy Budget (H(Wrap|Stem)=3.533b = 62.3% Pref + 37.7% Suf): Stars 25-Leaf Wrapper carries I_excess(Wrap;Leaf)=0.1982b (z=+35.6; Pref 0.097b, Suf 0.089b) — MORE leaf MI than stems!"),
     (979, 982, "derived_from", "[Hole L4-1 Decisive Inversion] Source Decomposition of 25-Leaf Topic MI: Latin puts 58-70% in Pure Atomic Rare stems (Macer 70.4%, Celsus 58.1%), whereas MS 408 Stars puts 73.5% in Top-50 Carriers & only 0.5% in Atomic Rare!"),
+    (981, 983, "derived_from", "[Hole L4-1/L4-2] Stars 25-Leaf Multi-Channel Lock: Wrapper<->Top50 Mantel r=+0.618 (z=+10.1, p=0.0005), Wrapper<->Rare r=+0.493 (z=+8.0), folio-order NULL (p=0.70), Same-Leaf R/V lock p<1e-4 -> 1 unified leaf mode"),
+    (982, 984, "derived_from", "[Hole L4-1 5/5 Codex Law] All 5 MS 408 prose sections (HA/HB/P/B/S) show 73.4%-93.6% Top-50 & <=0.6% Pure Atomic Rare (4/5 literally 0% NULL), diametric opposite of 3/3 Euro prose (Italian 38.0%, Celsus 58.1%, Macer 70.4%)"),
+    (984, 985, "derived_from", "[Hole L4-1/L4-2] 60-Leaf SVD Effective Dimensionality: MS 408 All (PR=15.84, Top3=34.6%) & Currier B alone (PR=16.82, Top3=33.1%) are 1.5x-1.8x lower-dimensional than Celsus (25.47), Macer (27.75) & Old Italian (29.88)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
