@@ -1,0 +1,157 @@
+{
+  "experiment": "Exp1014_C4_C5_151_Forbidden_Cells_Phonotactic_vs_Functional_Audit",
+  "n_high_exp_cells": 264,
+  "n_forbidden": 151,
+  "n_attested": 113,
+  "predictors": {
+    "P1_strip_ambiguity": {
+      "forb_pct": 15.2,
+      "att_pct": 0.0,
+      "forb_n": 23,
+      "att_n": 0,
+      "or": 999.0,
+      "fisher_p": 1.792e-06
+    },
+    "P2_rare_char_bigram": {
+      "forb_pct": 22.5,
+      "att_pct": 0.0,
+      "forb_n": 34,
+      "att_n": 0,
+      "or": 999.0,
+      "fisher_p": 1.353e-09
+    },
+    "P3_same_char_collision": {
+      "forb_pct": 7.9,
+      "att_pct": 9.7,
+      "forb_n": 12,
+      "att_n": 11,
+      "or": 0.8,
+      "fisher_p": 0.6625
+    },
+    "P4_polarity_mismatch": {
+      "forb_pct": 44.4,
+      "att_pct": 25.7,
+      "forb_n": 67,
+      "att_n": 29,
+      "or": 2.31,
+      "fisher_p": 0.001928
+    }
+  },
+  "waterfall_breakdown": {
+    "strip_ambiguity_n": 23,
+    "strip_ambiguity_pct": 15.2,
+    "phonotactic_only_n": 37,
+    "phonotactic_only_pct": 24.5,
+    "functional_polarity_only_n": 41,
+    "functional_polarity_only_pct": 27.2,
+    "residual_lexicalized_n": 50,
+    "residual_lexicalized_pct": 33.1
+  },
+  "clean_non_phonotactic_polarity_test": {
+    "clean_forb_n": 91,
+    "clean_att_n": 102,
+    "forb_mismatch_pct": 45.1,
+    "att_mismatch_pct": 26.5,
+    "or": 2.278,
+    "fisher_p": 0.01005
+  },
+  "top_clean_forbidden_examples": [
+    {
+      "stem": "e",
+      "class": "C4",
+      "wrapper": "o|",
+      "obs": 0,
+      "exp": 115.2,
+      "forbidden": 1,
+      "same_char_collision": 0,
+      "rare_char_bigram": 0,
+      "strip_ambiguity": 0,
+      "polarity_mismatch": 1
+    },
+    {
+      "stem": "e",
+      "class": "C4",
+      "wrapper": "cho|",
+      "obs": 0,
+      "exp": 78.7,
+      "forbidden": 1,
+      "same_char_collision": 0,
+      "rare_char_bigram": 0,
+      "strip_ambiguity": 0,
+      "polarity_mismatch": 1
+    },
+    {
+      "stem": "e",
+      "class": "C4",
+      "wrapper": "d|",
+      "obs": 0,
+      "exp": 35.2,
+      "forbidden": 1,
+      "same_char_collision": 0,
+      "rare_char_bigram": 0,
+      "strip_ambiguity": 0,
+      "polarity_mismatch": 1
+    },
+    {
+      "stem": "e",
+      "class": "C4",
+      "wrapper": "|ol",
+      "obs": 0,
+      "exp": 20.2,
+      "forbidden": 1,
+      "same_char_collision": 0,
+      "rare_char_bigram": 0,
+      "strip_ambiguity": 0,
+      "polarity_mismatch": 1
+    },
+    {
+      "stem": "e",
+      "class": "C4",
+      "wrapper": "qo|",
+      "obs": 0,
+      "exp": 25.5,
+      "forbidden": 1,
+      "same_char_collision": 0,
+      "rare_char_bigram": 0,
+      "strip_ambiguity": 0,
+      "polarity_mismatch": 1
+    },
+    {
+      "stem": "e",
+      "class": "C4",
+      "wrapper": "qok|",
+      "obs": 0,
+      "exp": 20.7,
+      "forbidden": 1,
+      "same_char_collision": 0,
+      "rare_char_bigram": 0,
+      "strip_ambiguity": 0,
+      "polarity_mismatch": 1
+    },
+    {
+      "stem": "d",
+      "class": "C4",
+      "wrapper": "a|",
+      "obs": 0,
+      "exp": 55.0,
+      "forbidden": 1,
+      "same_char_collision": 0,
+      "rare_char_bigram": 0,
+      "strip_ambiguity": 0,
+      "polarity_mismatch": 1
+    },
+    {
+      "stem": "d",
+      "class": "C4",
+      "wrapper": "da|",
+      "obs": 0,
+      "exp": 49.8,
+      "forbidden": 1,
+      "same_char_collision": 0,
+      "rare_char_bigram": 0,
+      "strip_ambiguity": 0,
+      "polarity_mismatch": 1
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

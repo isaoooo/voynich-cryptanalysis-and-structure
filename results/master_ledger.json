@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1012,
+  "n_experiments_indexed": 1015,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -28079,6 +28079,89 @@
           "survives_fdr_005": false
         }
       ]
+    },
+    {
+      "exp_num": 1013,
+      "exp_id": "Exp1013",
+      "script": "src/exp1013_identical_3stem_wrapper_switch_86pct_causal_factor_decomposition.py",
+      "result_json": "results/exp1013_identical_3stem_wrapper_switch_86pct_causal_factor_decomposition.json",
+      "figure": "Fig. 324",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp1013_Identical_3Stem_Wrapper_Switch_Causal_Factor_Decomposition",
+      "headline": "Exp1013 (Layer-4 Pivot Phase 3) Causal Factor Decomposition of Wrapper Switching Inside 100% Identical 3-Stem Frames.",
+      "fdr_tests": [
+        {
+          "test_id": "exp1013_within_frame_wrapper_mode_mi_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0099,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1013_within_frame_wrapper_seam_mi_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0099,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1014,
+      "exp_id": "Exp1014",
+      "script": "src/exp1014_c4_c5_151_forbidden_cells_phonotactic_vs_functional_constraint_audit.py",
+      "result_json": "results/exp1014_c4_c5_151_forbidden_cells_phonotactic_vs_functional_constraint_audit.json",
+      "figure": "Fig. 324",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp1014_C4_C5_151_Forbidden_Cells_Phonotactic_vs_Functional_Audit",
+      "headline": "Exp1014 (Layer-4 Pivot Phase 3) Anatomy of the 151 Forbidden Cells in MS 408's C4/C5 Stem x Wrapper Matrix",
+      "fdr_tests": [
+        {
+          "test_id": "exp1014_forbidden_rare_bigram_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.353e-09,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1014_forbidden_clean_polarity_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.01005,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1014_forbidden_same_char_null",
+          "role": "null_control",
+          "raw_p": 0.6625,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1015,
+      "exp_id": "Exp1015",
+      "script": "src/exp1015_codex_wide_bifolium_mode_stem_x_wrapper_factorization_universality.py",
+      "result_json": "results/exp1015_codex_wide_bifolium_mode_stem_x_wrapper_factorization_universality.json",
+      "figure": "Fig. 324",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure",
+        "D_Word_Anatomy",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp1015_Codex_Wide_Bifolium_Mode_Stem_x_Wrapper_Factorization_Universality",
+      "headline": "Exp1015 (Layer-4 Pivot Phase 3) Codex-Wide Universality of Stem x Wrapper Factorization Across All 5 Bimodal Sections",
+      "fdr_tests": []
     }
   ]
 }

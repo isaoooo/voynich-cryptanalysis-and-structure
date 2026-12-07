@@ -28241,6 +28241,79 @@ def build_fig323_exp1010_1012(r1010: dict, r1011: dict, r1012: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig324_exp1013_1015(r1013: dict, r1014: dict, r1015: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 324: Identical-Frame Wrapper Freedom (exp1013), 151 Forbidden Cells Waterfall (exp1014) & Codex-Wide 2-Dial Factorization (exp1015)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 324 — Wrapper 2.02b Freedom, 151 Forbidden Cells Waterfall &amp; Codex-Wide 2-Dial Factorization</text>')
+    lines.append('  <text x="28" y="53" class="note">Layer-4 Pivot Phase 3: 99.0% (2.02b) free wrapper entropy vs Latin 0.095b; 60.3% clean forbidden cells (Polarity OR=2.28); 5/5 MS408 Wrap/Stem=1.13x!</text>')
+
+    # Panel A (Top-Left): Exp1013 Causal Factor Decomposition of Wrapper Switching
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1013: Wrapper Entropy Inside Identical 3-Stem Frames</text>')
+    lines.append(f'  <text x="38" y="109" class="note" style="font-size:6.0px">MS408 CurB (n=813 frames): Switch={r1013["currier_b_switch_pct"]:.1f}%, H={r1013["currier_b_h_base_bits"]:.3f}b vs Celsus Latin: {r1013["celsus_latin_baseline"]["switch_pct"]:.1f}%, {r1013["celsus_latin_baseline"]["h_base_bits"]:.3f}b (21x!)</text>')
+    cf = r1013["currier_b_factors"]
+    bars_a = [
+        ("Free Residual Wrapper H", r1013["currier_b_residual_free_bits"], "#16a34a", f'{r1013["currier_b_residual_free_bits"]:.3f}b ({r1013["currier_b_residual_free_pct"]:.1f}%)'),
+        ("F3: Leaf Mode / Section", cf["F3_mode_or_sec"]["excess_mi_bits"], "#2563eb", f'{cf["F3_mode_or_sec"]["excess_mi_bits"]:.4f}b (z={cf["F3_mode_or_sec"]["z"]:+.1f})'),
+        ("F1: Prev-Word Seam", cf["F1_prev_end"]["excess_mi_bits"], "#7c3aed", f'{cf["F1_prev_end"]["excess_mi_bits"]:.4f}b (z={cf["F1_prev_end"]["z"]:+.1f})'),
+        ("F4: Para Vertical Zone", cf["F4_para_zone"]["excess_mi_bits"], "#d97706", f'{cf["F4_para_zone"]["excess_mi_bits"]:.4f}b (z={cf["F4_para_zone"]["z"]:+.1f})'),
+        ("Celsus Latin H_base", r1013["celsus_latin_baseline"]["h_base_bits"], "#dc2626", f'{r1013["celsus_latin_baseline"]["h_base_bits"]:.3f}b (8.8% switch)'),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(bars_a):
+        yb = 120 + idx * 26
+        bw = max(6, min(145, int(val / 2.1 * 145)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.0px">{lbl}</text>')
+        lines.append(f'  <rect x="172" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{178+bw}" y="{yb+10}" class="val" style="font-size:5.8px;fill:#0f172a">{txt}</text>')
+    lines.append('  <text x="38" y="264" class="note" style="font-size:5.9px">Verdict: 2.02 bits/word of wrapper choice is an independent free channel beyond stems+seam!</text>')
+
+    # Panel B (Bottom-Left): Exp1014 Waterfall of 151 Forbidden Cells
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1014: Anatomy of 151 Forbidden C4/C5 Cells (exp&gt;=5)</text>')
+    wf = r1014["waterfall_breakdown"]
+    cp = r1014["clean_non_phonotactic_polarity_test"]
+    lines.append(f'  <text x="38" y="323" class="note" style="font-size:5.9px">Clean non-phonotactic Polarity Mismatch: Forb {cp["forb_mismatch_pct"]:.1f}% vs Att {cp["att_mismatch_pct"]:.1f}% (OR={cp["or"]:.2f}, p={cp["fisher_p"]:.3f})</text>')
+    bars_b = [
+        ("1. Strip Ambiguity", wf["strip_ambiguity_n"], wf["strip_ambiguity_pct"], "#94a3b8"),
+        ("2. Phonotactic Seam", wf["phonotactic_only_n"], wf["phonotactic_only_pct"], "#64748b"),
+        ("3. Moist/Dry Polarity", wf["functional_polarity_only_n"], wf["functional_polarity_only_pct"], "#2563eb"),
+        ("4. Lexicalized Gaps", wf["residual_lexicalized_n"], wf["residual_lexicalized_pct"], "#16a34a"),
+    ]
+    for idx, (lbl, cnt, pct, col) in enumerate(bars_b):
+        yb = 338 + idx * 30
+        bw = max(8, min(145, int(pct / 40.0 * 145)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.1px">{lbl}</text>')
+        lines.append(f'  <rect x="168" y="{yb}" width="{bw}" height="13" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{174+bw}" y="{yb+10}" class="val" style="font-size:5.9px;fill:#0f172a">{cnt} cells ({pct:.1f}%)</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:5.9px">60.3% (91/151) are phonotactically legal yet forbidden — enriched in Moist/Dry mismatch!</text>')
+
+    # Panel C (Right): Exp1015 Codex-Wide 5/5 Bimodal Factorization vs 3 Historical Prose Corpora
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1015: Codex-Wide 2-Dial Factorization (Wrap/Stem JSD)</text>')
+    lines.append('  <text x="482" y="114" class="note" style="font-size:6.1px">Ward K=2 on 30x25 Stem x Wrapper grid — Wrap/Stem JSD ratio &amp; Joint/Indep:</text>')
+    for idx, r in enumerate(r1015["sections_and_controls"]):
+        yb = 128 + idx * 31
+        bw = max(8, min(135, int(r["wrap_over_stem_ratio"] / 2.0 * 135)))
+        is_ms = r["label"].startswith("MS408_")
+        col = "#16a34a" if is_ms else "#dc2626"
+        short = r["label"].replace("MS408_", "MS: ").replace("_WardK2", " (Prose)")
+        lines.append(f'  <text x="484" y="{yb+10}" class="axis" style="font-size:5.9px">{escape(short[:20])}</text>')
+        lines.append(f'  <rect x="598" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{604+bw}" y="{yb+10}" class="val" style="font-size:5.6px;fill:#0f172a">W/S={r["wrap_over_stem_ratio"]:.2f}x | J/I={r["joint_over_indep"]:.2f}x (J={r["jsd_joint_bits"]:.3f}b)</text>')
+
+    lines.append('  <line x1="482" y1="382" x2="882" y2="382" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="402" class="val" style="font-size:6.9px;fill:#16a34a">Codex-Wide 2-Dial Law (5/5 Bimodal MS 408 vs 3/3 Prose):</text>')
+    lines.append(f'  <text x="488" y="420" class="axis" style="font-size:6.1px;fill:#0f172a">• MS 408 5/5 mean Wrap/Stem = {r1015["ms408_5sec_mean_wrap_over_stem"]:.2f}x (Joint/Indep = {r1015["ms408_5sec_mean_joint_over_indep"]:.2f}x)</text>')
+    lines.append(f'  <text x="488" y="436" class="axis" style="font-size:6.1px;fill:#0f172a">• Euro Prose 3/3 mean Wrap/Stem = {r1015["latin_2corp_mean_wrap_over_stem"]:.2f}x (2.3x lower, 3-10x less JSD!)</text>')
+    lines.append('  <text x="488" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,015 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.204.0 (Exp1013-1015, Fig. 324): Wrapper 2.02b Freedom, 151 Forbidden Cells &amp; Codex-Wide 2-Dial Factorization.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -29242,6 +29315,9 @@ def generate_figures() -> list[Path]:
     r1010 = json.loads((RESULTS_DIR / "exp1010_1010exp_milestone_c4_c5_stem_x_wrapper_combinatorial_matrix_and_forbidden_cells.json").read_text(encoding="utf-8"))
     r1011 = json.loads((RESULTS_DIR / "exp1011_all_6_diagram_labels_and_zodiac_12m_c1_c6_paradigm_and_4zone_atlas.json").read_text(encoding="utf-8"))
     r1012 = json.loads((RESULTS_DIR / "exp1012_stars_line_class_code_strings_and_1slot_minimal_discrimination_pairs.json").read_text(encoding="utf-8"))
+    r1013 = json.loads((RESULTS_DIR / "exp1013_identical_3stem_wrapper_switch_86pct_causal_factor_decomposition.json").read_text(encoding="utf-8"))
+    r1014 = json.loads((RESULTS_DIR / "exp1014_c4_c5_151_forbidden_cells_phonotactic_vs_functional_constraint_audit.json").read_text(encoding="utf-8"))
+    r1015 = json.loads((RESULTS_DIR / "exp1015_codex_wide_bifolium_mode_stem_x_wrapper_factorization_universality.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -29567,6 +29643,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig321_exp1004_1006_astro_cosmo_anatomy_bencao_structured_3d_and_audit.svg", build_fig321_exp1004_1006(r1004, r1005, r1006)),
         (FIGURES_DIR / "fig322_exp1007_1009_paradigm_6classes_stars_template_lflc_and_closed_code_5d.svg", build_fig322_exp1007_1009(r1007, r1008, r1009)),
         (FIGURES_DIR / "fig323_exp1010_1012_1010exp_milestone_c4c5_matrix_6label_atlas_and_minimal_pairs.svg", build_fig323_exp1010_1012(r1010, r1011, r1012)),
+        (FIGURES_DIR / "fig324_exp1013_1015_wrapper_2bit_freedom_forbidden_cells_and_codex_2dial.svg", build_fig324_exp1013_1015(r1013, r1014, r1015)),
     ]
     written = []
     for path, content in outputs:

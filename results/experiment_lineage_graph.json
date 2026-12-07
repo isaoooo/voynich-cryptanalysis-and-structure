@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1012,
-  "n_edges": 1530,
+  "n_nodes": 1015,
+  "n_edges": 1533,
   "status_counts": {
     "refuted": 48,
-    "supported": 862,
+    "supported": 865,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1183,
+    "derived_from": 1186,
     "refutes": 22,
     "synthesizes": 271,
     "narrows": 54
@@ -34569,7 +34569,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1014",
+          "exp_num": 1014,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1015",
+          "exp_num": 1015,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1011",
@@ -34617,6 +34628,84 @@
         {
           "exp_id": "Exp1009",
           "exp_num": 1009,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1013",
+          "exp_num": 1013,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1013",
+      "exp_num": 1013,
+      "title": "Exp1013_Identical_3Stem_Wrapper_Switch_Causal_Factor_Decomposition",
+      "headline": "Exp1013 (Layer-4 Pivot Phase 3) Causal Factor Decomposition of Wrapper Switching Inside 100% Identical 3-Stem Frames.",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 324",
+      "script": "src/exp1013_identical_3stem_wrapper_switch_86pct_causal_factor_decomposition.py",
+      "parents": [
+        {
+          "exp_id": "Exp1012",
+          "exp_num": 1012,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1014",
+      "exp_num": 1014,
+      "title": "Exp1014_C4_C5_151_Forbidden_Cells_Phonotactic_vs_Functional_Audit",
+      "headline": "Exp1014 (Layer-4 Pivot Phase 3) Anatomy of the 151 Forbidden Cells in MS 408's C4/C5 Stem x Wrapper Matrix",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 324",
+      "script": "src/exp1014_c4_c5_151_forbidden_cells_phonotactic_vs_functional_constraint_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1010",
+          "exp_num": 1010,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1015",
+      "exp_num": 1015,
+      "title": "Exp1015_Codex_Wide_Bifolium_Mode_Stem_x_Wrapper_Factorization_Universality",
+      "headline": "Exp1015 (Layer-4 Pivot Phase 3) Codex-Wide Universality of Stem x Wrapper Factorization Across All 5 Bimodal Sections",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "D_Word_Anatomy",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 324",
+      "script": "src/exp1015_codex_wide_bifolium_mode_stem_x_wrapper_factorization_universality.py",
+      "parents": [
+        {
+          "exp_id": "Exp1010",
+          "exp_num": 1010,
           "relation": "derived_from"
         }
       ],
@@ -48393,6 +48482,33 @@
       "relation": "derived_from",
       "note": "Cited in Exp1012 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1010",
+      "target": "Exp1014",
+      "source_num": 1010,
+      "target_num": 1014,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Waterfall of 151 forbidden C4/C5 cells (exp>=5): 15.2% strip ambiguity + 24.5% phonotactic (rare bigrams p=1.4e-9), leaving 60.3% (91/151) phonotactically legal yet forbidden — enriched in Moist/Dry polarity mismatch (OR=2.28, p=0.010)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1010",
+      "target": "Exp1015",
+      "source_num": 1010,
+      "target_num": 1015,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Codex-wide 2-dial factorization holds across ALL 5/5 bimodal MS 408 sections (mean Wrap/Stem=1.13x, Joint/Indep=1.13x; Herbal-A 0.99x) vs 3/3 Euro prose (Wrap/Stem=0.49x = 2.3x lower, 3-10x less Joint JSD)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1012",
+      "target": "Exp1013",
+      "source_num": 1012,
+      "target_num": 1013,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Dissects wrapper switching inside 813 identical Currier B 3-stem frames (81.5% switch, H=2.037b vs Celsus 8.8%, 0.095b = 21x): Mode/Sec (z=+8.4) & Seam (z=+3.7) explain only 1-3%, leaving 2.018b (99.0%) as an independent free channel",
+      "evidence_source": "curated"
     }
   ]
 }

@@ -1028,6 +1028,9 @@ from exp1009_non_prose_closed_code_historical_record_systems_structural_showdown
 from exp1010_1010exp_milestone_c4_c5_stem_x_wrapper_combinatorial_matrix_and_forbidden_cells import run_exp1010
 from exp1011_all_6_diagram_labels_and_zodiac_12m_c1_c6_paradigm_and_4zone_atlas import run_exp1011
 from exp1012_stars_line_class_code_strings_and_1slot_minimal_discrimination_pairs import run_exp1012
+from exp1013_identical_3stem_wrapper_switch_86pct_causal_factor_decomposition import run_exp1013
+from exp1014_c4_c5_151_forbidden_cells_phonotactic_vs_functional_constraint_audit import run_exp1014
+from exp1015_codex_wide_bifolium_mode_stem_x_wrapper_factorization_universality import run_exp1015
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2067,6 +2070,9 @@ def main():
     r1010 = run_exp1010()
     r1011 = run_exp1011()
     r1012 = run_exp1012()
+    r1013 = run_exp1013()
+    r1014 = run_exp1014()
+    r1015 = run_exp1015()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3289,6 +3295,9 @@ def main():
             "exp1010_c4c5_fill_pct": r1010["matrices"]["C4C5_Joint_30x25"]["fill_pct"],
             "exp1011_6labels_4zones_p": r1011["labels_6x4_rare_prose_zones_p"],
             "exp1012_same_stem_wrap_switch_pct": r1012["wrapper_only_minimal_switches"]["wrapper_diff_pct"],
+            "exp1013_free_wrapper_bits": r1013["currier_b_residual_free_bits"],
+            "exp1014_clean_polarity_or": r1014["clean_non_phonotactic_polarity_test"]["or"],
+            "exp1015_ms5sec_wrap_over_stem": r1015["ms408_5sec_mean_wrap_over_stem"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

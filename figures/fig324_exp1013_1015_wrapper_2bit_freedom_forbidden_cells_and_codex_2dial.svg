@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 324: Identical-Frame Wrapper Freedom (exp1013), 151 Forbidden Cells Waterfall (exp1014) &amp; Codex-Wide 2-Dial Factorization (exp1015)">
+  <title>Figure 324: Identical-Frame Wrapper Freedom (exp1013), 151 Forbidden Cells Waterfall (exp1014) &amp; Codex-Wide 2-Dial Factorization (exp1015)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 324 — Wrapper 2.02b Freedom, 151 Forbidden Cells Waterfall &amp; Codex-Wide 2-Dial Factorization</text>
+  <text x="28" y="53" class="note">Layer-4 Pivot Phase 3: 99.0% (2.02b) free wrapper entropy vs Latin 0.095b; 60.3% clean forbidden cells (Polarity OR=2.28); 5/5 MS408 Wrap/Stem=1.13x!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1013: Wrapper Entropy Inside Identical 3-Stem Frames</text>
+  <text x="38" y="109" class="note" style="font-size:6.0px">MS408 CurB (n=813 frames): Switch=81.5%, H=2.037b vs Celsus Latin: 8.8%, 0.095b (21x!)</text>
+  <text x="38" y="130" class="axis" style="font-size:6.0px">Free Residual Wrapper H</text>
+  <rect x="172" y="120" width="139" height="12" rx="2" fill="#16a34a"/>
+  <text x="317" y="130" class="val" style="font-size:5.8px;fill:#0f172a">2.018b (99.0%)</text>
+  <text x="38" y="156" class="axis" style="font-size:6.0px">F3: Leaf Mode / Section</text>
+  <rect x="172" y="146" width="6" height="12" rx="2" fill="#2563eb"/>
+  <text x="184" y="156" class="val" style="font-size:5.8px;fill:#0f172a">0.0560b (z=+8.4)</text>
+  <text x="38" y="182" class="axis" style="font-size:6.0px">F1: Prev-Word Seam</text>
+  <rect x="172" y="172" width="6" height="12" rx="2" fill="#7c3aed"/>
+  <text x="184" y="182" class="val" style="font-size:5.8px;fill:#0f172a">0.0194b (z=+3.7)</text>
+  <text x="38" y="208" class="axis" style="font-size:6.0px">F4: Para Vertical Zone</text>
+  <rect x="172" y="198" width="6" height="12" rx="2" fill="#d97706"/>
+  <text x="184" y="208" class="val" style="font-size:5.8px;fill:#0f172a">0.0109b (z=+2.0)</text>
+  <text x="38" y="234" class="axis" style="font-size:6.0px">Celsus Latin H_base</text>
+  <rect x="172" y="224" width="6" height="12" rx="2" fill="#dc2626"/>
+  <text x="184" y="234" class="val" style="font-size:5.8px;fill:#0f172a">0.095b (8.8% switch)</text>
+  <text x="38" y="264" class="note" style="font-size:5.9px">Verdict: 2.02 bits/word of wrapper choice is an independent free channel beyond stems+seam!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1014: Anatomy of 151 Forbidden C4/C5 Cells (exp&gt;=5)</text>
+  <text x="38" y="323" class="note" style="font-size:5.9px">Clean non-phonotactic Polarity Mismatch: Forb 45.1% vs Att 26.5% (OR=2.28, p=0.010)</text>
+  <text x="38" y="348" class="axis" style="font-size:6.1px">1. Strip Ambiguity</text>
+  <rect x="168" y="338" width="55" height="13" rx="2" fill="#94a3b8"/>
+  <text x="229" y="348" class="val" style="font-size:5.9px;fill:#0f172a">23 cells (15.2%)</text>
+  <text x="38" y="378" class="axis" style="font-size:6.1px">2. Phonotactic Seam</text>
+  <rect x="168" y="368" width="88" height="13" rx="2" fill="#64748b"/>
+  <text x="262" y="378" class="val" style="font-size:5.9px;fill:#0f172a">37 cells (24.5%)</text>
+  <text x="38" y="408" class="axis" style="font-size:6.1px">3. Moist/Dry Polarity</text>
+  <rect x="168" y="398" width="98" height="13" rx="2" fill="#2563eb"/>
+  <text x="272" y="408" class="val" style="font-size:5.9px;fill:#0f172a">41 cells (27.2%)</text>
+  <text x="38" y="438" class="axis" style="font-size:6.1px">4. Lexicalized Gaps</text>
+  <rect x="168" y="428" width="119" height="13" rx="2" fill="#16a34a"/>
+  <text x="293" y="438" class="val" style="font-size:5.9px;fill:#0f172a">50 cells (33.1%)</text>
+  <text x="38" y="476" class="note" style="font-size:5.9px">60.3% (91/151) are phonotactically legal yet forbidden — enriched in Moist/Dry mismatch!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1015: Codex-Wide 2-Dial Factorization (Wrap/Stem JSD)</text>
+  <text x="482" y="114" class="note" style="font-size:6.1px">Ward K=2 on 30x25 Stem x Wrapper grid — Wrap/Stem JSD ratio &amp; Joint/Indep:</text>
+  <text x="484" y="138" class="axis" style="font-size:5.9px">MS: Stars_Q20</text>
+  <rect x="598" y="128" width="54" height="12" rx="2" fill="#16a34a"/>
+  <text x="658" y="138" class="val" style="font-size:5.6px;fill:#0f172a">W/S=0.81x | J/I=1.15x (J=0.096b)</text>
+  <text x="484" y="169" class="axis" style="font-size:5.9px">MS: Herbal_A</text>
+  <rect x="598" y="159" width="75" height="12" rx="2" fill="#16a34a"/>
+  <text x="679" y="169" class="val" style="font-size:5.6px;fill:#0f172a">W/S=1.12x | J/I=0.99x (J=0.117b)</text>
+  <text x="484" y="200" class="axis" style="font-size:5.9px">MS: Herbal_B</text>
+  <rect x="598" y="190" width="59" height="12" rx="2" fill="#16a34a"/>
+  <text x="663" y="200" class="val" style="font-size:5.6px;fill:#0f172a">W/S=0.88x | J/I=1.29x (J=0.178b)</text>
+  <text x="484" y="231" class="axis" style="font-size:5.9px">MS: Astro_Zodiac</text>
+  <rect x="598" y="221" width="68" height="12" rx="2" fill="#16a34a"/>
+  <text x="672" y="231" class="val" style="font-size:5.6px;fill:#0f172a">W/S=1.01x | J/I=1.13x (J=0.339b)</text>
+  <text x="484" y="262" class="axis" style="font-size:5.9px">MS: Cosmo_Rosettes</text>
+  <rect x="598" y="252" width="124" height="12" rx="2" fill="#16a34a"/>
+  <text x="728" y="262" class="val" style="font-size:5.6px;fill:#0f172a">W/S=1.84x | J/I=1.09x (J=0.407b)</text>
+  <text x="484" y="293" class="axis" style="font-size:5.9px">Latin_Celsus (Prose)</text>
+  <rect x="598" y="283" width="22" height="12" rx="2" fill="#dc2626"/>
+  <text x="626" y="293" class="val" style="font-size:5.6px;fill:#0f172a">W/S=0.33x | J/I=0.88x (J=0.063b)</text>
+  <text x="484" y="324" class="axis" style="font-size:5.9px">Latin_Macer (Prose)</text>
+  <rect x="598" y="314" width="51" height="12" rx="2" fill="#dc2626"/>
+  <text x="655" y="324" class="val" style="font-size:5.6px;fill:#0f172a">W/S=0.76x | J/I=0.68x (J=0.023b)</text>
+  <text x="484" y="355" class="axis" style="font-size:5.9px">Old_Italian (Prose)</text>
+  <rect x="598" y="345" width="26" height="12" rx="2" fill="#dc2626"/>
+  <text x="630" y="355" class="val" style="font-size:5.6px;fill:#0f172a">W/S=0.39x | J/I=1.34x (J=0.021b)</text>
+  <line x1="482" y1="382" x2="882" y2="382" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="402" class="val" style="font-size:6.9px;fill:#16a34a">Codex-Wide 2-Dial Law (5/5 Bimodal MS 408 vs 3/3 Prose):</text>
+  <text x="488" y="420" class="axis" style="font-size:6.1px;fill:#0f172a">• MS 408 5/5 mean Wrap/Stem = 1.13x (Joint/Indep = 1.13x)</text>
+  <text x="488" y="436" class="axis" style="font-size:6.1px;fill:#0f172a">• Euro Prose 3/3 mean Wrap/Stem = 0.49x (2.3x lower, 3-10x less JSD!)</text>
+  <text x="488" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,015 experiments).</text>
+  <text x="28" y="505" class="note">v15.204.0 (Exp1013-1015, Fig. 324): Wrapper 2.02b Freedom, 151 Forbidden Cells &amp; Codex-Wide 2-Dial Factorization.</text>
+</svg>

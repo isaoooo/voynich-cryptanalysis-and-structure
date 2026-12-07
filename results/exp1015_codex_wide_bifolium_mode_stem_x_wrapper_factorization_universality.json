@@ -1,0 +1,98 @@
+{
+  "experiment": "Exp1015_Codex_Wide_Bifolium_Mode_Stem_x_Wrapper_Factorization_Universality",
+  "sections_and_controls": [
+    {
+      "label": "MS408_Stars_Q20",
+      "n_m1": 1647,
+      "n_m2": 1692,
+      "jsd_joint_bits": 0.0955,
+      "jsd_stem_bits": 0.0471,
+      "jsd_wrap_bits": 0.0384,
+      "jsd_indep_bits": 0.0832,
+      "joint_over_indep": 1.148,
+      "wrap_over_stem_ratio": 0.814
+    },
+    {
+      "label": "MS408_Herbal_A",
+      "n_m1": 1536,
+      "n_m2": 838,
+      "jsd_joint_bits": 0.1166,
+      "jsd_stem_bits": 0.0576,
+      "jsd_wrap_bits": 0.0647,
+      "jsd_indep_bits": 0.1176,
+      "joint_over_indep": 0.991,
+      "wrap_over_stem_ratio": 1.123
+    },
+    {
+      "label": "MS408_Herbal_B",
+      "n_m1": 496,
+      "n_m2": 590,
+      "jsd_joint_bits": 0.1784,
+      "jsd_stem_bits": 0.0768,
+      "jsd_wrap_bits": 0.0673,
+      "jsd_indep_bits": 0.1377,
+      "joint_over_indep": 1.295,
+      "wrap_over_stem_ratio": 0.876
+    },
+    {
+      "label": "MS408_Astro_Zodiac",
+      "n_m1": 349,
+      "n_m2": 76,
+      "jsd_joint_bits": 0.3387,
+      "jsd_stem_bits": 0.1638,
+      "jsd_wrap_bits": 0.1651,
+      "jsd_indep_bits": 0.299,
+      "joint_over_indep": 1.133,
+      "wrap_over_stem_ratio": 1.008
+    },
+    {
+      "label": "MS408_Cosmo_Rosettes",
+      "n_m1": 347,
+      "n_m2": 175,
+      "jsd_joint_bits": 0.4072,
+      "jsd_stem_bits": 0.1474,
+      "jsd_wrap_bits": 0.271,
+      "jsd_indep_bits": 0.3736,
+      "joint_over_indep": 1.09,
+      "wrap_over_stem_ratio": 1.839
+    },
+    {
+      "label": "Latin_Celsus_WardK2",
+      "n_m1": 1010,
+      "n_m2": 3202,
+      "jsd_joint_bits": 0.063,
+      "jsd_stem_bits": 0.055,
+      "jsd_wrap_bits": 0.018,
+      "jsd_indep_bits": 0.0718,
+      "joint_over_indep": 0.877,
+      "wrap_over_stem_ratio": 0.328
+    },
+    {
+      "label": "Latin_Macer_WardK2",
+      "n_m1": 1348,
+      "n_m2": 1040,
+      "jsd_joint_bits": 0.0233,
+      "jsd_stem_bits": 0.0197,
+      "jsd_wrap_bits": 0.015,
+      "jsd_indep_bits": 0.0343,
+      "joint_over_indep": 0.68,
+      "wrap_over_stem_ratio": 0.761
+    },
+    {
+      "label": "Old_Italian_WardK2",
+      "n_m1": 1849,
+      "n_m2": 4242,
+      "jsd_joint_bits": 0.0212,
+      "jsd_stem_bits": 0.0114,
+      "jsd_wrap_bits": 0.0044,
+      "jsd_indep_bits": 0.0158,
+      "joint_over_indep": 1.343,
+      "wrap_over_stem_ratio": 0.388
+    }
+  ],
+  "ms408_5sec_mean_wrap_over_stem": 1.132,
+  "latin_2corp_mean_wrap_over_stem": 0.492,
+  "ms408_5sec_mean_joint_over_indep": 1.131,
+  "latin_2corp_mean_joint_over_indep": 0.967,
+  "plaintext_words_claimed": 0
+}

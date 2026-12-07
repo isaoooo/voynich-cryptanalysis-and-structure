@@ -887,6 +887,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r1010 = load("exp1010_1010exp_milestone_c4_c5_stem_x_wrapper_combinatorial_matrix_and_forbidden_cells.json")
     r1011 = load("exp1011_all_6_diagram_labels_and_zodiac_12m_c1_c6_paradigm_and_4zone_atlas.json")
     r1012 = load("exp1012_stars_line_class_code_strings_and_1slot_minimal_discrimination_pairs.json")
+    r1013 = load("exp1013_identical_3stem_wrapper_switch_86pct_causal_factor_decomposition.json")
+    r1014 = load("exp1014_c4_c5_151_forbidden_cells_phonotactic_vs_functional_constraint_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2577,6 +2579,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1011_zodiac_12m_c4c5_null", "null_control", float(r1011["zodiac_12m_solar_decl_tests"]["c4_over_c4c5_p"])),
         ("exp1012_stars_class_trigram_h_perm", "positive_claim", float(r1012["class_string_formula_test"]["trigram_h_p"])),
         ("exp1012_stars_wholeline_repeat_null", "null_control", float(r1012["class_string_formula_test"]["repeat_p"])),
+        ("exp1013_within_frame_wrapper_mode_mi_perm", "positive_claim", float(r1013["currier_b_factors"]["F3_mode_or_sec"]["p"])),
+        ("exp1013_within_frame_wrapper_seam_mi_perm", "positive_claim", float(r1013["currier_b_factors"]["F1_prev_end"]["p"])),
+        ("exp1014_forbidden_rare_bigram_fisher", "positive_claim", float(r1014["predictors"]["P2_rare_char_bigram"]["fisher_p"])),
+        ("exp1014_forbidden_clean_polarity_fisher", "positive_claim", float(r1014["clean_non_phonotactic_polarity_test"]["fisher_p"])),
+        ("exp1014_forbidden_same_char_null", "null_control", float(r1014["predictors"]["P3_same_char_collision"]["fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

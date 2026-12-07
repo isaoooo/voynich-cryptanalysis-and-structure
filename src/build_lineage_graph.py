@@ -637,6 +637,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (1007, 1010, "derived_from", "[1,010-Exp Milestone] C4+C5 30x25 Stem x Wrapper combinatorial matrix: Fill=23.5% (3.3x Celsus 7.1%), EffW/S=4.70 (3.7x Celsus 1.26), 151 forbidden cells, and Stars Mode 1<->2 shift is 100% factorized (Joint/Indep=0.99x)"),
     (1008, 1011, "derived_from", "[Layer-4 Pivot] All 6 diagram labels map onto C1-C6 (Chi2=59.4, p=1.09e-3) & 4 prose zones (Chi2=73.2, p=1.21e-9: @Lc 21.2% & @Ls 18.9% -> Z2 W0 vs @Ln/@Lz/@Lf -> Z3 Interior), while Zodiac 12m C4/C5 is NULL (p=0.77 -> Solstice lives 100% in wrappers)"),
     (1008, 1012, "derived_from", "[Layer-4 Pivot] Stars body lines show NULL whole-line class repeat (p=0.23) yet strong class-trigram run clustering (z=-10.3, p=0.005: C4-C4-C4 #1), C4<->C5 (a<->e) #1 minimal swap, and 86.3% wrapper switching inside identical 3-stem frames"),
+    (1012, 1013, "derived_from", "[Layer-4 Pivot] Dissects wrapper switching inside 813 identical Currier B 3-stem frames (81.5% switch, H=2.037b vs Celsus 8.8%, 0.095b = 21x): Mode/Sec (z=+8.4) & Seam (z=+3.7) explain only 1-3%, leaving 2.018b (99.0%) as an independent free channel"),
+    (1010, 1014, "derived_from", "[Layer-4 Pivot] Waterfall of 151 forbidden C4/C5 cells (exp>=5): 15.2% strip ambiguity + 24.5% phonotactic (rare bigrams p=1.4e-9), leaving 60.3% (91/151) phonotactically legal yet forbidden — enriched in Moist/Dry polarity mismatch (OR=2.28, p=0.010)"),
+    (1010, 1015, "derived_from", "[Layer-4 Pivot] Codex-wide 2-dial factorization holds across ALL 5/5 bimodal MS 408 sections (mean Wrap/Stem=1.13x, Joint/Indep=1.13x; Herbal-A 0.99x) vs 3/3 Euro prose (Wrap/Stem=0.49x = 2.3x lower, 3-10x less Joint JSD)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
