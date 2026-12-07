@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 805,
+  "n_experiments_indexed": 808,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Quire8_f58rv_Forensic_Bridge_Audit_Beside_f57v",
-      "title_ja": "疑問1：【堅実1・方針A】`Exp803` で同じ書記3が書いたにもかかわらず、第8折丁の `f58r/f58v`（`f57v` 4重円盤の直後）だけが夏至・乾極（`S_sol=+0.89/+0.44`）に立ち、第20折丁の全23葉（`-3.43`）と真っ二つに分かれた理由を特定するため、`f58r/f58v` の語彙・語幹・見出し構造を `f57v`・黄道夏・薬学・薬草B・星付き23葉と直接照合する。（W3）",
-      "why_new_ja": "`f57v` 円盤の直後に綴じられた `f58r/f58v` が「夏至・乾燥側の説明書／対応レシピ」なのか独立断片なのかを直接検証できる。"
+      "id": "Q1_Quire8_f58rv_Ring_and_Neighbor_Bridge_Audit",
+      "title_ja": "疑問1：【堅実1・方針A】`Exp806` で `f58r/f58v`（書記3・Currier A）が隣接する `f57v` と有意に語を共有（`OR=1.87, p=6.2e-8`）することが判明したため、その共有語は `f57v` のどの輪（`Ring 1 / Ring 3 / Ring 4`）および第8折丁の他葉（`f57r`, `f59r`〜`f65v`）と結びついているか？（W3）",
+      "why_new_ja": "`f57v` 円盤のどの輪が直後の `f58r/f58v` 本文に直接引き継がれているかを空間的・語彙的に特定できる。"
     },
     {
-      "id": "Q2_Same_Stem_Within_Scribe_D1_Va_Ve_Flip_Audit_H1_to_H4",
-      "title_ja": "疑問2：【堅実2・方針A】`Exp804` で全4書記（`H1/H2/H3/H4`）の内部で `D1(V:a)` の乾/夏 vs 湿/冬極性が成立（`4/5, p<5e-6`）したが、各書記内で「全く同じ母音中立語幹（same-base）」を固定したとき、同一語幹自身が `V:a ↔ V:e` を切り替えるのか、それとも語彙の入れ替わりによるものかを検証する。（W3）",
-      "why_new_ja": "乾/夏 vs 湿/冬の極性が「単なるテーマ語彙差」なのか「全4書記が同一語幹に適用した生産的母音ダイヤル」なのかを厳密に切り分けられる。"
+      "id": "Q2_Cross_Scribe_Shared_SameBase_Va_Ve_Flippers_Atlas",
+      "title_ja": "疑問2：【堅実2・方針A】`Exp807` で書記1（`CMH OR=59.5`）と書記3（`CMH OR=5.87 / 2.75`）の内部で同一母音中立語幹が `V:a ↔ V:e` を切り替えることが確定したが、書記1・書記3・書記4（黄道 `@Lz`）の間で「全く同じ語幹群」が共通の母音切替パラダイムを担っているか？（W3）",
+      "why_new_ja": "写本全体で共有される具体的な「乾/夏 ↔ 湿/冬」切替語幹コアと、切替を担う正確な語尾対（`-al/-ar/-aiin` vs `-edy/-ey`）を特定できる。"
     },
     {
-      "id": "Q3_f57v_4x13_Calendar_Audit_and_Morpheme_Slot_Volvelle_WordGen",
-      "title_ja": "疑問3：【本丸・方針A＋B】`Exp805` で `f57v` 実物円盤の文字連結による直接語生成が棄却（`WordCov` 帰無・`Bigram z=-12.1`）されたため、(A) `f57v` の `4×13=52` 周期が15世紀の「4季節×13週＝52週」暦円盤（コンプトゥス／アルマナック）と構造一致するか、および (B) 文字連結ではなく「接頭辞×核語幹×接尾辞（`<=108`項目・1枚）」の形態素スロット回転円盤なら頻度一致帰無円盤を `WordCov/BigramCov` で破れるかを直接検証する。（W2/W3）",
-      "why_new_ja": "文字連結ボルベル棄却後の本命として、暦図版としての `f57v`（方針A）と実用形態素ボルベルの生成能力（方針B）を同時に決着できる。"
+      "id": "Q3_108Entry_Morpheme_Volvelle_MS408_vs_Medieval_Latin_and_Old_Italian",
+      "title_ja": "疑問3：【本丸・810実験節目・方針B】`Exp808` で1枚・108項目の形態素スロット3重円盤（`18接頭辞×72語幹×18接尾辞`）が未知偶数葉のMS 408散文の `82.02%`（`z=+32.44`）をカバーしたが、全く同じ108項目・3重円盤手続きを本物の中世ラテン語（*Macer*・*Celsus*・*Apicius*）および古イタリア語に適用した場合の未知偶数カバー率と直接対決させる。（W2/W3）",
+      "why_new_ja": "1枚108項目の回転円盤への圧縮率（`82%`）が自然言語でも普通に起きるのか、MS 408 特有の「1枚道具サイズへの人工的圧縮」なのかを決定的に分離できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -22882,6 +22882,89 @@
           "role": "null_control",
           "raw_p": 0.194,
           "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 806,
+      "exp_id": "Exp806",
+      "script": "src/exp806_quire8_f58rv_forensic_bridge_audit_beside_f57v.py",
+      "result_json": "results/exp806_quire8_f58rv_forensic_bridge_audit_beside_f57v.json",
+      "figure": "Fig. 255",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp806_Quire8_f58rv_Forensic_Bridge_Audit_Beside_f57v",
+      "headline": "Exp806 (Solid 1 — Track A): Forensic Bridge Audit of Quire-8 f58r/f58v (Right Beside the f57v 4-Ring Wheel) vs Quire-20 Stars, f57v & All Sections",
+      "fdr_tests": [
+        {
+          "test_id": "exp806_f58rv_vs_q20_f57v_word_bridge_fisher",
+          "role": "positive_claim",
+          "raw_p": 6.209319359645177e-08,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 807,
+      "exp_id": "Exp807",
+      "script": "src/exp807_same_stem_within_scribe_d1_va_ve_flip_audit_h1_to_h4.py",
+      "result_json": "results/exp807_same_stem_within_scribe_d1_va_ve_flip_audit_h1_to_h4.json",
+      "figure": "Fig. 255",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp807_Same_Stem_Within_Scribe_D1_Va_Ve_Flip_Audit_H1_to_H4",
+      "headline": "Exp807 (Solid 2 — Track A): Same-Base Within-Scribe D1(V:a <-> V:e) Flip Audit Across All 4 Major Scribes (H1, H2, H3, H4)",
+      "fdr_tests": [
+        {
+          "test_id": "exp807_h1_same_base_va_flip_cmh",
+          "role": "positive_claim",
+          "raw_p": 0.00039120550486360095,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp807_h3_f58rv_vs_q20_same_base_wilc",
+          "role": "positive_claim",
+          "raw_p": 7.743659365722752e-09,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp807_h2_herbalb_vs_balneo_same_base_null",
+          "role": "null_control",
+          "raw_p": 0.45806428386014586,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 808,
+      "exp_id": "Exp808",
+      "script": "src/exp808_f57v_4x13_calendar_audit_and_morpheme_slot_volvelle_wordgen.py",
+      "result_json": "results/exp808_f57v_4x13_calendar_audit_and_morpheme_slot_volvelle_wordgen.json",
+      "figure": "Fig. 255",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp808_f57v_4x13_Calendar_Audit_and_Morpheme_Slot_Volvelle_WordGen",
+      "headline": "Exp808 (Core Bet — Track A + Track B): Medieval 4x13=52 Calendar Audit of f57v & Operational Word-Generation Showdown of a 108-Entry Morpheme-Slot 3-Ring Volvelle",
+      "fdr_tests": [
+        {
+          "test_id": "exp808_morpheme_volvelle_blindeven_wordcov_mc",
+          "role": "positive_claim",
+          "raw_p": 0.0099,
+          "survives_fdr_005": true
         }
       ]
     }

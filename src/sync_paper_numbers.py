@@ -683,6 +683,9 @@ def sync_paper_numbers() -> Path:
     r803 = load("exp803_dissecting_bimodal_stars_25folios_two_regimes.json")
     r804 = load("exp804_within_scribe_control_dry_summer_vs_wet_winter_polarity.json")
     r805 = load("exp805_805exp_milestone_operational_wordgen_test_of_literal_f57v.json")
+    r806 = load("exp806_quire8_f58rv_forensic_bridge_audit_beside_f57v.json")
+    r807 = load("exp807_same_stem_within_scribe_d1_va_ve_flip_audit_h1_to_h4.json")
+    r808 = load("exp808_f57v_4x13_calendar_audit_and_morpheme_slot_volvelle_wordgen.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1533,6 +1536,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightZeroThreeHighN}}{{{r803['cluster_split']['n_high_s_sol']}}}",
         f"\\newcommand{{\\ExpEightZeroFourDPass}}{{{r804['summary']['n_d1_sig_of_5']}}}",
         f"\\newcommand{{\\ExpEightZeroFiveWordZ}}{{{r805['results']['Prose_All']['vs_freq_word_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpEightZeroSixWordOr}}{{{r806['f57v_bridge_test']['word_or']:.2f}}}",
+        f"\\newcommand{{\\ExpEightZeroSevenCmhPass}}{{{r807['summary']['n_pass_cmh_of_5']}}}",
+        f"\\newcommand{{\\ExpEightZeroEightVolvCov}}{{{r808['part_b_morpheme_volvelle']['results']['BlindEven_Prose']['volvelle_word_cov_pct']:.1f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

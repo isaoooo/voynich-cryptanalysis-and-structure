@@ -22866,6 +22866,90 @@ def build_fig254_exp803_805(r803: dict, r804: dict, r805: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig255_exp806_808(r806: dict, r807: dict, r808: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 255 (255-Figure Milestone): Quire-8 f58r/v Bridge Beside f57v (Exp806), Same-Base Within-Scribe V:a Flip Audit (Exp807) & f57v 4x13 Calendar + 108-Entry Morpheme Volvelle (Exp808)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 255 (255-Fig Milestone) — f58r/v Bridge (Exp806), Same-Base V:a Flip (Exp807) &amp; Morpheme Volvelle (Exp808)</text>')
+    lines.append('  <text x="28" y="53" class="note">f58r/v (H3, CurA) bridges f57v (OR=1.87, p=6.2e-8); Same-base V:a flips inside H1 &amp; H3 (CMH OR=2.75..59.5) vs H2 NULL; 108-entry Morpheme Volvelle hits 82.0% blind!</text>')
+
+    # Panel A (Top-Left): Exp806 Quire-8 f58r/f58v Forensic Bridge Beside f57v
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp806: f58r/v (Q8, H3, CurA) Directly Bridges Neighbor f57v</text>')
+    ax0 = 152.0
+    p58 = r806["profiles"]["f58rv_Q8_H3"]
+    pq20 = r806["profiles"]["Q20_Stars_H3"]
+    fb = r806["f57v_bridge_test"]
+    a_rows = [
+        ("f58r/v D1(V:a)", p58["D1_va_pct"], f"{p58['D1_va_pct']:.1f}% vs Q20 {pq20['D1_va_pct']:.1f}% | D6 -edy {p58['D6_edy_pct']:.1f}% vs {pq20['D6_edy_pct']:.1f}%", "#d97706"),
+        ("f57v Word Bridge", fb["f58rv_word_hit_pct"] * 4.0, f"f58r/v {fb['f58rv_word_hit_pct']:.2f}% vs Q20 {fb['q20_word_hit_pct']:.2f}% (OR={fb['word_or']:.2f}, p={fb['word_p']:.1e})", "#059669"),
+        ("f57v Stem Bridge", fb["f58rv_stem_hit_pct"], f"f58r/v {fb['f58rv_stem_hit_pct']:.2f}% vs Q20 {fb['q20_stem_hit_pct']:.2f}% (OR={fb['stem_or']:.2f}, p={fb['stem_p']:.1e})", "#0284c7"),
+        ("Top Stem Cosine", r806["cosine_ranking"][0]["stem_cos"] * 100.0, f"#1 HB_H2 ({r806['cosine_ranking'][0]['stem_cos']:.3f}), #2 Q20 ({r806['cosine_ranking'][1]['stem_cos']:.3f}), ZodSum>Win", "#7c3aed"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 30
+        bw = min(max((val / 100.0) * 84.0, 10.0), 84.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.1px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">Hand 3 writes CurA-like Summer/Dry f58r/v right next to f57v (OR=1.87, p=6.2e-8)!</text>')
+
+    # Panel B (Bottom-Left): Exp807 Same-Base Within-Scribe D1(V:a) Flip
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp807: Same-Base Within-Scribe V:a &lt;-&gt; V:e Flip (CMH)</text>')
+    bx0 = 152.0
+    ct = r807["contrasts"]
+    b_rows = [
+        ("H1 @Lf/Lc vs HA", ct["H1_PharmaLabels_vs_HerbalA"], "#059669"),
+        ("H3 f58r/v vs Q20", ct["H3_f58rv_vs_Q20Stars"], "#059669"),
+        ("H3 HB vs Q20", ct["H3_HerbalB_vs_Q20Stars"], "#059669"),
+        ("H4 Zod Sum/Win", ct["H4_Zodiac_Summer_vs_Winter"], "#d97706"),
+        ("H2 HB vs Balneo", ct["H2_HerbalB_vs_Balneo"], "#64748b"),
+    ]
+    for idx, (lbl, v, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((v["pos_pct"] / 100.0) * 80.0, 10.0), 80.0)
+        tag = "PASS" if v["passes_same_base_cmh"] else "NULL"
+        txt = f"{v['n_pos_bases']}/{v['n_nonzero_bases']} ({v['pos_pct']:.0f}%) {v['mean_delta_va_pp']:+.1f}pp | CMH OR={v['cmh_or']:.2f} (p={v['cmh_p']:.1e}) {tag}"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.9px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.9px;fill:#059669">H1 &amp; H3 flip exact SAME bases (OR=2.75..59.5); H2 Balneo is vocab turnover (NULL)!</text>')
+
+    # Panel C (Right): Exp808 f57v 4x13 Calendar + 108-Entry Morpheme-Slot Volvelle
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp808: 108-Entry Morpheme Volvelle (Zero-Leakage Even)</text>')
+    cx0 = 602.0
+    pb = r808["part_b_morpheme_volvelle"]["results"]
+    c_rows = [
+        ("Even Prose Word", pb["BlindEven_Prose"]["volvelle_word_cov_pct"], f"Volv {pb['BlindEven_Prose']['volvelle_word_cov_pct']:.1f}% vs Null {pb['BlindEven_Prose']['freq_null_word_cov_pct']:.1f}% (z={pb['BlindEven_Prose']['word_z']:+.1f}, p=0.01)", "#059669"),
+        ("Zodiac @Lz Word", pb["Zodiac_Lz"]["volvelle_word_cov_pct"], f"Volv {pb['Zodiac_Lz']['volvelle_word_cov_pct']:.1f}% vs Null {pb['Zodiac_Lz']['freq_null_word_cov_pct']:.1f}% (z={pb['Zodiac_Lz']['word_z']:+.1f}, p=0.01)", "#059669"),
+        ("Stars @Ls Word", pb["Stars_Ls"]["volvelle_word_cov_pct"], f"Volv {pb['Stars_Ls']['volvelle_word_cov_pct']:.1f}% vs Null {pb['Stars_Ls']['freq_null_word_cov_pct']:.1f}% (z={pb['Stars_Ls']['word_z']:+.1f}, p=0.01)", "#059669"),
+        ("Even Prose Bigr", pb["BlindEven_Prose"]["volvelle_bigram_cov_pct"], f"Volv {pb['BlindEven_Prose']['volvelle_bigram_cov_pct']:.2f}% vs Null {pb['BlindEven_Prose']['freq_null_bigram_cov_pct']:.2f}% (z={pb['BlindEven_Prose']['bigram_z']:+.2f}, p=0.01)", "#0284c7"),
+        ("Zodiac @Lz Bigr", pb["Zodiac_Lz"]["volvelle_bigram_cov_pct"], f"Volv {pb['Zodiac_Lz']['volvelle_bigram_cov_pct']:.2f}% vs Null {pb['Zodiac_Lz']['freq_null_bigram_cov_pct']:.2f}% (z={pb['Zodiac_Lz']['bigram_z']:+.2f}, p=0.01)", "#0284c7"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 118 + idx * 35
+        bw = min(max((rv / 100.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="302" x2="882" y2="302" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="328" class="subtitle" style="font-size:8.6px">255-Figure Milestone Verdict (Track A + Track B):</text>')
+    lines.append('  <text x="482" y="354" class="val" style="font-size:7.1px;fill:#d97706">• Track A (f57v 4x13 Calendar): 11/13 slots 4/4 identical;</text>')
+    lines.append('  <text x="482" y="372" class="axis" style="font-size:7.1px;fill:#1e293b">  Slot #9 splits cleanly [f, f, p, p] (2-hemicycle split!)</text>')
+    lines.append('  <text x="482" y="390" class="axis" style="font-size:7.1px;fill:#1e293b">  and Slot #13 [i, c, c, c] marks Q1, beside R3=30 tokens.</text>')
+    lines.append('  <text x="482" y="414" class="val" style="font-size:7.1px;fill:#059669">• Track B (Morpheme Volvelle): 18 Pre x 72 Stem x 18 Suf</text>')
+    lines.append('  <text x="482" y="432" class="axis" style="font-size:7.1px;fill:#1e293b">  (108 entries, 1 sheet) covers 82.0% blind prose (z=+32.4)!</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 808 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.135.0 (255-Fig Milestone, Exp806-808): f58r/v bridges f57v; Same-base V:a flips in H1/H3; 108-entry Morpheme Volvelle = 82.0% blind.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -23660,6 +23744,9 @@ def generate_figures() -> list[Path]:
     r803 = json.loads((RESULTS_DIR / "exp803_dissecting_bimodal_stars_25folios_two_regimes.json").read_text(encoding="utf-8"))
     r804 = json.loads((RESULTS_DIR / "exp804_within_scribe_control_dry_summer_vs_wet_winter_polarity.json").read_text(encoding="utf-8"))
     r805 = json.loads((RESULTS_DIR / "exp805_805exp_milestone_operational_wordgen_test_of_literal_f57v.json").read_text(encoding="utf-8"))
+    r806 = json.loads((RESULTS_DIR / "exp806_quire8_f58rv_forensic_bridge_audit_beside_f57v.json").read_text(encoding="utf-8"))
+    r807 = json.loads((RESULTS_DIR / "exp807_same_stem_within_scribe_d1_va_ve_flip_audit_h1_to_h4.json").read_text(encoding="utf-8"))
+    r808 = json.loads((RESULTS_DIR / "exp808_f57v_4x13_calendar_audit_and_morpheme_slot_volvelle_wordgen.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -23916,6 +24003,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig252_exp797_799_zodiac_astron_stars_q20_and_15c_volvelle.svg", build_fig252_exp797_799(r797, r798, r799)),
         (FIGURES_DIR / "fig253_exp800_802_800exp_grand_milestone_f57v_solstice_and_phase_ci.svg", build_fig253_exp800_802(r800, r801, r802)),
         (FIGURES_DIR / "fig254_exp803_805_805exp_milestone_stars_bimodal_scribe_ctrl_and_f57v_gen.svg", build_fig254_exp803_805(r803, r804, r805)),
+        (FIGURES_DIR / "fig255_exp806_808_255fig_milestone_f58rv_bridge_samebase_flip_and_morpheme_volvelle.svg", build_fig255_exp806_808(r806, r807, r808)),
     ]
     written = []
     for path, content in outputs:

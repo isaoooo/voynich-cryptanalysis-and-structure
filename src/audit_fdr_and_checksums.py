@@ -753,6 +753,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r803 = load("exp803_dissecting_bimodal_stars_25folios_two_regimes.json")
     r804 = load("exp804_within_scribe_control_dry_summer_vs_wet_winter_polarity.json")
     r805 = load("exp805_805exp_milestone_operational_wordgen_test_of_literal_f57v.json")
+    r806 = load("exp806_quire8_f58rv_forensic_bridge_audit_beside_f57v.json")
+    r807 = load("exp807_same_stem_within_scribe_d1_va_ve_flip_audit_h1_to_h4.json")
+    r808 = load("exp808_f57v_4x13_calendar_audit_and_morpheme_slot_volvelle_wordgen.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2160,6 +2163,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp804_within_h2_herbalb_vs_balneo_d1_fisher", "positive_claim", float(r804["within_scribe_contrasts"]["H2_HerbalB_vs_BalneoProse"]["d1_p"])),
         ("exp804_within_h4_zodiac_sum_vs_win_d1_fisher", "positive_claim", float(r804["within_scribe_contrasts"]["H4_Zodiac_Summer_vs_Winter"]["d1_p"])),
         ("exp805_f57v_literal_wordgen_vs_freq_ctrl_null", "null_control", float(r805["results"]["Prose_All"]["vs_freq_word_p"])),
+        ("exp806_f58rv_vs_q20_f57v_word_bridge_fisher", "positive_claim", float(r806["f57v_bridge_test"]["word_p"])),
+        ("exp807_h1_same_base_va_flip_cmh", "positive_claim", float(r807["contrasts"]["H1_PharmaLabels_vs_HerbalA"]["cmh_p"])),
+        ("exp807_h3_f58rv_vs_q20_same_base_wilc", "positive_claim", float(r807["contrasts"]["H3_f58rv_vs_Q20Stars"]["wilcoxon_p_greater"])),
+        ("exp807_h2_herbalb_vs_balneo_same_base_null", "null_control", float(r807["contrasts"]["H2_HerbalB_vs_Balneo"]["cmh_p"])),
+        ("exp808_morpheme_volvelle_blindeven_wordcov_mc", "positive_claim", float(r808["part_b_morpheme_volvelle"]["results"]["BlindEven_Prose"]["word_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

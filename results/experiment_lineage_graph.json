@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 805,
-  "n_edges": 1174,
+  "n_nodes": 808,
+  "n_edges": 1178,
   "status_counts": {
     "refuted": 43,
-    "supported": 662,
+    "supported": 665,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 935,
+    "derived_from": 938,
     "refutes": 19,
-    "synthesizes": 181,
+    "synthesizes": 182,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -27026,6 +27026,11 @@
           "exp_id": "Exp804",
           "exp_num": 804,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp806",
+          "exp_num": 806,
+          "relation": "derived_from"
         }
       ]
     },
@@ -27073,7 +27078,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp806",
+          "exp_num": 806,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp804",
@@ -27097,7 +27108,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp807",
+          "exp_num": 807,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp805",
@@ -27123,6 +27140,88 @@
           "exp_id": "Exp800",
           "exp_num": 800,
           "relation": "refutes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp808",
+          "exp_num": 808,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp806",
+      "exp_num": 806,
+      "title": "Exp806_Quire8_f58rv_Forensic_Bridge_Audit_Beside_f57v",
+      "headline": "Exp806 (Solid 1 — Track A): Forensic Bridge Audit of Quire-8 f58r/f58v (Right Beside the f57v 4-Ring Wheel) vs Quire-20 Stars, f57v & All Sections",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 255",
+      "script": "src/exp806_quire8_f58rv_forensic_bridge_audit_beside_f57v.py",
+      "parents": [
+        {
+          "exp_id": "Exp801",
+          "exp_num": 801,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp803",
+          "exp_num": 803,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp807",
+      "exp_num": 807,
+      "title": "Exp807_Same_Stem_Within_Scribe_D1_Va_Ve_Flip_Audit_H1_to_H4",
+      "headline": "Exp807 (Solid 2 — Track A): Same-Base Within-Scribe D1(V:a <-> V:e) Flip Audit Across All 4 Major Scribes (H1, H2, H3, H4)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 255",
+      "script": "src/exp807_same_stem_within_scribe_d1_va_ve_flip_audit_h1_to_h4.py",
+      "parents": [
+        {
+          "exp_id": "Exp804",
+          "exp_num": 804,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp808",
+      "exp_num": 808,
+      "title": "Exp808_f57v_4x13_Calendar_Audit_and_Morpheme_Slot_Volvelle_WordGen",
+      "headline": "Exp808 (Core Bet — Track A + Track B): Medieval 4x13=52 Calendar Audit of f57v & Operational Word-Generation Showdown of a 108-Entry Morpheme-Slot 3-Ring Volvelle",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 255",
+      "script": "src/exp808_f57v_4x13_calendar_audit_and_morpheme_slot_volvelle_wordgen.py",
+      "parents": [
+        {
+          "exp_id": "Exp805",
+          "exp_num": 805,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -37693,6 +37792,42 @@
       "target_num": 804,
       "relation": "derived_from",
       "note": "Strict within-scribe control proves D1(V:a) Dry/Summer vs Wet/Winter polarity passes 4/5 contrasts across ALL 4 hands (H1 p=4.8e-6, H2 p=7.5e-36, H3 p=2.1e-9, H4 p=1.6e-10) — NOT a scribe artifact",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp801",
+      "target": "Exp806",
+      "source_num": 801,
+      "target_num": 806,
+      "relation": "derived_from",
+      "note": "Cited in Exp806 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp803",
+      "target": "Exp806",
+      "source_num": 803,
+      "target_num": 806,
+      "relation": "derived_from",
+      "note": "Forensic bridge audit of Quire-8 f58r/f58v (Hand 3, Currier A, D1 V:a=85.2%, D6 -edy=7.5%) proves direct word/stem bridging to physical neighbor f57v (WordHit 14.80% vs Q20 8.52%, OR=1.87, p=6.2e-8; StemHit 46.27% vs 37.26%, OR=1.45, p=1.3e-6)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp804",
+      "target": "Exp807",
+      "source_num": 804,
+      "target_num": 807,
+      "relation": "derived_from",
+      "note": "Same-base within-scribe D1(V:a) flip audit: holding BOTH scribe and vowel-neutral base constant, H1 (15/16, CMH OR=59.46, p=3.9e-4) and H3 (55/67, OR=5.87, p=7.7e-9; HB vs Q20 OR=2.75, p=1.2e-5) flip exact same bases, whereas H2 Balneo is NULL (OR=1.10, p=0.458 — vocab turnover)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp805",
+      "target": "Exp808",
+      "source_num": 805,
+      "target_num": 808,
+      "relation": "synthesizes",
+      "note": "255-Fig Milestone: f57v R2 (4x13) has 11/13 4/4-invariant slots + clean 2-hemicycle [f,f,p,p] split at Slot #9 beside R3=30; meanwhile a zero-leakage 1-sheet 108-entry Morpheme-Slot 3-Ring Volvelle (18Pre x 72Stem x 18Suf) covers 82.02% of blind Even prose (z=+32.44) & 99.35% of bigrams",
       "evidence_source": "curated"
     }
   ]

@@ -1,0 +1,83 @@
+{
+  "experiment": "Exp808_f57v_4x13_Calendar_Audit_and_Morpheme_Slot_Volvelle_WordGen",
+  "part_a_f57v_calendar": {
+    "ring_lengths": {
+      "R1": 54,
+      "R2": 52,
+      "R3": 30,
+      "R4": 33
+    },
+    "r2_perfect_4of4_slots": 11,
+    "r2_variable_slots": [
+      {
+        "slot_1to13": 9,
+        "quad_values": [
+          "f",
+          "f",
+          "p",
+          "p"
+        ],
+        "n_unique": 2
+      },
+      {
+        "slot_1to13": 13,
+        "quad_values": [
+          "i",
+          "c",
+          "c",
+          "c"
+        ],
+        "n_unique": 2
+      }
+    ],
+    "r3_30tok_lag_matches_pct": {
+      "lag_3": 0.0,
+      "lag_5": 3.3,
+      "lag_6": 0.0,
+      "lag_10": 0.0,
+      "lag_15": 0.0
+    }
+  },
+  "part_b_morpheme_volvelle": {
+    "n_entries_total": 108,
+    "ring_sizes": {
+      "prefix": 18,
+      "stem": 72,
+      "suffix": 18
+    },
+    "generated_vocab_size": 21754,
+    "generated_bigrams": 246,
+    "results": {
+      "BlindEven_Prose": {
+        "volvelle_word_cov_pct": 82.02,
+        "freq_null_word_cov_pct": 6.91,
+        "word_z": 32.44,
+        "word_p": 0.0099,
+        "volvelle_bigram_cov_pct": 99.35,
+        "freq_null_bigram_cov_pct": 93.99,
+        "bigram_z": 1.68,
+        "bigram_p": 0.0099
+      },
+      "Zodiac_Lz": {
+        "volvelle_word_cov_pct": 58.14,
+        "freq_null_word_cov_pct": 3.31,
+        "word_z": 29.55,
+        "word_p": 0.0099,
+        "volvelle_bigram_cov_pct": 97.81,
+        "freq_null_bigram_cov_pct": 90.57,
+        "bigram_z": 1.85,
+        "bigram_p": 0.0099
+      },
+      "Stars_Ls": {
+        "volvelle_word_cov_pct": 53.57,
+        "freq_null_word_cov_pct": 5.08,
+        "word_z": 27.34,
+        "word_p": 0.0099,
+        "volvelle_bigram_cov_pct": 99.24,
+        "freq_null_bigram_cov_pct": 93.4,
+        "bigram_z": 1.75,
+        "bigram_p": 0.0099
+      }
+    }
+  }
+}

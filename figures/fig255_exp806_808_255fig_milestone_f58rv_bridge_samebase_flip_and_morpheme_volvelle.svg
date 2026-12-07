@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 255 (255-Figure Milestone): Quire-8 f58r/v Bridge Beside f57v (Exp806), Same-Base Within-Scribe V:a Flip Audit (Exp807) &amp; f57v 4x13 Calendar + 108-Entry Morpheme Volvelle (Exp808)">
+  <title>Figure 255 (255-Figure Milestone): Quire-8 f58r/v Bridge Beside f57v (Exp806), Same-Base Within-Scribe V:a Flip Audit (Exp807) &amp; f57v 4x13 Calendar + 108-Entry Morpheme Volvelle (Exp808)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 255 (255-Fig Milestone) — f58r/v Bridge (Exp806), Same-Base V:a Flip (Exp807) &amp; Morpheme Volvelle (Exp808)</text>
+  <text x="28" y="53" class="note">f58r/v (H3, CurA) bridges f57v (OR=1.87, p=6.2e-8); Same-base V:a flips inside H1 &amp; H3 (CMH OR=2.75..59.5) vs H2 NULL; 108-entry Morpheme Volvelle hits 82.0% blind!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp806: f58r/v (Q8, H3, CurA) Directly Bridges Neighbor f57v</text>
+  <text x="144.0" y="120" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">f58r/v D1(V:a)</text>
+  <rect x="152.0" y="111" width="71.6" height="10" rx="2" fill="#d97706"/>
+  <text x="228.6" y="120" class="val" style="font-size:6.1px">85.2% vs Q20 52.1% | D6 -edy 7.5% vs 44.4%</text>
+  <text x="144.0" y="150" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">f57v Word Bridge</text>
+  <rect x="152.0" y="141" width="49.7" height="10" rx="2" fill="#059669"/>
+  <text x="206.7" y="150" class="val" style="font-size:6.1px">f58r/v 14.80% vs Q20 8.52% (OR=1.87, p=6.2e-08)</text>
+  <text x="144.0" y="180" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">f57v Stem Bridge</text>
+  <rect x="152.0" y="171" width="38.9" height="10" rx="2" fill="#0284c7"/>
+  <text x="195.9" y="180" class="val" style="font-size:6.1px">f58r/v 46.27% vs Q20 37.26% (OR=1.45, p=1.3e-06)</text>
+  <text x="144.0" y="210" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Top Stem Cosine</text>
+  <rect x="152.0" y="201" width="73.8" height="10" rx="2" fill="#7c3aed"/>
+  <text x="230.8" y="210" class="val" style="font-size:6.1px">#1 HB_H2 (0.879), #2 Q20 (0.870), ZodSum&gt;Win</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">Hand 3 writes CurA-like Summer/Dry f58r/v right next to f57v (OR=1.87, p=6.2e-8)!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp807: Same-Base Within-Scribe V:a &lt;-&gt; V:e Flip (CMH)</text>
+  <text x="144.0" y="326" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H1 @Lf/Lc vs HA</text>
+  <rect x="152.0" y="317" width="75.0" height="9" rx="2" fill="#059669"/>
+  <text x="232.0" y="326" class="val" style="font-size:5.9px">15/16 (94%) +25.9pp | CMH OR=59.46 (p=3.9e-04) PASS</text>
+  <text x="144.0" y="351" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H3 f58r/v vs Q20</text>
+  <rect x="152.0" y="342" width="65.7" height="9" rx="2" fill="#059669"/>
+  <text x="222.7" y="351" class="val" style="font-size:5.9px">55/67 (82%) +27.2pp | CMH OR=5.87 (p=0.0e+00) PASS</text>
+  <text x="144.0" y="376" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H3 HB vs Q20</text>
+  <rect x="152.0" y="367" width="55.2" height="9" rx="2" fill="#059669"/>
+  <text x="212.2" y="376" class="val" style="font-size:5.9px">29/42 (69%) +8.2pp | CMH OR=2.75 (p=1.2e-05) PASS</text>
+  <text x="144.0" y="401" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H4 Zod Sum/Win</text>
+  <rect x="152.0" y="392" width="48.0" height="9" rx="2" fill="#d97706"/>
+  <text x="205.0" y="401" class="val" style="font-size:5.9px">3/5 (60%) +7.7pp | CMH OR=2.44 (p=3.4e-01) NULL</text>
+  <text x="144.0" y="426" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H2 HB vs Balneo</text>
+  <rect x="152.0" y="417" width="42.1" height="9" rx="2" fill="#64748b"/>
+  <text x="199.1" y="426" class="val" style="font-size:5.9px">30/57 (53%) +0.3pp | CMH OR=1.10 (p=4.6e-01) NULL</text>
+  <text x="40" y="462" class="axis" style="font-size:6.9px;fill:#059669">H1 &amp; H3 flip exact SAME bases (OR=2.75..59.5); H2 Balneo is vocab turnover (NULL)!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp808: 108-Entry Morpheme Volvelle (Zero-Leakage Even)</text>
+  <text x="594.0" y="122" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Even Prose Word</text>
+  <rect x="602.0" y="113" width="65.6" height="10" rx="2" fill="#059669"/>
+  <text x="672.6" y="122" class="val" style="font-size:6.0px">Volv 82.0% vs Null 6.9% (z=+32.4, p=0.01)</text>
+  <text x="594.0" y="157" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Zodiac @Lz Word</text>
+  <rect x="602.0" y="148" width="46.5" height="10" rx="2" fill="#059669"/>
+  <text x="653.5" y="157" class="val" style="font-size:6.0px">Volv 58.1% vs Null 3.3% (z=+29.6, p=0.01)</text>
+  <text x="594.0" y="192" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Stars @Ls Word</text>
+  <rect x="602.0" y="183" width="42.9" height="10" rx="2" fill="#059669"/>
+  <text x="649.9" y="192" class="val" style="font-size:6.0px">Volv 53.6% vs Null 5.1% (z=+27.3, p=0.01)</text>
+  <text x="594.0" y="227" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Even Prose Bigr</text>
+  <rect x="602.0" y="218" width="79.5" height="10" rx="2" fill="#0284c7"/>
+  <text x="686.5" y="227" class="val" style="font-size:6.0px">Volv 99.35% vs Null 93.99% (z=+1.68, p=0.01)</text>
+  <text x="594.0" y="262" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Zodiac @Lz Bigr</text>
+  <rect x="602.0" y="253" width="78.2" height="10" rx="2" fill="#0284c7"/>
+  <text x="685.2" y="262" class="val" style="font-size:6.0px">Volv 97.81% vs Null 90.57% (z=+1.85, p=0.01)</text>
+  <line x1="480" y1="302" x2="882" y2="302" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="328" class="subtitle" style="font-size:8.6px">255-Figure Milestone Verdict (Track A + Track B):</text>
+  <text x="482" y="354" class="val" style="font-size:7.1px;fill:#d97706">• Track A (f57v 4x13 Calendar): 11/13 slots 4/4 identical;</text>
+  <text x="482" y="372" class="axis" style="font-size:7.1px;fill:#1e293b">  Slot #9 splits cleanly [f, f, p, p] (2-hemicycle split!)</text>
+  <text x="482" y="390" class="axis" style="font-size:7.1px;fill:#1e293b">  and Slot #13 [i, c, c, c] marks Q1, beside R3=30 tokens.</text>
+  <text x="482" y="414" class="val" style="font-size:7.1px;fill:#059669">• Track B (Morpheme Volvelle): 18 Pre x 72 Stem x 18 Suf</text>
+  <text x="482" y="432" class="axis" style="font-size:7.1px;fill:#1e293b">  (108 entries, 1 sheet) covers 82.0% blind prose (z=+32.4)!</text>
+  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 808 experiments.</text>
+  <text x="28" y="498" class="note">v15.135.0 (255-Fig Milestone, Exp806-808): f58r/v bridges f57v; Same-base V:a flips in H1/H3; 108-entry Morpheme Volvelle = 82.0% blind.</text>
+</svg>

@@ -1,0 +1,177 @@
+{
+  "experiment": "Exp806_Quire8_f58rv_Forensic_Bridge_Audit_Beside_f57v",
+  "metadata": {
+    "f57v": {
+      "I": "C",
+      "L": "?",
+      "H": "1",
+      "Q": "H",
+      "P": "B",
+      "F": "a",
+      "B": "1"
+    },
+    "f58r": {
+      "I": "S",
+      "L": "A",
+      "H": "3",
+      "Q": "H",
+      "P": "C",
+      "F": "b",
+      "B": "2"
+    },
+    "f58v": {
+      "I": "S",
+      "L": "A",
+      "H": "3",
+      "Q": "H",
+      "P": "D",
+      "F": "b",
+      "B": "2"
+    }
+  },
+  "profiles": {
+    "Herbal_A_H1": {
+      "n_tok": 7967,
+      "D1_va_pct": 70.2,
+      "D6_edy_pct": 0.6,
+      "qo_pct": 8.9,
+      "in_pct": 15.6,
+      "ybare_pct": 19.0,
+      "l0_pf_pct": 8.4,
+      "mean_len": 4.74
+    },
+    "Herbal_B_H2": {
+      "n_tok": 2351,
+      "D1_va_pct": 59.7,
+      "D6_edy_pct": 60.2,
+      "qo_pct": 8.9,
+      "in_pct": 14.7,
+      "ybare_pct": 12.8,
+      "l0_pf_pct": 8.8,
+      "mean_len": 4.74
+    },
+    "f58rv_Q8_H3": {
+      "n_tok": 750,
+      "D1_va_pct": 85.2,
+      "D6_edy_pct": 7.5,
+      "qo_pct": 13.2,
+      "in_pct": 10.3,
+      "ybare_pct": 17.5,
+      "l0_pf_pct": 0.0,
+      "mean_len": 4.93
+    },
+    "Herbal_B_H3": {
+      "n_tok": 577,
+      "D1_va_pct": 71.2,
+      "D6_edy_pct": 58.1,
+      "qo_pct": 13.0,
+      "in_pct": 21.1,
+      "ybare_pct": 13.9,
+      "l0_pf_pct": 5.3,
+      "mean_len": 5.02
+    },
+    "Zodiac_Winter_Lz": {
+      "n_tok": 187,
+      "D1_va_pct": 54.9,
+      "D6_edy_pct": 22.8,
+      "qo_pct": 0.5,
+      "in_pct": 5.3,
+      "ybare_pct": 28.3,
+      "l0_pf_pct": 0.0,
+      "mean_len": 5.51
+    },
+    "Zodiac_Summer_Lz": {
+      "n_tok": 157,
+      "D1_va_pct": 92.0,
+      "D6_edy_pct": 0.0,
+      "qo_pct": 0.0,
+      "in_pct": 10.2,
+      "ybare_pct": 21.0,
+      "l0_pf_pct": 0.0,
+      "mean_len": 5.82
+    },
+    "Balneo_Prose_H2": {
+      "n_tok": 6240,
+      "D1_va_pct": 39.6,
+      "D6_edy_pct": 65.3,
+      "qo_pct": 24.3,
+      "in_pct": 13.5,
+      "ybare_pct": 11.3,
+      "l0_pf_pct": 7.4,
+      "mean_len": 5.0
+    },
+    "Pharma_Prose_H1": {
+      "n_tok": 2306,
+      "D1_va_pct": 50.1,
+      "D6_edy_pct": 2.5,
+      "qo_pct": 12.2,
+      "in_pct": 13.8,
+      "ybare_pct": 8.9,
+      "l0_pf_pct": 6.5,
+      "mean_len": 4.94
+    },
+    "Q20_Stars_H3": {
+      "n_tok": 10836,
+      "D1_va_pct": 52.1,
+      "D6_edy_pct": 44.4,
+      "qo_pct": 16.9,
+      "in_pct": 19.3,
+      "ybare_pct": 8.2,
+      "l0_pf_pct": 7.5,
+      "mean_len": 5.23
+    }
+  },
+  "cosine_ranking": [
+    {
+      "domain": "Herbal_B_H2",
+      "word_cos": 0.5927,
+      "stem_cos": 0.8788
+    },
+    {
+      "domain": "Q20_Stars_H3",
+      "word_cos": 0.5451,
+      "stem_cos": 0.8703
+    },
+    {
+      "domain": "Pharma_Prose_H1",
+      "word_cos": 0.4693,
+      "stem_cos": 0.8687
+    },
+    {
+      "domain": "Herbal_B_H3",
+      "word_cos": 0.4523,
+      "stem_cos": 0.8555
+    },
+    {
+      "domain": "Herbal_A_H1",
+      "word_cos": 0.4204,
+      "stem_cos": 0.841
+    },
+    {
+      "domain": "Balneo_Prose_H2",
+      "word_cos": 0.3358,
+      "stem_cos": 0.7514
+    },
+    {
+      "domain": "Zodiac_Summer_Lz",
+      "word_cos": 0.297,
+      "stem_cos": 0.5553
+    },
+    {
+      "domain": "Zodiac_Winter_Lz",
+      "word_cos": 0.2401,
+      "stem_cos": 0.5007
+    }
+  ],
+  "f57v_bridge_test": {
+    "n_f57v_multichar_types": 55,
+    "f58rv_word_hit_pct": 14.8,
+    "q20_word_hit_pct": 8.52,
+    "word_or": 1.866,
+    "word_p": 6.209319359645177e-08,
+    "f58rv_stem_hit_pct": 46.27,
+    "q20_stem_hit_pct": 37.26,
+    "stem_or": 1.45,
+    "stem_p": 1.310287471318447e-06
+  }
+}

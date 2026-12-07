@@ -1,0 +1,73 @@
+{
+  "experiment": "Exp807_Same_Stem_Within_Scribe_D1_Va_Ve_Flip_Audit_H1_to_H4",
+  "contrasts": {
+    "H1_PharmaLabels_vs_HerbalA": {
+      "dry_bucket": "H1_Pharma_Labels",
+      "wet_bucket": "H1_HerbalA_Prose",
+      "n_shared_bases": 28,
+      "n_nonzero_bases": 16,
+      "n_pos_bases": 15,
+      "pos_pct": 93.8,
+      "mean_delta_va_pp": 25.93,
+      "cmh_or": 59.464,
+      "cmh_p": 0.00039120550486360095,
+      "wilcoxon_p_greater": 0.0005499204786312996,
+      "passes_same_base_cmh": true
+    },
+    "H2_HerbalB_vs_Balneo": {
+      "dry_bucket": "H2_HerbalB",
+      "wet_bucket": "H2_Balneo_Prose",
+      "n_shared_bases": 149,
+      "n_nonzero_bases": 57,
+      "n_pos_bases": 30,
+      "pos_pct": 52.6,
+      "mean_delta_va_pp": 0.31,
+      "cmh_or": 1.097,
+      "cmh_p": 0.45806428386014586,
+      "wilcoxon_p_greater": 0.38130870985764953,
+      "passes_same_base_cmh": false
+    },
+    "H3_HerbalB_vs_Q20Stars": {
+      "dry_bucket": "H3_HerbalB",
+      "wet_bucket": "H3_Q20_Stars",
+      "n_shared_bases": 96,
+      "n_nonzero_bases": 42,
+      "n_pos_bases": 29,
+      "pos_pct": 69.0,
+      "mean_delta_va_pp": 8.16,
+      "cmh_or": 2.748,
+      "cmh_p": 1.1615648048746152e-05,
+      "wilcoxon_p_greater": 0.0015488735901066225,
+      "passes_same_base_cmh": true
+    },
+    "H3_f58rv_vs_Q20Stars": {
+      "dry_bucket": "H3_f58rv",
+      "wet_bucket": "H3_Q20_Stars",
+      "n_shared_bases": 113,
+      "n_nonzero_bases": 67,
+      "n_pos_bases": 55,
+      "pos_pct": 82.1,
+      "mean_delta_va_pp": 27.19,
+      "cmh_or": 5.866,
+      "cmh_p": 0.0,
+      "wilcoxon_p_greater": 7.743659365722752e-09,
+      "passes_same_base_cmh": true
+    },
+    "H4_Zodiac_Summer_vs_Winter": {
+      "dry_bucket": "H4_Zodiac_Summer",
+      "wet_bucket": "H4_Zodiac_Winter",
+      "n_shared_bases": 13,
+      "n_nonzero_bases": 5,
+      "n_pos_bases": 3,
+      "pos_pct": 60.0,
+      "mean_delta_va_pp": 7.66,
+      "cmh_or": 2.439,
+      "cmh_p": 0.33827383309520975,
+      "wilcoxon_p_greater": 0.15625,
+      "passes_same_base_cmh": false
+    }
+  },
+  "summary": {
+    "n_pass_cmh_of_5": 3
+  }
+}
