@@ -1,5 +1,5 @@
 {
-  "version": "15.164.0",
+  "version": "15.165.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1083,6 +1083,9 @@
     "exp892_l1_to_l2_exc_pp": 4.92,
     "exp893_p0w0_rare24_lev1_pct": 8.3,
     "exp894_m5_para_drop_ratio": 0.25,
-    "exp895_f116v_sheey_count": 148
+    "exp895_f116v_sheey_count": 148,
+    "exp896_rare24_att2w_split_pct": 29.2,
+    "exp897_stars_p0w0_bpc_exc": 0.78,
+    "exp898_pos_disp_ratio_vs_latin": 3.39
   }
 }

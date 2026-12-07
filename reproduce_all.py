@@ -911,6 +911,9 @@ from exp892_within_paragraph_line_by_line_lev1_echo_trajectory_audit import run_
 from exp893_herbalA_p0w0_and_pharma_bridge_internal_structure_vs_foreign_nouns import run_exp893
 from exp894_two_stage_header_plus_body_rolling_echo_generative_verification import run_exp894
 from exp895_f116v_inline_voynichese_and_codex_wide_foreign_outlier_word_audit import run_exp895
+from exp896_herbalA_24_alien_p0w0_words_compound_split_vs_foreign_noun_dissection import run_exp896
+from exp897_cross_section_p0w0_grammar_break_herbalA_vs_herbalB_balneo_stars import run_exp897
+from exp898_high_freq_function_word_role_profiles_ms408_vs_latin import run_exp898
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1833,6 +1836,9 @@ def main():
     r893 = run_exp893()
     r894 = run_exp894()
     r895 = run_exp895()
+    r896 = run_exp896()
+    r897 = run_exp897()
+    r898 = run_exp898()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2938,6 +2944,9 @@ def main():
             "exp893_p0w0_rare24_lev1_pct": r893["herbalA_p0w0_rare24"]["volvelle_lev1_pct"],
             "exp894_m5_para_drop_ratio": r894["m5_two_stage"]["D2_cross_over_in_ratio"],
             "exp895_f116v_sheey_count": r895["f116v_inline_words"]["sheey"]["codex_count"],
+            "exp896_rare24_att2w_split_pct": r896["attested_2word_split_pct"],
+            "exp897_stars_p0w0_bpc_exc": r897["sections"]["Stars"]["bpc_excess"],
+            "exp898_pos_disp_ratio_vs_latin": r898["pos_dispersion_ratio_ms_over_latin"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

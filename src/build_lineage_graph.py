@@ -515,6 +515,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (890, 893, "derived_from", "[Hole L4-1] Herbal-A 24 gallows-free folio-specific P0_w0 headings (7.62c) break MS 408 standard 3-part grammar (<=L1=8.3% vs 83.8%, BPC +1.216 b/ch), whereas Pharma rare bridge words are standard (92.9%)"),
     (892, 894, "synthesizes", "[Hole L3-1 Resolution] Two-Stage M5 process (independent Line-0 header + topic-scoped body with mild 1-line echo) simultaneously matches D2=0.250 vs 0.243, D3=0.888 vs 0.878, L0->Body=-3.18 vs -2.79pp & CrossPara=-1.76 vs -2.64pp"),
     (893, 895, "derived_from", "[Hole L4-2] f116v inline 'sheey' is an everyday MS 408 word (148x across 79 folios) & 'oror' occurs 6x line-finally; Top-25 alien recurring words are NOT enriched in Labels (p=1.00)"),
+    (893, 896, "derived_from", "[Hole L4-1] All 24 rare Herbal-A P0_w0 words are 100% Voynich glyphs stretched into ornate openers (29.2% attested 2-word split vs 71.4% long interior, OR=0.16)"),
+    (893, 897, "refutes", "[Hole L4-1 Cross-Section Control] Refutes plant-only title hypothesis for P0_w0: non-plant Stars (+0.780b, OR=6.07) & Balneo (+0.595b, OR=4.98) show the exact same P0_w0 grammar break as Herbal-A (+0.769b, OR=6.54)"),
+    (895, 898, "derived_from", "[Hole L4-2] MS 408 Top-12 high-frequency words show 3.39x sharper line-position dispersion than Latin (0.050 vs 0.015) and strong Left/Right entropy asymmetry (s +1.75b, or +1.03b vs aiin -1.33b)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

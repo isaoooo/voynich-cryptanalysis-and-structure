@@ -1,0 +1,208 @@
+{
+  "experiment": "Exp896_HerbalA_24_Alien_P0w0_Words_Compound_Split_vs_Foreign_Noun_Dissection",
+  "n_rare_p0w0": 24,
+  "attested_2word_split_n": 7,
+  "attested_2word_split_pct": 29.2,
+  "long_interior_attested_2word_pct": 71.4,
+  "attested_split_or": 0.165,
+  "attested_split_p": 2.5620896689907437e-05,
+  "volvelle_2part_split_n": 11,
+  "volvelle_2part_split_pct": 45.8,
+  "long_interior_volvelle_2part_pct": 90.2,
+  "macer_latin_accidental_2word_pct": 2.3,
+  "records": [
+    {
+      "folio": "f2r",
+      "word": "kydainy",
+      "len": 7,
+      "gallows_free_core": "dain",
+      "attested_2word_split": null,
+      "volvelle_2part_split": null
+    },
+    {
+      "folio": "f4r",
+      "word": "kodalchy",
+      "len": 8,
+      "gallows_free_core": "dalc",
+      "attested_2word_split": "ko+dalchy",
+      "volvelle_2part_split": null
+    },
+    {
+      "folio": "f5v",
+      "word": "k",
+      "len": 1,
+      "gallows_free_core": "k",
+      "attested_2word_split": null,
+      "volvelle_2part_split": null
+    },
+    {
+      "folio": "f7v",
+      "word": "polyshy",
+      "len": 7,
+      "gallows_free_core": "lys",
+      "attested_2word_split": null,
+      "volvelle_2part_split": "pol+yshy"
+    },
+    {
+      "folio": "f9r",
+      "word": "tydlo",
+      "len": 5,
+      "gallows_free_core": "dlo",
+      "attested_2word_split": null,
+      "volvelle_2part_split": "ty+dlo"
+    },
+    {
+      "folio": "f11v",
+      "word": "poldchody",
+      "len": 9,
+      "gallows_free_core": "ldcho",
+      "attested_2word_split": null,
+      "volvelle_2part_split": "pol+dchody"
+    },
+    {
+      "folio": "f13r",
+      "word": "torshor",
+      "len": 7,
+      "gallows_free_core": "rsh",
+      "attested_2word_split": "tor+shor",
+      "volvelle_2part_split": "tor+shor"
+    },
+    {
+      "folio": "f14v",
+      "word": "pdychoiin",
+      "len": 9,
+      "gallows_free_core": "ycho",
+      "attested_2word_split": null,
+      "volvelle_2part_split": "pdy+choiin"
+    },
+    {
+      "folio": "f18r",
+      "word": "pdrairdy",
+      "len": 8,
+      "gallows_free_core": "rair",
+      "attested_2word_split": null,
+      "volvelle_2part_split": null
+    },
+    {
+      "folio": "f20v",
+      "word": "faiis",
+      "len": 5,
+      "gallows_free_core": "iis",
+      "attested_2word_split": null,
+      "volvelle_2part_split": null
+    },
+    {
+      "folio": "f21v",
+      "word": "toldshy",
+      "len": 7,
+      "gallows_free_core": "lds",
+      "attested_2word_split": "tol+dshy",
+      "volvelle_2part_split": "tol+dshy"
+    },
+    {
+      "folio": "f22v",
+      "word": "pysaiinor",
+      "len": 9,
+      "gallows_free_core": "saiin",
+      "attested_2word_split": null,
+      "volvelle_2part_split": null
+    },
+    {
+      "folio": "f23r",
+      "word": "pydchdom",
+      "len": 8,
+      "gallows_free_core": "dchdom",
+      "attested_2word_split": null,
+      "volvelle_2part_split": null
+    },
+    {
+      "folio": "f23v",
+      "word": "podairol",
+      "len": 8,
+      "gallows_free_core": "dair",
+      "attested_2word_split": null,
+      "volvelle_2part_split": null
+    },
+    {
+      "folio": "f30v",
+      "word": "shosaiin",
+      "len": 8,
+      "gallows_free_core": "osa",
+      "attested_2word_split": "shos+aiin",
+      "volvelle_2part_split": "shos+aiin"
+    },
+    {
+      "folio": "f45v",
+      "word": "korary",
+      "len": 6,
+      "gallows_free_core": "rar",
+      "attested_2word_split": "kor+ary",
+      "volvelle_2part_split": "kor+ary"
+    },
+    {
+      "folio": "f51r",
+      "word": "tsholdchy",
+      "len": 9,
+      "gallows_free_core": "oldc",
+      "attested_2word_split": "tshol+dchy",
+      "volvelle_2part_split": "tshol+dchy"
+    },
+    {
+      "folio": "f52r",
+      "word": "tdokchcfhy",
+      "len": 10,
+      "gallows_free_core": "ochc",
+      "attested_2word_split": null,
+      "volvelle_2part_split": null
+    },
+    {
+      "folio": "f87r",
+      "word": "poalshsal",
+      "len": 9,
+      "gallows_free_core": "alshs",
+      "attested_2word_split": null,
+      "volvelle_2part_split": "norm:toal+shsal"
+    },
+    {
+      "folio": "f90r1",
+      "word": "poleeol",
+      "len": 7,
+      "gallows_free_core": "lee",
+      "attested_2word_split": null,
+      "volvelle_2part_split": "pol+eeol"
+    },
+    {
+      "folio": "f90r2",
+      "word": "toealchs",
+      "len": 8,
+      "gallows_free_core": "ealchs",
+      "attested_2word_split": null,
+      "volvelle_2part_split": null
+    },
+    {
+      "folio": "f93r",
+      "word": "kodshol",
+      "len": 7,
+      "gallows_free_core": "dsh",
+      "attested_2word_split": "ko+dshol",
+      "volvelle_2part_split": null
+    },
+    {
+      "folio": "f93v",
+      "word": "possheody",
+      "len": 9,
+      "gallows_free_core": "ssheo",
+      "attested_2word_split": null,
+      "volvelle_2part_split": null
+    },
+    {
+      "folio": "f96v",
+      "word": "psheessheeor",
+      "len": 12,
+      "gallows_free_core": "esshee",
+      "attested_2word_split": null,
+      "volvelle_2part_split": null
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

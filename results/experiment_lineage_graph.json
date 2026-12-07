@@ -1,17 +1,17 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 895,
-  "n_edges": 1331,
+  "n_nodes": 898,
+  "n_edges": 1335,
   "status_counts": {
     "refuted": 46,
-    "supported": 748,
+    "supported": 751,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1032,
-    "refutes": 21,
+    "derived_from": 1035,
+    "refutes": 22,
     "synthesizes": 237,
     "narrows": 41
   },
@@ -30268,6 +30268,11 @@
           "exp_id": "Exp893",
           "exp_num": 893,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp897",
+          "exp_num": 897,
+          "relation": "derived_from"
         }
       ]
     },
@@ -30354,6 +30359,16 @@
           "exp_id": "Exp895",
           "exp_num": 895,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp896",
+          "exp_num": 896,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp897",
+          "exp_num": 897,
+          "relation": "refutes"
         }
       ]
     },
@@ -30409,6 +30424,86 @@
         {
           "exp_id": "Exp893",
           "exp_num": 893,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp898",
+          "exp_num": 898,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp896",
+      "exp_num": 896,
+      "title": "Exp896_HerbalA_24_Alien_P0w0_Words_Compound_Split_vs_Foreign_Noun_Dissection",
+      "headline": "Exp896 ([Hole L4-1 Critical Dissection]): Full Anatomy of the 24 Alien Herbal-A P0_w0 Heading Words — Fused 2-Word Voynichese Compounds OR Truly",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 285",
+      "script": "src/exp896_herbalA_24_alien_p0w0_words_compound_split_vs_foreign_noun_dissection.py",
+      "parents": [
+        {
+          "exp_id": "Exp893",
+          "exp_num": 893,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp897",
+      "exp_num": 897,
+      "title": "Exp897_CrossSection_P0w0_Grammar_Break_HerbalA_vs_HerbalB_Balneo_Stars",
+      "headline": "Exp897 ([Hole L4-1 Cross-Section Control]): Does the P0_w0 Grammar Break (Exp890/893) Occur ONLY on Plant Pages (Herbal-A/B), OR Equally in Non-Plant",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 285",
+      "script": "src/exp897_cross_section_p0w0_grammar_break_herbalA_vs_herbalB_balneo_stars.py",
+      "parents": [
+        {
+          "exp_id": "Exp890",
+          "exp_num": 890,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp893",
+          "exp_num": 893,
+          "relation": "refutes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp898",
+      "exp_num": 898,
+      "title": "Exp898_HighFreq_Function_Word_Role_Profiles_MS408_vs_Latin",
+      "headline": "Exp898 ([Hole L4-2]): 5D Grammatical Role Profiles of MS 408's Top-12 High Frequency Words (Incl. f116v 'sheey') vs Medieval Latin Function Words",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 285",
+      "script": "src/exp898_high_freq_function_word_role_profiles_ms408_vs_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp895",
+          "exp_num": 895,
           "relation": "derived_from"
         }
       ],
@@ -42378,6 +42473,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp890",
+      "target": "Exp897",
+      "source_num": 890,
+      "target_num": 897,
+      "relation": "derived_from",
+      "note": "Cited in Exp897 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp892",
       "target": "Exp894",
       "source_num": 892,
@@ -42393,6 +42497,33 @@
       "target_num": 895,
       "relation": "derived_from",
       "note": "[Hole L4-2] f116v inline 'sheey' is an everyday MS 408 word (148x across 79 folios) & 'oror' occurs 6x line-finally; Top-25 alien recurring words are NOT enriched in Labels (p=1.00)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp893",
+      "target": "Exp896",
+      "source_num": 893,
+      "target_num": 896,
+      "relation": "derived_from",
+      "note": "[Hole L4-1] All 24 rare Herbal-A P0_w0 words are 100% Voynich glyphs stretched into ornate openers (29.2% attested 2-word split vs 71.4% long interior, OR=0.16)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp893",
+      "target": "Exp897",
+      "source_num": 893,
+      "target_num": 897,
+      "relation": "refutes",
+      "note": "[Hole L4-1 Cross-Section Control] Refutes plant-only title hypothesis for P0_w0: non-plant Stars (+0.780b, OR=6.07) & Balneo (+0.595b, OR=4.98) show the exact same P0_w0 grammar break as Herbal-A (+0.769b, OR=6.54)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp895",
+      "target": "Exp898",
+      "source_num": 895,
+      "target_num": 898,
+      "relation": "derived_from",
+      "note": "[Hole L4-2] MS 408 Top-12 high-frequency words show 3.39x sharper line-position dispersion than Latin (0.050 vs 0.015) and strong Left/Right entropy asymmetry (s +1.75b, or +1.03b vs aiin -1.33b)",
       "evidence_source": "curated"
     }
   ]

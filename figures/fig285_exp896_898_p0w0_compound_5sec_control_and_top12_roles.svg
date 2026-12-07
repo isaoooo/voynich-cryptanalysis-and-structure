@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 285: Herbal-A 24 Rare P0_w0 Compound Split Audit (Exp896), 5-Section Non-Plant Control (Exp897) &amp; Top-12 Function-Word Role Profiles vs Latin (Exp898)">
+  <title>Figure 285: Herbal-A 24 Rare P0_w0 Compound Split Audit (Exp896), 5-Section Non-Plant Control (Exp897) &amp; Top-12 Function-Word Role Profiles vs Latin (Exp898)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 285 — P0_w0 Compound Audit (Exp896), 5-Section Non-Plant Control (Exp897) &amp; Top-12 Roles vs Latin (Exp898)</text>
+  <text x="28" y="53" class="note">CRITICAL CONTROL: Non-plant Stars (+0.78b) &amp; Balneo (+0.60b) match Herbal-A P0_w0 break (universal opener, NOT plant-only!); Top-12 roles 3.4x sharper than Latin!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp896 [Hole L4-1]: 24 Rare P0_w0 — Compound vs Stretched</text>
+  <text x="144.0" y="120" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Rare24 Att2W</text>
+  <rect x="152.0" y="111" width="22.2" height="10" rx="2" fill="#dc2626"/>
+  <text x="179.2" y="120" class="val" style="font-size:5.4px">7/24 (29.2%) vs LongInt 71.4% (OR=0.17)</text>
+  <text x="144.0" y="151" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Rare24 Volv2P</text>
+  <rect x="152.0" y="142" width="34.8" height="10" rx="2" fill="#d97706"/>
+  <text x="191.8" y="151" class="val" style="font-size:5.4px">11/24 (45.8%) vs LongInt 90.2%</text>
+  <text x="144.0" y="182" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">LongInt Att2W</text>
+  <rect x="152.0" y="173" width="54.3" height="10" rx="2" fill="#0284c7"/>
+  <text x="211.3" y="182" class="val" style="font-size:5.4px">71.4% of ordinary long prose words split into 2w</text>
+  <text x="144.0" y="213" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Macer Latin</text>
+  <rect x="152.0" y="204" width="8.0" height="10" rx="2" fill="#64748b"/>
+  <text x="165.0" y="213" class="val" style="font-size:5.4px">PosCtrl Latin PlantNames: 2.3% accidental 2w split</text>
+  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#d97706">100% Voynich glyphs (poldchody, psheessheeor) — stretched ornate openers!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp897 [Hole L4-1]: ALL 5 Sections Show Identical P0_w0 Break!</text>
+  <text x="140.0" y="326" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Herbal_A (Plt)</text>
+  <rect x="148.0" y="317" width="64.9" height="9" rx="2" fill="#059669"/>
+  <text x="217.9" y="326" class="val" style="font-size:5.3px">GF-Rare=25.5% (OR=6.5) | BPC +0.77b | &lt;=L1=61.7%</text>
+  <text x="140.0" y="351" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Pharma (Plt)</text>
+  <rect x="148.0" y="342" width="52.9" height="9" rx="2" fill="#059669"/>
+  <text x="205.9" y="351" class="val" style="font-size:5.3px">GF-Rare=33.3% (OR=5.1) | BPC +0.63b | &lt;=L1=66.7%</text>
+  <text x="140.0" y="376" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Herbal_B (Plt)</text>
+  <rect x="148.0" y="367" width="40.4" height="9" rx="2" fill="#059669"/>
+  <text x="193.4" y="376" class="val" style="font-size:5.3px">GF-Rare=25.0% (OR=4.9) | BPC +0.48b | &lt;=L1=71.9%</text>
+  <text x="140.0" y="401" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Balneo (NO!)</text>
+  <rect x="148.0" y="392" width="50.2" height="9" rx="2" fill="#dc2626"/>
+  <text x="203.2" y="401" class="val" style="font-size:5.3px">GF-Rare=16.1% (OR=5.0) | BPC +0.59b | &lt;=L1=77.4%</text>
+  <text x="140.0" y="426" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">Stars (NO!)</text>
+  <rect x="148.0" y="417" width="65.9" height="9" rx="2" fill="#dc2626"/>
+  <text x="218.9" y="426" class="val" style="font-size:5.3px">GF-Rare=24.0% (OR=6.1) | BPC +0.78b | &lt;=L1=68.0%</text>
+  <text x="40" y="462" class="axis" style="font-size:6.5px;fill:#dc2626">Stars (+0.78b) beats Herbal_A (+0.77b): universal opener, NOT plant names!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp898 [Hole L4-2]: Top-12 Word Roles vs Latin (3.4x Pos SD)</text>
+  <text x="556.0" y="120" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">daiin</text>
+  <rect x="564.0" y="111" width="8.0" height="9" rx="2" fill="#64748b"/>
+  <text x="577.0" y="120" class="val" style="font-size:5.4px">pos=0.51 W0=19.6% WL=15.9% | L-R=-0.10b</text>
+  <text x="556.0" y="147" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">ol</text>
+  <rect x="564.0" y="138" width="15.9" height="9" rx="2" fill="#059669"/>
+  <text x="584.9" y="147" class="val" style="font-size:5.4px">pos=0.49 W0= 6.0% WL= 7.7% | L-R=+0.42b</text>
+  <text x="556.0" y="174" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">chedy</text>
+  <rect x="564.0" y="165" width="8.0" height="9" rx="2" fill="#64748b"/>
+  <text x="577.0" y="174" class="val" style="font-size:5.4px">pos=0.56 W0= 1.4% WL= 6.9% | L-R=-0.12b</text>
+  <text x="556.0" y="201" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">aiin</text>
+  <rect x="564.0" y="192" width="50.2" height="9" rx="2" fill="#dc2626"/>
+  <text x="619.2" y="201" class="val" style="font-size:5.4px">pos=0.56 W0= 0.2% WL= 8.5% | L-R=-1.33b</text>
+  <text x="556.0" y="228" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">or</text>
+  <rect x="564.0" y="219" width="39.1" height="9" rx="2" fill="#059669"/>
+  <text x="608.1" y="228" class="val" style="font-size:5.4px">pos=0.46 W0= 9.0% WL= 4.6% | L-R=+1.03b</text>
+  <text x="556.0" y="255" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">s</text>
+  <rect x="564.0" y="246" width="66.2" height="9" rx="2" fill="#059669"/>
+  <text x="635.2" y="255" class="val" style="font-size:5.4px">pos=0.57 W0= 5.2% WL=11.6% | L-R=+1.75b</text>
+  <text x="556.0" y="282" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">qokeedy</text>
+  <rect x="564.0" y="273" width="17.4" height="9" rx="2" fill="#dc2626"/>
+  <text x="586.4" y="282" class="val" style="font-size:5.4px">pos=0.44 W0=10.4% WL= 1.6% | L-R=-0.46b</text>
+  <text x="556.0" y="309" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">sheey</text>
+  <rect x="564.0" y="300" width="8.0" height="9" rx="2" fill="#64748b"/>
+  <text x="577.0" y="309" class="val" style="font-size:5.4px">pos=0.43 W0= 2.8% WL= 2.1% | L-R=-0.06b</text>
+  <line x1="480" y1="340" x2="882" y2="340" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="362" class="subtitle" style="font-size:8.4px">Honest Hole-Attack Takeaways:</text>
+  <text x="482" y="384" class="val" style="font-size:6.9px;fill:#dc2626">• Plant-only title theory for P0_w0 is REFUTED (Stars == Herbal_A).</text>
+  <text x="482" y="404" class="val" style="font-size:6.9px;fill:#059669">• Strong asymmetric syntax: s (+1.75b) &amp; or (+1.03b) govern right,</text>
+  <text x="482" y="422" class="axis" style="font-size:6.9px;fill:#1e293b">  while aiin (-1.33b, W0=0.2%) is strictly governed from the left.</text>
+  <text x="482" y="446" class="val" style="font-size:6.9px;fill:#b91c1c">• Confirmed historical plaintext words: 0.</text>
+  <text x="28" y="498" class="note">v15.165.0 (Exp896-898): Universal P0_w0 Opener Control (5/5 Sections), Stretched Openers &amp; Top-12 Role Asymmetry.</text>
+</svg>

@@ -25271,6 +25271,81 @@ def build_fig284_exp893_895(r893: dict, r894: dict, r895: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig285_exp896_898(r896: dict, r897: dict, r898: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 285: Herbal-A 24 Rare P0_w0 Compound Split Audit (Exp896), 5-Section Non-Plant Control (Exp897) & Top-12 Function-Word Role Profiles vs Latin (Exp898)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 285 — P0_w0 Compound Audit (Exp896), 5-Section Non-Plant Control (Exp897) &amp; Top-12 Roles vs Latin (Exp898)</text>')
+    lines.append('  <text x="28" y="53" class="note">CRITICAL CONTROL: Non-plant Stars (+0.78b) &amp; Balneo (+0.60b) match Herbal-A P0_w0 break (universal opener, NOT plant-only!); Top-12 roles 3.4x sharper than Latin!</text>')
+
+    # Panel A (Top-Left): Exp896 24 Rare P0_w0 Split Audit
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp896 [Hole L4-1]: 24 Rare P0_w0 — Compound vs Stretched</text>')
+    ax0 = 152.0
+    a_rows = [
+        ("Rare24 Att2W", r896["attested_2word_split_pct"], f"{r896['attested_2word_split_n']}/24 ({r896['attested_2word_split_pct']:.1f}%) vs LongInt {r896['long_interior_attested_2word_pct']:.1f}% (OR={r896['attested_split_or']:.2f})", "#dc2626"),
+        ("Rare24 Volv2P", r896["volvelle_2part_split_pct"], f"{r896['volvelle_2part_split_n']}/24 ({r896['volvelle_2part_split_pct']:.1f}%) vs LongInt {r896['long_interior_volvelle_2part_pct']:.1f}%", "#d97706"),
+        ("LongInt Att2W", r896["long_interior_attested_2word_pct"], f"{r896['long_interior_attested_2word_pct']:.1f}% of ordinary long prose words split into 2w", "#0284c7"),
+        ("Macer Latin", r896["macer_latin_accidental_2word_pct"], f"PosCtrl Latin PlantNames: {r896['macer_latin_accidental_2word_pct']:.1f}% accidental 2w split", "#64748b"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 31
+        bw = min(max((rv / 100.0) * 76.0, 8.0), 76.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#d97706">100% Voynich glyphs (poldchody, psheessheeor) — stretched ornate openers!</text>')
+
+    # Panel B (Bottom-Left): Exp897 5-Section Non-Plant Control
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp897 [Hole L4-1]: ALL 5 Sections Show Identical P0_w0 Break!</text>')
+    bx0 = 148.0
+    s97 = r897["sections"]
+    b_rows = [
+        ("Herbal_A (Plt)", s97["Herbal_A"], "#059669"),
+        ("Pharma (Plt)", s97["Pharma"], "#059669"),
+        ("Herbal_B (Plt)", s97["Herbal_B"], "#059669"),
+        ("Balneo (NO!)", s97["Balneo"], "#dc2626"),
+        ("Stars (NO!)", s97["Stars"], "#dc2626"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((d["bpc_excess"] / 0.90) * 76.0, 10.0), 76.0)
+        txt = f"GF-Rare={d['gallows_free_rare_pct']:.1f}% (OR={d['rare_or']:.1f}) | BPC {d['bpc_excess']:+.2f}b | &lt;=L1={d['p0_lev1_pct']:.1f}%"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.3px">{txt}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.5px;fill:#dc2626">Stars (+0.78b) beats Herbal_A (+0.77b): universal opener, NOT plant names!</text>')
+
+    # Panel C (Right): Exp898 Top-12 Function Word Roles vs Celsus Latin
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp898 [Hole L4-2]: Top-12 Word Roles vs Latin (3.4x Pos SD)</text>')
+    cx0 = 564.0
+    m_rows = r898["ms408"]["top_words"]
+    show = [r for r in m_rows if r["word"] in ("daiin", "ol", "aiin", "or", "s", "qokeedy", "chedy", "sheey")]
+    for idx, r in enumerate(show):
+        yc = 116 + idx * 27
+        diff = r["H_diff_L_minus_R"]
+        bw = min(max((abs(diff) / 1.8) * 68.0, 8.0), 68.0)
+        col = "#059669" if diff > 0.3 else ("#dc2626" if diff < -0.3 else "#64748b")
+        txt = f"pos={r['mean_pos']:.2f} W0={r['w0_pct']:4.1f}% WL={r['wlast_pct']:4.1f}% | L-R={diff:+.2f}b"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.4px;fill:#1e293b">{escape(r["word"])}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="340" x2="882" y2="340" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="362" class="subtitle" style="font-size:8.4px">Honest Hole-Attack Takeaways:</text>')
+    lines.append('  <text x="482" y="384" class="val" style="font-size:6.9px;fill:#dc2626">• Plant-only title theory for P0_w0 is REFUTED (Stars == Herbal_A).</text>')
+    lines.append('  <text x="482" y="404" class="val" style="font-size:6.9px;fill:#059669">• Strong asymmetric syntax: s (+1.75b) &amp; or (+1.03b) govern right,</text>')
+    lines.append('  <text x="482" y="422" class="axis" style="font-size:6.9px;fill:#1e293b">  while aiin (-1.33b, W0=0.2%) is strictly governed from the left.</text>')
+    lines.append('  <text x="482" y="446" class="val" style="font-size:6.9px;fill:#b91c1c">• Confirmed historical plaintext words: 0.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.165.0 (Exp896-898): Universal P0_w0 Opener Control (5/5 Sections), Stretched Openers &amp; Top-12 Role Asymmetry.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -26155,6 +26230,9 @@ def generate_figures() -> list[Path]:
     r893 = json.loads((RESULTS_DIR / "exp893_herbalA_p0w0_and_pharma_bridge_internal_structure_vs_foreign_nouns.json").read_text(encoding="utf-8"))
     r894 = json.loads((RESULTS_DIR / "exp894_two_stage_header_plus_body_rolling_echo_generative_verification.json").read_text(encoding="utf-8"))
     r895 = json.loads((RESULTS_DIR / "exp895_f116v_inline_voynichese_and_codex_wide_foreign_outlier_word_audit.json").read_text(encoding="utf-8"))
+    r896 = json.loads((RESULTS_DIR / "exp896_herbalA_24_alien_p0w0_words_compound_split_vs_foreign_noun_dissection.json").read_text(encoding="utf-8"))
+    r897 = json.loads((RESULTS_DIR / "exp897_cross_section_p0w0_grammar_break_herbalA_vs_herbalB_balneo_stars.json").read_text(encoding="utf-8"))
+    r898 = json.loads((RESULTS_DIR / "exp898_high_freq_function_word_role_profiles_ms408_vs_latin.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -26441,6 +26519,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig282_exp887_889_pharma_herbal_bridge_p0w0_unique_and_zodiac_honest_check.svg", build_fig282_exp887_889(r887, r888, r889)),
         (FIGURES_DIR / "fig283_exp890_892_p0w0_gallows_ctrl_balneo_null_and_line0_body_split.svg", build_fig283_exp890_892(r890, r891, r892)),
         (FIGURES_DIR / "fig284_exp893_895_p0w0_alien_break_m5_twostage_and_f116v_audit.svg", build_fig284_exp893_895(r893, r894, r895)),
+        (FIGURES_DIR / "fig285_exp896_898_p0w0_compound_5sec_control_and_top12_roles.svg", build_fig285_exp896_898(r896, r897, r898)),
     ]
     written = []
     for path, content in outputs:

@@ -773,6 +773,9 @@ def sync_paper_numbers() -> Path:
     r893 = load("exp893_herbalA_p0w0_and_pharma_bridge_internal_structure_vs_foreign_nouns.json")
     r894 = load("exp894_two_stage_header_plus_body_rolling_echo_generative_verification.json")
     r895 = load("exp895_f116v_inline_voynichese_and_codex_wide_foreign_outlier_word_audit.json")
+    r896 = load("exp896_herbalA_24_alien_p0w0_words_compound_split_vs_foreign_noun_dissection.json")
+    r897 = load("exp897_cross_section_p0w0_grammar_break_herbalA_vs_herbalB_balneo_stars.json")
+    r898 = load("exp898_high_freq_function_word_role_profiles_ms408_vs_latin.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1713,6 +1716,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightNineThreeRareCov}}{{{r893['herbalA_p0w0_rare24']['volvelle_lev1_pct']:.1f}}}",
         f"\\newcommand{{\\ExpEightNineFourPara}}{{{r894['m5_two_stage']['D2_cross_over_in_ratio']:.3f}}}",
         f"\\newcommand{{\\ExpEightNineFiveSheey}}{{{r895['f116v_inline_words']['sheey']['codex_count']}}}",
+        f"\\newcommand{{\\ExpEightNineSixSplit}}{{{r896['attested_2word_split_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpEightNineSevenStars}}{{{r897['sections']['Stars']['bpc_excess']:+.3f}}}",
+        f"\\newcommand{{\\ExpEightNineEightRatio}}{{{r898['pos_dispersion_ratio_ms_over_latin']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

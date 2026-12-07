@@ -1,0 +1,76 @@
+{
+  "experiment": "Exp897_CrossSection_P0w0_Grammar_Break_HerbalA_vs_HerbalB_Balneo_Stars",
+  "sections": {
+    "Herbal_A": {
+      "n_p0w0": 94,
+      "mean_len": 6.23,
+      "gallows_free_rare_pct": 25.53,
+      "int_rare_pct": 4.98,
+      "rare_or": 6.54,
+      "rare_p": 5.371203446364614e-11,
+      "p0_bpc": 3.029,
+      "int_bpc": 2.26,
+      "bpc_excess": 0.769,
+      "bpc_p": 1.0528895460578561e-21,
+      "p0_lev1_pct": 61.7,
+      "int_lev1_pct": 98.2
+    },
+    "Pharma": {
+      "n_p0w0": 36,
+      "mean_len": 6.36,
+      "gallows_free_rare_pct": 33.33,
+      "int_rare_pct": 8.93,
+      "rare_or": 5.1,
+      "rare_p": 5.4993546101564557e-05,
+      "p0_bpc": 2.799,
+      "int_bpc": 2.172,
+      "bpc_excess": 0.627,
+      "bpc_p": 2.7551866848824532e-08,
+      "p0_lev1_pct": 66.7,
+      "int_lev1_pct": 96.5
+    },
+    "Herbal_B": {
+      "n_p0w0": 32,
+      "mean_len": 6.5,
+      "gallows_free_rare_pct": 25.0,
+      "int_rare_pct": 6.38,
+      "rare_or": 4.89,
+      "rare_p": 0.0008220694464113613,
+      "p0_bpc": 2.596,
+      "int_bpc": 2.117,
+      "bpc_excess": 0.479,
+      "bpc_p": 7.79082154127156e-06,
+      "p0_lev1_pct": 71.9,
+      "int_lev1_pct": 97.3
+    },
+    "Balneo": {
+      "n_p0w0": 31,
+      "mean_len": 6.26,
+      "gallows_free_rare_pct": 16.13,
+      "int_rare_pct": 3.72,
+      "rare_or": 4.98,
+      "rare_p": 0.005678069235639493,
+      "p0_bpc": 2.471,
+      "int_bpc": 1.876,
+      "bpc_excess": 0.595,
+      "bpc_p": 3.5434985568392214e-07,
+      "p0_lev1_pct": 77.4,
+      "int_lev1_pct": 98.7
+    },
+    "Stars": {
+      "n_p0w0": 25,
+      "mean_len": 6.36,
+      "gallows_free_rare_pct": 24.0,
+      "int_rare_pct": 4.95,
+      "rare_or": 6.07,
+      "rare_p": 0.001184792750410359,
+      "p0_bpc": 2.804,
+      "int_bpc": 2.024,
+      "bpc_excess": 0.78,
+      "bpc_p": 1.0020431331776466e-08,
+      "p0_lev1_pct": 68.0,
+      "int_lev1_pct": 94.5
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

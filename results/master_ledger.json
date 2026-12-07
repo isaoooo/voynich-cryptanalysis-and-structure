@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 895,
+  "n_experiments_indexed": 898,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -701,7 +701,7 @@
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877/880/883/886/889/892/895が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877/880/883/886/889/892/895/898が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
     }
   ],
   "experiments": [
@@ -25306,6 +25306,74 @@
           "survives_fdr_005": false
         }
       ]
+    },
+    {
+      "exp_num": 896,
+      "exp_id": "Exp896",
+      "script": "src/exp896_herbalA_24_alien_p0w0_words_compound_split_vs_foreign_noun_dissection.py",
+      "result_json": "results/exp896_herbalA_24_alien_p0w0_words_compound_split_vs_foreign_noun_dissection.json",
+      "figure": "Fig. 285",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp896_HerbalA_24_Alien_P0w0_Words_Compound_Split_vs_Foreign_Noun_Dissection",
+      "headline": "Exp896 ([Hole L4-1 Critical Dissection]): Full Anatomy of the 24 Alien Herbal-A P0_w0 Heading Words — Fused 2-Word Voynichese Compounds OR Truly",
+      "fdr_tests": [
+        {
+          "test_id": "exp896_rare24_p0w0_vs_longint_2word_split_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.5620896689907437e-05,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 897,
+      "exp_id": "Exp897",
+      "script": "src/exp897_cross_section_p0w0_grammar_break_herbalA_vs_herbalB_balneo_stars.py",
+      "result_json": "results/exp897_cross_section_p0w0_grammar_break_herbalA_vs_herbalB_balneo_stars.json",
+      "figure": "Fig. 285",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp897_CrossSection_P0w0_Grammar_Break_HerbalA_vs_HerbalB_Balneo_Stars",
+      "headline": "Exp897 ([Hole L4-1 Cross-Section Control]): Does the P0_w0 Grammar Break (Exp890/893) Occur ONLY on Plant Pages (Herbal-A/B), OR Equally in Non-Plant",
+      "fdr_tests": [
+        {
+          "test_id": "exp897_balneo_p0w0_gallows_free_rare_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.005678069235639493,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp897_stars_p0w0_gallows_free_rare_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.001184792750410359,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 898,
+      "exp_id": "Exp898",
+      "script": "src/exp898_high_freq_function_word_role_profiles_ms408_vs_latin.py",
+      "result_json": "results/exp898_high_freq_function_word_role_profiles_ms408_vs_latin.json",
+      "figure": "Fig. 285",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp898_HighFreq_Function_Word_Role_Profiles_MS408_vs_Latin",
+      "headline": "Exp898 ([Hole L4-2]): 5D Grammatical Role Profiles of MS 408's Top-12 High Frequency Words (Incl. f116v 'sheey') vs Medieval Latin Function Words",
+      "fdr_tests": []
     }
   ]
 }
