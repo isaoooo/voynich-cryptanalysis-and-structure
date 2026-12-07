@@ -24091,6 +24091,99 @@ def build_fig269_exp848_850(r848: dict, r849: dict, r850: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig270_exp851_853(r851: dict, r852: dict, r853: dict) -> str:
+    import math
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 270 (270-Figure Grand Milestone): Physical 15th-Century Concentric 108-Slot Volvelle Diagram (Exp853), 3-Ring Line-Position Replication (Exp851) & Bound Codex Q1-Q20 Dial Reset Trajectory (Exp852)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 270 (270-Fig Grand Milestone) — 15c Concentric 108-Slot Volvelle Diagram (Exp853), Line-Pos (Exp851) &amp; Dial Resets (Exp852)</text>')
+    lines.append('  <text x="28" y="53" class="note">1-sheet (~20cm) 18x72x18 concentric wheel: R1/R2/R3 O-&gt;E line-pos r=+0.88/+0.63/+0.91; D1/D2 jump 1.47x/1.51x at section bounds (p=0.014/0.0048); 0 plaintext words!</text>')
+
+    # Left Panel: Actual Concentric 3-Ring Volvelle Visual Diagram (Center cx=238, cy=272)
+    lines.append('  <rect x="24" y="68" width="430" height="410" rx="8" fill="#fefce8" stroke="#ca8a04"/>')
+    lines.append('  <text x="40" y="90" class="subtitle" style="fill:#854d0e">A. Physical 1-Sheet Concentric Volvelle (~20 cm, 18x72x18)</text>')
+    cx, cy = 239.0, 278.0
+    # Concentric parchment rings
+    lines.append(f'  <circle cx="{cx}" cy="{cy}" r="168" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>')
+    lines.append(f'  <circle cx="{cx}" cy="{cy}" r="126" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>')
+    lines.append(f'  <circle cx="{cx}" cy="{cy}" r="76" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>')
+    lines.append(f'  <circle cx="{cx}" cy="{cy}" r="26" fill="#1e293b" stroke="#f59e0b" stroke-width="2.5"/>')
+    lines.append(f'  <text x="{cx}" y="{cy - 3}" text-anchor="middle" class="val" style="font-size:6.5px;fill:#fef08a">PIVOT</text>')
+    lines.append(f'  <text x="{cx}" y="{cy + 7}" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">108 slots</text>')
+
+    rg = r853["physical_device"]["ring_geometry"]
+    r1_slots = rg["Ring1_Outer_Prefixes"]["slots"]
+    r2_slots = rg["Ring2_Middle_Stems"]["top24_slots"]
+    r3_slots = rg["Ring3_Inner_Suffixes"]["slots"]
+
+    # Outer Ring 1 (18 Prefixes)
+    for i, sl in enumerate(r1_slots[:18]):
+        ang = 2.0 * math.pi * i / 18.0 - math.pi / 2.0
+        tx = cx + 148.0 * math.cos(ang)
+        ty = cy + 148.0 * math.sin(ang) + 2.5
+        col = "#b91c1c" if sl in ("ok", "ot") else "#713f12"
+        lines.append(f'  <text x="{tx:.1f}" y="{ty:.1f}" text-anchor="middle" class="val" style="font-size:6.5px;fill:{col}">{escape(sl)}</text>')
+    # Middle Ring 2 (Top 24 of 72 Core Stems)
+    for i, sl in enumerate(r2_slots[:24]):
+        ang = 2.0 * math.pi * i / 24.0 - math.pi / 2.0
+        tx = cx + 101.0 * math.cos(ang)
+        ty = cy + 101.0 * math.sin(ang) + 2.2
+        lines.append(f'  <text x="{tx:.1f}" y="{ty:.1f}" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">{escape(sl)}</text>')
+    # Inner Ring 3 (18 Suffixes)
+    for i, sl in enumerate(r3_slots[:18]):
+        ang = 2.0 * math.pi * i / 18.0 - math.pi / 2.0
+        tx = cx + 52.0 * math.cos(ang)
+        ty = cy + 52.0 * math.sin(ang) + 2.2
+        col = "#1d4ed8" if sl in ("edy", "ey", "ar", "al", "ain", "aiin") else "#334155"
+        lines.append(f'  <text x="{tx:.1f}" y="{ty:.1f}" text-anchor="middle" class="val" style="font-size:5.6px;fill:{col}">{escape(sl)}</text>')
+
+    lines.append('  <text x="40" y="466" class="axis" style="font-size:6.4px;fill:#713f12">Outer: R1 (18 Pre, red=D2 ok/ot) | Mid: R2 (72 Stems) | Inner: R3 (18 Suf, blue=D1 a/e)</text>')
+
+    # Panel B (Top-Right): Exp851 3-Ring Line-Position Replication & Exp852 Codex Dial Resets
+    lines.append('  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Exp851 Line-Pos O-&gt;E &amp; Exp852 Q1..Q20 Dial Resets</text>')
+    bx0 = 602.0
+    rg51 = r851["rings"]
+    d1t = r852["d1_trajectory"]
+    d2t = r852["d2_trajectory"]
+    b_rows = [
+        ("R1 (18 Pre) O->E", rg51["R1"]["odd_even_r"] * 100.0, f"r={rg51['R1']['odd_even_r']:+.3f} (p=1.1e-6) | eta2={rg51['R1']['eta2_pct']:.1f}%", "#059669"),
+        ("R2 (72 Stm) O->E", rg51["R2"]["odd_even_r"] * 100.0, f"r={rg51['R2']['odd_even_r']:+.3f} (p=4.2e-9) | eta2={rg51['R2']['eta2_pct']:.1f}% (#1!)", "#0284c7"),
+        ("R3 (18 Suf) O->E", rg51["R3"]["odd_even_r"] * 100.0, f"r={rg51['R3']['odd_even_r']:+.3f} (p=2.5e-7) | eta2={rg51['R3']['eta2_pct']:.1f}%", "#059669"),
+        ("D1 Sec Jump", d1t["sec_vs_within_q_ratio"] * 45.0, f"Cross-Sec {d1t['cross_section_mean_step_pp']:.1f}pp vs WQ {d1t['within_quire_mean_step_pp']:.1f}pp ({d1t['sec_vs_within_q_ratio']:.2f}x, p=0.014)", "#7c3aed"),
+        ("D2 Sec Jump", d2t["sec_vs_within_q_ratio"] * 45.0, f"Cross-Sec {d2t['cross_section_mean_step_pp']:.1f}pp vs WQ {d2t['within_quire_mean_step_pp']:.1f}pp ({d2t['sec_vs_within_q_ratio']:.2f}x, p=0.0048)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 112 + idx * 28
+        bw = min(max((rv / 100.0) * 72.0, 10.0), 72.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px">{escape(txt)}</text>')
+    lines.append('  <text x="482" y="258" class="axis" style="font-size:6.6px;fill:#0284c7">Both D1 &amp; D2 reset at section boundaries while staying steady within quires!</text>')
+
+    # Panel C (Bottom-Right): Exp853 4-Step Pen-and-Paper Operating Manual
+    lines.append('  <rect x="466" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="302" class="subtitle">C. Exp853: 4-Step 15c Pen-and-Paper Operating Manual</text>')
+    steps = [
+        ("Step 1", "Set D1 (Dry/Wet or Zodiac Month) & D2 (Raw/Compound) at section bound.", "#059669"),
+        ("Step 2", "Sweep L->R across autonomous line using R1/R2/R3 slot positions.", "#0284c7"),
+        ("Step 3", "Couple R1 & R3 via R2 72-stem hub (R1<-R2->R3 -> I(R1;R3)=0.38b).", "#7c3aed"),
+        ("Step 4", "Apply 16% 1-char ext & 2-part compounds (99.87% reach), reset at EOL.", "#d97706"),
+    ]
+    for idx, (st_lbl, desc, col) in enumerate(steps):
+        yc = 326 + idx * 28
+        lines.append(f'  <rect x="480" y="{yc - 9}" width="38" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="499" y="{yc + 1}" text-anchor="middle" class="val" style="font-size:6.1px;fill:#ffffff">{st_lbl}</text>')
+        lines.append(f'  <text x="524" y="{yc + 2}" class="axis" style="font-size:6.2px;fill:#1e293b">{escape(desc)}</text>')
+    lines.append('  <line x1="480" y1="436" x2="882" y2="436" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="456" class="val" style="font-size:7.0px;fill:#b91c1c">Epistemic Cap: 12/12 Track A+B Pillars VERIFIED | 0 Plaintext Words Claimed.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.150.0 (270-Fig Grand Milestone, Exp851-853): Physical concentric 108-slot volvelle diagram, 3-ring line-pos O-&gt;E &amp; Q1..Q20 dial resets.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -24930,6 +25023,9 @@ def generate_figures() -> list[Path]:
     r848 = json.loads((RESULTS_DIR / "exp848_41_invariant_ring2_stems_hub_conditioning_entropy_audit.json").read_text(encoding="utf-8"))
     r849 = json.loads((RESULTS_DIR / "exp849_complete_codex_wide_physical_diagram_d1_d2_atlas.json").read_text(encoding="utf-8"))
     r850 = json.loads((RESULTS_DIR / "exp850_850exp_grand_milestone_complete_108slot_physical_volvelle_blueprint.json").read_text(encoding="utf-8"))
+    r851 = json.loads((RESULTS_DIR / "exp851_108slot_blueprint_left_to_right_line_position_mapping.json").read_text(encoding="utf-8"))
+    r852 = json.loads((RESULTS_DIR / "exp852_codex_quire_order_q1_to_q20_d1_d2_dial_reset_trajectory.json").read_text(encoding="utf-8"))
+    r853 = json.loads((RESULTS_DIR / "exp853_270fig_grand_milestone_concentric_volvelle_operating_spec.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -25201,6 +25297,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig267_exp842_844_scribe_ring_overlap_f68_f69_and_vademecum_entropy.svg", build_fig267_exp842_844(r842, r843, r844)),
         (FIGURES_DIR / "fig268_exp845_847_845exp_milestone_core68_circular_meta_and_v5_mi.svg", build_fig268_exp845_847(r845, r846, r847)),
         (FIGURES_DIR / "fig269_exp848_850_850exp_grand_milestone_hub_flexibility_12diag_atlas_and_108blueprint.svg", build_fig269_exp848_850(r848, r849, r850)),
+        (FIGURES_DIR / "fig270_exp851_853_270fig_grand_milestone_concentric_volvelle_diagram.svg", build_fig270_exp851_853(r851, r852, r853)),
     ]
     written = []
     for path, content in outputs:

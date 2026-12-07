@@ -728,6 +728,9 @@ def sync_paper_numbers() -> Path:
     r848 = load("exp848_41_invariant_ring2_stems_hub_conditioning_entropy_audit.json")
     r849 = load("exp849_complete_codex_wide_physical_diagram_d1_d2_atlas.json")
     r850 = load("exp850_850exp_grand_milestone_complete_108slot_physical_volvelle_blueprint.json")
+    r851 = load("exp851_108slot_blueprint_left_to_right_line_position_mapping.json")
+    r852 = load("exp852_codex_quire_order_q1_to_q20_d1_d2_dial_reset_trajectory.json")
+    r853 = load("exp853_270fig_grand_milestone_concentric_volvelle_operating_spec.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1623,6 +1626,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightFourEightHubR}}{{{r848['cross_scribe_replication']['H2_vs_H3']['r']:+.4f}}}",
         f"\\newcommand{{\\ExpEightFourNineAllOr}}{{{r849['all_physical_labels_vs_prose_d1']['or']:.2f}}}",
         f"\\newcommand{{\\ExpEightFiveZeroPillars}}{{{r850['n_pillars_verified']}}}",
+        f"\\newcommand{{\\ExpEightFiveOneRThreeR}}{{{r851['rings']['R3']['odd_even_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpEightFiveTwoDTwoRatio}}{{{r852['d2_trajectory']['sec_vs_within_q_ratio']:.2f}x}}",
+        f"\\newcommand{{\\ExpEightFiveThreeSlots}}{{{r853['physical_device']['total_engraved_slots']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

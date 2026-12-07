@@ -470,6 +470,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (847, 848, "derived_from", "41 invariant Ring-2 stems hub-conditioning entropy audit: cross-scribe replication of stem hub flexibility across H1/H2/H3 (H2 vs H3 r=+0.9094, p=2.78e-15; H1 vs H3 r=+0.7326; H1 vs H2 r=+0.7135), cleanly separating 5 Locked Dials (<3b) from 16 Free Hubs (>=4.5b)"),
     (846, 849, "derived_from", "Complete 12-stratum codex-wide physical diagram D1 x D2 atlas (circular + non-circular): D1 & D2 orthogonal (r=+0.203, p=0.527); Pharma @Lf (90.6%) > Balneo (77.9%, p=0.027); codex-wide ALL Physical Labels lock Dry (80.6%) vs Prose (56.4%, OR=3.21, p=8.76e-32)"),
     (848, 850, "synthesizes", "850-Exp Grand Milestone complete machine-readable 108-slot (18x72x18) physical volvelle blueprint & 12/12 Track A+B grand scorecard (Core=67, CurB=16, CurA=5, Ext=20; 0 historical plaintext words claimed across all 850 experiments)"),
+    (850, 851, "derived_from", "108-slot blueprint left-to-right line-position mapping: ALL 3 rings carry blind Odd->Even-replicated line-position gradients (R1 r=+0.884 p=1.1e-6, R2 r=+0.626 p=4.2e-9 eta2=5.18%, R3 r=+0.905 p=2.5e-7)"),
+    (849, 852, "derived_from", "Bound codex Q1..Q20 D1 x D2 dial reset trajectory: BOTH D1 (1.47x, p=0.0138) & D2 (1.51x, p=0.00485) jump sharply at section boundaries while staying smooth across same-section quire boundaries (p=0.14-0.18 NS)"),
+    (851, 853, "synthesizes", "270-Fig Grand Milestone physical 15c concentric 108-slot (18x72x18) volvelle operating specification & visual concentric wheel diagram (Fig. 270; 4-step pen-and-paper manual; 0 plaintext words claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

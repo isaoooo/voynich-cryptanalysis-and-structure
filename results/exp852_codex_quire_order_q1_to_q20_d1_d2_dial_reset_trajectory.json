@@ -1,0 +1,31 @@
+{
+  "experiment": "Exp852_Codex_Quire_Order_Q1_to_Q20_D1_D2_Dial_Reset_Trajectory",
+  "d1_trajectory": {
+    "n_powered_folios": 222,
+    "within_quire_mean_step_pp": 12.21,
+    "within_quire_n": 176,
+    "cross_quire_same_sec_mean_step_pp": 19.72,
+    "cross_quire_same_sec_n": 8,
+    "cross_section_mean_step_pp": 17.9,
+    "cross_section_n": 37,
+    "sec_vs_within_q_ratio": 1.47,
+    "sec_vs_within_q_mw_p": 0.0138218540024897,
+    "cross_q_vs_within_q_mw_p": 0.18423798414038783,
+    "r2_section_pct": 28.4,
+    "r2_quire_pct": 42.3
+  },
+  "d2_trajectory": {
+    "n_powered_folios": 160,
+    "within_quire_mean_step_pp": 16.02,
+    "within_quire_n": 124,
+    "cross_quire_same_sec_mean_step_pp": 21.18,
+    "cross_quire_same_sec_n": 9,
+    "cross_section_mean_step_pp": 24.18,
+    "cross_section_n": 26,
+    "sec_vs_within_q_ratio": 1.51,
+    "sec_vs_within_q_mw_p": 0.004845112316674234,
+    "cross_q_vs_within_q_mw_p": 0.14321195406009052,
+    "r2_section_pct": 18.5,
+    "r2_quire_pct": 32.2
+  }
+}

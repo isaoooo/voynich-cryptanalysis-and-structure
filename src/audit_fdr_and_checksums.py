@@ -787,6 +787,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r846 = load("exp846_unified_all_circular_diagrams_dry_label_vs_ring_meta_audit.json")
     r848 = load("exp848_41_invariant_ring2_stems_hub_conditioning_entropy_audit.json")
     r849 = load("exp849_complete_codex_wide_physical_diagram_d1_d2_atlas.json")
+    r851 = load("exp851_108slot_blueprint_left_to_right_line_position_mapping.json")
+    r852 = load("exp852_codex_quire_order_q1_to_q20_d1_d2_dial_reset_trajectory.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2271,6 +2273,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp849_all_physical_labels_vs_prose_d1_fisher", "positive_claim", float(r849["all_physical_labels_vs_prose_d1"]["p"])),
         ("exp849_pharma_lf_vs_balneo_d1_fisher", "positive_claim", float(r849["non_circular_pharma_vs_balneo"]["d1_p"])),
         ("exp849_12_physical_diagram_d1_d2_orth_null", "null_control", float(r849["orthogonality"]["p"])),
+        ("exp851_ring1_line_pos_odd_even_spearman", "positive_claim", float(r851["rings"]["R1"]["odd_even_p"])),
+        ("exp851_ring2_line_pos_odd_even_spearman", "positive_claim", float(r851["rings"]["R2"]["odd_even_p"])),
+        ("exp851_ring3_line_pos_odd_even_spearman", "positive_claim", float(r851["rings"]["R3"]["odd_even_p"])),
+        ("exp852_d1_cross_section_vs_within_q_mw", "positive_claim", float(r852["d1_trajectory"]["sec_vs_within_q_mw_p"])),
+        ("exp852_d2_cross_section_vs_within_q_mw", "positive_claim", float(r852["d2_trajectory"]["sec_vs_within_q_mw_p"])),
+        ("exp852_d1_cross_quire_same_sec_null", "null_control", float(r852["d1_trajectory"]["cross_q_vs_within_q_mw_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

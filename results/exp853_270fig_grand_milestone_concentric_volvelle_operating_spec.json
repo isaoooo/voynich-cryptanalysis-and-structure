@@ -1,0 +1,120 @@
+{
+  "experiment": "Exp853_270Fig_Grand_Milestone_Concentric_Volvelle_Operating_Spec",
+  "physical_device": {
+    "name": "15th-Century Hybrid Vademecum x Llullian 3-Ring Concentric Volvelle",
+    "sheet_count": 1,
+    "outer_diameter_cm": 20.0,
+    "total_engraved_slots": 108,
+    "ring_geometry": {
+      "Ring1_Outer_Prefixes": {
+        "n_slots": 18,
+        "slots": [
+          "<bare>",
+          "o",
+          "c",
+          "ch",
+          "q",
+          "qo",
+          "s",
+          "d",
+          "sh",
+          "qok",
+          "che",
+          "ok",
+          "ot",
+          "da",
+          "a",
+          "she",
+          "y",
+          "cho"
+        ],
+        "line_pos_eta2_pct": 3.4,
+        "oe_pos_r": 0.8844
+      },
+      "Ring2_Middle_Stems": {
+        "n_slots": 72,
+        "top24_slots": [
+          "a",
+          "e",
+          "l",
+          "o",
+          "i",
+          "y",
+          "r",
+          "d",
+          "t",
+          "k",
+          "s",
+          "ch",
+          "ck",
+          "lk",
+          "c",
+          "lch",
+          "pch",
+          "da",
+          "ct",
+          "tch",
+          "m",
+          "eo",
+          "ta",
+          "tc"
+        ],
+        "n_core_invariant": 40,
+        "line_pos_eta2_pct": 5.18,
+        "oe_pos_r": 0.6256
+      },
+      "Ring3_Inner_Suffixes": {
+        "n_slots": 18,
+        "slots": [
+          "<bare>",
+          "y",
+          "dy",
+          "n",
+          "in",
+          "l",
+          "r",
+          "iin",
+          "edy",
+          "ey",
+          "ol",
+          "ar",
+          "hy",
+          "eey",
+          "al",
+          "or",
+          "hey",
+          "ain"
+        ],
+        "line_pos_eta2_pct": 1.96,
+        "oe_pos_r": 0.9051
+      }
+    },
+    "two_orthogonal_dials": {
+      "Dial_D1_DryWet_Solar": {
+        "axis": "V:a (-ar/-al/-ain) vs V:e (-edy/-ey)",
+        "section_step_ratio": 1.47,
+        "r2_section_pct": 28.4
+      },
+      "Dial_D2_Compounding": {
+        "axis": "ok- (Pharma/Vessel) vs ot- (Raw/Celestial)",
+        "section_step_ratio": 1.51,
+        "r2_section_pct": 18.5
+      }
+    }
+  },
+  "operating_steps_4": [
+    "1. Set Dial D1 (Dry/Wet or Zodiac Month) & Dial D2 (Raw vs Compounded) at Section/Diagram boundary.",
+    "2. Sweep left-to-right across each autonomous line using Ring-1 & Ring-3 line-slot preferences (O->E r=+0.95..+0.99).",
+    "3. Couple Ring-1 and Ring-3 independently through the Ring-2 72-stem hub (R1 <- R2 -> R3; reproduces I(R1;R3)=0.38b exact).",
+    "4. Apply 16% 1-char edge extension (+e/+o/+l/+d/+p/+f) & 2-part compounds (reaching 99.87% of blind text), then reset completely at line end."
+  ],
+  "verified_quantitative_benchmarks": {
+    "blind_even_1wheel_reach_pct": 99.87,
+    "loso_5scribes_mean_2part_pct": 97.49,
+    "astro_15c_almanac_match_pct": 100.0,
+    "all_physical_labels_dry_or": 3.21,
+    "v5_concentric_mi_r1_r3_bits": 0.38,
+    "pillars_verified_of_12": 12,
+    "historical_plaintext_words_claimed": 0
+  }
+}

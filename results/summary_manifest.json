@@ -1,5 +1,5 @@
 {
-  "version": "15.149.0",
+  "version": "15.150.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1038,6 +1038,9 @@
     "exp847_v5_concentric_d7d": 0.361,
     "exp848_hub_h2_h3_r": 0.9094,
     "exp849_all_labels_d1_or": 3.21,
-    "exp850_pillars_verified": 12
+    "exp850_pillars_verified": 12,
+    "exp851_r3_line_pos_oe_r": 0.9051,
+    "exp852_d2_sec_step_ratio": 1.51,
+    "exp853_total_engraved_slots": 108
   }
 }

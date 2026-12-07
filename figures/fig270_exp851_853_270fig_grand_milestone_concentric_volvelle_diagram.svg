@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 270 (270-Figure Grand Milestone): Physical 15th-Century Concentric 108-Slot Volvelle Diagram (Exp853), 3-Ring Line-Position Replication (Exp851) &amp; Bound Codex Q1-Q20 Dial Reset Trajectory (Exp852)">
+  <title>Figure 270 (270-Figure Grand Milestone): Physical 15th-Century Concentric 108-Slot Volvelle Diagram (Exp853), 3-Ring Line-Position Replication (Exp851) &amp; Bound Codex Q1-Q20 Dial Reset Trajectory (Exp852)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 270 (270-Fig Grand Milestone) — 15c Concentric 108-Slot Volvelle Diagram (Exp853), Line-Pos (Exp851) &amp; Dial Resets (Exp852)</text>
+  <text x="28" y="53" class="note">1-sheet (~20cm) 18x72x18 concentric wheel: R1/R2/R3 O-&gt;E line-pos r=+0.88/+0.63/+0.91; D1/D2 jump 1.47x/1.51x at section bounds (p=0.014/0.0048); 0 plaintext words!</text>
+  <rect x="24" y="68" width="430" height="410" rx="8" fill="#fefce8" stroke="#ca8a04"/>
+  <text x="40" y="90" class="subtitle" style="fill:#854d0e">A. Physical 1-Sheet Concentric Volvelle (~20 cm, 18x72x18)</text>
+  <circle cx="239.0" cy="278.0" r="168" fill="#fef9c3" stroke="#a16207" stroke-width="2"/>
+  <circle cx="239.0" cy="278.0" r="126" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+  <circle cx="239.0" cy="278.0" r="76" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8"/>
+  <circle cx="239.0" cy="278.0" r="26" fill="#1e293b" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="239.0" y="275.0" text-anchor="middle" class="val" style="font-size:6.5px;fill:#fef08a">PIVOT</text>
+  <text x="239.0" y="285.0" text-anchor="middle" class="val" style="font-size:5.8px;fill:#ffffff">108 slots</text>
+  <text x="239.0" y="132.5" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">&lt;bare&gt;</text>
+  <text x="289.6" y="141.4" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">o</text>
+  <text x="334.1" y="167.1" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">c</text>
+  <text x="367.2" y="206.5" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">ch</text>
+  <text x="384.8" y="254.8" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">q</text>
+  <text x="384.8" y="306.2" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">qo</text>
+  <text x="367.2" y="354.5" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">s</text>
+  <text x="334.1" y="393.9" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">d</text>
+  <text x="289.6" y="419.6" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">sh</text>
+  <text x="239.0" y="428.5" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">qok</text>
+  <text x="188.4" y="419.6" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">che</text>
+  <text x="143.9" y="393.9" text-anchor="middle" class="val" style="font-size:6.5px;fill:#b91c1c">ok</text>
+  <text x="110.8" y="354.5" text-anchor="middle" class="val" style="font-size:6.5px;fill:#b91c1c">ot</text>
+  <text x="93.2" y="306.2" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">da</text>
+  <text x="93.2" y="254.8" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">a</text>
+  <text x="110.8" y="206.5" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">she</text>
+  <text x="143.9" y="167.1" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">y</text>
+  <text x="188.4" y="141.4" text-anchor="middle" class="val" style="font-size:6.5px;fill:#713f12">cho</text>
+  <text x="239.0" y="179.2" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">a</text>
+  <text x="265.1" y="182.6" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">e</text>
+  <text x="289.5" y="192.7" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">l</text>
+  <text x="310.4" y="208.8" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">o</text>
+  <text x="326.5" y="229.7" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">i</text>
+  <text x="336.6" y="254.1" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">y</text>
+  <text x="340.0" y="280.2" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">r</text>
+  <text x="336.6" y="306.3" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">d</text>
+  <text x="326.5" y="330.7" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">t</text>
+  <text x="310.4" y="351.6" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">k</text>
+  <text x="289.5" y="367.7" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">s</text>
+  <text x="265.1" y="377.8" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">ch</text>
+  <text x="239.0" y="381.2" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">ck</text>
+  <text x="212.9" y="377.8" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">lk</text>
+  <text x="188.5" y="367.7" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">c</text>
+  <text x="167.6" y="351.6" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">lch</text>
+  <text x="151.5" y="330.7" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">pch</text>
+  <text x="141.4" y="306.3" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">da</text>
+  <text x="138.0" y="280.2" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">ct</text>
+  <text x="141.4" y="254.1" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">tch</text>
+  <text x="151.5" y="229.7" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">m</text>
+  <text x="167.6" y="208.8" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">eo</text>
+  <text x="188.5" y="192.7" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">ta</text>
+  <text x="212.9" y="182.6" text-anchor="middle" class="axis" style="font-size:5.8px;fill:#065f46">tc</text>
+  <text x="239.0" y="228.2" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">&lt;bare&gt;</text>
+  <text x="256.8" y="231.3" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">y</text>
+  <text x="272.4" y="240.4" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">dy</text>
+  <text x="284.0" y="254.2" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">n</text>
+  <text x="290.2" y="271.2" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">in</text>
+  <text x="290.2" y="289.2" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">l</text>
+  <text x="284.0" y="306.2" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">r</text>
+  <text x="272.4" y="320.0" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">iin</text>
+  <text x="256.8" y="329.1" text-anchor="middle" class="val" style="font-size:5.6px;fill:#1d4ed8">edy</text>
+  <text x="239.0" y="332.2" text-anchor="middle" class="val" style="font-size:5.6px;fill:#1d4ed8">ey</text>
+  <text x="221.2" y="329.1" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">ol</text>
+  <text x="205.6" y="320.0" text-anchor="middle" class="val" style="font-size:5.6px;fill:#1d4ed8">ar</text>
+  <text x="194.0" y="306.2" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">hy</text>
+  <text x="187.8" y="289.2" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">eey</text>
+  <text x="187.8" y="271.2" text-anchor="middle" class="val" style="font-size:5.6px;fill:#1d4ed8">al</text>
+  <text x="194.0" y="254.2" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">or</text>
+  <text x="205.6" y="240.4" text-anchor="middle" class="val" style="font-size:5.6px;fill:#334155">hey</text>
+  <text x="221.2" y="231.3" text-anchor="middle" class="val" style="font-size:5.6px;fill:#1d4ed8">ain</text>
+  <text x="40" y="466" class="axis" style="font-size:6.4px;fill:#713f12">Outer: R1 (18 Pre, red=D2 ok/ot) | Mid: R2 (72 Stems) | Inner: R3 (18 Suf, blue=D1 a/e)</text>
+  <rect x="466" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Exp851 Line-Pos O-&gt;E &amp; Exp852 Q1..Q20 Dial Resets</text>
+  <text x="594.0" y="116" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">R1 (18 Pre) O-&gt;E</text>
+  <rect x="602.0" y="107" width="63.7" height="9" rx="2" fill="#059669"/>
+  <text x="670.7" y="116" class="val" style="font-size:5.6px">r=+0.884 (p=1.1e-6) | eta2=3.4%</text>
+  <text x="594.0" y="144" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">R2 (72 Stm) O-&gt;E</text>
+  <rect x="602.0" y="135" width="45.0" height="9" rx="2" fill="#0284c7"/>
+  <text x="652.0" y="144" class="val" style="font-size:5.6px">r=+0.626 (p=4.2e-9) | eta2=5.2% (#1!)</text>
+  <text x="594.0" y="172" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">R3 (18 Suf) O-&gt;E</text>
+  <rect x="602.0" y="163" width="65.2" height="9" rx="2" fill="#059669"/>
+  <text x="672.2" y="172" class="val" style="font-size:5.6px">r=+0.905 (p=2.5e-7) | eta2=2.0%</text>
+  <text x="594.0" y="200" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">D1 Sec Jump</text>
+  <rect x="602.0" y="191" width="47.6" height="9" rx="2" fill="#7c3aed"/>
+  <text x="654.6" y="200" class="val" style="font-size:5.6px">Cross-Sec 17.9pp vs WQ 12.2pp (1.47x, p=0.014)</text>
+  <text x="594.0" y="228" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">D2 Sec Jump</text>
+  <rect x="602.0" y="219" width="48.9" height="9" rx="2" fill="#7c3aed"/>
+  <text x="655.9" y="228" class="val" style="font-size:5.6px">Cross-Sec 24.2pp vs WQ 16.0pp (1.51x, p=0.0048)</text>
+  <text x="482" y="258" class="axis" style="font-size:6.6px;fill:#0284c7">Both D1 &amp; D2 reset at section boundaries while staying steady within quires!</text>
+  <rect x="466" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="302" class="subtitle">C. Exp853: 4-Step 15c Pen-and-Paper Operating Manual</text>
+  <rect x="480" y="317" width="38" height="14" rx="3" fill="#059669"/>
+  <text x="499" y="327" text-anchor="middle" class="val" style="font-size:6.1px;fill:#ffffff">Step 1</text>
+  <text x="524" y="328" class="axis" style="font-size:6.2px;fill:#1e293b">Set D1 (Dry/Wet or Zodiac Month) &amp; D2 (Raw/Compound) at section bound.</text>
+  <rect x="480" y="345" width="38" height="14" rx="3" fill="#0284c7"/>
+  <text x="499" y="355" text-anchor="middle" class="val" style="font-size:6.1px;fill:#ffffff">Step 2</text>
+  <text x="524" y="356" class="axis" style="font-size:6.2px;fill:#1e293b">Sweep L-&gt;R across autonomous line using R1/R2/R3 slot positions.</text>
+  <rect x="480" y="373" width="38" height="14" rx="3" fill="#7c3aed"/>
+  <text x="499" y="383" text-anchor="middle" class="val" style="font-size:6.1px;fill:#ffffff">Step 3</text>
+  <text x="524" y="384" class="axis" style="font-size:6.2px;fill:#1e293b">Couple R1 &amp; R3 via R2 72-stem hub (R1&lt;-R2-&gt;R3 -&gt; I(R1;R3)=0.38b).</text>
+  <rect x="480" y="401" width="38" height="14" rx="3" fill="#d97706"/>
+  <text x="499" y="411" text-anchor="middle" class="val" style="font-size:6.1px;fill:#ffffff">Step 4</text>
+  <text x="524" y="412" class="axis" style="font-size:6.2px;fill:#1e293b">Apply 16% 1-char ext &amp; 2-part compounds (99.87% reach), reset at EOL.</text>
+  <line x1="480" y1="436" x2="882" y2="436" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="456" class="val" style="font-size:7.0px;fill:#b91c1c">Epistemic Cap: 12/12 Track A+B Pillars VERIFIED | 0 Plaintext Words Claimed.</text>
+  <text x="28" y="498" class="note">v15.150.0 (270-Fig Grand Milestone, Exp851-853): Physical concentric 108-slot volvelle diagram, 3-ring line-pos O-&gt;E &amp; Q1..Q20 dial resets.</text>
+</svg>

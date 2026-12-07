@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 850,
-  "n_edges": 1259,
+  "n_nodes": 853,
+  "n_edges": 1264,
   "status_counts": {
     "refuted": 43,
-    "supported": 707,
+    "supported": 710,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 989,
+    "derived_from": 991,
     "refutes": 19,
-    "synthesizes": 212,
+    "synthesizes": 215,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -28801,6 +28801,11 @@
           "exp_id": "Exp850",
           "exp_num": 850,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp852",
+          "exp_num": 852,
+          "relation": "derived_from"
         }
       ]
     },
@@ -28833,6 +28838,109 @@
           "exp_id": "Exp849",
           "exp_num": 849,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp851",
+          "exp_num": 851,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp853",
+          "exp_num": 853,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp851",
+      "exp_num": 851,
+      "title": "Exp851_108Slot_Blueprint_Left_To_Right_Line_Position_Mapping",
+      "headline": "Exp851 (Solid 1 — Track B): Left-to-Right Line-Position Specialization Across All 3 Rings (18 R1 x 72 R2 x 18 R3) of the 108-Slot Volvelle Blueprint",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 270",
+      "script": "src/exp851_108slot_blueprint_left_to_right_line_position_mapping.py",
+      "parents": [
+        {
+          "exp_id": "Exp850",
+          "exp_num": 850,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp853",
+          "exp_num": 853,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp852",
+      "exp_num": 852,
+      "title": "Exp852_Codex_Quire_Order_Q1_to_Q20_D1_D2_Dial_Reset_Trajectory",
+      "headline": "Exp852 (Solid 2 — Track A): Folio-by-Folio D1 x D2 Dial Trajectory Across the Bound Codex Quire Order (Q1..Q20): Step-Reset vs Smooth Drift",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 270",
+      "script": "src/exp852_codex_quire_order_q1_to_q20_d1_d2_dial_reset_trajectory.py",
+      "parents": [
+        {
+          "exp_id": "Exp849",
+          "exp_num": 849,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp853",
+          "exp_num": 853,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp853",
+      "exp_num": 853,
+      "title": "Exp853_270Fig_Grand_Milestone_Concentric_Volvelle_Operating_Spec",
+      "headline": "Exp853 (Core Bet — 270-Figure Grand Milestone, Track A + Track B) Physical 15th-Century Concentric 108-Slot Volvelle Operating Specification &",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 270",
+      "script": "src/exp853_270fig_grand_milestone_concentric_volvelle_operating_spec.py",
+      "parents": [
+        {
+          "exp_id": "Exp850",
+          "exp_num": 850,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp851",
+          "exp_num": 851,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp852",
+          "exp_num": 852,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -40168,6 +40276,51 @@
       "target_num": 850,
       "relation": "derived_from",
       "note": "Cited in Exp850 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp849",
+      "target": "Exp852",
+      "source_num": 849,
+      "target_num": 852,
+      "relation": "derived_from",
+      "note": "Bound codex Q1..Q20 D1 x D2 dial reset trajectory: BOTH D1 (1.47x, p=0.0138) & D2 (1.51x, p=0.00485) jump sharply at section boundaries while staying smooth across same-section quire boundaries (p=0.14-0.18 NS)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp850",
+      "target": "Exp851",
+      "source_num": 850,
+      "target_num": 851,
+      "relation": "derived_from",
+      "note": "108-slot blueprint left-to-right line-position mapping: ALL 3 rings carry blind Odd->Even-replicated line-position gradients (R1 r=+0.884 p=1.1e-6, R2 r=+0.626 p=4.2e-9 eta2=5.18%, R3 r=+0.905 p=2.5e-7)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp850",
+      "target": "Exp853",
+      "source_num": 850,
+      "target_num": 853,
+      "relation": "synthesizes",
+      "note": "Cited in Exp853 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp851",
+      "target": "Exp853",
+      "source_num": 851,
+      "target_num": 853,
+      "relation": "synthesizes",
+      "note": "270-Fig Grand Milestone physical 15c concentric 108-slot (18x72x18) volvelle operating specification & visual concentric wheel diagram (Fig. 270; 4-step pen-and-paper manual; 0 plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp852",
+      "target": "Exp853",
+      "source_num": 852,
+      "target_num": 853,
+      "relation": "synthesizes",
+      "note": "Cited in Exp853 docstring",
       "evidence_source": "docstring"
     }
   ]
