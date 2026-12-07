@@ -1022,6 +1022,9 @@ from exp1003_external_medieval_functional_class_screening_of_33_physical_anchors
 from exp1004_astro_zodiac_16vs4_and_cosmo_rosettes_7vs3_mode_anatomy import run_exp1004
 from exp1005_non_euro_bencao_and_structured_notation_3d_parametric_showdown import run_exp1005
 from exp1006_post_1000_full_archive_integrity_and_viewer_sync_audit import run_exp1006
+from exp1007_top50_core_and_affix_distributional_paradigm_substitution_classes import run_exp1007
+from exp1008_stars_all_paragraphs_template_decomposition_and_pharma_lflc_mapping import run_exp1008
+from exp1009_non_prose_closed_code_historical_record_systems_structural_showdown import run_exp1009
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2055,6 +2058,9 @@ def main():
     r1004 = run_exp1004()
     r1005 = run_exp1005()
     r1006 = run_exp1006()
+    r1007 = run_exp1007()
+    r1008 = run_exp1008()
+    r1009 = run_exp1009()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3271,6 +3277,9 @@ def main():
             "exp1004_astro_sec_a_vs_z_p": r1004["astro_zodiac"]["section_a_vs_z_fisher_p"],
             "exp1005_apoth_ledger_d3d": r1005["evaluated"][2]["d_3d"],
             "exp1006_sha256_verified": r1006["sha256_verified"],
+            "exp1007_paradigm_opt_k": r1007["optimal_k"],
+            "exp1008_pharma_lc_w0_p": r1008["pharma_lf_vs_lc_4zone_mapping"]["by_zone"]["Z2_Body_W0"]["fisher_p"],
+            "exp1009_llullian_d5d": r1009["ranked_systems"][1]["d_5d"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

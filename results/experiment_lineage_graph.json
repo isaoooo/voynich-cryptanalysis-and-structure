@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1006,
-  "n_edges": 1521,
+  "n_nodes": 1009,
+  "n_edges": 1525,
   "status_counts": {
     "refuted": 48,
-    "supported": 856,
+    "supported": 859,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1174,
+    "derived_from": 1178,
     "refutes": 22,
     "synthesizes": 271,
     "narrows": 54
@@ -33557,6 +33557,11 @@
           "exp_id": "Exp985",
           "exp_num": 985,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1007",
+          "exp_num": 1007,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33637,6 +33642,11 @@
           "exp_id": "Exp987",
           "exp_num": 987,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1007",
+          "exp_num": 1007,
+          "relation": "derived_from"
         }
       ]
     },
@@ -34381,6 +34391,11 @@
           "exp_id": "Exp1006",
           "exp_num": 1006,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1009",
+          "exp_num": 1009,
+          "relation": "derived_from"
         }
       ]
     },
@@ -34409,6 +34424,89 @@
           "exp_num": 1000,
           "relation": "synthesizes"
         },
+        {
+          "exp_id": "Exp1005",
+          "exp_num": 1005,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1007",
+      "exp_num": 1007,
+      "title": "Exp1007_Top50_Core_and_Affix_Distributional_Paradigm_Substitution_Classes",
+      "headline": "Exp1007 ([Layer-4 Breakthrough Phase]): Distributional Substitution Classes (Paradigm Table / Attribute-Value Candidates) of MS 408's Top-50 Core Stems",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 322",
+      "script": "src/exp1007_top50_core_and_affix_distributional_paradigm_substitution_classes.py",
+      "parents": [
+        {
+          "exp_id": "Exp982",
+          "exp_num": 982,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp984",
+          "exp_num": 984,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1008",
+          "exp_num": 1008,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1008",
+      "exp_num": 1008,
+      "title": "Exp1008_Stars_All_Paragraphs_Template_Decomposition_and_Pharma_LfLc_Mapping",
+      "headline": "Exp1008 ([Layer-4 Breakthrough Phase]): Stars All-Paragraph 4-Zone Template Decomposition & Direct Connection to Pharma @Lf (Plant Parts) vs @Lc (Jars)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "figure": "Fig. 322",
+      "script": "src/exp1008_stars_all_paragraphs_template_decomposition_and_pharma_lflc_mapping.py",
+      "parents": [
+        {
+          "exp_id": "Exp1007",
+          "exp_num": 1007,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1009",
+      "exp_num": 1009,
+      "title": "Exp1009_Non_Prose_Closed_Code_Historical_Record_Systems_Structural_Showdown",
+      "headline": "Exp1009 ([Layer-4 Breakthrough Phase]): Direct Structural Comparison of MS 408 Against 4 Historical Non-Prose Closed-Code Record Systems (Galenic 4x4 Humoral",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 322",
+      "script": "src/exp1009_non_prose_closed_code_historical_record_systems_structural_showdown.py",
+      "parents": [
         {
           "exp_id": "Exp1005",
           "exp_num": 1005,
@@ -47821,6 +47919,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp982",
+      "target": "Exp1007",
+      "source_num": 982,
+      "target_num": 1007,
+      "relation": "derived_from",
+      "note": "Cited in Exp1007 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp983",
       "target": "Exp985",
       "source_num": 983,
@@ -47864,6 +47971,15 @@
       "relation": "synthesizes",
       "note": "Cited in Exp987 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp984",
+      "target": "Exp1007",
+      "source_num": 984,
+      "target_num": 1007,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Extracts K*=6 distributional paradigm classes (Sil z=+7.02, Ctx Cos p=1.2e-99) from Top-50 Core + Top-25 Wrappers; honest exclusivity finding: only C6 (m/am, -0.39) & C5 (Dry, -0.04) repel adjacently",
+      "evidence_source": "curated"
     },
     {
       "source": "Exp985",
@@ -48107,6 +48223,24 @@
       "relation": "derived_from",
       "note": "Cited in Exp1006 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1005",
+      "target": "Exp1009",
+      "source_num": 1005,
+      "target_num": 1009,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] 5D closed-code historical systems showdown: #1 Llullian Combinatorial (d5D=0.499, Excl=-0.35, Asym=25.0%) & #2 Formulaic Ledger (0.811) crush Cappelli Latin (0.975), Celsus Prose (1.472) & rigid Galenic 4x4 (1.807)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1007",
+      "target": "Exp1008",
+      "source_num": 1007,
+      "target_num": 1008,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Stars 292-paragraph 4-zone template (Chi2=1699.5, V=0.221: C3 Header -> C1 W0 -> C4/C5 Interior -> C6 Wlast) + Pharma @Lc Jars -> Z2 Body W0 (OR=3.45, p=1.2e-5) vs @Lf Plants -> Z3 Interior (OR=1.64, p=0.023)",
+      "evidence_source": "curated"
     }
   ]
 }

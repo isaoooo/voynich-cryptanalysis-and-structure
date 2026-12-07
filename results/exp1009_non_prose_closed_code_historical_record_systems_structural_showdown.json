@@ -1,0 +1,60 @@
+{
+  "experiment": "Exp1009_Non_Prose_Closed_Code_Historical_Record_Systems_Structural_Showdown",
+  "ranked_systems": [
+    {
+      "name": "MS408_CurrierB_Real",
+      "D1_exclusivity_delta_pmi": -0.338,
+      "D2_slot_mi_bits": 0.087,
+      "D3_top50_topic_share_pct": 86.6,
+      "D4_svd_pr_60": 17.68,
+      "D5_top50_asym_pct": 24.9,
+      "d_5d": 0.0
+    },
+    {
+      "name": "Sys2_Llullian_Combinatorial",
+      "D1_exclusivity_delta_pmi": -0.346,
+      "D2_slot_mi_bits": 0.2244,
+      "D3_top50_topic_share_pct": 99.2,
+      "D4_svd_pr_60": 11.13,
+      "D5_top50_asym_pct": 25.0,
+      "d_5d": 0.499
+    },
+    {
+      "name": "Sys3_Formulaic_Recipe_Ledger",
+      "D1_exclusivity_delta_pmi": -0.277,
+      "D2_slot_mi_bits": 0.0399,
+      "D3_top50_topic_share_pct": 98.5,
+      "D4_svd_pr_60": 6.38,
+      "D5_top50_asym_pct": 18.7,
+      "d_5d": 0.811
+    },
+    {
+      "name": "Sys4_Cappelli_Abbrev_Latin",
+      "D1_exclusivity_delta_pmi": 0.258,
+      "D2_slot_mi_bits": 0.0173,
+      "D3_top50_topic_share_pct": 34.9,
+      "D4_svd_pr_60": 22.08,
+      "D5_top50_asym_pct": 51.8,
+      "d_5d": 0.975
+    },
+    {
+      "name": "Base_Celsus_Narrative_Prose",
+      "D1_exclusivity_delta_pmi": 0.45,
+      "D2_slot_mi_bits": 0.024,
+      "D3_top50_topic_share_pct": 28.1,
+      "D4_svd_pr_60": 25.45,
+      "D5_top50_asym_pct": 86.4,
+      "d_5d": 1.472
+    },
+    {
+      "name": "Sys1_Galenic_Humoral_4x4",
+      "D1_exclusivity_delta_pmi": -2.145,
+      "D2_slot_mi_bits": 1.8681,
+      "D3_top50_topic_share_pct": 98.9,
+      "D4_svd_pr_60": 19.0,
+      "D5_top50_asym_pct": 83.7,
+      "d_5d": 1.807
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

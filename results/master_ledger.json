@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1006,
+  "n_experiments_indexed": 1009,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -27901,6 +27901,95 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp1006_Post_1000_Full_Archive_Integrity_and_Viewer_Sync_Audit",
       "headline": "Exp1006 ([Archive Integrity & Reproducibility Audit]): Post-1,000 Complete Repository Verification — SHA-256 Data Integrity, 1,000+ JSON Parity,",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1007,
+      "exp_id": "Exp1007",
+      "script": "src/exp1007_top50_core_and_affix_distributional_paradigm_substitution_classes.py",
+      "result_json": "results/exp1007_top50_core_and_affix_distributional_paradigm_substitution_classes.json",
+      "figure": "Fig. 322",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp1007_Top50_Core_and_Affix_Distributional_Paradigm_Substitution_Classes",
+      "headline": "Exp1007 ([Layer-4 Breakthrough Phase]): Distributional Substitution Classes (Paradigm Table / Attribute-Value Candidates) of MS 408's Top-50 Core Stems",
+      "fdr_tests": [
+        {
+          "test_id": "exp1007_paradigm_context_cos_mw",
+          "role": "positive_claim",
+          "raw_p": 1.209e-99,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1007_paradigm_exclusivity_null",
+          "role": "null_control",
+          "raw_p": 1.0,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1008,
+      "exp_id": "Exp1008",
+      "script": "src/exp1008_stars_all_paragraphs_template_decomposition_and_pharma_lflc_mapping.py",
+      "result_json": "results/exp1008_stars_all_paragraphs_template_decomposition_and_pharma_lflc_mapping.json",
+      "figure": "Fig. 322",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "title": "Exp1008_Stars_All_Paragraphs_Template_Decomposition_and_Pharma_LfLc_Mapping",
+      "headline": "Exp1008 ([Layer-4 Breakthrough Phase]): Stars All-Paragraph 4-Zone Template Decomposition & Direct Connection to Pharma @Lf (Plant Parts) vs @Lc (Jars)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1008_stars_4zone_x_6class_chi2",
+          "role": "positive_claim",
+          "raw_p": 1e-300,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1008_stars_mode1_vs_mode2_class_chi2",
+          "role": "positive_claim",
+          "raw_p": 2.645e-77,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1008_pharma_lf_vs_lc_4zone_chi2",
+          "role": "positive_claim",
+          "raw_p": 4.836e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1008_pharma_lc_body_w0_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.198e-05,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1009,
+      "exp_id": "Exp1009",
+      "script": "src/exp1009_non_prose_closed_code_historical_record_systems_structural_showdown.py",
+      "result_json": "results/exp1009_non_prose_closed_code_historical_record_systems_structural_showdown.json",
+      "figure": "Fig. 322",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp1009_Non_Prose_Closed_Code_Historical_Record_Systems_Structural_Showdown",
+      "headline": "Exp1009 ([Layer-4 Breakthrough Phase]): Direct Structural Comparison of MS 408 Against 4 Historical Non-Prose Closed-Code Record Systems (Galenic 4x4 Humoral",
       "fdr_tests": []
     }
   ]

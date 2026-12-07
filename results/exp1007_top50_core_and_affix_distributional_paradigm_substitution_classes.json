@@ -1,0 +1,306 @@
+{
+  "experiment": "Exp1007_Top50_Core_and_Affix_Distributional_Paradigm_Substitution_Classes",
+  "k_sweep": [
+    {
+      "k": 3,
+      "obs_sil": 0.0894,
+      "null_sil": 0.0338,
+      "z": 4.22,
+      "p": 0.0066
+    },
+    {
+      "k": 4,
+      "obs_sil": 0.1136,
+      "null_sil": 0.0328,
+      "z": 5.4,
+      "p": 0.0066
+    },
+    {
+      "k": 5,
+      "obs_sil": 0.1256,
+      "null_sil": 0.0334,
+      "z": 6.39,
+      "p": 0.0066
+    },
+    {
+      "k": 6,
+      "obs_sil": 0.1325,
+      "null_sil": 0.0344,
+      "z": 7.02,
+      "p": 0.0066
+    },
+    {
+      "k": 7,
+      "obs_sil": 0.1215,
+      "null_sil": 0.0407,
+      "z": 6.12,
+      "p": 0.0066
+    },
+    {
+      "k": 8,
+      "obs_sil": 0.0959,
+      "null_sil": 0.0428,
+      "z": 4.41,
+      "p": 0.0066
+    }
+  ],
+  "optimal_k": 6,
+  "optimal_sil_z": 7.02,
+  "substitution_acid_test": {
+    "within_context_cos": 0.1495,
+    "cross_context_cos": -0.0644,
+    "context_mw_p": 1.209e-99,
+    "within_adj_pmi": 0.2404,
+    "cross_adj_pmi": -0.2589,
+    "exclusivity_mw_p": 1.0,
+    "delta_pmi_cross_minus_within": -0.4994
+  },
+  "stem_paradigm_classes": [
+    {
+      "raw_id": 2,
+      "n_members": 8,
+      "token_share_pct": 5.34,
+      "mean_line_slot": 0.398,
+      "w0_pct": 27.3,
+      "wlast_pct": 5.7,
+      "line0_pct": 18.0,
+      "stars_mode2_share_pct": 77.5,
+      "within_class_mean_pmi": 0.499,
+      "members": [
+        "ch",
+        "c",
+        "tch",
+        "ta",
+        "tc",
+        "sh",
+        "kch",
+        "kc"
+      ],
+      "class_id": "C1"
+    },
+    {
+      "raw_id": 6,
+      "n_members": 7,
+      "token_share_pct": 2.25,
+      "mean_line_slot": 0.466,
+      "w0_pct": 9.9,
+      "wlast_pct": 6.5,
+      "line0_pct": 19.9,
+      "stars_mode2_share_pct": 58.7,
+      "within_class_mean_pmi": 0.668,
+      "members": [
+        "te",
+        "eo",
+        "ee",
+        "ls",
+        "eeo",
+        "ed",
+        "os"
+      ],
+      "class_id": "C2"
+    },
+    {
+      "raw_id": 1,
+      "n_members": 3,
+      "token_share_pct": 1.51,
+      "mean_line_slot": 0.496,
+      "w0_pct": 11.6,
+      "wlast_pct": 5.7,
+      "line0_pct": 78.4,
+      "stars_mode2_share_pct": 67.5,
+      "within_class_mean_pmi": 2.349,
+      "members": [
+        "pch",
+        "p",
+        "pc"
+      ],
+      "class_id": "C3"
+    },
+    {
+      "raw_id": 5,
+      "n_members": 13,
+      "token_share_pct": 26.86,
+      "mean_line_slot": 0.502,
+      "w0_pct": 6.6,
+      "wlast_pct": 7.4,
+      "line0_pct": 14.2,
+      "stars_mode2_share_pct": 49.7,
+      "within_class_mean_pmi": 0.441,
+      "members": [
+        "a",
+        "e",
+        "d",
+        "ck",
+        "lk",
+        "lch",
+        "ct",
+        "lke",
+        "lc",
+        "ai",
+        "al",
+        "lsh",
+        "lka"
+      ],
+      "class_id": "C4"
+    },
+    {
+      "raw_id": 4,
+      "n_members": 17,
+      "token_share_pct": 39.5,
+      "mean_line_slot": 0.508,
+      "w0_pct": 8.8,
+      "wlast_pct": 10.8,
+      "line0_pct": 14.6,
+      "stars_mode2_share_pct": 61.1,
+      "within_class_mean_pmi": -0.036,
+      "members": [
+        "l",
+        "o",
+        "i",
+        "y",
+        "r",
+        "t",
+        "k",
+        "s",
+        "da",
+        "ka",
+        "ke",
+        "th",
+        "ra",
+        "ckh",
+        "od",
+        "ek",
+        "ok"
+      ],
+      "class_id": "C5"
+    },
+    {
+      "raw_id": 3,
+      "n_members": 2,
+      "token_share_pct": 0.98,
+      "mean_line_slot": 0.878,
+      "w0_pct": 0.9,
+      "wlast_pct": 70.2,
+      "line0_pct": 16.4,
+      "stars_mode2_share_pct": 53.0,
+      "within_class_mean_pmi": -0.392,
+      "members": [
+        "m",
+        "am"
+      ],
+      "class_id": "C6"
+    }
+  ],
+  "stem_to_class": {
+    "a": "C4",
+    "e": "C4",
+    "l": "C5",
+    "o": "C5",
+    "i": "C5",
+    "y": "C5",
+    "d": "C4",
+    "r": "C5",
+    "t": "C5",
+    "k": "C5",
+    "s": "C5",
+    "ch": "C1",
+    "ck": "C4",
+    "lk": "C4",
+    "c": "C1",
+    "lch": "C4",
+    "pch": "C3",
+    "da": "C5",
+    "ct": "C4",
+    "tch": "C1",
+    "m": "C6",
+    "ta": "C1",
+    "tc": "C1",
+    "ka": "C5",
+    "te": "C2",
+    "ke": "C5",
+    "th": "C5",
+    "p": "C3",
+    "eo": "C2",
+    "sh": "C1",
+    "kch": "C1",
+    "am": "C6",
+    "lke": "C4",
+    "lc": "C4",
+    "ai": "C4",
+    "kc": "C1",
+    "al": "C4",
+    "ra": "C5",
+    "ee": "C2",
+    "ckh": "C5",
+    "lsh": "C4",
+    "pc": "C3",
+    "ls": "C2",
+    "od": "C5",
+    "ek": "C5",
+    "eeo": "C2",
+    "lka": "C4",
+    "ok": "C5",
+    "ed": "C2",
+    "os": "C2"
+  },
+  "wrapper_paradigm_classes": [
+    {
+      "class_id": "W1",
+      "n_members": 3,
+      "w0_pct": 0.8,
+      "wlast_pct": 13.9,
+      "members": [
+        "che|y",
+        "a|",
+        "a|in"
+      ]
+    },
+    {
+      "class_id": "W2",
+      "n_members": 11,
+      "w0_pct": 7.5,
+      "wlast_pct": 8.7,
+      "members": [
+        "o|",
+        "che|",
+        "|edy",
+        "she|y",
+        "she|",
+        "qok|dy",
+        "qok|edy",
+        "qo|",
+        "qok|",
+        "qo|edy",
+        "qok|ey"
+      ]
+    },
+    {
+      "class_id": "W3",
+      "n_members": 3,
+      "w0_pct": 6.4,
+      "wlast_pct": 7.9,
+      "members": [
+        "cho|",
+        "ch|",
+        "sh|"
+      ]
+    },
+    {
+      "class_id": "W4",
+      "n_members": 8,
+      "w0_pct": 17.3,
+      "wlast_pct": 17.7,
+      "members": [
+        "|",
+        "da|in",
+        "da|",
+        "|iin",
+        "d|",
+        "|ol",
+        "|dy",
+        "|ar"
+      ]
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

@@ -882,6 +882,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r1001 = load("exp1001_untested_codex_frontiers_pharma_astro_rosettes_bifolium_mode_audit.json")
     r1003 = load("exp1003_external_medieval_functional_class_screening_of_33_physical_anchors.json")
     r1004 = load("exp1004_astro_zodiac_16vs4_and_cosmo_rosettes_7vs3_mode_anatomy.json")
+    r1007 = load("exp1007_top50_core_and_affix_distributional_paradigm_substitution_classes.json")
+    r1008 = load("exp1008_stars_all_paragraphs_template_decomposition_and_pharma_lflc_mapping.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2560,6 +2562,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1004_astro_zodiac_section_a_vs_z_cluster_fisher", "positive_claim", float(r1004["astro_zodiac"]["section_a_vs_z_fisher_p"])),
         ("exp1004_astro_zodiac_top_stem_i_mw", "positive_claim", float(r1004["astro_zodiac"]["top6_stems"][0]["mw_p"])),
         ("exp1004_cosmo_rosettes_top_stem_lk_mw", "positive_claim", float(r1004["cosmo_rosettes"]["top6_stems"][0]["mw_p"])),
+        ("exp1007_paradigm_context_cos_mw", "positive_claim", float(r1007["substitution_acid_test"]["context_mw_p"])),
+        ("exp1007_paradigm_exclusivity_null", "null_control", float(r1007["substitution_acid_test"]["exclusivity_mw_p"])),
+        ("exp1008_stars_4zone_x_6class_chi2", "positive_claim", max(float(r1008["zone_x_class_p"]), 1e-300)),
+        ("exp1008_stars_mode1_vs_mode2_class_chi2", "positive_claim", float(r1008["stars_mode1_vs_mode2_class_shift"]["p"])),
+        ("exp1008_pharma_lf_vs_lc_4zone_chi2", "positive_claim", float(r1008["pharma_lf_vs_lc_4zone_mapping"]["p_value"])),
+        ("exp1008_pharma_lc_body_w0_fisher", "positive_claim", float(r1008["pharma_lf_vs_lc_4zone_mapping"]["by_zone"]["Z2_Body_W0"]["fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

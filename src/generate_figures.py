@@ -28075,6 +28075,88 @@ def build_fig321_exp1004_1006(r1004: dict, r1005: dict, r1006: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig322_exp1007_1009(r1007: dict, r1008: dict, r1009: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 322: Top-50 6-Class Paradigm (exp1007), Stars 4-Zone Template + Pharma @Lf/@Lc (exp1008) & Closed-Code 5D Showdown (exp1009)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 322 — Top-50 6-Class Paradigm, Stars Template + @Lf/@Lc &amp; Non-Prose Closed-Code 5D Showdown</text>')
+    lines.append('  <text x="28" y="53" class="note">Layer-4 Pivot: K*=6 guilds (z=+7.02); Stars 4-zone Chi2=1699.5 &amp; @Lc-&gt;W0 / @Lf-&gt;Interior; #1 Llullian Combinatorial (d5D=0.499) vs Galenic/Prose!</text>')
+
+    # Panel A (Top-Left): Exp1007 Top-50 6 Distributional Paradigm Classes
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp1007: Top-50 6 Paradigm Classes (K*=6, z=+7.02)</text>')
+    sat = r1007["substitution_acid_test"]
+    lines.append(f'  <text x="38" y="109" class="note" style="font-size:6.1px">Ctx Cos: Within {sat["within_context_cos"]:+.3f} vs Cross {sat["cross_context_cos"]:+.3f} (p={sat["context_mw_p"]:.1e}) | Only C5/C6 mutually exclusive!</text>')
+    role_lbl = {
+        "C1": "Line-Start W0 (27%)",
+        "C2": "Early-Medial",
+        "C3": "Line-0 Header (78%)",
+        "C4": "Moist/CurB Interior",
+        "C5": "Dry/CurA Interior",
+        "C6": "Line-End Wlast (70%)",
+    }
+    for idx, c in enumerate(r1007["stem_paradigm_classes"]):
+        yb = 120 + idx * 23
+        bw = max(6, min(110, int(c["token_share_pct"] / 42.0 * 110)))
+        col = "#16a34a" if c["within_class_mean_pmi"] < 0 else ("#dc2626" if c["class_id"] in ("C3", "C6") else "#2563eb")
+        cid = c["class_id"]
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.0px">{cid}: {role_lbl.get(cid, cid)} (n={c["n_members"]})</text>')
+        lines.append(f'  <rect x="192" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{197+bw}" y="{yb+10}" class="val" style="font-size:5.7px;fill:#0f172a">{c["token_share_pct"]:.1f}% | InPMI={c["within_class_mean_pmi"]:+.2f}</text>')
+    lines.append('  <text x="38" y="264" class="note" style="font-size:5.9px">C3=pch/p/pc; C6=m/am; C4=a/e/d/ck/lk (Moist) vs C5=l/o/i/y/r/t/k (Dry, InPMI=-0.04).</text>')
+
+    # Panel B (Bottom-Left): Exp1008 Stars 4-Zone Template + Pharma @Lf vs @Lc Mapping
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.1px">B. Exp1008: Stars 4-Zone Template &amp; Pharma @Lf vs @Lc</text>')
+    pl = r1008["pharma_lf_vs_lc_4zone_mapping"]
+    lines.append(f'  <text x="38" y="323" class="note" style="font-size:6.1px">Stars 292 paras Zone x Class Chi2={r1008["zone_x_class_chi2"]:.1f} (V={r1008["zone_x_class_cramers_v"]:.3f}) | @Lf vs @Lc p={pl["p_value"]:.1e}</text>')
+    z_rows = [
+        ("Z1 Line-0 Header", "C3 3.25x, RARE 1.48x", pl["by_zone"]["Z1_Line0_Header"]["lf_pct"], pl["by_zone"]["Z1_Line0_Header"]["lc_pct"]),
+        ("Z2 Body W_0", "C1 1.98x, RARE 1.39x", pl["by_zone"]["Z2_Body_W0"]["lf_pct"], pl["by_zone"]["Z2_Body_W0"]["lc_pct"]),
+        ("Z3 Body Interior", "C4 1.21x, C5 1.13x", pl["by_zone"]["Z3_Body_Interior"]["lf_pct"], pl["by_zone"]["Z3_Body_Interior"]["lc_pct"]),
+        ("Z4 Body W_last", "C6 7.63x, RARE 1.60x", pl["by_zone"]["Z4_Body_Wlast"]["lf_pct"], pl["by_zone"]["Z4_Body_Wlast"]["lc_pct"]),
+    ]
+    for idx, (zname, topc, lf_p, lc_p) in enumerate(z_rows):
+        yb = 336 + idx * 34
+        bw_lf = max(4, min(110, int(lf_p / 70.0 * 110)))
+        bw_lc = max(4, min(110, int(lc_p / 70.0 * 110)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.0px">{zname}</text>')
+        lines.append(f'  <text x="38" y="{yb+21}" class="note" style="font-size:5.4px">{topc}</text>')
+        lines.append(f'  <rect x="168" y="{yb}" width="{bw_lf}" height="8" rx="1.5" fill="#16a34a"/>')
+        lines.append(f'  <text x="{173+bw_lf}" y="{yb+7}" class="val" style="font-size:5.5px;fill:#16a34a">@Lf {lf_p:.1f}%</text>')
+        lines.append(f'  <rect x="168" y="{yb+11}" width="{bw_lc}" height="8" rx="1.5" fill="#d97706"/>')
+        lines.append(f'  <text x="{173+bw_lc}" y="{yb+18}" class="val" style="font-size:5.5px;fill:#d97706">@Lc {lc_p:.1f}%</text>')
+    lines.append('  <text x="38" y="478" class="note" style="font-size:5.9px">Double dissociation: @Lc Jars -&gt; Z2 Body W0 (OR=3.45, p=1.2e-5); @Lf Plants -&gt; Z3 Interior (OR=1.64, p=0.023)!</text>')
+
+    # Panel C (Right): Exp1009 Non-Prose Closed-Code Historical Record Systems 5D Showdown
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp1009: Non-Prose Closed-Code Historical Systems (5D)</text>')
+    lines.append('  <text x="482" y="114" class="note" style="font-size:6.2px">5D Distance to MS 408 (Excl=-0.34, SlotMI=0.087b, Top50=86.6%, PR=17.7, Asym=24.9%):</text>')
+    ranks = [r for r in r1009["ranked_systems"] if r["name"] != "MS408_CurrierB_Real"]
+    for idx, r in enumerate(ranks):
+        yb = 134 + idx * 42
+        bw = max(8, min(145, int(r["d_5d"] / 2.0 * 145)))
+        col = "#16a34a" if "Llullian" in r["name"] else ("#2563eb" if "Ledger" in r["name"] else ("#d97706" if "Cappelli" in r["name"] else "#dc2626"))
+        short = r["name"].replace("Sys1_", "").replace("Sys2_", "").replace("Sys3_", "").replace("Sys4_", "").replace("Base_", "")
+        lines.append(f'  <text x="484" y="{yb+10}" class="axis" style="font-size:6.0px">{escape(short[:22])}</text>')
+        lines.append(f'  <rect x="614" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{620+bw}" y="{yb+10}" class="val" style="font-size:5.8px;fill:#0f172a">d5D={r["d_5d"]:.3f}</text>')
+        lines.append(f'  <text x="488" y="{yb+24}" class="note" style="font-size:5.5px">Excl={r["D1_exclusivity_delta_pmi"]:+.2f} | Slot={r["D2_slot_mi_bits"]:.3f}b | Top50={r["D3_top50_topic_share_pct"]:.0f}% | PR={r["D4_svd_pr_60"]:.1f} | Asym={r["D5_top50_asym_pct"]:.0f}%</text>')
+
+    lines.append('  <line x1="482" y1="354" x2="882" y2="354" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="376" class="val" style="font-size:7.0px;fill:#16a34a">Layer-4 Structural Fingerprint Diagnosis:</text>')
+    lines.append('  <text x="488" y="394" class="axis" style="font-size:6.1px;fill:#0f172a">• #1 Llullian Combinatorial (d5D=0.499) matches Excl (-0.35 vs -0.34)</text>')
+    lines.append('  <text x="488" y="409" class="axis" style="font-size:6.1px;fill:#0f172a">  and weak transition Asymmetry (25.0% vs 24.9%) almost identically!</text>')
+    lines.append('  <text x="488" y="425" class="axis" style="font-size:6.1px;fill:#0f172a">• Rigid Galenic 4x4 tables (SlotMI=1.87b, Asym=83.7%) are 6x-21x too rigid.</text>')
+    lines.append('  <text x="488" y="441" class="axis" style="font-size:6.1px;fill:#0f172a">• Cappelli Latin (Top50=35%) &amp; Celsus Prose (28%, Asym=86%) fail.</text>')
+    lines.append('  <text x="488" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,009 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.202.0 (Exp1007-1009, Fig. 322): Layer-4 Pivot — Top-50 6-Class Paradigm, Stars Template + @Lf/@Lc &amp; Closed-Code 5D Showdown.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -29070,6 +29152,9 @@ def generate_figures() -> list[Path]:
     r1004 = json.loads((RESULTS_DIR / "exp1004_astro_zodiac_16vs4_and_cosmo_rosettes_7vs3_mode_anatomy.json").read_text(encoding="utf-8"))
     r1005 = json.loads((RESULTS_DIR / "exp1005_non_euro_bencao_and_structured_notation_3d_parametric_showdown.json").read_text(encoding="utf-8"))
     r1006 = json.loads((RESULTS_DIR / "exp1006_post_1000_full_archive_integrity_and_viewer_sync_audit.json").read_text(encoding="utf-8"))
+    r1007 = json.loads((RESULTS_DIR / "exp1007_top50_core_and_affix_distributional_paradigm_substitution_classes.json").read_text(encoding="utf-8"))
+    r1008 = json.loads((RESULTS_DIR / "exp1008_stars_all_paragraphs_template_decomposition_and_pharma_lflc_mapping.json").read_text(encoding="utf-8"))
+    r1009 = json.loads((RESULTS_DIR / "exp1009_non_prose_closed_code_historical_record_systems_structural_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -29393,6 +29478,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig319_exp998_1000_1000exp_grand_milestone_bifolium_closure_and_layer4_verdict.svg", build_fig319_exp998_1000(r998, r999, r1000)),
         (FIGURES_DIR / "fig320_exp1001_1003_320fig_milestone_frontiers_7corpus_3d_and_anchor_screening.svg", build_fig320_exp1001_1003(r1001, r1002, r1003)),
         (FIGURES_DIR / "fig321_exp1004_1006_astro_cosmo_anatomy_bencao_structured_3d_and_audit.svg", build_fig321_exp1004_1006(r1004, r1005, r1006)),
+        (FIGURES_DIR / "fig322_exp1007_1009_paradigm_6classes_stars_template_lflc_and_closed_code_5d.svg", build_fig322_exp1007_1009(r1007, r1008, r1009)),
     ]
     written = []
     for path, content in outputs:

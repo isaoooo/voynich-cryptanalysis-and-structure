@@ -631,6 +631,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (1001, 1004, "derived_from", "[Hole L4-1/L2-3] Dissects Astro/Zodiac (16 vs 4, all Scribe 4: C2 is 4/4 Astro f67/f68v1, Fisher p=0.0145) & Cosmo/Rosettes (7 vs 3: 100% Scribe 4/1 vs Scribe 2 Currier-B Q14 split)"),
     (1002, 1005, "derived_from", "[Hole L4-1/L4-2] Even Classical Chinese Bencao (2-char herbal) puts 34.1% Topic MI in Atomic Rare (0/8 natural corpora match MS 408 <=0.6%), while Closed Apothecary Ledger Probe wins #1 (d3D=0.633, At=0.0%) beating Timm-Schinner"),
     (1000, 1006, "synthesizes", "[Archive Integrity] Post-1,000 complete repository verification: 63/63 SHA-256 data files, 1005/1005 script+JSON parity, 20/20 Frozen Core, DAG=True, 0 path leaks & HTML viewers synced"),
+    (984, 1007, "derived_from", "[Layer-4 Pivot] Extracts K*=6 distributional paradigm classes (Sil z=+7.02, Ctx Cos p=1.2e-99) from Top-50 Core + Top-25 Wrappers; honest exclusivity finding: only C6 (m/am, -0.39) & C5 (Dry, -0.04) repel adjacently"),
+    (1007, 1008, "derived_from", "[Layer-4 Pivot] Stars 292-paragraph 4-zone template (Chi2=1699.5, V=0.221: C3 Header -> C1 W0 -> C4/C5 Interior -> C6 Wlast) + Pharma @Lc Jars -> Z2 Body W0 (OR=3.45, p=1.2e-5) vs @Lf Plants -> Z3 Interior (OR=1.64, p=0.023)"),
+    (1005, 1009, "derived_from", "[Layer-4 Pivot] 5D closed-code historical systems showdown: #1 Llullian Combinatorial (d5D=0.499, Excl=-0.35, Asym=25.0%) & #2 Formulaic Ledger (0.811) crush Cappelli Latin (0.975), Celsus Prose (1.472) & rigid Galenic 4x4 (1.807)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
