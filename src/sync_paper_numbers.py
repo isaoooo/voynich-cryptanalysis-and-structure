@@ -707,6 +707,9 @@ def sync_paper_numbers() -> Path:
     r827 = load("exp827_final_4_6pct_lev2plus_residual_and_lc_compound_dissection.json")
     r828 = load("exp828_72_ring2_stem_operational_catalog_on_2x2_botanical_plane.json")
     r829 = load("exp829_15c_folding_medical_almanac_astronomical_count_confrontation.json")
+    r830 = load("exp830_830exp_milestone_last_1_56pct_residual_and_99pct_closure.json")
+    r831 = load("exp831_astro_f67_f70_and_rosettes_on_orthogonal_2x2_plane.json")
+    r832 = load("exp832_14_15c_european_medical_astronomical_manuscript_8feature_matrix.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1581,6 +1584,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightTwoSevenCumCov}}{{{r827['even_prose_lev2_residual']['cumulative_cov_with_2part_pct']:.2f}\\%}}",
         f"\\newcommand{{\\ExpEightTwoEightStemR}}{{{r828['blind_odd_even_replication']['d1_r']:+.4f}}}",
         f"\\newcommand{{\\ExpEightTwoNineAlmHit}}{{{r829['monte_carlo_canon_match']['obs_within_pm1_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpEightThreeZeroCov}}{{{r830['final_residual']['cumulative_cov_pct']:.2f}\\%}}",
+        f"\\newcommand{{\\ExpEightThreeOneRosD}}{{{r831['groups']['Rosettes_fRos']['d1_va_pct']:.1f}\\%}}",
+        f"\\newcommand{{\\ExpEightThreeTwoHyb}}{{{r832['traditions_scorecard']['M6_Hybrid_Vademecum_x_Llullian_Volvelle']['pass_of_8']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

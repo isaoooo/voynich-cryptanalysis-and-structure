@@ -1,0 +1,46 @@
+{
+  "experiment": "Exp830_830Exp_Milestone_Last_1_56pct_Residual_and_99pct_Closure",
+  "final_residual": {
+    "n_even_total": 16491,
+    "n_rem_tok": 257,
+    "rem_pct": 1.56,
+    "mean_len": 7.99,
+    "codex_hapax_pct": 96.9,
+    "within_folio_repeats": 0,
+    "lev1_from_2part_n": 228,
+    "lev1_from_2part_pct": 88.7,
+    "null_lev1_from_2part_pct": 35.1,
+    "lev1_from_2part_z": 22.47,
+    "lev1_from_2part_perm_p": 0.01639344262295082,
+    "cumulative_cov_pct": 99.82,
+    "n_still_unexplained_types": 29,
+    "pf_pct": 41.6,
+    "pf_or": 14.87,
+    "pf_p": 6.539218225909884e-70,
+    "line0_pct": 16.7,
+    "line0_or": 3.18,
+    "line0_p": 1.5058632960150088e-09,
+    "sample_unexplained": [
+      "azg",
+      "chkaidararal",
+      "cpheeg",
+      "dolchsyckheol",
+      "eeedeeg",
+      "faimy",
+      "fchecfhy",
+      "fold",
+      "folorarom",
+      "jajy",
+      "odeeeodl",
+      "oesearies",
+      "oetalchg",
+      "ofaramoty",
+      "olkeealkchedy"
+    ]
+  },
+  "lc_final_reach": {
+    "n_lc_rem": 10,
+    "lc_lev1_from_2part_n": 7,
+    "total_lc_reach_pct": 91.7
+  }
+}

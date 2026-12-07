@@ -1,0 +1,76 @@
+{
+  "experiment": "Exp831_Astro_f67_f70_and_Rosettes_on_Orthogonal_2x2_Plane",
+  "groups": {
+    "f57v_Wheel": {
+      "n_tok": 71,
+      "va": 38,
+      "ve": 12,
+      "d1_va_pct": 76.0,
+      "ok": 8,
+      "ot": 8,
+      "d2_ok_pct": 50.0,
+      "quadrant": "DRY_OT",
+      "nearest_reference": "Herbal_A",
+      "volvelle_exact_pct": 60.6,
+      "volvelle_lev1_pct": 88.7
+    },
+    "Astro_f67_70_Labels": {
+      "n_tok": 141,
+      "va": 55,
+      "ve": 15,
+      "d1_va_pct": 78.6,
+      "ok": 22,
+      "ot": 18,
+      "d2_ok_pct": 55.0,
+      "quadrant": "DRY_OK",
+      "nearest_reference": "f58rv",
+      "volvelle_exact_pct": 47.5,
+      "volvelle_lev1_pct": 81.6
+    },
+    "Astro_f67_70_Rings": {
+      "n_tok": 699,
+      "va": 189,
+      "ve": 197,
+      "d1_va_pct": 49.0,
+      "ok": 66,
+      "ot": 64,
+      "d2_ok_pct": 50.8,
+      "quadrant": "WET_OT",
+      "nearest_reference": "Balneo_Prose",
+      "volvelle_exact_pct": 63.9,
+      "volvelle_lev1_pct": 89.7
+    },
+    "Rosettes_fRos": {
+      "n_tok": 509,
+      "va": 219,
+      "ve": 74,
+      "d1_va_pct": 74.7,
+      "ok": 75,
+      "ot": 84,
+      "d2_ok_pct": 47.2,
+      "quadrant": "DRY_OT",
+      "nearest_reference": "Herbal_A",
+      "volvelle_exact_pct": 68.4,
+      "volvelle_lev1_pct": 88.2
+    },
+    "Cosmo_f67_86": {
+      "n_tok": 1454,
+      "va": 526,
+      "ve": 350,
+      "d1_va_pct": 60.0,
+      "ok": 113,
+      "ot": 150,
+      "d2_ok_pct": 43.0,
+      "quadrant": "WET_OT",
+      "nearest_reference": "Herbal_A",
+      "volvelle_exact_pct": 74.3,
+      "volvelle_lev1_pct": 92.8
+    }
+  },
+  "astro_vs_cosmo_rosettes": {
+    "d1_or": 0.655,
+    "d1_p": 0.0001853819522984607,
+    "d2_or": 1.336,
+    "d2_p": 0.12192247934154304
+  }
+}

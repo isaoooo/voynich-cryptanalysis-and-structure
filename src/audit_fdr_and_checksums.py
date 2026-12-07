@@ -776,6 +776,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r827 = load("exp827_final_4_6pct_lev2plus_residual_and_lc_compound_dissection.json")
     r828 = load("exp828_72_ring2_stem_operational_catalog_on_2x2_botanical_plane.json")
     r829 = load("exp829_15c_folding_medical_almanac_astronomical_count_confrontation.json")
+    r830 = load("exp830_830exp_milestone_last_1_56pct_residual_and_99pct_closure.json")
+    r831 = load("exp831_astro_f67_f70_and_rosettes_on_orthogonal_2x2_plane.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2229,6 +2231,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp829_19_astro_counts_15c_almanac_canon_perm", "positive_claim", float(r829["monte_carlo_canon_match"]["pm1_perm_p"])),
         ("exp829_zodiac_12_nymphs_15_30_canon_perm", "positive_claim", float(r829["zodiac_15_30_match"]["perm_p"])),
         ("exp829_zodiac_nymph_count_vs_decl_null", "null_control", float(r829["zodiac_15_30_match"]["nymph_count_vs_decl_p"])),
+        ("exp830_final_257_lev1_from_2part_perm", "positive_claim", float(r830["final_residual"]["lev1_from_2part_perm_p"])),
+        ("exp830_final_257_pf_gallows_fisher", "positive_claim", float(r830["final_residual"]["pf_p"])),
+        ("exp830_final_257_line0_enrichment_fisher", "positive_claim", float(r830["final_residual"]["line0_p"])),
+        ("exp831_astro_vs_cosmo_rosettes_d1_fisher", "positive_claim", float(r831["astro_vs_cosmo_rosettes"]["d1_p"])),
+        ("exp831_astro_vs_cosmo_rosettes_d2_null", "null_control", float(r831["astro_vs_cosmo_rosettes"]["d2_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

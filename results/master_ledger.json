@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 829,
+  "n_experiments_indexed": 832,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_830Exp_Milestone_Last_1_56pct_Residual_Beyond_Wheel_1Edit_2Part",
-      "title_ja": "疑問1：【堅実1・830実験節目・方針A】1枚108項目円盤＋1文字拡張＋2部複合語で未知偶数散文の **`98.44%`** を覆った後に残る最後の **`1.56%`（`257` 語）** が、`2部複合語の1文字変形` や `p/f` 見出し装飾で説明できるか（`~99.5%` 到達か）、それとも真に異質な語が残るのかを完全解剖する。（W3）",
-      "why_new_ja": "写本語彙の最後の1.56%まで徹底解剖することで、1枚108項目円盤の生成範囲の上限を完全に確定できる。"
+      "id": "Q1_Final_29_Unexplained_Types_vs_15c_Loanwords_and_f116v",
+      "title_ja": "疑問1：【堅実1・方針A】`Exp830` で1枚108項目円盤が未知偶数散文の **`99.82%`** を覆った後に残った **最後の `29` 語種（`0.18%`）** を全件監査し、3部複合語／`2-edit` 装飾なのか、それとも `f116v` 等の15世紀ドイツ語・ラテン語・イタリア語由来の外来語が1語でも混ざっているかを完全確認する。（W3）",
+      "why_new_ja": "全語彙の最後の0.18%まで1語残らず確認することで、隠れた平文借用語の有無を完全に決着できる。"
     },
     {
-      "id": "Q2_Astro_f67_f70_and_Rosettes_on_Orthogonal_2x2_Botanical_Compounding_Plane",
-      "title_ja": "疑問2：【堅実2・方針A】`Exp829` で15世紀医療暦の定数群（`12, 12, 23, 28`）と一致した天文図版 `f67`〜`f70` およびロゼッタ折込図（`fRos`）を、直交 `2×2` 平面（`D1 V:a/V:e` × `D2 ok-/ot-`）へ投影し、黄道夏/冬・`f58r/v`・薬草/薬学との位置関係を確定する。（W3）",
-      "why_new_ja": "黄道以外の天文・宇宙論図版が直交2ダイヤル体系の中でどの象限・役割を担うのかを明らかにできる。"
+      "id": "Q2_Astro_f67_f70_SameBase_Label_vs_Ring_D1_Dissociation",
+      "title_ja": "疑問2：【堅実2・方針A】`Exp831` で天文図版 `f67`〜`f70` のラベル（`D1 = 78.6%`）と円環テキスト（`D1 = 49.0%`）が大きく分離した。これが黄道帯（`Exp758`）と同じ「同一母音中立語基での `V:a ↔ V:e` 切替」によるものかを同一語基 CMH 検定で検証する。（W3）",
+      "why_new_ja": "黄道帯だけでなく天文図版 `f67–f70` でも同じ同一語基 `D1` 切替が働いているかを確定できる。"
     },
     {
-      "id": "Q3_14_15c_European_Medical_Astronomical_Manuscript_8Feature_Matrix",
-      "title_ja": "疑問3：【本丸・方針A＋B】MS 408 の確定8特徴（`18×72×18` 3重円盤・`98.4%` 単一円盤語彙・`f57v` 52/30・`18/19` 暦定数・回帰夏至 `84.5°`・直交 `2×2` 薬草採取×調合・改行リセット・`0%` S3反復）を、14〜15世紀欧州の実在5系統写本（ニコラス・オブ・リン暦・ジョン・ソーマー暦・ヨーク理髪外科医ギルド本・リュル『小術』・中世薬草書）と直接定量比較する。（W2/W3）",
-      "why_new_ja": "15世紀欧州の実在写本群の中で、MS 408 の「図版設計＋言語機械」の両面を最も忠実に説明する歴史的系譜を厳密に特定できる。"
+      "id": "Q3_835Exp_Milestone_15c_Workshop_Physical_Feasibility_and_Cognitive_Economy",
+      "title_ja": "疑問3：【本丸・835実験節目・方針A＋B】`Exp832` で唯一 `8/8` を達成した「15世紀折りたたみ医療暦×リュル式3重円盤ボルベル」について、1枚の羊皮紙円盤（108項目）で4人の書記が全20折丁・約37,000語（`99.82%` 単一円盤閉包・`0%` S3反復）を紙とペンで実際に制作する際の物理・認知コスト（面積・記憶負荷・誤記率）を、人工言語暗記やラテン語暗号化と定量比較する。（W2/W3）",
+      "why_new_ja": "15世紀の工房がなぜ単一108項目ボルベル方式を採ったのか（または採り得たのか）を、実務的な紙とペンの物理制約から直接裏付けられる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -23575,6 +23575,86 @@
           "survives_fdr_005": false
         }
       ]
+    },
+    {
+      "exp_num": 830,
+      "exp_id": "Exp830",
+      "script": "src/exp830_830exp_milestone_last_1_56pct_residual_and_99pct_closure.py",
+      "result_json": "results/exp830_830exp_milestone_last_1_56pct_residual_and_99pct_closure.json",
+      "figure": "Fig. 263",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp830_830Exp_Milestone_Last_1_56pct_Residual_and_99pct_Closure",
+      "headline": "Exp830 (Solid 1 — 830-Experiment Milestone, Track A): Dissecting the Final 1.56% (257 Tokens) Residual Beyond 1-Sheet Wheel + 1-Edit + 2-Part Compound",
+      "fdr_tests": [
+        {
+          "test_id": "exp830_final_257_lev1_from_2part_perm",
+          "role": "positive_claim",
+          "raw_p": 0.01639344262295082,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp830_final_257_pf_gallows_fisher",
+          "role": "positive_claim",
+          "raw_p": 6.539218225909884e-70,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp830_final_257_line0_enrichment_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.5058632960150088e-09,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 831,
+      "exp_id": "Exp831",
+      "script": "src/exp831_astro_f67_f70_and_rosettes_on_orthogonal_2x2_plane.py",
+      "result_json": "results/exp831_astro_f67_f70_and_rosettes_on_orthogonal_2x2_plane.json",
+      "figure": "Fig. 263",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp831_Astro_f67_f70_and_Rosettes_on_Orthogonal_2x2_Plane",
+      "headline": "Exp831 (Solid 2 — Track A): Projecting Astro (f67-f70), f57v & Rosettes (<fRos>) onto the Orthogonal 2x2 Botanical-Compounding Plane (D1 V:a/V:e x D2 ok-/ot-)",
+      "fdr_tests": [
+        {
+          "test_id": "exp831_astro_vs_cosmo_rosettes_d1_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0001853819522984607,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp831_astro_vs_cosmo_rosettes_d2_null",
+          "role": "null_control",
+          "raw_p": 0.12192247934154304,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 832,
+      "exp_id": "Exp832",
+      "script": "src/exp832_14_15c_european_medical_astronomical_manuscript_8feature_matrix.py",
+      "result_json": "results/exp832_14_15c_european_medical_astronomical_manuscript_8feature_matrix.json",
+      "figure": "Fig. 263",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp832_14_15c_European_Medical_Astronomical_Manuscript_8Feature_Matrix",
+      "headline": "Exp832 (Core Bet — Track A + Track B): 8-Feature Quantitative Codicological, Calendrical & Textual Matrix — MS 408 vs 5 Documented 14th-15th-Century",
+      "fdr_tests": []
     }
   ]
 }

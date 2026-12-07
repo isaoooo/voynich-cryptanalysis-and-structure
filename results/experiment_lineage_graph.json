@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 829,
-  "n_edges": 1221,
+  "n_nodes": 832,
+  "n_edges": 1224,
   "status_counts": {
     "refuted": 43,
-    "supported": 686,
+    "supported": 689,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 963,
+    "derived_from": 965,
     "refutes": 19,
-    "synthesizes": 200,
+    "synthesizes": 201,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -28002,7 +28002,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp830",
+          "exp_num": 830,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp828",
@@ -28056,6 +28062,86 @@
         {
           "exp_id": "Exp823",
           "exp_num": 823,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp831",
+          "exp_num": 831,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp832",
+          "exp_num": 832,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp830",
+      "exp_num": 830,
+      "title": "Exp830_830Exp_Milestone_Last_1_56pct_Residual_and_99pct_Closure",
+      "headline": "Exp830 (Solid 1 — 830-Experiment Milestone, Track A): Dissecting the Final 1.56% (257 Tokens) Residual Beyond 1-Sheet Wheel + 1-Edit + 2-Part Compound",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 263",
+      "script": "src/exp830_830exp_milestone_last_1_56pct_residual_and_99pct_closure.py",
+      "parents": [
+        {
+          "exp_id": "Exp827",
+          "exp_num": 827,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp831",
+      "exp_num": 831,
+      "title": "Exp831_Astro_f67_f70_and_Rosettes_on_Orthogonal_2x2_Plane",
+      "headline": "Exp831 (Solid 2 — Track A): Projecting Astro (f67-f70), f57v & Rosettes (<fRos>) onto the Orthogonal 2x2 Botanical-Compounding Plane (D1 V:a/V:e x D2 ok-/ot-)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 263",
+      "script": "src/exp831_astro_f67_f70_and_rosettes_on_orthogonal_2x2_plane.py",
+      "parents": [
+        {
+          "exp_id": "Exp829",
+          "exp_num": 829,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp832",
+      "exp_num": 832,
+      "title": "Exp832_14_15c_European_Medical_Astronomical_Manuscript_8Feature_Matrix",
+      "headline": "Exp832 (Core Bet — Track A + Track B): 8-Feature Quantitative Codicological, Calendrical & Textual Matrix — MS 408 vs 5 Documented 14th-15th-Century",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 263",
+      "script": "src/exp832_14_15c_european_medical_astronomical_manuscript_8feature_matrix.py",
+      "parents": [
+        {
+          "exp_id": "Exp829",
+          "exp_num": 829,
           "relation": "synthesizes"
         }
       ],
@@ -39050,6 +39136,33 @@
       "target_num": 828,
       "relation": "derived_from",
       "note": "72 core Ring-2 stem operational catalog on orthogonal 2x2 plane: blind Odd->Even D1(V:a%) r=+0.9362 (p=3.5e-26) and (Pharma+HB)% r=+0.6616 (p=6.1e-10) with 100% stem-level D1/D2 orthogonality (r=+0.075, p=0.78)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp827",
+      "target": "Exp830",
+      "source_num": 827,
+      "target_num": 830,
+      "relation": "derived_from",
+      "note": "830-Exp Milestone final 1.56% (257-token) residual dissection: 88.7% (228/257) sit at Lev==1 from a 2-part wheel compound (vs 35.1% char-null, z=+22.47, p=0.0164), lifting 1-sheet 108-entry wheel reach to 99.82% (only 29 unexplained types) and @Lc Jars to 91.7% (96.9% hapax, 0/257 wf rep, p/f OR=14.87 p=6.5e-70)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp829",
+      "target": "Exp831",
+      "source_num": 829,
+      "target_num": 831,
+      "relation": "derived_from",
+      "note": "Astro f67-f70, f57v & Rosettes (<fRos>, n=509) on orthogonal 2x2 plane: Astro Labels (D1=78.6%), f57v (76.0%) & <fRos> (74.7%) share the Dry/Celestial pole & 81.6-92.8% <=L1 wheel reach, while Astro Rings flip to 49.0% D1 (Astro vs Cosmo+fRos D1 OR=0.66, p=1.85e-4)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp829",
+      "target": "Exp832",
+      "source_num": 829,
+      "target_num": 832,
+      "relation": "synthesizes",
+      "note": "8-feature quantitative confrontation vs 5 documented 14th-15th c. European manuscript traditions: York Barber-Surgeons Vademecum (5/8), Ramon Llull Ars Brevis (4/8), Nicholas of Lynn / John Somer (3/8), Macer Herbals (2/8), and ONLY their early-15c Hybrid Vademecum x Llullian Volvelle satisfies all 8/8",
       "evidence_source": "curated"
     }
   ]
