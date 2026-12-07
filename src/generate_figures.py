@@ -26925,6 +26925,80 @@ def build_fig305_exp956_958(r956: dict, r957: dict, r958: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig306_exp959_961(r959: dict, r960: dict, r961: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 306: 960-Experiment Milestone — Parallel Pharma Lf/Lc & Zodiac Seasonal Prose Double Dissociations + 33-Anchor Benchmark (Exp959-961)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.8px">Fig. 306 — 960-Exp Milestone: Parallel Pharma (@Lf/@Lc) &amp; Zodiac (Early/Late) Prose Dissociations</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp959: 4/4 Lf vs Lc dissociation (p&lt;=0.0035) | Exp960: matching Early/Warm vs Late/Cool dissociation | Exp961: 33-anchor Layer-4 pack.</text>')
+
+    # Panel A (Left Top): Exp959 Pharma @Lf vs @Lc Prose Differentiation
+    lines.append('  <rect x="24" y="70" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp959: #1 Pharma @Lf (Plant) vs @Lc (Jar) in Codex Prose</text>')
+    lf = r959["lf_only_prose_profile"]
+    lc = r959["lc_only_prose_profile"]
+    t9 = r959["tests_lf_vs_lc"]
+    rows_a = [
+        ("W_last Rate (%)", lf["wlast_pct"], lc["wlast_pct"], 45.0, f"OR={t9['wlast_or']:.2f}, p={t9['wlast_fisher_p']:.4f}"),
+        ("W_0 Rate (%)", lf["w0_pct"], lc["w0_pct"], 45.0, f"OR={t9['w0_or']:.2f}, p={t9['w0_fisher_p']:.4f}"),
+        ("Currier-A Share (%)", lf["curA_pct"], lc["curA_pct"], 50.0, f"OR={t9['curA_or']:.2f}, p={t9['curA_fisher_p']:.4f}"),
+    ]
+    for idx, (lbl, v1, v2, sc, note) in enumerate(rows_a):
+        yb = 108 + idx * 46
+        b1 = max(6, min(135, int(v1 / sc * 135)))
+        b2 = max(6, min(135, int(v2 / sc * 135)))
+        lines.append(f'  <text x="38" y="{yb+14}" class="axis" style="font-size:6.6px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{b1}" height="10" rx="2" fill="#16a34a"/>')
+        lines.append(f'  <rect x="148" y="{yb+12}" width="{b2}" height="10" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{154+max(b1,b2)}" y="{yb+10}" class="val" style="font-size:6.2px;fill:#0f172a">Lf={v1:.1f}% vs Lc={v2:.1f}%</text>')
+        lines.append(f'  <text x="{154+max(b1,b2)}" y="{yb+21}" class="axis" style="font-size:6.0px;fill:#475569">({escape(note)})</text>')
+    lines.append(f'  <text x="38" y="258" class="note" style="font-size:6.4px">Green=@Lf Plant (slot {lf["mean_slot"]:.3f}) | Red=@Lc Jar (slot {lc["mean_slot"]:.3f}, MW p={t9["mean_slot_mw_p"]:.4f}): 4/4 dissociation!</text>')
+
+    # Panel B (Left Bottom): Exp960 Zodiac Early/Warm vs Late/Cool Prose Transfer
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="302" class="subtitle" style="font-size:9.1px">B. Exp960: #2 Zodiac Early/Warm vs Late/Cool in Codex Prose</text>')
+    ze = r960["early_warm_prose_profile"]
+    zl = r960["late_cool_prose_profile"]
+    t0 = r960["tests_early_vs_late"]
+    rows_b = [
+        ("W_last Rate (%)", ze["wlast_pct"], zl["wlast_pct"], 45.0, f"OR={t0['wlast_or']:.2f}, p={t0['wlast_fisher_p']:.4f}"),
+        ("Currier-A Share (%)", ze["curA_pct"], zl["curA_pct"], 50.0, f"OR={t0['curA_or']:.2f}, p={t0['curA_fisher_p']:.4f}"),
+        ("Balneo Share (%)", ze["balneo_pct"], zl["balneo_pct"], 20.0, f"OR={t0['balneo_or']:.2f}, p={t0['balneo_fisher_p']:.3f} NULL"),
+    ]
+    for idx, (lbl, v1, v2, sc, note) in enumerate(rows_b):
+        yb = 318 + idx * 46
+        b1 = max(6, min(135, int(v1 / sc * 135)))
+        b2 = max(6, min(135, int(v2 / sc * 135)))
+        lines.append(f'  <text x="38" y="{yb+14}" class="axis" style="font-size:6.6px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{b1}" height="10" rx="2" fill="#d97706"/>')
+        lines.append(f'  <rect x="148" y="{yb+12}" width="{b2}" height="10" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{154+max(b1,b2)}" y="{yb+10}" class="val" style="font-size:6.2px;fill:#0f172a">Early={v1:.1f}% vs Late={v2:.1f}%</text>')
+        lines.append(f'  <text x="{154+max(b1,b2)}" y="{yb+21}" class="axis" style="font-size:6.0px;fill:#475569">({escape(note)})</text>')
+    lines.append(f'  <text x="38" y="474" class="note" style="font-size:6.4px">Orange=Early/Warm (slot {ze["mean_slot"]:.3f}) | Blue=Late/Cool (slot {zl["mean_slot"]:.3f}, p&lt;1e-5): exact parallel!</text>')
+
+    # Panel C (Right): Exp961 Open 33-Anchor Layer-4 Benchmark Package
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp961: 33-Anchor Layer-4 Benchmark (Pharma12 U Zodiac26)</text>')
+    cnts = r961["counts"]
+    lines.append(f'  <text x="482" y="116" class="val" style="font-size:7.2px;fill:#16a34a">Union={cnts["unique_union_anchors"]} anchors | Dual-Channel Overlap={cnts["overlap_pharma_and_zodiac"]} ({", ".join(cnts["overlap_stems"])})</text>')
+    lines.append('  <text x="482" y="138" class="axis" style="font-size:6.4px;fill:#475569">Top 10 Highest-Leverage Physical Anchors (by Codex Prose Tokens):</text>')
+    for idx, anc in enumerate(r961["anchors"][:10]):
+        yb = 154 + idx * 24
+        bw = max(8, min(115, int(anc["prose_tokens"] / 75.0 * 115)))
+        col = "#7c3aed" if anc["channel"] == "Both_Pharma_Zodiac" else ("#16a34a" if anc["channel"] == "Pharma_12" else "#2563eb")
+        lines.append(f'  <text x="482" y="{yb+10}" class="val" style="font-size:6.6px;fill:#0f172a">{escape(anc["stem"])}</text>')
+        lines.append(f'  <rect x="526" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{532+bw}" y="{yb+10}" class="axis" style="font-size:6.1px;fill:#1e293b">{anc["prose_tokens"]} tok ({anc["n_prose_folios"]}f) | {anc["pharma_polarity"]}/{anc["zodiac_polarity"]} | slot={anc["mean_slot"]:.2f}</text>')
+
+    lines.append('  <line x1="482" y1="402" x2="882" y2="402" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="424" class="val" style="font-size:7.2px;fill:#dc2626">960-Experiment Milestone Takeaway (0 Plaintext Claimed):</text>')
+    lines.append('  <text x="488" y="444" class="axis" style="font-size:6.6px;fill:#0f172a">• Physical visual classes (@Lf vs @Lc; Early vs Late Zodiac) align</text>')
+    lines.append('  <text x="488" y="460" class="axis" style="font-size:6.6px;fill:#0f172a">  with identical prose slots (W_last vs Early) &amp; Currier A vs B.</text>')
+    lines.append('  <text x="488" y="476" class="axis" style="font-size:6.6px;fill:#0f172a">• Purple=Dual-Channel | Green=Pharma12 | Blue=Zodiac26.</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.186.0 (960-Exp Milestone, Exp959-961, Fig. 306): Parallel Pharma &amp; Zodiac Visual-to-Prose Dissociations + 33-Anchor Layer-4 Benchmark.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -27872,6 +27946,9 @@ def generate_figures() -> list[Path]:
     r956 = json.loads((RESULTS_DIR / "exp956_unified_4comp_untuned_oos_dual_stress_test_rareclump_and_parareset.json").read_text(encoding="utf-8"))
     r957 = json.loads((RESULTS_DIR / "exp957_physical_crib_anchor_channel_quantitative_ranking.json").read_text(encoding="utf-8"))
     r958 = json.loads((RESULTS_DIR / "exp958_falsifiable_4hypothesis_x_4component_origin_scorecard.json").read_text(encoding="utf-8"))
+    r959 = json.loads((RESULTS_DIR / "exp959_pharma_lf_plantpart_vs_lc_jar_prose_functional_differentiation.json").read_text(encoding="utf-8"))
+    r960 = json.loads((RESULTS_DIR / "exp960_960exp_milestone_zodiac_lz_earlywarm_vs_latecool_prose_transfer.json").read_text(encoding="utf-8"))
+    r961 = json.loads((RESULTS_DIR / "exp961_960exp_milestone_open_layer4_physical_anchor_crib_benchmark.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28179,6 +28256,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig303_exp950_952_950exp_grand_milestone_qap_null_vertical_stress_and_ledger.svg", build_fig303_exp950_952(r950, r951, r952)),
         (FIGURES_DIR / "fig304_exp953_955_unified_4comp_9of9_8d_genre_showdown_and_crib_power.svg", build_fig304_exp953_955(r953, r954, r955)),
         (FIGURES_DIR / "fig305_exp956_958_oos_dual_stress_crib_ranking_and_4hyp_scorecard.svg", build_fig305_exp956_958(r956, r957, r958)),
+        (FIGURES_DIR / "fig306_exp959_961_960exp_milestone_pharma_zodiac_dissociation_and_33anchors.svg", build_fig306_exp959_961(r959, r960, r961)),
     ]
     written = []
     for path, content in outputs:

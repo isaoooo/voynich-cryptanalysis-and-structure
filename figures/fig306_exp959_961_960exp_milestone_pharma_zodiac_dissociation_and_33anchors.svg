@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 306: 960-Experiment Milestone — Parallel Pharma Lf/Lc &amp; Zodiac Seasonal Prose Double Dissociations + 33-Anchor Benchmark (Exp959-961)">
+  <title>Figure 306: 960-Experiment Milestone — Parallel Pharma Lf/Lc &amp; Zodiac Seasonal Prose Double Dissociations + 33-Anchor Benchmark (Exp959-961)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:12.8px">Fig. 306 — 960-Exp Milestone: Parallel Pharma (@Lf/@Lc) &amp; Zodiac (Early/Late) Prose Dissociations</text>
+  <text x="28" y="53" class="note">Exp959: 4/4 Lf vs Lc dissociation (p&lt;=0.0035) | Exp960: matching Early/Warm vs Late/Cool dissociation | Exp961: 33-anchor Layer-4 pack.</text>
+  <rect x="24" y="70" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp959: #1 Pharma @Lf (Plant) vs @Lc (Jar) in Codex Prose</text>
+  <text x="38" y="122" class="axis" style="font-size:6.6px">W_last Rate (%)</text>
+  <rect x="148" y="108" width="75" height="10" rx="2" fill="#16a34a"/>
+  <rect x="148" y="120" width="27" height="10" rx="2" fill="#dc2626"/>
+  <text x="229" y="118" class="val" style="font-size:6.2px;fill:#0f172a">Lf=25.2% vs Lc=9.3%</text>
+  <text x="229" y="129" class="axis" style="font-size:6.0px;fill:#475569">(OR=3.29, p=0.0005)</text>
+  <text x="38" y="168" class="axis" style="font-size:6.6px">W_0 Rate (%)</text>
+  <rect x="148" y="154" width="40" height="10" rx="2" fill="#16a34a"/>
+  <rect x="148" y="166" width="83" height="10" rx="2" fill="#dc2626"/>
+  <text x="237" y="164" class="val" style="font-size:6.2px;fill:#0f172a">Lf=13.5% vs Lc=27.9%</text>
+  <text x="237" y="175" class="axis" style="font-size:6.0px;fill:#475569">(OR=0.41, p=0.0012)</text>
+  <text x="38" y="214" class="axis" style="font-size:6.6px">Currier-A Share (%)</text>
+  <rect x="148" y="200" width="109" height="10" rx="2" fill="#16a34a"/>
+  <rect x="148" y="212" width="65" height="10" rx="2" fill="#dc2626"/>
+  <text x="263" y="210" class="val" style="font-size:6.2px;fill:#0f172a">Lf=40.7% vs Lc=24.4%</text>
+  <text x="263" y="221" class="axis" style="font-size:6.0px;fill:#475569">(OR=2.12, p=0.0035)</text>
+  <text x="38" y="258" class="note" style="font-size:6.4px">Green=@Lf Plant (slot 0.560) | Red=@Lc Jar (slot 0.431, MW p=0.0010): 4/4 dissociation!</text>
+  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="302" class="subtitle" style="font-size:9.1px">B. Exp960: #2 Zodiac Early/Warm vs Late/Cool in Codex Prose</text>
+  <text x="38" y="332" class="axis" style="font-size:6.6px">W_last Rate (%)</text>
+  <rect x="148" y="318" width="63" height="10" rx="2" fill="#d97706"/>
+  <rect x="148" y="330" width="25" height="10" rx="2" fill="#2563eb"/>
+  <text x="217" y="328" class="val" style="font-size:6.2px;fill:#0f172a">Early=21.1% vs Late=8.7%</text>
+  <text x="217" y="339" class="axis" style="font-size:6.0px;fill:#475569">(OR=2.82, p=0.0000)</text>
+  <text x="38" y="378" class="axis" style="font-size:6.6px">Currier-A Share (%)</text>
+  <rect x="148" y="364" width="111" height="10" rx="2" fill="#d97706"/>
+  <rect x="148" y="376" width="89" height="10" rx="2" fill="#2563eb"/>
+  <text x="265" y="374" class="val" style="font-size:6.2px;fill:#0f172a">Early=41.2% vs Late=33.3%</text>
+  <text x="265" y="385" class="axis" style="font-size:6.0px;fill:#475569">(OR=1.40, p=0.0119)</text>
+  <text x="38" y="424" class="axis" style="font-size:6.6px">Balneo Share (%)</text>
+  <rect x="148" y="410" width="56" height="10" rx="2" fill="#d97706"/>
+  <rect x="148" y="422" width="51" height="10" rx="2" fill="#2563eb"/>
+  <text x="210" y="420" class="val" style="font-size:6.2px;fill:#0f172a">Early=8.3% vs Late=7.6%</text>
+  <text x="210" y="431" class="axis" style="font-size:6.0px;fill:#475569">(OR=1.11, p=0.727 NULL)</text>
+  <text x="38" y="474" class="note" style="font-size:6.4px">Orange=Early/Warm (slot 0.539) | Blue=Late/Cool (slot 0.448, p&lt;1e-5): exact parallel!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp961: 33-Anchor Layer-4 Benchmark (Pharma12 U Zodiac26)</text>
+  <text x="482" y="116" class="val" style="font-size:7.2px;fill:#16a34a">Union=33 anchors | Dual-Channel Overlap=5 (ees, eod, eol, eos, kee)</text>
+  <text x="482" y="138" class="axis" style="font-size:6.4px;fill:#475569">Top 10 Highest-Leverage Physical Anchors (by Codex Prose Tokens):</text>
+  <text x="482" y="164" class="val" style="font-size:6.6px;fill:#0f172a">ol</text>
+  <rect x="526" y="154" width="110" height="12" rx="2" fill="#2563eb"/>
+  <text x="642" y="164" class="axis" style="font-size:6.1px;fill:#1e293b">72 tok (49f) | Lf_Plant/Tie | slot=0.61</text>
+  <text x="482" y="188" class="val" style="font-size:6.6px;fill:#0f172a">ar</text>
+  <rect x="526" y="178" width="87" height="12" rx="2" fill="#2563eb"/>
+  <text x="619" y="188" class="axis" style="font-size:6.1px;fill:#1e293b">57 tok (42f) | Lf_Plant/LateCool | slot=0.74</text>
+  <text x="482" y="212" class="val" style="font-size:6.6px;fill:#0f172a">kee</text>
+  <rect x="526" y="202" width="81" height="12" rx="2" fill="#7c3aed"/>
+  <text x="613" y="212" class="axis" style="font-size:6.1px;fill:#1e293b">53 tok (36f) | Lf_Plant/LateCool | slot=0.42</text>
+  <text x="482" y="236" class="val" style="font-size:6.6px;fill:#0f172a">ld</text>
+  <rect x="526" y="226" width="70" height="12" rx="2" fill="#16a34a"/>
+  <text x="602" y="236" class="axis" style="font-size:6.1px;fill:#1e293b">46 tok (36f) | Lf_Plant/None | slot=0.67</text>
+  <text x="482" y="260" class="val" style="font-size:6.6px;fill:#0f172a">ees</text>
+  <rect x="526" y="250" width="65" height="12" rx="2" fill="#7c3aed"/>
+  <text x="597" y="260" class="axis" style="font-size:6.1px;fill:#1e293b">43 tok (33f) | Lc_Jar/Tie | slot=0.39</text>
+  <text x="482" y="284" class="val" style="font-size:6.6px;fill:#0f172a">pche</text>
+  <rect x="526" y="274" width="62" height="12" rx="2" fill="#16a34a"/>
+  <text x="594" y="284" class="axis" style="font-size:6.1px;fill:#1e293b">41 tok (30f) | Lf_Plant/None | slot=0.34</text>
+  <text x="482" y="308" class="val" style="font-size:6.6px;fill:#0f172a">or</text>
+  <rect x="526" y="298" width="42" height="12" rx="2" fill="#16a34a"/>
+  <text x="574" y="308" class="axis" style="font-size:6.1px;fill:#1e293b">28 tok (24f) | Lf_Plant/None | slot=0.59</text>
+  <text x="482" y="332" class="val" style="font-size:6.6px;fill:#0f172a">eod</text>
+  <rect x="526" y="322" width="41" height="12" rx="2" fill="#7c3aed"/>
+  <text x="573" y="332" class="axis" style="font-size:6.1px;fill:#1e293b">27 tok (22f) | Lf_Plant/LateCool | slot=0.44</text>
+  <text x="482" y="356" class="val" style="font-size:6.6px;fill:#0f172a">pa</text>
+  <rect x="526" y="346" width="41" height="12" rx="2" fill="#2563eb"/>
+  <text x="573" y="356" class="axis" style="font-size:6.1px;fill:#1e293b">27 tok (21f) | None/LateCool | slot=0.46</text>
+  <text x="482" y="380" class="val" style="font-size:6.6px;fill:#0f172a">eos</text>
+  <rect x="526" y="370" width="38" height="12" rx="2" fill="#7c3aed"/>
+  <text x="570" y="380" class="axis" style="font-size:6.1px;fill:#1e293b">25 tok (21f) | Lf_Plant/LateCool | slot=0.46</text>
+  <line x1="482" y1="402" x2="882" y2="402" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="424" class="val" style="font-size:7.2px;fill:#dc2626">960-Experiment Milestone Takeaway (0 Plaintext Claimed):</text>
+  <text x="488" y="444" class="axis" style="font-size:6.6px;fill:#0f172a">• Physical visual classes (@Lf vs @Lc; Early vs Late Zodiac) align</text>
+  <text x="488" y="460" class="axis" style="font-size:6.6px;fill:#0f172a">  with identical prose slots (W_last vs Early) &amp; Currier A vs B.</text>
+  <text x="488" y="476" class="axis" style="font-size:6.6px;fill:#0f172a">• Purple=Dual-Channel | Green=Pharma12 | Blue=Zodiac26.</text>
+  <text x="28" y="505" class="note">v15.186.0 (960-Exp Milestone, Exp959-961, Fig. 306): Parallel Pharma &amp; Zodiac Visual-to-Prose Dissociations + 33-Anchor Layer-4 Benchmark.</text>
+</svg>

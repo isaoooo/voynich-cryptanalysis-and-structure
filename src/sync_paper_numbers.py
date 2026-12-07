@@ -836,6 +836,9 @@ def sync_paper_numbers() -> Path:
     r956 = load("exp956_unified_4comp_untuned_oos_dual_stress_test_rareclump_and_parareset.json")
     r957 = load("exp957_physical_crib_anchor_channel_quantitative_ranking.json")
     r958 = load("exp958_falsifiable_4hypothesis_x_4component_origin_scorecard.json")
+    r959 = load("exp959_pharma_lf_plantpart_vs_lc_jar_prose_functional_differentiation.json")
+    r960 = load("exp960_960exp_milestone_zodiac_lz_earlywarm_vs_latecool_prose_transfer.json")
+    r961 = load("exp961_960exp_milestone_open_layer4_physical_anchor_crib_benchmark.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1839,6 +1842,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineFiveSixOosRareOr}}{{{r956['oos1_rare_to_rare_clumping']['model_4comp']['rare_to_rare_or']:.3f}}}",
         f"\\newcommand{{\\ExpNineFiveSevenPharmaUtil}}{{{r957['ranked_channels'][0]['crib_utility_index']:.1f}}}",
         f"\\newcommand{{\\ExpNineFiveEightPlaintext}}{{{r958['historical_plaintext_words_claimed']}}}",
+        f"\\newcommand{{\\ExpNineFiveNineLfWlastOr}}{{{r959['tests_lf_vs_lc']['wlast_or']:.2f}}}",
+        f"\\newcommand{{\\ExpNineSixZeroZodWlastOr}}{{{r960['tests_early_vs_late']['wlast_or']:.2f}}}",
+        f"\\newcommand{{\\ExpNineSixOneUnionAnchors}}{{{r961['counts']['unique_union_anchors']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

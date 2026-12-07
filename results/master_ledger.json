@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 958,
+  "n_experiments_indexed": 961,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -26779,6 +26779,92 @@
       "status_reason": "Falsification / elimination test",
       "title": "Exp958_Falsifiable_4Hypothesis_x_4Component_Origin_Scorecard",
       "headline": "Exp958 ([Hole L3-1 / L4-2]): Falsifiable 4-Hypothesis x 4-Component Origin Scorecard — Synthesizing Exp881-Exp957 Without Inflation",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 959,
+      "exp_id": "Exp959",
+      "script": "src/exp959_pharma_lf_plantpart_vs_lc_jar_prose_functional_differentiation.py",
+      "result_json": "results/exp959_pharma_lf_plantpart_vs_lc_jar_prose_functional_differentiation.json",
+      "figure": "Fig. 306",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp959_Pharma_Lf_PlantPart_vs_Lc_Jar_Prose_Functional_Differentiation",
+      "headline": "Exp959 ([Hole L2-1 / L4-2]): #1 Priority Crib Channel Anatomy — Pharma @Lf (Plant-Part) vs @Lc (Jar/Container) Functional Differentiation in Codex Prose",
+      "fdr_tests": [
+        {
+          "test_id": "exp959_pharma_lf_vs_lc_prose_slot_mw",
+          "role": "positive_claim",
+          "raw_p": 0.001,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp959_pharma_lf_vs_lc_wlast_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.00049,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp959_pharma_lf_vs_lc_curA_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.003546,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 960,
+      "exp_id": "Exp960",
+      "script": "src/exp960_960exp_milestone_zodiac_lz_earlywarm_vs_latecool_prose_transfer.py",
+      "result_json": "results/exp960_960exp_milestone_zodiac_lz_earlywarm_vs_latecool_prose_transfer.json",
+      "figure": "Fig. 306",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp960_960Exp_Milestone_Zodiac_Lz_EarlyWarm_vs_LateCool_Prose_Transfer",
+      "headline": "Exp960 ([960-Experiment Milestone — Hole L2-3 / L4-2]): #2 Priority Crib Channel Anatomy — Zodiac 12-Month @Lz Rare Labels: Early/Warm vs Late/Cool",
+      "fdr_tests": [
+        {
+          "test_id": "exp960_zodiac_early_vs_late_wlast_fisher",
+          "role": "positive_claim",
+          "raw_p": 1e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp960_zodiac_early_vs_late_curA_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.01191,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp960_zodiac_early_vs_late_balneo_null",
+          "role": "null_control",
+          "raw_p": 0.727,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 961,
+      "exp_id": "Exp961",
+      "script": "src/exp961_960exp_milestone_open_layer4_physical_anchor_crib_benchmark.py",
+      "result_json": "results/exp961_960exp_milestone_open_layer4_physical_anchor_crib_benchmark.json",
+      "figure": "Fig. 306",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp961_960Exp_Milestone_Open_Layer4_Physical_Anchor_Crib_Benchmark",
+      "headline": "Exp961 ([960-Experiment Milestone — Hole L4-2]): Open 38-Anchor Layer-4 External Crib Verification Benchmark (`#1 Pharma 12` + `#2 Zodiac 26`)",
       "fdr_tests": []
     }
   ]

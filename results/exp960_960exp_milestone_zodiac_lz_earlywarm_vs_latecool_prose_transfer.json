@@ -1,0 +1,42 @@
+{
+  "experiment": "Exp960_960Exp_Milestone_Zodiac_Lz_EarlyWarm_vs_LateCool_Prose_Transfer",
+  "overlap_summary": {
+    "early_only_in_prose": 40,
+    "late_only_in_prose": 34,
+    "shared_early_and_late": 8
+  },
+  "early_warm_prose_profile": {
+    "n_stems_in_prose": 40,
+    "n_prose_tokens": 455,
+    "mean_slot": 0.5386,
+    "w0_pct": 18.68,
+    "wlast_pct": 21.1,
+    "curA_pct": 41.22,
+    "herbal_pct": 39.34,
+    "balneo_pct": 8.35,
+    "stars_pct": 33.85
+  },
+  "late_cool_prose_profile": {
+    "n_stems_in_prose": 34,
+    "n_prose_tokens": 566,
+    "mean_slot": 0.4479,
+    "w0_pct": 15.9,
+    "wlast_pct": 8.66,
+    "curA_pct": 33.33,
+    "herbal_pct": 30.57,
+    "balneo_pct": 7.6,
+    "stars_pct": 39.22
+  },
+  "tests_early_vs_late": {
+    "mean_slot_mw_p": 4e-05,
+    "w0_or": 1.215,
+    "w0_fisher_p": 0.24356,
+    "wlast_or": 2.821,
+    "wlast_fisher_p": 0.0,
+    "curA_or": 1.402,
+    "curA_fisher_p": 0.01191,
+    "balneo_or": 1.108,
+    "balneo_fisher_p": 0.727
+  },
+  "historical_plaintext_words_claimed": 0
+}

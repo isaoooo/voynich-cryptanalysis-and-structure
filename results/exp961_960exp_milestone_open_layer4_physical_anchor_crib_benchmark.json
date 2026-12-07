@@ -1,0 +1,741 @@
+{
+  "experiment": "Exp961_960Exp_Milestone_Open_Layer4_Physical_Anchor_Crib_Benchmark",
+  "counts": {
+    "pharma12": 12,
+    "zodiac26": 26,
+    "overlap_pharma_and_zodiac": 5,
+    "overlap_stems": [
+      "ees",
+      "eod",
+      "eol",
+      "eos",
+      "kee"
+    ],
+    "unique_union_anchors": 33
+  },
+  "anchors": [
+    {
+      "stem": "ol",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "Tie",
+      "prose_tokens": 72,
+      "n_prose_folios": 49,
+      "n_prose_sections": 6,
+      "curA_pct": 51.4,
+      "mean_slot": 0.607,
+      "w0_pct": 5.6,
+      "wlast_pct": 26.4,
+      "top3_surface_forms": [
+        "sholdy",
+        "otoldy",
+        "okoldy"
+      ],
+      "top3_anchor_cooc": [
+        "ld",
+        "ar",
+        "pche"
+      ]
+    },
+    {
+      "stem": "ar",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "LateCool",
+      "prose_tokens": 57,
+      "n_prose_folios": 42,
+      "n_prose_sections": 6,
+      "curA_pct": 25.0,
+      "mean_slot": 0.744,
+      "w0_pct": 8.8,
+      "wlast_pct": 49.1,
+      "top3_surface_forms": [
+        "okary",
+        "sary",
+        "chary"
+      ],
+      "top3_anchor_cooc": [
+        "ol",
+        "ees",
+        "pche"
+      ]
+    },
+    {
+      "stem": "kee",
+      "channel": "Both_Pharma_Zodiac",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "LateCool",
+      "prose_tokens": 53,
+      "n_prose_folios": 36,
+      "n_prose_sections": 6,
+      "curA_pct": 39.6,
+      "mean_slot": 0.422,
+      "w0_pct": 13.2,
+      "wlast_pct": 1.9,
+      "top3_surface_forms": [
+        "keeol",
+        "ykeeol",
+        "keeor"
+      ],
+      "top3_anchor_cooc": [
+        "ol",
+        "pche",
+        "ees"
+      ]
+    },
+    {
+      "stem": "ld",
+      "channel": "Pharma_12",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "None",
+      "prose_tokens": 46,
+      "n_prose_folios": 36,
+      "n_prose_sections": 6,
+      "curA_pct": 37.8,
+      "mean_slot": 0.666,
+      "w0_pct": 2.2,
+      "wlast_pct": 30.4,
+      "top3_surface_forms": [
+        "oldar",
+        "ldar",
+        "ald"
+      ],
+      "top3_anchor_cooc": [
+        "ol",
+        "ar",
+        "kee"
+      ]
+    },
+    {
+      "stem": "ees",
+      "channel": "Both_Pharma_Zodiac",
+      "pharma_polarity": "Lc_Jar",
+      "zodiac_polarity": "Tie",
+      "prose_tokens": 43,
+      "n_prose_folios": 33,
+      "n_prose_sections": 6,
+      "curA_pct": 23.3,
+      "mean_slot": 0.393,
+      "w0_pct": 25.6,
+      "wlast_pct": 2.3,
+      "top3_surface_forms": [
+        "oees",
+        "okees",
+        "qokees"
+      ],
+      "top3_anchor_cooc": [
+        "ar",
+        "ol",
+        "kee"
+      ]
+    },
+    {
+      "stem": "pche",
+      "channel": "Pharma_12",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "None",
+      "prose_tokens": 41,
+      "n_prose_folios": 30,
+      "n_prose_sections": 6,
+      "curA_pct": 26.8,
+      "mean_slot": 0.345,
+      "w0_pct": 36.6,
+      "wlast_pct": 4.9,
+      "top3_surface_forms": [
+        "pcheol",
+        "opcheol",
+        "pcheor"
+      ],
+      "top3_anchor_cooc": [
+        "ol",
+        "kee",
+        "ar"
+      ]
+    },
+    {
+      "stem": "or",
+      "channel": "Pharma_12",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "None",
+      "prose_tokens": 28,
+      "n_prose_folios": 24,
+      "n_prose_sections": 6,
+      "curA_pct": 78.6,
+      "mean_slot": 0.589,
+      "w0_pct": 25.0,
+      "wlast_pct": 39.3,
+      "top3_surface_forms": [
+        "shory",
+        "dory",
+        "cheory"
+      ],
+      "top3_anchor_cooc": [
+        "ol",
+        "kee",
+        "ock"
+      ]
+    },
+    {
+      "stem": "eod",
+      "channel": "Both_Pharma_Zodiac",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "LateCool",
+      "prose_tokens": 27,
+      "n_prose_folios": 22,
+      "n_prose_sections": 3,
+      "curA_pct": 44.4,
+      "mean_slot": 0.444,
+      "w0_pct": 11.1,
+      "wlast_pct": 3.7,
+      "top3_surface_forms": [
+        "qokeod",
+        "oteodar",
+        "oteod"
+      ],
+      "top3_anchor_cooc": [
+        "kee",
+        "ock",
+        "ar"
+      ]
+    },
+    {
+      "stem": "pa",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "LateCool",
+      "prose_tokens": 27,
+      "n_prose_folios": 21,
+      "n_prose_sections": 6,
+      "curA_pct": 23.1,
+      "mean_slot": 0.459,
+      "w0_pct": 25.9,
+      "wlast_pct": 11.1,
+      "top3_surface_forms": [
+        "opaiin",
+        "paiin",
+        "qopaiin"
+      ],
+      "top3_anchor_cooc": [
+        "ol",
+        "ar",
+        "kee"
+      ]
+    },
+    {
+      "stem": "eos",
+      "channel": "Both_Pharma_Zodiac",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "LateCool",
+      "prose_tokens": 25,
+      "n_prose_folios": 21,
+      "n_prose_sections": 5,
+      "curA_pct": 50.0,
+      "mean_slot": 0.462,
+      "w0_pct": 8.0,
+      "wlast_pct": 4.0,
+      "top3_surface_forms": [
+        "oteos",
+        "cheeos",
+        "qokeos"
+      ],
+      "top3_anchor_cooc": [
+        "ld",
+        "ar",
+        "kee"
+      ]
+    },
+    {
+      "stem": "ock",
+      "channel": "Pharma_12",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "None",
+      "prose_tokens": 25,
+      "n_prose_folios": 21,
+      "n_prose_sections": 4,
+      "curA_pct": 64.0,
+      "mean_slot": 0.501,
+      "w0_pct": 8.0,
+      "wlast_pct": 0.0,
+      "top3_surface_forms": [
+        "cheockhy",
+        "shockhy",
+        "sheockhey"
+      ],
+      "top3_anchor_cooc": [
+        "kee",
+        "ol",
+        "eod"
+      ]
+    },
+    {
+      "stem": "kam",
+      "channel": "Pharma_12",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "None",
+      "prose_tokens": 19,
+      "n_prose_folios": 18,
+      "n_prose_sections": 4,
+      "curA_pct": 42.1,
+      "mean_slot": 0.799,
+      "w0_pct": 5.3,
+      "wlast_pct": 63.2,
+      "top3_surface_forms": [
+        "kam",
+        "ykam",
+        "shekam"
+      ],
+      "top3_anchor_cooc": [
+        "ar",
+        "ld",
+        "ol"
+      ]
+    },
+    {
+      "stem": "ols",
+      "channel": "Pharma_12",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 17,
+      "n_prose_folios": 17,
+      "n_prose_sections": 5,
+      "curA_pct": 58.8,
+      "mean_slot": 0.668,
+      "w0_pct": 5.9,
+      "wlast_pct": 29.4,
+      "top3_surface_forms": [
+        "sols",
+        "sheols",
+        "solshey"
+      ],
+      "top3_anchor_cooc": [
+        "ar",
+        "ol",
+        "pche"
+      ]
+    },
+    {
+      "stem": "eeos",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "LateCool",
+      "prose_tokens": 13,
+      "n_prose_folios": 10,
+      "n_prose_sections": 4,
+      "curA_pct": 41.7,
+      "mean_slot": 0.391,
+      "w0_pct": 7.7,
+      "wlast_pct": 15.4,
+      "top3_surface_forms": [
+        "oteeos",
+        "okeeos",
+        "qokeeos"
+      ],
+      "top3_anchor_cooc": [
+        "ar",
+        "eos",
+        "ld"
+      ]
+    },
+    {
+      "stem": "aram",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "Lf+Lc",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 12,
+      "n_prose_folios": 8,
+      "n_prose_sections": 2,
+      "curA_pct": 8.3,
+      "mean_slot": 0.856,
+      "w0_pct": 8.3,
+      "wlast_pct": 75.0,
+      "top3_surface_forms": [
+        "otaram",
+        "sharam",
+        "charam"
+      ],
+      "top3_anchor_cooc": [
+        "ar",
+        "kee",
+        "ees"
+      ]
+    },
+    {
+      "stem": "cfh",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "LateCool",
+      "prose_tokens": 11,
+      "n_prose_folios": 11,
+      "n_prose_sections": 3,
+      "curA_pct": 36.4,
+      "mean_slot": 0.544,
+      "w0_pct": 0.0,
+      "wlast_pct": 9.1,
+      "top3_surface_forms": [
+        "chcfhhy",
+        "chcfhal",
+        "chcfhdy"
+      ],
+      "top3_anchor_cooc": [
+        "ar",
+        "ees",
+        "ols"
+      ]
+    },
+    {
+      "stem": "eol",
+      "channel": "Both_Pharma_Zodiac",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "LateCool",
+      "prose_tokens": 11,
+      "n_prose_folios": 10,
+      "n_prose_sections": 5,
+      "curA_pct": 36.4,
+      "mean_slot": 0.582,
+      "w0_pct": 0.0,
+      "wlast_pct": 18.2,
+      "top3_surface_forms": [
+        "okeoly",
+        "sheeoly",
+        "oteoly"
+      ],
+      "top3_anchor_cooc": [
+        "ol",
+        "ock",
+        "ols"
+      ]
+    },
+    {
+      "stem": "ral",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 11,
+      "n_prose_folios": 11,
+      "n_prose_sections": 5,
+      "curA_pct": 30.0,
+      "mean_slot": 0.722,
+      "w0_pct": 0.0,
+      "wlast_pct": 27.3,
+      "top3_surface_forms": [
+        "raly",
+        "oraly",
+        "choraly"
+      ],
+      "top3_anchor_cooc": [
+        "ar",
+        "kee",
+        "kam"
+      ]
+    },
+    {
+      "stem": "ald",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 9,
+      "n_prose_folios": 9,
+      "n_prose_sections": 3,
+      "curA_pct": 37.5,
+      "mean_slot": 0.766,
+      "w0_pct": 0.0,
+      "wlast_pct": 55.6,
+      "top3_surface_forms": [
+        "otaldal",
+        "chald",
+        "qokaldar"
+      ],
+      "top3_anchor_cooc": [
+        "ld",
+        "kee",
+        "ol"
+      ]
+    },
+    {
+      "stem": "als",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 9,
+      "n_prose_folios": 8,
+      "n_prose_sections": 5,
+      "curA_pct": 50.0,
+      "mean_slot": 0.721,
+      "w0_pct": 0.0,
+      "wlast_pct": 33.3,
+      "top3_surface_forms": [
+        "chals",
+        "qokals",
+        "otals"
+      ],
+      "top3_anchor_cooc": [
+        "ar",
+        "ols",
+        "eeos"
+      ]
+    },
+    {
+      "stem": "lal",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "Tie",
+      "prose_tokens": 9,
+      "n_prose_folios": 6,
+      "n_prose_sections": 3,
+      "curA_pct": 66.7,
+      "mean_slot": 0.785,
+      "w0_pct": 0.0,
+      "wlast_pct": 44.4,
+      "top3_surface_forms": [
+        "olaly",
+        "olaldy",
+        "cholaly"
+      ],
+      "top3_anchor_cooc": [
+        "ol",
+        "ock",
+        "ar"
+      ]
+    },
+    {
+      "stem": "pal",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 6,
+      "n_prose_folios": 6,
+      "n_prose_sections": 3,
+      "curA_pct": 0.0,
+      "mean_slot": 0.685,
+      "w0_pct": 16.7,
+      "wlast_pct": 33.3,
+      "top3_surface_forms": [
+        "opaldy",
+        "opaly",
+        "qopalor"
+      ],
+      "top3_anchor_cooc": [
+        "kee",
+        "pche",
+        "ar"
+      ]
+    },
+    {
+      "stem": "eeoda",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "Tie",
+      "prose_tokens": 5,
+      "n_prose_folios": 4,
+      "n_prose_sections": 3,
+      "curA_pct": 20.0,
+      "mean_slot": 0.468,
+      "w0_pct": 20.0,
+      "wlast_pct": 0.0,
+      "top3_surface_forms": [
+        "qokeeodaiin",
+        "eeodaiin",
+        "okeeodaiin"
+      ],
+      "top3_anchor_cooc": [
+        "pche",
+        "ar",
+        "ol"
+      ]
+    },
+    {
+      "stem": "rar",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 5,
+      "n_prose_folios": 5,
+      "n_prose_sections": 2,
+      "curA_pct": 40.0,
+      "mean_slot": 0.717,
+      "w0_pct": 0.0,
+      "wlast_pct": 40.0,
+      "top3_surface_forms": [
+        "rary",
+        "arary",
+        "orarol"
+      ],
+      "top3_anchor_cooc": [
+        "ar",
+        "ol",
+        "aram"
+      ]
+    },
+    {
+      "stem": "ala",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 3,
+      "n_prose_folios": 3,
+      "n_prose_sections": 2,
+      "curA_pct": 0.0,
+      "mean_slot": 0.877,
+      "w0_pct": 0.0,
+      "wlast_pct": 0.0,
+      "top3_surface_forms": [
+        "otalaiin",
+        "okalaiin"
+      ],
+      "top3_anchor_cooc": [
+        "als",
+        "ar",
+        "pche"
+      ]
+    },
+    {
+      "stem": "alam",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 3,
+      "n_prose_folios": 3,
+      "n_prose_sections": 2,
+      "curA_pct": 33.3,
+      "mean_slot": 0.722,
+      "w0_pct": 0.0,
+      "wlast_pct": 66.7,
+      "top3_surface_forms": [
+        "qokalam",
+        "otalam",
+        "okalam"
+      ],
+      "top3_anchor_cooc": [
+        "ar",
+        "ld",
+        "kam"
+      ]
+    },
+    {
+      "stem": "oldam",
+      "channel": "Pharma_12",
+      "pharma_polarity": "Lf_Plant",
+      "zodiac_polarity": "None",
+      "prose_tokens": 3,
+      "n_prose_folios": 3,
+      "n_prose_sections": 3,
+      "curA_pct": 66.7,
+      "mean_slot": 0.583,
+      "w0_pct": 0.0,
+      "wlast_pct": 33.3,
+      "top3_surface_forms": [
+        "sheoldam",
+        "soldam",
+        "doldam"
+      ],
+      "top3_anchor_cooc": [
+        "ols",
+        "kee",
+        "pche"
+      ]
+    },
+    {
+      "stem": "eal",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 1,
+      "n_prose_folios": 1,
+      "n_prose_sections": 1,
+      "curA_pct": 0.0,
+      "mean_slot": 0.545,
+      "w0_pct": 0.0,
+      "wlast_pct": 0.0,
+      "top3_surface_forms": [
+        "qokealdy"
+      ],
+      "top3_anchor_cooc": [
+        "ar",
+        "pche",
+        "ols"
+      ]
+    },
+    {
+      "stem": "eeol",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "LateCool",
+      "prose_tokens": 1,
+      "n_prose_folios": 1,
+      "n_prose_sections": 1,
+      "curA_pct": 0.0,
+      "mean_slot": 0.2,
+      "w0_pct": 0.0,
+      "wlast_pct": 0.0,
+      "top3_surface_forms": [
+        "okeeoly"
+      ],
+      "top3_anchor_cooc": [
+        "ar",
+        "pche",
+        "aram"
+      ]
+    },
+    {
+      "stem": "aral",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 0,
+      "n_prose_folios": 0,
+      "n_prose_sections": 0,
+      "curA_pct": 0.0,
+      "mean_slot": 0.0,
+      "w0_pct": 0.0,
+      "wlast_pct": 0.0,
+      "top3_surface_forms": [],
+      "top3_anchor_cooc": []
+    },
+    {
+      "stem": "eedy",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "LateCool",
+      "prose_tokens": 0,
+      "n_prose_folios": 0,
+      "n_prose_sections": 0,
+      "curA_pct": 0.0,
+      "mean_slot": 0.0,
+      "w0_pct": 0.0,
+      "wlast_pct": 0.0,
+      "top3_surface_forms": [],
+      "top3_anchor_cooc": []
+    },
+    {
+      "stem": "eoal",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 0,
+      "n_prose_folios": 0,
+      "n_prose_sections": 0,
+      "curA_pct": 0.0,
+      "mean_slot": 0.0,
+      "w0_pct": 0.0,
+      "wlast_pct": 0.0,
+      "top3_surface_forms": [],
+      "top3_anchor_cooc": []
+    },
+    {
+      "stem": "lals",
+      "channel": "Zodiac_26",
+      "pharma_polarity": "None",
+      "zodiac_polarity": "EarlyWarm",
+      "prose_tokens": 0,
+      "n_prose_folios": 0,
+      "n_prose_sections": 0,
+      "curA_pct": 0.0,
+      "mean_slot": 0.0,
+      "w0_pct": 0.0,
+      "wlast_pct": 0.0,
+      "top3_surface_forms": [],
+      "top3_anchor_cooc": []
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

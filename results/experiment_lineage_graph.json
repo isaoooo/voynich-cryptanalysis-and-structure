@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 958,
-  "n_edges": 1430,
+  "n_nodes": 961,
+  "n_edges": 1438,
   "status_counts": {
     "refuted": 48,
-    "supported": 809,
+    "supported": 812,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1105,
+    "derived_from": 1109,
     "refutes": 22,
-    "synthesizes": 257,
+    "synthesizes": 261,
     "narrows": 46
   },
   "theme_labels_ja": {
@@ -30243,6 +30243,11 @@
           "exp_id": "Exp957",
           "exp_num": 957,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp959",
+          "exp_num": 959,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32462,6 +32467,11 @@
           "exp_id": "Exp958",
           "exp_num": 958,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -32545,6 +32555,21 @@
           "exp_id": "Exp958",
           "exp_num": 958,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp959",
+          "exp_num": 959,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp960",
+          "exp_num": 960,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -32591,6 +32616,117 @@
         {
           "exp_id": "Exp957",
           "exp_num": 957,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp959",
+      "exp_num": 959,
+      "title": "Exp959_Pharma_Lf_PlantPart_vs_Lc_Jar_Prose_Functional_Differentiation",
+      "headline": "Exp959 ([Hole L2-1 / L4-2]): #1 Priority Crib Channel Anatomy — Pharma @Lf (Plant-Part) vs @Lc (Jar/Container) Functional Differentiation in Codex Prose",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 306",
+      "script": "src/exp959_pharma_lf_plantpart_vs_lc_jar_prose_functional_differentiation.py",
+      "parents": [
+        {
+          "exp_id": "Exp887",
+          "exp_num": 887,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp957",
+          "exp_num": 957,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp960",
+          "exp_num": 960,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp960",
+      "exp_num": 960,
+      "title": "Exp960_960Exp_Milestone_Zodiac_Lz_EarlyWarm_vs_LateCool_Prose_Transfer",
+      "headline": "Exp960 ([960-Experiment Milestone — Hole L2-3 / L4-2]): #2 Priority Crib Channel Anatomy — Zodiac 12-Month @Lz Rare Labels: Early/Warm vs Late/Cool",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 306",
+      "script": "src/exp960_960exp_milestone_zodiac_lz_earlywarm_vs_latecool_prose_transfer.py",
+      "parents": [
+        {
+          "exp_id": "Exp957",
+          "exp_num": 957,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp959",
+          "exp_num": 959,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp961",
+      "exp_num": 961,
+      "title": "Exp961_960Exp_Milestone_Open_Layer4_Physical_Anchor_Crib_Benchmark",
+      "headline": "Exp961 ([960-Experiment Milestone — Hole L4-2]): Open 38-Anchor Layer-4 External Crib Verification Benchmark (`#1 Pharma 12` + `#2 Zodiac 26`)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 306",
+      "script": "src/exp961_960exp_milestone_open_layer4_physical_anchor_crib_benchmark.py",
+      "parents": [
+        {
+          "exp_id": "Exp955",
+          "exp_num": 955,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp957",
+          "exp_num": 957,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp959",
+          "exp_num": 959,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp960",
+          "exp_num": 960,
           "relation": "synthesizes"
         }
       ],
@@ -44650,6 +44786,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp887",
+      "target": "Exp959",
+      "source_num": 887,
+      "target_num": 959,
+      "relation": "derived_from",
+      "note": "Cited in Exp959 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp888",
       "target": "Exp890",
       "source_num": 888,
@@ -45451,6 +45596,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp955",
+      "target": "Exp961",
+      "source_num": 955,
+      "target_num": 961,
+      "relation": "synthesizes",
+      "note": "Cited in Exp961 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp956",
       "target": "Exp958",
       "source_num": 956,
@@ -45466,6 +45620,60 @@
       "target_num": 958,
       "relation": "synthesizes",
       "note": "Cited in Exp958 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp957",
+      "target": "Exp959",
+      "source_num": 957,
+      "target_num": 959,
+      "relation": "derived_from",
+      "note": "[Hole L2-1/L4-2] Pharma @Lf (Plant-Part) vs @Lc (Jar) 4/4 double dissociation in codex prose: Lf->W_last 25.2% (OR=3.29 p=0.0005) & CurA 40.7% (p=0.0035) vs Lc->W_0 27.9% (p=0.0012) & early slot 0.431 (p=0.0010)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp957",
+      "target": "Exp960",
+      "source_num": 957,
+      "target_num": 960,
+      "relation": "derived_from",
+      "note": "[960-Exp Milestone] Zodiac @Lz Early/Warm vs Late/Cool replicates exact same prose dissociation: Early/Warm->W_last 21.1% (OR=2.82 p<1e-5) & CurA 41.2% (p=0.0119) vs Late/Cool->early slot 0.448 (Balneo NULL p=0.727)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp957",
+      "target": "Exp961",
+      "source_num": 957,
+      "target_num": 961,
+      "relation": "synthesizes",
+      "note": "Cited in Exp961 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp959",
+      "target": "Exp960",
+      "source_num": 959,
+      "target_num": 960,
+      "relation": "derived_from",
+      "note": "Cited in Exp960 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp959",
+      "target": "Exp961",
+      "source_num": 959,
+      "target_num": 961,
+      "relation": "synthesizes",
+      "note": "[960-Exp Milestone] Freezes Open 33-Anchor Layer-4 External Crib Benchmark (Pharma12 U Zodiac26, 5 dual-channel overlap stems: ees/eod/eol/eos/kee; 0 historical plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp960",
+      "target": "Exp961",
+      "source_num": 960,
+      "target_num": 961,
+      "relation": "synthesizes",
+      "note": "Cited in Exp961 docstring",
       "evidence_source": "docstring"
     }
   ]

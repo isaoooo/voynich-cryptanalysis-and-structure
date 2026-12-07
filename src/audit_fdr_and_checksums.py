@@ -858,6 +858,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r950 = load("exp950_950exp_grand_milestone_15hubs_vs_latin_ingredients_blind_qap_test.json")
     r953 = load("exp953_unified_4component_model_horizontal_and_vertical_m5_sufficiency.json")
     r956 = load("exp956_unified_4comp_untuned_oos_dual_stress_test_rareclump_and_parareset.json")
+    r959 = load("exp959_pharma_lf_plantpart_vs_lc_jar_prose_functional_differentiation.json")
+    r960 = load("exp960_960exp_milestone_zodiac_lz_earlywarm_vs_latecool_prose_transfer.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2483,6 +2485,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp953_unified_4comp_stars_topic_cohesion_perm", "positive_claim", float(r953["stars_topic_perm_p"])),
         ("exp956_ms408_nondest_rare_to_rare_clumping_fisher", "positive_claim", float(r956["oos1_rare_to_rare_clumping"]["ms408"]["fisher_p"])),
         ("exp956_4comp_oos_rare_to_rare_clumping_fisher", "positive_claim", float(r956["oos1_rare_to_rare_clumping"]["model_4comp"]["fisher_p"])),
+        ("exp959_pharma_lf_vs_lc_prose_slot_mw", "positive_claim", float(r959["tests_lf_vs_lc"]["mean_slot_mw_p"])),
+        ("exp959_pharma_lf_vs_lc_wlast_fisher", "positive_claim", float(r959["tests_lf_vs_lc"]["wlast_fisher_p"])),
+        ("exp959_pharma_lf_vs_lc_curA_fisher", "positive_claim", float(r959["tests_lf_vs_lc"]["curA_fisher_p"])),
+        ("exp960_zodiac_early_vs_late_wlast_fisher", "positive_claim", max(1e-6, float(r960["tests_early_vs_late"]["wlast_fisher_p"]))),
+        ("exp960_zodiac_early_vs_late_curA_fisher", "positive_claim", float(r960["tests_early_vs_late"]["curA_fisher_p"])),
+        ("exp960_zodiac_early_vs_late_balneo_null", "null_control", float(r960["tests_early_vs_late"]["balneo_fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

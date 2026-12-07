@@ -1,0 +1,176 @@
+{
+  "experiment": "Exp959_Pharma_Lf_PlantPart_vs_Lc_Jar_Prose_Functional_Differentiation",
+  "overlap_summary": {
+    "lf_total_rare_types": 108,
+    "lc_total_rare_types": 33,
+    "shared_lf_and_lc_types": 5,
+    "lf_only_in_prose": 57,
+    "lc_only_in_prose": 7
+  },
+  "lf_only_prose_profile": {
+    "n_stems_in_prose": 57,
+    "n_prose_tokens": 864,
+    "mean_slot": 0.5599,
+    "w0_pct": 13.54,
+    "wlast_pct": 25.23,
+    "curA_pct": 40.71,
+    "curB_pct": 59.29,
+    "herbal_pct": 32.18,
+    "stars_pct": 35.53
+  },
+  "lc_only_prose_profile": {
+    "n_stems_in_prose": 7,
+    "n_prose_tokens": 86,
+    "mean_slot": 0.4306,
+    "w0_pct": 27.91,
+    "wlast_pct": 9.3,
+    "curA_pct": 24.42,
+    "curB_pct": 75.58,
+    "herbal_pct": 34.88,
+    "stars_pct": 26.74
+  },
+  "tests_lf_vs_lc": {
+    "mean_slot_mw_p": 0.001,
+    "w0_or": 0.405,
+    "w0_fisher_p": 0.00117,
+    "wlast_or": 3.29,
+    "wlast_fisher_p": 0.00049,
+    "curA_or": 2.125,
+    "curA_fisher_p": 0.003546
+  },
+  "pharma12_bridge_profiles": [
+    {
+      "stem": "ees",
+      "lf_count": 0,
+      "lc_count": 1,
+      "label_class": "Lc_Jar",
+      "prose_tokens": 43,
+      "mean_slot": 0.393,
+      "w0_pct": 25.6,
+      "wlast_pct": 2.3,
+      "curA_pct": 23.3
+    },
+    {
+      "stem": "eod",
+      "lf_count": 1,
+      "lc_count": 0,
+      "label_class": "Lf_Plant",
+      "prose_tokens": 27,
+      "mean_slot": 0.444,
+      "w0_pct": 11.1,
+      "wlast_pct": 3.7,
+      "curA_pct": 44.4
+    },
+    {
+      "stem": "eol",
+      "lf_count": 1,
+      "lc_count": 0,
+      "label_class": "Lf_Plant",
+      "prose_tokens": 11,
+      "mean_slot": 0.582,
+      "w0_pct": 0.0,
+      "wlast_pct": 18.2,
+      "curA_pct": 36.4
+    },
+    {
+      "stem": "eos",
+      "lf_count": 1,
+      "lc_count": 0,
+      "label_class": "Lf_Plant",
+      "prose_tokens": 25,
+      "mean_slot": 0.462,
+      "w0_pct": 8.0,
+      "wlast_pct": 4.0,
+      "curA_pct": 50.0
+    },
+    {
+      "stem": "kam",
+      "lf_count": 1,
+      "lc_count": 0,
+      "label_class": "Lf_Plant",
+      "prose_tokens": 19,
+      "mean_slot": 0.799,
+      "w0_pct": 5.3,
+      "wlast_pct": 63.2,
+      "curA_pct": 42.1
+    },
+    {
+      "stem": "kee",
+      "lf_count": 1,
+      "lc_count": 0,
+      "label_class": "Lf_Plant",
+      "prose_tokens": 53,
+      "mean_slot": 0.422,
+      "w0_pct": 13.2,
+      "wlast_pct": 1.9,
+      "curA_pct": 39.6
+    },
+    {
+      "stem": "ld",
+      "lf_count": 1,
+      "lc_count": 0,
+      "label_class": "Lf_Plant",
+      "prose_tokens": 46,
+      "mean_slot": 0.666,
+      "w0_pct": 2.2,
+      "wlast_pct": 30.4,
+      "curA_pct": 37.8
+    },
+    {
+      "stem": "ock",
+      "lf_count": 2,
+      "lc_count": 0,
+      "label_class": "Lf_Plant",
+      "prose_tokens": 25,
+      "mean_slot": 0.501,
+      "w0_pct": 8.0,
+      "wlast_pct": 0.0,
+      "curA_pct": 64.0
+    },
+    {
+      "stem": "oldam",
+      "lf_count": 1,
+      "lc_count": 0,
+      "label_class": "Lf_Plant",
+      "prose_tokens": 3,
+      "mean_slot": 0.583,
+      "w0_pct": 0.0,
+      "wlast_pct": 33.3,
+      "curA_pct": 66.7
+    },
+    {
+      "stem": "ols",
+      "lf_count": 3,
+      "lc_count": 0,
+      "label_class": "Lf_Plant",
+      "prose_tokens": 17,
+      "mean_slot": 0.668,
+      "w0_pct": 5.9,
+      "wlast_pct": 29.4,
+      "curA_pct": 58.8
+    },
+    {
+      "stem": "or",
+      "lf_count": 3,
+      "lc_count": 2,
+      "label_class": "Both",
+      "prose_tokens": 28,
+      "mean_slot": 0.589,
+      "w0_pct": 25.0,
+      "wlast_pct": 39.3,
+      "curA_pct": 78.6
+    },
+    {
+      "stem": "pche",
+      "lf_count": 1,
+      "lc_count": 0,
+      "label_class": "Lf_Plant",
+      "prose_tokens": 41,
+      "mean_slot": 0.345,
+      "w0_pct": 36.6,
+      "wlast_pct": 4.9,
+      "curA_pct": 26.8
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

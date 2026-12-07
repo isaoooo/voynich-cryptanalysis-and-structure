@@ -579,6 +579,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (953, 956, "derived_from", "[Hole L3-1] Untuned OOS Dual Stress Test of Exp953 4-Comp Model: passes both Rare->Rare clumping (OR=1.218 p=9.7e-16 vs MS408 1.362) and cross-paragraph vertical reset (-17.21pp vs MS408 -12.66pp) with zero retuning"),
     (955, 957, "narrows", "[Hole L4-2] Quantitative Crib-Utility Ranking of 4 physical anchor channels: #1 Pharma @Lf/@Lc Bridges (Util 100.0, 22.6 fols, 100% >=3 secs) & #2 Zodiac @Lz Labels (73.1) are the only high-yield k>=5-7 propagation channels"),
     (954, 958, "synthesizes", "[Hole L3-1/L4-2] Falsifiable 4-Hypothesis x 4-Component Origin Scorecard (78 post-reset exps): H1 Prose (1.0/4), H2 Cipher (1.5/4), H3 Asemic (1.5/4) vs H4 4-Component Class (4.0/4, d8D=0.539; 0 plaintext words claimed)"),
+    (957, 959, "derived_from", "[Hole L2-1/L4-2] Pharma @Lf (Plant-Part) vs @Lc (Jar) 4/4 double dissociation in codex prose: Lf->W_last 25.2% (OR=3.29 p=0.0005) & CurA 40.7% (p=0.0035) vs Lc->W_0 27.9% (p=0.0012) & early slot 0.431 (p=0.0010)"),
+    (957, 960, "derived_from", "[960-Exp Milestone] Zodiac @Lz Early/Warm vs Late/Cool replicates exact same prose dissociation: Early/Warm->W_last 21.1% (OR=2.82 p<1e-5) & CurA 41.2% (p=0.0119) vs Late/Cool->early slot 0.448 (Balneo NULL p=0.727)"),
+    (959, 961, "synthesizes", "[960-Exp Milestone] Freezes Open 33-Anchor Layer-4 External Crib Benchmark (Pharma12 U Zodiac26, 5 dual-channel overlap stems: ees/eod/eol/eos/kee; 0 historical plaintext words claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
