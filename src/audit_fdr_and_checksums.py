@@ -857,6 +857,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r949 = load("exp949_currierA_vs_currierB_dual_sided_overinflection_comparison.json")
     r950 = load("exp950_950exp_grand_milestone_15hubs_vs_latin_ingredients_blind_qap_test.json")
     r953 = load("exp953_unified_4component_model_horizontal_and_vertical_m5_sufficiency.json")
+    r956 = load("exp956_unified_4comp_untuned_oos_dual_stress_test_rareclump_and_parareset.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2480,6 +2481,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp950_latin_oddeven_13x13_qap_posctrl_perm", "positive_claim", float(r950["positive_control_latin_odd_even"]["perm_p"])),
         ("exp950_ms408_vs_latin_13x13_blind_qap_null", "null_control", float(r950["blind_target_ms408_vs_latin"]["perm_p"])),
         ("exp953_unified_4comp_stars_topic_cohesion_perm", "positive_claim", float(r953["stars_topic_perm_p"])),
+        ("exp956_ms408_nondest_rare_to_rare_clumping_fisher", "positive_claim", float(r956["oos1_rare_to_rare_clumping"]["ms408"]["fisher_p"])),
+        ("exp956_4comp_oos_rare_to_rare_clumping_fisher", "positive_claim", float(r956["oos1_rare_to_rare_clumping"]["model_4comp"]["fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

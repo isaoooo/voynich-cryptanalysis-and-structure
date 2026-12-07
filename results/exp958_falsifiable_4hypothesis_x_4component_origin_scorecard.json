@@ -1,0 +1,53 @@
+{
+  "experiment": "Exp958_Falsifiable_4Hypothesis_x_4Component_Origin_Scorecard",
+  "total_experiments_audited": 958,
+  "post_reset_hole_attack_experiments": 78,
+  "origin_scorecard": [
+    {
+      "hypothesis": "H1_Natural_or_Abbreviated_Prose",
+      "exemplars": "Apicius, Pliny, Celsus, Macer, Old Italian",
+      "d_8D_best": 5.415,
+      "C1_online_LR_circumfix_reset": "FAIL (Wrap 64-99%, Exp916 50+ orders away)",
+      "C2_compressed_1D_slot_core": "FAIL (Local +53-63pp vs +11.6pp, 1D-Slot ~0%)",
+      "C3_folio_locked_bursty_topic": "PASS (Celsus ingredients Fano=1.52 matches MS408 1.31)",
+      "C4_vertical_M5_L0_and_echo": "FAIL (L0-Body -0.27..+1.06pp vs -6.47pp)",
+      "components_score_of_4": 1.0
+    },
+    {
+      "hypothesis": "H2_Classical_Cipher_on_Prose",
+      "exemplars": "Greshko Naibbe, Homophonic, Nomenclator",
+      "d_8D_best": 7.228,
+      "C1_online_LR_circumfix_reset": "FAIL (Naibbe Wrap 100.0%; fails Exp882 gap reset 0.5%)",
+      "C2_compressed_1D_slot_core": "PARTIAL (Local +8.3pp OK, fails Top50 36.5% & 1D-Slot 3.8%)",
+      "C3_folio_locked_bursty_topic": "PASS (inherits plaintext topic & diagram anchors)",
+      "C4_vertical_M5_L0_and_echo": "FAIL (Naibbe L0-Body +0.26pp, Echo +0.66pp)",
+      "components_score_of_4": 1.5
+    },
+    {
+      "hypothesis": "H3_Pure_Asemic_Generator",
+      "exemplars": "Timm-Schinner Self-Citation, Cardan Grille, FST",
+      "d_8D_best": 7.277,
+      "C1_online_LR_circumfix_reset": "PARTIAL (Timm-Schinner fails Wrap -97.5% & circumfix)",
+      "C2_compressed_1D_slot_core": "PARTIAL (hits 1D-Slot 10.8% & Local +13.5pp; fails Top50/Zipf)",
+      "C3_folio_locked_bursty_topic": "FAIL (misses Pharma 12 bridges OR=27.7, Stars 3.93x, Zodiac r=0.80)",
+      "C4_vertical_M5_L0_and_echo": "PARTIAL (hits Echo +2.63pp; misses L0-Body -2.32pp vs -6.47pp)",
+      "components_score_of_4": 1.5
+    },
+    {
+      "hypothesis": "H4_Hybrid_4Component_Structured_Encoding",
+      "exemplars": "Exp953 Unified 4-Component Probe (Formal Class)",
+      "d_8D_best": 0.539,
+      "C1_online_LR_circumfix_reset": "PASS (Wrap -0.06%, OOS LeftPre 66.54%)",
+      "C2_compressed_1D_slot_core": "PASS (9/9 H+V targets, OOS Rare->Rare OR 1.218)",
+      "C3_folio_locked_bursty_topic": "PASS (Stars Topic 1.46x p=0.005)",
+      "C4_vertical_M5_L0_and_echo": "PASS (Echo +2.47pp, L0 -7.48pp, OOS ParaReset -17.21pp)",
+      "components_score_of_4": 4.0
+    }
+  ],
+  "layer4_priority_channels": [
+    "C1_Pharma_LfLc_Bridges",
+    "C3_Zodiac_Lz_Rare_Labels"
+  ],
+  "layer4_min_crib_threshold": "k >= 5-7 externally verified bilingual cribs",
+  "historical_plaintext_words_claimed": 0
+}

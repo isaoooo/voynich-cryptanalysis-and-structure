@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 955,
+  "n_experiments_indexed": 958,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -26718,6 +26718,67 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp955_Seeded_Crib_Power_and_Minimum_Bilingual_Anchor_Threshold_13x13",
       "headline": "Exp955 ([Hole L4-2]): Exact Seeded Crib-Power & Minimum Bilingual Anchor Requirement on the 13x13 Hub Co-Occurrence Network (Celsus Positive Control",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 956,
+      "exp_id": "Exp956",
+      "script": "src/exp956_unified_4comp_untuned_oos_dual_stress_test_rareclump_and_parareset.py",
+      "result_json": "results/exp956_unified_4comp_untuned_oos_dual_stress_test_rareclump_and_parareset.json",
+      "figure": "Fig. 305",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp956_Unified_4Comp_Untuned_OOS_Dual_Stress_Test_RareClump_and_ParaReset",
+      "headline": "Exp956 ([Hole L3-1]): Untuned Out-of-Sample Dual Stress Test of Exp953's Unified 4-Component Model — Rare->Rare Clustering & Cross-Paragraph Echo Reset",
+      "fdr_tests": [
+        {
+          "test_id": "exp956_ms408_nondest_rare_to_rare_clumping_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.318e-34,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp956_4comp_oos_rare_to_rare_clumping_fisher",
+          "role": "positive_claim",
+          "raw_p": 9.661e-16,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 957,
+      "exp_id": "Exp957",
+      "script": "src/exp957_physical_crib_anchor_channel_quantitative_ranking.py",
+      "result_json": "results/exp957_physical_crib_anchor_channel_quantitative_ranking.json",
+      "figure": "Fig. 305",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp957_Physical_Crib_Anchor_Channel_Quantitative_Ranking",
+      "headline": "Exp957 ([Hole L4-2]): Quantitative Crib-Utility Ranking of MS 408's Four Physical Anchor Channels Against Exp955's Minimum Threshold (k >= 5-7 Cribs)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 958,
+      "exp_id": "Exp958",
+      "script": "src/exp958_falsifiable_4hypothesis_x_4component_origin_scorecard.py",
+      "result_json": "results/exp958_falsifiable_4hypothesis_x_4component_origin_scorecard.json",
+      "figure": "Fig. 305",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "refuted",
+      "status_reason": "Falsification / elimination test",
+      "title": "Exp958_Falsifiable_4Hypothesis_x_4Component_Origin_Scorecard",
+      "headline": "Exp958 ([Hole L3-1 / L4-2]): Falsifiable 4-Hypothesis x 4-Component Origin Scorecard — Synthesizing Exp881-Exp957 Without Inflation",
       "fdr_tests": []
     }
   ]

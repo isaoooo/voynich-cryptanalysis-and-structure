@@ -576,6 +576,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (951, 953, "derived_from", "[Hole L3-1] Adds minimal Vertical M5 (p_l0_header=0.16, p_body_echo=0.055) to Exp945 3-Layer probe -> Unified 4-Component Model hits 9/9 tight H+V targets (BodyEcho +2.47pp z=+9.47, L0-Body -7.48pp) + untuned OOS LeftPre 66.5%"),
     (953, 954, "derived_from", "[Hole L3-1/L4-2] 8D Horizontal+Vertical Showdown: Unified 4-Comp (d8D=0.539, 8/8) is 10x closer to MS 408 than Apicius (5.42), Pliny/Celsus/Macer/Italian (6.78-7.68), Greshko Naibbe (7.23, 2/8) & Timm-Schinner (7.28, 3/8)"),
     (950, 955, "narrows", "[Hole L4-2] Seeded 13x13 Crib-Power Curve on Celsus PosCtrl: blind k=0 has 0% power@p<.01; k=5 gives 33.5% free recovery (z=+2.11) and k=7 gives 47.3% (100% power), while MS 408 false seeds stay <= null (0 plaintext words claimed)"),
+    (953, 956, "derived_from", "[Hole L3-1] Untuned OOS Dual Stress Test of Exp953 4-Comp Model: passes both Rare->Rare clumping (OR=1.218 p=9.7e-16 vs MS408 1.362) and cross-paragraph vertical reset (-17.21pp vs MS408 -12.66pp) with zero retuning"),
+    (955, 957, "narrows", "[Hole L4-2] Quantitative Crib-Utility Ranking of 4 physical anchor channels: #1 Pharma @Lf/@Lc Bridges (Util 100.0, 22.6 fols, 100% >=3 secs) & #2 Zodiac @Lz Labels (73.1) are the only high-yield k>=5-7 propagation channels"),
+    (954, 958, "synthesizes", "[Hole L3-1/L4-2] Falsifiable 4-Hypothesis x 4-Component Origin Scorecard (78 post-reset exps): H1 Prose (1.0/4), H2 Cipher (1.5/4), H3 Asemic (1.5/4) vs H4 4-Component Class (4.0/4, d8D=0.539; 0 plaintext words claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

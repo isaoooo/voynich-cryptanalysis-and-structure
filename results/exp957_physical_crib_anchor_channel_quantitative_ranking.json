@@ -1,0 +1,59 @@
+{
+  "experiment": "Exp957_Physical_Crib_Anchor_Channel_Quantitative_Ranking",
+  "exp955_minimum_crib_threshold": "k >= 5-7 externally confirmed cribs",
+  "ranked_channels": [
+    {
+      "channel": "C1_Pharma_LfLc_Bridges",
+      "n_candidates": 12,
+      "prose_attest_pct": 100.0,
+      "multi_sec_ge3_pct": 100.0,
+      "multi_sec_ge4_pct": 83.3,
+      "mean_prose_folios": 22.6,
+      "median_prose_tokens": 26.0,
+      "physical_referent_score": 2,
+      "physical_referent": "Drawn plant parts + jars (direct visual referent)",
+      "crib_utility_index": 100.0,
+      "meets_k5_network_propagation": true
+    },
+    {
+      "channel": "C3_Zodiac_Lz_Rare_Labels",
+      "n_candidates": 26,
+      "prose_attest_pct": 84.6,
+      "multi_sec_ge3_pct": 61.5,
+      "multi_sec_ge4_pct": 38.5,
+      "mean_prose_folios": 12.3,
+      "median_prose_tokens": 9.0,
+      "physical_referent_score": 2,
+      "physical_referent": "12-month zodiac roundels (macro seasonal referent)",
+      "crib_utility_index": 73.1,
+      "meets_k5_network_propagation": true
+    },
+    {
+      "channel": "C4_HerbalA_P0w0_Headers",
+      "n_candidates": 24,
+      "prose_attest_pct": 100.0,
+      "multi_sec_ge3_pct": 25.0,
+      "multi_sec_ge4_pct": 16.7,
+      "mean_prose_folios": 6.1,
+      "median_prose_tokens": 1.0,
+      "physical_referent_score": 1,
+      "physical_referent": "Single drawn plant per folio (1-off title slot)",
+      "crib_utility_index": 34.1,
+      "meets_k5_network_propagation": true
+    },
+    {
+      "channel": "C2_Stars_Shared_Atomic",
+      "n_candidates": 9,
+      "prose_attest_pct": 100.0,
+      "multi_sec_ge3_pct": 44.4,
+      "multi_sec_ge4_pct": 22.2,
+      "mean_prose_folios": 5.6,
+      "median_prose_tokens": 7.0,
+      "physical_referent_score": 0,
+      "physical_referent": "No plant drawings (prose-only folio clusters)",
+      "crib_utility_index": 26.1,
+      "meets_k5_network_propagation": false
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

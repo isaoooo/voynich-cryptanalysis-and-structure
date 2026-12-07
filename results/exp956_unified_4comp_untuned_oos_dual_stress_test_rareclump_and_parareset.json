@@ -1,0 +1,42 @@
+{
+  "experiment": "Exp956_Unified_4Comp_Untuned_OOS_Dual_Stress_Test_RareClump_and_ParaReset",
+  "oos1_rare_to_rare_clumping": {
+    "ms408": {
+      "RR": 3993,
+      "RC": 6319,
+      "CR": 6462,
+      "CC": 13933,
+      "rare_to_rare_or": 1.362,
+      "fisher_p": 2.318e-34
+    },
+    "model_4comp": {
+      "RR": 4415,
+      "RC": 6603,
+      "CR": 6978,
+      "CC": 12711,
+      "rare_to_rare_or": 1.218,
+      "fisher_p": 9.661e-16
+    }
+  },
+  "oos2_cross_para_vertical_reset": {
+    "ms408": {
+      "n_body_adj": 2596,
+      "n_cross_para": 568,
+      "body_adj_pct": 27.01,
+      "cross_para_to_l0_pct": 14.36,
+      "cross_para_to_l1_pct": 18.35,
+      "drop_body_to_cross_l0_pp": -12.66,
+      "drop_body_to_cross_l1_pp": -8.66
+    },
+    "model_4comp": {
+      "n_body_adj": 2596,
+      "n_cross_para": 568,
+      "body_adj_pct": 38.16,
+      "cross_para_to_l0_pct": 20.96,
+      "cross_para_to_l1_pct": 30.88,
+      "drop_body_to_cross_l0_pp": -17.21,
+      "drop_body_to_cross_l1_pp": -7.28
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -971,6 +971,9 @@ from exp952_950exp_grand_milestone_72exp_post_reset_zero_inflation_ledger import
 from exp953_unified_4component_model_horizontal_and_vertical_m5_sufficiency import run_exp953
 from exp954_external_historical_genre_and_synthetic_cipher_8d_showdown import run_exp954
 from exp955_seeded_crib_power_and_minimum_bilingual_anchor_threshold_13x13 import run_exp955
+from exp956_unified_4comp_untuned_oos_dual_stress_test_rareclump_and_parareset import run_exp956
+from exp957_physical_crib_anchor_channel_quantitative_ranking import run_exp957
+from exp958_falsifiable_4hypothesis_x_4component_origin_scorecard import run_exp958
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1953,6 +1956,9 @@ def main():
     r953 = run_exp953()
     r954 = run_exp954()
     r955 = run_exp955()
+    r956 = run_exp956()
+    r957 = run_exp957()
+    r958 = run_exp958()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3118,6 +3124,9 @@ def main():
             "exp953_4comp_hits_of_9": r953["n_hit_of_9"],
             "exp954_4comp_8d_dist": r954["ranked_models_and_corpora"][0]["d_8D_norm"],
             "exp955_7crib_free_acc_pct": r955["crib_power_curve"][-1]["pos_ctrl_free_recovery_acc_pct"],
+            "exp956_4comp_oos_rare_or": r956["oos1_rare_to_rare_clumping"]["model_4comp"]["rare_to_rare_or"],
+            "exp957_pharma_crib_util": r957["ranked_channels"][0]["crib_utility_index"],
+            "exp958_plaintext_words": r958["historical_plaintext_words_claimed"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

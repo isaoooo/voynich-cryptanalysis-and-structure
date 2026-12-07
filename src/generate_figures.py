@@ -26856,6 +26856,75 @@ def build_fig304_exp953_955(r953: dict, r954: dict, r955: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig305_exp956_958(r956: dict, r957: dict, r958: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 305: Untuned OOS Dual Stress Test, Physical Crib-Anchor Ranking & 4-Hypothesis Origin Scorecard (Exp956-958)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:13.2px">Fig. 305 — 4-Comp Untuned OOS Stress Test, Physical Crib-Anchor Ranking &amp; 4-Hypothesis Scorecard</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp956: OOS Rare-&gt;Rare OR=1.22 &amp; Cross-Para Reset -17.2pp | Exp957: #1 Pharma (100.0) &amp; #2 Zodiac (73.1) | Exp958: 4x4 Origin Matrix.</text>')
+
+    # Panel A (Left Top): Exp956 Untuned OOS Dual Stress Test
+    lines.append('  <rect x="24" y="70" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp956: Untuned OOS Dual Stress Test (Real MS 408 vs Exp953)</text>')
+    o1m = r956["oos1_rare_to_rare_clumping"]["ms408"]
+    o1g = r956["oos1_rare_to_rare_clumping"]["model_4comp"]
+    o2m = r956["oos2_cross_para_vertical_reset"]["ms408"]
+    o2g = r956["oos2_cross_para_vertical_reset"]["model_4comp"]
+    rows_a = [
+        ("OOS-1 Rare->Rare (OR)", o1m["rare_to_rare_or"], o1g["rare_to_rare_or"], 1.6, ""),
+        ("OOS-2 |Body->CrossL0| (pp)", abs(o2m["drop_body_to_cross_l0_pp"]), abs(o2g["drop_body_to_cross_l0_pp"]), 20.0, "-"),
+        ("OOS-2 |Body->CrossL1| (pp)", abs(o2m["drop_body_to_cross_l1_pp"]), abs(o2g["drop_body_to_cross_l1_pp"]), 20.0, "-"),
+    ]
+    for idx, (lbl, vm, vg, sc, sgn) in enumerate(rows_a):
+        yb = 110 + idx * 46
+        bm = max(6, min(145, int(vm / sc * 145)))
+        bg = max(6, min(145, int(vg / sc * 145)))
+        lines.append(f'  <text x="38" y="{yb+14}" class="axis" style="font-size:6.7px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="178" y="{yb}" width="{bm}" height="10" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <rect x="178" y="{yb+12}" width="{bg}" height="10" rx="2" fill="#16a34a"/>')
+        lines.append(f'  <text x="{184+bm}" y="{yb+9}" class="val" style="font-size:6.3px;fill:#dc2626">MS {sgn}{vm:.2f}</text>')
+        lines.append(f'  <text x="{184+bg}" y="{yb+21}" class="val" style="font-size:6.3px;fill:#16a34a">4C {sgn}{vg:.2f}</text>')
+    lines.append('  <text x="38" y="258" class="note" style="font-size:6.4px">Both untouched OOS tests pass automatically (ZERO retuning): Rare clumping + full paragraph-boundary reset.</text>')
+
+    # Panel B (Left Bottom): Exp957 Physical Crib-Anchor Channel Ranking
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="302" class="subtitle" style="font-size:9.2px">B. Exp957: Layer-4 Physical Crib-Anchor Utility Ranking (0-100)</text>')
+    chs = r957["ranked_channels"]
+    cols_b = ["#16a34a", "#2563eb", "#f59e0b", "#64748b"]
+    for idx, ch in enumerate(chs):
+        yb = 318 + idx * 36
+        u = ch["crib_utility_index"]
+        bw = max(8, min(155, int(u / 100.0 * 155)))
+        nm = ch["channel"].replace("_", " ")
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.6px">{escape(nm)}</text>')
+        lines.append(f'  <rect x="180" y="{yb}" width="{bw}" height="13" rx="2" fill="{cols_b[idx]}"/>')
+        lines.append(f'  <text x="{186+bw}" y="{yb+10}" class="val" style="font-size:6.4px;fill:#0f172a">{u:.1f} ({ch["mean_prose_folios"]:.1f} fols, Sec&gt;=3 {ch["multi_sec_ge3_pct"]:.0f}%)</text>')
+    lines.append('  <text x="38" y="474" class="note" style="font-size:6.4px">Only #1 Pharma Bridges (100.0) &amp; #2 Zodiac Labels (73.1) combine strong physical referents + high prose reach.</text>')
+
+    # Panel C (Right): Exp958 Falsifiable 4-Hypothesis x 4-Component Origin Scorecard
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.5px">C. Exp958: Falsifiable 4-Hypothesis x 4-Component Origin Matrix</text>')
+    sc_rows = r958["origin_scorecard"]
+    for idx, row in enumerate(sc_rows):
+        yb = 114 + idx * 72
+        sc = row["components_score_of_4"]
+        col = "#16a34a" if sc >= 4.0 else ("#f59e0b" if sc >= 1.5 else "#dc2626")
+        bw = max(10, int(sc / 4.0 * 140))
+        nm = row["hypothesis"].replace("_", " ")
+        lines.append(f'  <text x="482" y="{yb+11}" class="val" style="font-size:7.1px;fill:#0f172a">{escape(nm)}</text>')
+        lines.append(f'  <rect x="482" y="{yb+18}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{488+bw}" y="{yb+28}" class="val" style="font-size:6.6px;fill:{col}">{sc:.1f}/4 components | Best d8D={row["d_8D_best"]:.3f}</text>')
+        lines.append(f'  <text x="482" y="{yb+44}" class="axis" style="font-size:6.1px;fill:#475569">Exemplars: {escape(row["exemplars"])}</text>')
+        lines.append(f'  <text x="482" y="{yb+56}" class="axis" style="font-size:6.0px;fill:#64748b">C1:{escape(row["C1_online_LR_circumfix_reset"][:22])} | C3:{escape(row["C3_folio_locked_bursty_topic"][:22])}</text>')
+
+    lines.append('  <line x1="482" y1="404" x2="882" y2="404" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="426" class="val" style="font-size:7.2px;fill:#dc2626">Standing Epistemic Verdict (958 Exps / 78 Post-Reset):</text>')
+    lines.append('  <text x="488" y="446" class="axis" style="font-size:6.7px;fill:#0f172a">• H1 Prose (1.0/4), H2 Cipher (1.5/4), H3 Asemic (1.5/4) all fail &gt;=2.5/4.</text>')
+    lines.append('  <text x="488" y="464" class="axis" style="font-size:6.7px;fill:#0f172a">• H4 4-Component Class hits 4/4; Layer-4 Plaintext Claimed = 0 words.</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.185.0 (Exp956-958, Fig. 305): Untuned OOS Dual Stress Test, Physical Crib-Anchor Ranking &amp; 4-Hypothesis Origin Scorecard.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -27800,6 +27869,9 @@ def generate_figures() -> list[Path]:
     r953 = json.loads((RESULTS_DIR / "exp953_unified_4component_model_horizontal_and_vertical_m5_sufficiency.json").read_text(encoding="utf-8"))
     r954 = json.loads((RESULTS_DIR / "exp954_external_historical_genre_and_synthetic_cipher_8d_showdown.json").read_text(encoding="utf-8"))
     r955 = json.loads((RESULTS_DIR / "exp955_seeded_crib_power_and_minimum_bilingual_anchor_threshold_13x13.json").read_text(encoding="utf-8"))
+    r956 = json.loads((RESULTS_DIR / "exp956_unified_4comp_untuned_oos_dual_stress_test_rareclump_and_parareset.json").read_text(encoding="utf-8"))
+    r957 = json.loads((RESULTS_DIR / "exp957_physical_crib_anchor_channel_quantitative_ranking.json").read_text(encoding="utf-8"))
+    r958 = json.loads((RESULTS_DIR / "exp958_falsifiable_4hypothesis_x_4component_origin_scorecard.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28106,6 +28178,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig302_exp947_949_oos_overinflection_bursty_hubs_and_curAB_invariance.svg", build_fig302_exp947_949(r947, r948, r949)),
         (FIGURES_DIR / "fig303_exp950_952_950exp_grand_milestone_qap_null_vertical_stress_and_ledger.svg", build_fig303_exp950_952(r950, r951, r952)),
         (FIGURES_DIR / "fig304_exp953_955_unified_4comp_9of9_8d_genre_showdown_and_crib_power.svg", build_fig304_exp953_955(r953, r954, r955)),
+        (FIGURES_DIR / "fig305_exp956_958_oos_dual_stress_crib_ranking_and_4hyp_scorecard.svg", build_fig305_exp956_958(r956, r957, r958)),
     ]
     written = []
     for path, content in outputs:

@@ -833,6 +833,9 @@ def sync_paper_numbers() -> Path:
     r953 = load("exp953_unified_4component_model_horizontal_and_vertical_m5_sufficiency.json")
     r954 = load("exp954_external_historical_genre_and_synthetic_cipher_8d_showdown.json")
     r955 = load("exp955_seeded_crib_power_and_minimum_bilingual_anchor_threshold_13x13.json")
+    r956 = load("exp956_unified_4comp_untuned_oos_dual_stress_test_rareclump_and_parareset.json")
+    r957 = load("exp957_physical_crib_anchor_channel_quantitative_ranking.json")
+    r958 = load("exp958_falsifiable_4hypothesis_x_4component_origin_scorecard.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1833,6 +1836,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineFiveThreeNineOfNine}}{{{r953['n_hit_of_9']}}}",
         f"\\newcommand{{\\ExpNineFiveFourFourCompDist}}{{{r954['ranked_models_and_corpora'][0]['d_8D_norm']:.3f}}}",
         f"\\newcommand{{\\ExpNineFiveFiveSevenCribAcc}}{{{r955['crib_power_curve'][-1]['pos_ctrl_free_recovery_acc_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineFiveSixOosRareOr}}{{{r956['oos1_rare_to_rare_clumping']['model_4comp']['rare_to_rare_or']:.3f}}}",
+        f"\\newcommand{{\\ExpNineFiveSevenPharmaUtil}}{{{r957['ranked_channels'][0]['crib_utility_index']:.1f}}}",
+        f"\\newcommand{{\\ExpNineFiveEightPlaintext}}{{{r958['historical_plaintext_words_claimed']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 955,
-  "n_edges": 1417,
+  "n_nodes": 958,
+  "n_edges": 1430,
   "status_counts": {
-    "refuted": 47,
-    "supported": 807,
+    "refuted": 48,
+    "supported": 809,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1101,
+    "derived_from": 1105,
     "refutes": 22,
-    "synthesizes": 249,
-    "narrows": 45
+    "synthesizes": 257,
+    "narrows": 46
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -30018,6 +30018,11 @@
           "exp_id": "Exp952",
           "exp_num": 952,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp958",
+          "exp_num": 958,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -30199,6 +30204,11 @@
           "exp_id": "Exp951",
           "exp_num": 951,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp956",
+          "exp_num": 956,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -30227,6 +30237,11 @@
         {
           "exp_id": "Exp893",
           "exp_num": 893,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp957",
+          "exp_num": 957,
           "relation": "derived_from"
         }
       ]
@@ -30323,6 +30338,11 @@
           "exp_id": "Exp930",
           "exp_num": 930,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp957",
+          "exp_num": 957,
+          "relation": "derived_from"
         }
       ]
     },
@@ -31417,6 +31437,11 @@
           "exp_id": "Exp927",
           "exp_num": 927,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp956",
+          "exp_num": 956,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -31559,6 +31584,11 @@
         {
           "exp_id": "Exp946",
           "exp_num": 946,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp957",
+          "exp_num": 957,
           "relation": "derived_from"
         }
       ]
@@ -32359,6 +32389,16 @@
           "exp_id": "Exp954",
           "exp_num": 954,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp956",
+          "exp_num": 956,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp958",
+          "exp_num": 958,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -32383,7 +32423,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp958",
+          "exp_num": 958,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp955",
@@ -32404,6 +32450,148 @@
           "exp_id": "Exp950",
           "exp_num": 950,
           "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp957",
+          "exp_num": 957,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp958",
+          "exp_num": 958,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp956",
+      "exp_num": 956,
+      "title": "Exp956_Unified_4Comp_Untuned_OOS_Dual_Stress_Test_RareClump_and_ParaReset",
+      "headline": "Exp956 ([Hole L3-1]): Untuned Out-of-Sample Dual Stress Test of Exp953's Unified 4-Component Model — Rare->Rare Clustering & Cross-Paragraph Echo Reset",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 305",
+      "script": "src/exp956_unified_4comp_untuned_oos_dual_stress_test_rareclump_and_parareset.py",
+      "parents": [
+        {
+          "exp_id": "Exp886",
+          "exp_num": 886,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp924",
+          "exp_num": 924,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp953",
+          "exp_num": 953,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp958",
+          "exp_num": 958,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp957",
+      "exp_num": 957,
+      "title": "Exp957_Physical_Crib_Anchor_Channel_Quantitative_Ranking",
+      "headline": "Exp957 ([Hole L4-2]): Quantitative Crib-Utility Ranking of MS 408's Four Physical Anchor Channels Against Exp955's Minimum Threshold (k >= 5-7 Cribs)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 305",
+      "script": "src/exp957_physical_crib_anchor_channel_quantitative_ranking.py",
+      "parents": [
+        {
+          "exp_id": "Exp887",
+          "exp_num": 887,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp890",
+          "exp_num": 890,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp929",
+          "exp_num": 929,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp955",
+          "exp_num": 955,
+          "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp958",
+          "exp_num": 958,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp958",
+      "exp_num": 958,
+      "title": "Exp958_Falsifiable_4Hypothesis_x_4Component_Origin_Scorecard",
+      "headline": "Exp958 ([Hole L3-1 / L4-2]): Falsifiable 4-Hypothesis x 4-Component Origin Scorecard — Synthesizing Exp881-Exp957 Without Inflation",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "refuted",
+      "status_reason": "Falsification / elimination test",
+      "figure": "Fig. 305",
+      "script": "src/exp958_falsifiable_4hypothesis_x_4component_origin_scorecard.py",
+      "parents": [
+        {
+          "exp_id": "Exp881",
+          "exp_num": 881,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp953",
+          "exp_num": 953,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp954",
+          "exp_num": 954,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp955",
+          "exp_num": 955,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp956",
+          "exp_num": 956,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp957",
+          "exp_num": 957,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -44318,6 +44506,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp881",
+      "target": "Exp958",
+      "source_num": 881,
+      "target_num": 958,
+      "relation": "synthesizes",
+      "note": "Cited in Exp958 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp882",
       "target": "Exp885",
       "source_num": 882,
@@ -44426,12 +44623,30 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp886",
+      "target": "Exp956",
+      "source_num": 886,
+      "target_num": 956,
+      "relation": "synthesizes",
+      "note": "Cited in Exp956 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp887",
       "target": "Exp893",
       "source_num": 887,
       "target_num": 893,
       "relation": "derived_from",
       "note": "Cited in Exp893 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp887",
+      "target": "Exp957",
+      "source_num": 887,
+      "target_num": 957,
+      "relation": "derived_from",
+      "note": "Cited in Exp957 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -44468,6 +44683,15 @@
       "target_num": 930,
       "relation": "synthesizes",
       "note": "Cited in Exp930 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp890",
+      "target": "Exp957",
+      "source_num": 890,
+      "target_num": 957,
+      "relation": "derived_from",
+      "note": "Cited in Exp957 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -44849,6 +45073,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp924",
+      "target": "Exp956",
+      "source_num": 924,
+      "target_num": 956,
+      "relation": "synthesizes",
+      "note": "Cited in Exp956 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp926",
       "target": "Exp929",
       "source_num": 926,
@@ -44892,6 +45125,15 @@
       "relation": "derived_from",
       "note": "[Hole L4-1/L4-2] Profiles all 21 highest-confidence anchor stems (9 Stars Atomic + 12 Pharma Bridges): 15/21 (71.4%) are universal cross-codex hubs (>=4 sections; 0 plaintext words claimed)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp929",
+      "target": "Exp957",
+      "source_num": 929,
+      "target_num": 957,
+      "relation": "derived_from",
+      "note": "Cited in Exp957 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp930",
@@ -45162,6 +45404,69 @@
       "relation": "derived_from",
       "note": "[Hole L3-1/L4-2] 8D Horizontal+Vertical Showdown: Unified 4-Comp (d8D=0.539, 8/8) is 10x closer to MS 408 than Apicius (5.42), Pliny/Celsus/Macer/Italian (6.78-7.68), Greshko Naibbe (7.23, 2/8) & Timm-Schinner (7.28, 3/8)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp953",
+      "target": "Exp956",
+      "source_num": 953,
+      "target_num": 956,
+      "relation": "derived_from",
+      "note": "[Hole L3-1] Untuned OOS Dual Stress Test of Exp953 4-Comp Model: passes both Rare->Rare clumping (OR=1.218 p=9.7e-16 vs MS408 1.362) and cross-paragraph vertical reset (-17.21pp vs MS408 -12.66pp) with zero retuning",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp953",
+      "target": "Exp958",
+      "source_num": 953,
+      "target_num": 958,
+      "relation": "synthesizes",
+      "note": "Cited in Exp958 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp954",
+      "target": "Exp958",
+      "source_num": 954,
+      "target_num": 958,
+      "relation": "synthesizes",
+      "note": "[Hole L3-1/L4-2] Falsifiable 4-Hypothesis x 4-Component Origin Scorecard (78 post-reset exps): H1 Prose (1.0/4), H2 Cipher (1.5/4), H3 Asemic (1.5/4) vs H4 4-Component Class (4.0/4, d8D=0.539; 0 plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp955",
+      "target": "Exp957",
+      "source_num": 955,
+      "target_num": 957,
+      "relation": "narrows",
+      "note": "[Hole L4-2] Quantitative Crib-Utility Ranking of 4 physical anchor channels: #1 Pharma @Lf/@Lc Bridges (Util 100.0, 22.6 fols, 100% >=3 secs) & #2 Zodiac @Lz Labels (73.1) are the only high-yield k>=5-7 propagation channels",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp955",
+      "target": "Exp958",
+      "source_num": 955,
+      "target_num": 958,
+      "relation": "synthesizes",
+      "note": "Cited in Exp958 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp956",
+      "target": "Exp958",
+      "source_num": 956,
+      "target_num": 958,
+      "relation": "synthesizes",
+      "note": "Cited in Exp958 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp957",
+      "target": "Exp958",
+      "source_num": 957,
+      "target_num": 958,
+      "relation": "synthesizes",
+      "note": "Cited in Exp958 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }
