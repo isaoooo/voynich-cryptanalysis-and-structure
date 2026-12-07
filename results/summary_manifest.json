@@ -1,5 +1,5 @@
 {
-  "version": "15.155.0",
+  "version": "15.156.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1056,6 +1056,9 @@
     "exp865_fsg_non_eva_lev1_pct": 97.28,
     "exp866_fsg_pareto_knee_k": 108,
     "exp867_fsg_vs_zl_d1_r": 0.954,
-    "exp868_alphabet_inv_pillars": 8
+    "exp868_alphabet_inv_pillars": 8,
+    "exp869_ms408_vs_ciphers_5d_gates": 5,
+    "exp870_label_vs_prose_fdr_slots": 45,
+    "exp871_core_checkpoint_pass_of_8": 8
   }
 }

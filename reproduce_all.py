@@ -884,6 +884,9 @@ from exp865_865exp_milestone_4transcriber_zl_it_fg_cd_volvelle_and_seam_replicat
 from exp866_non_eva_fsg_and_currier_pareto_knee_sweep_k36_to_k144 import run_exp866
 from exp867_cross_transcriber_zodiac_solstice_astro_dry_pole_and_fsg_2x2 import run_exp867
 from exp868_275fig_milestone_alphabet_invariant_track_ab_convergence_matrix import run_exp868
+from exp869_1sheet_volvelle_vs_3_classic_15c_16c_ciphers_5d_fingerprint import run_exp869
+from exp870_870exp_milestone_label_vs_prose_108slot_sector_specialization import run_exp870
+from exp871_870exp_milestone_standalone_core_track_ab_verification_audit import run_exp871
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1779,6 +1782,9 @@ def main():
     r866 = run_exp866()
     r867 = run_exp867()
     r868 = run_exp868()
+    r869 = run_exp869()
+    r870 = run_exp870()
+    r871 = run_exp871()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2857,6 +2863,9 @@ def main():
             "exp866_fsg_pareto_knee_k": r866["pareto_knees"]["FG2a_FSG"],
             "exp867_fsg_vs_zl_d1_r": r867["fg2a_fsg_non_eva"]["folio_d1_vs_zl_r"],
             "exp868_alphabet_inv_pillars": r868["n_pillars_verified"],
+            "exp869_ms408_vs_ciphers_5d_gates": r869["ms408_gates_passed"],
+            "exp870_label_vs_prose_fdr_slots": r870["total_fdr_significant_slots"],
+            "exp871_core_checkpoint_pass_of_8": r871["n_gates_passed"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

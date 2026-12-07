@@ -488,6 +488,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (865, 866, "derived_from", "Cross-alphabet Pareto knee sweep (K=36..144): ALL 4/4 transliterations (ZL3b, IT2a, non-EVA FG2a-FSG, non-EVA CD2a-Currier) hit the EXACT same Pareto optimal knee K*=108"),
     (865, 867, "derived_from", "Cross-transcriber & non-EVA FSG Track-A replication: IT2a Zodiac r=+0.643 (p=0.024) & Circular OR=2.48 (p=2.0e-10); FSG Herbal vs Balneo OR=3.33 (p=5.1e-144) & FSG vs ZL folio concordance D1 r=+0.954 (200f) / D2 r=+0.775 (133f)"),
     (866, 868, "synthesizes", "275-Fig Milestone 8/8 Alphabet-Invariant Track A+B convergence matrix across 4 historical transliterations & 3 distinct alphabets (ZL, IT, FSG, Currier; 0 plaintext words claimed)"),
+    (865, 869, "derived_from", "1-sheet K*=108 volvelle vs 3 classic 15c-16c historical ciphers (Alberti 1467, Vigenere, 15c Homophonic) on Celsus Latin: MS 408 passes 5/5 5D gates vs 0/4 controls/ciphers (max 2/5)"),
+    (849, 870, "derived_from", "870-Exp Milestone 108-slot volvelle sector specialization audit (Class L Labels vs Class P Prose): 45/108 BH-FDR significant slots, cleanly separating 15 Label-Specialized (ot/ok/eos/ol/al) vs 27 Prose-Specialized (qok/qo/ka/ta/in/edy) sectors"),
+    (869, 871, "synthesizes", "870-Exp Milestone standalone 8-gate core Track A+B verification checkpoint (8/8 PASS) with explicit Layer-4 epistemic boundary (0 plaintext words claimed, k*=10..20 cribs required)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

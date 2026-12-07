@@ -1,0 +1,78 @@
+{
+  "experiment": "Exp871_870Exp_Milestone_Standalone_Core_Track_AB_Verification_Audit",
+  "n_gates_passed": 8,
+  "n_gates_total": 8,
+  "all_gates_passed": true,
+  "gates": [
+    {
+      "id": "C1",
+      "track": "Track A",
+      "exp": "Exp797",
+      "claim": "Zodiac Harmonic Solstice Lock (~84.3 deg, R2 > 0.75)",
+      "metric": "peak=84.3 deg, R2=0.778, amp=31.2pp",
+      "passed": true
+    },
+    {
+      "id": "C2",
+      "track": "Track A",
+      "exp": "Exp813",
+      "claim": "Universal otV/okV 12-Month Solar Declination Lock",
+      "metric": "r=+0.592, p=0.0424 (12 folios)",
+      "passed": true
+    },
+    {
+      "id": "C3",
+      "track": "Track A",
+      "exp": "Exp849",
+      "claim": "ALL Physical Diagram Labels Sit on Dry Label Pole",
+      "metric": "Labels 80.6% vs Prose 56.4% (OR=3.21, p=8.76e-32)",
+      "passed": true
+    },
+    {
+      "id": "C4",
+      "track": "Track A",
+      "exp": "Exp870",
+      "claim": "108-Slot Volvelle Separates Label vs Prose Sectors",
+      "metric": "LabSpec=15, PrsSpec=27, FDR=45/108",
+      "passed": true
+    },
+    {
+      "id": "C5",
+      "track": "Track B",
+      "exp": "Exp866",
+      "claim": "Alphabet-Invariant 1-Sheet Pareto Knee K*=108 (4/4)",
+      "metric": "ZL=108, IT=108, FSG=108, CD=108",
+      "passed": true
+    },
+    {
+      "id": "C6",
+      "track": "Track B",
+      "exp": "Exp840",
+      "claim": "5/5 Leave-One-Scribe-Out Zero-Shot Single-Wheel Transfer",
+      "metric": "Mean <=L1=93.84%, +2P=97.49% (5/5 >= 90%)",
+      "passed": true
+    },
+    {
+      "id": "C7",
+      "track": "Track B",
+      "exp": "Exp860",
+      "claim": "Constructive V5+Seam Concentric Volvelle 5/5 Joint Gates",
+      "metric": "5/5 gates (MI13=0.34b, Seam z=+291, Wrap=5.1%)",
+      "passed": true
+    },
+    {
+      "id": "C8",
+      "track": "Track B",
+      "exp": "Exp869",
+      "claim": "MS 408 5D Volvelle Fingerprint Separates from 3 Classic Ciphers",
+      "metric": "MS408=5/5 vs Max Cipher/Latin=2/5",
+      "passed": true
+    }
+  ],
+  "layer4_boundary": {
+    "historical_plaintext_words_claimed": 0,
+    "k_star_clean_80pct_p001": 10,
+    "k_star_clean_80pct_p1e4": 20
+  },
+  "historical_plaintext_words_claimed": 0
+}

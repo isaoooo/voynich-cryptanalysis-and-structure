@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 868,
+  "n_experiments_indexed": 871,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -701,7 +701,7 @@
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
     }
   ],
   "experiments": [
@@ -24593,6 +24593,85 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp868_275Fig_Milestone_Alphabet_Invariant_Track_AB_Convergence_Matrix",
       "headline": "Exp868 (Core Bet — 275-Figure Milestone, Track A + Track B) Complete Alphabet-Invariant Track A + Track B Convergence Matrix Across",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 869,
+      "exp_id": "Exp869",
+      "script": "src/exp869_1sheet_volvelle_vs_3_classic_15c_16c_ciphers_5d_fingerprint.py",
+      "result_json": "results/exp869_1sheet_volvelle_vs_3_classic_15c_16c_ciphers_5d_fingerprint.json",
+      "figure": "Fig. 276",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp869_1Sheet_Volvelle_vs_3_Classic_15c_16c_Ciphers_5D_Fingerprint",
+      "headline": "Exp869 (Solid 1 — Track B): 1-Sheet K*=108 Concentric Volvelle vs 3 Classic 15th–16th-Century Historical Ciphers on the 5D Alphabet-Invariant Fingerprint",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 870,
+      "exp_id": "Exp870",
+      "script": "src/exp870_870exp_milestone_label_vs_prose_108slot_sector_specialization.py",
+      "result_json": "results/exp870_870exp_milestone_label_vs_prose_108slot_sector_specialization.json",
+      "figure": "Fig. 276",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (5/5)",
+      "title": "Exp870_870Exp_Milestone_Label_vs_Prose_108Slot_Sector_Specialization",
+      "headline": "Exp870 (Solid 2 — 870-Experiment Milestone, Track A): Complete 108-Slot Volvelle Sector Specialization Audit (ALL Physical Diagram Labels vs ALL Prose)",
+      "fdr_tests": [
+        {
+          "test_id": "exp870_r1_18slot_label_vs_prose_chi2",
+          "role": "positive_claim",
+          "raw_p": 4.5131611548528986e-160,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp870_r2_72slot_label_vs_prose_chi2",
+          "role": "positive_claim",
+          "raw_p": 5.052019734050659e-122,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp870_r3_18slot_label_vs_prose_chi2",
+          "role": "positive_claim",
+          "raw_p": 1.150356751430375e-48,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp870_r2_72slot_label_vs_prose_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.0007183264237329431,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp870_r3_18slot_label_vs_prose_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.00832311762751321,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 871,
+      "exp_id": "Exp871",
+      "script": "src/exp871_870exp_milestone_standalone_core_track_ab_verification_audit.py",
+      "result_json": "results/exp871_870exp_milestone_standalone_core_track_ab_verification_audit.json",
+      "figure": "Fig. 276",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp871_870Exp_Milestone_Standalone_Core_Track_AB_Verification_Audit",
+      "headline": "Exp871 (Core Bet — 870-Experiment Milestone, Track A + Track B) Standalone Core Track A + Track B Verification Checkpoint (8 Flagship Gates)",
       "fdr_tests": []
     }
   ]

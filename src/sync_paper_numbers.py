@@ -746,6 +746,9 @@ def sync_paper_numbers() -> Path:
     r866 = load("exp866_non_eva_fsg_and_currier_pareto_knee_sweep_k36_to_k144.json")
     r867 = load("exp867_cross_transcriber_zodiac_solstice_astro_dry_pole_and_fsg_2x2.json")
     r868 = load("exp868_275fig_milestone_alphabet_invariant_track_ab_convergence_matrix.json")
+    r869 = load("exp869_1sheet_volvelle_vs_3_classic_15c_16c_ciphers_5d_fingerprint.json")
+    r870 = load("exp870_870exp_milestone_label_vs_prose_108slot_sector_specialization.json")
+    r871 = load("exp871_870exp_milestone_standalone_core_track_ab_verification_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1659,6 +1662,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightSixSixFsgKnee}}{{{r866['pareto_knees']['FG2a_FSG']}}}",
         f"\\newcommand{{\\ExpEightSixSevenFsgR}}{{{r867['fg2a_fsg_non_eva']['folio_d1_vs_zl_r']:+.4f}}}",
         f"\\newcommand{{\\ExpEightSixEightInv}}{{{r868['n_pillars_verified']}}}",
+        f"\\newcommand{{\\ExpEightSixNineGates}}{{{r869['ms408_gates_passed']}}}",
+        f"\\newcommand{{\\ExpEightSevenZeroFdr}}{{{r870['total_fdr_significant_slots']}}}",
+        f"\\newcommand{{\\ExpEightSevenOnePass}}{{{r871['n_gates_passed']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

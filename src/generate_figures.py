@@ -24562,6 +24562,76 @@ def build_fig275_exp866_868(r866: dict, r867: dict, r868: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig276_exp869_871(r869: dict, r870: dict, r871: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 276 (870-Experiment Milestone): 1-Sheet Volvelle vs 3 Classic 15c-16c Ciphers 5D Fingerprint (Exp869), 108-Slot Label vs Prose Sector Audit (Exp870) & 8-Gate Core Verification Checkpoint (Exp871)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 276 (870-Exp Milestone) — 3 Classic Ciphers 5D Test (Exp869), 108-Slot Label Sectors (Exp870) &amp; 8/8 Checkpoint (Exp871)</text>')
+    lines.append('  <text x="28" y="53" class="note">MS 408 passes 5/5 5D volvelle gates vs 0/4 classic ciphers (max 2/5); 108-slot wheel separates 15 Label vs 27 Prose sectors (p&lt;5e-48); 8/8 Core PASS!</text>')
+
+    # Panel A (Top-Left): Exp869 5D Volvelle Fingerprint vs 3 Classic Ciphers
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp869: 5D Volvelle Fingerprint vs 3 Classic 15c-16c Ciphers</text>')
+    ax0 = 152.0
+    res69 = r869["results"]
+    a_rows = [
+        ("MS 408 (ZL3b)", res69["MS408_ZL3b"], "#059669"),
+        ("Plain Latin", res69["Plain_Celsus_Latin"], "#64748b"),
+        ("Vigenere 16c", res69["Vigenere_Polyalphabetic"], "#d97706"),
+        ("Alberti 1467", res69["Alberti_1467_Disk"], "#dc2626"),
+        ("Homophonic 15c", res69["Homophonic_15c_Nomenclator"], "#dc2626"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yc = 112 + idx * 27
+        bw = min(max((d["blind_even_lev1_pct"] / 100.0) * 78.0, 10.0), 78.0)
+        txt = f"L1={d['blind_even_lev1_pct']:.1f}% T72={d['top72_R2_pct']:.1f}% W={d['wrap_retention_pct']}% [{d['gates_passed']}/5]"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.6px;fill:#059669">Classic ciphers crush K*=108 (34-41%) &amp; fail line-autonomy (Wrap 92-105%)!</text>')
+
+    # Panel B (Bottom-Left): Exp870 108-Slot Label vs Prose Sector Specialization
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp870: 108-Slot Wheel Label vs Prose Sectors (45/108 FDR)</text>')
+    bx0 = 148.0
+    rg = r870["rings"]
+    b_rows = [
+        ("R1 Pref (18)", rg["R1_Prefix_18"], "Lab: ot(3.7x) ok(3.2x) | Prs: qok(0.03x) qo(0.09x)", "#0284c7"),
+        ("R2 Stem (72)", rg["R2_Stem_72"], "Lab: eos(9.7x) ol(9.2x) al(7.8x) | Prs: ka/ta(0x)", "#7c3aed"),
+        ("R3 Suff (18)", rg["R3_Suffix_18"], "Lab: al(2.5x) y(2.0x) ar(1.8x) | Prs: in/edy(0.2x)", "#059669"),
+    ]
+    for idx, (lbl, d, txt, col) in enumerate(b_rows):
+        yc = 328 + idx * 38
+        frac = d["n_fdr_sig"] / max(d["n_slots"], 1)
+        bw = min(max(frac * 78.0, 12.0), 78.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px">chi2={d["chi2"]:.0f} (V={d["cramer_v"]:.3f}) Lab={d["n_label_specialized"]} Prs={d["n_prose_specialized"]}</text>')
+        lines.append(f'  <text x="{bx0:.1f}" y="{yc + 17}" class="axis" style="font-size:5.6px;fill:#475569">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.6px;fill:#7c3aed">15 Label-Specialized vs 27 Prose-Specialized sectors on ONE physical wheel!</text>')
+
+    # Panel C (Right): Exp871 8-Gate Core Verification Checkpoint
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp871 (870-Exp Milestone): 8/8 Core Track A+B Checkpoint</text>')
+    for idx, g in enumerate(r871["gates"]):
+        yc = 116 + idx * 29
+        col = "#0284c7" if g["track"] == "Track A" else "#059669"
+        lines.append(f'  <rect x="480" y="{yc - 9}" width="32" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="496" y="{yc + 1}" text-anchor="middle" class="val" style="font-size:6.0px;fill:#ffffff">{g["id"]}</text>')
+        lines.append(f'  <text x="518" y="{yc + 2}" class="axis" style="font-size:5.9px;fill:#1e293b">{escape(g["exp"])}: {escape(g["claim"][:42])} [PASS]</text>')
+
+    lines.append('  <line x1="480" y1="354" x2="882" y2="354" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="378" class="subtitle" style="font-size:8.6px">870-Experiment Milestone Verdict:</text>')
+    lines.append('  <text x="482" y="402" class="val" style="font-size:7.1px;fill:#059669">• 8/8 Flagship Track A + Track B Gates Verified (100% PASS)</text>')
+    lines.append('  <text x="482" y="422" class="axis" style="font-size:7.1px;fill:#1e293b">  Classic 15c-16c ciphers refuted; 108-slot wheel sectors mapped.</text>')
+    lines.append('  <text x="482" y="446" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer 4 Epistemic Cap: 0% (0 Plaintext Words; k*=10..20 cribs).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.156.0 (870-Exp Milestone, Exp869-871): 5D Cipher Separation (5/5 vs 0/4), 108-Slot Label/Prose Sectors &amp; 8/8 Core Checkpoint.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -25419,6 +25489,9 @@ def generate_figures() -> list[Path]:
     r866 = json.loads((RESULTS_DIR / "exp866_non_eva_fsg_and_currier_pareto_knee_sweep_k36_to_k144.json").read_text(encoding="utf-8"))
     r867 = json.loads((RESULTS_DIR / "exp867_cross_transcriber_zodiac_solstice_astro_dry_pole_and_fsg_2x2.json").read_text(encoding="utf-8"))
     r868 = json.loads((RESULTS_DIR / "exp868_275fig_milestone_alphabet_invariant_track_ab_convergence_matrix.json").read_text(encoding="utf-8"))
+    r869 = json.loads((RESULTS_DIR / "exp869_1sheet_volvelle_vs_3_classic_15c_16c_ciphers_5d_fingerprint.json").read_text(encoding="utf-8"))
+    r870 = json.loads((RESULTS_DIR / "exp870_870exp_milestone_label_vs_prose_108slot_sector_specialization.json").read_text(encoding="utf-8"))
+    r871 = json.loads((RESULTS_DIR / "exp871_870exp_milestone_standalone_core_track_ab_verification_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -25696,6 +25769,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig273_exp860_862_860exp_1500test_grand_milestone_v5_seam_d2_null_and_fdr_audit.svg", build_fig273_exp860_862(r860, r861, r862)),
         (FIGURES_DIR / "fig274_exp863_865_865exp_milestone_mdl_circular_seam_and_4transcribers.svg", build_fig274_exp863_865(r863, r864, r865)),
         (FIGURES_DIR / "fig275_exp866_868_275fig_milestone_4alphabet_pareto_k108_trackA_and_invariance_matrix.svg", build_fig275_exp866_868(r866, r867, r868)),
+        (FIGURES_DIR / "fig276_exp869_871_870exp_milestone_ciphers_5d_label_sectors_and_checkpoint.svg", build_fig276_exp869_871(r869, r870, r871)),
     ]
     written = []
     for path, content in outputs:

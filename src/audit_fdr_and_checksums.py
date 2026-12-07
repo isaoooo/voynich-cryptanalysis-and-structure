@@ -799,6 +799,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r864 = load("exp864_circular_rings_vs_linear_prose_r3_to_r1_seam_audit.json")
     r865 = load("exp865_865exp_milestone_4transcriber_zl_it_fg_cd_volvelle_and_seam_replication.json")
     r867 = load("exp867_cross_transcriber_zodiac_solstice_astro_dry_pole_and_fsg_2x2.json")
+    r870 = load("exp870_870exp_milestone_label_vs_prose_108slot_sector_specialization.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2313,6 +2314,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp867_fsg_herbal_vs_balneo_d1_fisher", "positive_claim", float(r867["fg2a_fsg_non_eva"]["herbal_vs_balneo_p"])),
         ("exp867_fsg_vs_zl_200folio_d1_spearman", "positive_claim", float(r867["fg2a_fsg_non_eva"]["folio_d1_vs_zl_p"])),
         ("exp867_fsg_vs_zl_133folio_d2_spearman", "positive_claim", float(r867["fg2a_fsg_non_eva"]["folio_d2_vs_zl_p"])),
+        ("exp870_r1_18slot_label_vs_prose_chi2", "positive_claim", float(r870["rings"]["R1_Prefix_18"]["p_chi2"])),
+        ("exp870_r2_72slot_label_vs_prose_chi2", "positive_claim", float(r870["rings"]["R2_Stem_72"]["p_chi2"])),
+        ("exp870_r3_18slot_label_vs_prose_chi2", "positive_claim", float(r870["rings"]["R3_Suffix_18"]["p_chi2"])),
+        ("exp870_r2_72slot_label_vs_prose_spearman", "positive_claim", float(r870["rings"]["R2_Stem_72"]["spearman_p"])),
+        ("exp870_r3_18slot_label_vs_prose_spearman", "positive_claim", float(r870["rings"]["R3_Suffix_18"]["spearman_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

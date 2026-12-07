@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 868,
-  "n_edges": 1289,
+  "n_nodes": 871,
+  "n_edges": 1296,
   "status_counts": {
     "refuted": 44,
-    "supported": 724,
+    "supported": 727,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1004,
+    "derived_from": 1010,
     "refutes": 19,
-    "synthesizes": 227,
+    "synthesizes": 228,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -28831,6 +28831,11 @@
           "exp_id": "Exp852",
           "exp_num": 852,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp870",
+          "exp_num": 870,
+          "relation": "derived_from"
         }
       ]
     },
@@ -29085,7 +29090,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp871",
+          "exp_num": 871,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp857",
@@ -29379,6 +29390,11 @@
           "exp_id": "Exp868",
           "exp_num": 868,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp869",
+          "exp_num": 869,
+          "relation": "derived_from"
         }
       ]
     },
@@ -29413,6 +29429,11 @@
           "exp_id": "Exp868",
           "exp_num": 868,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp869",
+          "exp_num": 869,
+          "relation": "derived_from"
         }
       ]
     },
@@ -29443,6 +29464,11 @@
           "exp_id": "Exp868",
           "exp_num": 868,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp869",
+          "exp_num": 869,
+          "relation": "derived_from"
         }
       ]
     },
@@ -29474,6 +29500,107 @@
         {
           "exp_id": "Exp867",
           "exp_num": 867,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp869",
+          "exp_num": 869,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp869",
+      "exp_num": 869,
+      "title": "Exp869_1Sheet_Volvelle_vs_3_Classic_15c_16c_Ciphers_5D_Fingerprint",
+      "headline": "Exp869 (Solid 1 — Track B): 1-Sheet K*=108 Concentric Volvelle vs 3 Classic 15th–16th-Century Historical Ciphers on the 5D Alphabet-Invariant Fingerprint",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 276",
+      "script": "src/exp869_1sheet_volvelle_vs_3_classic_15c_16c_ciphers_5d_fingerprint.py",
+      "parents": [
+        {
+          "exp_id": "Exp865",
+          "exp_num": 865,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp866",
+          "exp_num": 866,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp867",
+          "exp_num": 867,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp868",
+          "exp_num": 868,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp871",
+          "exp_num": 871,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp870",
+      "exp_num": 870,
+      "title": "Exp870_870Exp_Milestone_Label_vs_Prose_108Slot_Sector_Specialization",
+      "headline": "Exp870 (Solid 2 — 870-Experiment Milestone, Track A): Complete 108-Slot Volvelle Sector Specialization Audit (ALL Physical Diagram Labels vs ALL Prose)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (5/5)",
+      "figure": "Fig. 276",
+      "script": "src/exp870_870exp_milestone_label_vs_prose_108slot_sector_specialization.py",
+      "parents": [
+        {
+          "exp_id": "Exp849",
+          "exp_num": 849,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp871",
+      "exp_num": 871,
+      "title": "Exp871_870Exp_Milestone_Standalone_Core_Track_AB_Verification_Audit",
+      "headline": "Exp871 (Core Bet — 870-Experiment Milestone, Track A + Track B) Standalone Core Track A + Track B Verification Checkpoint (8 Flagship Gates)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 276",
+      "script": "src/exp871_870exp_milestone_standalone_core_track_ab_verification_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp856",
+          "exp_num": 856,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp869",
+          "exp_num": 869,
           "relation": "synthesizes"
         }
       ],
@@ -40867,6 +40994,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp849",
+      "target": "Exp870",
+      "source_num": 849,
+      "target_num": 870,
+      "relation": "derived_from",
+      "note": "870-Exp Milestone 108-slot volvelle sector specialization audit (Class L Labels vs Class P Prose): 45/108 BH-FDR significant slots, cleanly separating 15 Label-Specialized (ot/ok/eos/ol/al) vs 27 Prose-Specialized (qok/qo/ka/ta/in/edy) sectors",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp850",
       "target": "Exp851",
       "source_num": 850,
@@ -40964,6 +41100,15 @@
       "relation": "synthesizes",
       "note": "Zero-shot 108-slot volvelle parse of 6 extreme quadrant exemplar folios (f40r/v, f22v, f102r2/v2, f85r2): Mean <=L1=95.37%, Mean +2-Part=97.95% (f40r 100.0%, 0/102 unexp!) & 6/6 positive R3->R1 seam compliance (z=+3.13..+5.80)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp856",
+      "target": "Exp871",
+      "source_num": 856,
+      "target_num": 871,
+      "relation": "derived_from",
+      "note": "Cited in Exp871 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp857",
@@ -41065,6 +41210,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp865",
+      "target": "Exp869",
+      "source_num": 865,
+      "target_num": 869,
+      "relation": "derived_from",
+      "note": "1-sheet K*=108 volvelle vs 3 classic 15c-16c historical ciphers (Alberti 1467, Vigenere, 15c Homophonic) on Celsus Latin: MS 408 passes 5/5 5D gates vs 0/4 controls/ciphers (max 2/5)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp866",
       "target": "Exp868",
       "source_num": 866,
@@ -41074,6 +41228,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp866",
+      "target": "Exp869",
+      "source_num": 866,
+      "target_num": 869,
+      "relation": "derived_from",
+      "note": "Cited in Exp869 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp867",
       "target": "Exp868",
       "source_num": 867,
@@ -41081,6 +41244,33 @@
       "relation": "synthesizes",
       "note": "Cited in Exp868 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp867",
+      "target": "Exp869",
+      "source_num": 867,
+      "target_num": 869,
+      "relation": "derived_from",
+      "note": "Cited in Exp869 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp868",
+      "target": "Exp869",
+      "source_num": 868,
+      "target_num": 869,
+      "relation": "derived_from",
+      "note": "Cited in Exp869 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp869",
+      "target": "Exp871",
+      "source_num": 869,
+      "target_num": 871,
+      "relation": "synthesizes",
+      "note": "870-Exp Milestone standalone 8-gate core Track A+B verification checkpoint (8/8 PASS) with explicit Layer-4 epistemic boundary (0 plaintext words claimed, k*=10..20 cribs required)",
+      "evidence_source": "curated"
     }
   ]
 }
