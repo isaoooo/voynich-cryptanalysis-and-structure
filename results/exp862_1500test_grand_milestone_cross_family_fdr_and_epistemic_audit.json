@@ -1,0 +1,79 @@
+{
+  "experiment": "Exp862_1500Test_Grand_Milestone_Cross_Family_FDR_and_Epistemic_Audit",
+  "grand_totals": {
+    "n_total_primary_tests": 1502,
+    "n_positive_claims": 1067,
+    "n_null_controls": 435,
+    "global_bh_fdr_survivors": 1044,
+    "global_bh_fdr_pct": 97.84,
+    "family_bh_fdr_survivors": 1047,
+    "family_bh_fdr_pct": 98.13,
+    "holm_survivors": 480,
+    "holm_pct": 44.99,
+    "frozen_core_20_of_20": 20
+  },
+  "by_claim_family": {
+    "F1_Line_Record_and_Domino": {
+      "total": 950,
+      "pos": 679,
+      "null": 271,
+      "pos_fdr": 664,
+      "pos_fam_fdr": 664,
+      "pos_holm": 347,
+      "null_ge005": 257,
+      "global_fdr_pct": 97.8,
+      "holm_pct": 51.1
+    },
+    "F2_Morphology_OOV_and_Roles": {
+      "total": 244,
+      "pos": 192,
+      "null": 52,
+      "pos_fdr": 188,
+      "pos_fam_fdr": 191,
+      "pos_holm": 82,
+      "null_ge005": 52,
+      "global_fdr_pct": 97.9,
+      "holm_pct": 42.7
+    },
+    "F3_Codicology_Scribes_and_Process": {
+      "total": 75,
+      "pos": 55,
+      "null": 20,
+      "pos_fdr": 55,
+      "pos_fam_fdr": 55,
+      "pos_holm": 23,
+      "null_ge005": 20,
+      "global_fdr_pct": 100.0,
+      "holm_pct": 41.8
+    },
+    "F4_CrossCorpus_Herbal_and_Ciphers": {
+      "total": 67,
+      "pos": 46,
+      "null": 21,
+      "pos_fdr": 45,
+      "pos_fam_fdr": 45,
+      "pos_holm": 6,
+      "null_ge005": 17,
+      "global_fdr_pct": 97.8,
+      "holm_pct": 13.0
+    },
+    "F5_Multimodal_and_Diagram_Anchors": {
+      "total": 166,
+      "pos": 95,
+      "null": 71,
+      "pos_fdr": 92,
+      "pos_fam_fdr": 92,
+      "pos_holm": 22,
+      "null_ge005": 70,
+      "global_fdr_pct": 96.8,
+      "holm_pct": 23.2
+    }
+  },
+  "epistemic_convergence": {
+    "layer1_surface_pct": 92,
+    "layer2_diagram_theme_pct": 92,
+    "layer3_production_mechanism_pct": 99,
+    "layer4_historical_plaintext_pct": 0,
+    "historical_plaintext_words_claimed": 0
+  }
+}

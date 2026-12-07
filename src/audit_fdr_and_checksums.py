@@ -793,6 +793,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r855 = load("exp855_222folio_4quadrant_d1_d2_extreme_outlier_codicology_audit.json")
     r857 = load("exp857_same_leaf_rv_vs_facing_spread_d1_d2_dial_lock_audit.json")
     r858 = load("exp858_18x18_r3_to_r1_seam_domino_matrix_cross_scribe_universality.json")
+    r860 = load("exp860_860exp_milestone_v5_plus_18x18_seam_unified_simulation.json")
+    r861 = load("exp861_within_section_page_by_page_d2_driver_audit_herbalA_and_balneo.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2293,6 +2295,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp858_18x18_seam_pmi_h1_vs_h2_spearman", "positive_claim", float(r858["cross_scribe_pmi"]["H1_vs_H2"]["p"])),
         ("exp858_18x18_seam_pmi_h1_vs_h3_spearman", "positive_claim", float(r858["cross_scribe_pmi"]["H1_vs_H3"]["p"])),
         ("exp858_18x18_seam_pmi_h2_vs_h3_spearman", "positive_claim", float(r858["cross_scribe_pmi"]["H2_vs_H3"]["p"])),
+        ("exp860_v5_plus_seam_inline_domino_perm", "positive_claim", float(r860["models"]["V5_Concentric_PlusSeam"]["seam_inline_p"])),
+        ("exp860_v5_plus_seam_wrap_reset_null", "null_control", float(r860["models"]["V5_Concentric_PlusSeam"]["seam_wrap_p"])),
+        ("exp860_v5_noseam_inline_null", "null_control", float(r860["models"]["V5_Concentric_NoSeam"]["seam_inline_p"])),
+        ("exp861_within_section_d2_layout_min_fdr_null", "null_control", float(r861["min_bh_fdr_q"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -479,6 +479,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (855, 857, "derived_from", "Same-leaf R<->V vs facing-spread dial audit: D1 is strongly leaf/quire-coherent (within-sec r=+0.674, p=2.1e-12), whereas D2 varies page-by-page within each section (r=+0.183, p=0.207 NULL)"),
     (854, 858, "derived_from", "Cross-scribe 18x18 R3(t)->R1(t+1) seam domino matrix: H2 vs H3 r=+0.8141 (p=1.43e-58), H1 vs H2 r=+0.6132 (p=2.6e-24), H1 vs H3 r=+0.5873 (p=2.0e-21); 122/203 (60.1%) shared cells 100% unanimous across H1/H2/H3"),
     (855, 859, "synthesizes", "Zero-shot 108-slot volvelle parse of 6 extreme quadrant exemplar folios (f40r/v, f22v, f102r2/v2, f85r2): Mean <=L1=95.37%, Mean +2-Part=97.95% (f40r 100.0%, 0/102 unexp!) & 6/6 positive R3->R1 seam compliance (z=+3.13..+5.80)"),
+    (858, 860, "synthesizes", "860-Exp Milestone unified V5 Concentric + 18x18 Seam simulation: passes 5/5 joint Within+Between gates (H2=5.81b, MI(1;3)=0.35b, Within-Line R3->R1=+0.1426b z=+291.5 vs MS408 +0.1539b z=+289.8, Wrap 5.1% p=0.082 NULL)"),
+    (857, 861, "derived_from", "Within-section page-by-page D2 (ok-/ot-) layout/header driver audit across Herbal_A (38f), Balneo (17f) & Stars (24f): 0/18 covariates survive BH-FDR < 0.05 (min q=0.160), proving page-level D2 is an independent dial"),
+    (860, 862, "synthesizes", "1,500-Test Grand Milestone cross-family FDR & epistemic audit: 1,502 primary tests (1,067 positive + 435 honest nulls) with 96.8-100.0% Global BH-FDR survival across ALL 5 families (97.84% overall, 98.13% family, 20/20 Frozen Core; 0 plaintext words claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

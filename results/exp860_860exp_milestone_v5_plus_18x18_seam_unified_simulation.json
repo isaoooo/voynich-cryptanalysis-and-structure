@@ -1,0 +1,49 @@
+{
+  "experiment": "Exp860_860Exp_Milestone_V5_Plus_18x18_Seam_Unified_Simulation",
+  "models": {
+    "MS408_Real": {
+      "H_R2": 6.678,
+      "MI_R1_R2": 1.738,
+      "MI_R2_R3": 2.107,
+      "MI_R1_R3": 0.414,
+      "seam_inline_excess_mi": 0.1539,
+      "seam_inline_z": 289.79,
+      "seam_inline_p": 0.0164,
+      "seam_wrap_excess_mi": 0.01223,
+      "seam_wrap_p": 0.0164,
+      "seam_wrap_ret_pct": 7.9
+    },
+    "V5_Concentric_PlusSeam": {
+      "H_R2": 5.811,
+      "MI_R1_R2": 1.502,
+      "MI_R2_R3": 1.911,
+      "MI_R1_R3": 0.345,
+      "seam_inline_excess_mi": 0.14255,
+      "seam_inline_z": 291.46,
+      "seam_inline_p": 0.0164,
+      "seam_wrap_excess_mi": 0.00733,
+      "seam_wrap_p": 0.082,
+      "seam_wrap_ret_pct": 5.1
+    },
+    "V5_Concentric_NoSeam": {
+      "H_R2": 5.927,
+      "MI_R1_R2": 1.575,
+      "MI_R2_R3": 1.906,
+      "MI_R1_R3": 0.386,
+      "seam_inline_excess_mi": -0.00053,
+      "seam_inline_z": -0.84,
+      "seam_inline_p": 0.8197,
+      "seam_wrap_excess_mi": 0.0049,
+      "seam_wrap_p": 0.0984,
+      "seam_wrap_ret_pct": 0.0
+    }
+  },
+  "v5_plus_seam_gates": {
+    "G1_closed_R2_lt7b": true,
+    "G2_outer_MI_030_050b": true,
+    "G3_hub_MI_gt_3x_outer": true,
+    "G4_seam_inline_gt_010b": true,
+    "G5_seam_wrap_reset_lt10pct": true
+  },
+  "v5_plus_seam_pass_of_5": 5
+}

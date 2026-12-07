@@ -1,5 +1,5 @@
 {
-  "version": "15.152.0",
+  "version": "15.153.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1047,6 +1047,9 @@
     "exp856_kstar_clean_p1e4": 20,
     "exp857_same_sec_rv_d1_r": 0.674,
     "exp858_18x18_seam_h2_h3_r": 0.8141,
-    "exp859_6folio_zeroshot_2p_pct": 97.95
+    "exp859_6folio_zeroshot_2p_pct": 97.95,
+    "exp860_v5_plus_seam_pass_of_5": 5,
+    "exp861_d2_layout_fdr_survivors": 0,
+    "exp862_total_primary_tests": 1502
   }
 }

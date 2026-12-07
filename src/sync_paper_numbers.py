@@ -737,6 +737,9 @@ def sync_paper_numbers() -> Path:
     r857 = load("exp857_same_leaf_rv_vs_facing_spread_d1_d2_dial_lock_audit.json")
     r858 = load("exp858_18x18_r3_to_r1_seam_domino_matrix_cross_scribe_universality.json")
     r859 = load("exp859_108slot_volvelle_parse_of_top4_extreme_quadrant_exemplar_folios.json")
+    r860 = load("exp860_860exp_milestone_v5_plus_18x18_seam_unified_simulation.json")
+    r861 = load("exp861_within_section_page_by_page_d2_driver_audit_herbalA_and_balneo.json")
+    r862 = load("exp862_1500test_grand_milestone_cross_family_fdr_and_epistemic_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1641,6 +1644,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightFiveSevenRvD}}{{{r857['within_same_section']['d1']['same_leaf_r']:+.3f}}}",
         f"\\newcommand{{\\ExpEightFiveEightSeamR}}{{{r858['cross_scribe_pmi']['H2_vs_H3']['spearman_r']:+.4f}}}",
         f"\\newcommand{{\\ExpEightFiveNineParse}}{{{r859['summary']['mean_zeroshot_with_2part_pct']:.2f}\\%}}",
+        f"\\newcommand{{\\ExpEightSixZeroPass}}{{{r860['v5_plus_seam_pass_of_5']}}}",
+        f"\\newcommand{{\\ExpEightSixOneFdr}}{{{r861['n_bh_fdr_survivors']}}}",
+        f"\\newcommand{{\\ExpEightSixTwoTot}}{{{r862['grand_totals']['n_total_primary_tests']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

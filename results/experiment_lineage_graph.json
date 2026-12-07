@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 859,
-  "n_edges": 1272,
+  "n_nodes": 862,
+  "n_edges": 1279,
   "status_counts": {
     "refuted": 44,
-    "supported": 715,
+    "supported": 718,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 995,
+    "derived_from": 998,
     "refutes": 19,
-    "synthesizes": 219,
+    "synthesizes": 223,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -123,6 +123,11 @@
         {
           "exp_id": "Exp850",
           "exp_num": 850,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp862",
+          "exp_num": 862,
           "relation": "derived_from"
         }
       ]
@@ -28738,6 +28743,11 @@
           "exp_id": "Exp848",
           "exp_num": 848,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp860",
+          "exp_num": 860,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -28996,6 +29006,11 @@
           "exp_id": "Exp858",
           "exp_num": 858,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp860",
+          "exp_num": 860,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -29088,7 +29103,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp861",
+          "exp_num": 861,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp858",
@@ -29113,7 +29134,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp860",
+          "exp_num": 860,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp859",
@@ -29134,6 +29161,107 @@
           "exp_id": "Exp855",
           "exp_num": 855,
           "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp860",
+      "exp_num": 860,
+      "title": "Exp860_860Exp_Milestone_V5_Plus_18x18_Seam_Unified_Simulation",
+      "headline": "Exp860 (Solid 1 — 860-Experiment Milestone, Track B) Unified Single-Sheet Concentric 108-Entry Volvelle + 18x18 R3->R1 Seam",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 273",
+      "script": "src/exp860_860exp_milestone_v5_plus_18x18_seam_unified_simulation.py",
+      "parents": [
+        {
+          "exp_id": "Exp847",
+          "exp_num": 847,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp854",
+          "exp_num": 854,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp858",
+          "exp_num": 858,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp862",
+          "exp_num": 862,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp861",
+      "exp_num": 861,
+      "title": "Exp861_Within_Section_Page_By_Page_D2_Driver_Audit_HerbalA_and_Balneo",
+      "headline": "Exp861 (Solid 2 — Track A): Within-Section Page-by-Page D2 (ok-/ot-) Driver Audit Inside Herbal_A (H1), Balneo (H2), and Stars (H3)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 273",
+      "script": "src/exp861_within_section_page_by_page_d2_driver_audit_herbalA_and_balneo.py",
+      "parents": [
+        {
+          "exp_id": "Exp857",
+          "exp_num": 857,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp862",
+          "exp_num": 862,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp862",
+      "exp_num": 862,
+      "title": "Exp862_1500Test_Grand_Milestone_Cross_Family_FDR_and_Epistemic_Audit",
+      "headline": "Exp862 (Core Bet — 1,500-Primary-Test Grand Milestone, Track A + Track B) Cross-Family Multiple-Testing Survival, Replication & Epistemic Convergence",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 273",
+      "script": "src/exp862_1500test_grand_milestone_cross_family_fdr_and_epistemic_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1",
+          "exp_num": 1,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp860",
+          "exp_num": 860,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp861",
+          "exp_num": 861,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -29291,6 +29419,15 @@
       "target_num": 850,
       "relation": "derived_from",
       "note": "Cited in Exp850 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1",
+      "target": "Exp862",
+      "source_num": 1,
+      "target_num": 862,
+      "relation": "derived_from",
+      "note": "Cited in Exp862 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -40463,6 +40600,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp847",
+      "target": "Exp860",
+      "source_num": 847,
+      "target_num": 860,
+      "relation": "synthesizes",
+      "note": "Cited in Exp860 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp848",
       "target": "Exp850",
       "source_num": 848,
@@ -40571,6 +40717,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp854",
+      "target": "Exp860",
+      "source_num": 854,
+      "target_num": 860,
+      "relation": "synthesizes",
+      "note": "Cited in Exp860 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp855",
       "target": "Exp857",
       "source_num": 855,
@@ -40587,6 +40742,42 @@
       "relation": "synthesizes",
       "note": "Zero-shot 108-slot volvelle parse of 6 extreme quadrant exemplar folios (f40r/v, f22v, f102r2/v2, f85r2): Mean <=L1=95.37%, Mean +2-Part=97.95% (f40r 100.0%, 0/102 unexp!) & 6/6 positive R3->R1 seam compliance (z=+3.13..+5.80)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp857",
+      "target": "Exp861",
+      "source_num": 857,
+      "target_num": 861,
+      "relation": "derived_from",
+      "note": "Within-section page-by-page D2 (ok-/ot-) layout/header driver audit across Herbal_A (38f), Balneo (17f) & Stars (24f): 0/18 covariates survive BH-FDR < 0.05 (min q=0.160), proving page-level D2 is an independent dial",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp858",
+      "target": "Exp860",
+      "source_num": 858,
+      "target_num": 860,
+      "relation": "synthesizes",
+      "note": "860-Exp Milestone unified V5 Concentric + 18x18 Seam simulation: passes 5/5 joint Within+Between gates (H2=5.81b, MI(1;3)=0.35b, Within-Line R3->R1=+0.1426b z=+291.5 vs MS408 +0.1539b z=+289.8, Wrap 5.1% p=0.082 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp860",
+      "target": "Exp862",
+      "source_num": 860,
+      "target_num": 862,
+      "relation": "synthesizes",
+      "note": "1,500-Test Grand Milestone cross-family FDR & epistemic audit: 1,502 primary tests (1,067 positive + 435 honest nulls) with 96.8-100.0% Global BH-FDR survival across ALL 5 families (97.84% overall, 98.13% family, 20/20 Frozen Core; 0 plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp861",
+      "target": "Exp862",
+      "source_num": 861,
+      "target_num": 862,
+      "relation": "derived_from",
+      "note": "Cited in Exp862 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

@@ -1,0 +1,152 @@
+{
+  "experiment": "Exp861_Within_Section_Page_By_Page_D2_Driver_Audit_HerbalA_and_Balneo",
+  "n_tests": 18,
+  "n_bh_fdr_survivors": 0,
+  "min_bh_fdr_q": 0.1597,
+  "tests": [
+    {
+      "section": "Herbal_A_H1",
+      "n_folios": 38,
+      "covariate": "n_tok",
+      "r": 0.0494,
+      "p": 0.7684322093038884,
+      "bh_fdr_q": 0.988
+    },
+    {
+      "section": "Herbal_A_H1",
+      "n_folios": 38,
+      "covariate": "n_para",
+      "r": 0.0,
+      "p": 1.0,
+      "bh_fdr_q": 1.0
+    },
+    {
+      "section": "Herbal_A_H1",
+      "n_folios": 38,
+      "covariate": "mean_line_len",
+      "r": 0.2436,
+      "p": 0.14051355553301006,
+      "bh_fdr_q": 0.439
+    },
+    {
+      "section": "Herbal_A_H1",
+      "n_folios": 38,
+      "covariate": "l0_pf_pct",
+      "r": -0.1246,
+      "p": 0.4559614869446146,
+      "bh_fdr_q": 0.7631
+    },
+    {
+      "section": "Herbal_A_H1",
+      "n_folios": 38,
+      "covariate": "is_verso",
+      "r": 0.0048,
+      "p": 0.9771093501837638,
+      "bh_fdr_q": 1.0
+    },
+    {
+      "section": "Herbal_A_H1",
+      "n_folios": 38,
+      "covariate": "d1",
+      "r": -0.3977,
+      "p": 0.013407018954429388,
+      "bh_fdr_q": 0.1597
+    },
+    {
+      "section": "Balneo_H2",
+      "n_folios": 17,
+      "covariate": "n_tok",
+      "r": -0.3483,
+      "p": 0.1707330395614949,
+      "bh_fdr_q": 0.439
+    },
+    {
+      "section": "Balneo_H2",
+      "n_folios": 17,
+      "covariate": "n_para",
+      "r": 0.5665,
+      "p": 0.01774674976641898,
+      "bh_fdr_q": 0.1597
+    },
+    {
+      "section": "Balneo_H2",
+      "n_folios": 17,
+      "covariate": "mean_line_len",
+      "r": 0.0858,
+      "p": 0.7432426290834048,
+      "bh_fdr_q": 0.988
+    },
+    {
+      "section": "Balneo_H2",
+      "n_folios": 17,
+      "covariate": "l0_pf_pct",
+      "r": -0.3649,
+      "p": 0.1498693951719626,
+      "bh_fdr_q": 0.439
+    },
+    {
+      "section": "Balneo_H2",
+      "n_folios": 17,
+      "covariate": "is_verso",
+      "r": 0.4092,
+      "p": 0.10288263247009591,
+      "bh_fdr_q": 0.439
+    },
+    {
+      "section": "Balneo_H2",
+      "n_folios": 17,
+      "covariate": "d1",
+      "r": 0.1631,
+      "p": 0.5316898652487813,
+      "bh_fdr_q": 0.7975
+    },
+    {
+      "section": "Stars_H3",
+      "n_folios": 24,
+      "covariate": "n_tok",
+      "r": 0.3745,
+      "p": 0.07138091624192448,
+      "bh_fdr_q": 0.4283
+    },
+    {
+      "section": "Stars_H3",
+      "n_folios": 24,
+      "covariate": "n_para",
+      "r": 0.0,
+      "p": 1.0,
+      "bh_fdr_q": 1.0
+    },
+    {
+      "section": "Stars_H3",
+      "n_folios": 24,
+      "covariate": "mean_line_len",
+      "r": 0.1561,
+      "p": 0.46631439395024954,
+      "bh_fdr_q": 0.7631
+    },
+    {
+      "section": "Stars_H3",
+      "n_folios": 24,
+      "covariate": "l0_pf_pct",
+      "r": -0.0046,
+      "p": 0.9830761116790694,
+      "bh_fdr_q": 1.0
+    },
+    {
+      "section": "Stars_H3",
+      "n_folios": 24,
+      "covariate": "is_verso",
+      "r": -0.1565,
+      "p": 0.4651161561682554,
+      "bh_fdr_q": 0.7631
+    },
+    {
+      "section": "Stars_H3",
+      "n_folios": 24,
+      "covariate": "d1",
+      "r": -0.1957,
+      "p": 0.35944141743467883,
+      "bh_fdr_q": 0.7631
+    }
+  ]
+}
