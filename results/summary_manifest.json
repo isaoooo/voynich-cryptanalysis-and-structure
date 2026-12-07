@@ -1,5 +1,5 @@
 {
-  "version": "15.195.0",
+  "version": "15.196.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1176,6 +1176,9 @@
     "exp986_pc1_section_r2_pct": 70.9,
     "exp987_ts_d3d": 0.672,
     "exp988_stars_k2_rv_pct": 100.0,
-    "audit_positive_claims_surviving_bh_fdr_005": 1153
+    "exp989_stars_mode_fdr_hits": 14,
+    "exp990_herbalA_k2_rv_pct": 95.2,
+    "exp991_leafmode_d11d": 1.387,
+    "audit_positive_claims_surviving_bh_fdr_005": 1157
   }
 }

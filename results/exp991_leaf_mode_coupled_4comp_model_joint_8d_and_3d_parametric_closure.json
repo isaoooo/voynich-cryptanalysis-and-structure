@@ -1,0 +1,67 @@
+{
+  "experiment": "Exp991_Leaf_Mode_Coupled_4Comp_Model_Joint_8D_and_3D_Parametric_Closure",
+  "leaf_mode_4comp_3d": {
+    "name": "LeafMode_4Comp_Model",
+    "top50_topic_share_pct": 88.9,
+    "atomic_topic_share_pct": 2.3,
+    "svd_pr_60": 12.67,
+    "total_topic_mi_bits": 0.1484,
+    "d_3d": 0.547
+  },
+  "leaf_mode_4comp_8d": {
+    "name": "LeafMode_4Comp_Model",
+    "n_tokens": 34826,
+    "n_paras": 745,
+    "M1_top50_pct": 78.35,
+    "M2_zipf_alpha": 1.184,
+    "M3_hapax_pct": 43.71,
+    "M5_1d_slot_share_pct": 4.2,
+    "M6_pure_local_pp": 14.31,
+    "M7_wrap_ret_pct": 3.72,
+    "M8_body_echo_excess_pp": 1.66,
+    "M9_l0_minus_body_pp": -2.36,
+    "inline_seam_mi_bits": 0.04919,
+    "body_echo_z": 7.44
+  },
+  "leaf_mode_4comp_d8d": 1.591,
+  "leaf_mode_4comp_8d_hits": 4,
+  "joint_11d_leaderboard": [
+    {
+      "name": "LeafMode_4Comp_Model",
+      "d_3d": 0.547,
+      "d_8d": 1.591,
+      "d_11d_joint": 1.387
+    },
+    {
+      "name": "Celsus_Medical_Latin",
+      "d_3d": 1.818,
+      "d_8d": 7.122,
+      "d_11d_joint": 6.147
+    },
+    {
+      "name": "Timm_Schinner_SelfCit",
+      "d_3d": 0.672,
+      "d_8d": 7.277,
+      "d_11d_joint": 6.216
+    },
+    {
+      "name": "Macer_11c_Herbal_Latin",
+      "d_3d": 2.265,
+      "d_8d": 7.169,
+      "d_11d_joint": 6.227
+    },
+    {
+      "name": "Greshko_Naibbe_Cipher",
+      "d_3d": 2.335,
+      "d_8d": 7.228,
+      "d_11d_joint": 6.284
+    },
+    {
+      "name": "Old_Italian_Prose",
+      "d_3d": 1.852,
+      "d_8d": 7.68,
+      "d_11d_joint": 6.621
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

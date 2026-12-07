@@ -27669,6 +27669,73 @@ def build_fig315_exp986_988(r986: dict, r987: dict, r988: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig316_exp989_991(r989: dict, r990: dict, r991: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 316 (990-Experiment Milestone): Stars 16-vs-9 Mode Anatomy, Codex-Wide R/V Lock Census & Joint 11D Leaf-Mode Closure (Exp989-991)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.1px">Fig. 316 (990-Exp Milestone) — Stars Mode Anatomy, Codex R/V Census &amp; Joint 11D Closure</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp989: Mode 1=V:e/-edy vs Mode 2=V:a/-a (14/80 FDR, 5/6 Q20 bifolia) | Exp990: HA 95.2%, Stars 100%, HB 80% vs Balneo NULL | Exp991: #1 d11D=1.387!</text>')
+
+    # Panel A (Left Top): Exp989 Stars 16-vs-9 Mode Anatomy
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp989: Stars 16-vs-9 Mode Anatomy (V:e/-edy vs V:a/-a)</text>')
+    lh = r989["layout_and_scribe3_habits"]
+    bif = r989["quire20_bifolium_concordance"]
+    rows_a = [
+        ("V:a/(V:a+V:e)%", lh["va_over_vave_pct"]["mode1_mean"], lh["va_over_vave_pct"]["mode2_mean"], lh["va_over_vave_pct"]["mw_p"], 80.0),
+        ("-edy Token %", lh["edy_pct"]["mode1_mean"], lh["edy_pct"]["mode2_mean"], lh["edy_pct"]["mw_p"], 25.0),
+        ("Stem S:e %", 16.46, 6.11, 0.0041, 22.0),
+        ("Paras / Folio", lh["n_paras"]["mode1_mean"], lh["n_paras"]["mode2_mean"], lh["n_paras"]["mw_p"], 16.0),
+    ]
+    for idx, (lbl, m1, m2, pv, mx) in enumerate(rows_a):
+        yb = 108 + idx * 32
+        b1 = max(6, min(115, int(m1 / mx * 115)))
+        b2 = max(6, min(115, int(m2 / mx * 115)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.1px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="122" y="{yb}" width="{b1}" height="8" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{128+b1}" y="{yb+7}" class="val" style="font-size:5.7px;fill:#2563eb">M1={m1:.1f}</text>')
+        lines.append(f'  <rect x="122" y="{yb+10}" width="{b2}" height="8" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{128+b2}" y="{yb+17}" class="val" style="font-size:5.7px;fill:#dc2626">M2={m2:.1f} (p={pv:.4f})</text>')
+    lines.append(f'  <text x="38" y="256" class="note" style="font-size:6.1px">Q20 Bifolia: {bif["n_concordant"]}/6 ({bif["concordance_pct"]:.1f}% vs {bif["null_mean_concordant"]:.2f}, p={bif["exact_perm_p"]:.3f}) | 14/80 feats BH-FDR&lt;0.05!</text>')
+
+    # Panel B (Left Bottom): Exp990 Codex-Wide Same-Leaf R/V Lock Census
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp990 (990-Exp): Codex-Wide K=2 Same-Leaf R/V Lock</text>')
+    for idx, row in enumerate(r990["sections_and_controls"]):
+        yb = 314 + idx * 25
+        bw = max(6, min(145, int(row["same_leaf_rv_pct"] / 100.0 * 145)))
+        col = "#16a34a" if (row["name"].startswith("MS408") and row["rv_fisher_p"] < 0.05) else ("#94a3b8" if row["rv_fisher_p"] >= 0.05 else "#2563eb")
+        short = row["name"].replace("MS408_", "").replace("Ctrl_", "Ctrl ")
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:6.1px">{escape(short[:16])}</text>')
+        lines.append(f'  <rect x="128" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{134+bw}" y="{yb+9}" class="val" style="font-size:5.8px;fill:#0f172a">{row["same_leaf_rv_match"]}/{row["same_leaf_rv_total"]} ({row["same_leaf_rv_pct"]:.1f}%, p={row["rv_fisher_p"]:.4g})</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:6.1px">Stars 100% + Herbal-A 95.2% (diff plants!) + Herbal-B 80% lock R/V; Balneo NULL (55.6%)!</text>')
+
+    # Panel C (Right): Exp991 Joint 11D (8D + 3D) Closure Leaderboard
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp991: Joint 11D (8D + 3D) Leaf-Mode 4-Comp Closure</text>')
+    lines.append('  <text x="482" y="114" class="note" style="font-size:6.4px">Combined 11D distance to MS 408 (8D H+V Reset + 3D Parametric Plane):</text>')
+    for idx, row in enumerate(r991["joint_11d_leaderboard"]):
+        yb = 128 + idx * 34
+        bw = max(10, min(155, int(row["d_11d_joint"] / 7.0 * 155)))
+        col = "#16a34a" if "LeafMode" in row["name"] else ("#d97706" if "Timm" in row["name"] else ("#dc2626" if "Naibbe" in row["name"] else "#2563eb"))
+        short = row["name"].replace("_Medical_Latin", " Latin").replace("_11c_Herbal_Latin", " 11c").replace("_Prose", "").replace("_Cipher", "")
+        lines.append(f'  <text x="484" y="{yb+11}" class="axis" style="font-size:6.1px">{escape(short[:20])}</text>')
+        lines.append(f'  <rect x="606" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{612+bw}" y="{yb+10}" class="val" style="font-size:5.9px;fill:#0f172a">d11D={row["d_11d_joint"]:.2f} (8D={row["d_8d"]:.2f}, 3D={row["d_3d"]:.2f})</text>')
+
+    g3 = r991["leaf_mode_4comp_3d"]
+    g8 = r991["leaf_mode_4comp_8d"]
+    lines.append('  <line x1="482" y1="346" x2="882" y2="346" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="368" class="val" style="font-size:7.1px;fill:#16a34a">LeafMode_4Comp_Model Joint Victory (Exp991):</text>')
+    lines.append(f'  <text x="488" y="386" class="axis" style="font-size:6.3px;fill:#0f172a">• Beats Timm-Schinner on 3D Plane: d3D={g3["d_3d"]:.3f} vs 0.672 (MI={g3["total_topic_mi_bits"]:.4f}b == MS408!).</text>')
+    lines.append(f'  <text x="488" y="404" class="axis" style="font-size:6.3px;fill:#0f172a">• Preserves 8D Reset: d8D={r991["leaf_mode_4comp_d8d"]:.3f} (Wrap={g8["M7_wrap_ret_pct"]:.1f}%) vs Ext 7.12-7.68!</text>')
+    lines.append('  <text x="488" y="422" class="axis" style="font-size:6.3px;fill:#0f172a">• Joint 11D: 4.4x-4.8x closer than ALL external languages, ciphers &amp; Self-Cit!</text>')
+    lines.append('  <text x="488" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 991 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.196.0 (990-Exp Milestone · Exp989-991, Fig. 316): Stars Mode Anatomy, Codex R/V Lock Census &amp; Joint 11D Closure.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28646,6 +28713,9 @@ def generate_figures() -> list[Path]:
     r986 = json.loads((RESULTS_DIR / "exp986_currierB_lowdim_pc1_pc2_pc3_physical_and_scribal_anatomy.json").read_text(encoding="utf-8"))
     r987 = json.loads((RESULTS_DIR / "exp987_lowdim_parametric_plane_showdown_ms408_vs_ciphers_generators_and_languages.json").read_text(encoding="utf-8"))
     r988 = json.loads((RESULTS_DIR / "exp988_stars_25leaves_unified_mode_discrete_clusters_vs_continuous_gradient.json").read_text(encoding="utf-8"))
+    r989 = json.loads((RESULTS_DIR / "exp989_stars_16vs9_discrete_modes_bifolio_codicology_and_lexical_anatomy.json").read_text(encoding="utf-8"))
+    r990 = json.loads((RESULTS_DIR / "exp990_990exp_milestone_all_sections_discrete_sheet_modes_and_rv_lock_census.json").read_text(encoding="utf-8"))
+    r991 = json.loads((RESULTS_DIR / "exp991_leaf_mode_coupled_4comp_model_joint_8d_and_3d_parametric_closure.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28963,6 +29033,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig313_exp980_982_980exp_milestone_lossy100_wrapper_budget_and_topic_inversion.svg", build_fig313_exp980_982(r980, r981, r982)),
         (FIGURES_DIR / "fig314_exp983_985_stars_wrapper_stem_lock_5sec_inversion_and_svd_dim.svg", build_fig314_exp983_985(r983, r984, r985)),
         (FIGURES_DIR / "fig315_exp986_988_curB_pc123_3d_parametric_showdown_and_stars_100pct_rv_bimodality.svg", build_fig315_exp986_988(r986, r987, r988)),
+        (FIGURES_DIR / "fig316_exp989_991_990exp_milestone_mode_anatomy_rv_census_and_11d_closure.svg", build_fig316_exp989_991(r989, r990, r991)),
     ]
     written = []
     for path, content in outputs:

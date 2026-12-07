@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 988,
-  "n_edges": 1486,
+  "n_nodes": 991,
+  "n_edges": 1490,
   "status_counts": {
     "refuted": 48,
-    "supported": 838,
+    "supported": 841,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1144,
+    "derived_from": 1147,
     "refutes": 22,
-    "synthesizes": 267,
+    "synthesizes": 268,
     "narrows": 53
   },
   "theme_labels_ja": {
@@ -32468,6 +32468,11 @@
           "exp_id": "Exp958",
           "exp_num": 958,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp991",
+          "exp_num": 991,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -33697,7 +33702,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp991",
+          "exp_num": 991,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp988",
@@ -33717,6 +33728,91 @@
         {
           "exp_id": "Exp983",
           "exp_num": 983,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp989",
+          "exp_num": 989,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp990",
+          "exp_num": 990,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp989",
+      "exp_num": 989,
+      "title": "Exp989_Stars_16vs9_Discrete_Modes_Bifolium_Codicology_and_Lexical_Anatomy",
+      "headline": "Exp989 ([Hole L4-1 / L4-2]): Physical, Codicological (Quire 20 Conjoint Bifolia) & Lexical Anatomy of Stars' 16-vs-9 Discrete Modes (100% Same-Leaf R/V Lock)",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 316",
+      "script": "src/exp989_stars_16vs9_discrete_modes_bifolio_codicology_and_lexical_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp988",
+          "exp_num": 988,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp990",
+      "exp_num": 990,
+      "title": "Exp990_990Exp_Milestone_All_Sections_Discrete_Sheet_Modes_and_RV_Lock_Census",
+      "headline": "Exp990 ([990-Experiment Milestone — Hole L4-1]): Codex-Wide Census of Discrete Sheet Modes (K=2 Silhouette, Ashman's D & Same-Leaf R/V Lock) Across All MS 408",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 316",
+      "script": "src/exp990_990exp_milestone_all_sections_discrete_sheet_modes_and_rv_lock_census.py",
+      "parents": [
+        {
+          "exp_id": "Exp988",
+          "exp_num": 988,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp991",
+      "exp_num": 991,
+      "title": "Exp991_Leaf_Mode_Coupled_4Comp_Model_Joint_8D_and_3D_Parametric_Closure",
+      "headline": "Exp991 ([Hole L3-1 / L4-1]): Leaf-Mode-Coupled 4-Component Model — Joint Closure on BOTH the 8D Horizontal/Vertical Plane (Exp954) AND the 3D Parametric Plane",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 316",
+      "script": "src/exp991_leaf_mode_coupled_4comp_model_joint_8d_and_3d_parametric_closure.py",
+      "parents": [
+        {
+          "exp_id": "Exp954",
+          "exp_num": 954,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp987",
+          "exp_num": 987,
           "relation": "derived_from"
         }
       ],
@@ -46631,6 +46727,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp954",
+      "target": "Exp991",
+      "source_num": 954,
+      "target_num": 991,
+      "relation": "synthesizes",
+      "note": "Combines Exp954 8D horizontal+vertical benchmark with Exp987 3D parametric plane into Exp991 joint 11D closure",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp955",
       "target": "Exp957",
       "source_num": 955,
@@ -47096,6 +47201,33 @@
       "target_num": 987,
       "relation": "derived_from",
       "note": "[Hole L3-1/L4-1] 3D Parametric-Code Showdown (Top50%, Atomic%, PR60): Timm-Schinner (#1 d3D=0.672) mimics closed-vocab PR (while failing 8D wrap reset), whereas Greshko Naibbe wipes out leaf Topic MI (0.0024b, d3D=2.335)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp987",
+      "target": "Exp991",
+      "source_num": 987,
+      "target_num": 991,
+      "relation": "derived_from",
+      "note": "[Hole L3-1/L4-1] Leaf-Mode-Coupled 4-Component Model achieves joint 11D closure: beats Timm-Schinner on 3D plane (d3D=0.547 vs 0.672, TopicMI=0.1484b==MS408) AND preserves 8D wrap-reset (d8D=1.591, wrap=3.7% vs Ext 7.12-7.68) -> #1 d11D=1.387 (4.4x-4.8x closer)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp988",
+      "target": "Exp989",
+      "source_num": 988,
+      "target_num": 989,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] Stars 16-vs-9 Mode Anatomy: Mode 1=V:e/-edy (18.0% vs 10.8% p=0.0036) vs Mode 2=V:a/-a (64.9% vs 49.2% p=0.0011, 14/80 BH-FDR<0.05); layout NULL; Q20 conjoint bifolia 5/6 (83.3% vs 2.82/6, exact p=0.152)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp988",
+      "target": "Exp990",
+      "source_num": 988,
+      "target_num": 990,
+      "relation": "derived_from",
+      "note": "[990-Exp Milestone] Codex-Wide K=2 Same-Leaf R/V Lock Census: Stars 12/12 (100%, p=3.2e-4), Herbal-A 40/42 (95.2%, p=4.5e-7 even across different plants!) & Herbal-B 12/15 (80.0%, p=0.012) lock R/V, while Balneo (5/9, p=0.718) & Macer (7/12, p=0.331) are NULL",
       "evidence_source": "curated"
     }
   ]

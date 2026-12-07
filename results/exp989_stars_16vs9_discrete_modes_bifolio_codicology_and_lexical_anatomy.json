@@ -1,0 +1,273 @@
+{
+  "experiment": "Exp989_Stars_16vs9_Discrete_Modes_Bifolium_Codicology_and_Lexical_Anatomy",
+  "mode1_n_folios": 9,
+  "mode2_n_folios": 16,
+  "quire20_bifolium_concordance": {
+    "n_concordant": 5,
+    "n_bifolia": 6,
+    "concordance_pct": 83.3,
+    "null_mean_concordant": 2.818,
+    "exact_perm_p": 0.15152,
+    "bifolia": [
+      {
+        "bifolium": "T.1",
+        "left_leaf": "f103",
+        "right_leaf": "f116",
+        "left_mode": 1,
+        "right_mode": 1,
+        "concordant": true
+      },
+      {
+        "bifolium": "T.2",
+        "left_leaf": "f104",
+        "right_leaf": "f115",
+        "left_mode": 2,
+        "right_mode": 2,
+        "concordant": true
+      },
+      {
+        "bifolium": "T.3",
+        "left_leaf": "f105",
+        "right_leaf": "f114",
+        "left_mode": 2,
+        "right_mode": 2,
+        "concordant": true
+      },
+      {
+        "bifolium": "T.4",
+        "left_leaf": "f106",
+        "right_leaf": "f113",
+        "left_mode": 2,
+        "right_mode": 2,
+        "concordant": true
+      },
+      {
+        "bifolium": "T.5",
+        "left_leaf": "f107",
+        "right_leaf": "f112",
+        "left_mode": 2,
+        "right_mode": 1,
+        "concordant": false
+      },
+      {
+        "bifolium": "T.6",
+        "left_leaf": "f108",
+        "right_leaf": "f111",
+        "left_mode": 1,
+        "right_mode": 1,
+        "concordant": true
+      }
+    ]
+  },
+  "layout_and_scribe3_habits": {
+    "n_paras": {
+      "mode1_mean": 10.89,
+      "mode2_mean": 12.12,
+      "diff_m1_minus_m2": -1.24,
+      "mw_p": 0.3017
+    },
+    "n_lines": {
+      "mode1_mean": 50.0,
+      "mode2_mean": 44.62,
+      "diff_m1_minus_m2": 5.38,
+      "mw_p": 0.006813
+    },
+    "n_words": {
+      "mode1_mean": 510.44,
+      "mode2_mean": 437.0,
+      "diff_m1_minus_m2": 73.44,
+      "mw_p": 0.02531
+    },
+    "words_per_para": {
+      "mode1_mean": 54.7,
+      "mode2_mean": 43.14,
+      "diff_m1_minus_m2": 11.56,
+      "mw_p": 0.2458
+    },
+    "words_per_line": {
+      "mode1_mean": 10.17,
+      "mode2_mean": 9.8,
+      "diff_m1_minus_m2": 0.37,
+      "mw_p": 0.3802
+    },
+    "p0w0_gallows_pct": {
+      "mode1_mean": 82.47,
+      "mode2_mean": 92.47,
+      "diff_m1_minus_m2": -10.0,
+      "mw_p": 0.06675
+    },
+    "eedy_over_edy_pct": {
+      "mode1_mean": 38.17,
+      "mode2_mean": 31.7,
+      "diff_m1_minus_m2": 6.47,
+      "mw_p": 0.2948
+    },
+    "edy_pct": {
+      "mode1_mean": 18.01,
+      "mode2_mean": 10.75,
+      "diff_m1_minus_m2": 7.26,
+      "mw_p": 0.00355
+    },
+    "qo_pct": {
+      "mode1_mean": 17.48,
+      "mode2_mean": 16.03,
+      "diff_m1_minus_m2": 1.45,
+      "mw_p": 0.4446
+    },
+    "aiin_over_ain_pct": {
+      "mode1_mean": 48.1,
+      "mode2_mean": 76.21,
+      "diff_m1_minus_m2": -28.12,
+      "mw_p": 0.0002087
+    },
+    "m_end_pct": {
+      "mode1_mean": 3.12,
+      "mode2_mean": 3.05,
+      "diff_m1_minus_m2": 0.07,
+      "mw_p": 0.3218
+    },
+    "va_over_vave_pct": {
+      "mode1_mean": 49.2,
+      "mode2_mean": 64.87,
+      "diff_m1_minus_m2": -15.67,
+      "mw_p": 0.001133
+    }
+  },
+  "feature_80_scan": {
+    "n_features": 80,
+    "n_bh_fdr_lt_05": 14,
+    "top8_mode1_enriched": [
+      {
+        "feature": "S:e",
+        "m1_pct": 16.457,
+        "m2_pct": 6.11,
+        "ratio_m1_m2": 2.69,
+        "mw_p": 6.572e-05,
+        "bh_q": 0.004058
+      },
+      {
+        "feature": "S:ck",
+        "m1_pct": 1.951,
+        "m2_pct": 0.617,
+        "ratio_m1_m2": 3.13,
+        "mw_p": 0.0001662,
+        "bh_q": 0.004058
+      },
+      {
+        "feature": "W:qok|ey",
+        "m1_pct": 2.651,
+        "m2_pct": 0.577,
+        "ratio_m1_m2": 4.53,
+        "mw_p": 0.0002029,
+        "bh_q": 0.004058
+      },
+      {
+        "feature": "W:ok|ey",
+        "m1_pct": 1.665,
+        "m2_pct": 0.362,
+        "ratio_m1_m2": 4.51,
+        "mw_p": 0.000321,
+        "bh_q": 0.005136
+      },
+      {
+        "feature": "S:ke",
+        "m1_pct": 1.095,
+        "m2_pct": 0.285,
+        "ratio_m1_m2": 3.75,
+        "mw_p": 0.0004725,
+        "bh_q": 0.0063
+      },
+      {
+        "feature": "W:she|y",
+        "m1_pct": 2.473,
+        "m2_pct": 1.123,
+        "ratio_m1_m2": 2.19,
+        "mw_p": 0.006027,
+        "bh_q": 0.04025
+      },
+      {
+        "feature": "W:|edy",
+        "m1_pct": 3.542,
+        "m2_pct": 2.087,
+        "ratio_m1_m2": 1.69,
+        "mw_p": 0.008475,
+        "bh_q": 0.04843
+      },
+      {
+        "feature": "S:y",
+        "m1_pct": 4.738,
+        "m2_pct": 2.757,
+        "ratio_m1_m2": 1.72,
+        "mw_p": 0.01272,
+        "bh_q": 0.06784
+      }
+    ],
+    "top8_mode2_enriched": [
+      {
+        "feature": "S:ka",
+        "m1_pct": 0.212,
+        "m2_pct": 0.836,
+        "ratio_m1_m2": 0.26,
+        "mw_p": 0.0001323,
+        "bh_q": 0.004058
+      },
+      {
+        "feature": "S:ta",
+        "m1_pct": 0.158,
+        "m2_pct": 0.995,
+        "ratio_m1_m2": 0.17,
+        "mw_p": 0.0008851,
+        "bh_q": 0.009266
+      },
+      {
+        "feature": "S:o",
+        "m1_pct": 2.8,
+        "m2_pct": 4.961,
+        "ratio_m1_m2": 0.57,
+        "mw_p": 0.0009266,
+        "bh_q": 0.009266
+      },
+      {
+        "feature": "S:ai",
+        "m1_pct": 0.142,
+        "m2_pct": 0.909,
+        "ratio_m1_m2": 0.17,
+        "mw_p": 0.003038,
+        "bh_q": 0.027
+      },
+      {
+        "feature": "W:|iin",
+        "m1_pct": 0.892,
+        "m2_pct": 2.38,
+        "ratio_m1_m2": 0.38,
+        "mw_p": 0.00355,
+        "bh_q": 0.0284
+      },
+      {
+        "feature": "W:o|iin",
+        "m1_pct": 0.518,
+        "m2_pct": 1.198,
+        "ratio_m1_m2": 0.44,
+        "mw_p": 0.006037,
+        "bh_q": 0.04025
+      },
+      {
+        "feature": "S:da",
+        "m1_pct": 0.246,
+        "m2_pct": 1.157,
+        "ratio_m1_m2": 0.22,
+        "mw_p": 0.00678,
+        "bh_q": 0.04173
+      },
+      {
+        "feature": "S:kch",
+        "m1_pct": 0.077,
+        "m2_pct": 0.359,
+        "ratio_m1_m2": 0.24,
+        "mw_p": 0.01942,
+        "bh_q": 0.0914
+      }
+    ]
+  },
+  "plaintext_words_claimed": 0
+}

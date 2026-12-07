@@ -1,0 +1,120 @@
+{
+  "experiment": "Exp990_990Exp_Milestone_All_Sections_Discrete_Sheet_Modes_and_RV_Lock_Census",
+  "sections_and_controls": [
+    {
+      "name": "MS408_Stars",
+      "n_folios": 25,
+      "cluster_sizes_k2": [
+        16,
+        9
+      ],
+      "k2_silhouette": 0.1908,
+      "null_silhouette": 0.0535,
+      "sil_z": 14.58,
+      "sil_p": 0.005,
+      "pc1_ashman_d": 4.479,
+      "same_leaf_rv_match": 12,
+      "same_leaf_rv_total": 12,
+      "same_leaf_rv_pct": 100.0,
+      "diff_leaf_pct": 50.0,
+      "rv_fisher_or": "Infinity",
+      "rv_fisher_p": 0.0003165
+    },
+    {
+      "name": "MS408_Balneo",
+      "n_folios": 19,
+      "cluster_sizes_k2": [
+        14,
+        5
+      ],
+      "k2_silhouette": 0.1363,
+      "null_silhouette": 0.0591,
+      "sil_z": 6.0,
+      "sil_p": 0.005,
+      "pc1_ashman_d": 4.378,
+      "same_leaf_rv_match": 5,
+      "same_leaf_rv_total": 9,
+      "same_leaf_rv_pct": 55.6,
+      "diff_leaf_pct": 59.3,
+      "rv_fisher_or": 0.86,
+      "rv_fisher_p": 0.7183
+    },
+    {
+      "name": "MS408_Herbal_B",
+      "n_folios": 32,
+      "cluster_sizes_k2": [
+        17,
+        15
+      ],
+      "k2_silhouette": 0.1477,
+      "null_silhouette": 0.0476,
+      "sil_z": 13.43,
+      "sil_p": 0.005,
+      "pc1_ashman_d": 4.034,
+      "same_leaf_rv_match": 12,
+      "same_leaf_rv_total": 15,
+      "same_leaf_rv_pct": 80.0,
+      "diff_leaf_pct": 47.6,
+      "rv_fisher_or": 4.4,
+      "rv_fisher_p": 0.01227
+    },
+    {
+      "name": "MS408_Herbal_A",
+      "n_folios": 90,
+      "cluster_sizes_k2": [
+        67,
+        23
+      ],
+      "k2_silhouette": 0.0914,
+      "null_silhouette": 0.029,
+      "sil_z": 12.34,
+      "sil_p": 0.005,
+      "pc1_ashman_d": 3.729,
+      "same_leaf_rv_match": 40,
+      "same_leaf_rv_total": 42,
+      "same_leaf_rv_pct": 95.2,
+      "diff_leaf_pct": 61.2,
+      "rv_fisher_or": 12.7,
+      "rv_fisher_p": 4.523e-07
+    },
+    {
+      "name": "Ctrl_Celsus_25",
+      "n_folios": 25,
+      "cluster_sizes_k2": [
+        16,
+        9
+      ],
+      "k2_silhouette": 0.1524,
+      "null_silhouette": 0.0524,
+      "sil_z": 10.65,
+      "sil_p": 0.005,
+      "pc1_ashman_d": 4.364,
+      "same_leaf_rv_match": 11,
+      "same_leaf_rv_total": 12,
+      "same_leaf_rv_pct": 91.7,
+      "diff_leaf_pct": 50.3,
+      "rv_fisher_or": 10.85,
+      "rv_fisher_p": 0.004089
+    },
+    {
+      "name": "Ctrl_Macer_25",
+      "n_folios": 25,
+      "cluster_sizes_k2": [
+        13,
+        12
+      ],
+      "k2_silhouette": 0.071,
+      "null_silhouette": 0.0559,
+      "sil_z": 1.89,
+      "sil_p": 0.0448,
+      "pc1_ashman_d": 2.268,
+      "same_leaf_rv_match": 7,
+      "same_leaf_rv_total": 12,
+      "same_leaf_rv_pct": 58.3,
+      "diff_leaf_pct": 47.6,
+      "rv_fisher_or": 1.54,
+      "rv_fisher_p": 0.3311
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

@@ -872,6 +872,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r983 = load("exp983_stars_25leaves_wrapper_0198b_vs_top50_stem_0109b_coupling_mantel.json")
     r986 = load("exp986_currierB_lowdim_pc1_pc2_pc3_physical_and_scribal_anatomy.json")
     r988 = load("exp988_stars_25leaves_unified_mode_discrete_clusters_vs_continuous_gradient.json")
+    r989 = load("exp989_stars_16vs9_discrete_modes_bifolio_codicology_and_lexical_anatomy.json")
+    r990 = load("exp990_990exp_milestone_all_sections_discrete_sheet_modes_and_rv_lock_census.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2522,6 +2524,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp986_curB_pc1_same_leaf_rv_spearman", "positive_claim", float(r986["pcs"][0]["same_leaf_rv_p"])),
         ("exp988_stars_k2_silhouette_perm", "positive_claim", float(r988["silhouette_sweep"][0]["perm_p"])),
         ("exp988_stars_k2_same_leaf_rv_100pct_fisher", "positive_claim", float(r988["k2_same_leaf_rv_concordance"]["fisher_p"])),
+        ("exp989_stars_mode1_vs_mode2_va_polarity_mw", "positive_claim", float(r989["layout_and_scribe3_habits"]["va_over_vave_pct"]["mw_p"])),
+        ("exp989_stars_mode1_vs_mode2_edy_mw", "positive_claim", float(r989["layout_and_scribe3_habits"]["edy_pct"]["mw_p"])),
+        ("exp989_stars_q20_bifolium_concordance_null", "null_control", float(r989["quire20_bifolium_concordance"]["exact_perm_p"])),
+        ("exp990_herbalA_k2_same_leaf_rv_95pct_fisher", "positive_claim", float(r990["sections_and_controls"][3]["rv_fisher_p"])),
+        ("exp990_herbalB_k2_same_leaf_rv_80pct_fisher", "positive_claim", float(r990["sections_and_controls"][2]["rv_fisher_p"])),
+        ("exp990_balneo_k2_same_leaf_rv_null", "null_control", float(r990["sections_and_controls"][1]["rv_fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

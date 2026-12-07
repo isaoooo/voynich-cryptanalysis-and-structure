@@ -610,6 +610,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (985, 986, "derived_from", "[Hole L4-1/L4-2] Currier B PC1-PC3 Anatomy: PC1 (16.8%) tracks Section R2=70.9% (p=2.7e-14) + Same-Leaf R/V r=+0.905; PC2 (9.1%) tracks Section 62.0% + Scribe 32.9%; PC3 (7.1%) is a pure within-Stars register dial (Section p=0.186 NULL)"),
     (985, 987, "derived_from", "[Hole L3-1/L4-1] 3D Parametric-Code Showdown (Top50%, Atomic%, PR60): Timm-Schinner (#1 d3D=0.672) mimics closed-vocab PR (while failing 8D wrap reset), whereas Greshko Naibbe wipes out leaf Topic MI (0.0024b, d3D=2.335)"),
     (983, 988, "derived_from", "[Hole L4-1/L4-2 Breakthrough] Stars 25-Leaf Discrete Bimodality: K=2 Silhouette=0.191 vs 0.053 (z=+15.3, p=0.005), PC1 Ashman's D=4.479, and 12/12 (100.0%) Same-Leaf R/V pairs lock to the exact same mode (OR=inf, p=0.0004)"),
+    (988, 989, "derived_from", "[Hole L4-1/L4-2] Stars 16-vs-9 Mode Anatomy: Mode 1=V:e/-edy (18.0% vs 10.8% p=0.0036) vs Mode 2=V:a/-a (64.9% vs 49.2% p=0.0011, 14/80 BH-FDR<0.05); layout NULL; Q20 conjoint bifolia 5/6 (83.3% vs 2.82/6, exact p=0.152)"),
+    (988, 990, "derived_from", "[990-Exp Milestone] Codex-Wide K=2 Same-Leaf R/V Lock Census: Stars 12/12 (100%, p=3.2e-4), Herbal-A 40/42 (95.2%, p=4.5e-7 even across different plants!) & Herbal-B 12/15 (80.0%, p=0.012) lock R/V, while Balneo (5/9, p=0.718) & Macer (7/12, p=0.331) are NULL"),
+    (987, 991, "derived_from", "[Hole L3-1/L4-1] Leaf-Mode-Coupled 4-Component Model achieves joint 11D closure: beats Timm-Schinner on 3D plane (d3D=0.547 vs 0.672, TopicMI=0.1484b==MS408) AND preserves 8D wrap-reset (d8D=1.591, wrap=3.7% vs Ext 7.12-7.68) -> #1 d11D=1.387 (4.4x-4.8x closer)"),
+    (954, 991, "synthesizes", "Combines Exp954 8D horizontal+vertical benchmark with Exp987 3D parametric plane into Exp991 joint 11D closure"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
