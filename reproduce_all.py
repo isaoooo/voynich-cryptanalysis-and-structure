@@ -989,6 +989,9 @@ from exp970_970exp_milestone_90exp_post_reset_synthesis_and_road_to_1000 import 
 from exp971_pharma12_and_dual5_anchors_shelf_tier_and_herbal16d_visual_audit import run_exp971
 from exp972_zodiac26_anchors_12month_seasonal_and_concentric_ring_profile import run_exp972
 from exp973_29x29_integrated_anchor_graph_centrality_and_optimal_5crib_seeding import run_exp973
+from exp974_ms408_bottom8_peripheral_specialist_anchors_precision_anatomy import run_exp974
+from exp975_29x29_anchor_graph_topology_showdown_vs_celsus_macer_pliny_apicius import run_exp975
+from exp976_cross_author_29x29_seeded_qap_limit_test_celsus_vs_pliny_macer_apicius import run_exp976
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1989,6 +1992,9 @@ def main():
     r971 = run_exp971()
     r972 = run_exp972()
     r973 = run_exp973()
+    r974 = run_exp974()
+    r975 = run_exp975()
+    r976 = run_exp976()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3172,6 +3178,9 @@ def main():
             "exp971_visual_192_fdr_hits": r971["part_b_herbalA_16d_visual_scan"]["n_bh_fdr_lt_05"],
             "exp972_zodiac_month_ha_p": r972["calendar_month_to_prose_section"]["herbalA_p"],
             "exp973_bot5_periph_acc_pct": r973["part_b_celsus_29x29_k5_seeding_strategies"]["bottom5_peripheral"]["mean_free_acc_pct"],
+            "exp974_bot8_hhi_mw_p": r974["bot8_vs_top8_summary"]["section_hhi_mw_p"],
+            "exp975_apicius_d5d": r975["ranked_corpora"][2]["d_5d"],
+            "exp976_celsus_pliny_k10_acc": r976["cross_author_pairs"]["Celsus_vs_Pliny_Botanical"]["curve"][-1]["free_acc_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

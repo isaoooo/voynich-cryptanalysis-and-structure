@@ -595,6 +595,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (961, 971, "narrows", "[Hole L2-1/L4-2] Pharma-12 & Dual-5 Shelf-Tier + Herbal-A 16D Visual Audit: honest NULL on both Pharma shelf height (MW p=0.543, KW p=0.563) & 192 Herbal-A 16D visual tests (0/192 BH-FDR, min q=1.00)"),
     (962, 972, "narrows", "[Hole L2-3/L4-2] Zodiac-26 12-Month & Concentric Ring Profile: Dual-5 trend broader across months (3.40 vs 2.14, p=0.064) with 50/50 Outer/Inner split (p=1.00), while calendar month does NOT predict Herbal-A/Balneo/Stars prose shares (all p>0.52 NULL)"),
     (966, 973, "derived_from", "[Hole L4-2] 29x29 Network Centrality & Optimal k=5 Seeding: MS 408 Top-5 hubs are ar/kee/ol/pche/pa, while Celsus 29x29 PosCtrl reveals pinning 5 specialist peripheral nodes hits 40.1% (9.62x chance) beating Random (28.5%) & Top-5 Hubs (34.4%)"),
+    (973, 974, "derived_from", "[Hole L4-2] Precision Anatomy of MS 408 Bottom-8 Peripheral Anchors (or, eeoda, eeol, ral, ala, ald, oldam, eal): higher mean section HHI (0.504 vs 0.316, MW p=0.227 NS) and DomSec% (56.6% vs 45.2%)"),
+    (964, 975, "derived_from", "[Hole L4-1/L4-2] 29x29 Graph Topology 5D Showdown vs 4 Latin Genres: Apicius Recipe Latin (#1 d5D=0.462, nz=79.6%, L1/L2=2.61) sits 3.1x-4.9x closer to MS 408 (nz=68.0%, L1/L2=2.65) than Pliny (1.425), Celsus (1.907) & Macer (2.250)"),
+    (966, 976, "narrows", "[Hole L4-2 Fundamental Limit] Cross-Author 29x29 Seeded QAP collapses 0/4 across real Latin medical pairs (Celsus<->Pliny/Macer/Apicius, Pliny<->Macer: true_r=-0.13..-0.38, k=5..10 Acc 0.5%-9.9%, z<=+0.14), proving folio-QAP requires a same-tradition parallel text"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

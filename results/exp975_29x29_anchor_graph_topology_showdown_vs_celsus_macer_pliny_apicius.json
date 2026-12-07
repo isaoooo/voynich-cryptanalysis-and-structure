@@ -1,0 +1,67 @@
+{
+  "experiment": "Exp975_29x29_Anchor_Graph_Topology_Showdown_vs_Celsus_Macer_Pliny_Apicius",
+  "metrics_5d": [
+    "mean_cosine",
+    "nonzero_edge_pct",
+    "weighted_deg_cv",
+    "weighted_clustering",
+    "spectral_l1_l2"
+  ],
+  "ranked_corpora": [
+    {
+      "name": "MS408_29_Real",
+      "d_5d": 0.0,
+      "mean_cosine": 0.1206,
+      "nonzero_edge_pct": 68.0,
+      "weighted_deg_cv": 0.3427,
+      "weighted_clustering": 0.2431,
+      "spectral_l1_l2": 2.652
+    },
+    {
+      "name": "MS408_SectionStrat_Null",
+      "d_5d": 0.269,
+      "mean_cosine": 0.1041,
+      "nonzero_edge_pct": 64.675,
+      "weighted_deg_cv": 0.4017,
+      "weighted_clustering": 0.24,
+      "spectral_l1_l2": 3.2823
+    },
+    {
+      "name": "Apicius_Recipe_Latin",
+      "d_5d": 0.462,
+      "mean_cosine": 0.113,
+      "nonzero_edge_pct": 79.6,
+      "weighted_deg_cv": 0.2797,
+      "weighted_clustering": 0.1833,
+      "spectral_l1_l2": 2.607
+    },
+    {
+      "name": "Pliny_Botanical_Latin",
+      "d_5d": 1.425,
+      "mean_cosine": 0.2707,
+      "nonzero_edge_pct": 100.0,
+      "weighted_deg_cv": 0.1693,
+      "weighted_clustering": 0.3731,
+      "spectral_l1_l2": 4.907
+    },
+    {
+      "name": "Celsus_Medical_Latin",
+      "d_5d": 1.907,
+      "mean_cosine": 0.312,
+      "nonzero_edge_pct": 100.0,
+      "weighted_deg_cv": 0.1114,
+      "weighted_clustering": 0.5142,
+      "spectral_l1_l2": 10.516
+    },
+    {
+      "name": "Macer_11c_Herbal_Latin",
+      "d_5d": 2.25,
+      "mean_cosine": 0.3241,
+      "nonzero_edge_pct": 100.0,
+      "weighted_deg_cv": 0.1088,
+      "weighted_clustering": 0.553,
+      "spectral_l1_l2": 17.722
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

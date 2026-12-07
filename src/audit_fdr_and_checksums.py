@@ -868,6 +868,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r971 = load("exp971_pharma12_and_dual5_anchors_shelf_tier_and_herbal16d_visual_audit.json")
     r972 = load("exp972_zodiac26_anchors_12month_seasonal_and_concentric_ring_profile.json")
     r973 = load("exp973_29x29_integrated_anchor_graph_centrality_and_optimal_5crib_seeding.json")
+    r974 = load("exp974_ms408_bottom8_peripheral_specialist_anchors_precision_anatomy.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2510,6 +2511,7 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp971_pharma12_shelf_tier_mw_null", "null_control", float(r971["part_a_pharma_shelf_tier"]["mw_p_pharma12_vs_other"])),
         ("exp972_zodiac26_month_to_herbalA_null", "null_control", float(r972["calendar_month_to_prose_section"]["herbalA_p"])),
         ("exp973_dual5_centrality_vs_other24_null", "null_control", float(r973["part_a_ms408_29_centrality"]["dual5_vs_other24_mw_p"])),
+        ("exp974_bot8_vs_top8_section_hhi_null", "null_control", float(r974["bot8_vs_top8_summary"]["section_hhi_mw_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

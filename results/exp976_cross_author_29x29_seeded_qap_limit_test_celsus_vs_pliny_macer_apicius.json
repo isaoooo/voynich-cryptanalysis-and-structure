@@ -1,0 +1,220 @@
+{
+  "experiment": "Exp976_Cross_Author_29x29_Seeded_QAP_Limit_Test_Celsus_vs_Pliny_Macer_Apicius",
+  "celsus_same_author_ref": {
+    "true_r": 0.625,
+    "k5_acc_pct": 32.3,
+    "k5_lift": 7.75,
+    "k10_acc_pct": 46.1
+  },
+  "cross_author_pairs": {
+    "Celsus_vs_Pliny_Botanical": {
+      "true_identity_r": -0.1265,
+      "n_shared_stems": 29,
+      "sample_stems": [
+        "aqua",
+        "prae",
+        "corp",
+        "medi",
+        "morb",
+        "inte",
+        "cont",
+        "part"
+      ],
+      "curve": [
+        {
+          "k_cribs": 0,
+          "chance_acc_pct": 3.45,
+          "free_acc_pct": 8.19,
+          "lift_over_chance": 2.38,
+          "mean_r": 0.6182,
+          "null_mean_r": 0.6172,
+          "z_vs_null": 0.08
+        },
+        {
+          "k_cribs": 5,
+          "chance_acc_pct": 4.17,
+          "free_acc_pct": 7.81,
+          "lift_over_chance": 1.87,
+          "mean_r": 0.4777,
+          "null_mean_r": 0.4845,
+          "z_vs_null": -0.07
+        },
+        {
+          "k_cribs": 7,
+          "chance_acc_pct": 4.55,
+          "free_acc_pct": 11.36,
+          "lift_over_chance": 2.5,
+          "mean_r": 0.4636,
+          "null_mean_r": 0.4933,
+          "z_vs_null": -0.48
+        },
+        {
+          "k_cribs": 10,
+          "chance_acc_pct": 5.26,
+          "free_acc_pct": 9.87,
+          "lift_over_chance": 1.87,
+          "mean_r": 0.2838,
+          "null_mean_r": 0.3808,
+          "z_vs_null": -1.58
+        }
+      ]
+    },
+    "Pliny_vs_Macer_Herbal": {
+      "true_identity_r": -0.2134,
+      "n_shared_stems": 29,
+      "sample_stems": [
+        "radi",
+        "vino",
+        "prae",
+        "foli",
+        "herb",
+        "trit",
+        "deco",
+        "medi"
+      ],
+      "curve": [
+        {
+          "k_cribs": 0,
+          "chance_acc_pct": 3.45,
+          "free_acc_pct": 2.59,
+          "lift_over_chance": 0.75,
+          "mean_r": 0.7182,
+          "null_mean_r": 0.7148,
+          "z_vs_null": 0.4
+        },
+        {
+          "k_cribs": 5,
+          "chance_acc_pct": 4.17,
+          "free_acc_pct": 0.52,
+          "lift_over_chance": 0.12,
+          "mean_r": 0.5399,
+          "null_mean_r": 0.5689,
+          "z_vs_null": -0.41
+        },
+        {
+          "k_cribs": 7,
+          "chance_acc_pct": 4.55,
+          "free_acc_pct": 5.11,
+          "lift_over_chance": 1.12,
+          "mean_r": 0.5367,
+          "null_mean_r": 0.5962,
+          "z_vs_null": -1.76
+        },
+        {
+          "k_cribs": 10,
+          "chance_acc_pct": 5.26,
+          "free_acc_pct": 3.29,
+          "lift_over_chance": 0.62,
+          "mean_r": 0.3624,
+          "null_mean_r": 0.4359,
+          "z_vs_null": -0.89
+        }
+      ]
+    },
+    "Celsus_vs_Macer_Herbal": {
+      "true_identity_r": -0.2327,
+      "n_shared_stems": 29,
+      "sample_stems": [
+        "medi",
+        "prae",
+        "morb",
+        "dolo",
+        "cura",
+        "febr",
+        "cont",
+        "supe"
+      ],
+      "curve": [
+        {
+          "k_cribs": 0,
+          "chance_acc_pct": 3.45,
+          "free_acc_pct": 1.72,
+          "lift_over_chance": 0.5,
+          "mean_r": 0.7228,
+          "null_mean_r": 0.7202,
+          "z_vs_null": 0.33
+        },
+        {
+          "k_cribs": 5,
+          "chance_acc_pct": 4.17,
+          "free_acc_pct": 3.65,
+          "lift_over_chance": 0.87,
+          "mean_r": 0.5712,
+          "null_mean_r": 0.5614,
+          "z_vs_null": 0.14
+        },
+        {
+          "k_cribs": 7,
+          "chance_acc_pct": 4.55,
+          "free_acc_pct": 2.27,
+          "lift_over_chance": 0.5,
+          "mean_r": 0.4746,
+          "null_mean_r": 0.5668,
+          "z_vs_null": -2.09
+        },
+        {
+          "k_cribs": 10,
+          "chance_acc_pct": 5.26,
+          "free_acc_pct": 3.95,
+          "lift_over_chance": 0.75,
+          "mean_r": 0.3812,
+          "null_mean_r": 0.4745,
+          "z_vs_null": -1.43
+        }
+      ]
+    },
+    "Celsus_vs_Apicius_Recipe": {
+      "true_identity_r": -0.376,
+      "n_shared_stems": 29,
+      "sample_stems": [
+        "faci",
+        "aqua",
+        "inte",
+        "temp",
+        "conc",
+        "cont",
+        "mitt",
+        "vinu"
+      ],
+      "curve": [
+        {
+          "k_cribs": 0,
+          "chance_acc_pct": 3.45,
+          "free_acc_pct": 1.29,
+          "lift_over_chance": 0.38,
+          "mean_r": 0.7151,
+          "null_mean_r": 0.709,
+          "z_vs_null": 0.52
+        },
+        {
+          "k_cribs": 5,
+          "chance_acc_pct": 4.17,
+          "free_acc_pct": 1.56,
+          "lift_over_chance": 0.37,
+          "mean_r": 0.4703,
+          "null_mean_r": 0.5828,
+          "z_vs_null": -2.3
+        },
+        {
+          "k_cribs": 7,
+          "chance_acc_pct": 4.55,
+          "free_acc_pct": 3.41,
+          "lift_over_chance": 0.75,
+          "mean_r": 0.4031,
+          "null_mean_r": 0.5329,
+          "z_vs_null": -1.73
+        },
+        {
+          "k_cribs": 10,
+          "chance_acc_pct": 5.26,
+          "free_acc_pct": 0.66,
+          "lift_over_chance": 0.12,
+          "mean_r": 0.3384,
+          "null_mean_r": 0.4492,
+          "z_vs_null": -1.26
+        }
+      ]
+    }
+  },
+  "plaintext_words_claimed": 0
+}

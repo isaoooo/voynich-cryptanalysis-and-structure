@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 973,
+  "n_experiments_indexed": 976,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -27136,6 +27136,61 @@
           "survives_fdr_005": false
         }
       ]
+    },
+    {
+      "exp_num": 974,
+      "exp_id": "Exp974",
+      "script": "src/exp974_ms408_bottom8_peripheral_specialist_anchors_precision_anatomy.py",
+      "result_json": "results/exp974_ms408_bottom8_peripheral_specialist_anchors_precision_anatomy.json",
+      "figure": "Fig. 311",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp974_MS408_Bottom8_Peripheral_Specialist_Anchors_Precision_Anatomy",
+      "headline": "Exp974 ([Hole L4-2]): Precision Anatomy of MS 408's Bottom-8 Peripheral / Specialist Physical Anchors vs Top-8 Central Hubs",
+      "fdr_tests": [
+        {
+          "test_id": "exp974_bot8_vs_top8_section_hhi_null",
+          "role": "null_control",
+          "raw_p": 0.2268,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 975,
+      "exp_id": "Exp975",
+      "script": "src/exp975_29x29_anchor_graph_topology_showdown_vs_celsus_macer_pliny_apicius.py",
+      "result_json": "results/exp975_29x29_anchor_graph_topology_showdown_vs_celsus_macer_pliny_apicius.json",
+      "figure": "Fig. 311",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp975_29x29_Anchor_Graph_Topology_Showdown_vs_Celsus_Macer_Pliny_Apicius",
+      "headline": "Exp975 ([Hole L4-1 / L4-2]): 29x29 Anchor Graph Topology Showdown (MS 408 vs Celsus, Macer Floridus, Pliny & Apicius)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 976,
+      "exp_id": "Exp976",
+      "script": "src/exp976_cross_author_29x29_seeded_qap_limit_test_celsus_vs_pliny_macer_apicius.py",
+      "result_json": "results/exp976_cross_author_29x29_seeded_qap_limit_test_celsus_vs_pliny_macer_apicius.json",
+      "figure": "Fig. 311",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp976_Cross_Author_29x29_Seeded_QAP_Limit_Test_Celsus_vs_Pliny_Macer_Apicius",
+      "headline": "Exp976 ([Hole L4-2]): Cross-Author / Cross-Genre 29x29 Seeded QAP Limit Test (Celsus <-> Pliny, Celsus <-> Macer, Pliny <-> Macer, Celsus <-> Apicius)",
+      "fdr_tests": []
     }
   ]
 }

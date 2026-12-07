@@ -1,0 +1,677 @@
+{
+  "experiment": "Exp974_MS408_Bottom8_Peripheral_Specialist_Anchors_Precision_Anatomy",
+  "bot8_vs_top8_summary": {
+    "bot8_mean_section_hhi": 0.5036,
+    "top8_mean_section_hhi": 0.3158,
+    "section_hhi_mw_p": 0.2268,
+    "bot8_mean_dom_sec_pct": 56.6,
+    "top8_mean_dom_sec_pct": 45.2,
+    "dom_sec_mw_p": 0.5629,
+    "bot8_mean_slot_pol": 0.177,
+    "top8_mean_slot_pol": 0.135,
+    "slot_pol_mw_p": 0.5737
+  },
+  "bottom8_dossiers": [
+    {
+      "stem": "or",
+      "channel": "Pharma_12",
+      "weighted_degree": 2.6707,
+      "prose_tokens": 28,
+      "n_folios": 24,
+      "n_sections": 6,
+      "dominant_section": "H_A",
+      "dominant_section_pct": 42.9,
+      "section_hhi": 0.273,
+      "mean_slot": 0.589,
+      "w0_pct": 25.0,
+      "wlast_pct": 39.3,
+      "top_forms": [
+        "shory",
+        "dory",
+        "cheory",
+        "sorain",
+        "qokorar"
+      ],
+      "top_folios": [
+        "f1r",
+        "f19r",
+        "f79r",
+        "f85r2",
+        "f4v"
+      ],
+      "top_left": [
+        "<BOS>",
+        "chor",
+        "dar"
+      ],
+      "top_right": [
+        "<EOS>",
+        "cthres",
+        "ckhar"
+      ],
+      "diagram_labels": [
+        "f67v2:+La:okoral",
+        "f68r2:@Ls:cheorol",
+        "f77r:~Lt:soral",
+        "f89r1:@Lf:otorain",
+        "f89r2:+Lc:yorain",
+        "f89v2:@Lc:otory"
+      ]
+    },
+    {
+      "stem": "eeoda",
+      "channel": "Zodiac_26",
+      "weighted_degree": 2.1726,
+      "prose_tokens": 5,
+      "n_folios": 4,
+      "n_sections": 3,
+      "dominant_section": "T",
+      "dominant_section_pct": 40.0,
+      "section_hhi": 0.36,
+      "mean_slot": 0.468,
+      "w0_pct": 20.0,
+      "wlast_pct": 0.0,
+      "top_forms": [
+        "qokeeodaiin",
+        "eeodaiin",
+        "okeeodaiin"
+      ],
+      "top_folios": [
+        "f85r1",
+        "f90v1",
+        "f108r",
+        "f114r"
+      ],
+      "top_left": [
+        "<BOS>",
+        "or",
+        "okeeol"
+      ],
+      "top_right": [
+        "chey",
+        "or",
+        "ytol"
+      ],
+      "diagram_labels": [
+        "f72r3:&Lz:oeeodaiin",
+        "f72v2:&Lz:oeeodaiin"
+      ]
+    },
+    {
+      "stem": "eeol",
+      "channel": "Zodiac_26",
+      "weighted_degree": 2.1342,
+      "prose_tokens": 1,
+      "n_folios": 1,
+      "n_sections": 1,
+      "dominant_section": "S",
+      "dominant_section_pct": 100.0,
+      "section_hhi": 1.0,
+      "mean_slot": 0.2,
+      "w0_pct": 0.0,
+      "wlast_pct": 0.0,
+      "top_forms": [
+        "okeeoly"
+      ],
+      "top_folios": [
+        "f108r"
+      ],
+      "top_left": [
+        "qopchety"
+      ],
+      "top_right": [
+        "okchdpchy"
+      ],
+      "diagram_labels": [
+        "f72v1:&Lz:okeeoly",
+        "f72v1:@Lz:oeeoly"
+      ]
+    },
+    {
+      "stem": "ral",
+      "channel": "Zodiac_26",
+      "weighted_degree": 1.9421,
+      "prose_tokens": 11,
+      "n_folios": 11,
+      "n_sections": 6,
+      "dominant_section": "S",
+      "dominant_section_pct": 36.4,
+      "section_hhi": 0.2231,
+      "mean_slot": 0.722,
+      "w0_pct": 0.0,
+      "wlast_pct": 27.3,
+      "top_forms": [
+        "raly",
+        "oraly",
+        "choraly",
+        "daraldy",
+        "daraly"
+      ],
+      "top_folios": [
+        "f20v",
+        "f39v",
+        "f67r2",
+        "f83r",
+        "f84r"
+      ],
+      "top_left": [
+        "shain",
+        "sheedy",
+        "yekees"
+      ],
+      "top_right": [
+        "<EOS>",
+        "sho",
+        "olaiir"
+      ],
+      "diagram_labels": [
+        "f68r3:=Ls:darall",
+        "f69r:&L0:araly",
+        "f70v1:&Lz:araly",
+        "f72r2:&Lz:ralal",
+        "f99r:@Lf:ralol"
+      ]
+    },
+    {
+      "stem": "ala",
+      "channel": "Zodiac_26",
+      "weighted_degree": 1.6503,
+      "prose_tokens": 3,
+      "n_folios": 3,
+      "n_sections": 2,
+      "dominant_section": "H_B",
+      "dominant_section_pct": 66.7,
+      "section_hhi": 0.5556,
+      "mean_slot": 0.877,
+      "w0_pct": 0.0,
+      "wlast_pct": 0.0,
+      "top_forms": [
+        "otalaiin",
+        "okalaiin"
+      ],
+      "top_folios": [
+        "f94r",
+        "f95v2",
+        "f108r"
+      ],
+      "top_left": [
+        "keodaiin",
+        "alkain",
+        "dain"
+      ],
+      "top_right": [
+        "oar",
+        "s",
+        "oly"
+      ],
+      "diagram_labels": [
+        "f70v2:&Lz:okala",
+        "f70v1:&Lz:otalaiin",
+        "f71v:&Lz:otalaiin"
+      ]
+    },
+    {
+      "stem": "ald",
+      "channel": "Zodiac_26",
+      "weighted_degree": 1.6005,
+      "prose_tokens": 9,
+      "n_folios": 9,
+      "n_sections": 4,
+      "dominant_section": "H_A",
+      "dominant_section_pct": 33.3,
+      "section_hhi": 0.284,
+      "mean_slot": 0.766,
+      "w0_pct": 0.0,
+      "wlast_pct": 55.6,
+      "top_forms": [
+        "otaldal",
+        "chald",
+        "qokaldar",
+        "otald",
+        "otaldiin"
+      ],
+      "top_folios": [
+        "f7r",
+        "f39r",
+        "f47v",
+        "f55r",
+        "f70r2"
+      ],
+      "top_left": [
+        "qotchy",
+        "olkaiin",
+        "dcheey"
+      ],
+      "top_right": [
+        "<EOS>",
+        "cheol",
+        "shol"
+      ],
+      "diagram_labels": [
+        "f67r2:&Ls:saldal",
+        "f70v2:&Lz:otald",
+        "f70v2:&Lz:otaldar",
+        "f70v2:&Lz:okaldal",
+        "f71r:&Lz:otaldar"
+      ]
+    },
+    {
+      "stem": "oldam",
+      "channel": "Pharma_12",
+      "weighted_degree": 1.5617,
+      "prose_tokens": 3,
+      "n_folios": 3,
+      "n_sections": 3,
+      "dominant_section": "H_A",
+      "dominant_section_pct": 33.3,
+      "section_hhi": 0.3333,
+      "mean_slot": 0.583,
+      "w0_pct": 0.0,
+      "wlast_pct": 33.3,
+      "top_forms": [
+        "sheoldam",
+        "soldam",
+        "doldam"
+      ],
+      "top_folios": [
+        "f3r",
+        "f86v6",
+        "f99v"
+      ],
+      "top_left": [
+        "vor",
+        "ykaiin",
+        "aiin"
+      ],
+      "top_right": [
+        "otchody",
+        "sheol",
+        "<EOS>"
+      ],
+      "diagram_labels": [
+        "f99v:@Lf:doldam"
+      ]
+    },
+    {
+      "stem": "eal",
+      "channel": "Zodiac_26",
+      "weighted_degree": 1.2857,
+      "prose_tokens": 1,
+      "n_folios": 1,
+      "n_sections": 1,
+      "dominant_section": "S",
+      "dominant_section_pct": 100.0,
+      "section_hhi": 1.0,
+      "mean_slot": 0.545,
+      "w0_pct": 0.0,
+      "wlast_pct": 0.0,
+      "top_forms": [
+        "qokealdy"
+      ],
+      "top_folios": [
+        "f103r"
+      ],
+      "top_left": [
+        "shedy"
+      ],
+      "top_right": [
+        "shcthy"
+      ],
+      "diagram_labels": [
+        "f70v1:&Lz:okealar",
+        "f72r2:&Lz:okealar"
+      ]
+    }
+  ],
+  "top8_dossiers": [
+    {
+      "stem": "ar",
+      "channel": "Zodiac_26",
+      "weighted_degree": 5.8826,
+      "prose_tokens": 57,
+      "n_folios": 42,
+      "n_sections": 7,
+      "dominant_section": "S",
+      "dominant_section_pct": 47.4,
+      "section_hhi": 0.2933,
+      "mean_slot": 0.744,
+      "w0_pct": 8.8,
+      "wlast_pct": 49.1,
+      "top_forms": [
+        "okary",
+        "sary",
+        "chary",
+        "otary",
+        "otarar"
+      ],
+      "top_folios": [
+        "f106v",
+        "f58r",
+        "f107r",
+        "f47v",
+        "f75r"
+      ],
+      "top_left": [
+        "<BOS>",
+        "chol",
+        "daiin"
+      ],
+      "top_right": [
+        "<EOS>",
+        "yty",
+        "shor"
+      ],
+      "diagram_labels": [
+        "f67v2:+La:sary",
+        "f68r3:=Ls:otary",
+        "f71r:&Lz:cheary",
+        "f72v3:&Lz:okary",
+        "f73r:@Lz:okary",
+        "f75v:+Ln:saral"
+      ]
+    },
+    {
+      "stem": "kee",
+      "channel": "Both_Pharma_Zodiac",
+      "weighted_degree": 4.9278,
+      "prose_tokens": 53,
+      "n_folios": 36,
+      "n_sections": 7,
+      "dominant_section": "S",
+      "dominant_section_pct": 39.6,
+      "section_hhi": 0.2524,
+      "mean_slot": 0.422,
+      "w0_pct": 13.2,
+      "wlast_pct": 1.9,
+      "top_forms": [
+        "keeol",
+        "ykeeol",
+        "keeor",
+        "keeedy",
+        "ykeeor"
+      ],
+      "top_folios": [
+        "f102r1",
+        "f111r",
+        "f113r",
+        "f17v",
+        "f30r"
+      ],
+      "top_left": [
+        "<BOS>",
+        "o",
+        "ol"
+      ],
+      "top_right": [
+        "okeey",
+        "chedy",
+        "checkhy"
+      ],
+      "diagram_labels": [
+        "f72v2:&Lz:ykeeor",
+        "f73v:&Lz:ykeear",
+        "f99r:@Lf:skeeal"
+      ]
+    },
+    {
+      "stem": "ol",
+      "channel": "Zodiac_26",
+      "weighted_degree": 4.8109,
+      "prose_tokens": 72,
+      "n_folios": 49,
+      "n_sections": 7,
+      "dominant_section": "H_A",
+      "dominant_section_pct": 23.6,
+      "section_hhi": 0.186,
+      "mean_slot": 0.607,
+      "w0_pct": 5.6,
+      "wlast_pct": 26.4,
+      "top_forms": [
+        "sholdy",
+        "otoldy",
+        "okoldy",
+        "cheoldy",
+        "otoly"
+      ],
+      "top_folios": [
+        "f58r",
+        "f99v",
+        "f83v",
+        "f99r",
+        "f18r"
+      ],
+      "top_left": [
+        "<BOS>",
+        "daiin",
+        "oky"
+      ],
+      "top_right": [
+        "<EOS>",
+        "ol",
+        "qokal"
+      ],
+      "diagram_labels": [
+        "f66r:+L0:doly",
+        "f67r2:&Ls:otolor",
+        "f68r1:@Ls:okoldy",
+        "f70v2:@Lz:otolal",
+        "f70v1:@Lz:okoly",
+        "f71v:&Lz:okolar"
+      ]
+    },
+    {
+      "stem": "pche",
+      "channel": "Pharma_12",
+      "weighted_degree": 4.7026,
+      "prose_tokens": 41,
+      "n_folios": 30,
+      "n_sections": 6,
+      "dominant_section": "S",
+      "dominant_section_pct": 56.1,
+      "section_hhi": 0.3694,
+      "mean_slot": 0.345,
+      "w0_pct": 36.6,
+      "wlast_pct": 4.9,
+      "top_forms": [
+        "pcheol",
+        "opcheol",
+        "pcheor",
+        "opcheedy",
+        "pchear"
+      ],
+      "top_folios": [
+        "f104v",
+        "f105r",
+        "f113r",
+        "f82v",
+        "f89r2"
+      ],
+      "top_left": [
+        "<BOS>",
+        "otcheey",
+        "qotchy"
+      ],
+      "top_right": [
+        "<EOS>",
+        "shol",
+        "ypchedy"
+      ],
+      "diagram_labels": [
+        "f89r2:@Lf:opcheor"
+      ]
+    },
+    {
+      "stem": "pa",
+      "channel": "Zodiac_26",
+      "weighted_degree": 4.7012,
+      "prose_tokens": 27,
+      "n_folios": 21,
+      "n_sections": 7,
+      "dominant_section": "S",
+      "dominant_section_pct": 51.9,
+      "section_hhi": 0.3114,
+      "mean_slot": 0.459,
+      "w0_pct": 25.9,
+      "wlast_pct": 11.1,
+      "top_forms": [
+        "opaiin",
+        "paiin",
+        "qopaiin",
+        "chpady",
+        "spaiin"
+      ],
+      "top_folios": [
+        "f105r",
+        "f58v",
+        "f86v6",
+        "f107v",
+        "f114r"
+      ],
+      "top_left": [
+        "<BOS>",
+        "kodalchy",
+        "chcthdy"
+      ],
+      "top_right": [
+        "<EOS>",
+        "sheol",
+        "daiin"
+      ],
+      "diagram_labels": [
+        "f72r3:&Lz:ypaiin",
+        "f73r:&Lz:opaiin",
+        "f73v:&Lz:ypaiin"
+      ]
+    },
+    {
+      "stem": "lal",
+      "channel": "Zodiac_26",
+      "weighted_degree": 4.4184,
+      "prose_tokens": 9,
+      "n_folios": 6,
+      "n_sections": 3,
+      "dominant_section": "S",
+      "dominant_section_pct": 77.8,
+      "section_hhi": 0.6296,
+      "mean_slot": 0.785,
+      "w0_pct": 0.0,
+      "wlast_pct": 44.4,
+      "top_forms": [
+        "olaly",
+        "olaldy",
+        "cholaly",
+        "olalor",
+        "alaldy"
+      ],
+      "top_folios": [
+        "f58v",
+        "f58r",
+        "f76v",
+        "f99v",
+        "f104r"
+      ],
+      "top_left": [
+        "qopaim",
+        "shokar",
+        "orcheey"
+      ],
+      "top_right": [
+        "<EOS>",
+        "dy",
+        "okalody"
+      ],
+      "diagram_labels": [
+        "f72r3:&Lz:alaly",
+        "f72v3:&Lz:laly"
+      ]
+    },
+    {
+      "stem": "ock",
+      "channel": "Pharma_12",
+      "weighted_degree": 4.3449,
+      "prose_tokens": 25,
+      "n_folios": 21,
+      "n_sections": 5,
+      "dominant_section": "P",
+      "dominant_section_pct": 36.0,
+      "section_hhi": 0.28,
+      "mean_slot": 0.501,
+      "w0_pct": 8.0,
+      "wlast_pct": 0.0,
+      "top_forms": [
+        "cheockhy",
+        "shockhy",
+        "sheockhey",
+        "sheockhy",
+        "shockhey"
+      ],
+      "top_folios": [
+        "f58v",
+        "f88v",
+        "f96r",
+        "f107v",
+        "f28r"
+      ],
+      "top_left": [
+        "<BOS>",
+        "otor",
+        "daiin"
+      ],
+      "top_right": [
+        "shocthy",
+        "choky",
+        "olsheey"
+      ],
+      "diagram_labels": [
+        "f100r:@Lf:shockhey",
+        "f102v2:@Lf:okockhy"
+      ]
+    },
+    {
+      "stem": "ols",
+      "channel": "Pharma_12",
+      "weighted_degree": 4.2241,
+      "prose_tokens": 17,
+      "n_folios": 17,
+      "n_sections": 6,
+      "dominant_section": "H_A",
+      "dominant_section_pct": 29.4,
+      "section_hhi": 0.2042,
+      "mean_slot": 0.668,
+      "w0_pct": 5.9,
+      "wlast_pct": 29.4,
+      "top_forms": [
+        "sols",
+        "sheols",
+        "solshey",
+        "cheols",
+        "dols"
+      ],
+      "top_folios": [
+        "f3r",
+        "f33v",
+        "f36r",
+        "f41v",
+        "f42v"
+      ],
+      "top_left": [
+        "shol",
+        "cthey",
+        "daiin"
+      ],
+      "top_right": [
+        "<EOS>",
+        "sheol",
+        "sheky"
+      ],
+      "diagram_labels": [
+        "f70v1:&Lz:okolshy",
+        "f84r:@Ln:okolshy",
+        "f99v:@Lf:otolsar",
+        "f100r:@Lf:okols",
+        "f100v:@Lf:solsy"
+      ]
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

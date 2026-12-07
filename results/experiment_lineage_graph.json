@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 973,
-  "n_edges": 1458,
+  "n_nodes": 976,
+  "n_edges": 1462,
   "status_counts": {
     "refuted": 48,
-    "supported": 823,
+    "supported": 826,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1121,
+    "derived_from": 1124,
     "refutes": 22,
     "synthesizes": 263,
-    "narrows": 52
+    "narrows": 53
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -32887,6 +32887,11 @@
           "exp_id": "Exp973",
           "exp_num": 973,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp975",
+          "exp_num": 975,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32950,6 +32955,11 @@
           "exp_id": "Exp973",
           "exp_num": 973,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp976",
+          "exp_num": 976,
+          "relation": "narrows"
         }
       ]
     },
@@ -33153,6 +33163,91 @@
         {
           "exp_id": "Exp966",
           "exp_num": 966,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp974",
+          "exp_num": 974,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp976",
+          "exp_num": 976,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp974",
+      "exp_num": 974,
+      "title": "Exp974_MS408_Bottom8_Peripheral_Specialist_Anchors_Precision_Anatomy",
+      "headline": "Exp974 ([Hole L4-2]): Precision Anatomy of MS 408's Bottom-8 Peripheral / Specialist Physical Anchors vs Top-8 Central Hubs",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 311",
+      "script": "src/exp974_ms408_bottom8_peripheral_specialist_anchors_precision_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp973",
+          "exp_num": 973,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp975",
+      "exp_num": 975,
+      "title": "Exp975_29x29_Anchor_Graph_Topology_Showdown_vs_Celsus_Macer_Pliny_Apicius",
+      "headline": "Exp975 ([Hole L4-1 / L4-2]): 29x29 Anchor Graph Topology Showdown (MS 408 vs Celsus, Macer Floridus, Pliny & Apicius)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 311",
+      "script": "src/exp975_29x29_anchor_graph_topology_showdown_vs_celsus_macer_pliny_apicius.py",
+      "parents": [
+        {
+          "exp_id": "Exp964",
+          "exp_num": 964,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp976",
+      "exp_num": 976,
+      "title": "Exp976_Cross_Author_29x29_Seeded_QAP_Limit_Test_Celsus_vs_Pliny_Macer_Apicius",
+      "headline": "Exp976 ([Hole L4-2]): Cross-Author / Cross-Genre 29x29 Seeded QAP Limit Test (Celsus <-> Pliny, Celsus <-> Macer, Pliny <-> Macer, Celsus <-> Apicius)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 311",
+      "script": "src/exp976_cross_author_29x29_seeded_qap_limit_test_celsus_vs_pliny_macer_apicius.py",
+      "parents": [
+        {
+          "exp_id": "Exp966",
+          "exp_num": 966,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp973",
+          "exp_num": 973,
           "relation": "derived_from"
         }
       ],
@@ -46247,6 +46342,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp964",
+      "target": "Exp975",
+      "source_num": 964,
+      "target_num": 975,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] 29x29 Graph Topology 5D Showdown vs 4 Latin Genres: Apicius Recipe Latin (#1 d5D=0.462, nz=79.6%, L1/L2=2.61) sits 3.1x-4.9x closer to MS 408 (nz=68.0%, L1/L2=2.65) than Pliny (1.425), Celsus (1.907) & Macer (2.250)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp966",
       "target": "Exp968",
       "source_num": 966,
@@ -46262,6 +46366,15 @@
       "target_num": 973,
       "relation": "derived_from",
       "note": "[Hole L4-2] 29x29 Network Centrality & Optimal k=5 Seeding: MS 408 Top-5 hubs are ar/kee/ol/pche/pa, while Celsus 29x29 PosCtrl reveals pinning 5 specialist peripheral nodes hits 40.1% (9.62x chance) beating Random (28.5%) & Top-5 Hubs (34.4%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp966",
+      "target": "Exp976",
+      "source_num": 966,
+      "target_num": 976,
+      "relation": "narrows",
+      "note": "[Hole L4-2 Fundamental Limit] Cross-Author 29x29 Seeded QAP collapses 0/4 across real Latin medical pairs (Celsus<->Pliny/Macer/Apicius, Pliny<->Macer: true_r=-0.13..-0.38, k=5..10 Acc 0.5%-9.9%, z<=+0.14), proving folio-QAP requires a same-tradition parallel text",
       "evidence_source": "curated"
     },
     {
@@ -46281,6 +46394,24 @@
       "relation": "synthesizes",
       "note": "Feeds real MS 408 29x29 section-controlled QAP NULL & marginalia NULL into Exp970 970-Experiment Milestone synthesis",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp973",
+      "target": "Exp974",
+      "source_num": 973,
+      "target_num": 974,
+      "relation": "derived_from",
+      "note": "[Hole L4-2] Precision Anatomy of MS 408 Bottom-8 Peripheral Anchors (or, eeoda, eeol, ral, ala, ald, oldam, eal): higher mean section HHI (0.504 vs 0.316, MW p=0.227 NS) and DomSec% (56.6% vs 45.2%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp973",
+      "target": "Exp976",
+      "source_num": 973,
+      "target_num": 976,
+      "relation": "derived_from",
+      "note": "Cited in Exp976 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

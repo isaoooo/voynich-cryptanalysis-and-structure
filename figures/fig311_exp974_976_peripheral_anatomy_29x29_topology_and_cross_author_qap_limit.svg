@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 311: Bottom-8 Peripheral Anchors, 29x29 Graph Topology Showdown &amp; Cross-Author Seeded QAP Limit (Exp974-976)">
+  <title>Figure 311: Bottom-8 Peripheral Anchors, 29x29 Graph Topology Showdown &amp; Cross-Author Seeded QAP Limit (Exp974-976)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:12.6px">Fig. 311 — Peripheral Anchors, 29x29 Graph Topology (Apicius #1) &amp; Cross-Author QAP Limit</text>
+  <text x="28" y="53" class="note">Exp974: Bot-8 HHI 0.50 vs 0.32 (p=0.227) | Exp975: Apicius Recipe #1 (d5D=0.462) | Exp976: Cross-author QAP collapses 0/4 even at k=10!</text>
+  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp974: Bottom-8 Peripheral Specialist Anchors vs Top-8</text>
+  <text x="38" y="124" class="axis" style="font-size:6.4px">Section HHI (Bot8)</text>
+  <rect x="136" y="114" width="62" height="12" rx="2" fill="#7c3aed"/>
+  <text x="204" y="124" class="val" style="font-size:6.1px;fill:#0f172a">0.504 vs Top8 0.316 (MW p=0.227)</text>
+  <text x="38" y="156" class="axis" style="font-size:6.4px">Dom Sec % (Bot8)</text>
+  <rect x="136" y="146" width="70" height="12" rx="2" fill="#2563eb"/>
+  <text x="212" y="156" class="val" style="font-size:6.1px;fill:#0f172a">56.6% vs Top8 45.2% (p=0.563)</text>
+  <text x="38" y="188" class="axis" style="font-size:6.4px">|Slot-0.5| (Bot8)</text>
+  <rect x="136" y="178" width="44" height="12" rx="2" fill="#d97706"/>
+  <text x="186" y="188" class="val" style="font-size:6.1px;fill:#0f172a">0.177 vs Top8 0.135 (p=0.574)</text>
+  <text x="38" y="226" class="note" style="font-size:6.3px">Bot-8: or, eeoda, eeol, ral, ala, ald, oldam, eal (1-24 fols, 6 Zodiac + 2 Pharma).</text>
+  <text x="38" y="244" class="note" style="font-size:6.3px">Higher mean HHI (0.504 vs 0.316) driven by single-section specialists (eeol, eal), NS.</text>
+  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp975: 29x29 Graph Topology 5D Distance to MS 408</text>
+  <text x="38" y="326" class="axis" style="font-size:6.3px">MS408_SecNull_Null</text>
+  <rect x="148" y="316" width="16" height="12" rx="2" fill="#94a3b8"/>
+  <text x="170" y="326" class="val" style="font-size:6.0px;fill:#0f172a">d5D=0.269 (nz=65%, L1/L2=3.3)</text>
+  <text x="38" y="356" class="axis" style="font-size:6.3px">Apicius_Recipe</text>
+  <rect x="148" y="346" width="27" height="12" rx="2" fill="#16a34a"/>
+  <text x="181" y="356" class="val" style="font-size:6.0px;fill:#0f172a">d5D=0.462 (nz=80%, L1/L2=2.6)</text>
+  <text x="38" y="386" class="axis" style="font-size:6.3px">Pliny_Botanical</text>
+  <rect x="148" y="376" width="86" height="12" rx="2" fill="#dc2626"/>
+  <text x="240" y="386" class="val" style="font-size:6.0px;fill:#0f172a">d5D=1.425 (nz=100%, L1/L2=4.9)</text>
+  <text x="38" y="416" class="axis" style="font-size:6.3px">Celsus_Medical</text>
+  <rect x="148" y="406" width="115" height="12" rx="2" fill="#dc2626"/>
+  <text x="269" y="416" class="val" style="font-size:6.0px;fill:#0f172a">d5D=1.907 (nz=100%, L1/L2=10.5)</text>
+  <text x="38" y="446" class="axis" style="font-size:6.3px">Macer_11c_Herbal</text>
+  <rect x="148" y="436" width="135" height="12" rx="2" fill="#dc2626"/>
+  <text x="289" y="446" class="val" style="font-size:6.0px;fill:#0f172a">d5D=2.250 (nz=100%, L1/L2=17.7)</text>
+  <text x="38" y="474" class="note" style="font-size:6.3px">Apicius Recipes (d5D=0.462) is 3.1x-4.9x closer than Pliny/Celsus/Macer treatises!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp976: Cross-Author 29x29 Seeded QAP Limit Test</text>
+  <text x="482" y="114" class="note" style="font-size:6.5px">Free-node exact recovery (%) with k=5 and k=10 TRUE Latin cribs:</text>
+  <text x="488" y="142" class="val" style="font-size:6.6px;fill:#16a34a">Same-Author Celsus Odd&lt;-&gt;Even (true_r=+0.625):</text>
+  <rect x="488" y="148" width="103" height="10" rx="2" fill="#16a34a"/>
+  <text x="597" y="157" class="val" style="font-size:6.2px">k=5: 32.3% (7.75x)</text>
+  <rect x="488" y="162" width="147" height="10" rx="2" fill="#059669"/>
+  <text x="641" y="171" class="val" style="font-size:6.2px">k=10: 46.1% (8.75x)</text>
+  <line x1="482" y1="184" x2="882" y2="184" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="488" y="202" class="val" style="font-size:6.6px;fill:#dc2626">Cross-Author Latin Pairs (4/4 COMPLETE COLLAPSE):</text>
+  <text x="488" y="224" class="axis" style="font-size:6.3px;fill:#0f172a">Celsus vs Pliny Botanical (true_r=-0.127)</text>
+  <rect x="488" y="228" width="24" height="9" rx="2" fill="#dc2626"/>
+  <text x="518" y="236" class="axis" style="font-size:6.0px">k=5: 7.8% (z=-0.07)</text>
+  <rect x="488" y="240" width="31" height="9" rx="2" fill="#ef4444"/>
+  <text x="525" y="248" class="axis" style="font-size:6.0px">k=10: 9.9% (z=-1.58)</text>
+  <text x="488" y="270" class="axis" style="font-size:6.3px;fill:#0f172a">Pliny vs Macer Herbal (true_r=-0.213)</text>
+  <rect x="488" y="274" width="4" height="9" rx="2" fill="#dc2626"/>
+  <text x="498" y="282" class="axis" style="font-size:6.0px">k=5: 0.5% (z=-0.41)</text>
+  <rect x="488" y="286" width="10" height="9" rx="2" fill="#ef4444"/>
+  <text x="504" y="294" class="axis" style="font-size:6.0px">k=10: 3.3% (z=-0.89)</text>
+  <text x="488" y="316" class="axis" style="font-size:6.3px;fill:#0f172a">Celsus vs Macer Herbal (true_r=-0.233)</text>
+  <rect x="488" y="320" width="11" height="9" rx="2" fill="#dc2626"/>
+  <text x="505" y="328" class="axis" style="font-size:6.0px">k=5: 3.6% (z=+0.14)</text>
+  <rect x="488" y="332" width="12" height="9" rx="2" fill="#ef4444"/>
+  <text x="506" y="340" class="axis" style="font-size:6.0px">k=10: 4.0% (z=-1.43)</text>
+  <text x="488" y="362" class="axis" style="font-size:6.3px;fill:#0f172a">Celsus vs Apicius Recipe (true_r=-0.376)</text>
+  <rect x="488" y="366" width="4" height="9" rx="2" fill="#dc2626"/>
+  <text x="498" y="374" class="axis" style="font-size:6.0px">k=5: 1.6% (z=-2.30)</text>
+  <rect x="488" y="378" width="4" height="9" rx="2" fill="#ef4444"/>
+  <text x="498" y="386" class="axis" style="font-size:6.0px">k=10: 0.7% (z=-1.26)</text>
+  <line x1="482" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="424" class="val" style="font-size:6.9px;fill:#dc2626">Fundamental Layer-4 Theorem (Exp976):</text>
+  <text x="488" y="440" class="axis" style="font-size:6.3px;fill:#0f172a">• Folio-level QAP fails 0/4 across different Latin authors even at k=10.</text>
+  <text x="488" y="454" class="axis" style="font-size:6.3px;fill:#0f172a">• Breaking MS 408 needs a same-tradition parallel text or direct cipher key.</text>
+  <text x="488" y="472" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 976 experiments).</text>
+  <text x="28" y="505" class="note">v15.191.0 (Exp974-976, Fig. 311): Peripheral Anchor Anatomy, 29x29 Topology Showdown &amp; Cross-Author QAP Limit.</text>
+</svg>

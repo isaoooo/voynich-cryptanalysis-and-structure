@@ -27309,6 +27309,83 @@ def build_fig310_exp971_973(r971: dict, r972: dict, r973: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig311_exp974_976(r974: dict, r975: dict, r976: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 311: Bottom-8 Peripheral Anchors, 29x29 Graph Topology Showdown & Cross-Author Seeded QAP Limit (Exp974-976)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.6px">Fig. 311 — Peripheral Anchors, 29x29 Graph Topology (Apicius #1) &amp; Cross-Author QAP Limit</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp974: Bot-8 HHI 0.50 vs 0.32 (p=0.227) | Exp975: Apicius Recipe #1 (d5D=0.462) | Exp976: Cross-author QAP collapses 0/4 even at k=10!</text>')
+
+    # Panel A (Left Top): Exp974 Bottom-8 Peripheral Specialist Anchors vs Top-8 Hubs
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp974: Bottom-8 Peripheral Specialist Anchors vs Top-8</text>')
+    s974 = r974["bot8_vs_top8_summary"]
+    rows_a = [
+        ("Section HHI (Bot8)", s974["bot8_mean_section_hhi"], "#7c3aed", f"{s974['bot8_mean_section_hhi']:.3f} vs Top8 {s974['top8_mean_section_hhi']:.3f} (MW p={s974['section_hhi_mw_p']:.3f})"),
+        ("Dom Sec % (Bot8)", s974["bot8_mean_dom_sec_pct"] / 100.0, "#2563eb", f"{s974['bot8_mean_dom_sec_pct']:.1f}% vs Top8 {s974['top8_mean_dom_sec_pct']:.1f}% (p={s974['dom_sec_mw_p']:.3f})"),
+        ("|Slot-0.5| (Bot8)", s974["bot8_mean_slot_pol"] * 2.0, "#d97706", f"{s974['bot8_mean_slot_pol']:.3f} vs Top8 {s974['top8_mean_slot_pol']:.3f} (p={s974['slot_pol_mw_p']:.3f})"),
+    ]
+    for idx, (lbl, val, col, txt) in enumerate(rows_a):
+        yb = 114 + idx * 32
+        bw = max(8, min(125, int(val * 125)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.4px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="136" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{142+bw}" y="{yb+10}" class="val" style="font-size:6.1px;fill:#0f172a">{escape(txt)}</text>')
+    lines.append('  <text x="38" y="226" class="note" style="font-size:6.3px">Bot-8: or, eeoda, eeol, ral, ala, ald, oldam, eal (1-24 fols, 6 Zodiac + 2 Pharma).</text>')
+    lines.append('  <text x="38" y="244" class="note" style="font-size:6.3px">Higher mean HHI (0.504 vs 0.316) driven by single-section specialists (eeol, eal), NS.</text>')
+
+    # Panel B (Left Bottom): Exp975 29x29 Graph Topology Showdown (5D Distance to MS 408)
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp975: 29x29 Graph Topology 5D Distance to MS 408</text>')
+    ranks = [r for r in r975["ranked_corpora"] if r["name"] != "MS408_29_Real"]
+    for idx, r in enumerate(ranks):
+        yb = 316 + idx * 30
+        bw = max(8, min(145, int(r["d_5d"] / 2.4 * 145)))
+        col = "#94a3b8" if "Null" in r["name"] else ("#16a34a" if "Apicius" in r["name"] else "#dc2626")
+        short = r["name"].replace("_Latin", "").replace("_SectionStrat", "_SecNull")
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.3px">{escape(short)}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+10}" class="val" style="font-size:6.0px;fill:#0f172a">d5D={r["d_5d"]:.3f} (nz={r["nonzero_edge_pct"]:.0f}%, L1/L2={r["spectral_l1_l2"]:.1f})</text>')
+    lines.append('  <text x="38" y="474" class="note" style="font-size:6.3px">Apicius Recipes (d5D=0.462) is 3.1x-4.9x closer than Pliny/Celsus/Macer treatises!</text>')
+
+    # Panel C (Right): Exp976 Cross-Author 29x29 Seeded QAP Limit Test
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp976: Cross-Author 29x29 Seeded QAP Limit Test</text>')
+    lines.append('  <text x="482" y="114" class="note" style="font-size:6.5px">Free-node exact recovery (%) with k=5 and k=10 TRUE Latin cribs:</text>')
+    # Same-author reference bar first
+    ref = r976["celsus_same_author_ref"]
+    lines.append('  <text x="488" y="142" class="val" style="font-size:6.6px;fill:#16a34a">Same-Author Celsus Odd&lt;-&gt;Even (true_r=+0.625):</text>')
+    b5 = int(ref["k5_acc_pct"] / 50.0 * 160)
+    b10 = int(ref["k10_acc_pct"] / 50.0 * 160)
+    lines.append(f'  <rect x="488" y="148" width="{b5}" height="10" rx="2" fill="#16a34a"/>')
+    lines.append(f'  <text x="{494+b5}" y="157" class="val" style="font-size:6.2px">k=5: {ref["k5_acc_pct"]:.1f}% (7.75x)</text>')
+    lines.append(f'  <rect x="488" y="162" width="{b10}" height="10" rx="2" fill="#059669"/>')
+    lines.append(f'  <text x="{494+b10}" y="171" class="val" style="font-size:6.2px">k=10: {ref["k10_acc_pct"]:.1f}% (8.75x)</text>')
+
+    lines.append('  <line x1="482" y1="184" x2="882" y2="184" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="488" y="202" class="val" style="font-size:6.6px;fill:#dc2626">Cross-Author Latin Pairs (4/4 COMPLETE COLLAPSE):</text>')
+    for idx, (pname, obj) in enumerate(r976["cross_author_pairs"].items()):
+        yb = 216 + idx * 46
+        k5 = [c for c in obj["curve"] if c["k_cribs"] == 5][0]
+        k10 = [c for c in obj["curve"] if c["k_cribs"] == 10][0]
+        bw5 = max(4, int(k5["free_acc_pct"] / 50.0 * 160))
+        bw10 = max(4, int(k10["free_acc_pct"] / 50.0 * 160))
+        lbl = pname.replace("_", " ")
+        lines.append(f'  <text x="488" y="{yb+8}" class="axis" style="font-size:6.3px;fill:#0f172a">{escape(lbl)} (true_r={obj["true_identity_r"]:+.3f})</text>')
+        lines.append(f'  <rect x="488" y="{yb+12}" width="{bw5}" height="9" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{494+bw5}" y="{yb+20}" class="axis" style="font-size:6.0px">k=5: {k5["free_acc_pct"]:.1f}% (z={k5["z_vs_null"]:+.2f})</text>')
+        lines.append(f'  <rect x="488" y="{yb+24}" width="{bw10}" height="9" rx="2" fill="#ef4444"/>')
+        lines.append(f'  <text x="{494+bw10}" y="{yb+32}" class="axis" style="font-size:6.0px">k=10: {k10["free_acc_pct"]:.1f}% (z={k10["z_vs_null"]:+.2f})</text>')
+
+    lines.append('  <line x1="482" y1="406" x2="882" y2="406" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="424" class="val" style="font-size:6.9px;fill:#dc2626">Fundamental Layer-4 Theorem (Exp976):</text>')
+    lines.append('  <text x="488" y="440" class="axis" style="font-size:6.3px;fill:#0f172a">• Folio-level QAP fails 0/4 across different Latin authors even at k=10.</text>')
+    lines.append('  <text x="488" y="454" class="axis" style="font-size:6.3px;fill:#0f172a">• Breaking MS 408 needs a same-tradition parallel text or direct cipher key.</text>')
+    lines.append('  <text x="488" y="472" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 976 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.191.0 (Exp974-976, Fig. 311): Peripheral Anchor Anatomy, 29x29 Topology Showdown &amp; Cross-Author QAP Limit.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28271,6 +28348,9 @@ def generate_figures() -> list[Path]:
     r971 = json.loads((RESULTS_DIR / "exp971_pharma12_and_dual5_anchors_shelf_tier_and_herbal16d_visual_audit.json").read_text(encoding="utf-8"))
     r972 = json.loads((RESULTS_DIR / "exp972_zodiac26_anchors_12month_seasonal_and_concentric_ring_profile.json").read_text(encoding="utf-8"))
     r973 = json.loads((RESULTS_DIR / "exp973_29x29_integrated_anchor_graph_centrality_and_optimal_5crib_seeding.json").read_text(encoding="utf-8"))
+    r974 = json.loads((RESULTS_DIR / "exp974_ms408_bottom8_peripheral_specialist_anchors_precision_anatomy.json").read_text(encoding="utf-8"))
+    r975 = json.loads((RESULTS_DIR / "exp975_29x29_anchor_graph_topology_showdown_vs_celsus_macer_pliny_apicius.json").read_text(encoding="utf-8"))
+    r976 = json.loads((RESULTS_DIR / "exp976_cross_author_29x29_seeded_qap_limit_test_celsus_vs_pliny_macer_apicius.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28583,6 +28663,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig308_exp965_967_pharma_logistic_29x29_qap_scaling_and_leaf_cliff_closure.svg", build_fig308_exp965_967(r965, r966, r967)),
         (FIGURES_DIR / "fig309_exp968_970_29x29_blind_qap_marginalia_audit_and_970exp_milestone.svg", build_fig309_exp968_970(r968, r969, r970)),
         (FIGURES_DIR / "fig310_exp971_973_pharma16d_null_zodiac26_rings_and_optimal_5crib_seeding.svg", build_fig310_exp971_973(r971, r972, r973)),
+        (FIGURES_DIR / "fig311_exp974_976_peripheral_anatomy_29x29_topology_and_cross_author_qap_limit.svg", build_fig311_exp974_976(r974, r975, r976)),
     ]
     written = []
     for path, content in outputs:
