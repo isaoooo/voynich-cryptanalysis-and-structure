@@ -1,5 +1,5 @@
 {
-  "version": "15.182.0",
+  "version": "15.183.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1137,6 +1137,9 @@
     "exp946_universal_hub_anchors_n": 15,
     "exp947_probe_oos_left_pre_pct": 63.7,
     "exp948_ms408_hubs_median_fano": 1.31,
-    "exp949_curA_vs_curB_prefix_p": 0.494
+    "exp949_curA_vs_curB_prefix_p": 0.494,
+    "exp950_ms408_vs_latin_qap_p": 0.3171,
+    "exp951_real_l0_minus_body_pp": -6.47,
+    "exp952_950exp_plaintext_words": 0
   }
 }

@@ -827,6 +827,9 @@ def sync_paper_numbers() -> Path:
     r947 = load("exp947_calibrated_3layer_probe_untuned_out_of_sample_overinflection_test.json")
     r948 = load("exp948_15_universal_hub_anchors_vs_celsus_latin_base_ingredients_and_operators.json")
     r949 = load("exp949_currierA_vs_currierB_dual_sided_overinflection_comparison.json")
+    r950 = load("exp950_950exp_grand_milestone_15hubs_vs_latin_ingredients_blind_qap_test.json")
+    r951 = load("exp951_calibrated_3layer_probe_adversarial_stress_test_line0_and_lev1_echo.json")
+    r952 = load("exp952_950exp_grand_milestone_72exp_post_reset_zero_inflation_ledger.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1821,6 +1824,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineFourSevenOosPre}}{{{r947['probe_truesplit_oos']['prefix_varies_pct']:.1f}}}",
         f"\\newcommand{{\\ExpNineFourEightHubFano}}{{{r948['ms408_15_hubs']['median_fano']:.3f}}}",
         f"\\newcommand{{\\ExpNineFourNineAbP}}{{{r949['curA_vs_curB_core18_prefix']['p']:.3f}}}",
+        f"\\newcommand{{\\ExpNineFiveZeroQapP}}{{{r950['blind_target_ms408_vs_latin']['perm_p']:.4f}}}",
+        f"\\newcommand{{\\ExpNineFiveOneLZeroGap}}{{{r951['real_ms408']['l0_minus_body_pp']:.2f}}}",
+        f"\\newcommand{{\\ExpNineFiveTwoPlaintext}}{{{r952['historical_plaintext_words_claimed']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,23 @@
+{
+  "experiment": "Exp951_Calibrated_3Layer_Probe_Adversarial_StressTest_Line0_and_Lev1_Echo",
+  "real_ms408": {
+    "n_paras_ge4lines": 498,
+    "l0_to_l1_pct": 20.51,
+    "body_adj_pct": 26.98,
+    "body_shuf_null_pct": 24.09,
+    "body_echo_excess_pp": 2.89,
+    "body_echo_z": 11.77,
+    "l0_minus_body_pp": -6.47
+  },
+  "exp945_probe": {
+    "n_paras_ge4lines": 498,
+    "l0_to_l1_pct": 35.49,
+    "body_adj_pct": 35.95,
+    "body_shuf_null_pct": 34.62,
+    "body_echo_excess_pp": 1.33,
+    "body_echo_z": 5.21,
+    "l0_minus_body_pp": -0.46
+  },
+  "missing_mechanism_exposed": "Exp945 reproduces horizontal 3-layer stats (7/7) and OOS left-prefix over-inflection (63.7%), but FAILS vertical adjacent body-line Lev<=1 echo (z~0 vs MS 408 positive echo), confirming a 4th vertical component (M5: 1-line body memory + independent Line-0 header) is required.",
+  "historical_plaintext_words_claimed": 0
+}

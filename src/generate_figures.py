@@ -26700,6 +26700,84 @@ def build_fig302_exp947_949(r947: dict, r948: dict, r949: dict) -> str:
     lines.append('  <text x="482" y="446" class="axis" style="font-size:6.8px;fill:#1e293b">• All 5/5 prose sections show 77-100% circumfixal re-wrapping (0 words).</text>')
     lines.append('  <text x="28" y="504" class="note">v15.182.0 (Exp947-949): Untuned OOS 63.7% LeftPre, Bursty 15 Hubs Match Latin Ingredients &amp; CurA==CurB Invariance.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig303_exp950_952(r950: dict, r951: dict, r952: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 303 (950-Exp Grand Milestone): Blind 13x13 QAP Null vs PosCtrl (Exp950), Adversarial Vertical Stress Test (Exp951) & 72-Exp Ledger (Exp952)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 303 (950-Exp Grand Milestone) — Blind 13x13 QAP (Exp950), Vertical Stress Test (Exp951) &amp; 72-Exp Ledger (Exp952)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">Blind QAP Passes PosCtrl (z=+4.26, p=0.024) Yet MS 408 vs Latin Is NULL (p=0.317); Stress Test Exposes Missing Line-0 (-6.47pp) &amp; Body Echo (+2.89pp)</text>'
+    )
+
+    # Panel A (Left Top): Exp950 Blind 13x13 QAP Alignment vs Positive Control
+    lines.append('  <rect x="24" y="70" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp950: Blind 13x13 Folio Co-Occurrence QAP vs PosCtrl</text>')
+    pc = r950["positive_control_latin_odd_even"]
+    bt = r950["blind_target_ms408_vs_latin"]
+    bars_a = [
+        ("Latin Odd<->Even (Obs)", pc["obs_qap_r"], f"z={pc['z']:+.2f}, p={pc['perm_p']:.4f}", "#16a34a"),
+        ("Latin Odd<->Even (Null)", pc["null_mean_r"], "Edge-shuf baseline", "#86efac"),
+        ("MS408<->Latin 13 (Obs)", bt["obs_qap_r"], f"z={bt['z']:+.2f}, p={bt['perm_p']:.4f} NULL", "#dc2626"),
+        ("MS408<->Latin 13 (Null)", bt["null_mean_r"], "Edge-shuf baseline", "#fca5a5"),
+    ]
+    for idx, (lbl, val, note, col) in enumerate(bars_a):
+        yb = 110 + idx * 32
+        bw = max(6, min(145, int(val / 0.85 * 145)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.8px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="176" y="{yb}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{182+bw}" y="{yb+10}" class="val" style="font-size:6.4px;fill:#0f172a">r={val:.3f} ({escape(note)})</text>')
+    lines.append(f'  <text x="38" y="256" class="note" style="font-size:6.5px">Density matches (cos {r950["mean_cosine_cooc"]["ms408"]:.3f} vs {r950["mean_cosine_cooc"]["latin"]:.3f}), yet blind QAP is NULL -&gt; external crib needed!</text>')
+
+    # Panel B (Left Bottom): Exp951 Adversarial Vertical Stress Test
+    lines.append('  <rect x="24" y="280" width="430" height="206" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="302" class="subtitle" style="font-size:9.2px">B. Exp951: Adversarial Vertical Stress Test (Real MS 408 vs Exp945)</text>')
+    rl = r951["real_ms408"]
+    pr = r951["exp945_probe"]
+    metrics_b = [
+        ("Body Lev<=1 Echo (pp)", rl["body_echo_excess_pp"], pr["body_echo_excess_pp"], 4.0, "+"),
+        ("|Line-0 - Body| Gap (pp)", abs(rl["l0_minus_body_pp"]), abs(pr["l0_minus_body_pp"]), 8.0, "-"),
+    ]
+    for idx, (lbl, vr, vp, sc, sgn) in enumerate(metrics_b):
+        yb = 326 + idx * 58
+        bw_r = max(6, min(165, int(vr / sc * 165)))
+        bw_p = max(6, min(165, int(vp / sc * 165)))
+        lines.append(f'  <text x="38" y="{yb+16}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="178" y="{yb}" width="{bw_r}" height="13" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{184+bw_r}" y="{yb+10}" class="val" style="font-size:6.5px;fill:#dc2626">MS408 {sgn}{vr:.2f}pp</text>')
+        lines.append(f'  <rect x="178" y="{yb+16}" width="{bw_p}" height="13" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{184+bw_p}" y="{yb+26}" class="val" style="font-size:6.5px;fill:#2563eb">Exp945 {sgn}{vp:.2f}pp</text>')
+    lines.append('  <text x="38" y="472" class="note" style="font-size:6.5px">Honest gap exposed: Exp945 misses MS 408 Line-0 header (-6.47pp vs -0.46pp) &amp; 2.2x body echo.</text>')
+
+    # Panel C (Right): Exp952 950-Experiment Grand Milestone Zero-Inflation Ledger
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.5px">C. Exp952: 950-Exp Grand Milestone (72 Post-Reset Experiments)</text>')
+    lines.append('  <text x="482" y="122" class="val" style="font-size:7.5px;fill:#16a34a">4-Component Architecture Established (Layers 1-3):</text>')
+    comp_lines = [
+        "1. Online L-&gt;R Wrapper: 7 buffers (39.2% MI), L-&gt;R 2.23x R-&gt;L,",
+        "   codex-wide circumfix re-wrapping (CurA==CurB p=0.49/0.90).",
+        "2. Compressed 1D-Slot Core: NonDest Top-50=65.1%, Zipf a=1.40,",
+        "   7/7 calibrated probe + untuned OOS LeftPre 63.7% vs 62.5%.",
+        "3. Folio-Locked Rare Topic Core: Stars interior 1.54x, Atomic",
+        "   3.93x (77.8% cross-sec); 15 hubs bursty like Latin ingredients.",
+        "4. Vertical M5 Component (Exp892/951): Independent Line-0 header",
+        "   (-6.47pp) + 1-line rolling body Lev&lt;=1 echo (+2.89pp, z=+11.8).",
+    ]
+    for i, txt in enumerate(comp_lines):
+        lines.append(f'  <text x="488" y="{142 + i * 20}" class="axis" style="font-size:6.7px;fill:#1e293b">{txt}</text>')
+
+    lines.append('  <line x1="482" y1="312" x2="882" y2="312" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="336" class="val" style="font-size:7.5px;fill:#dc2626">Exact Layer-4 Plaintext Wall (Confirmed by Exp950):</text>')
+    lines.append('  <text x="488" y="358" class="axis" style="font-size:6.8px;fill:#0f172a">• Blind 13x13 QAP passes PosCtrl (p=0.024) yet MS408=NULL (0.317).</text>')
+    lines.append('  <text x="488" y="378" class="axis" style="font-size:6.8px;fill:#0f172a">• Historical Plaintext Words Deciphered: 0 (across 952 exps).</text>')
+    lines.append('  <text x="488" y="398" class="axis" style="font-size:6.8px;fill:#0f172a">• Total Vector Figures: 303 | Post-Reset Hole-Attack Exps: 72.</text>')
+    lines.append('  <text x="488" y="420" class="axis" style="font-size:6.8px;fill:#1e293b">• Next mechanistic step: unify Exp945 (Horizontal 3L) + M5 (Vertical)</text>')
+    lines.append('  <text x="488" y="436" class="axis" style="font-size:6.8px;fill:#1e293b">  for 9/9 joint horizontal + vertical constructive sufficiency.</text>')
+    lines.append('  <text x="28" y="504" class="note">v15.183.0 (950-Exp Grand Milestone, Exp950-952): Blind QAP Null vs PosCtrl, Vertical Stress Gap &amp; 72-Exp Zero-Inflation Ledger.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -27641,6 +27719,9 @@ def generate_figures() -> list[Path]:
     r947 = json.loads((RESULTS_DIR / "exp947_calibrated_3layer_probe_untuned_out_of_sample_overinflection_test.json").read_text(encoding="utf-8"))
     r948 = json.loads((RESULTS_DIR / "exp948_15_universal_hub_anchors_vs_celsus_latin_base_ingredients_and_operators.json").read_text(encoding="utf-8"))
     r949 = json.loads((RESULTS_DIR / "exp949_currierA_vs_currierB_dual_sided_overinflection_comparison.json").read_text(encoding="utf-8"))
+    r950 = json.loads((RESULTS_DIR / "exp950_950exp_grand_milestone_15hubs_vs_latin_ingredients_blind_qap_test.json").read_text(encoding="utf-8"))
+    r951 = json.loads((RESULTS_DIR / "exp951_calibrated_3layer_probe_adversarial_stress_test_line0_and_lev1_echo.json").read_text(encoding="utf-8"))
+    r952 = json.loads((RESULTS_DIR / "exp952_950exp_grand_milestone_72exp_post_reset_zero_inflation_ledger.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -27945,6 +28026,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig300_exp941_943_300fig_grand_milestone_overinflection_6of6_probe_and_audit.svg", build_fig300_exp941_943(r941, r942, r943)),
         (FIGURES_DIR / "fig301_exp944_946_circumfix_overinflection_7of7_calibrated_and_21anchors.svg", build_fig301_exp944_946(r944, r945, r946)),
         (FIGURES_DIR / "fig302_exp947_949_oos_overinflection_bursty_hubs_and_curAB_invariance.svg", build_fig302_exp947_949(r947, r948, r949)),
+        (FIGURES_DIR / "fig303_exp950_952_950exp_grand_milestone_qap_null_vertical_stress_and_ledger.svg", build_fig303_exp950_952(r950, r951, r952)),
     ]
     written = []
     for path, content in outputs:

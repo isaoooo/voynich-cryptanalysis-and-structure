@@ -1,0 +1,52 @@
+{
+  "experiment": "Exp950_950Exp_Grand_Milestone_13x13_Blind_QAP_Hubs_vs_Latin",
+  "ms408_13_hubs": [
+    "ees",
+    "kee",
+    "eos",
+    "eod",
+    "ld",
+    "pche",
+    "or",
+    "ock",
+    "kam",
+    "ols",
+    "eol",
+    "iin",
+    "pol"
+  ],
+  "latin_13_ingredients": [
+    "aqu",
+    "vin",
+    "sal",
+    "cer",
+    "sanguin",
+    "mel",
+    "ole",
+    "capit",
+    "acet",
+    "lact",
+    "radic",
+    "foli",
+    "oss"
+  ],
+  "positive_control_latin_odd_even": {
+    "obs_qap_r": 0.7291,
+    "null_mean_r": 0.5676,
+    "null_sd_r": 0.0379,
+    "z": 4.26,
+    "perm_p": 0.0244
+  },
+  "blind_target_ms408_vs_latin": {
+    "obs_qap_r": 0.6234,
+    "null_mean_r": 0.6111,
+    "null_sd_r": 0.0339,
+    "z": 0.36,
+    "perm_p": 0.3171
+  },
+  "mean_cosine_cooc": {
+    "ms408": 0.1607,
+    "latin": 0.1714
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,0 +1,25 @@
+{
+  "milestone": "950-Experiment Grand Milestone (952 Experiments / 303 Figures)",
+  "post_reset_experiments": 72,
+  "calibrated_3layer_horizontal_match": "7/7",
+  "untuned_oos_left_prefix_prediction_pct": 63.7,
+  "universal_hubs_fano_vs_latin_ops_p": 0.00282,
+  "currierAB_circumfix_invariance_p": 0.49424245753894414,
+  "blind_13x13_qap_pos_ctrl": {
+    "obs_qap_r": 0.7291,
+    "null_mean_r": 0.5676,
+    "null_sd_r": 0.0379,
+    "z": 4.26,
+    "perm_p": 0.0244
+  },
+  "blind_13x13_qap_ms408_vs_latin": {
+    "obs_qap_r": 0.6234,
+    "null_mean_r": 0.6111,
+    "null_sd_r": 0.0339,
+    "z": 0.36,
+    "perm_p": 0.3171
+  },
+  "adversarial_vertical_stress_real_body_echo_pp": 2.89,
+  "adversarial_vertical_stress_probe_body_echo_pp": 1.33,
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 949,
+  "n_experiments_indexed": 952,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -26603,6 +26603,67 @@
           "survives_fdr_005": false
         }
       ]
+    },
+    {
+      "exp_num": 950,
+      "exp_id": "Exp950",
+      "script": "src/exp950_950exp_grand_milestone_15hubs_vs_latin_ingredients_blind_qap_test.py",
+      "result_json": "results/exp950_950exp_grand_milestone_15hubs_vs_latin_ingredients_blind_qap_test.json",
+      "figure": "Fig. 303",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp950_950Exp_Grand_Milestone_13x13_Blind_QAP_Hubs_vs_Latin",
+      "headline": "Exp950 ([950-Experiment Grand Milestone — Hole L4-2]) Blind 13x13 Folio Co-Occurrence QAP Alignment — MS 408 Universal Medical-Hub",
+      "fdr_tests": [
+        {
+          "test_id": "exp950_latin_oddeven_13x13_qap_posctrl_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0244,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp950_ms408_vs_latin_13x13_blind_qap_null",
+          "role": "null_control",
+          "raw_p": 0.3171,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 951,
+      "exp_id": "Exp951",
+      "script": "src/exp951_calibrated_3layer_probe_adversarial_stress_test_line0_and_lev1_echo.py",
+      "result_json": "results/exp951_calibrated_3layer_probe_adversarial_stress_test_line0_and_lev1_echo.json",
+      "figure": "Fig. 303",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp951_Calibrated_3Layer_Probe_Adversarial_StressTest_Line0_and_Lev1_Echo",
+      "headline": "Exp951 ([Hole L3-1]): Adversarial Stress Test of Exp945's 7/7 Calibrated 3-Layer Probe on Untouched Line-0 Negative Echo & Body-Line Lev=1 Echo",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 952,
+      "exp_id": "Exp952",
+      "script": "src/exp952_950exp_grand_milestone_72exp_post_reset_zero_inflation_ledger.py",
+      "result_json": "results/exp952_950exp_grand_milestone_72exp_post_reset_zero_inflation_ledger.json",
+      "figure": "Fig. 303",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp952 ([950-Experiment Grand Milestone Ledger])",
+      "headline": "Exp952 ([950-Experiment Grand Milestone Ledger]) 72-Experiment Post-Reset Zero-Inflation Synthesis (Exp881–Exp952)",
+      "fdr_tests": []
     }
   ]
 }

@@ -570,6 +570,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (945, 947, "derived_from", "[Hole L3-1/L4-2] Untuned out-of-sample generalization of Exp945 3-Layer probe predicts Left-Prefix over-inflection 63.7% (vs MS 408 62.5%, 1.2pp gap) & Total 75.6% (vs 83.7%)"),
     (946, 948, "derived_from", "[Hole L4-1/L4-2] MS 408 15 universal cross-codex hubs (Median Fano=1.310, Gini=0.911) are significantly burstier than Latin discourse operators (1.035, p=0.0028) & match Latin base medical ingredients (1.516, p=0.117)"),
     (944, 949, "derived_from", "[Hole L4-1/L4-2] Dual-sided circumfix over-inflection is codex-wide and dialect-invariant across Currier A==B (LeftPre 62.0% vs 66.6%, p=0.494; RightSuf 54.9% vs 56.5%, p=0.896; 5/5 sections 77-100%)"),
+    (948, 950, "derived_from", "[950-Exp Grand Milestone] Blind 13x13 QAP passes PosCtrl (Latin Odd<->Even r=0.729, z=+4.26, p=0.0244) yet MS 408 13 Hubs <-> Latin 13 Ingredients is honest NULL (r=0.623 vs null 0.611, p=0.3171)"),
+    (945, 951, "narrows", "[Hole L3-1] Adversarial vertical stress test of Exp945 7/7 probe exposes missing 4th component: independent Line-0 header (MS 408 -6.47pp vs Probe -0.46pp) + 2.2x stronger body Lev<=1 echo (+2.89pp vs +1.33pp)"),
+    (950, 952, "synthesizes", "[950-Exp Grand Milestone] Consolidates all 72 post-reset hole-attack experiments (Exp881-Exp952) into the 4-component architecture & exact Layer-4 wall (0 historical plaintext words claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 949,
-  "n_edges": 1407,
+  "n_nodes": 952,
+  "n_edges": 1413,
   "status_counts": {
     "refuted": 47,
-    "supported": 801,
+    "supported": 804,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1096,
+    "derived_from": 1098,
     "refutes": 22,
-    "synthesizes": 246,
-    "narrows": 43
+    "synthesizes": 249,
+    "narrows": 44
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -30013,6 +30013,11 @@
           "exp_id": "Exp940",
           "exp_num": 940,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp952",
+          "exp_num": 952,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -30188,6 +30193,11 @@
         {
           "exp_id": "Exp894",
           "exp_num": 894,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp951",
+          "exp_num": 951,
           "relation": "derived_from"
         }
       ]
@@ -32080,6 +32090,11 @@
           "exp_id": "Exp947",
           "exp_num": 947,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp951",
+          "exp_num": 951,
+          "relation": "narrows"
         }
       ]
     },
@@ -32171,7 +32186,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp950",
+          "exp_num": 950,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp949",
@@ -32192,6 +32213,102 @@
           "exp_id": "Exp944",
           "exp_num": 944,
           "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp950",
+      "exp_num": 950,
+      "title": "Exp950_950Exp_Grand_Milestone_13x13_Blind_QAP_Hubs_vs_Latin",
+      "headline": "Exp950 ([950-Experiment Grand Milestone — Hole L4-2]) Blind 13x13 Folio Co-Occurrence QAP Alignment — MS 408 Universal Medical-Hub",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 303",
+      "script": "src/exp950_950exp_grand_milestone_15hubs_vs_latin_ingredients_blind_qap_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp948",
+          "exp_num": 948,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp952",
+          "exp_num": 952,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp951",
+      "exp_num": 951,
+      "title": "Exp951_Calibrated_3Layer_Probe_Adversarial_StressTest_Line0_and_Lev1_Echo",
+      "headline": "Exp951 ([Hole L3-1]): Adversarial Stress Test of Exp945's 7/7 Calibrated 3-Layer Probe on Untouched Line-0 Negative Echo & Body-Line Lev=1 Echo",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 303",
+      "script": "src/exp951_calibrated_3layer_probe_adversarial_stress_test_line0_and_lev1_echo.py",
+      "parents": [
+        {
+          "exp_id": "Exp886",
+          "exp_num": 886,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp945",
+          "exp_num": 945,
+          "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp952",
+          "exp_num": 952,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp952",
+      "exp_num": 952,
+      "title": "Exp952 ([950-Experiment Grand Milestone Ledger])",
+      "headline": "Exp952 ([950-Experiment Grand Milestone Ledger]) 72-Experiment Post-Reset Zero-Inflation Synthesis (Exp881–Exp952)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 303",
+      "script": "src/exp952_950exp_grand_milestone_72exp_post_reset_zero_inflation_ledger.py",
+      "parents": [
+        {
+          "exp_id": "Exp881",
+          "exp_num": 881,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp950",
+          "exp_num": 950,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp951",
+          "exp_num": 951,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -44097,6 +44214,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp881",
+      "target": "Exp952",
+      "source_num": 881,
+      "target_num": 952,
+      "relation": "synthesizes",
+      "note": "Cited in Exp952 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp882",
       "target": "Exp885",
       "source_num": 882,
@@ -44193,6 +44319,15 @@
       "target_num": 894,
       "relation": "derived_from",
       "note": "Cited in Exp894 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp886",
+      "target": "Exp951",
+      "source_num": 886,
+      "target_num": 951,
+      "relation": "derived_from",
+      "note": "Cited in Exp951 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -44853,6 +44988,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp945",
+      "target": "Exp951",
+      "source_num": 945,
+      "target_num": 951,
+      "relation": "narrows",
+      "note": "[Hole L3-1] Adversarial vertical stress test of Exp945 7/7 probe exposes missing 4th component: independent Line-0 header (MS 408 -6.47pp vs Probe -0.46pp) + 2.2x stronger body Lev<=1 echo (+2.89pp vs +1.33pp)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp946",
       "target": "Exp948",
       "source_num": 946,
@@ -44860,6 +45004,33 @@
       "relation": "derived_from",
       "note": "[Hole L4-1/L4-2] MS 408 15 universal cross-codex hubs (Median Fano=1.310, Gini=0.911) are significantly burstier than Latin discourse operators (1.035, p=0.0028) & match Latin base medical ingredients (1.516, p=0.117)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp948",
+      "target": "Exp950",
+      "source_num": 948,
+      "target_num": 950,
+      "relation": "derived_from",
+      "note": "[950-Exp Grand Milestone] Blind 13x13 QAP passes PosCtrl (Latin Odd<->Even r=0.729, z=+4.26, p=0.0244) yet MS 408 13 Hubs <-> Latin 13 Ingredients is honest NULL (r=0.623 vs null 0.611, p=0.3171)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp950",
+      "target": "Exp952",
+      "source_num": 950,
+      "target_num": 952,
+      "relation": "synthesizes",
+      "note": "[950-Exp Grand Milestone] Consolidates all 72 post-reset hole-attack experiments (Exp881-Exp952) into the 4-component architecture & exact Layer-4 wall (0 historical plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp951",
+      "target": "Exp952",
+      "source_num": 951,
+      "target_num": 952,
+      "relation": "synthesizes",
+      "note": "Cited in Exp952 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

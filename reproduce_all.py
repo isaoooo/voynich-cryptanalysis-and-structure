@@ -965,6 +965,9 @@ from exp946_21_highest_confidence_anchor_stems_cross_section_semantic_profile im
 from exp947_calibrated_3layer_probe_untuned_out_of_sample_overinflection_test import run_exp947
 from exp948_15_universal_hub_anchors_vs_celsus_latin_base_ingredients_and_operators import run_exp948
 from exp949_currierA_vs_currierB_dual_sided_overinflection_comparison import run_exp949
+from exp950_950exp_grand_milestone_15hubs_vs_latin_ingredients_blind_qap_test import run_exp950
+from exp951_calibrated_3layer_probe_adversarial_stress_test_line0_and_lev1_echo import run_exp951
+from exp952_950exp_grand_milestone_72exp_post_reset_zero_inflation_ledger import run_exp952
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1941,6 +1944,9 @@ def main():
     r947 = run_exp947()
     r948 = run_exp948()
     r949 = run_exp949()
+    r950 = run_exp950()
+    r951 = run_exp951()
+    r952 = run_exp952()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3100,6 +3106,9 @@ def main():
             "exp947_probe_oos_left_pre_pct": r947["probe_truesplit_oos"]["prefix_varies_pct"],
             "exp948_ms408_hubs_median_fano": r948["ms408_15_hubs"]["median_fano"],
             "exp949_curA_vs_curB_prefix_p": round(r949["curA_vs_curB_core18_prefix"]["p"], 3),
+            "exp950_ms408_vs_latin_qap_p": r950["blind_target_ms408_vs_latin"]["perm_p"],
+            "exp951_real_l0_minus_body_pp": r951["real_ms408"]["l0_minus_body_pp"],
+            "exp952_950exp_plaintext_words": r952["historical_plaintext_words_claimed"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
