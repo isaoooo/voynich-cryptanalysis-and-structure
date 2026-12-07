@@ -1,0 +1,282 @@
+{
+  "experiment": "Exp874_108Slot_Volvelle_Circular_Ring_Ordering_and_Physical_Layout_Test",
+  "rings": {
+    "R1_Prefix_18": {
+      "odd_even_mantel_r": 0.7809,
+      "odd_even_mantel_p": 0.001,
+      "circ_lin_r2_label_log_or": 0.072,
+      "circ_lin_p_label_log_or": 0.5597,
+      "circ_lin_r2_line_pos": 0.0812,
+      "circ_lin_p_line_pos": 0.5267,
+      "label_vs_prose_arc_sep": 0.0761,
+      "label_vs_prose_arc_p": 0.8116,
+      "reconstructed_circular_order": [
+        {
+          "slot": "<EMPTY>",
+          "angle_deg": 187.0,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": -0.3,
+          "mean_line_pos": 0.472
+        },
+        {
+          "slot": "s",
+          "angle_deg": 221.1,
+          "sector": "LABEL_SPECIALIZED",
+          "log_or_lab_vs_prs": 0.469,
+          "mean_line_pos": 0.357
+        },
+        {
+          "slot": "da",
+          "angle_deg": 252.0,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": -0.197,
+          "mean_line_pos": 0.57
+        },
+        {
+          "slot": "d",
+          "angle_deg": 253.2,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": 0.124,
+          "mean_line_pos": 0.483
+        },
+        {
+          "slot": "cho",
+          "angle_deg": 280.9,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -0.693,
+          "mean_line_pos": 0.503
+        },
+        {
+          "slot": "c",
+          "angle_deg": 287.1,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -1.162,
+          "mean_line_pos": 0.561
+        },
+        {
+          "slot": "sh",
+          "angle_deg": 327.3,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -1.347,
+          "mean_line_pos": 0.424
+        },
+        {
+          "slot": "y",
+          "angle_deg": 339.1,
+          "sector": "LABEL_SPECIALIZED",
+          "log_or_lab_vs_prs": 0.557,
+          "mean_line_pos": 0.367
+        },
+        {
+          "slot": "o",
+          "angle_deg": 13.3,
+          "sector": "LABEL_SPECIALIZED",
+          "log_or_lab_vs_prs": 0.745,
+          "mean_line_pos": 0.529
+        },
+        {
+          "slot": "a",
+          "angle_deg": 17.5,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": 0.161,
+          "mean_line_pos": 0.614
+        },
+        {
+          "slot": "ch",
+          "angle_deg": 19.7,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -0.629,
+          "mean_line_pos": 0.561
+        },
+        {
+          "slot": "she",
+          "angle_deg": 22.2,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -1.671,
+          "mean_line_pos": 0.439
+        },
+        {
+          "slot": "che",
+          "angle_deg": 47.0,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -1.252,
+          "mean_line_pos": 0.516
+        },
+        {
+          "slot": "ot",
+          "angle_deg": 85.9,
+          "sector": "LABEL_SPECIALIZED",
+          "log_or_lab_vs_prs": 1.32,
+          "mean_line_pos": 0.582
+        },
+        {
+          "slot": "ok",
+          "angle_deg": 89.0,
+          "sector": "LABEL_SPECIALIZED",
+          "log_or_lab_vs_prs": 1.166,
+          "mean_line_pos": 0.53
+        },
+        {
+          "slot": "q",
+          "angle_deg": 123.0,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": -1.599,
+          "mean_line_pos": 0.457
+        },
+        {
+          "slot": "qok",
+          "angle_deg": 148.3,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -3.474,
+          "mean_line_pos": 0.47
+        },
+        {
+          "slot": "qo",
+          "angle_deg": 149.8,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -2.364,
+          "mean_line_pos": 0.478
+        }
+      ]
+    },
+    "R3_Suffix_18": {
+      "odd_even_mantel_r": 0.5597,
+      "odd_even_mantel_p": 0.001,
+      "circ_lin_r2_label_log_or": 0.1116,
+      "circ_lin_p_label_log_or": 0.3883,
+      "circ_lin_r2_line_pos": 0.0224,
+      "circ_lin_p_line_pos": 0.8441,
+      "label_vs_prose_arc_sep": 0.2032,
+      "label_vs_prose_arc_p": 0.5422,
+      "reconstructed_circular_order": [
+        {
+          "slot": "hey",
+          "angle_deg": 181.0,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -1.234,
+          "mean_line_pos": 0.418
+        },
+        {
+          "slot": "hy",
+          "angle_deg": 238.8,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": -0.1,
+          "mean_line_pos": 0.492
+        },
+        {
+          "slot": "ol",
+          "angle_deg": 266.7,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": -0.021,
+          "mean_line_pos": 0.433
+        },
+        {
+          "slot": "l",
+          "angle_deg": 277.3,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": -0.245,
+          "mean_line_pos": 0.471
+        },
+        {
+          "slot": "al",
+          "angle_deg": 281.3,
+          "sector": "LABEL_SPECIALIZED",
+          "log_or_lab_vs_prs": 0.919,
+          "mean_line_pos": 0.528
+        },
+        {
+          "slot": "or",
+          "angle_deg": 317.1,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": -0.073,
+          "mean_line_pos": 0.403
+        },
+        {
+          "slot": "<EMPTY>",
+          "angle_deg": 323.2,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": 0.265,
+          "mean_line_pos": 0.538
+        },
+        {
+          "slot": "n",
+          "angle_deg": 346.4,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": -0.309,
+          "mean_line_pos": 0.532
+        },
+        {
+          "slot": "in",
+          "angle_deg": 353.6,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -1.609,
+          "mean_line_pos": 0.508
+        },
+        {
+          "slot": "iin",
+          "angle_deg": 0.3,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -0.719,
+          "mean_line_pos": 0.476
+        },
+        {
+          "slot": "ar",
+          "angle_deg": 31.8,
+          "sector": "LABEL_SPECIALIZED",
+          "log_or_lab_vs_prs": 0.581,
+          "mean_line_pos": 0.484
+        },
+        {
+          "slot": "r",
+          "angle_deg": 31.8,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": -0.255,
+          "mean_line_pos": 0.453
+        },
+        {
+          "slot": "ain",
+          "angle_deg": 67.3,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -0.914,
+          "mean_line_pos": 0.503
+        },
+        {
+          "slot": "edy",
+          "angle_deg": 127.1,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -1.423,
+          "mean_line_pos": 0.466
+        },
+        {
+          "slot": "ey",
+          "angle_deg": 141.7,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": -0.228,
+          "mean_line_pos": 0.463
+        },
+        {
+          "slot": "dy",
+          "angle_deg": 161.8,
+          "sector": "SHARED_OR_NEUTRAL",
+          "log_or_lab_vs_prs": 0.402,
+          "mean_line_pos": 0.533
+        },
+        {
+          "slot": "y",
+          "angle_deg": 177.3,
+          "sector": "LABEL_SPECIALIZED",
+          "log_or_lab_vs_prs": 0.679,
+          "mean_line_pos": 0.564
+        },
+        {
+          "slot": "eey",
+          "angle_deg": 178.6,
+          "sector": "PROSE_SPECIALIZED",
+          "log_or_lab_vs_prs": -1.374,
+          "mean_line_pos": 0.389
+        }
+      ]
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

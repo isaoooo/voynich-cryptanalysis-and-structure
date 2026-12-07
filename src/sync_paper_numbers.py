@@ -749,6 +749,9 @@ def sync_paper_numbers() -> Path:
     r869 = load("exp869_1sheet_volvelle_vs_3_classic_15c_16c_ciphers_5d_fingerprint.json")
     r870 = load("exp870_870exp_milestone_label_vs_prose_108slot_sector_specialization.json")
     r871 = load("exp871_870exp_milestone_standalone_core_track_ab_verification_audit.json")
+    r872 = load("exp872_6_physical_label_classes_x_15_label_specialized_volvelle_slots.json")
+    r873 = load("exp873_syllabic_morphemic_15c_nomenclator_and_llullian_table_vs_ms408_5d.json")
+    r874 = load("exp874_108slot_volvelle_circular_ring_ordering_and_physical_layout_test.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1665,6 +1668,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightSixNineGates}}{{{r869['ms408_gates_passed']}}}",
         f"\\newcommand{{\\ExpEightSevenZeroFdr}}{{{r870['total_fdr_significant_slots']}}}",
         f"\\newcommand{{\\ExpEightSevenOnePass}}{{{r871['n_gates_passed']}}}",
+        f"\\newcommand{{\\ExpEightSevenTwoChi}}{{{r872['matrix_6x15_chi2']:.2f}}}",
+        f"\\newcommand{{\\ExpEightSevenThreeOpen}}{{{r873['results']['OpenLatin_18x72x18_Table']['gates_passed']}}}",
+        f"\\newcommand{{\\ExpEightSevenFourMantel}}{{{r874['rings']['R1_Prefix_18']['odd_even_mantel_r']:+.4f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

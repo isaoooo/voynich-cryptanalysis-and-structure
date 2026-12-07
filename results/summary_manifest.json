@@ -1,5 +1,5 @@
 {
-  "version": "15.156.0",
+  "version": "15.157.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1059,6 +1059,9 @@
     "exp868_alphabet_inv_pillars": 8,
     "exp869_ms408_vs_ciphers_5d_gates": 5,
     "exp870_label_vs_prose_fdr_slots": 45,
-    "exp871_core_checkpoint_pass_of_8": 8
+    "exp871_core_checkpoint_pass_of_8": 8,
+    "exp872_6class_15slot_chi2": 119.24,
+    "exp873_open_latin_table_gates": 0,
+    "exp874_r1_odd_even_mantel_r": 0.7809
   }
 }

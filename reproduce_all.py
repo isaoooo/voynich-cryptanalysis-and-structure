@@ -887,6 +887,9 @@ from exp868_275fig_milestone_alphabet_invariant_track_ab_convergence_matrix impo
 from exp869_1sheet_volvelle_vs_3_classic_15c_16c_ciphers_5d_fingerprint import run_exp869
 from exp870_870exp_milestone_label_vs_prose_108slot_sector_specialization import run_exp870
 from exp871_870exp_milestone_standalone_core_track_ab_verification_audit import run_exp871
+from exp872_6_physical_label_classes_x_15_label_specialized_volvelle_slots import run_exp872
+from exp873_syllabic_morphemic_15c_nomenclator_and_llullian_table_vs_ms408_5d import run_exp873
+from exp874_108slot_volvelle_circular_ring_ordering_and_physical_layout_test import run_exp874
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1785,6 +1788,9 @@ def main():
     r869 = run_exp869()
     r870 = run_exp870()
     r871 = run_exp871()
+    r872 = run_exp872()
+    r873 = run_exp873()
+    r874 = run_exp874()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2866,6 +2872,9 @@ def main():
             "exp869_ms408_vs_ciphers_5d_gates": r869["ms408_gates_passed"],
             "exp870_label_vs_prose_fdr_slots": r870["total_fdr_significant_slots"],
             "exp871_core_checkpoint_pass_of_8": r871["n_gates_passed"],
+            "exp872_6class_15slot_chi2": r872["matrix_6x15_chi2"],
+            "exp873_open_latin_table_gates": r873["results"]["OpenLatin_18x72x18_Table"]["gates_passed"],
+            "exp874_r1_odd_even_mantel_r": r874["rings"]["R1_Prefix_18"]["odd_even_mantel_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

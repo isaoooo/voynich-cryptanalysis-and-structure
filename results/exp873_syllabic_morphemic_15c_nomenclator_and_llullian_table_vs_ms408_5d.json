@@ -1,0 +1,91 @@
+{
+  "experiment": "Exp873_Syllabic_Morphemic_15c_Nomenclator_and_Llullian_Table_vs_MS408_5D",
+  "latin_source": "celsus_latin_words.txt",
+  "results": {
+    "MS408_ZL3b": {
+      "corpus": "MS408_ZL3b",
+      "n_tokens": 33824,
+      "blind_even_lev1_pct": 93.91,
+      "H_R2_bits": 6.808,
+      "top72_R2_pct": 78.94,
+      "outer_to_hub_ratio": 0.205,
+      "seam_inline_excess_bits": 0.15773,
+      "seam_inline_z": 265.5,
+      "seam_wrap_z": 3.45,
+      "wrap_retention_pct": 7.7,
+      "gates": {
+        "G1_blind_lev1_ge_90": true,
+        "G2_top72_R2_ge_75": true,
+        "G3_outer_hub_le_030": true,
+        "G4_seam_z_ge_30": true,
+        "G5_wrap_ret_le_25_with_seam": true
+      },
+      "gates_passed": 5,
+      "gates_total": 5
+    },
+    "Syllabic_Polygraphic_15c": {
+      "corpus": "Syllabic_Polygraphic_15c",
+      "n_tokens": 33000,
+      "blind_even_lev1_pct": 47.81,
+      "H_R2_bits": 10.13,
+      "top72_R2_pct": 40.88,
+      "outer_to_hub_ratio": 0.134,
+      "seam_inline_excess_bits": 0.02038,
+      "seam_inline_z": 41.11,
+      "seam_wrap_z": 5.35,
+      "wrap_retention_pct": 100.9,
+      "gates": {
+        "G1_blind_lev1_ge_90": false,
+        "G2_top72_R2_ge_75": false,
+        "G3_outer_hub_le_030": true,
+        "G4_seam_z_ge_30": true,
+        "G5_wrap_ret_le_25_with_seam": false
+      },
+      "gates_passed": 2,
+      "gates_total": 5
+    },
+    "OpenLatin_18x72x18_Table": {
+      "corpus": "OpenLatin_18x72x18_Table",
+      "n_tokens": 33000,
+      "blind_even_lev1_pct": 74.99,
+      "H_R2_bits": 8.863,
+      "top72_R2_pct": 54.43,
+      "outer_to_hub_ratio": 0.309,
+      "seam_inline_excess_bits": 0.01638,
+      "seam_inline_z": 27.52,
+      "seam_wrap_z": 4.08,
+      "wrap_retention_pct": 105.1,
+      "gates": {
+        "G1_blind_lev1_ge_90": false,
+        "G2_top72_R2_ge_75": false,
+        "G3_outer_hub_le_030": false,
+        "G4_seam_z_ge_30": false,
+        "G5_wrap_ret_le_25_with_seam": false
+      },
+      "gates_passed": 0,
+      "gates_total": 5
+    },
+    "Closed72_ResetSeam_Volvelle": {
+      "corpus": "Closed72_ResetSeam_Volvelle",
+      "n_tokens": 33000,
+      "blind_even_lev1_pct": 99.83,
+      "H_R2_bits": 6.435,
+      "top72_R2_pct": 87.77,
+      "outer_to_hub_ratio": 0.021,
+      "seam_inline_excess_bits": 0.10788,
+      "seam_inline_z": 182.22,
+      "seam_wrap_z": 0.35,
+      "wrap_retention_pct": 1.4,
+      "gates": {
+        "G1_blind_lev1_ge_90": true,
+        "G2_top72_R2_ge_75": true,
+        "G3_outer_hub_le_030": true,
+        "G4_seam_z_ge_30": true,
+        "G5_wrap_ret_le_25_with_seam": true
+      },
+      "gates_passed": 5,
+      "gates_total": 5
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

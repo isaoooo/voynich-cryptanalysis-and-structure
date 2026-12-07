@@ -491,6 +491,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (865, 869, "derived_from", "1-sheet K*=108 volvelle vs 3 classic 15c-16c historical ciphers (Alberti 1467, Vigenere, 15c Homophonic) on Celsus Latin: MS 408 passes 5/5 5D gates vs 0/4 controls/ciphers (max 2/5)"),
     (849, 870, "derived_from", "870-Exp Milestone 108-slot volvelle sector specialization audit (Class L Labels vs Class P Prose): 45/108 BH-FDR significant slots, cleanly separating 15 Label-Specialized (ot/ok/eos/ol/al) vs 27 Prose-Specialized (qok/qo/ka/ta/in/edy) sectors"),
     (869, 871, "synthesizes", "870-Exp Milestone standalone 8-gate core Track A+B verification checkpoint (8/8 PASS) with explicit Layer-4 epistemic boundary (0 plaintext words claimed, k*=10..20 cribs required)"),
+    (870, 872, "derived_from", "6 Physical Label Classes x 15 Label-Specialized volvelle slots (chi2=119.24, p=2.2e-4): 14/15 slots are shared across Circular & Non-Circular diagrams (R1:s is the sole Non-Circular marker OR=0.08)"),
+    (869, 873, "derived_from", "15c syllabic/morphemic instrument 5D ablation: Open-Class Celsus Latin mapped onto MS 408's exact 18x72x18 glyphs still fails 0/5 gates (74.99% <=L1) whereas Closed-72 + 1-Line Reset + Seam passes 5/5 (99.83%)"),
+    (870, 874, "derived_from", "Physical circular ordering audit of R1 (18) & R3 (18): blind Odd->Even seam circle is strongly reproducible (R1 r=+0.781, R3 r=+0.560, p=0.001) yet strictly orthogonal to Label-vs-Prose specialization (p=0.56/0.39 NULL)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

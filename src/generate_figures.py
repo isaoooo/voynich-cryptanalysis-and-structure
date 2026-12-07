@@ -24632,6 +24632,87 @@ def build_fig276_exp869_871(r869: dict, r870: dict, r871: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig277_exp872_874(r872: dict, r873: dict, r874: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 277: 6 Physical Label Classes x 15 Label Slots (Exp872), 15c Syllabic/Morphemic Table 5D Ablation (Exp873) & Reproducible R1/R3 Circular Ordering Orthogonality (Exp874)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 277 — 6 Label Classes x 15 Slots (Exp872), Open vs Closed-72 5D Ablation (Exp873) &amp; R1/R3 Ring Order (Exp874)</text>')
+    lines.append('  <text x="28" y="53" class="note">14/15 label slots shared across Circ/NonCirc (R1:s sole NonCirc OR=0.08); OpenLatin 18x72x18 fails 0/5 vs Closed72+Reset 5/5; R1/R3 circle O-&gt;E p=0.001!</text>')
+
+    # Panel A (Top-Left): Exp872 6 Physical Label Classes x 15 Label Slots
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp872: 6 Label Classes x 15 Slots (chi2=119.2, p=2.2e-4)</text>')
+    ax0 = 148.0
+    a_rows = [
+        ("R1:s (SOLE!)", 8.03 * 10, "NonCirc 8.03% (Lf 10.7%) vs Circ 0.70% (OR=0.08, q<1e-4)", "#dc2626"),
+        ("R1:ot/ok/o", 23.60 * 3, "Shared BOTH: ot(Lt 26.8%), ok(Ln 26.6%), o(Lt 21.4%)", "#059669"),
+        ("R3:y (Jars)", 30.60 * 2.5, "Shared BOTH: #1 Lc Jars 30.6% (Circ 18.2% vs NonC 20.2%)", "#0284c7"),
+        ("R3:al (Tubes)", 17.90 * 3.5, "Shared BOTH: #1 Lt Tubes 17.9% (OR=0.87, q=0.82)", "#0284c7"),
+        ("R3:ar (Stars)", 13.10 * 4.5, "Shared BOTH: #1 Ls Stars 13.1% (Circ 7.9% vs 3.6%, q=0.08)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 27
+        bw = min(max((rv / 100.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.6px;fill:#059669">14/15 label slots are universal across Circ &amp; NonCirc diagrams!</text>')
+
+    # Panel B (Bottom-Left): Exp873 15c Syllabic/Morphemic 5D Ablation
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp873: Open-Class Latin Fails 0/5 vs Closed-72+Reset 5/5</text>')
+    bx0 = 152.0
+    res73 = r873["results"]
+    b_rows = [
+        ("MS 408 (ZL3b)", res73["MS408_ZL3b"], "#059669"),
+        ("Closed72+Reset", res73["Closed72_ResetSeam_Volvelle"], "#0284c7"),
+        ("OpenLat 18x72x18", res73["OpenLatin_18x72x18_Table"], "#dc2626"),
+        ("Syllabic 15c", res73["Syllabic_Polygraphic_15c"], "#d97706"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yc = 326 + idx * 30
+        bw = min(max((d["blind_even_lev1_pct"] / 100.0) * 76.0, 10.0), 76.0)
+        txt = f"L1={d['blind_even_lev1_pct']:.1f}% T72={d['top72_R2_pct']:.1f}% W={d['wrap_retention_pct']}% [{d['gates_passed']}/5]"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.6px;fill:#dc2626">Even using MS 408 glyphs, open-class Latin fails 0/5 gates!</text>')
+
+    # Panel C (Right): Exp874 Physical Circular Ordering of R1 (18) & R3 (18)
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp874: Reproducible R1/R3 Seam Circle vs Role Orthogonality</text>')
+    r1_74 = r874["rings"]["R1_Prefix_18"]
+    r3_74 = r874["rings"]["R3_Suffix_18"]
+    cx0 = 602.0
+    c_rows = [
+        ("R1 O->E Mantel", r1_74["odd_even_mantel_r"] * 100, f"r={r1_74['odd_even_mantel_r']:+.4f} (p={r1_74['odd_even_mantel_p']:.4f}) REPRODUCIBLE", "#059669"),
+        ("R3 O->E Mantel", r3_74["odd_even_mantel_r"] * 100, f"r={r3_74['odd_even_mantel_r']:+.4f} (p={r3_74['odd_even_mantel_p']:.4f}) REPRODUCIBLE", "#059669"),
+        ("R1 LabOR R2", r1_74["circ_lin_r2_label_log_or"] * 100, f"R2={r1_74['circ_lin_r2_label_log_or']:.3f} (p={r1_74['circ_lin_p_label_log_or']:.3f}) NULL/ORTHO", "#64748b"),
+        ("R3 LabOR R2", r3_74["circ_lin_r2_label_log_or"] * 100, f"R2={r3_74['circ_lin_r2_label_log_or']:.3f} (p={r3_74['circ_lin_p_label_log_or']:.3f}) NULL/ORTHO", "#64748b"),
+        ("R1 LinePos R2", r1_74["circ_lin_r2_line_pos"] * 100, f"R2={r1_74['circ_lin_r2_line_pos']:.3f} (p={r1_74['circ_lin_p_line_pos']:.3f}) NULL/ORTHO", "#64748b"),
+        ("R3 LinePos R2", r3_74["circ_lin_r2_line_pos"] * 100, f"R2={r3_74['circ_lin_r2_line_pos']:.3f} (p={r3_74['circ_lin_p_line_pos']:.3f}) NULL/ORTHO", "#64748b"),
+        ("R1/R3 ArcSep", r3_74["label_vs_prose_arc_sep"] * 100, f"R1 p={r1_74['label_vs_prose_arc_p']:.2f} | R3 p={r3_74['label_vs_prose_arc_p']:.2f} (INTERLEAVED)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 118 + idx * 30
+        bw = min(max((rv / 100.0) * 76.0, 8.0), 76.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="346" x2="882" y2="346" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="370" class="subtitle" style="font-size:8.5px">Architectural Interpretation:</text>')
+    lines.append('  <text x="482" y="394" class="val" style="font-size:7.0px;fill:#059669">• Mechanical R3-&gt;R1 Seam Circle Is Blindly Stable (p=0.001)</text>')
+    lines.append('  <text x="482" y="414" class="axis" style="font-size:7.0px;fill:#1e293b">• Label vs Prose Sectors Are Interleaved Around the Wheel</text>')
+    lines.append('  <text x="482" y="434" class="axis" style="font-size:7.0px;fill:#1e293b">• Closed-72 Inventory + 1-Line Reset = Exact 5/5 Ingredient</text>')
+    lines.append('  <text x="482" y="458" class="val" style="font-size:7.0px;fill:#b91c1c">• Layer 4 Epistemic Cap: 0% (0 Plaintext Words Claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.157.0 (Exp872-874): Universal Label Register (14/15), Open-vs-Closed-72 5D Separation &amp; R1/R3 Circular Ring Orthogonality.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -25492,6 +25573,9 @@ def generate_figures() -> list[Path]:
     r869 = json.loads((RESULTS_DIR / "exp869_1sheet_volvelle_vs_3_classic_15c_16c_ciphers_5d_fingerprint.json").read_text(encoding="utf-8"))
     r870 = json.loads((RESULTS_DIR / "exp870_870exp_milestone_label_vs_prose_108slot_sector_specialization.json").read_text(encoding="utf-8"))
     r871 = json.loads((RESULTS_DIR / "exp871_870exp_milestone_standalone_core_track_ab_verification_audit.json").read_text(encoding="utf-8"))
+    r872 = json.loads((RESULTS_DIR / "exp872_6_physical_label_classes_x_15_label_specialized_volvelle_slots.json").read_text(encoding="utf-8"))
+    r873 = json.loads((RESULTS_DIR / "exp873_syllabic_morphemic_15c_nomenclator_and_llullian_table_vs_ms408_5d.json").read_text(encoding="utf-8"))
+    r874 = json.loads((RESULTS_DIR / "exp874_108slot_volvelle_circular_ring_ordering_and_physical_layout_test.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -25770,6 +25854,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig274_exp863_865_865exp_milestone_mdl_circular_seam_and_4transcribers.svg", build_fig274_exp863_865(r863, r864, r865)),
         (FIGURES_DIR / "fig275_exp866_868_275fig_milestone_4alphabet_pareto_k108_trackA_and_invariance_matrix.svg", build_fig275_exp866_868(r866, r867, r868)),
         (FIGURES_DIR / "fig276_exp869_871_870exp_milestone_ciphers_5d_label_sectors_and_checkpoint.svg", build_fig276_exp869_871(r869, r870, r871)),
+        (FIGURES_DIR / "fig277_exp872_874_6label_15slots_closed72_ablation_and_ring_circle.svg", build_fig277_exp872_874(r872, r873, r874)),
     ]
     written = []
     for path, content in outputs:

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 277: 6 Physical Label Classes x 15 Label Slots (Exp872), 15c Syllabic/Morphemic Table 5D Ablation (Exp873) &amp; Reproducible R1/R3 Circular Ordering Orthogonality (Exp874)">
+  <title>Figure 277: 6 Physical Label Classes x 15 Label Slots (Exp872), 15c Syllabic/Morphemic Table 5D Ablation (Exp873) &amp; Reproducible R1/R3 Circular Ordering Orthogonality (Exp874)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 277 — 6 Label Classes x 15 Slots (Exp872), Open vs Closed-72 5D Ablation (Exp873) &amp; R1/R3 Ring Order (Exp874)</text>
+  <text x="28" y="53" class="note">14/15 label slots shared across Circ/NonCirc (R1:s sole NonCirc OR=0.08); OpenLatin 18x72x18 fails 0/5 vs Closed72+Reset 5/5; R1/R3 circle O-&gt;E p=0.001!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp872: 6 Label Classes x 15 Slots (chi2=119.2, p=2.2e-4)</text>
+  <text x="140.0" y="116" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">R1:s (SOLE!)</text>
+  <rect x="148.0" y="107" width="61.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="214.0" y="116" class="val" style="font-size:5.5px">NonCirc 8.03% (Lf 10.7%) vs Circ 0.70% (OR=0.08, q&lt;1e-4)</text>
+  <text x="140.0" y="143" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">R1:ot/ok/o</text>
+  <rect x="148.0" y="134" width="53.8" height="10" rx="2" fill="#059669"/>
+  <text x="206.8" y="143" class="val" style="font-size:5.5px">Shared BOTH: ot(Lt 26.8%), ok(Ln 26.6%), o(Lt 21.4%)</text>
+  <text x="140.0" y="170" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">R3:y (Jars)</text>
+  <rect x="148.0" y="161" width="58.1" height="10" rx="2" fill="#0284c7"/>
+  <text x="211.1" y="170" class="val" style="font-size:5.5px">Shared BOTH: #1 Lc Jars 30.6% (Circ 18.2% vs NonC 20.2%)</text>
+  <text x="140.0" y="197" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">R3:al (Tubes)</text>
+  <rect x="148.0" y="188" width="47.6" height="10" rx="2" fill="#0284c7"/>
+  <text x="200.6" y="197" class="val" style="font-size:5.5px">Shared BOTH: #1 Lt Tubes 17.9% (OR=0.87, q=0.82)</text>
+  <text x="140.0" y="224" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">R3:ar (Stars)</text>
+  <rect x="148.0" y="215" width="44.8" height="10" rx="2" fill="#7c3aed"/>
+  <text x="197.8" y="224" class="val" style="font-size:5.5px">Shared BOTH: #1 Ls Stars 13.1% (Circ 7.9% vs 3.6%, q=0.08)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.6px;fill:#059669">14/15 label slots are universal across Circ &amp; NonCirc diagrams!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp873: Open-Class Latin Fails 0/5 vs Closed-72+Reset 5/5</text>
+  <text x="144.0" y="330" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">MS 408 (ZL3b)</text>
+  <rect x="152.0" y="321" width="71.4" height="10" rx="2" fill="#059669"/>
+  <text x="228.4" y="330" class="val" style="font-size:5.5px">L1=93.9% T72=78.9% W=7.7% [5/5]</text>
+  <text x="144.0" y="360" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Closed72+Reset</text>
+  <rect x="152.0" y="351" width="75.9" height="10" rx="2" fill="#0284c7"/>
+  <text x="232.9" y="360" class="val" style="font-size:5.5px">L1=99.8% T72=87.8% W=1.4% [5/5]</text>
+  <text x="144.0" y="390" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">OpenLat 18x72x18</text>
+  <rect x="152.0" y="381" width="57.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="214.0" y="390" class="val" style="font-size:5.5px">L1=75.0% T72=54.4% W=105.1% [0/5]</text>
+  <text x="144.0" y="420" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">Syllabic 15c</text>
+  <rect x="152.0" y="411" width="36.3" height="10" rx="2" fill="#d97706"/>
+  <text x="193.3" y="420" class="val" style="font-size:5.5px">L1=47.8% T72=40.9% W=100.9% [2/5]</text>
+  <text x="40" y="462" class="axis" style="font-size:6.6px;fill:#dc2626">Even using MS 408 glyphs, open-class Latin fails 0/5 gates!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp874: Reproducible R1/R3 Seam Circle vs Role Orthogonality</text>
+  <text x="594.0" y="122" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">R1 O-&gt;E Mantel</text>
+  <rect x="602.0" y="113" width="59.3" height="10" rx="2" fill="#059669"/>
+  <text x="666.3" y="122" class="val" style="font-size:5.6px">r=+0.7809 (p=0.0010) REPRODUCIBLE</text>
+  <text x="594.0" y="152" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">R3 O-&gt;E Mantel</text>
+  <rect x="602.0" y="143" width="42.5" height="10" rx="2" fill="#059669"/>
+  <text x="649.5" y="152" class="val" style="font-size:5.6px">r=+0.5597 (p=0.0010) REPRODUCIBLE</text>
+  <text x="594.0" y="182" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">R1 LabOR R2</text>
+  <rect x="602.0" y="173" width="8.0" height="10" rx="2" fill="#64748b"/>
+  <text x="615.0" y="182" class="val" style="font-size:5.6px">R2=0.072 (p=0.560) NULL/ORTHO</text>
+  <text x="594.0" y="212" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">R3 LabOR R2</text>
+  <rect x="602.0" y="203" width="8.5" height="10" rx="2" fill="#64748b"/>
+  <text x="615.5" y="212" class="val" style="font-size:5.6px">R2=0.112 (p=0.388) NULL/ORTHO</text>
+  <text x="594.0" y="242" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">R1 LinePos R2</text>
+  <rect x="602.0" y="233" width="8.0" height="10" rx="2" fill="#64748b"/>
+  <text x="615.0" y="242" class="val" style="font-size:5.6px">R2=0.081 (p=0.527) NULL/ORTHO</text>
+  <text x="594.0" y="272" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">R3 LinePos R2</text>
+  <rect x="602.0" y="263" width="8.0" height="10" rx="2" fill="#64748b"/>
+  <text x="615.0" y="272" class="val" style="font-size:5.6px">R2=0.022 (p=0.844) NULL/ORTHO</text>
+  <text x="594.0" y="302" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">R1/R3 ArcSep</text>
+  <rect x="602.0" y="293" width="15.4" height="10" rx="2" fill="#7c3aed"/>
+  <text x="622.4" y="302" class="val" style="font-size:5.6px">R1 p=0.81 | R3 p=0.54 (INTERLEAVED)</text>
+  <line x1="480" y1="346" x2="882" y2="346" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="370" class="subtitle" style="font-size:8.5px">Architectural Interpretation:</text>
+  <text x="482" y="394" class="val" style="font-size:7.0px;fill:#059669">• Mechanical R3-&gt;R1 Seam Circle Is Blindly Stable (p=0.001)</text>
+  <text x="482" y="414" class="axis" style="font-size:7.0px;fill:#1e293b">• Label vs Prose Sectors Are Interleaved Around the Wheel</text>
+  <text x="482" y="434" class="axis" style="font-size:7.0px;fill:#1e293b">• Closed-72 Inventory + 1-Line Reset = Exact 5/5 Ingredient</text>
+  <text x="482" y="458" class="val" style="font-size:7.0px;fill:#b91c1c">• Layer 4 Epistemic Cap: 0% (0 Plaintext Words Claimed).</text>
+  <text x="28" y="498" class="note">v15.157.0 (Exp872-874): Universal Label Register (14/15), Open-vs-Closed-72 5D Separation &amp; R1/R3 Circular Ring Orthogonality.</text>
+</svg>

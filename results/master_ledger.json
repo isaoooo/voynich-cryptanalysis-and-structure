@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 871,
+  "n_experiments_indexed": 874,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -701,7 +701,7 @@
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
     }
   ],
   "experiments": [
@@ -24673,6 +24673,92 @@
       "title": "Exp871_870Exp_Milestone_Standalone_Core_Track_AB_Verification_Audit",
       "headline": "Exp871 (Core Bet — 870-Experiment Milestone, Track A + Track B) Standalone Core Track A + Track B Verification Checkpoint (8 Flagship Gates)",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 872,
+      "exp_id": "Exp872",
+      "script": "src/exp872_6_physical_label_classes_x_15_label_specialized_volvelle_slots.py",
+      "result_json": "results/exp872_6_physical_label_classes_x_15_label_specialized_volvelle_slots.json",
+      "figure": "Fig. 277",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp872_6_Physical_Label_Classes_x_15_Label_Specialized_Volvelle_Slots",
+      "headline": "Exp872 (Solid 1 — Track A): 6 Physical Diagram Label Classes x 15 Label-Specialized Volvelle Slots Contingency & Circular-vs-NonCircular Audit",
+      "fdr_tests": [
+        {
+          "test_id": "exp872_6class_x_15label_slots_chi2",
+          "role": "positive_claim",
+          "raw_p": 0.0002227814641755351,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp872_r1_s_noncirc_vs_circ_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.267766499949458e-07,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 873,
+      "exp_id": "Exp873",
+      "script": "src/exp873_syllabic_morphemic_15c_nomenclator_and_llullian_table_vs_ms408_5d.py",
+      "result_json": "results/exp873_syllabic_morphemic_15c_nomenclator_and_llullian_table_vs_ms408_5d.json",
+      "figure": "Fig. 277",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp873_Syllabic_Morphemic_15c_Nomenclator_and_Llullian_Table_vs_MS408_5D",
+      "headline": "Exp873 (Solid 2 — Track B): 15th-Century Syllabic Polygraphic Table & Morphemic 18x72x18 Nomenclator Applied to Celsus Latin vs MS 408 (5D Fingerprint)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 874,
+      "exp_id": "Exp874",
+      "script": "src/exp874_108slot_volvelle_circular_ring_ordering_and_physical_layout_test.py",
+      "result_json": "results/exp874_108slot_volvelle_circular_ring_ordering_and_physical_layout_test.json",
+      "figure": "Fig. 277",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp874_108Slot_Volvelle_Circular_Ring_Ordering_and_Physical_Layout_Test",
+      "headline": "Exp874 (Core Bet — Track A + Track B): Physical Circular Ordering Audit of Ring 1 (18 Prefixes) & Ring 3 (18 Suffixes) on the 108-Slot Volvelle",
+      "fdr_tests": [
+        {
+          "test_id": "exp874_r1_odd_even_circular_mantel",
+          "role": "positive_claim",
+          "raw_p": 0.001,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp874_r3_odd_even_circular_mantel",
+          "role": "positive_claim",
+          "raw_p": 0.001,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp874_r1_seam_circle_vs_label_or_null",
+          "role": "null_control",
+          "raw_p": 0.5597,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp874_r3_seam_circle_vs_label_or_null",
+          "role": "null_control",
+          "raw_p": 0.3883,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }
