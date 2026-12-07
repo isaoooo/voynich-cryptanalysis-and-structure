@@ -794,6 +794,9 @@ def sync_paper_numbers() -> Path:
     r914 = load("exp914_all_12_onset_prefixes_context_sandhi_classification_matrix.json")
     r915 = load("exp915_onset_buffer_stripped_corpus_vocab_compression_and_word_order_audit.json")
     r916 = load("exp916_ms408_onset_sandhi_magnitude_vs_latin_and_old_italian_corpora.json")
+    r917 = load("exp917_buffer_stripped_core_stream_seam_mi_and_line_wrap_reset_test.json")
+    r918 = load("exp918_buffer_stripped_core_pharma_label_bridge_and_stars_cohesion_test.json")
+    r919 = load("exp919_suffix_minimal_pair_causal_direction_prev_to_next_vs_next_to_prev.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1755,6 +1758,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineOneFourBuffers}}{{{len(r914['sandhi_buffer_prefixes'])}}}",
         f"\\newcommand{{\\ExpNineOneFiveDelta}}{{{r915['sdy_antisym_delta_pp']:+.2f}}}",
         f"\\newcommand{{\\ExpNineOneSixMsSig}}{{{r916['relaxed_f3_p3']['MS408']['n_sig_prev_1e4']}}}",
+        f"\\newcommand{{\\ExpNineOneSevenDrop}}{{{r917['sdytprl_inline_mi_drop_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineOneEightStars}}{{{r918['stars_cross_paragraph_drop50_words']['BufferStripped_7']['ratio']:.3f}}}",
+        f"\\newcommand{{\\ExpNineOneNineRatio}}{{{r919['causal_direction_summary']['LR_over_RL_mean_ratio']:.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

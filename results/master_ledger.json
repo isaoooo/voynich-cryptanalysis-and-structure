@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 916,
+  "n_experiments_indexed": 919,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -25841,6 +25841,80 @@
           "test_id": "exp916_latin_f3_best_w0_null",
           "role": "null_control",
           "raw_p": 0.409140372711399,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 917,
+      "exp_id": "Exp917",
+      "script": "src/exp917_buffer_stripped_core_stream_seam_mi_and_line_wrap_reset_test.py",
+      "result_json": "results/exp917_buffer_stripped_core_stream_seam_mi_and_line_wrap_reset_test.json",
+      "figure": "Fig. 292",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "refuted",
+      "status_reason": "Falsification / elimination test",
+      "title": "Exp917_Buffer_Stripped_Core_Stream_Seam_MI_and_LineWrap_Reset",
+      "headline": "Exp917 ([Hole L4-2 / L3-1]): Does Stripping All Verified Buffer Onsets (s/d/y/t/p/r/l) Eliminate MS 408's Within-Line Seam MI & Line-Wrap Reset?",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 918,
+      "exp_id": "Exp918",
+      "script": "src/exp918_buffer_stripped_core_pharma_label_bridge_and_stars_cohesion_test.py",
+      "result_json": "results/exp918_buffer_stripped_core_pharma_label_bridge_and_stars_cohesion_test.json",
+      "figure": "Fig. 292",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp918_Buffer_Stripped_Core_Pharma_Bridge_and_Stars_Cohesion",
+      "headline": "Exp918 ([Hole L4-1]): Does Stripping Verified Buffer Onsets (s/d/y/t/p/r/l) Sharpen Pharma Label->Prose Matching & Stars Cross-Paragraph Cohesion?",
+      "fdr_tests": [
+        {
+          "test_id": "exp918_stars_buffer7_stripped_drop50_mw",
+          "role": "positive_claim",
+          "raw_p": 1.8309850071810737e-17,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp918_pharma_buffer7_exact_word_null",
+          "role": "null_control",
+          "raw_p": 0.33357213308152267,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 919,
+      "exp_id": "Exp919",
+      "script": "src/exp919_suffix_minimal_pair_causal_direction_prev_to_next_vs_next_to_prev.py",
+      "result_json": "results/exp919_suffix_minimal_pair_causal_direction_prev_to_next_vs_next_to_prev.json",
+      "figure": "Fig. 292",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp919_RightEdge_Suffix_MinimalPairs_and_Causal_Direction_LR_vs_RL",
+      "headline": "Exp919 ([Hole L4-2]): Right-Edge Suffix Minimal-Pair Alternation (`X` vs `X+S`) & Direct Causal-Direction Test (`prev_end -> onset` vs `next_onset -> suffix`)",
+      "fdr_tests": [
+        {
+          "test_id": "exp919_suffix_y_next_q_fisher",
+          "role": "positive_claim",
+          "raw_p": 9.195000732547952e-157,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp919_suffix_l_next_onset_null",
+          "role": "null_control",
+          "raw_p": 0.07594339864955324,
           "survives_fdr_005": false
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "version": "15.171.0",
+  "version": "15.172.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1104,6 +1104,9 @@
     "exp913_prefix_s_w0_pct": 48.26,
     "exp914_n_sandhi_buffer_prefixes": 4,
     "exp915_sdy_antisym_delta_pp": 0.42,
-    "exp916_ms408_f3_sig_prev_prefs": 11
+    "exp916_ms408_f3_sig_prev_prefs": 11,
+    "exp917_sdytprl_inline_mi_drop_pct": 39.2,
+    "exp918_stars_buf7_ratio": 1.491,
+    "exp919_lr_over_rl_ratio": 2.23
   }
 }

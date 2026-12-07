@@ -537,6 +537,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (913, 914, "derived_from", "[Hole L4-2] Complete 15-prefix taxonomy: W0+Y buffers (p/s/t/d), Y-only medial buffers (r +55.1pp / l +43.8pp / k / qo), pure W0-only (y +24.5pp, p=6.2e-51), and anti-W0 (o/ch)"),
     (914, 915, "derived_from", "[Hole L4-2] Collapsing 3,964 attested s-/d-/y- buffer tokens (12.5% of corpus, -6.1% V) preserves and slightly lifts within-line word-order antisymmetry (+13.76 -> +14.18pp, z=+10.5)"),
     (914, 916, "derived_from", "[Hole L4-2/L3-1] MS 408 onset sandhi (9/9 at f>=10, 11/13 PrevEnd p=1.3e-59 & 7/13 W0 at f>=3) is 50+ orders of magnitude sharper than Celsus Latin (0/11 W0) & Old Italian (0/16 W0)"),
+    (914, 917, "derived_from", "[Hole L4-2/L3-1] Stripping all 7 onset buffers (s/d/y/t/p/r/l, -18.9% tokens) explains 39.2% of within-line Seam MI while 60.8% (0.114b, z=+248) & line-wrap reset (4.0%, z=+1.6) survive"),
+    (914, 918, "derived_from", "[Hole L4-1] 7-buffer stripping preserves/lifts Stars cross-paragraph rare-word cohesion (1.480x -> 1.491x, p=1.8e-17) while Pharma exact-word bridge remains NULL (p=0.334, requiring suffix peeling)"),
+    (914, 919, "derived_from", "[Hole L4-2] Direct causal-direction contrast proves L->R (prev_end -> onset, mean 33.7pp) is 2.23x stronger than R->L (next_onset -> suffix, mean 15.1pp, -r/-l/-s/-d weak/null)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

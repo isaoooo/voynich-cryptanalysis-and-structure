@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 916,
-  "n_edges": 1359,
+  "n_nodes": 919,
+  "n_edges": 1363,
   "status_counts": {
-    "refuted": 46,
-    "supported": 769,
+    "refuted": 47,
+    "supported": 771,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1056,
+    "derived_from": 1060,
     "refutes": 22,
     "synthesizes": 239,
     "narrows": 42
@@ -29998,6 +29998,11 @@
           "exp_id": "Exp901",
           "exp_num": 901,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp918",
+          "exp_num": 918,
+          "relation": "derived_from"
         }
       ]
     },
@@ -31033,6 +31038,21 @@
           "exp_id": "Exp916",
           "exp_num": 916,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp917",
+          "exp_num": 917,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp918",
+          "exp_num": 918,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp919",
+          "exp_num": 919,
+          "relation": "derived_from"
         }
       ]
     },
@@ -31084,6 +31104,80 @@
           "exp_num": 913,
           "relation": "derived_from"
         },
+        {
+          "exp_id": "Exp914",
+          "exp_num": 914,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp917",
+      "exp_num": 917,
+      "title": "Exp917_Buffer_Stripped_Core_Stream_Seam_MI_and_LineWrap_Reset",
+      "headline": "Exp917 ([Hole L4-2 / L3-1]): Does Stripping All Verified Buffer Onsets (s/d/y/t/p/r/l) Eliminate MS 408's Within-Line Seam MI & Line-Wrap Reset?",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "refuted",
+      "status_reason": "Falsification / elimination test",
+      "figure": "Fig. 292",
+      "script": "src/exp917_buffer_stripped_core_stream_seam_mi_and_line_wrap_reset_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp914",
+          "exp_num": 914,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp918",
+      "exp_num": 918,
+      "title": "Exp918_Buffer_Stripped_Core_Pharma_Bridge_and_Stars_Cohesion",
+      "headline": "Exp918 ([Hole L4-1]): Does Stripping Verified Buffer Onsets (s/d/y/t/p/r/l) Sharpen Pharma Label->Prose Matching & Stars Cross-Paragraph Cohesion?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 292",
+      "script": "src/exp918_buffer_stripped_core_pharma_label_bridge_and_stars_cohesion_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp881",
+          "exp_num": 881,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp914",
+          "exp_num": 914,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp919",
+      "exp_num": 919,
+      "title": "Exp919_RightEdge_Suffix_MinimalPairs_and_Causal_Direction_LR_vs_RL",
+      "headline": "Exp919 ([Hole L4-2]): Right-Edge Suffix Minimal-Pair Alternation (`X` vs `X+S`) & Direct Causal-Direction Test (`prev_end -> onset` vs `next_onset -> suffix`)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 292",
+      "script": "src/exp919_suffix_minimal_pair_causal_direction_prev_to_next_vs_next_to_prev.py",
+      "parents": [
         {
           "exp_id": "Exp914",
           "exp_num": 914,
@@ -42966,6 +43060,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp881",
+      "target": "Exp918",
+      "source_num": 881,
+      "target_num": 918,
+      "relation": "derived_from",
+      "note": "Cited in Exp918 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp882",
       "target": "Exp885",
       "source_num": 882,
@@ -43323,6 +43426,33 @@
       "target_num": 916,
       "relation": "derived_from",
       "note": "[Hole L4-2/L3-1] MS 408 onset sandhi (9/9 at f>=10, 11/13 PrevEnd p=1.3e-59 & 7/13 W0 at f>=3) is 50+ orders of magnitude sharper than Celsus Latin (0/11 W0) & Old Italian (0/16 W0)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp914",
+      "target": "Exp917",
+      "source_num": 914,
+      "target_num": 917,
+      "relation": "derived_from",
+      "note": "[Hole L4-2/L3-1] Stripping all 7 onset buffers (s/d/y/t/p/r/l, -18.9% tokens) explains 39.2% of within-line Seam MI while 60.8% (0.114b, z=+248) & line-wrap reset (4.0%, z=+1.6) survive",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp914",
+      "target": "Exp918",
+      "source_num": 914,
+      "target_num": 918,
+      "relation": "derived_from",
+      "note": "[Hole L4-1] 7-buffer stripping preserves/lifts Stars cross-paragraph rare-word cohesion (1.480x -> 1.491x, p=1.8e-17) while Pharma exact-word bridge remains NULL (p=0.334, requiring suffix peeling)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp914",
+      "target": "Exp919",
+      "source_num": 914,
+      "target_num": 919,
+      "relation": "derived_from",
+      "note": "[Hole L4-2] Direct causal-direction contrast proves L->R (prev_end -> onset, mean 33.7pp) is 2.23x stronger than R->L (next_onset -> suffix, mean 15.1pp, -r/-l/-s/-d weak/null)",
       "evidence_source": "curated"
     }
   ]

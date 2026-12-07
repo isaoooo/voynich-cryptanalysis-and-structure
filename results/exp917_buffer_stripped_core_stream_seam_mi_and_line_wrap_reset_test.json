@@ -1,0 +1,92 @@
+{
+  "experiment": "Exp917_Buffer_Stripped_Core_Stream_Seam_MI_and_LineWrap_Reset",
+  "configs": {
+    "00_Raw": {
+      "collapsed_pct": 0.0,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.19481,
+        "excess_mi": 0.18805,
+        "z": 383.91
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.04016,
+        "excess_mi": 0.00453,
+        "z": 1.26
+      },
+      "inline_mi_retained_vs_raw_pct": 100.0,
+      "wrap_retention_pct": 2.41
+    },
+    "01_Strip_sd": {
+      "collapsed_pct": 9.27,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.15528,
+        "excess_mi": 0.14858,
+        "z": 307.63
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.03855,
+        "excess_mi": 0.00144,
+        "z": 0.46
+      },
+      "inline_mi_retained_vs_raw_pct": 79.0,
+      "wrap_retention_pct": 0.97
+    },
+    "02_Strip_sdy": {
+      "collapsed_pct": 12.44,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.14662,
+        "excess_mi": 0.13997,
+        "z": 268.65
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.04285,
+        "excess_mi": 0.00542,
+        "z": 1.72
+      },
+      "inline_mi_retained_vs_raw_pct": 74.4,
+      "wrap_retention_pct": 3.87
+    },
+    "03_Strip_sdytp": {
+      "collapsed_pct": 15.18,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.14003,
+        "excess_mi": 0.1335,
+        "z": 258.55
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.04049,
+        "excess_mi": 0.00377,
+        "z": 1.25
+      },
+      "inline_mi_retained_vs_raw_pct": 71.0,
+      "wrap_retention_pct": 2.82
+    },
+    "04_Strip_sdytprl": {
+      "collapsed_pct": 18.9,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.12069,
+        "excess_mi": 0.11427,
+        "z": 247.92
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.0407,
+        "excess_mi": 0.00462,
+        "z": 1.65
+      },
+      "inline_mi_retained_vs_raw_pct": 60.8,
+      "wrap_retention_pct": 4.04
+    }
+  },
+  "sdytprl_inline_mi_drop_pct": 39.2,
+  "historical_plaintext_words_claimed": 0
+}

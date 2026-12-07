@@ -932,6 +932,9 @@ from exp913_290fig_milestone_prev_ending_r_vs_y_bare_vs_sd_onset_alternation_cod
 from exp914_all_12_onset_prefixes_context_sandhi_classification_matrix import run_exp914
 from exp915_onset_buffer_stripped_corpus_vocab_compression_and_word_order_audit import run_exp915
 from exp916_ms408_onset_sandhi_magnitude_vs_latin_and_old_italian_corpora import run_exp916
+from exp917_buffer_stripped_core_stream_seam_mi_and_line_wrap_reset_test import run_exp917
+from exp918_buffer_stripped_core_pharma_label_bridge_and_stars_cohesion_test import run_exp918
+from exp919_suffix_minimal_pair_causal_direction_prev_to_next_vs_next_to_prev import run_exp919
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1875,6 +1878,9 @@ def main():
     r914 = run_exp914()
     r915 = run_exp915()
     r916 = run_exp916()
+    r917 = run_exp917()
+    r918 = run_exp918()
+    r919 = run_exp919()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3001,6 +3007,9 @@ def main():
             "exp914_n_sandhi_buffer_prefixes": len(r914["sandhi_buffer_prefixes"]),
             "exp915_sdy_antisym_delta_pp": r915["sdy_antisym_delta_pp"],
             "exp916_ms408_f3_sig_prev_prefs": r916["relaxed_f3_p3"]["MS408"]["n_sig_prev_1e4"],
+            "exp917_sdytprl_inline_mi_drop_pct": r917["sdytprl_inline_mi_drop_pct"],
+            "exp918_stars_buf7_ratio": r918["stars_cross_paragraph_drop50_words"]["BufferStripped_7"]["ratio"],
+            "exp919_lr_over_rl_ratio": r919["causal_direction_summary"]["LR_over_RL_mean_ratio"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

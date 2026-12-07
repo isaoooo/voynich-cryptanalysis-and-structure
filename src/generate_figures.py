@@ -25820,6 +25820,92 @@ def build_fig291_exp914_916(r914: dict, r915: dict, r916: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig292_exp917_919(r917: dict, r918: dict, r919: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(w, h, "Fig. 292: Buffer-Stripped Seam MI 60.8% (Exp917), Stars 1.49x Preservation (Exp918) & L->R 2.23x Causality (Exp919)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 292 — Buffer-Stripped Seam MI (Exp917), Semantic Bridge Preservation (Exp918) &amp; L-&gt;R 2.23x Causality (Exp919)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">7 Buffer Onsets Explain 39.2% of Domino MI While 60.8% &amp; Line-Reset Survive; Zero Topic Loss; Causal L-&gt;R Writing</text>'
+    )
+
+    # Panel A (Left Top): Exp917 Progressive Onset-Buffer Stripping vs Seam MI
+    lines.append('  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.3px">A. Exp917: Progressive Buffer Stripping -&gt; InLine Seam MI &amp; Wrap Reset</text>')
+    c17 = r917["configs"]
+    bars_a = [
+        ("Raw (0% stripped)", c17["00_Raw"]["inline_mi_retained_vs_raw_pct"], c17["00_Raw"]["wrap_retention_pct"], "#64748b"),
+        ("Strip s/d (-9.3%)", c17["01_Strip_sd"]["inline_mi_retained_vs_raw_pct"], c17["01_Strip_sd"]["wrap_retention_pct"], "#2563eb"),
+        ("Strip s/d/y (-12.4%)", c17["02_Strip_sdy"]["inline_mi_retained_vs_raw_pct"], c17["02_Strip_sdy"]["wrap_retention_pct"], "#0284c7"),
+        ("Strip s/d/y/t/p (-15.2%)", c17["03_Strip_sdytp"]["inline_mi_retained_vs_raw_pct"], c17["03_Strip_sdytp"]["wrap_retention_pct"], "#7c3aed"),
+        ("Strip 7 bufs (-18.9%)", c17["04_Strip_sdytprl"]["inline_mi_retained_vs_raw_pct"], c17["04_Strip_sdytprl"]["wrap_retention_pct"], "#16a34a"),
+    ]
+    for idx, (lbl, ret_raw, wrap_r, col) in enumerate(bars_a):
+        yb = 108 + idx * 28
+        bw = max(6, min(160, int(ret_raw / 100.0 * 160)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:7.0px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="174" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{180+bw}" y="{yb+11}" class="val" style="font-size:6.6px;fill:{col}">{ret_raw:.1f}% MI (Wrap {wrap_r:+.1f}%)</text>')
+    lines.append('  <text x="38" y="262" class="note" style="font-size:6.7px">7 buffers explain 39.2% of Seam MI; 60.8% (z=+248) &amp; wrap reset STILL survive!</text>')
+
+    # Panel B (Left Bottom): Exp918 Stars Cohesion & Pharma Bridge Under 7-Buffer Strip
+    lines.append('  <rect x="24" y="285" width="430" height="195" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="307" class="subtitle" style="font-size:9.3px">B. Exp918: Semantic Preservation Under 7-Buffer Stripping (-18.9% toks)</text>')
+    st18 = r918["stars_cross_paragraph_drop50_words"]
+    ph18 = r918["pharma_label_to_prose"]
+    bars_b = [
+        ("Stars Raw Words", st18["Raw_Words"]["ratio"], f"p={st18['Raw_Words']['mw_p']:.1e}", "#64748b"),
+        ("Stars 7-Buf Stripped", st18["BufferStripped_7"]["ratio"], f"p={st18['BufferStripped_7']['mw_p']:.1e}", "#16a34a"),
+    ]
+    for idx, (lbl, val, note, col) in enumerate(bars_b):
+        yb = 324 + idx * 32
+        bw = max(6, min(180, int(val / 1.7 * 180)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:7.1px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="166" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{172+bw}" y="{yb+11}" class="val" style="font-size:6.8px;fill:{col}">{val:.3f}x ({escape(note)})</text>')
+    lines.append(f'  <text x="38" y="408" class="axis" style="font-size:7.0px;fill:#1e293b">• Pharma Label-&gt;Prose (Raw): {ph18["Raw_Words"]["same_folio_hit_pct"]:.2f}% vs {ph18["Raw_Words"]["diff_folio_hit_pct"]:.2f}% (p={ph18["Raw_Words"]["mw_p"]:.2f} NULL)</text>')
+    lines.append(f'  <text x="38" y="428" class="axis" style="font-size:7.0px;fill:#1e293b">• Pharma Label-&gt;Prose (7-Buf): {ph18["BufferStripped_7"]["same_folio_hit_pct"]:.2f}% vs {ph18["BufferStripped_7"]["diff_folio_hit_pct"]:.2f}% (p={ph18["BufferStripped_7"]["mw_p"]:.2f} NULL)</text>')
+    lines.append('  <text x="38" y="466" class="note" style="font-size:6.7px">Stars cohesion holds/rises (1.480-&gt;1.491x); Pharma bridge requires suffix peeling too.</text>')
+
+    # Panel C (Right): Exp919 Right-Edge Suffix Minimal Pairs & Causal L->R vs R->L
+    lines.append('  <rect x="468" y="70" width="428" height="410" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.3px">C. Exp919: Right-Edge Suffix Pairs &amp; L-&gt;R vs R-&gt;L Causal Direction</text>')
+    sm19 = r919["suffix_matrix"]
+    order_c = ["y", "d", "r", "s", "l"]
+    for idx, suf in enumerate(order_c):
+        obj = sm19.get(suf, {})
+        if "max_next_onset_diff_pp" not in obj:
+            continue
+        yb = 112 + idx * 34
+        val = abs(obj["max_next_onset_diff_pp"])
+        bw = max(4, min(145, int(val / 45.0 * 145)))
+        col = "#dc2626" if suf == "y" else "#64748b"
+        lines.append(f'  <text x="482" y="{yb+12}" class="axis" style="font-size:7.1px">-{suf} (n={obj["n_pairs"]})</text>')
+        lines.append(f'  <rect x="556" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{562+bw}" y="{yb+11}" class="val" style="font-size:6.6px;fill:{col}">next \'{obj["best_next_onset"]}-\': {obj["max_next_onset_diff_pp"]:+.1f}pp (p={obj["next_onset_fisher_p"]:.1e})</text>')
+
+    cs = r919["causal_direction_summary"]
+    lines.append('  <line x1="482" y1="292" x2="882" y2="292" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="314" class="val" style="font-size:7.5px;fill:#0f172a">Direct Causal Direction Contrast (Mean |Shift|):</text>')
+    bw_lr = int(cs["L_to_R_mean_abs_pp"] / 40.0 * 180)
+    bw_rl = int(cs["R_to_L_mean_abs_pp"] / 40.0 * 180)
+    lines.append('  <text x="488" y="338" class="axis" style="font-size:7.1px">L-&gt;R (prev-&gt;onset)</text>')
+    lines.append(f'  <rect x="604" y="326" width="{bw_lr}" height="16" rx="2" fill="#16a34a"/>')
+    lines.append(f'  <text x="{610+bw_lr}" y="338" class="val" style="font-size:7.0px;fill:#16a34a">{cs["L_to_R_mean_abs_pp"]:.1f}pp (max {cs["L_to_R_max_abs_pp"]:.1f}pp)</text>')
+    lines.append('  <text x="488" y="366" class="axis" style="font-size:7.1px">R-&gt;L (next-&gt;suf)</text>')
+    lines.append(f'  <rect x="604" y="354" width="{bw_rl}" height="16" rx="2" fill="#ea580c"/>')
+    lines.append(f'  <text x="{610+bw_rl}" y="366" class="val" style="font-size:7.0px;fill:#ea580c">{cs["R_to_L_mean_abs_pp"]:.1f}pp (max {cs["R_to_L_max_abs_pp"]:.1f}pp)</text>')
+
+    lines.append('  <line x1="482" y1="392" x2="882" y2="392" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="482" y="416" class="subtitle" style="font-size:8.4px">Cycle Takeaway: L-&gt;R = {cs["LR_over_RL_mean_ratio"]:.2f}x R-&gt;L</text>')
+    lines.append('  <text x="482" y="438" class="axis" style="font-size:7.0px;fill:#1e293b">• Scribe picks next onset causally L-&gt;R from just-written ending.</text>')
+    lines.append('  <text x="482" y="456" class="axis" style="font-size:7.0px;fill:#1e293b">• -r/-l/-s/-d suffixes ignore next onset (0 plaintext words claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.172.0 (Exp917-919): 39.2% Buffer MI Share, Stars 1.49x Preserved &amp; L-&gt;R 2.23x Causal Writing Direction.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -26725,6 +26811,9 @@ def generate_figures() -> list[Path]:
     r914 = json.loads((RESULTS_DIR / "exp914_all_12_onset_prefixes_context_sandhi_classification_matrix.json").read_text(encoding="utf-8"))
     r915 = json.loads((RESULTS_DIR / "exp915_onset_buffer_stripped_corpus_vocab_compression_and_word_order_audit.json").read_text(encoding="utf-8"))
     r916 = json.loads((RESULTS_DIR / "exp916_ms408_onset_sandhi_magnitude_vs_latin_and_old_italian_corpora.json").read_text(encoding="utf-8"))
+    r917 = json.loads((RESULTS_DIR / "exp917_buffer_stripped_core_stream_seam_mi_and_line_wrap_reset_test.json").read_text(encoding="utf-8"))
+    r918 = json.loads((RESULTS_DIR / "exp918_buffer_stripped_core_pharma_label_bridge_and_stars_cohesion_test.json").read_text(encoding="utf-8"))
+    r919 = json.loads((RESULTS_DIR / "exp919_suffix_minimal_pair_causal_direction_prev_to_next_vs_next_to_prev.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -27018,6 +27107,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig289_exp908_910_910exp_milestone_stars_bridge_88pct_islands_and_aiin_atlas.svg", build_fig289_exp908_910(r908, r909, r910)),
         (FIGURES_DIR / "fig290_exp911_913_290fig_milestone_stars_hb_null_inflection_and_sd_vs_o_alternation.svg", build_fig290_exp911_913(r911, r912, r913)),
         (FIGURES_DIR / "fig291_exp914_916_15prefix_sandhi_matrix_stripped_order_and_latin_italian_contrast.svg", build_fig291_exp914_916(r914, r915, r916)),
+        (FIGURES_DIR / "fig292_exp917_919_buffer_strip_seam_61pct_stars_149x_and_lr_223x_causality.svg", build_fig292_exp917_919(r917, r918, r919)),
     ]
     written = []
     for path, content in outputs:

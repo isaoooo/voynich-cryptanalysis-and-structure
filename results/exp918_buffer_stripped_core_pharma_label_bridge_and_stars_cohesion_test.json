@@ -1,0 +1,34 @@
+{
+  "experiment": "Exp918_Buffer_Stripped_Core_Pharma_Bridge_and_Stars_Cohesion",
+  "pharma_label_to_prose": {
+    "Raw_Words": {
+      "n_folios": 15,
+      "same_folio_hit_pct": 5.9,
+      "diff_folio_hit_pct": 5.73,
+      "excess_pp": 0.16,
+      "mw_p": 0.4643094314966534
+    },
+    "BufferStripped_7": {
+      "n_folios": 15,
+      "same_folio_hit_pct": 7.42,
+      "diff_folio_hit_pct": 6.92,
+      "excess_pp": 0.5,
+      "mw_p": 0.33357213308152267
+    }
+  },
+  "stars_cross_paragraph_drop50_words": {
+    "Raw_Words": {
+      "same_jacc": 0.01917,
+      "diff_jacc": 0.01296,
+      "ratio": 1.48,
+      "mw_p": 1.0817742493483396e-21
+    },
+    "BufferStripped_7": {
+      "same_jacc": 0.02145,
+      "diff_jacc": 0.01438,
+      "ratio": 1.491,
+      "mw_p": 1.8309850071810737e-17
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

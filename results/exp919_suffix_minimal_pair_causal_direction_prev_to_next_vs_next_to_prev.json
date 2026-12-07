@@ -1,0 +1,77 @@
+{
+  "experiment": "Exp919_RightEdge_Suffix_MinimalPairs_and_Causal_Direction_LR_vs_RL",
+  "top4_next_onsets_tested": [
+    "o",
+    "c",
+    "q",
+    "s"
+  ],
+  "suffix_matrix": {
+    "y": {
+      "n_pairs": 18,
+      "suf_wlast_pct": 10.5,
+      "bare_wlast_pct": 8.2,
+      "wlast_diff_pp": 2.4,
+      "wlast_fisher_p": 0.011505667617480054,
+      "best_next_onset": "q",
+      "max_next_onset_diff_pp": 36.5,
+      "next_onset_fisher_p": 9.195000732547952e-157
+    },
+    "r": {
+      "n_pairs": 8,
+      "suf_wlast_pct": 3.7,
+      "bare_wlast_pct": 5.6,
+      "wlast_diff_pp": -1.9,
+      "wlast_fisher_p": 0.25767938754181824,
+      "best_next_onset": "c",
+      "max_next_onset_diff_pp": 11.5,
+      "next_onset_fisher_p": 0.0015016971992523895
+    },
+    "l": {
+      "n_pairs": 7,
+      "suf_wlast_pct": 4.2,
+      "bare_wlast_pct": 5.9,
+      "wlast_diff_pp": -1.7,
+      "wlast_fisher_p": 0.29316915402937516,
+      "best_next_onset": "s",
+      "max_next_onset_diff_pp": 4.5,
+      "next_onset_fisher_p": 0.07594339864955324
+    },
+    "n": {
+      "n_pairs": 0,
+      "status": "INSUFFICIENT_PAIRS"
+    },
+    "m": {
+      "n_pairs": 1,
+      "status": "INSUFFICIENT_PAIRS"
+    },
+    "s": {
+      "n_pairs": 4,
+      "suf_wlast_pct": 11.8,
+      "bare_wlast_pct": 7.8,
+      "wlast_diff_pp": 4.0,
+      "wlast_fisher_p": 0.2216242919665662,
+      "best_next_onset": "q",
+      "max_next_onset_diff_pp": 5.3,
+      "next_onset_fisher_p": 0.06173523286600773
+    },
+    "d": {
+      "n_pairs": 3,
+      "suf_wlast_pct": 0.0,
+      "bare_wlast_pct": 0.7,
+      "wlast_diff_pp": -0.7,
+      "wlast_fisher_p": 1.0,
+      "best_next_onset": "q",
+      "max_next_onset_diff_pp": 17.7,
+      "next_onset_fisher_p": 0.022554641317911985
+    }
+  },
+  "causal_direction_summary": {
+    "L_to_R_mean_abs_pp": 33.69,
+    "L_to_R_max_abs_pp": 55.1,
+    "R_to_L_mean_abs_pp": 15.1,
+    "R_to_L_max_abs_pp": 36.5,
+    "LR_over_RL_mean_ratio": 2.23
+  },
+  "historical_plaintext_words_claimed": 0
+}

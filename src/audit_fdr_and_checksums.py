@@ -833,6 +833,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r913 = load("exp913_290fig_milestone_prev_ending_r_vs_y_bare_vs_sd_onset_alternation_codex_wide.json")
     r914 = load("exp914_all_12_onset_prefixes_context_sandhi_classification_matrix.json")
     r916 = load("exp916_ms408_onset_sandhi_magnitude_vs_latin_and_old_italian_corpora.json")
+    r918 = load("exp918_buffer_stripped_core_pharma_label_bridge_and_stars_cohesion_test.json")
+    r919 = load("exp919_suffix_minimal_pair_causal_direction_prev_to_next_vs_next_to_prev.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2419,6 +2421,10 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp914_prefix_r_prev_y_sandhi_fisher", "positive_claim", float(r914["matrix"]["r"]["prev_y_fisher_p"])),
         ("exp916_ms408_f3_best_prev_end_fisher", "positive_claim", float(r916["relaxed_f3_p3"]["MS408"]["best_prev_end"]["p"])),
         ("exp916_latin_f3_best_w0_null", "null_control", float(r916["relaxed_f3_p3"]["Celsus_Latin"]["best_w0"]["p"])),
+        ("exp918_stars_buffer7_stripped_drop50_mw", "positive_claim", float(r918["stars_cross_paragraph_drop50_words"]["BufferStripped_7"]["mw_p"])),
+        ("exp918_pharma_buffer7_exact_word_null", "null_control", float(r918["pharma_label_to_prose"]["BufferStripped_7"]["mw_p"])),
+        ("exp919_suffix_y_next_q_fisher", "positive_claim", float(r919["suffix_matrix"]["y"]["next_onset_fisher_p"])),
+        ("exp919_suffix_l_next_onset_null", "null_control", float(r919["suffix_matrix"]["l"]["next_onset_fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

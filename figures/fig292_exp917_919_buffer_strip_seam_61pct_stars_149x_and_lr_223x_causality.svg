@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Fig. 292: Buffer-Stripped Seam MI 60.8% (Exp917), Stars 1.49x Preservation (Exp918) &amp; L-&gt;R 2.23x Causality (Exp919)">
+  <title>Fig. 292: Buffer-Stripped Seam MI 60.8% (Exp917), Stars 1.49x Preservation (Exp918) &amp; L-&gt;R 2.23x Causality (Exp919)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 292 — Buffer-Stripped Seam MI (Exp917), Semantic Bridge Preservation (Exp918) &amp; L-&gt;R 2.23x Causality (Exp919)</text>
+  <text x="28" y="54" class="subtitle">7 Buffer Onsets Explain 39.2% of Domino MI While 60.8% &amp; Line-Reset Survive; Zero Topic Loss; Causal L-&gt;R Writing</text>
+  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.3px">A. Exp917: Progressive Buffer Stripping -&gt; InLine Seam MI &amp; Wrap Reset</text>
+  <text x="38" y="120" class="axis" style="font-size:7.0px">Raw (0% stripped)</text>
+  <rect x="174" y="108" width="160" height="15" rx="2" fill="#64748b"/>
+  <text x="340" y="119" class="val" style="font-size:6.6px;fill:#64748b">100.0% MI (Wrap +2.4%)</text>
+  <text x="38" y="148" class="axis" style="font-size:7.0px">Strip s/d (-9.3%)</text>
+  <rect x="174" y="136" width="126" height="15" rx="2" fill="#2563eb"/>
+  <text x="306" y="147" class="val" style="font-size:6.6px;fill:#2563eb">79.0% MI (Wrap +1.0%)</text>
+  <text x="38" y="176" class="axis" style="font-size:7.0px">Strip s/d/y (-12.4%)</text>
+  <rect x="174" y="164" width="119" height="15" rx="2" fill="#0284c7"/>
+  <text x="299" y="175" class="val" style="font-size:6.6px;fill:#0284c7">74.4% MI (Wrap +3.9%)</text>
+  <text x="38" y="204" class="axis" style="font-size:7.0px">Strip s/d/y/t/p (-15.2%)</text>
+  <rect x="174" y="192" width="113" height="15" rx="2" fill="#7c3aed"/>
+  <text x="293" y="203" class="val" style="font-size:6.6px;fill:#7c3aed">71.0% MI (Wrap +2.8%)</text>
+  <text x="38" y="232" class="axis" style="font-size:7.0px">Strip 7 bufs (-18.9%)</text>
+  <rect x="174" y="220" width="97" height="15" rx="2" fill="#16a34a"/>
+  <text x="277" y="231" class="val" style="font-size:6.6px;fill:#16a34a">60.8% MI (Wrap +4.0%)</text>
+  <text x="38" y="262" class="note" style="font-size:6.7px">7 buffers explain 39.2% of Seam MI; 60.8% (z=+248) &amp; wrap reset STILL survive!</text>
+  <rect x="24" y="285" width="430" height="195" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="307" class="subtitle" style="font-size:9.3px">B. Exp918: Semantic Preservation Under 7-Buffer Stripping (-18.9% toks)</text>
+  <text x="38" y="336" class="axis" style="font-size:7.1px">Stars Raw Words</text>
+  <rect x="166" y="324" width="156" height="15" rx="2" fill="#64748b"/>
+  <text x="328" y="335" class="val" style="font-size:6.8px;fill:#64748b">1.480x (p=1.1e-21)</text>
+  <text x="38" y="368" class="axis" style="font-size:7.1px">Stars 7-Buf Stripped</text>
+  <rect x="166" y="356" width="157" height="15" rx="2" fill="#16a34a"/>
+  <text x="329" y="367" class="val" style="font-size:6.8px;fill:#16a34a">1.491x (p=1.8e-17)</text>
+  <text x="38" y="408" class="axis" style="font-size:7.0px;fill:#1e293b">• Pharma Label-&gt;Prose (Raw): 5.90% vs 5.73% (p=0.46 NULL)</text>
+  <text x="38" y="428" class="axis" style="font-size:7.0px;fill:#1e293b">• Pharma Label-&gt;Prose (7-Buf): 7.42% vs 6.92% (p=0.33 NULL)</text>
+  <text x="38" y="466" class="note" style="font-size:6.7px">Stars cohesion holds/rises (1.480-&gt;1.491x); Pharma bridge requires suffix peeling too.</text>
+  <rect x="468" y="70" width="428" height="410" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="92" class="subtitle" style="font-size:9.3px">C. Exp919: Right-Edge Suffix Pairs &amp; L-&gt;R vs R-&gt;L Causal Direction</text>
+  <text x="482" y="124" class="axis" style="font-size:7.1px">-y (n=18)</text>
+  <rect x="556" y="112" width="117" height="15" rx="2" fill="#dc2626"/>
+  <text x="679" y="123" class="val" style="font-size:6.6px;fill:#dc2626">next 'q-': +36.5pp (p=9.2e-157)</text>
+  <text x="482" y="158" class="axis" style="font-size:7.1px">-d (n=3)</text>
+  <rect x="556" y="146" width="57" height="15" rx="2" fill="#64748b"/>
+  <text x="619" y="157" class="val" style="font-size:6.6px;fill:#64748b">next 'q-': +17.7pp (p=2.3e-02)</text>
+  <text x="482" y="192" class="axis" style="font-size:7.1px">-r (n=8)</text>
+  <rect x="556" y="180" width="37" height="15" rx="2" fill="#64748b"/>
+  <text x="599" y="191" class="val" style="font-size:6.6px;fill:#64748b">next 'c-': +11.5pp (p=1.5e-03)</text>
+  <text x="482" y="226" class="axis" style="font-size:7.1px">-s (n=4)</text>
+  <rect x="556" y="214" width="17" height="15" rx="2" fill="#64748b"/>
+  <text x="579" y="225" class="val" style="font-size:6.6px;fill:#64748b">next 'q-': +5.3pp (p=6.2e-02)</text>
+  <text x="482" y="260" class="axis" style="font-size:7.1px">-l (n=7)</text>
+  <rect x="556" y="248" width="14" height="15" rx="2" fill="#64748b"/>
+  <text x="576" y="259" class="val" style="font-size:6.6px;fill:#64748b">next 's-': +4.5pp (p=7.6e-02)</text>
+  <line x1="482" y1="292" x2="882" y2="292" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="314" class="val" style="font-size:7.5px;fill:#0f172a">Direct Causal Direction Contrast (Mean |Shift|):</text>
+  <text x="488" y="338" class="axis" style="font-size:7.1px">L-&gt;R (prev-&gt;onset)</text>
+  <rect x="604" y="326" width="151" height="16" rx="2" fill="#16a34a"/>
+  <text x="761" y="338" class="val" style="font-size:7.0px;fill:#16a34a">33.7pp (max 55.1pp)</text>
+  <text x="488" y="366" class="axis" style="font-size:7.1px">R-&gt;L (next-&gt;suf)</text>
+  <rect x="604" y="354" width="67" height="16" rx="2" fill="#ea580c"/>
+  <text x="677" y="366" class="val" style="font-size:7.0px;fill:#ea580c">15.1pp (max 36.5pp)</text>
+  <line x1="482" y1="392" x2="882" y2="392" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="416" class="subtitle" style="font-size:8.4px">Cycle Takeaway: L-&gt;R = 2.23x R-&gt;L</text>
+  <text x="482" y="438" class="axis" style="font-size:7.0px;fill:#1e293b">• Scribe picks next onset causally L-&gt;R from just-written ending.</text>
+  <text x="482" y="456" class="axis" style="font-size:7.0px;fill:#1e293b">• -r/-l/-s/-d suffixes ignore next onset (0 plaintext words claimed).</text>
+  <text x="28" y="498" class="note">v15.172.0 (Exp917-919): 39.2% Buffer MI Share, Stars 1.49x Preserved &amp; L-&gt;R 2.23x Causal Writing Direction.</text>
+</svg>
