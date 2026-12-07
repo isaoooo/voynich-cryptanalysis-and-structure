@@ -1,5 +1,5 @@
 {
-  "version": "15.179.0",
+  "version": "15.180.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1128,6 +1128,9 @@
     "exp937_14particle_slot_spearman_r": 0.573,
     "exp938_nondest_top50_cov_pct": 65.1,
     "exp939_ms408_core18_1d_slot_pct": 22.8,
-    "exp940_post_reset_plaintext_words": 0
+    "exp940_post_reset_plaintext_words": 0,
+    "exp941_ms408_nondest_inflected_pct": 70.5,
+    "exp942_3layer_probe_gates_passed": 6,
+    "exp943_300fig_plaintext_words": 0
   }
 }

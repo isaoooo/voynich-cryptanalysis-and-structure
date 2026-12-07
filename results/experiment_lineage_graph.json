@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 940,
-  "n_edges": 1392,
+  "n_nodes": 943,
+  "n_edges": 1398,
   "status_counts": {
     "refuted": 47,
-    "supported": 792,
+    "supported": 795,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1082,
+    "derived_from": 1087,
     "refutes": 22,
-    "synthesizes": 245,
+    "synthesizes": 246,
     "narrows": 43
   },
   "theme_labels_ja": {
@@ -30992,7 +30992,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp941",
+          "exp_num": 941,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp913",
@@ -31811,6 +31817,11 @@
           "exp_id": "Exp940",
           "exp_num": 940,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp941",
+          "exp_num": 941,
+          "relation": "derived_from"
         }
       ]
     },
@@ -31873,6 +31884,113 @@
           "exp_id": "Exp939",
           "exp_num": 939,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp942",
+          "exp_num": 942,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp943",
+          "exp_num": 943,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp941",
+      "exp_num": 941,
+      "title": "Exp941_Stars_Rare_Stem_Inflection_Rate_vs_Latin_and_Old_Italian",
+      "headline": "Exp941 ([Hole L4-1]): Same-Folio Rare-Stem Inflection Rate MS 408 Stars (84.5%-88.9%) vs Celsus Latin & Old Italian (Matched 25 Sheets)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 300",
+      "script": "src/exp941_stars_rare_stem_inflection_rate_vs_celsus_latin_and_old_italian.py",
+      "parents": [
+        {
+          "exp_id": "Exp912",
+          "exp_num": 912,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp938",
+          "exp_num": 938,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp943",
+          "exp_num": 943,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp942",
+      "exp_num": 942,
+      "title": "Exp942_3Layer_Blueprint_Constructive_Sufficiency_6Fingerprints",
+      "headline": "Exp942 ([Hole L3-1 / L4-2]): Constructive Sufficiency Test of the Exp940 3-Layer Blueprint Across All 6 Post-Reset Fingerprints",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 300",
+      "script": "src/exp942_3layer_blueprint_constructive_sufficiency_6fingerprint_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp940",
+          "exp_num": 940,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp943",
+          "exp_num": 943,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp943",
+      "exp_num": 943,
+      "title": "Exp943 ([300-Figure Grand Milestone Audit])",
+      "headline": "Exp943 ([300-Figure Grand Milestone Audit]) Complete 943-Experiment / 300-Figure Zero-Inflation State of the Art",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 300",
+      "script": "src/exp943_300fig_grand_milestone_complete_zero_inflation_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp940",
+          "exp_num": 940,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp941",
+          "exp_num": 941,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp942",
+          "exp_num": 942,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -44120,6 +44238,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp912",
+      "target": "Exp941",
+      "source_num": 912,
+      "target_num": 941,
+      "relation": "derived_from",
+      "note": "Cited in Exp941 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp913",
       "target": "Exp914",
       "source_num": 913,
@@ -44399,6 +44526,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp938",
+      "target": "Exp941",
+      "source_num": 938,
+      "target_num": 941,
+      "relation": "derived_from",
+      "note": "[Hole L4-1] Stars same-folio rare-stem inflection rate (NonDest 70.5%, Core18 83.7%) vastly exceeds Celsus Latin (38.4%, OR=3.83, p=1.0e-27) & Old Italian (26.6%, OR=6.57, p=4.0e-45), confirming online re-wrapping",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp939",
       "target": "Exp940",
       "source_num": 939,
@@ -44406,6 +44542,42 @@
       "relation": "derived_from",
       "note": "Cited in Exp940 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp940",
+      "target": "Exp942",
+      "source_num": 940,
+      "target_num": 942,
+      "relation": "derived_from",
+      "note": "[Hole L3-1/L4-2] Zero-memorization 3-Layer constructive probe reproduces all 6/6 post-reset fingerprints simultaneously (Top-50 61.9%, Zipf a=1.39, Hapax 73.0%, Topic p=0.005, 1D-Slot 82.7%, Wrap -0.2%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp940",
+      "target": "Exp943",
+      "source_num": 940,
+      "target_num": 943,
+      "relation": "derived_from",
+      "note": "Cited in Exp943 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp941",
+      "target": "Exp943",
+      "source_num": 941,
+      "target_num": 943,
+      "relation": "derived_from",
+      "note": "Cited in Exp943 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp942",
+      "target": "Exp943",
+      "source_num": 942,
+      "target_num": 943,
+      "relation": "synthesizes",
+      "note": "[300-Figure Grand Milestone] Audits 943 experiments / 300 figures / 63 post-reset hole-attack experiments (0 historical plaintext words claimed)",
+      "evidence_source": "curated"
     }
   ]
 }

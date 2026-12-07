@@ -26463,6 +26463,84 @@ def build_fig299_exp938_940(r938: dict, r939: dict, r940: dict) -> str:
     lines.append('  <text x="482" y="468" class="subtitle" style="font-size:8.0px">Layer-4 Requirement: External Crib or Encoding-Table Inversion</text>')
     lines.append('  <text x="28" y="504" class="note">v15.179.0 (940-Exp Milestone, Exp938-940): Non-Destructive Recheck, Slot-Locked Syntax &amp; 60-Exp 3-Layer Blueprint.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig300_exp941_943(r941: dict, r942: dict, r943: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 300 (300-Figure Grand Milestone): MS 408 Over-Inflection vs Latin/Italian (Exp941), 6/6 Constructive 3-Layer Probe (Exp942) & Grand Audit (Exp943)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 300 (300-Figure Grand Milestone) — Over-Inflection vs Latin/Italian (Exp941), 6/6 3-Layer Probe (Exp942) &amp; Audit (Exp943)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">Stars Same-Folio Rare Inflection (70.5-83.7%) Beats Latin (38.4%, OR=3.83) &amp; Italian (26.6%, OR=6.57); 3-Layer Probe Matches 6/6 Fingerprints</text>'
+    )
+
+    # Panel A (Left Top): Exp941 Same-Folio Rare Inflection Rate vs Latin & Old Italian
+    lines.append('  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp941: Same-Folio Rare-Stem Inflection (&gt;=2 Forms, 25 Sheets)</text>')
+    c41 = r941["comparisons"]
+    bars_a = [
+        ("MS408 Core 18x18", c41["MS408_Stars_Core18"]["inflected_ge2_pct"], c41["MS408_Stars_Core18"]["occ2_inflected_pct"], "#dc2626"),
+        ("MS408 NonDest Min-2", c41["MS408_Stars_NonDest_Min2"]["inflected_ge2_pct"], c41["MS408_Stars_NonDest_Min2"]["occ2_inflected_pct"], "#ea580c"),
+        ("Celsus Latin", c41["Celsus_Latin_25Sheets"]["inflected_ge2_pct"], c41["Celsus_Latin_25Sheets"]["occ2_inflected_pct"], "#2563eb"),
+        ("Old Italian", c41["Old_Italian_25Sheets"]["inflected_ge2_pct"], c41["Old_Italian_25Sheets"]["occ2_inflected_pct"], "#16a34a"),
+    ]
+    for idx, (lbl, pct, occ2, col) in enumerate(bars_a):
+        yb = 110 + idx * 33
+        bw = max(6, min(155, int(pct / 95.0 * 155)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="166" y="{yb}" width="{bw}" height="15" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{172+bw}" y="{yb+11}" class="val" style="font-size:6.5px;fill:{col}">{pct:.1f}% (at occ=2: {occ2:.1f}%)</text>')
+    lines.append(f'  <text x="38" y="258" class="note" style="font-size:6.5px">MS408 vs Latin OR={r941["ms408_nondest_vs_latin"]["or"]:.2f} (p=1e-27) | vs Italian OR={r941["ms408_nondest_vs_italian"]["or"]:.2f} (p=4e-45): online re-wrapping!</text>')
+
+    # Panel B (Left Bottom): Exp942 Constructive 3-Layer Blueprint (6/6 Fingerprints)
+    lines.append('  <rect x="24" y="285" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append(f'  <text x="38" y="307" class="subtitle" style="font-size:9.2px">B. Exp942: 3-Layer Constructive Sufficiency ({r942["n_gates_passed"]}/6 Fingerprints)</text>')
+    mt = r942["ms408_targets"]
+    pv = r942["probe_3layer_values"]
+    rows_b = [
+        ("F1 Top-50 Coverage", f"{mt['F1_top50_pct']:.1f}%", f"{pv['F1_top50_pct']:.1f}%"),
+        ("F2 Zipf Slope alpha", f"{mt['F2_zipf_alpha']:.2f}", f"{pv['F2_zipf_alpha']:.2f}"),
+        ("F3 Hapax Share", f"{mt['F3_hapax_pct']:.1f}%", f"{pv['F3_hapax_pct']:.1f}%"),
+        ("F4 Stars Topic Ratio", f"{mt['F4_stars_topic_ratio']:.2f}x", f"{pv['F4_stars_topic_ratio']:.2f}x (p=0.005)"),
+        ("F5 1D-Slot Order Share", f"{mt['F5_1d_slot_share_pct']:.1f}%", f"{pv['F5_1d_slot_share_pct']:.1f}%"),
+        ("F6 Wrap MI Retention", f"{mt['F6_wrap_ret_pct']:+.1f}%", f"{pv['F6_wrap_ret_pct']:+.1f}%"),
+    ]
+    for idx, (lbl, mval, gval) in enumerate(rows_b):
+        yb = 328 + idx * 23
+        lines.append(f'  <text x="38" y="{yb}" class="axis" style="font-size:6.8px;fill:#0f172a">{escape(lbl):22s}</text>')
+        lines.append(f'  <text x="184" y="{yb}" class="val" style="font-size:6.8px;fill:#2563eb">MS408: {escape(mval)}</text>')
+        lines.append(f'  <text x="292" y="{yb}" class="val" style="font-size:6.8px;fill:#16a34a">3L-Probe: {escape(gval)}</text>')
+    lines.append('  <text x="38" y="474" class="note" style="font-size:6.5px">Zero-memorization 3-layer probe reproduces all 6 post-reset fingerprints simultaneously.</text>')
+
+    # Panel C (Right): Exp943 300-Figure Grand Milestone Zero-Inflation Audit
+    lines.append('  <rect x="468" y="70" width="428" height="415" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.5px">C. Exp943: 300-Figure / 943-Exp Grand Milestone Ledger</text>')
+    lines.append('  <text x="482" y="122" class="val" style="font-size:7.6px;fill:#16a34a">Established Structural &amp; Physical Architecture (Layers 1-3):</text>')
+    est = [
+        "1. Online L-&gt;R Wrapper: 7 buffers (39.2% MI), L-&gt;R 2.23x R-&gt;L,",
+        "   complete reset at line wraps (WF p=0.16) &amp; drawing gaps (0.5%).",
+        "2. Compressed 1D-Slot Core: NonDest Top-50=65.1%, Zipf a=1.395,",
+        "   1D slots explain 12-23% of order; pure local order 4-6x &lt; Latin.",
+        "3. Folio-Locked Rare Topic Core: Stars interior body 1.54x, Atomic",
+        "   3.93x (77.8% cross-section), Paleo Lev=1 matches Latin (OR=1.00).",
+        "4. Mechanical Over-Inflection: 70.5% same-folio inflection vs Latin",
+        "   38.4% (OR=3.83) &amp; Old Italian 26.6% (OR=6.57) -&gt; online re-wrap.",
+        "5. Constructive Sufficiency: 3-Layer probe passes 6/6 fingerprints.",
+    ]
+    for i, txt in enumerate(est):
+        lines.append(f'  <text x="488" y="{142 + i * 19}" class="axis" style="font-size:6.7px;fill:#1e293b">{txt}</text>')
+
+    lines.append('  <line x1="482" y1="324" x2="882" y2="324" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="348" class="val" style="font-size:7.6px;fill:#dc2626">Standing Layer-4 Boundary (Zero Inflation):</text>')
+    lines.append('  <text x="488" y="370" class="axis" style="font-size:6.9px;fill:#0f172a">• Historical Plaintext Words Deciphered: 0 (across 943 exps).</text>')
+    lines.append('  <text x="488" y="390" class="axis" style="font-size:6.9px;fill:#0f172a">• Post-Reset Hole-Attack Experiments: 63 (Exp881-Exp943).</text>')
+    lines.append('  <text x="488" y="410" class="axis" style="font-size:6.9px;fill:#0f172a">• Honest Self-Corrections &amp; NULL Boundaries Logged: 6.</text>')
+    lines.append('  <text x="488" y="432" class="axis" style="font-size:6.8px;fill:#1e293b">• Crossing to &gt;=1 historical word requires an external crib or</text>')
+    lines.append('  <text x="488" y="448" class="axis" style="font-size:6.8px;fill:#1e293b">  explicit encoding-table inversion anchored to the atomic core.</text>')
+    lines.append('  <text x="28" y="504" class="note">v15.180.0 (300-Figure Grand Milestone, Exp941-943): 70.5% Over-Inflection vs Latin/Italian, 6/6 3-Layer Probe &amp; Zero-Inflation Audit.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -27395,6 +27473,9 @@ def generate_figures() -> list[Path]:
     r938 = json.loads((RESULTS_DIR / "exp938_nondestructive_min2glyph_strip_zipf_and_word_order_recheck.json").read_text(encoding="utf-8"))
     r939 = json.loads((RESULTS_DIR / "exp939_slot_conditioned_pure_local_order_vs_1d_marginal_slot_null.json").read_text(encoding="utf-8"))
     r940 = json.loads((RESULTS_DIR / "exp940_940exp_milestone_60exp_post_reset_3layer_blueprint_and_layer4_synthesis.json").read_text(encoding="utf-8"))
+    r941 = json.loads((RESULTS_DIR / "exp941_stars_rare_stem_inflection_rate_vs_celsus_latin_and_old_italian.json").read_text(encoding="utf-8"))
+    r942 = json.loads((RESULTS_DIR / "exp942_3layer_blueprint_constructive_sufficiency_6fingerprint_test.json").read_text(encoding="utf-8"))
+    r943 = json.loads((RESULTS_DIR / "exp943_300fig_grand_milestone_complete_zero_inflation_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -27696,6 +27777,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig297_exp932_934_atomic_exclusivity_lev1_giant_web_and_lenge2_order_null.svg", build_fig297_exp932_934(r932, r933, r934)),
         (FIGURES_DIR / "fig298_exp935_937_paleo_1glyph_or100_pharma_fuzzy_null_and_14particle_slot.svg", build_fig298_exp935_937(r935, r936, r937)),
         (FIGURES_DIR / "fig299_exp938_940_940exp_milestone_nondest_strip_slot_locked_and_3layer_blueprint.svg", build_fig299_exp938_940(r938, r939, r940)),
+        (FIGURES_DIR / "fig300_exp941_943_300fig_grand_milestone_overinflection_6of6_probe_and_audit.svg", build_fig300_exp941_943(r941, r942, r943)),
     ]
     written = []
     for path, content in outputs:

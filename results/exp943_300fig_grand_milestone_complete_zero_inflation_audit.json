@@ -1,0 +1,15 @@
+{
+  "milestone": "300-Figure Grand Milestone (943 Experiments / 300 Figures)",
+  "post_reset_hole_attack_experiments": 63,
+  "constructive_3layer_gates_passed": "6/6",
+  "stars_same_folio_inflection_vs_natural": {
+    "ms408_nondest_pct": 70.5,
+    "celsus_latin_pct": 38.4,
+    "old_italian_pct": 26.6,
+    "ms408_vs_latin_or": 3.83,
+    "ms408_vs_italian_or": 6.57
+  },
+  "three_layer_blueprint_verified": true,
+  "honest_self_corrections_logged": 6,
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 940,
+  "n_experiments_indexed": 943,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -26398,6 +26398,74 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp940_940Exp_Milestone_60Exp_PostReset_3Layer_Blueprint",
       "headline": "Exp940 ([940-Experiment Milestone — Post-Reset 60-Exp Synthesis]) 3-Layer Structural Blueprint of MS 408 (Exp881–Exp939) & Exact External",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 941,
+      "exp_id": "Exp941",
+      "script": "src/exp941_stars_rare_stem_inflection_rate_vs_celsus_latin_and_old_italian.py",
+      "result_json": "results/exp941_stars_rare_stem_inflection_rate_vs_celsus_latin_and_old_italian.json",
+      "figure": "Fig. 300",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp941_Stars_Rare_Stem_Inflection_Rate_vs_Latin_and_Old_Italian",
+      "headline": "Exp941 ([Hole L4-1]): Same-Folio Rare-Stem Inflection Rate MS 408 Stars (84.5%-88.9%) vs Celsus Latin & Old Italian (Matched 25 Sheets)",
+      "fdr_tests": [
+        {
+          "test_id": "exp941_ms408_overinflection_vs_latin_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.0171078682588436e-27,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp941_ms408_overinflection_vs_italian_fisher",
+          "role": "positive_claim",
+          "raw_p": 3.953251112161894e-45,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 942,
+      "exp_id": "Exp942",
+      "script": "src/exp942_3layer_blueprint_constructive_sufficiency_6fingerprint_test.py",
+      "result_json": "results/exp942_3layer_blueprint_constructive_sufficiency_6fingerprint_test.json",
+      "figure": "Fig. 300",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp942_3Layer_Blueprint_Constructive_Sufficiency_6Fingerprints",
+      "headline": "Exp942 ([Hole L3-1 / L4-2]): Constructive Sufficiency Test of the Exp940 3-Layer Blueprint Across All 6 Post-Reset Fingerprints",
+      "fdr_tests": [
+        {
+          "test_id": "exp942_3layer_probe_stars_topic_perm",
+          "role": "positive_claim",
+          "raw_p": 0.005,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 943,
+      "exp_id": "Exp943",
+      "script": "src/exp943_300fig_grand_milestone_complete_zero_inflation_audit.py",
+      "result_json": "results/exp943_300fig_grand_milestone_complete_zero_inflation_audit.json",
+      "figure": "Fig. 300",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp943 ([300-Figure Grand Milestone Audit])",
+      "headline": "Exp943 ([300-Figure Grand Milestone Audit]) Complete 943-Experiment / 300-Figure Zero-Inflation State of the Art",
       "fdr_tests": []
     }
   ]

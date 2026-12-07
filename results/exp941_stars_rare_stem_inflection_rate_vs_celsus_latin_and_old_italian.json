@@ -1,0 +1,46 @@
+{
+  "experiment": "Exp941_Stars_Rare_Stem_Inflection_Rate_vs_Latin_and_Old_Italian",
+  "comparisons": {
+    "MS408_Stars_Core18": {
+      "n_shared_folio_instances": 264,
+      "n_inflected_ge2_forms": 221,
+      "inflected_ge2_pct": 83.7,
+      "occ2_n": 185,
+      "occ2_inflected_pct": 78.9,
+      "mean_forms_per_occ": 0.864
+    },
+    "MS408_Stars_NonDest_Min2": {
+      "n_shared_folio_instances": 413,
+      "n_inflected_ge2_forms": 291,
+      "inflected_ge2_pct": 70.5,
+      "occ2_n": 267,
+      "occ2_inflected_pct": 64.0,
+      "mean_forms_per_occ": 0.769
+    },
+    "Celsus_Latin_25Sheets": {
+      "n_shared_folio_instances": 927,
+      "n_inflected_ge2_forms": 356,
+      "inflected_ge2_pct": 38.4,
+      "occ2_n": 610,
+      "occ2_inflected_pct": 32.5,
+      "mean_forms_per_occ": 0.607
+    },
+    "Old_Italian_25Sheets": {
+      "n_shared_folio_instances": 638,
+      "n_inflected_ge2_forms": 170,
+      "inflected_ge2_pct": 26.6,
+      "occ2_n": 462,
+      "occ2_inflected_pct": 24.9,
+      "mean_forms_per_occ": 0.566
+    }
+  },
+  "ms408_nondest_vs_latin": {
+    "or": 3.83,
+    "p": 1.0171078682588436e-27
+  },
+  "ms408_nondest_vs_italian": {
+    "or": 6.57,
+    "p": 3.953251112161894e-45
+  },
+  "historical_plaintext_words_claimed": 0
+}

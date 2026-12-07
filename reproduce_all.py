@@ -956,6 +956,9 @@ from exp937_14_single_char_top50_particles_surface_origin_and_line_slot_atlas im
 from exp938_nondestructive_min2glyph_strip_zipf_and_word_order_recheck import run_exp938
 from exp939_slot_conditioned_pure_local_order_vs_1d_marginal_slot_null import run_exp939
 from exp940_940exp_milestone_60exp_post_reset_3layer_blueprint_and_layer4_synthesis import run_exp940
+from exp941_stars_rare_stem_inflection_rate_vs_celsus_latin_and_old_italian import run_exp941
+from exp942_3layer_blueprint_constructive_sufficiency_6fingerprint_test import run_exp942
+from exp943_300fig_grand_milestone_complete_zero_inflation_audit import run_exp943
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1923,6 +1926,9 @@ def main():
     r938 = run_exp938()
     r939 = run_exp939()
     r940 = run_exp940()
+    r941 = run_exp941()
+    r942 = run_exp942()
+    r943 = run_exp943()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3073,6 +3079,9 @@ def main():
             "exp938_nondest_top50_cov_pct": r938["lexicon"]["MS408_NonDestruct_Min2"]["top50_cov_pct"],
             "exp939_ms408_core18_1d_slot_pct": r939["results"]["MS408_Core18_Top50"]["explained_by_1d_slot_pct"],
             "exp940_post_reset_plaintext_words": r940["historical_plaintext_words_claimed"],
+            "exp941_ms408_nondest_inflected_pct": r941["comparisons"]["MS408_Stars_NonDest_Min2"]["inflected_ge2_pct"],
+            "exp942_3layer_probe_gates_passed": r942["n_gates_passed"],
+            "exp943_300fig_plaintext_words": r943["historical_plaintext_words_claimed"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -561,6 +561,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (937, 938, "derived_from", "[Hole L4-1/L4-2] Non-destructive min-2-char stripping confirms bimodal compression is 100% real (Top-50=65.1%, Zipf a=1.395 vs Latin 35.0%/0.906), Top-50 antisymmetry=+13.26pp (3.7x < Latin) & Stars cohesion=1.390x"),
     (937, 939, "derived_from", "[Hole L4-2/L3-1] Slot-locked shuffle null proves 1D line-slot preferences explain 12.4-22.8% of MS 408 word order (vs Latin 0.5%/-0.1%), while pure local syntax (+8.1..+15.0pp) trails Latin 4-6x"),
     (938, 940, "synthesizes", "[940-Exp Milestone] Synthesizes all 60 post-reset experiments (Exp881-Exp940) into the 3-layer blueprint & 6 honest self-corrections (0 plaintext words claimed)"),
+    (938, 941, "derived_from", "[Hole L4-1] Stars same-folio rare-stem inflection rate (NonDest 70.5%, Core18 83.7%) vastly exceeds Celsus Latin (38.4%, OR=3.83, p=1.0e-27) & Old Italian (26.6%, OR=6.57, p=4.0e-45), confirming online re-wrapping"),
+    (940, 942, "derived_from", "[Hole L3-1/L4-2] Zero-memorization 3-Layer constructive probe reproduces all 6/6 post-reset fingerprints simultaneously (Top-50 61.9%, Zipf a=1.39, Hapax 73.0%, Topic p=0.005, 1D-Slot 82.7%, Wrap -0.2%)"),
+    (942, 943, "synthesizes", "[300-Figure Grand Milestone] Audits 943 experiments / 300 figures / 63 post-reset hole-attack experiments (0 historical plaintext words claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

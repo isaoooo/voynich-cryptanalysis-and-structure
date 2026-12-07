@@ -818,6 +818,9 @@ def sync_paper_numbers() -> Path:
     r938 = load("exp938_nondestructive_min2glyph_strip_zipf_and_word_order_recheck.json")
     r939 = load("exp939_slot_conditioned_pure_local_order_vs_1d_marginal_slot_null.json")
     r940 = load("exp940_940exp_milestone_60exp_post_reset_3layer_blueprint_and_layer4_synthesis.json")
+    r941 = load("exp941_stars_rare_stem_inflection_rate_vs_celsus_latin_and_old_italian.json")
+    r942 = load("exp942_3layer_blueprint_constructive_sufficiency_6fingerprint_test.json")
+    r943 = load("exp943_300fig_grand_milestone_complete_zero_inflation_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1803,6 +1806,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineThreeEightNonDestTopFifty}}{{{r938['lexicon']['MS408_NonDestruct_Min2']['top50_cov_pct']:.1f}}}",
         f"\\newcommand{{\\ExpNineThreeNineSlotPct}}{{{r939['results']['MS408_Core18_Top50']['explained_by_1d_slot_pct']:.1f}}}",
         f"\\newcommand{{\\ExpNineFourZeroPlaintext}}{{{r940['historical_plaintext_words_claimed']}}}",
+        f"\\newcommand{{\\ExpNineFourOneInflectPct}}{{{r941['comparisons']['MS408_Stars_NonDest_Min2']['inflected_ge2_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineFourTwoGates}}{{{r942['n_gates_passed']}}}",
+        f"\\newcommand{{\\ExpNineFourThreePlaintext}}{{{r943['historical_plaintext_words_claimed']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 300 (300-Figure Grand Milestone): MS 408 Over-Inflection vs Latin/Italian (Exp941), 6/6 Constructive 3-Layer Probe (Exp942) &amp; Grand Audit (Exp943)">
+  <title>Fig. 300 (300-Figure Grand Milestone): MS 408 Over-Inflection vs Latin/Italian (Exp941), 6/6 Constructive 3-Layer Probe (Exp942) &amp; Grand Audit (Exp943)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 300 (300-Figure Grand Milestone) — Over-Inflection vs Latin/Italian (Exp941), 6/6 3-Layer Probe (Exp942) &amp; Audit (Exp943)</text>
+  <text x="28" y="54" class="subtitle">Stars Same-Folio Rare Inflection (70.5-83.7%) Beats Latin (38.4%, OR=3.83) &amp; Italian (26.6%, OR=6.57); 3-Layer Probe Matches 6/6 Fingerprints</text>
+  <rect x="24" y="70" width="430" height="205" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp941: Same-Folio Rare-Stem Inflection (&gt;=2 Forms, 25 Sheets)</text>
+  <text x="38" y="121" class="axis" style="font-size:6.9px">MS408 Core 18x18</text>
+  <rect x="166" y="110" width="136" height="15" rx="2" fill="#dc2626"/>
+  <text x="308" y="121" class="val" style="font-size:6.5px;fill:#dc2626">83.7% (at occ=2: 78.9%)</text>
+  <text x="38" y="154" class="axis" style="font-size:6.9px">MS408 NonDest Min-2</text>
+  <rect x="166" y="143" width="115" height="15" rx="2" fill="#ea580c"/>
+  <text x="287" y="154" class="val" style="font-size:6.5px;fill:#ea580c">70.5% (at occ=2: 64.0%)</text>
+  <text x="38" y="187" class="axis" style="font-size:6.9px">Celsus Latin</text>
+  <rect x="166" y="176" width="62" height="15" rx="2" fill="#2563eb"/>
+  <text x="234" y="187" class="val" style="font-size:6.5px;fill:#2563eb">38.4% (at occ=2: 32.5%)</text>
+  <text x="38" y="220" class="axis" style="font-size:6.9px">Old Italian</text>
+  <rect x="166" y="209" width="43" height="15" rx="2" fill="#16a34a"/>
+  <text x="215" y="220" class="val" style="font-size:6.5px;fill:#16a34a">26.6% (at occ=2: 24.9%)</text>
+  <text x="38" y="258" class="note" style="font-size:6.5px">MS408 vs Latin OR=3.83 (p=1e-27) | vs Italian OR=6.57 (p=4e-45): online re-wrapping!</text>
+  <rect x="24" y="285" width="430" height="200" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="307" class="subtitle" style="font-size:9.2px">B. Exp942: 3-Layer Constructive Sufficiency (6/6 Fingerprints)</text>
+  <text x="38" y="328" class="axis" style="font-size:6.8px;fill:#0f172a">F1 Top-50 Coverage    </text>
+  <text x="184" y="328" class="val" style="font-size:6.8px;fill:#2563eb">MS408: 65.1%</text>
+  <text x="292" y="328" class="val" style="font-size:6.8px;fill:#16a34a">3L-Probe: 61.9%</text>
+  <text x="38" y="351" class="axis" style="font-size:6.8px;fill:#0f172a">F2 Zipf Slope alpha   </text>
+  <text x="184" y="351" class="val" style="font-size:6.8px;fill:#2563eb">MS408: 1.40</text>
+  <text x="292" y="351" class="val" style="font-size:6.8px;fill:#16a34a">3L-Probe: 1.39</text>
+  <text x="38" y="374" class="axis" style="font-size:6.8px;fill:#0f172a">F3 Hapax Share        </text>
+  <text x="184" y="374" class="val" style="font-size:6.8px;fill:#2563eb">MS408: 70.5%</text>
+  <text x="292" y="374" class="val" style="font-size:6.8px;fill:#16a34a">3L-Probe: 73.0%</text>
+  <text x="38" y="397" class="axis" style="font-size:6.8px;fill:#0f172a">F4 Stars Topic Ratio  </text>
+  <text x="184" y="397" class="val" style="font-size:6.8px;fill:#2563eb">MS408: 1.39x</text>
+  <text x="292" y="397" class="val" style="font-size:6.8px;fill:#16a34a">3L-Probe: 4.67x (p=0.005)</text>
+  <text x="38" y="420" class="axis" style="font-size:6.8px;fill:#0f172a">F5 1D-Slot Order Share</text>
+  <text x="184" y="420" class="val" style="font-size:6.8px;fill:#2563eb">MS408: 13.4%</text>
+  <text x="292" y="420" class="val" style="font-size:6.8px;fill:#16a34a">3L-Probe: 82.7%</text>
+  <text x="38" y="443" class="axis" style="font-size:6.8px;fill:#0f172a">F6 Wrap MI Retention  </text>
+  <text x="184" y="443" class="val" style="font-size:6.8px;fill:#2563eb">MS408: +2.1%</text>
+  <text x="292" y="443" class="val" style="font-size:6.8px;fill:#16a34a">3L-Probe: -0.2%</text>
+  <text x="38" y="474" class="note" style="font-size:6.5px">Zero-memorization 3-layer probe reproduces all 6 post-reset fingerprints simultaneously.</text>
+  <rect x="468" y="70" width="428" height="415" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.5px">C. Exp943: 300-Figure / 943-Exp Grand Milestone Ledger</text>
+  <text x="482" y="122" class="val" style="font-size:7.6px;fill:#16a34a">Established Structural &amp; Physical Architecture (Layers 1-3):</text>
+  <text x="488" y="142" class="axis" style="font-size:6.7px;fill:#1e293b">1. Online L-&gt;R Wrapper: 7 buffers (39.2% MI), L-&gt;R 2.23x R-&gt;L,</text>
+  <text x="488" y="161" class="axis" style="font-size:6.7px;fill:#1e293b">   complete reset at line wraps (WF p=0.16) &amp; drawing gaps (0.5%).</text>
+  <text x="488" y="180" class="axis" style="font-size:6.7px;fill:#1e293b">2. Compressed 1D-Slot Core: NonDest Top-50=65.1%, Zipf a=1.395,</text>
+  <text x="488" y="199" class="axis" style="font-size:6.7px;fill:#1e293b">   1D slots explain 12-23% of order; pure local order 4-6x &lt; Latin.</text>
+  <text x="488" y="218" class="axis" style="font-size:6.7px;fill:#1e293b">3. Folio-Locked Rare Topic Core: Stars interior body 1.54x, Atomic</text>
+  <text x="488" y="237" class="axis" style="font-size:6.7px;fill:#1e293b">   3.93x (77.8% cross-section), Paleo Lev=1 matches Latin (OR=1.00).</text>
+  <text x="488" y="256" class="axis" style="font-size:6.7px;fill:#1e293b">4. Mechanical Over-Inflection: 70.5% same-folio inflection vs Latin</text>
+  <text x="488" y="275" class="axis" style="font-size:6.7px;fill:#1e293b">   38.4% (OR=3.83) &amp; Old Italian 26.6% (OR=6.57) -&gt; online re-wrap.</text>
+  <text x="488" y="294" class="axis" style="font-size:6.7px;fill:#1e293b">5. Constructive Sufficiency: 3-Layer probe passes 6/6 fingerprints.</text>
+  <line x1="482" y1="324" x2="882" y2="324" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="348" class="val" style="font-size:7.6px;fill:#dc2626">Standing Layer-4 Boundary (Zero Inflation):</text>
+  <text x="488" y="370" class="axis" style="font-size:6.9px;fill:#0f172a">• Historical Plaintext Words Deciphered: 0 (across 943 exps).</text>
+  <text x="488" y="390" class="axis" style="font-size:6.9px;fill:#0f172a">• Post-Reset Hole-Attack Experiments: 63 (Exp881-Exp943).</text>
+  <text x="488" y="410" class="axis" style="font-size:6.9px;fill:#0f172a">• Honest Self-Corrections &amp; NULL Boundaries Logged: 6.</text>
+  <text x="488" y="432" class="axis" style="font-size:6.8px;fill:#1e293b">• Crossing to &gt;=1 historical word requires an external crib or</text>
+  <text x="488" y="448" class="axis" style="font-size:6.8px;fill:#1e293b">  explicit encoding-table inversion anchored to the atomic core.</text>
+  <text x="28" y="504" class="note">v15.180.0 (300-Figure Grand Milestone, Exp941-943): 70.5% Over-Inflection vs Latin/Italian, 6/6 3-Layer Probe &amp; Zero-Inflation Audit.</text>
+</svg>

@@ -849,6 +849,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r936 = load("exp936_pharma_atomic_labels_lev1_fuzzy_same_folio_vs_diff_folio_bridge_test.json")
     r937 = load("exp937_14_single_char_top50_particles_surface_origin_and_line_slot_atlas.json")
     r938 = load("exp938_nondestructive_min2glyph_strip_zipf_and_word_order_recheck.json")
+    r941 = load("exp941_stars_rare_stem_inflection_rate_vs_celsus_latin_and_old_italian.json")
+    r942 = load("exp942_3layer_blueprint_constructive_sufficiency_6fingerprint_test.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2460,6 +2462,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp936_pharma_atomic_fuzzy_lev1_bridge_null", "null_control", float(r936["results"]["Rare_Atomic_Fuzzy_Lev1"]["fisher_p"])),
         ("exp937_14particle_slot_gradient_spearman", "positive_claim", float(r937["slot_gradient_vs_bigram_direction"]["p"])),
         ("exp938_stars_nondest_min2_drop50_perm", "positive_claim", float(r938["stars_drop50_cohesion_nondestruct"]["perm_p"])),
+        ("exp941_ms408_overinflection_vs_latin_fisher", "positive_claim", float(r941["ms408_nondest_vs_latin"]["p"])),
+        ("exp941_ms408_overinflection_vs_italian_fisher", "positive_claim", float(r941["ms408_nondest_vs_italian"]["p"])),
+        ("exp942_3layer_probe_stars_topic_perm", "positive_claim", float(r942["probe_stars_cohesion"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
