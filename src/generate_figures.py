@@ -25903,6 +25903,93 @@ def build_fig292_exp917_919(r917: dict, r918: dict, r919: dict) -> str:
     lines.append('  <text x="482" y="456" class="axis" style="font-size:7.0px;fill:#1e293b">• -r/-l/-s/-d suffixes ignore next onset (0 plaintext words claimed).</text>')
     lines.append('  <text x="28" y="498" class="note">v15.172.0 (Exp917-919): 39.2% Buffer MI Share, Stars 1.49x Preserved &amp; L-&gt;R 2.23x Causal Writing Direction.</text>')
     lines.append("</svg>")
+    return "\n".join(lines)
+
+
+def build_fig293_exp920_922(r920: dict, r921: dict, r922: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 293: 920-Exp Milestone — Residual 61% Seam Decomposition (Exp920), Core Zipf Collapse vs Latin (Exp921) & Layer-4 Wall (Exp922)")
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 293 (920-Exp Milestone) — Residual Seam MI (Exp920), Core-Stem Zipf vs Latin (Exp921) &amp; Layer-4 Wall (Exp922)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="54" class="subtitle">18x18 Core Stems Collapse to 76.4% Top-50 (V=2,709 vs Latin 4,624), Yet Rare Core Cohesion Rises to 1.531x &amp; 29.6% Seam MI Survives</text>'
+    )
+
+    # Panel A (Left Top): Exp920 Stepwise Decomposition of Seam MI & Wrap Retention
+    lines.append('  <rect x="24" y="70" width="430" height="220" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp920: Stepwise Affix Stripping -&gt; Residual InLine MI &amp; Wrap</text>')
+    st20 = r920["stages"]
+    bars_a = [
+        ("Raw (0%)", st20["00_Raw"]["inline_retained_vs_raw_pct"], st20["00_Raw"]["wrap_retention_pct"], "#64748b"),
+        ("7 Buffers (-18.9%)", st20["01_Strip_7buf"]["inline_retained_vs_raw_pct"], st20["01_Strip_7buf"]["wrap_retention_pct"], "#2563eb"),
+        ("+qo All (-33.0%)", st20["03_Strip_7buf_plus_qo_all"]["inline_retained_vs_raw_pct"], st20["03_Strip_7buf_plus_qo_all"]["wrap_retention_pct"], "#0284c7"),
+        ("+qo/o/ch/sh (-53.1%)", st20["04_Strip_7buf_qo_o_chsh"]["inline_retained_vs_raw_pct"], st20["04_Strip_7buf_qo_o_chsh"]["wrap_retention_pct"], "#7c3aed"),
+        ("All 18 Pre (-83.9%)", st20["05_Strip_All_18Pre"]["inline_retained_vs_raw_pct"], st20["05_Strip_All_18Pre"]["wrap_retention_pct"], "#d97706"),
+        ("Pure Core 18x18 (-95.2%)", st20["07_Pure_Core_Stem_18x18"]["inline_retained_vs_raw_pct"], st20["07_Pure_Core_Stem_18x18"]["wrap_retention_pct"], "#dc2626"),
+    ]
+    for idx, (lbl, ret_raw, wrap_r, col) in enumerate(bars_a):
+        yb = 106 + idx * 26
+        bw = max(6, min(150, int(ret_raw / 100.0 * 150)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.8px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="172" y="{yb}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{178+bw}" y="{yb+10}" class="val" style="font-size:6.5px;fill:{col}">{ret_raw:.1f}% MI (Wrap {wrap_r:+.1f}%)</text>')
+    lines.append('  <text x="38" y="276" class="note" style="font-size:6.6px">Top 7buf residual: -y-&gt;q- (77.0% MI); Core residual: -e-&gt;e- (34.0%), Wrap jumps to +21.6%.</text>')
+
+    # Panel B (Left Bottom): Exp921 Bare-Core MS 408 vs Stem-Stripped Celsus Latin
+    lines.append('  <rect x="24" y="300" width="430" height="186" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="322" class="subtitle" style="font-size:9.2px">B. Exp921: Core-Stem Lexicon Divergence vs Celsus Latin (N=34,826)</text>')
+    lx = r921["lexicon_comparison"]
+    coh = r921["cross_para_cohesion_drop50"]
+    bars_b = [
+        ("MS408 Raw", lx["MS408_Raw"]["top50_cov_pct"], lx["MS408_Raw"]["zipf_alpha"], lx["MS408_Raw"]["vocab_V"], "#64748b"),
+        ("MS408 Core 18x18", lx["MS408_Pure_Core_18x18"]["top50_cov_pct"], lx["MS408_Pure_Core_18x18"]["zipf_alpha"], lx["MS408_Pure_Core_18x18"]["vocab_V"], "#dc2626"),
+        ("Latin Raw", lx["Latin_Raw"]["top50_cov_pct"], lx["Latin_Raw"]["zipf_alpha"], lx["Latin_Raw"]["vocab_V"], "#0284c7"),
+        ("Latin Stem", lx["Latin_Stem_Stripped"]["top50_cov_pct"], lx["Latin_Stem_Stripped"]["zipf_alpha"], lx["Latin_Stem_Stripped"]["vocab_V"], "#16a34a"),
+    ]
+    for idx, (lbl, t50, alp, vv, col) in enumerate(bars_b):
+        yb = 336 + idx * 27
+        bw = max(6, min(155, int(t50 / 85.0 * 155)))
+        lines.append(f'  <text x="38" y="{yb+11}" class="axis" style="font-size:6.9px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+10}" class="val" style="font-size:6.5px;fill:{col}">Top50={t50:.1f}% | a={alp:.2f} | V={vv}</text>')
+    lines.append(f'  <text x="38" y="458" class="axis" style="font-size:6.8px;fill:#0f172a">Stars Drop-50 Cohesion: Raw {coh["Stars_Raw_Drop50"]["ratio"]:.2f}x -&gt; 7buf {coh["Stars_7buf_Drop50"]["ratio"]:.2f}x -&gt; Core {coh["Stars_Core_Drop50"]["ratio"]:.2f}x (p={coh["Stars_Core_Drop50"]["perm_p"]:.4f})</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:6.6px">Bimodal core: ultra-compressed 76.4% Top-50 + 66.7% hapax tail with real topic cohesion.</text>')
+
+    # Panel C (Right): Exp922 Post-Reset 41-Exp Layer-4 Balance (6 vs 6) & Final Wall
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp922: 41-Exp Post-Reset Ledger (6 vs 6) &amp; Final Layer-4 Wall</text>')
+    lines.append('  <text x="482" y="114" class="val" style="font-size:7.4px;fill:#16a34a">6 Hardened Pillars FOR Underlying Topic / Referential Core:</text>')
+    m_lines = [
+        "M1 (884/887): Pharma rare labels bridge prose (1.97x) &amp; 91.7% Herbal-A",
+        "M2 (899/902): Stars 0-decay in-page (1.47x), leaf cliff (1.29-&gt;0.88x)",
+        "M3 (905/906): Stars Lev&gt;=3 = 4.59x; Herbal-A diff-plant r/v = NULL",
+        "M4 (908): 29/33 (87.9%) Stars rare stems exist in other sections",
+        "M5 (912): 84.5% of Stars shared rare stems inflect (&gt;=2 forms)",
+        "M6 (918/921): 7buf (1.49x) &amp; Core (1.53x) preserve Stars topic",
+    ]
+    for i, txt in enumerate(m_lines):
+        lines.append(f'  <text x="488" y="{132 + i * 18}" class="axis" style="font-size:6.7px;fill:#1e293b">• {txt}</text>')
+
+    lines.append('  <line x1="482" y1="246" x2="882" y2="246" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="266" class="val" style="font-size:7.4px;fill:#dc2626">6 Hardened Pillars FOR Online Procedural Surface Wrapper:</text>')
+    a_lines = [
+        "A1 (882/885): Drawing gaps reset MI (0.5%) &amp; halve stem continuity",
+        "A2 (886/892): Body lines roll 64.9% Lev=1 echo; Line 0 is NEGATIVE",
+        "A3 (889/891/897): Balneo 0/15 NULL; Pisces 96%; P0_w0 non-plant",
+        "A4 (913/916): Onset sandhi 50+ orders sharper than Latin/Italian",
+        "A5 (919): L-&gt;R causality (33.7pp) = 2.23x R-&gt;L (15.1pp)",
+        "A6 (917/920/921): Core V=2,709 (0.59x Latin), Top50=76.4%, 29.6% MI",
+    ]
+    for i, txt in enumerate(a_lines):
+        lines.append(f'  <text x="488" y="{284 + i * 18}" class="axis" style="font-size:6.7px;fill:#1e293b">• {txt}</text>')
+
+    lines.append('  <line x1="482" y1="398" x2="882" y2="398" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="420" class="subtitle" style="font-size:8.4px">Exact Remaining Layer-4 Wall (0 Plaintext Words)</text>')
+    lines.append('  <text x="482" y="440" class="axis" style="font-size:6.8px;fill:#0f172a">• 2-layer architecture proven: Topic Rare-Stem Core + Online L-&gt;R Wrapper.</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.8px;fill:#0f172a">• Crossing from 0 -&gt; &gt;=1 word requires external crib or key inversion.</text>')
+    lines.append('  <text x="28" y="504" class="note">v15.173.0 (920-Exp Milestone, Exp920-922): Residual Seam Decomposition, Bimodal Core vs Latin &amp; 41-Exp Post-Reset Synthesis.</text>')
+    lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
 
@@ -26814,6 +26901,9 @@ def generate_figures() -> list[Path]:
     r917 = json.loads((RESULTS_DIR / "exp917_buffer_stripped_core_stream_seam_mi_and_line_wrap_reset_test.json").read_text(encoding="utf-8"))
     r918 = json.loads((RESULTS_DIR / "exp918_buffer_stripped_core_pharma_label_bridge_and_stars_cohesion_test.json").read_text(encoding="utf-8"))
     r919 = json.loads((RESULTS_DIR / "exp919_suffix_minimal_pair_causal_direction_prev_to_next_vs_next_to_prev.json").read_text(encoding="utf-8"))
+    r920 = json.loads((RESULTS_DIR / "exp920_920exp_milestone_residual_61pct_seam_mi_qo_ch_sh_o_decomposition.json").read_text(encoding="utf-8"))
+    r921 = json.loads((RESULTS_DIR / "exp921_stripped_bare_core_ms408_vs_stripped_latin_zipf_and_topic_structure.json").read_text(encoding="utf-8"))
+    r922 = json.loads((RESULTS_DIR / "exp922_post_reset_40exp_layer4_evidence_balance_and_final_wall_synthesis.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -27108,6 +27198,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig290_exp911_913_290fig_milestone_stars_hb_null_inflection_and_sd_vs_o_alternation.svg", build_fig290_exp911_913(r911, r912, r913)),
         (FIGURES_DIR / "fig291_exp914_916_15prefix_sandhi_matrix_stripped_order_and_latin_italian_contrast.svg", build_fig291_exp914_916(r914, r915, r916)),
         (FIGURES_DIR / "fig292_exp917_919_buffer_strip_seam_61pct_stars_149x_and_lr_223x_causality.svg", build_fig292_exp917_919(r917, r918, r919)),
+        (FIGURES_DIR / "fig293_exp920_922_920exp_milestone_residual_seam_core_zipf_and_layer4_wall.svg", build_fig293_exp920_922(r920, r921, r922)),
     ]
     written = []
     for path, content in outputs:

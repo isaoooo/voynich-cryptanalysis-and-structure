@@ -540,6 +540,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (914, 917, "derived_from", "[Hole L4-2/L3-1] Stripping all 7 onset buffers (s/d/y/t/p/r/l, -18.9% tokens) explains 39.2% of within-line Seam MI while 60.8% (0.114b, z=+248) & line-wrap reset (4.0%, z=+1.6) survive"),
     (914, 918, "derived_from", "[Hole L4-1] 7-buffer stripping preserves/lifts Stars cross-paragraph rare-word cohesion (1.480x -> 1.491x, p=1.8e-17) while Pharma exact-word bridge remains NULL (p=0.334, requiring suffix peeling)"),
     (914, 919, "derived_from", "[Hole L4-2] Direct causal-direction contrast proves L->R (prev_end -> onset, mean 33.7pp) is 2.23x stronger than R->L (next_onset -> suffix, mean 15.1pp, -r/-l/-s/-d weak/null)"),
+    (917, 920, "derived_from", "[920-Exp Milestone] Decomposes remaining 60.8% Seam MI: -y->q- drives 77.0% of 7buf residual; full 18x18 pure core retains 29.6% (-e->e- 34.0%) and raises wrap retention from 2.1% to +21.6%"),
+    (918, 921, "derived_from", "[Hole L4-1/L4-2] Pure 18x18 MS 408 core stems vs stem-stripped Celsus Latin at N=34,826: MS 408 collapses to V=2,709 (0.586x Latin 4,624), Top-50=76.44% (Latin 35.03%), Zipf a=1.374 (0.906), yet retains 66.7% hapax & lifts Stars cohesion to 1.531x (p=0.0033)"),
+    (920, 922, "derived_from", "[920-Exp Milestone] Synthesizes all 41 post-reset experiments (Exp881-Exp921) into a 6 vs 6 zero-inflation balance ledger defining the exact Layer-4 wall (0 plaintext words claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

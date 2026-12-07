@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 293: 920-Exp Milestone — Residual 61% Seam Decomposition (Exp920), Core Zipf Collapse vs Latin (Exp921) &amp; Layer-4 Wall (Exp922)">
+  <title>Fig. 293: 920-Exp Milestone — Residual 61% Seam Decomposition (Exp920), Core Zipf Collapse vs Latin (Exp921) &amp; Layer-4 Wall (Exp922)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 293 (920-Exp Milestone) — Residual Seam MI (Exp920), Core-Stem Zipf vs Latin (Exp921) &amp; Layer-4 Wall (Exp922)</text>
+  <text x="28" y="54" class="subtitle">18x18 Core Stems Collapse to 76.4% Top-50 (V=2,709 vs Latin 4,624), Yet Rare Core Cohesion Rises to 1.531x &amp; 29.6% Seam MI Survives</text>
+  <rect x="24" y="70" width="430" height="220" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.2px">A. Exp920: Stepwise Affix Stripping -&gt; Residual InLine MI &amp; Wrap</text>
+  <text x="38" y="117" class="axis" style="font-size:6.8px">Raw (0%)</text>
+  <rect x="172" y="106" width="150" height="14" rx="2" fill="#64748b"/>
+  <text x="328" y="116" class="val" style="font-size:6.5px;fill:#64748b">100.0% MI (Wrap +2.1%)</text>
+  <text x="38" y="143" class="axis" style="font-size:6.8px">7 Buffers (-18.9%)</text>
+  <rect x="172" y="132" width="91" height="14" rx="2" fill="#2563eb"/>
+  <text x="269" y="142" class="val" style="font-size:6.5px;fill:#2563eb">60.7% MI (Wrap +4.6%)</text>
+  <text x="38" y="169" class="axis" style="font-size:6.8px">+qo All (-33.0%)</text>
+  <rect x="172" y="158" width="78" height="14" rx="2" fill="#0284c7"/>
+  <text x="256" y="168" class="val" style="font-size:6.5px;fill:#0284c7">52.5% MI (Wrap +4.5%)</text>
+  <text x="38" y="195" class="axis" style="font-size:6.8px">+qo/o/ch/sh (-53.1%)</text>
+  <rect x="172" y="184" width="57" height="14" rx="2" fill="#7c3aed"/>
+  <text x="235" y="194" class="val" style="font-size:6.5px;fill:#7c3aed">38.4% MI (Wrap +6.2%)</text>
+  <text x="38" y="221" class="axis" style="font-size:6.8px">All 18 Pre (-83.9%)</text>
+  <rect x="172" y="210" width="43" height="14" rx="2" fill="#d97706"/>
+  <text x="221" y="220" class="val" style="font-size:6.5px;fill:#d97706">28.7% MI (Wrap +18.8%)</text>
+  <text x="38" y="247" class="axis" style="font-size:6.8px">Pure Core 18x18 (-95.2%)</text>
+  <rect x="172" y="236" width="44" height="14" rx="2" fill="#dc2626"/>
+  <text x="222" y="246" class="val" style="font-size:6.5px;fill:#dc2626">29.6% MI (Wrap +21.6%)</text>
+  <text x="38" y="276" class="note" style="font-size:6.6px">Top 7buf residual: -y-&gt;q- (77.0% MI); Core residual: -e-&gt;e- (34.0%), Wrap jumps to +21.6%.</text>
+  <rect x="24" y="300" width="430" height="186" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="322" class="subtitle" style="font-size:9.2px">B. Exp921: Core-Stem Lexicon Divergence vs Celsus Latin (N=34,826)</text>
+  <text x="38" y="347" class="axis" style="font-size:6.9px">MS408 Raw</text>
+  <rect x="148" y="336" width="61" height="14" rx="2" fill="#64748b"/>
+  <text x="215" y="346" class="val" style="font-size:6.5px;fill:#64748b">Top50=33.6% | a=1.03 | V=7015</text>
+  <text x="38" y="374" class="axis" style="font-size:6.9px">MS408 Core 18x18</text>
+  <rect x="148" y="363" width="139" height="14" rx="2" fill="#dc2626"/>
+  <text x="293" y="373" class="val" style="font-size:6.5px;fill:#dc2626">Top50=76.4% | a=1.37 | V=2709</text>
+  <text x="38" y="401" class="axis" style="font-size:6.9px">Latin Raw</text>
+  <rect x="148" y="390" width="58" height="14" rx="2" fill="#0284c7"/>
+  <text x="212" y="400" class="val" style="font-size:6.5px;fill:#0284c7">Top50=31.9% | a=0.90 | V=7647</text>
+  <text x="38" y="428" class="axis" style="font-size:6.9px">Latin Stem</text>
+  <rect x="148" y="417" width="63" height="14" rx="2" fill="#16a34a"/>
+  <text x="217" y="427" class="val" style="font-size:6.5px;fill:#16a34a">Top50=35.0% | a=0.91 | V=4624</text>
+  <text x="38" y="458" class="axis" style="font-size:6.8px;fill:#0f172a">Stars Drop-50 Cohesion: Raw 1.44x -&gt; 7buf 1.44x -&gt; Core 1.53x (p=0.0033)</text>
+  <text x="38" y="476" class="note" style="font-size:6.6px">Bimodal core: ultra-compressed 76.4% Top-50 + 66.7% hapax tail with real topic cohesion.</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="92" class="subtitle" style="font-size:9.2px">C. Exp922: 41-Exp Post-Reset Ledger (6 vs 6) &amp; Final Layer-4 Wall</text>
+  <text x="482" y="114" class="val" style="font-size:7.4px;fill:#16a34a">6 Hardened Pillars FOR Underlying Topic / Referential Core:</text>
+  <text x="488" y="132" class="axis" style="font-size:6.7px;fill:#1e293b">• M1 (884/887): Pharma rare labels bridge prose (1.97x) &amp; 91.7% Herbal-A</text>
+  <text x="488" y="150" class="axis" style="font-size:6.7px;fill:#1e293b">• M2 (899/902): Stars 0-decay in-page (1.47x), leaf cliff (1.29-&gt;0.88x)</text>
+  <text x="488" y="168" class="axis" style="font-size:6.7px;fill:#1e293b">• M3 (905/906): Stars Lev&gt;=3 = 4.59x; Herbal-A diff-plant r/v = NULL</text>
+  <text x="488" y="186" class="axis" style="font-size:6.7px;fill:#1e293b">• M4 (908): 29/33 (87.9%) Stars rare stems exist in other sections</text>
+  <text x="488" y="204" class="axis" style="font-size:6.7px;fill:#1e293b">• M5 (912): 84.5% of Stars shared rare stems inflect (&gt;=2 forms)</text>
+  <text x="488" y="222" class="axis" style="font-size:6.7px;fill:#1e293b">• M6 (918/921): 7buf (1.49x) &amp; Core (1.53x) preserve Stars topic</text>
+  <line x1="482" y1="246" x2="882" y2="246" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="266" class="val" style="font-size:7.4px;fill:#dc2626">6 Hardened Pillars FOR Online Procedural Surface Wrapper:</text>
+  <text x="488" y="284" class="axis" style="font-size:6.7px;fill:#1e293b">• A1 (882/885): Drawing gaps reset MI (0.5%) &amp; halve stem continuity</text>
+  <text x="488" y="302" class="axis" style="font-size:6.7px;fill:#1e293b">• A2 (886/892): Body lines roll 64.9% Lev=1 echo; Line 0 is NEGATIVE</text>
+  <text x="488" y="320" class="axis" style="font-size:6.7px;fill:#1e293b">• A3 (889/891/897): Balneo 0/15 NULL; Pisces 96%; P0_w0 non-plant</text>
+  <text x="488" y="338" class="axis" style="font-size:6.7px;fill:#1e293b">• A4 (913/916): Onset sandhi 50+ orders sharper than Latin/Italian</text>
+  <text x="488" y="356" class="axis" style="font-size:6.7px;fill:#1e293b">• A5 (919): L-&gt;R causality (33.7pp) = 2.23x R-&gt;L (15.1pp)</text>
+  <text x="488" y="374" class="axis" style="font-size:6.7px;fill:#1e293b">• A6 (917/920/921): Core V=2,709 (0.59x Latin), Top50=76.4%, 29.6% MI</text>
+  <line x1="482" y1="398" x2="882" y2="398" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="420" class="subtitle" style="font-size:8.4px">Exact Remaining Layer-4 Wall (0 Plaintext Words)</text>
+  <text x="482" y="440" class="axis" style="font-size:6.8px;fill:#0f172a">• 2-layer architecture proven: Topic Rare-Stem Core + Online L-&gt;R Wrapper.</text>
+  <text x="482" y="458" class="axis" style="font-size:6.8px;fill:#0f172a">• Crossing from 0 -&gt; &gt;=1 word requires external crib or key inversion.</text>
+  <text x="28" y="504" class="note">v15.173.0 (920-Exp Milestone, Exp920-922): Residual Seam Decomposition, Bimodal Core vs Latin &amp; 41-Exp Post-Reset Synthesis.</text>
+</svg>

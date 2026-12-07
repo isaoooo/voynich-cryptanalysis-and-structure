@@ -1,0 +1,106 @@
+{
+  "experiment": "Exp921_Stripped_Bare_Core_MS408_vs_Stripped_Latin_Zipf_and_Topic",
+  "matched_n_tokens": 34826,
+  "latin_source": "celsus_latin_words.txt",
+  "lexicon_comparison": {
+    "MS408_Raw": {
+      "n_tokens": 34826,
+      "vocab_V": 7015,
+      "ttr_pct": 20.14,
+      "hapax_share_pct": 68.04,
+      "top20_cov_pct": 20.52,
+      "top50_cov_pct": 33.59,
+      "entropy_bits": 10.214,
+      "zipf_alpha": 1.026,
+      "zipf_r2": 0.9907
+    },
+    "MS408_7buf_Stripped": {
+      "n_tokens": 34826,
+      "vocab_V": 6070,
+      "ttr_pct": 17.43,
+      "hapax_share_pct": 71.05,
+      "top20_cov_pct": 27.75,
+      "top50_cov_pct": 41.7,
+      "entropy_bits": 9.525,
+      "zipf_alpha": 1.108,
+      "zipf_r2": 0.989
+    },
+    "MS408_Pure_Core_18x18": {
+      "n_tokens": 34826,
+      "vocab_V": 2709,
+      "ttr_pct": 7.78,
+      "hapax_share_pct": 66.7,
+      "top20_cov_pct": 65.34,
+      "top50_cov_pct": 76.44,
+      "entropy_bits": 6.681,
+      "zipf_alpha": 1.374,
+      "zipf_r2": 0.9963
+    },
+    "Latin_Raw": {
+      "n_tokens": 34826,
+      "vocab_V": 7647,
+      "ttr_pct": 21.96,
+      "hapax_share_pct": 58.18,
+      "top20_cov_pct": 22.0,
+      "top50_cov_pct": 31.87,
+      "entropy_bits": 10.589,
+      "zipf_alpha": 0.904,
+      "zipf_r2": 0.9975
+    },
+    "Latin_Stem_Stripped": {
+      "n_tokens": 34826,
+      "vocab_V": 4624,
+      "ttr_pct": 13.28,
+      "hapax_share_pct": 46.95,
+      "top20_cov_pct": 22.98,
+      "top50_cov_pct": 35.03,
+      "entropy_bits": 9.849,
+      "zipf_alpha": 0.906,
+      "zipf_r2": 0.996
+    }
+  },
+  "cross_para_cohesion_drop50": {
+    "Stars_Raw_Drop50": {
+      "n_folios": 25,
+      "n_same_pairs": 1733,
+      "same_jaccard": 0.0158,
+      "cross_jaccard": 0.01099,
+      "ratio": 1.438,
+      "perm_p": 0.0033
+    },
+    "Stars_7buf_Drop50": {
+      "n_folios": 25,
+      "n_same_pairs": 1733,
+      "same_jaccard": 0.01797,
+      "cross_jaccard": 0.01248,
+      "ratio": 1.44,
+      "perm_p": 0.0033
+    },
+    "Stars_Core_Drop50": {
+      "n_folios": 25,
+      "n_same_pairs": 1591,
+      "same_jaccard": 0.01371,
+      "cross_jaccard": 0.00896,
+      "ratio": 1.531,
+      "perm_p": 0.0033
+    },
+    "Latin_Raw_Drop50": {
+      "n_folios": 25,
+      "n_same_pairs": 1733,
+      "same_jaccard": 0.01246,
+      "cross_jaccard": 0.00667,
+      "ratio": 1.868,
+      "perm_p": 0.0033
+    },
+    "Latin_Stem_Drop50": {
+      "n_folios": 25,
+      "n_same_pairs": 1733,
+      "same_jaccard": 0.02024,
+      "cross_jaccard": 0.01172,
+      "ratio": 1.727,
+      "perm_p": 0.0033
+    }
+  },
+  "vocab_ratio_core_over_latin_stem": 0.586,
+  "historical_plaintext_words_claimed": 0
+}

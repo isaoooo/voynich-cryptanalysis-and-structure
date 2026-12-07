@@ -935,6 +935,9 @@ from exp916_ms408_onset_sandhi_magnitude_vs_latin_and_old_italian_corpora import
 from exp917_buffer_stripped_core_stream_seam_mi_and_line_wrap_reset_test import run_exp917
 from exp918_buffer_stripped_core_pharma_label_bridge_and_stars_cohesion_test import run_exp918
 from exp919_suffix_minimal_pair_causal_direction_prev_to_next_vs_next_to_prev import run_exp919
+from exp920_920exp_milestone_residual_61pct_seam_mi_qo_ch_sh_o_decomposition import run_exp920
+from exp921_stripped_bare_core_ms408_vs_stripped_latin_zipf_and_topic_structure import run_exp921
+from exp922_post_reset_40exp_layer4_evidence_balance_and_final_wall_synthesis import run_exp922
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1881,6 +1884,9 @@ def main():
     r917 = run_exp917()
     r918 = run_exp918()
     r919 = run_exp919()
+    r920 = run_exp920()
+    r921 = run_exp921()
+    r922 = run_exp922()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3010,6 +3016,9 @@ def main():
             "exp917_sdytprl_inline_mi_drop_pct": r917["sdytprl_inline_mi_drop_pct"],
             "exp918_stars_buf7_ratio": r918["stars_cross_paragraph_drop50_words"]["BufferStripped_7"]["ratio"],
             "exp919_lr_over_rl_ratio": r919["causal_direction_summary"]["LR_over_RL_mean_ratio"],
+            "exp920_pure_core_mi_retained_pct": r920["stages"]["07_Pure_Core_Stem_18x18"]["inline_retained_vs_raw_pct"],
+            "exp921_core_over_latin_stem_vocab_ratio": r921["vocab_ratio_core_over_latin_stem"],
+            "exp922_post_reset_plaintext_words": r922["historical_plaintext_words_claimed"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1,0 +1,78 @@
+{
+  "experiment": "Exp922_PostReset_41Exp_Layer4_Evidence_Balance_and_Final_Wall",
+  "post_reset_range": "Exp881-Exp921 (41 experiments)",
+  "for_meaning_or_topic": [
+    {
+      "id": "M1",
+      "exp": "Exp884/887",
+      "finding": "Pharma rare label stems bridge locally into prose below (1.97x, p=0.048) & 11/12 (91.7%) appear in Herbal-A (OR=27.7, p=2e-5)."
+    },
+    {
+      "id": "M2",
+      "exp": "Exp899/902",
+      "finding": "Stars cross-paragraph rare-stem cohesion has zero within-page decay (D1=1.45x == D3+=1.47x) and cliff-drops across physical leaves (SameLeaf R/V 1.29x -> FacingSpread 0.88x)."
+    },
+    {
+      "id": "M3",
+      "exp": "Exp905/906",
+      "finding": "Stars leaf cohesion escalates on orthographically independent stems (Lev>=2: 2.60x p=6.3e-6; Lev>=3: 4.59x p=1.6e-5), while Herbal-A different-plant r/v is NULL (p=0.31-0.61)."
+    },
+    {
+      "id": "M4",
+      "exp": "Exp908",
+      "finding": "29/33 (87.9%) of Stars' leaf-shared Lev>=2 stems appear in other sections (Herbal-B 51.5%, Herbal-A 33.3%, Balneo 30.3% vs ctrl 65.4%, p=0.0112; only 3.0% local)."
+    },
+    {
+      "id": "M5",
+      "exp": "Exp912",
+      "finding": "49/58 (84.5%) of Stars' leaf-shared rare-stem instances inflect into >=2 distinct surface forms across paragraphs."
+    },
+    {
+      "id": "M6",
+      "exp": "Exp918/921",
+      "finding": "Peeling 7 onset buffers preserves/lifts Stars rare cohesion (1.480x->1.491x, Exp918); even on pure 18x18 core stems, Stars cohesion=1.531x (p=0.0033) vs Latin Stem=1.727x."
+    }
+  ],
+  "against_natural_prose": [
+    {
+      "id": "A1",
+      "exp": "Exp882/885",
+      "finding": "Drawing collisions (<->, n=596) reset seam MI to 0.5%, shrink words (4.36c, p=1e-16) & halve stem continuity (49.6%)."
+    },
+    {
+      "id": "A2",
+      "exp": "Exp886/892",
+      "finding": "Body lines roll a 64.9% 1-char stem-mutation echo (z=+6.35; Latin z=+0.43), while Line 0 has NEGATIVE echo into its own body."
+    },
+    {
+      "id": "A3",
+      "exp": "Exp889/891/897",
+      "finding": "Balneo label bridge & figure counts are 0/15 NULL; Zodiac Pisces (96.0%) does not wrap to Winter; P0_w0 grammar break occurs identically in non-plant Stars/Balneo."
+    },
+    {
+      "id": "A4",
+      "exp": "Exp913/916",
+      "finding": "Codex-wide onset sandhi (s- 7/7 p=6.2e-69, d- 13/14 p=1.2e-60) is 50+ orders of magnitude sharper than Celsus Latin (0/11 W_0) & Old Italian (0/16 W_0)."
+    },
+    {
+      "id": "A5",
+      "exp": "Exp919",
+      "finding": "L->R causal alternation (prev_end->onset 33.69pp) is 2.23x stronger than R->L (next_onset->suffix 15.1pp), proving online L->R generation."
+    },
+    {
+      "id": "A6",
+      "exp": "Exp917/920/921",
+      "finding": "After peeling 7 buffers (-39.2% MI), 60.8% of Seam MI survives; peeling ALL 18x18 affixes still leaves 29.6% raw MI (z=+107.2, wrap=+21.6%) and core vocab V=2709 vs Latin Stem V=4624 (ratio=0.586x)."
+    }
+  ],
+  "honest_nulls_and_falsifications": [
+    "Stars <-> Herbal-B 1-to-1 multi-stem folio concentration: NULL (Exp911, p=0.133 / 0.312).",
+    "Balneo cross-paragraph rare cohesion: NULL (Exp899/904, 1.04x, closed 88.7 rare/1k pool).",
+    "Balneo figure/tube counts x prose & label->prose bridge: 0/15 BH-FDR NULL (Exp891).",
+    "Herbal-A different-plant r/v cohesion: NULL (Exp906, p=0.31-0.61).",
+    "P0_w0 = plant-name-only title hypothesis: FALSIFIED (Exp897, identical in Stars & Balneo).",
+    "Historical plaintext words deciphered: 0."
+  ],
+  "final_layer4_wall": "Two-layer architecture is established: (1) a folio-locked, cross-section, inflecting rare-stem topic core (strongest in Stars & Pharma), wrapped in (2) an online L->R context-conditioned surface layer with complete line-wrap & drawing-collision reset. Internal statistics alone cannot bridge from structural topic cores to historical plaintext words without an external crib or explicit encoding-table inversion.",
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 919,
-  "n_edges": 1363,
+  "n_nodes": 922,
+  "n_edges": 1369,
   "status_counts": {
     "refuted": 47,
-    "supported": 771,
+    "supported": 774,
     "null": 82,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1060,
+    "derived_from": 1063,
     "refutes": 22,
-    "synthesizes": 239,
+    "synthesizes": 242,
     "narrows": 42
   },
   "theme_labels_ja": {
@@ -30003,6 +30003,11 @@
           "exp_id": "Exp918",
           "exp_num": 918,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp922",
+          "exp_num": 922,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -30647,7 +30652,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp922",
+          "exp_num": 922,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp902",
@@ -31133,7 +31144,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp920",
+          "exp_num": 920,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp918",
@@ -31161,7 +31178,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp921",
+          "exp_num": 921,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp919",
@@ -31182,6 +31205,103 @@
           "exp_id": "Exp914",
           "exp_num": 914,
           "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp920",
+      "exp_num": 920,
+      "title": "Exp920_920Exp_Milestone_Residual_61pct_Seam_MI_Decomposition",
+      "headline": "Exp920 ([920-Experiment Milestone — Hole L4-2 / L3-1]) Decomposition of the Remaining 60.8% Within-Line Seam MI After 7-Buffer Strip",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 293",
+      "script": "src/exp920_920exp_milestone_residual_61pct_seam_mi_qo_ch_sh_o_decomposition.py",
+      "parents": [
+        {
+          "exp_id": "Exp917",
+          "exp_num": 917,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp922",
+          "exp_num": 922,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp921",
+      "exp_num": 921,
+      "title": "Exp921_Stripped_Bare_Core_MS408_vs_Stripped_Latin_Zipf_and_Topic",
+      "headline": "Exp921 ([Hole L4-1 / L4-2]): Stripped Bare-Core MS 408 vs Stem-Stripped Celsus Latin — Vocabulary Size, Zipf Slope, Concentration & Cross-Paragraph Cohesion",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 293",
+      "script": "src/exp921_stripped_bare_core_ms408_vs_stripped_latin_zipf_and_topic_structure.py",
+      "parents": [
+        {
+          "exp_id": "Exp918",
+          "exp_num": 918,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp922",
+          "exp_num": 922,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp922",
+      "exp_num": 922,
+      "title": "Exp922_PostReset_41Exp_Layer4_Evidence_Balance_and_Final_Wall",
+      "headline": "Exp922 ([920-Experiment Milestone — Hole L4-1 / L4-2 Final Wall Synthesis]) Post-Reset 41-Experiment (Exp881–Exp921) Zero-Inflation Evidence Balance Ledger",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 293",
+      "script": "src/exp922_post_reset_40exp_layer4_evidence_balance_and_final_wall_synthesis.py",
+      "parents": [
+        {
+          "exp_id": "Exp881",
+          "exp_num": 881,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp901",
+          "exp_num": 901,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp920",
+          "exp_num": 920,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp921",
+          "exp_num": 921,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -43069,6 +43189,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp881",
+      "target": "Exp922",
+      "source_num": 881,
+      "target_num": 922,
+      "relation": "synthesizes",
+      "note": "Cited in Exp922 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp882",
       "target": "Exp885",
       "source_num": 882,
@@ -43294,6 +43423,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp901",
+      "target": "Exp922",
+      "source_num": 901,
+      "target_num": 922,
+      "relation": "synthesizes",
+      "note": "Cited in Exp922 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp902",
       "target": "Exp905",
       "source_num": 902,
@@ -43454,6 +43592,42 @@
       "relation": "derived_from",
       "note": "[Hole L4-2] Direct causal-direction contrast proves L->R (prev_end -> onset, mean 33.7pp) is 2.23x stronger than R->L (next_onset -> suffix, mean 15.1pp, -r/-l/-s/-d weak/null)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp917",
+      "target": "Exp920",
+      "source_num": 917,
+      "target_num": 920,
+      "relation": "derived_from",
+      "note": "[920-Exp Milestone] Decomposes remaining 60.8% Seam MI: -y->q- drives 77.0% of 7buf residual; full 18x18 pure core retains 29.6% (-e->e- 34.0%) and raises wrap retention from 2.1% to +21.6%",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp918",
+      "target": "Exp921",
+      "source_num": 918,
+      "target_num": 921,
+      "relation": "derived_from",
+      "note": "[Hole L4-1/L4-2] Pure 18x18 MS 408 core stems vs stem-stripped Celsus Latin at N=34,826: MS 408 collapses to V=2,709 (0.586x Latin 4,624), Top-50=76.44% (Latin 35.03%), Zipf a=1.374 (0.906), yet retains 66.7% hapax & lifts Stars cohesion to 1.531x (p=0.0033)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp920",
+      "target": "Exp922",
+      "source_num": 920,
+      "target_num": 922,
+      "relation": "derived_from",
+      "note": "[920-Exp Milestone] Synthesizes all 41 post-reset experiments (Exp881-Exp921) into a 6 vs 6 zero-inflation balance ledger defining the exact Layer-4 wall (0 plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp921",
+      "target": "Exp922",
+      "source_num": 921,
+      "target_num": 922,
+      "relation": "synthesizes",
+      "note": "Cited in Exp922 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

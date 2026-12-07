@@ -797,6 +797,9 @@ def sync_paper_numbers() -> Path:
     r917 = load("exp917_buffer_stripped_core_stream_seam_mi_and_line_wrap_reset_test.json")
     r918 = load("exp918_buffer_stripped_core_pharma_label_bridge_and_stars_cohesion_test.json")
     r919 = load("exp919_suffix_minimal_pair_causal_direction_prev_to_next_vs_next_to_prev.json")
+    r920 = load("exp920_920exp_milestone_residual_61pct_seam_mi_qo_ch_sh_o_decomposition.json")
+    r921 = load("exp921_stripped_bare_core_ms408_vs_stripped_latin_zipf_and_topic_structure.json")
+    r922 = load("exp922_post_reset_40exp_layer4_evidence_balance_and_final_wall_synthesis.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1761,6 +1764,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineOneSevenDrop}}{{{r917['sdytprl_inline_mi_drop_pct']:.1f}}}",
         f"\\newcommand{{\\ExpNineOneEightStars}}{{{r918['stars_cross_paragraph_drop50_words']['BufferStripped_7']['ratio']:.3f}}}",
         f"\\newcommand{{\\ExpNineOneNineRatio}}{{{r919['causal_direction_summary']['LR_over_RL_mean_ratio']:.2f}}}",
+        f"\\newcommand{{\\ExpNineTwoZeroCoreMI}}{{{r920['stages']['07_Pure_Core_Stem_18x18']['inline_retained_vs_raw_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpNineTwoOneVocabRatio}}{{{r921['vocab_ratio_core_over_latin_stem']:.3f}}}",
+        f"\\newcommand{{\\ExpNineTwoTwoPlaintext}}{{{r922['historical_plaintext_words_claimed']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

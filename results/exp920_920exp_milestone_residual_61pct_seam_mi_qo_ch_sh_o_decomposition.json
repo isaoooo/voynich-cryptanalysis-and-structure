@@ -1,0 +1,324 @@
+{
+  "experiment": "Exp920_920Exp_Milestone_Residual_61pct_Seam_MI_Decomposition",
+  "stages": {
+    "00_Raw": {
+      "changed_pct": 0.0,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.19481,
+        "excess_mi": 0.18816,
+        "z": 348.69
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.04016,
+        "excess_mi": 0.00392,
+        "z": 1.23
+      },
+      "inline_retained_vs_raw_pct": 100.0,
+      "wrap_retention_pct": 2.08
+    },
+    "01_Strip_7buf": {
+      "changed_pct": 18.9,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.12069,
+        "excess_mi": 0.11417,
+        "z": 246.26
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.0407,
+        "excess_mi": 0.00524,
+        "z": 1.71
+      },
+      "inline_retained_vs_raw_pct": 60.7,
+      "wrap_retention_pct": 4.59
+    },
+    "02_Strip_7buf_plus_qo_att": {
+      "changed_pct": 30.53,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.10702,
+        "excess_mi": 0.10034,
+        "z": 211.58
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.03987,
+        "excess_mi": 0.00377,
+        "z": 1.16
+      },
+      "inline_retained_vs_raw_pct": 53.3,
+      "wrap_retention_pct": 3.76
+    },
+    "03_Strip_7buf_plus_qo_all": {
+      "changed_pct": 33.02,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.10545,
+        "excess_mi": 0.09872,
+        "z": 202.84
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.04116,
+        "excess_mi": 0.00449,
+        "z": 1.31
+      },
+      "inline_retained_vs_raw_pct": 52.5,
+      "wrap_retention_pct": 4.55
+    },
+    "04_Strip_7buf_qo_o_chsh": {
+      "changed_pct": 53.08,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.07925,
+        "excess_mi": 0.07225,
+        "z": 124.71
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.04221,
+        "excess_mi": 0.00445,
+        "z": 1.47
+      },
+      "inline_retained_vs_raw_pct": 38.4,
+      "wrap_retention_pct": 6.16
+    },
+    "05_Strip_All_18Pre": {
+      "changed_pct": 83.93,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.06195,
+        "excess_mi": 0.05404,
+        "z": 115.35
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.05414,
+        "excess_mi": 0.01016,
+        "z": 2.73
+      },
+      "inline_retained_vs_raw_pct": 28.7,
+      "wrap_retention_pct": 18.8
+    },
+    "06_Strip_All_18Suf_Only": {
+      "changed_pct": 86.0,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.09651,
+        "excess_mi": 0.08807,
+        "z": 155.74
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.06055,
+        "excess_mi": 0.01012,
+        "z": 2.58
+      },
+      "inline_retained_vs_raw_pct": 46.8,
+      "wrap_retention_pct": 11.49
+    },
+    "07_Pure_Core_Stem_18x18": {
+      "changed_pct": 95.2,
+      "inline": {
+        "n_pairs": 30707,
+        "raw_mi": 0.06538,
+        "excess_mi": 0.05571,
+        "z": 107.21
+      },
+      "wrap": {
+        "n_pairs": 3345,
+        "raw_mi": 0.07046,
+        "excess_mi": 0.01202,
+        "z": 2.68
+      },
+      "inline_retained_vs_raw_pct": 29.6,
+      "wrap_retention_pct": 21.58
+    }
+  },
+  "top_residual_after_7buf": [
+    {
+      "pair": "-y -> q-",
+      "count": 3463,
+      "contrib_bits": 0.09292,
+      "share_of_mi_pct": 76.99,
+      "lift": 1.77
+    },
+    {
+      "pair": "-r -> a-",
+      "count": 1038,
+      "contrib_bits": 0.0261,
+      "share_of_mi_pct": 21.62,
+      "lift": 1.71
+    },
+    {
+      "pair": "-n -> c-",
+      "count": 1524,
+      "contrib_bits": 0.01954,
+      "share_of_mi_pct": 16.19,
+      "lift": 1.31
+    },
+    {
+      "pair": "-n -> o-",
+      "count": 1517,
+      "contrib_bits": 0.01734,
+      "share_of_mi_pct": 14.37,
+      "lift": 1.28
+    },
+    {
+      "pair": "-s -> a-",
+      "count": 304,
+      "contrib_bits": 0.01276,
+      "share_of_mi_pct": 10.57,
+      "lift": 2.44
+    },
+    {
+      "pair": "-o -> l-",
+      "count": 101,
+      "contrib_bits": 0.00926,
+      "share_of_mi_pct": 7.67,
+      "lift": 7.04
+    },
+    {
+      "pair": "-l -> c-",
+      "count": 1303,
+      "contrib_bits": 0.00869,
+      "share_of_mi_pct": 7.2,
+      "lift": 1.15
+    },
+    {
+      "pair": "-l -> s-",
+      "count": 719,
+      "contrib_bits": 0.0086,
+      "share_of_mi_pct": 7.13,
+      "lift": 1.29
+    },
+    {
+      "pair": "-r -> o-",
+      "count": 1294,
+      "contrib_bits": 0.00858,
+      "share_of_mi_pct": 7.11,
+      "lift": 1.15
+    },
+    {
+      "pair": "-l -> k-",
+      "count": 428,
+      "contrib_bits": 0.00821,
+      "share_of_mi_pct": 6.8,
+      "lift": 1.5
+    }
+  ],
+  "top_residual_on_pure_core": [
+    {
+      "pair": "-e -> e-",
+      "count": 832,
+      "contrib_bits": 0.02223,
+      "share_of_mi_pct": 34.01,
+      "lift": 1.77
+    },
+    {
+      "pair": "-r -> i-",
+      "count": 264,
+      "contrib_bits": 0.01219,
+      "share_of_mi_pct": 18.64,
+      "lift": 2.67
+    },
+    {
+      "pair": "-s -> i-",
+      "count": 228,
+      "contrib_bits": 0.01051,
+      "share_of_mi_pct": 16.07,
+      "lift": 2.67
+    },
+    {
+      "pair": "-a -> a-",
+      "count": 590,
+      "contrib_bits": 0.00952,
+      "share_of_mi_pct": 14.56,
+      "lift": 1.41
+    },
+    {
+      "pair": "-a -> d-",
+      "count": 397,
+      "contrib_bits": 0.00708,
+      "share_of_mi_pct": 10.83,
+      "lift": 1.46
+    },
+    {
+      "pair": "-y -> k-",
+      "count": 216,
+      "contrib_bits": 0.00635,
+      "share_of_mi_pct": 9.71,
+      "lift": 1.87
+    },
+    {
+      "pair": "-h -> p-",
+      "count": 160,
+      "contrib_bits": 0.00572,
+      "share_of_mi_pct": 8.75,
+      "lift": 2.14
+    },
+    {
+      "pair": "-c -> t-",
+      "count": 188,
+      "contrib_bits": 0.00569,
+      "share_of_mi_pct": 8.71,
+      "lift": 1.91
+    },
+    {
+      "pair": "-d -> e-",
+      "count": 404,
+      "contrib_bits": 0.0055,
+      "share_of_mi_pct": 8.41,
+      "lift": 1.34
+    },
+    {
+      "pair": "-o -> k-",
+      "count": 344,
+      "contrib_bits": 0.00477,
+      "share_of_mi_pct": 7.3,
+      "lift": 1.34
+    }
+  ],
+  "r1_prefixes_used": [
+    "qok",
+    "che",
+    "she",
+    "cho",
+    "ch",
+    "qo",
+    "sh",
+    "da",
+    "ok",
+    "ot",
+    "o",
+    "c",
+    "q",
+    "s",
+    "d",
+    "a",
+    "y"
+  ],
+  "r3_suffixes_used": [
+    "edy",
+    "iin",
+    "eey",
+    "hey",
+    "ain",
+    "dy",
+    "in",
+    "ey",
+    "ol",
+    "ar",
+    "hy",
+    "or",
+    "al",
+    "y",
+    "n",
+    "l",
+    "r"
+  ],
+  "historical_plaintext_words_claimed": 0
+}

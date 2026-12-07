@@ -835,6 +835,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r916 = load("exp916_ms408_onset_sandhi_magnitude_vs_latin_and_old_italian_corpora.json")
     r918 = load("exp918_buffer_stripped_core_pharma_label_bridge_and_stars_cohesion_test.json")
     r919 = load("exp919_suffix_minimal_pair_causal_direction_prev_to_next_vs_next_to_prev.json")
+    r921 = load("exp921_stripped_bare_core_ms408_vs_stripped_latin_zipf_and_topic_structure.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2425,6 +2426,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp918_pharma_buffer7_exact_word_null", "null_control", float(r918["pharma_label_to_prose"]["BufferStripped_7"]["mw_p"])),
         ("exp919_suffix_y_next_q_fisher", "positive_claim", float(r919["suffix_matrix"]["y"]["next_onset_fisher_p"])),
         ("exp919_suffix_l_next_onset_null", "null_control", float(r919["suffix_matrix"]["l"]["next_onset_fisher_p"])),
+        ("exp921_stars_pure_core_drop50_perm", "positive_claim", float(r921["cross_para_cohesion_drop50"]["Stars_Core_Drop50"]["perm_p"])),
+        ("exp921_stars_7buf_drop50_perm", "positive_claim", float(r921["cross_para_cohesion_drop50"]["Stars_7buf_Drop50"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
