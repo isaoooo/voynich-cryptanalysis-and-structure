@@ -1,0 +1,171 @@
+{
+  "experiment": "Exp1012_Stars_Line_Class_Code_Strings_and_1Slot_Minimal_Discrimination_Pairs",
+  "n_stars_body_lines": 740,
+  "class_string_formula_test": {
+    "obs_exact_repeat_pct": 2.16,
+    "null_exact_repeat_pct": 1.6,
+    "repeat_z": 0.9,
+    "repeat_p": 0.2289,
+    "obs_trigram_h_bits": 5.6577,
+    "null_trigram_h_bits": 5.6853,
+    "trigram_h_z": -10.3,
+    "trigram_h_p": 0.005,
+    "top8_class_trigrams": [
+      {
+        "trigram": "C4-C4-C4",
+        "count": 503
+      },
+      {
+        "trigram": "C5-C4-C4",
+        "count": 305
+      },
+      {
+        "trigram": "C5-C5-C5",
+        "count": 289
+      },
+      {
+        "trigram": "C4-C4-C5",
+        "count": 276
+      },
+      {
+        "trigram": "C5-C5-C4",
+        "count": 258
+      },
+      {
+        "trigram": "C4-C5-C5",
+        "count": 233
+      },
+      {
+        "trigram": "C4-C5-C4",
+        "count": 221
+      },
+      {
+        "trigram": "C5-C4-C5",
+        "count": 184
+      }
+    ]
+  },
+  "minimal_1slot_stem_pairs": {
+    "n_total_pairs": 15137,
+    "same_class_pct": 30.7,
+    "same_leaf_vs_diff_leaf_same_class_or": 1.132,
+    "same_leaf_vs_diff_leaf_p": 0.1042,
+    "diff_mode_c4c5_flip_or": 1.021,
+    "diff_mode_c4c5_flip_p": 0.5537,
+    "top8_class_swaps": [
+      {
+        "pair": "C4<->C5",
+        "count": 4904
+      },
+      {
+        "pair": "C4<->C4",
+        "count": 2293
+      },
+      {
+        "pair": "C4<->RARE",
+        "count": 2058
+      },
+      {
+        "pair": "C5<->C5",
+        "count": 1941
+      },
+      {
+        "pair": "C5<->RARE",
+        "count": 1692
+      },
+      {
+        "pair": "C1<->C4",
+        "count": 431
+      },
+      {
+        "pair": "RARE<->RARE",
+        "count": 392
+      },
+      {
+        "pair": "C2<->C4",
+        "count": 386
+      }
+    ],
+    "top10_stem_swaps": [
+      {
+        "pair": "a<->e",
+        "count": 577
+      },
+      {
+        "pair": "a<->l",
+        "count": 354
+      },
+      {
+        "pair": "a<->d",
+        "count": 336
+      },
+      {
+        "pair": "d<->e",
+        "count": 315
+      },
+      {
+        "pair": "a<->i",
+        "count": 285
+      },
+      {
+        "pair": "e<->l",
+        "count": 274
+      },
+      {
+        "pair": "a<->y",
+        "count": 224
+      },
+      {
+        "pair": "e<->i",
+        "count": 220
+      },
+      {
+        "pair": "a<->r",
+        "count": 204
+      },
+      {
+        "pair": "a<->k",
+        "count": 197
+      }
+    ]
+  },
+  "wrapper_only_minimal_switches": {
+    "n_same_frame_same_stem_pairs": 1311,
+    "wrapper_diff_pct": 86.3,
+    "top8_wrapper_swaps": [
+      {
+        "pair": "a| <-> o|",
+        "count": 28
+      },
+      {
+        "pair": "a|in <-> a|n",
+        "count": 22
+      },
+      {
+        "pair": "che|y <-> she|y",
+        "count": 22
+      },
+      {
+        "pair": "qok|edy <-> qok|ey",
+        "count": 22
+      },
+      {
+        "pair": "o| <-> |",
+        "count": 15
+      },
+      {
+        "pair": "a|iin <-> a|in",
+        "count": 14
+      },
+      {
+        "pair": "qok|dy <-> qok|ey",
+        "count": 14
+      },
+      {
+        "pair": "qok|iin <-> qok|in",
+        "count": 13
+      }
+    ]
+  },
+  "plaintext_words_claimed": 0
+}

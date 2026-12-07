@@ -1,0 +1,708 @@
+{
+  "experiment": "Exp1010_1010Exp_Milestone_C4_C5_Stem_x_Wrapper_Combinatorial_Matrix",
+  "matrices": {
+    "C4_Moist_13x25": {
+      "label": "MS408_C4_Moist_13x25",
+      "shape": [
+        13,
+        25
+      ],
+      "n_tokens": 2709,
+      "filled_cells": 58,
+      "total_cells": 325,
+      "fill_pct": 17.8,
+      "h_stem_bits": 1.83,
+      "h_wrap_bits": 3.156,
+      "h_joint_bits": 3.843,
+      "eff_states_2h": 14.3,
+      "eff_wraps_per_stem": 4.04,
+      "mi_stem_wrap_bits": 1.1436,
+      "nmi": 0.6249,
+      "chi2": 9529.8,
+      "cramers_v": 0.5931,
+      "chi2_p": 0.0,
+      "n_forbidden_exp_ge5": 38,
+      "top_forbidden_cells": [
+        {
+          "stem": "d",
+          "wrapper": "qok|edy",
+          "expected": 117.3
+        },
+        {
+          "stem": "d",
+          "wrapper": "qok|ey",
+          "expected": 115.8
+        },
+        {
+          "stem": "d",
+          "wrapper": "qok|dy",
+          "expected": 109.3
+        },
+        {
+          "stem": "d",
+          "wrapper": "|edy",
+          "expected": 85.6
+        },
+        {
+          "stem": "lch",
+          "wrapper": "che|y",
+          "expected": 37.8
+        },
+        {
+          "stem": "lch",
+          "wrapper": "she|y",
+          "expected": 31.9
+        },
+        {
+          "stem": "e",
+          "wrapper": "|iin",
+          "expected": 22.5
+        },
+        {
+          "stem": "d",
+          "wrapper": "|iin",
+          "expected": 18.3
+        },
+        {
+          "stem": "lch",
+          "wrapper": "qok|edy",
+          "expected": 17.2
+        },
+        {
+          "stem": "lch",
+          "wrapper": "qok|ey",
+          "expected": 17.0
+        }
+      ],
+      "top_enriched_cells": [
+        {
+          "stem": "e",
+          "wrapper": "qok|edy",
+          "obs": 307,
+          "exp": 143.9,
+          "lift": 2.13
+        },
+        {
+          "stem": "e",
+          "wrapper": "qok|ey",
+          "obs": 303,
+          "exp": 142.0,
+          "lift": 2.13
+        },
+        {
+          "stem": "e",
+          "wrapper": "qok|dy",
+          "obs": 274,
+          "exp": 134.1,
+          "lift": 2.04
+        },
+        {
+          "stem": "lch",
+          "wrapper": "|edy",
+          "obs": 116,
+          "exp": 12.6,
+          "lift": 9.23
+        },
+        {
+          "stem": "d",
+          "wrapper": "|",
+          "obs": 46,
+          "exp": 21.4,
+          "lift": 2.15
+        },
+        {
+          "stem": "lsh",
+          "wrapper": "|edy",
+          "obs": 40,
+          "exp": 4.0,
+          "lift": 10.08
+        },
+        {
+          "stem": "lke",
+          "wrapper": "|edy",
+          "obs": 37,
+          "exp": 4.1,
+          "lift": 8.95
+        },
+        {
+          "stem": "lk",
+          "wrapper": "|edy",
+          "obs": 27,
+          "exp": 5.2,
+          "lift": 5.18
+        },
+        {
+          "stem": "lch",
+          "wrapper": "|dy",
+          "obs": 18,
+          "exp": 1.2,
+          "lift": 15.28
+        },
+        {
+          "stem": "d",
+          "wrapper": "che|",
+          "obs": 17,
+          "exp": 7.3,
+          "lift": 2.34
+        }
+      ]
+    },
+    "C5_Dry_17x25": {
+      "label": "MS408_C5_Dry_17x25",
+      "shape": [
+        17,
+        25
+      ],
+      "n_tokens": 7794,
+      "filled_cells": 118,
+      "total_cells": 425,
+      "fill_pct": 27.8,
+      "h_stem_bits": 2.956,
+      "h_wrap_bits": 4.035,
+      "h_joint_bits": 5.264,
+      "eff_states_2h": 38.4,
+      "eff_wraps_per_stem": 4.95,
+      "mi_stem_wrap_bits": 1.7274,
+      "nmi": 0.5844,
+      "chi2": 34466.8,
+      "cramers_v": 0.543,
+      "chi2_p": 0.0,
+      "n_forbidden_exp_ge5": 97,
+      "top_forbidden_cells": [
+        {
+          "stem": "l",
+          "wrapper": "da|in",
+          "expected": 185.9
+        },
+        {
+          "stem": "i",
+          "wrapper": "|",
+          "expected": 168.6
+        },
+        {
+          "stem": "y",
+          "wrapper": "da|in",
+          "expected": 159.5
+        },
+        {
+          "stem": "i",
+          "wrapper": "o|",
+          "expected": 154.8
+        },
+        {
+          "stem": "i",
+          "wrapper": "cho|",
+          "expected": 105.2
+        },
+        {
+          "stem": "l",
+          "wrapper": "a|in",
+          "expected": 104.4
+        },
+        {
+          "stem": "l",
+          "wrapper": "che|",
+          "expected": 103.3
+        },
+        {
+          "stem": "y",
+          "wrapper": "da|",
+          "expected": 98.6
+        },
+        {
+          "stem": "i",
+          "wrapper": "a|",
+          "expected": 91.4
+        },
+        {
+          "stem": "y",
+          "wrapper": "a|in",
+          "expected": 89.6
+        }
+      ],
+      "top_enriched_cells": [
+        {
+          "stem": "i",
+          "wrapper": "da|in",
+          "obs": 816,
+          "exp": 133.9,
+          "lift": 6.1
+        },
+        {
+          "stem": "l",
+          "wrapper": "o|",
+          "obs": 530,
+          "exp": 215.0,
+          "lift": 2.47
+        },
+        {
+          "stem": "i",
+          "wrapper": "a|in",
+          "obs": 459,
+          "exp": 75.2,
+          "lift": 6.1
+        },
+        {
+          "stem": "l",
+          "wrapper": "cho|",
+          "obs": 378,
+          "exp": 146.0,
+          "lift": 2.59
+        },
+        {
+          "stem": "r",
+          "wrapper": "o|",
+          "obs": 366,
+          "exp": 169.6,
+          "lift": 2.16
+        },
+        {
+          "stem": "y",
+          "wrapper": "che|",
+          "obs": 337,
+          "exp": 88.7,
+          "lift": 3.8
+        },
+        {
+          "stem": "r",
+          "wrapper": "a|",
+          "obs": 330,
+          "exp": 100.2,
+          "lift": 3.29
+        },
+        {
+          "stem": "s",
+          "wrapper": "|",
+          "obs": 310,
+          "exp": 59.0,
+          "lift": 5.25
+        },
+        {
+          "stem": "r",
+          "wrapper": "da|",
+          "obs": 286,
+          "exp": 90.6,
+          "lift": 3.16
+        },
+        {
+          "stem": "y",
+          "wrapper": "she|",
+          "obs": 269,
+          "exp": 67.4,
+          "lift": 3.99
+        }
+      ]
+    },
+    "C4C5_Joint_30x25": {
+      "label": "MS408_C4C5_Joint_30x25",
+      "shape": [
+        30,
+        25
+      ],
+      "n_tokens": 10503,
+      "filled_cells": 176,
+      "total_cells": 750,
+      "fill_pct": 23.5,
+      "h_stem_bits": 3.489,
+      "h_wrap_bits": 4.368,
+      "h_joint_bits": 5.721,
+      "eff_states_2h": 52.7,
+      "eff_wraps_per_stem": 4.7,
+      "mi_stem_wrap_bits": 2.1361,
+      "nmi": 0.6122,
+      "chi2": 58495.9,
+      "cramers_v": 0.4817,
+      "chi2_p": 0.0,
+      "n_forbidden_exp_ge5": 151,
+      "top_forbidden_cells": [
+        {
+          "stem": "l",
+          "wrapper": "da|in",
+          "expected": 137.9
+        },
+        {
+          "stem": "l",
+          "wrapper": "che|y",
+          "expected": 133.0
+        },
+        {
+          "stem": "i",
+          "wrapper": "|",
+          "expected": 131.9
+        },
+        {
+          "stem": "y",
+          "wrapper": "da|in",
+          "expected": 118.4
+        },
+        {
+          "stem": "i",
+          "wrapper": "o|",
+          "expected": 115.9
+        },
+        {
+          "stem": "e",
+          "wrapper": "o|",
+          "expected": 115.2
+        },
+        {
+          "stem": "y",
+          "wrapper": "che|y",
+          "expected": 114.2
+        },
+        {
+          "stem": "l",
+          "wrapper": "she|y",
+          "expected": 107.0
+        },
+        {
+          "stem": "e",
+          "wrapper": "da|in",
+          "expected": 98.8
+        },
+        {
+          "stem": "i",
+          "wrapper": "che|y",
+          "expected": 95.8
+        }
+      ],
+      "top_enriched_cells": [
+        {
+          "stem": "i",
+          "wrapper": "da|in",
+          "obs": 816,
+          "exp": 99.3,
+          "lift": 8.21
+        },
+        {
+          "stem": "l",
+          "wrapper": "o|",
+          "obs": 530,
+          "exp": 160.9,
+          "lift": 3.29
+        },
+        {
+          "stem": "d",
+          "wrapper": "che|y",
+          "obs": 494,
+          "exp": 77.7,
+          "lift": 6.36
+        },
+        {
+          "stem": "i",
+          "wrapper": "a|in",
+          "obs": 459,
+          "exp": 55.8,
+          "lift": 8.22
+        },
+        {
+          "stem": "d",
+          "wrapper": "she|y",
+          "obs": 424,
+          "exp": 62.5,
+          "lift": 6.79
+        },
+        {
+          "stem": "l",
+          "wrapper": "cho|",
+          "obs": 378,
+          "exp": 109.9,
+          "lift": 3.44
+        },
+        {
+          "stem": "r",
+          "wrapper": "o|",
+          "obs": 366,
+          "exp": 126.9,
+          "lift": 2.88
+        },
+        {
+          "stem": "y",
+          "wrapper": "che|",
+          "obs": 337,
+          "exp": 68.5,
+          "lift": 4.92
+        },
+        {
+          "stem": "r",
+          "wrapper": "a|",
+          "obs": 330,
+          "exp": 74.3,
+          "lift": 4.44
+        },
+        {
+          "stem": "s",
+          "wrapper": "|",
+          "obs": 310,
+          "exp": 46.2,
+          "lift": 6.71
+        }
+      ]
+    },
+    "Celsus_Latin_30x25": {
+      "label": "Celsus_Latin_30x25",
+      "shape": [
+        30,
+        25
+      ],
+      "n_tokens": 9313,
+      "filled_cells": 53,
+      "total_cells": 750,
+      "fill_pct": 7.1,
+      "h_stem_bits": 4.353,
+      "h_wrap_bits": 2.077,
+      "h_joint_bits": 4.687,
+      "eff_states_2h": 25.8,
+      "eff_wraps_per_stem": 1.26,
+      "mi_stem_wrap_bits": 1.7438,
+      "nmi": 0.8394,
+      "chi2": 102187.6,
+      "cramers_v": 0.7062,
+      "chi2_p": 0.0,
+      "n_forbidden_exp_ge5": 183,
+      "top_forbidden_cells": [
+        {
+          "stem": "u",
+          "wrapper": "|",
+          "expected": 677.4
+        },
+        {
+          "stem": "eq",
+          "wrapper": "|",
+          "expected": 191.6
+        },
+        {
+          "stem": "ti",
+          "wrapper": "|",
+          "expected": 168.0
+        },
+        {
+          "stem": "uoq",
+          "wrapper": "|",
+          "expected": 151.3
+        },
+        {
+          "stem": "s",
+          "wrapper": "|",
+          "expected": 140.2
+        },
+        {
+          "stem": "am",
+          "wrapper": "|",
+          "expected": 126.3
+        },
+        {
+          "stem": "ib",
+          "wrapper": "|",
+          "expected": 99.9
+        },
+        {
+          "stem": "est",
+          "wrapper": "s|nt",
+          "expected": 39.3
+        },
+        {
+          "stem": "est",
+          "wrapper": "n|ue",
+          "expected": 34.3
+        },
+        {
+          "stem": "est",
+          "wrapper": "q|ae",
+          "expected": 34.1
+        }
+      ],
+      "top_enriched_cells": [
+        {
+          "stem": "u",
+          "wrapper": "s|nt",
+          "obs": 284,
+          "exp": 33.1,
+          "lift": 8.58
+        },
+        {
+          "stem": "eq",
+          "wrapper": "n|ue",
+          "obs": 276,
+          "exp": 8.2,
+          "lift": 33.74
+        },
+        {
+          "stem": "u",
+          "wrapper": "q|ae",
+          "obs": 274,
+          "exp": 28.7,
+          "lift": 9.54
+        },
+        {
+          "stem": "ti",
+          "wrapper": "e|am",
+          "obs": 242,
+          "exp": 6.3,
+          "lift": 38.48
+        },
+        {
+          "stem": "u",
+          "wrapper": "q|od",
+          "obs": 225,
+          "exp": 23.6,
+          "lift": 9.54
+        },
+        {
+          "stem": "uoq",
+          "wrapper": "q|ue",
+          "obs": 218,
+          "exp": 5.1,
+          "lift": 42.72
+        },
+        {
+          "stem": "s",
+          "wrapper": "e|se",
+          "obs": 202,
+          "exp": 4.4,
+          "lift": 46.1
+        },
+        {
+          "stem": "u",
+          "wrapper": "q|am",
+          "obs": 191,
+          "exp": 20.0,
+          "lift": 9.54
+        },
+        {
+          "stem": "e",
+          "wrapper": "v|ro",
+          "obs": 183,
+          "exp": 3.7,
+          "lift": 50.07
+        },
+        {
+          "stem": "am",
+          "wrapper": "t|en",
+          "obs": 182,
+          "exp": 3.6,
+          "lift": 51.17
+        }
+      ]
+    }
+  },
+  "c4_vs_c5_wrapper_flexibility": {
+    "c4_mean_h_bits": 1.042,
+    "c5_mean_h_bits": 1.655,
+    "mw_p": 0.08495
+  },
+  "stars_mode1_vs_mode2_grid_decomposition": {
+    "n_m1_tokens": 1494,
+    "n_m2_tokens": 1716,
+    "jsd_joint_bits": 0.1207,
+    "jsd_stem_marginal_bits": 0.0596,
+    "jsd_wrap_marginal_bits": 0.0677,
+    "jsd_indep_product_bits": 0.122,
+    "joint_over_indep_ratio": 0.99,
+    "top5_mode1_cells": [
+      {
+        "class": "C5",
+        "stem": "y",
+        "wrapper": "she|",
+        "m1_n": 66,
+        "m2_n": 19,
+        "m1_pct": 4.42,
+        "m2_pct": 1.11,
+        "log2_ratio_m1_m2": 1.95
+      },
+      {
+        "class": "C5",
+        "stem": "ke",
+        "wrapper": "|edy",
+        "m1_n": 26,
+        "m2_n": 8,
+        "m1_pct": 1.74,
+        "m2_pct": 0.47,
+        "log2_ratio_m1_m2": 1.79
+      },
+      {
+        "class": "C4",
+        "stem": "e",
+        "wrapper": "qok|ey",
+        "m1_n": 124,
+        "m2_n": 41,
+        "m1_pct": 8.3,
+        "m2_pct": 2.39,
+        "log2_ratio_m1_m2": 1.78
+      },
+      {
+        "class": "C4",
+        "stem": "lk",
+        "wrapper": "|edy",
+        "m1_n": 13,
+        "m2_n": 4,
+        "m1_pct": 0.87,
+        "m2_pct": 0.23,
+        "log2_ratio_m1_m2": 1.7
+      },
+      {
+        "class": "C4",
+        "stem": "lke",
+        "wrapper": "|edy",
+        "m1_n": 22,
+        "m2_n": 8,
+        "m1_pct": 1.47,
+        "m2_pct": 0.47,
+        "log2_ratio_m1_m2": 1.56
+      }
+    ],
+    "top5_mode2_cells": [
+      {
+        "class": "C4",
+        "stem": "lka",
+        "wrapper": "|iin",
+        "m1_n": 4,
+        "m2_n": 35,
+        "m1_pct": 0.27,
+        "m2_pct": 2.04,
+        "log2_ratio_m1_m2": -2.72
+      },
+      {
+        "class": "C5",
+        "stem": "ka",
+        "wrapper": "|iin",
+        "m1_n": 4,
+        "m2_n": 32,
+        "m1_pct": 0.27,
+        "m2_pct": 1.86,
+        "log2_ratio_m1_m2": -2.59
+      },
+      {
+        "class": "C5",
+        "stem": "r",
+        "wrapper": "cho|",
+        "m1_n": 2,
+        "m2_n": 17,
+        "m1_pct": 0.13,
+        "m2_pct": 0.99,
+        "log2_ratio_m1_m2": -2.5
+      },
+      {
+        "class": "C5",
+        "stem": "o",
+        "wrapper": "che|",
+        "m1_n": 5,
+        "m2_n": 33,
+        "m1_pct": 0.33,
+        "m2_pct": 1.92,
+        "log2_ratio_m1_m2": -2.36
+      },
+      {
+        "class": "C5",
+        "stem": "o",
+        "wrapper": "she|",
+        "m1_n": 3,
+        "m2_n": 15,
+        "m1_pct": 0.2,
+        "m2_pct": 0.87,
+        "log2_ratio_m1_m2": -1.88
+      }
+    ]
+  },
+  "plaintext_words_claimed": 0
+}

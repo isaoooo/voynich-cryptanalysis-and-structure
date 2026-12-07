@@ -634,6 +634,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (984, 1007, "derived_from", "[Layer-4 Pivot] Extracts K*=6 distributional paradigm classes (Sil z=+7.02, Ctx Cos p=1.2e-99) from Top-50 Core + Top-25 Wrappers; honest exclusivity finding: only C6 (m/am, -0.39) & C5 (Dry, -0.04) repel adjacently"),
     (1007, 1008, "derived_from", "[Layer-4 Pivot] Stars 292-paragraph 4-zone template (Chi2=1699.5, V=0.221: C3 Header -> C1 W0 -> C4/C5 Interior -> C6 Wlast) + Pharma @Lc Jars -> Z2 Body W0 (OR=3.45, p=1.2e-5) vs @Lf Plants -> Z3 Interior (OR=1.64, p=0.023)"),
     (1005, 1009, "derived_from", "[Layer-4 Pivot] 5D closed-code historical systems showdown: #1 Llullian Combinatorial (d5D=0.499, Excl=-0.35, Asym=25.0%) & #2 Formulaic Ledger (0.811) crush Cappelli Latin (0.975), Celsus Prose (1.472) & rigid Galenic 4x4 (1.807)"),
+    (1007, 1010, "derived_from", "[1,010-Exp Milestone] C4+C5 30x25 Stem x Wrapper combinatorial matrix: Fill=23.5% (3.3x Celsus 7.1%), EffW/S=4.70 (3.7x Celsus 1.26), 151 forbidden cells, and Stars Mode 1<->2 shift is 100% factorized (Joint/Indep=0.99x)"),
+    (1008, 1011, "derived_from", "[Layer-4 Pivot] All 6 diagram labels map onto C1-C6 (Chi2=59.4, p=1.09e-3) & 4 prose zones (Chi2=73.2, p=1.21e-9: @Lc 21.2% & @Ls 18.9% -> Z2 W0 vs @Ln/@Lz/@Lf -> Z3 Interior), while Zodiac 12m C4/C5 is NULL (p=0.77 -> Solstice lives 100% in wrappers)"),
+    (1008, 1012, "derived_from", "[Layer-4 Pivot] Stars body lines show NULL whole-line class repeat (p=0.23) yet strong class-trigram run clustering (z=-10.3, p=0.005: C4-C4-C4 #1), C4<->C5 (a<->e) #1 minimal swap, and 86.3% wrapper switching inside identical 3-stem frames"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

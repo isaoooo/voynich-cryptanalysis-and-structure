@@ -884,6 +884,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1004 = load("exp1004_astro_zodiac_16vs4_and_cosmo_rosettes_7vs3_mode_anatomy.json")
     r1007 = load("exp1007_top50_core_and_affix_distributional_paradigm_substitution_classes.json")
     r1008 = load("exp1008_stars_all_paragraphs_template_decomposition_and_pharma_lflc_mapping.json")
+    r1010 = load("exp1010_1010exp_milestone_c4_c5_stem_x_wrapper_combinatorial_matrix_and_forbidden_cells.json")
+    r1011 = load("exp1011_all_6_diagram_labels_and_zodiac_12m_c1_c6_paradigm_and_4zone_atlas.json")
+    r1012 = load("exp1012_stars_line_class_code_strings_and_1slot_minimal_discrimination_pairs.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2568,6 +2571,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1008_stars_mode1_vs_mode2_class_chi2", "positive_claim", float(r1008["stars_mode1_vs_mode2_class_shift"]["p"])),
         ("exp1008_pharma_lf_vs_lc_4zone_chi2", "positive_claim", float(r1008["pharma_lf_vs_lc_4zone_mapping"]["p_value"])),
         ("exp1008_pharma_lc_body_w0_fisher", "positive_claim", float(r1008["pharma_lf_vs_lc_4zone_mapping"]["by_zone"]["Z2_Body_W0"]["fisher_p"])),
+        ("exp1010_c4c5_stem_x_wrap_chi2", "positive_claim", max(float(r1010["matrices"]["C4C5_Joint_30x25"]["chi2_p"]), 1e-300)),
+        ("exp1011_6labels_x_7classes_chi2", "positive_claim", float(r1011["labels_6x7_paradigm_p"])),
+        ("exp1011_6labels_x_4zones_chi2", "positive_claim", float(r1011["labels_6x4_rare_prose_zones_p"])),
+        ("exp1011_zodiac_12m_c4c5_null", "null_control", float(r1011["zodiac_12m_solar_decl_tests"]["c4_over_c4c5_p"])),
+        ("exp1012_stars_class_trigram_h_perm", "positive_claim", float(r1012["class_string_formula_test"]["trigram_h_p"])),
+        ("exp1012_stars_wholeline_repeat_null", "null_control", float(r1012["class_string_formula_test"]["repeat_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

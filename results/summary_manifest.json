@@ -1,5 +1,5 @@
 {
-  "version": "15.202.0",
+  "version": "15.203.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1197,6 +1197,9 @@
     "exp1007_paradigm_opt_k": 6,
     "exp1008_pharma_lc_w0_p": 1.198e-05,
     "exp1009_llullian_d5d": 0.499,
-    "audit_positive_claims_surviving_bh_fdr_005": 1180
+    "exp1010_c4c5_fill_pct": 23.5,
+    "exp1011_6labels_4zones_p": 1.21e-09,
+    "exp1012_same_stem_wrap_switch_pct": 86.3,
+    "audit_positive_claims_surviving_bh_fdr_005": 1184
   }
 }

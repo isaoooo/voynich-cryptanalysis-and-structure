@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1009,
+  "n_experiments_indexed": 1012,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -27991,6 +27991,94 @@
       "title": "Exp1009_Non_Prose_Closed_Code_Historical_Record_Systems_Structural_Showdown",
       "headline": "Exp1009 ([Layer-4 Breakthrough Phase]): Direct Structural Comparison of MS 408 Against 4 Historical Non-Prose Closed-Code Record Systems (Galenic 4x4 Humoral",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 1010,
+      "exp_id": "Exp1010",
+      "script": "src/exp1010_1010exp_milestone_c4_c5_stem_x_wrapper_combinatorial_matrix_and_forbidden_cells.py",
+      "result_json": "results/exp1010_1010exp_milestone_c4_c5_stem_x_wrapper_combinatorial_matrix_and_forbidden_cells.json",
+      "figure": "Fig. 323",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp1010_1010Exp_Milestone_C4_C5_Stem_x_Wrapper_Combinatorial_Matrix",
+      "headline": "Exp1010 (1,010-Experiment Milestone — Layer-4 Pivot Phase 2) Complete Stem x Wrapper Combinatorial Matrix & Forbidden-Cell Anatomy of Core Classes C4 vs C5.",
+      "fdr_tests": [
+        {
+          "test_id": "exp1010_c4c5_stem_x_wrap_chi2",
+          "role": "positive_claim",
+          "raw_p": 1e-300,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1011,
+      "exp_id": "Exp1011",
+      "script": "src/exp1011_all_6_diagram_labels_and_zodiac_12m_c1_c6_paradigm_and_4zone_atlas.py",
+      "result_json": "results/exp1011_all_6_diagram_labels_and_zodiac_12m_c1_c6_paradigm_and_4zone_atlas.json",
+      "figure": "Fig. 323",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp1011_All_6_Diagram_Labels_and_Zodiac_12m_C1_C6_and_4Zone_Atlas",
+      "headline": "Exp1011 (Layer-4 Pivot Phase 2) All 6 Physical Diagram Label Classes & Zodiac 12-Month Solar Declination Mapped onto",
+      "fdr_tests": [
+        {
+          "test_id": "exp1011_6labels_x_7classes_chi2",
+          "role": "positive_claim",
+          "raw_p": 0.001094,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1011_6labels_x_4zones_chi2",
+          "role": "positive_claim",
+          "raw_p": 1.21e-09,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1011_zodiac_12m_c4c5_null",
+          "role": "null_control",
+          "raw_p": 0.7696,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1012,
+      "exp_id": "Exp1012",
+      "script": "src/exp1012_stars_line_class_code_strings_and_1slot_minimal_discrimination_pairs.py",
+      "result_json": "results/exp1012_stars_line_class_code_strings_and_1slot_minimal_discrimination_pairs.json",
+      "figure": "Fig. 323",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp1012_Stars_Line_Class_Code_Strings_and_1Slot_Minimal_Discrimination_Pairs",
+      "headline": "Exp1012 (Layer-4 Pivot Phase 2) Stars Line-Level Paradigm Code Strings & 1-Slot Minimal Discrimination Pairs.",
+      "fdr_tests": [
+        {
+          "test_id": "exp1012_stars_class_trigram_h_perm",
+          "role": "positive_claim",
+          "raw_p": 0.005,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1012_stars_wholeline_repeat_null",
+          "role": "null_control",
+          "raw_p": 0.2289,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }

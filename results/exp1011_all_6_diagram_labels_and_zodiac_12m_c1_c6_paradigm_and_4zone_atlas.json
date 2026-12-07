@@ -1,0 +1,289 @@
+{
+  "experiment": "Exp1011_All_6_Diagram_Labels_and_Zodiac_12m_C1_C6_and_4Zone_Atlas",
+  "prose_baseline_c4_over_c4c5_pct": 40.5,
+  "labels_6x7_paradigm_chi2": 59.38,
+  "labels_6x7_paradigm_v": 0.1715,
+  "labels_6x7_paradigm_p": 0.001094,
+  "labels_6x4_rare_prose_zones_chi2": 73.17,
+  "labels_6x4_rare_prose_zones_v": 0.1108,
+  "labels_6x4_rare_prose_zones_p": 1.21e-09,
+  "label_profiles": {
+    "Lf_Pharma_Plants": {
+      "n_tokens": 204,
+      "class_pct": {
+        "C1": 2.5,
+        "C2": 3.4,
+        "C3": 1.5,
+        "C4": 8.3,
+        "C5": 22.5,
+        "C6": 1.5,
+        "RARE": 60.3
+      },
+      "c4_over_c4c5_pct": 27.0,
+      "c4_vs_prose_or": 0.543,
+      "c4_vs_prose_p": 0.02918,
+      "rare_prose_n": 910,
+      "rare_prose_zone_pct": {
+        "Z1_Line0_Header": 23.2,
+        "Z2_Body_W0": 10.9,
+        "Z3_Body_Interior": 45.5,
+        "Z4_Body_Wlast": 20.4
+      }
+    },
+    "Lc_Pharma_Jars": {
+      "n_tokens": 34,
+      "class_pct": {
+        "C1": 0.0,
+        "C2": 0.0,
+        "C3": 0.0,
+        "C4": 5.9,
+        "C5": 0.0,
+        "C6": 0.0,
+        "RARE": 94.1
+      },
+      "c4_over_c4c5_pct": 100.0,
+      "c4_vs_prose_or": Infinity,
+      "c4_vs_prose_p": 0.1639,
+      "rare_prose_n": 132,
+      "rare_prose_zone_pct": {
+        "Z1_Line0_Header": 19.7,
+        "Z2_Body_W0": 21.2,
+        "Z3_Body_Interior": 40.9,
+        "Z4_Body_Wlast": 18.2
+      }
+    },
+    "Lz_Zodiac_Nymphs": {
+      "n_tokens": 35,
+      "class_pct": {
+        "C1": 0.0,
+        "C2": 2.9,
+        "C3": 0.0,
+        "C4": 20.0,
+        "C5": 14.3,
+        "C6": 5.7,
+        "RARE": 57.1
+      },
+      "c4_over_c4c5_pct": 58.3,
+      "c4_vs_prose_or": 2.059,
+      "c4_vs_prose_p": 0.2452,
+      "rare_prose_n": 250,
+      "rare_prose_zone_pct": {
+        "Z1_Line0_Header": 21.2,
+        "Z2_Body_W0": 7.6,
+        "Z3_Body_Interior": 55.2,
+        "Z4_Body_Wlast": 16.0
+      }
+    },
+    "Ls_Astro_Stars": {
+      "n_tokens": 67,
+      "class_pct": {
+        "C1": 9.0,
+        "C2": 3.0,
+        "C3": 0.0,
+        "C4": 9.0,
+        "C5": 22.4,
+        "C6": 0.0,
+        "RARE": 56.7
+      },
+      "c4_over_c4c5_pct": 28.6,
+      "c4_vs_prose_or": 0.588,
+      "c4_vs_prose_p": 0.3742,
+      "rare_prose_n": 375,
+      "rare_prose_zone_pct": {
+        "Z1_Line0_Header": 29.1,
+        "Z2_Body_W0": 18.9,
+        "Z3_Body_Interior": 34.9,
+        "Z4_Body_Wlast": 17.1
+      }
+    },
+    "Lt_Balneo_Tubes": {
+      "n_tokens": 34,
+      "class_pct": {
+        "C1": 2.9,
+        "C2": 5.9,
+        "C3": 2.9,
+        "C4": 20.6,
+        "C5": 14.7,
+        "C6": 0.0,
+        "RARE": 52.9
+      },
+      "c4_over_c4c5_pct": 58.3,
+      "c4_vs_prose_or": 2.059,
+      "c4_vs_prose_p": 0.2452,
+      "rare_prose_n": 169,
+      "rare_prose_zone_pct": {
+        "Z1_Line0_Header": 24.3,
+        "Z2_Body_W0": 6.5,
+        "Z3_Body_Interior": 45.0,
+        "Z4_Body_Wlast": 24.3
+      }
+    },
+    "Ln_Balneo_Nymphs": {
+      "n_tokens": 30,
+      "class_pct": {
+        "C1": 10.0,
+        "C2": 0.0,
+        "C3": 0.0,
+        "C4": 23.3,
+        "C5": 33.3,
+        "C6": 0.0,
+        "RARE": 33.3
+      },
+      "c4_over_c4c5_pct": 41.2,
+      "c4_vs_prose_or": 1.029,
+      "c4_vs_prose_p": 1.0,
+      "rare_prose_n": 150,
+      "rare_prose_zone_pct": {
+        "Z1_Line0_Header": 26.0,
+        "Z2_Body_W0": 5.3,
+        "Z3_Body_Interior": 56.0,
+        "Z4_Body_Wlast": 12.7
+      }
+    }
+  },
+  "zodiac_12m_solar_decl_tests": {
+    "c4_over_c4c5_spearman_r": 0.0947,
+    "c4_over_c4c5_p": 0.7696,
+    "c5_pct_spearman_r": -0.1997,
+    "c5_pct_p": 0.5339,
+    "c4_pct_spearman_r": 0.028,
+    "c4_pct_p": 0.9312,
+    "rare_pct_spearman_r": 0.2028,
+    "rare_pct_p": 0.5273,
+    "months": [
+      {
+        "folio": "f70v2",
+        "sign": "Pisces",
+        "solar_decl_deg": -4.0,
+        "n_tokens": 34,
+        "C4_n": 7,
+        "C5_n": 10,
+        "c4_over_c4c5_pct": 41.2,
+        "c5_pct": 29.4,
+        "rare_pct": 47.1
+      },
+      {
+        "folio": "f70v1",
+        "sign": "Aries_1",
+        "solar_decl_deg": 8.0,
+        "n_tokens": 25,
+        "C4_n": 6,
+        "C5_n": 2,
+        "c4_over_c4c5_pct": 75.0,
+        "c5_pct": 8.0,
+        "rare_pct": 52.0
+      },
+      {
+        "folio": "f71r",
+        "sign": "Aries_2",
+        "solar_decl_deg": 12.0,
+        "n_tokens": 17,
+        "C4_n": 0,
+        "C5_n": 1,
+        "c4_over_c4c5_pct": 0.0,
+        "c5_pct": 5.9,
+        "rare_pct": 88.2
+      },
+      {
+        "folio": "f71v",
+        "sign": "Taurus_1",
+        "solar_decl_deg": 16.5,
+        "n_tokens": 22,
+        "C4_n": 5,
+        "C5_n": 3,
+        "c4_over_c4c5_pct": 62.5,
+        "c5_pct": 13.6,
+        "rare_pct": 59.1
+      },
+      {
+        "folio": "f72r1",
+        "sign": "Taurus_2",
+        "solar_decl_deg": 20.0,
+        "n_tokens": 23,
+        "C4_n": 5,
+        "C5_n": 4,
+        "c4_over_c4c5_pct": 55.6,
+        "c5_pct": 17.4,
+        "rare_pct": 56.5
+      },
+      {
+        "folio": "f72r2",
+        "sign": "Gemini",
+        "solar_decl_deg": 23.1,
+        "n_tokens": 31,
+        "C4_n": 10,
+        "C5_n": 3,
+        "c4_over_c4c5_pct": 76.9,
+        "c5_pct": 9.7,
+        "rare_pct": 51.6
+      },
+      {
+        "folio": "f72r3",
+        "sign": "Cancer",
+        "solar_decl_deg": 21.5,
+        "n_tokens": 39,
+        "C4_n": 4,
+        "C5_n": 6,
+        "c4_over_c4c5_pct": 40.0,
+        "c5_pct": 15.4,
+        "rare_pct": 71.8
+      },
+      {
+        "folio": "f72v3",
+        "sign": "Leo",
+        "solar_decl_deg": 14.0,
+        "n_tokens": 34,
+        "C4_n": 8,
+        "C5_n": 4,
+        "c4_over_c4c5_pct": 66.7,
+        "c5_pct": 11.8,
+        "rare_pct": 50.0
+      },
+      {
+        "folio": "f72v2",
+        "sign": "Virgo",
+        "solar_decl_deg": 3.0,
+        "n_tokens": 31,
+        "C4_n": 3,
+        "C5_n": 2,
+        "c4_over_c4c5_pct": 60.0,
+        "c5_pct": 6.5,
+        "rare_pct": 74.2
+      },
+      {
+        "folio": "f72v1",
+        "sign": "Libra",
+        "solar_decl_deg": -8.5,
+        "n_tokens": 28,
+        "C4_n": 7,
+        "C5_n": 2,
+        "c4_over_c4c5_pct": 77.8,
+        "c5_pct": 7.1,
+        "rare_pct": 64.3
+      },
+      {
+        "folio": "f73r",
+        "sign": "Scorpio",
+        "solar_decl_deg": -18.5,
+        "n_tokens": 30,
+        "C4_n": 9,
+        "C5_n": 6,
+        "c4_over_c4c5_pct": 60.0,
+        "c5_pct": 20.0,
+        "rare_pct": 36.7
+      },
+      {
+        "folio": "f73v",
+        "sign": "Sagittarius",
+        "solar_decl_deg": -23.0,
+        "n_tokens": 30,
+        "C4_n": 4,
+        "C5_n": 6,
+        "c4_over_c4c5_pct": 40.0,
+        "c5_pct": 20.0,
+        "rare_pct": 53.3
+      }
+    ]
+  },
+  "plaintext_words_claimed": 0
+}

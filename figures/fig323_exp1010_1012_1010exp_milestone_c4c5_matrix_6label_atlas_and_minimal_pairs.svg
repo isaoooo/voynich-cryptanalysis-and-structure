@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 323 (1,010-Exp Milestone): C4/C5 Stem x Wrapper Matrix (exp1010), 6-Label + Zodiac Atlas (exp1011) &amp; Stars Minimal Pairs (exp1012)">
+  <title>Figure 323 (1,010-Exp Milestone): C4/C5 Stem x Wrapper Matrix (exp1010), 6-Label + Zodiac Atlas (exp1011) &amp; Stars Minimal Pairs (exp1012)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 323 (1,010-Exp Milestone) — C4/C5 Matrix, 6-Label + Zodiac Atlas &amp; Stars Minimal Pairs</text>
+  <text x="28" y="53" class="note">30x25 Fill 23.5% = 3.3x Latin (Mode 1&lt;-&gt;2 factorized 0.99x!); 6 Labels x 4 Zones p=1.2e-9 (Zodiac C4/C5 NULL); Identical-Stem Wrap Switch 86.3%!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1010 (1,010-Exp): C4/C5 Stem x Wrapper Matrix</text>
+  <text x="38" y="120" class="axis" style="font-size:6.0px">C4 Moist (13x25)</text>
+  <rect x="160" y="110" width="68" height="12" rx="2" fill="#2563eb"/>
+  <text x="233" y="120" class="val" style="font-size:5.7px;fill:#0f172a">Fill=17.8% | W/S=4.04 | States=14.3</text>
+  <text x="38" y="147" class="axis" style="font-size:6.0px">C5 Dry (17x25)</text>
+  <rect x="160" y="137" width="106" height="12" rx="2" fill="#16a34a"/>
+  <text x="271" y="147" class="val" style="font-size:5.7px;fill:#0f172a">Fill=27.8% | W/S=4.95 | States=38.4</text>
+  <text x="38" y="174" class="axis" style="font-size:6.0px">C4+C5 Joint (30x25)</text>
+  <rect x="160" y="164" width="90" height="12" rx="2" fill="#0f766e"/>
+  <text x="255" y="174" class="val" style="font-size:5.7px;fill:#0f172a">Fill=23.5% | W/S=4.70 | States=52.7</text>
+  <text x="38" y="201" class="axis" style="font-size:6.0px">Celsus Latin (30x25)</text>
+  <rect x="160" y="191" width="27" height="12" rx="2" fill="#dc2626"/>
+  <text x="192" y="201" class="val" style="font-size:5.7px;fill:#0f172a">Fill=7.1% | W/S=1.26 | States=25.8</text>
+  <line x1="38" y1="224" x2="440" y2="224" stroke="#cbd5e1" stroke-width="0.8"/>
+  <text x="38" y="242" class="val" style="font-size:6.3px;fill:#16a34a">Stars Mode 1&lt;-&gt;2 Factorization: Joint/Indep = 0.99x (100% Independent!)</text>
+  <text x="38" y="258" class="note" style="font-size:5.9px">JSD_Stem=0.0596b + JSD_Wrap=0.0677b -&gt; Joint=0.1207b vs Indep=0.1220b.</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1011: All 6 Diagram Labels x Prose Zones &amp; Zodiac</text>
+  <text x="38" y="322" class="note" style="font-size:5.9px">6 Labels x 7 Classes p=1.1e-03 | 6 Labels (RARE) x 4 Zones Chi2=73.2 (p=1.2e-09)</text>
+  <text x="38" y="341" class="axis" style="font-size:5.9px">@Lc Jars   (N= 34)</text>
+  <rect x="148" y="332" width="89" height="10" rx="1.5" fill="#d97706"/>
+  <text x="243" y="341" class="val" style="font-size:5.6px;fill:#0f172a">Z2=21.2% | Z3=40.9% | RARE=94.1%</text>
+  <text x="38" y="362" class="axis" style="font-size:5.9px">@Ls Stars  (N= 67)</text>
+  <rect x="148" y="353" width="79" height="10" rx="1.5" fill="#7c3aed"/>
+  <text x="233" y="362" class="val" style="font-size:5.6px;fill:#0f172a">Z2=18.9% | Z3=34.9% | RARE=56.7%</text>
+  <text x="38" y="383" class="axis" style="font-size:5.9px">@Lf Plants (N=204)</text>
+  <rect x="148" y="374" width="45" height="10" rx="1.5" fill="#16a34a"/>
+  <text x="199" y="383" class="val" style="font-size:5.6px;fill:#0f172a">Z2=10.9% | Z3=45.5% | RARE=60.3%</text>
+  <text x="38" y="404" class="axis" style="font-size:5.9px">@Lz Zodiac (N= 35)</text>
+  <rect x="148" y="395" width="31" height="10" rx="1.5" fill="#0284c7"/>
+  <text x="185" y="404" class="val" style="font-size:5.6px;fill:#0f172a">Z2= 7.6% | Z3=55.2% | RARE=57.1%</text>
+  <text x="38" y="425" class="axis" style="font-size:5.9px">@Lt Tubes  (N= 34)</text>
+  <rect x="148" y="416" width="27" height="10" rx="1.5" fill="#0f766e"/>
+  <text x="181" y="425" class="val" style="font-size:5.6px;fill:#0f172a">Z2= 6.5% | Z3=45.0% | RARE=52.9%</text>
+  <text x="38" y="446" class="axis" style="font-size:5.9px">@Ln Nymphs (N= 30)</text>
+  <rect x="148" y="437" width="22" height="10" rx="1.5" fill="#2563eb"/>
+  <text x="176" y="446" class="val" style="font-size:5.6px;fill:#0f172a">Z2= 5.3% | Z3=56.0% | RARE=33.3%</text>
+  <text x="38" y="476" class="note" style="font-size:5.8px">Zodiac 12m Solar Decl vs C4/(C4+C5): r=+0.095 (p=0.77 NULL) -&gt; Solstice lives 100% in Wrappers!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.2px">C. Exp1012: Stars Line Code Strings &amp; 1-Slot Minimal Pairs</text>
+  <text x="482" y="114" class="note" style="font-size:6.1px">Whole-line repeat: 2.16% vs null 1.60% (p=0.23 NULL) | Trigram H z=-10.3 (p=0.0050)</text>
+  <text x="482" y="138" class="val" style="font-size:6.7px;fill:#0f172a">Top-6 Minimal 1-Slot Class Swaps (n=15,137 frames):</text>
+  <text x="486" y="158" class="axis" style="font-size:6.0px">C4&lt;-&gt;C5</text>
+  <rect x="572" y="148" width="136" height="11" rx="2" fill="#dc2626"/>
+  <text x="714" y="158" class="val" style="font-size:5.8px;fill:#0f172a">4,904 pairs</text>
+  <text x="486" y="182" class="axis" style="font-size:6.0px">C4&lt;-&gt;C4</text>
+  <rect x="572" y="172" width="63" height="11" rx="2" fill="#16a34a"/>
+  <text x="641" y="182" class="val" style="font-size:5.8px;fill:#0f172a">2,293 pairs</text>
+  <text x="486" y="206" class="axis" style="font-size:6.0px">C4&lt;-&gt;RARE</text>
+  <rect x="572" y="196" width="57" height="11" rx="2" fill="#2563eb"/>
+  <text x="635" y="206" class="val" style="font-size:5.8px;fill:#0f172a">2,058 pairs</text>
+  <text x="486" y="230" class="axis" style="font-size:6.0px">C5&lt;-&gt;C5</text>
+  <rect x="572" y="220" width="54" height="11" rx="2" fill="#16a34a"/>
+  <text x="632" y="230" class="val" style="font-size:5.8px;fill:#0f172a">1,941 pairs</text>
+  <text x="486" y="254" class="axis" style="font-size:6.0px">C5&lt;-&gt;RARE</text>
+  <rect x="572" y="244" width="47" height="11" rx="2" fill="#2563eb"/>
+  <text x="625" y="254" class="val" style="font-size:5.8px;fill:#0f172a">1,692 pairs</text>
+  <text x="486" y="278" class="axis" style="font-size:6.0px">C1&lt;-&gt;C4</text>
+  <rect x="572" y="268" width="12" height="11" rx="2" fill="#2563eb"/>
+  <text x="590" y="278" class="val" style="font-size:5.8px;fill:#0f172a">431 pairs</text>
+  <line x1="482" y1="300" x2="882" y2="300" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="322" class="val" style="font-size:6.8px;fill:#0f172a">Top-6 Exact Stem Minimal Swaps &amp; Wrapper Switching:</text>
+  <text x="486" y="340" class="axis" style="font-size:5.9px;fill:#0f172a">• a&lt;-&gt;e (577), a&lt;-&gt;l (354), a&lt;-&gt;d (336), d&lt;-&gt;e (315), a&lt;-&gt;i (285), e&lt;-&gt;l (274)</text>
+  <text x="486" y="358" class="axis" style="font-size:6.0px;fill:#0f172a">• Top Class Trigrams: C4-C4-C4 (503), C5-C4-C4 (305), C5-C5-C5 (289)</text>
+  <text x="486" y="376" class="val" style="font-size:6.2px;fill:#16a34a">• Same-Frame + Same-Stem Wrapper Switch: 86.3% (1311 pairs)!</text>
+  <text x="486" y="394" class="axis" style="font-size:6.0px;fill:#0f172a">• Verdict: MS 408 does NOT stamp canned line formulas — it varies</text>
+  <text x="486" y="410" class="axis" style="font-size:6.0px;fill:#0f172a">  independent Stem (C4/C5 runs) &amp; Wrapper dials continuously!</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,012 experiments).</text>
+  <text x="28" y="505" class="note">v15.203.0 (Exp1010-1012, Fig. 323 — 1,010-Exp Milestone): C4/C5 Matrix, 6-Label + Zodiac Atlas &amp; Stars Minimal Pairs.</text>
+</svg>

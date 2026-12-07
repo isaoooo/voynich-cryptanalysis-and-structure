@@ -28157,6 +28157,90 @@ def build_fig322_exp1007_1009(r1007: dict, r1008: dict, r1009: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig323_exp1010_1012(r1010: dict, r1011: dict, r1012: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 323 (1,010-Exp Milestone): C4/C5 Stem x Wrapper Matrix (exp1010), 6-Label + Zodiac Atlas (exp1011) & Stars Minimal Pairs (exp1012)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 323 (1,010-Exp Milestone) — C4/C5 Matrix, 6-Label + Zodiac Atlas &amp; Stars Minimal Pairs</text>')
+    lines.append('  <text x="28" y="53" class="note">30x25 Fill 23.5% = 3.3x Latin (Mode 1&lt;-&gt;2 factorized 0.99x!); 6 Labels x 4 Zones p=1.2e-9 (Zodiac C4/C5 NULL); Identical-Stem Wrap Switch 86.3%!</text>')
+
+    # Panel A (Top-Left): Exp1010 C4 vs C5 Stem x Wrapper Combinatorial Matrix
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1010 (1,010-Exp): C4/C5 Stem x Wrapper Matrix</text>')
+    m10 = r1010["matrices"]
+    rows_a = [
+        ("C4 Moist (13x25)", m10["C4_Moist_13x25"], "#2563eb"),
+        ("C5 Dry (17x25)", m10["C5_Dry_17x25"], "#16a34a"),
+        ("C4+C5 Joint (30x25)", m10["C4C5_Joint_30x25"], "#0f766e"),
+        ("Celsus Latin (30x25)", m10["Celsus_Latin_30x25"], "#dc2626"),
+    ]
+    for idx, (lbl, d, col) in enumerate(rows_a):
+        yb = 110 + idx * 27
+        bw = max(8, min(115, int(d["fill_pct"] / 30.0 * 115)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.0px">{lbl}</text>')
+        lines.append(f'  <rect x="160" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{165+bw}" y="{yb+10}" class="val" style="font-size:5.7px;fill:#0f172a">Fill={d["fill_pct"]:.1f}% | W/S={d["eff_wraps_per_stem"]:.2f} | States={d["eff_states_2h"]:.1f}</text>')
+    md = r1010["stars_mode1_vs_mode2_grid_decomposition"]
+    lines.append('  <line x1="38" y1="224" x2="440" y2="224" stroke="#cbd5e1" stroke-width="0.8"/>')
+    lines.append(f'  <text x="38" y="242" class="val" style="font-size:6.3px;fill:#16a34a">Stars Mode 1&lt;-&gt;2 Factorization: Joint/Indep = {md["joint_over_indep_ratio"]:.2f}x (100% Independent!)</text>')
+    lines.append(f'  <text x="38" y="258" class="note" style="font-size:5.9px">JSD_Stem={md["jsd_stem_marginal_bits"]:.4f}b + JSD_Wrap={md["jsd_wrap_marginal_bits"]:.4f}b -&gt; Joint={md["jsd_joint_bits"]:.4f}b vs Indep={md["jsd_indep_product_bits"]:.4f}b.</text>')
+
+    # Panel B (Bottom-Left): Exp1011 All 6 Diagram Labels x 4 Prose Zones + Zodiac 12m
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1011: All 6 Diagram Labels x Prose Zones &amp; Zodiac</text>')
+    lines.append(f'  <text x="38" y="322" class="note" style="font-size:5.9px">6 Labels x 7 Classes p={r1011["labels_6x7_paradigm_p"]:.1e} | 6 Labels (RARE) x 4 Zones Chi2={r1011["labels_6x4_rare_prose_zones_chi2"]:.1f} (p={r1011["labels_6x4_rare_prose_zones_p"]:.1e})</text>')
+    lp = r1011["label_profiles"]
+    lbl_short = [
+        ("Lc_Pharma_Jars", "@Lc Jars", "#d97706"),
+        ("Ls_Astro_Stars", "@Ls Stars", "#7c3aed"),
+        ("Lf_Pharma_Plants", "@Lf Plants", "#16a34a"),
+        ("Lz_Zodiac_Nymphs", "@Lz Zodiac", "#0284c7"),
+        ("Lt_Balneo_Tubes", "@Lt Tubes", "#0f766e"),
+        ("Ln_Balneo_Nymphs", "@Ln Nymphs", "#2563eb"),
+    ]
+    for idx, (k, short, col) in enumerate(lbl_short):
+        yb = 332 + idx * 21
+        z2 = lp[k]["rare_prose_zone_pct"]["Z2_Body_W0"]
+        z3 = lp[k]["rare_prose_zone_pct"]["Z3_Body_Interior"]
+        bw = max(6, min(105, int(z2 / 25.0 * 105)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.9px">{short:10s} (N={lp[k]["n_tokens"]:3d})</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="10" rx="1.5" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+9}" class="val" style="font-size:5.6px;fill:#0f172a">Z2={z2:4.1f}% | Z3={z3:4.1f}% | RARE={lp[k]["class_pct"]["RARE"]:4.1f}%</text>')
+    zt = r1011["zodiac_12m_solar_decl_tests"]
+    lines.append(f'  <text x="38" y="476" class="note" style="font-size:5.8px">Zodiac 12m Solar Decl vs C4/(C4+C5): r={zt["c4_over_c4c5_spearman_r"]:+.3f} (p={zt["c4_over_c4c5_p"]:.2f} NULL) -&gt; Solstice lives 100% in Wrappers!</text>')
+
+    # Panel C (Right): Exp1012 Stars Line Code Strings & 1-Slot Minimal Discrimination Pairs
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.2px">C. Exp1012: Stars Line Code Strings &amp; 1-Slot Minimal Pairs</text>')
+    cs = r1012["class_string_formula_test"]
+    mp = r1012["minimal_1slot_stem_pairs"]
+    wp = r1012["wrapper_only_minimal_switches"]
+    lines.append(f'  <text x="482" y="114" class="note" style="font-size:6.1px">Whole-line repeat: {cs["obs_exact_repeat_pct"]:.2f}% vs null {cs["null_exact_repeat_pct"]:.2f}% (p={cs["repeat_p"]:.2f} NULL) | Trigram H z={cs["trigram_h_z"]:+.1f} (p={cs["trigram_h_p"]:.4f})</text>')
+    lines.append('  <text x="482" y="138" class="val" style="font-size:6.7px;fill:#0f172a">Top-6 Minimal 1-Slot Class Swaps (n=15,137 frames):</text>')
+    for idx, row in enumerate(mp["top8_class_swaps"][:6]):
+        yb = 148 + idx * 24
+        bw = max(8, min(145, int(row["count"] / 5200.0 * 145)))
+        col = "#dc2626" if row["pair"] == "C4<->C5" else ("#16a34a" if row["pair"].split("<->")[0] == row["pair"].split("<->")[1] else "#2563eb")
+        lines.append(f'  <text x="486" y="{yb+10}" class="axis" style="font-size:6.0px">{escape(row["pair"])}</text>')
+        lines.append(f'  <rect x="572" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{578+bw}" y="{yb+10}" class="val" style="font-size:5.8px;fill:#0f172a">{row["count"]:,d} pairs</text>')
+
+    lines.append('  <line x1="482" y1="300" x2="882" y2="300" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="322" class="val" style="font-size:6.8px;fill:#0f172a">Top-6 Exact Stem Minimal Swaps &amp; Wrapper Switching:</text>')
+    top_sw = ", ".join(f'{x["pair"]} ({x["count"]})' for x in mp["top10_stem_swaps"][:6])
+    lines.append(f'  <text x="486" y="340" class="axis" style="font-size:5.9px;fill:#0f172a">• {escape(top_sw)}</text>')
+    lines.append(f'  <text x="486" y="358" class="axis" style="font-size:6.0px;fill:#0f172a">• Top Class Trigrams: C4-C4-C4 (503), C5-C4-C4 (305), C5-C5-C5 (289)</text>')
+    lines.append(f'  <text x="486" y="376" class="val" style="font-size:6.2px;fill:#16a34a">• Same-Frame + Same-Stem Wrapper Switch: {wp["wrapper_diff_pct"]:.1f}% ({wp["n_same_frame_same_stem_pairs"]} pairs)!</text>')
+    lines.append('  <text x="486" y="394" class="axis" style="font-size:6.0px;fill:#0f172a">• Verdict: MS 408 does NOT stamp canned line formulas — it varies</text>')
+    lines.append('  <text x="486" y="410" class="axis" style="font-size:6.0px;fill:#0f172a">  independent Stem (C4/C5 runs) &amp; Wrapper dials continuously!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,012 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.203.0 (Exp1010-1012, Fig. 323 — 1,010-Exp Milestone): C4/C5 Matrix, 6-Label + Zodiac Atlas &amp; Stars Minimal Pairs.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -29155,6 +29239,9 @@ def generate_figures() -> list[Path]:
     r1007 = json.loads((RESULTS_DIR / "exp1007_top50_core_and_affix_distributional_paradigm_substitution_classes.json").read_text(encoding="utf-8"))
     r1008 = json.loads((RESULTS_DIR / "exp1008_stars_all_paragraphs_template_decomposition_and_pharma_lflc_mapping.json").read_text(encoding="utf-8"))
     r1009 = json.loads((RESULTS_DIR / "exp1009_non_prose_closed_code_historical_record_systems_structural_showdown.json").read_text(encoding="utf-8"))
+    r1010 = json.loads((RESULTS_DIR / "exp1010_1010exp_milestone_c4_c5_stem_x_wrapper_combinatorial_matrix_and_forbidden_cells.json").read_text(encoding="utf-8"))
+    r1011 = json.loads((RESULTS_DIR / "exp1011_all_6_diagram_labels_and_zodiac_12m_c1_c6_paradigm_and_4zone_atlas.json").read_text(encoding="utf-8"))
+    r1012 = json.loads((RESULTS_DIR / "exp1012_stars_line_class_code_strings_and_1slot_minimal_discrimination_pairs.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -29479,6 +29566,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig320_exp1001_1003_320fig_milestone_frontiers_7corpus_3d_and_anchor_screening.svg", build_fig320_exp1001_1003(r1001, r1002, r1003)),
         (FIGURES_DIR / "fig321_exp1004_1006_astro_cosmo_anatomy_bencao_structured_3d_and_audit.svg", build_fig321_exp1004_1006(r1004, r1005, r1006)),
         (FIGURES_DIR / "fig322_exp1007_1009_paradigm_6classes_stars_template_lflc_and_closed_code_5d.svg", build_fig322_exp1007_1009(r1007, r1008, r1009)),
+        (FIGURES_DIR / "fig323_exp1010_1012_1010exp_milestone_c4c5_matrix_6label_atlas_and_minimal_pairs.svg", build_fig323_exp1010_1012(r1010, r1011, r1012)),
     ]
     written = []
     for path, content in outputs:

@@ -1025,6 +1025,9 @@ from exp1006_post_1000_full_archive_integrity_and_viewer_sync_audit import run_e
 from exp1007_top50_core_and_affix_distributional_paradigm_substitution_classes import run_exp1007
 from exp1008_stars_all_paragraphs_template_decomposition_and_pharma_lflc_mapping import run_exp1008
 from exp1009_non_prose_closed_code_historical_record_systems_structural_showdown import run_exp1009
+from exp1010_1010exp_milestone_c4_c5_stem_x_wrapper_combinatorial_matrix_and_forbidden_cells import run_exp1010
+from exp1011_all_6_diagram_labels_and_zodiac_12m_c1_c6_paradigm_and_4zone_atlas import run_exp1011
+from exp1012_stars_line_class_code_strings_and_1slot_minimal_discrimination_pairs import run_exp1012
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2061,6 +2064,9 @@ def main():
     r1007 = run_exp1007()
     r1008 = run_exp1008()
     r1009 = run_exp1009()
+    r1010 = run_exp1010()
+    r1011 = run_exp1011()
+    r1012 = run_exp1012()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3280,6 +3286,9 @@ def main():
             "exp1007_paradigm_opt_k": r1007["optimal_k"],
             "exp1008_pharma_lc_w0_p": r1008["pharma_lf_vs_lc_4zone_mapping"]["by_zone"]["Z2_Body_W0"]["fisher_p"],
             "exp1009_llullian_d5d": r1009["ranked_systems"][1]["d_5d"],
+            "exp1010_c4c5_fill_pct": r1010["matrices"]["C4C5_Joint_30x25"]["fill_pct"],
+            "exp1011_6labels_4zones_p": r1011["labels_6x4_rare_prose_zones_p"],
+            "exp1012_same_stem_wrap_switch_pct": r1012["wrapper_only_minimal_switches"]["wrapper_diff_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

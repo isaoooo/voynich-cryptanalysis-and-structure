@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1009,
-  "n_edges": 1525,
+  "n_nodes": 1012,
+  "n_edges": 1530,
   "status_counts": {
     "refuted": 48,
-    "supported": 859,
+    "supported": 862,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1178,
+    "derived_from": 1183,
     "refutes": 22,
     "synthesizes": 271,
     "narrows": 54
@@ -34463,6 +34463,11 @@
           "exp_id": "Exp1008",
           "exp_num": 1008,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1010",
+          "exp_num": 1010,
+          "relation": "derived_from"
         }
       ]
     },
@@ -34489,7 +34494,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1011",
+          "exp_num": 1011,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1012",
+          "exp_num": 1012,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1009",
@@ -34510,6 +34526,97 @@
         {
           "exp_id": "Exp1005",
           "exp_num": 1005,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1010",
+          "exp_num": 1010,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1012",
+          "exp_num": 1012,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1010",
+      "exp_num": 1010,
+      "title": "Exp1010_1010Exp_Milestone_C4_C5_Stem_x_Wrapper_Combinatorial_Matrix",
+      "headline": "Exp1010 (1,010-Experiment Milestone — Layer-4 Pivot Phase 2) Complete Stem x Wrapper Combinatorial Matrix & Forbidden-Cell Anatomy of Core Classes C4 vs C5.",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 323",
+      "script": "src/exp1010_1010exp_milestone_c4_c5_stem_x_wrapper_combinatorial_matrix_and_forbidden_cells.py",
+      "parents": [
+        {
+          "exp_id": "Exp1007",
+          "exp_num": 1007,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1009",
+          "exp_num": 1009,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1011",
+      "exp_num": 1011,
+      "title": "Exp1011_All_6_Diagram_Labels_and_Zodiac_12m_C1_C6_and_4Zone_Atlas",
+      "headline": "Exp1011 (Layer-4 Pivot Phase 2) All 6 Physical Diagram Label Classes & Zodiac 12-Month Solar Declination Mapped onto",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 323",
+      "script": "src/exp1011_all_6_diagram_labels_and_zodiac_12m_c1_c6_paradigm_and_4zone_atlas.py",
+      "parents": [
+        {
+          "exp_id": "Exp1008",
+          "exp_num": 1008,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1012",
+      "exp_num": 1012,
+      "title": "Exp1012_Stars_Line_Class_Code_Strings_and_1Slot_Minimal_Discrimination_Pairs",
+      "headline": "Exp1012 (Layer-4 Pivot Phase 2) Stars Line-Level Paradigm Code Strings & 1-Slot Minimal Discrimination Pairs.",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 323",
+      "script": "src/exp1012_stars_line_class_code_strings_and_1slot_minimal_discrimination_pairs.py",
+      "parents": [
+        {
+          "exp_id": "Exp1008",
+          "exp_num": 1008,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1009",
+          "exp_num": 1009,
           "relation": "derived_from"
         }
       ],
@@ -48241,6 +48348,51 @@
       "relation": "derived_from",
       "note": "[Layer-4 Pivot] Stars 292-paragraph 4-zone template (Chi2=1699.5, V=0.221: C3 Header -> C1 W0 -> C4/C5 Interior -> C6 Wlast) + Pharma @Lc Jars -> Z2 Body W0 (OR=3.45, p=1.2e-5) vs @Lf Plants -> Z3 Interior (OR=1.64, p=0.023)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1007",
+      "target": "Exp1010",
+      "source_num": 1007,
+      "target_num": 1010,
+      "relation": "derived_from",
+      "note": "[1,010-Exp Milestone] C4+C5 30x25 Stem x Wrapper combinatorial matrix: Fill=23.5% (3.3x Celsus 7.1%), EffW/S=4.70 (3.7x Celsus 1.26), 151 forbidden cells, and Stars Mode 1<->2 shift is 100% factorized (Joint/Indep=0.99x)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1008",
+      "target": "Exp1011",
+      "source_num": 1008,
+      "target_num": 1011,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] All 6 diagram labels map onto C1-C6 (Chi2=59.4, p=1.09e-3) & 4 prose zones (Chi2=73.2, p=1.21e-9: @Lc 21.2% & @Ls 18.9% -> Z2 W0 vs @Ln/@Lz/@Lf -> Z3 Interior), while Zodiac 12m C4/C5 is NULL (p=0.77 -> Solstice lives 100% in wrappers)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1008",
+      "target": "Exp1012",
+      "source_num": 1008,
+      "target_num": 1012,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Stars body lines show NULL whole-line class repeat (p=0.23) yet strong class-trigram run clustering (z=-10.3, p=0.005: C4-C4-C4 #1), C4<->C5 (a<->e) #1 minimal swap, and 86.3% wrapper switching inside identical 3-stem frames",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1009",
+      "target": "Exp1010",
+      "source_num": 1009,
+      "target_num": 1010,
+      "relation": "derived_from",
+      "note": "Cited in Exp1010 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1009",
+      "target": "Exp1012",
+      "source_num": 1009,
+      "target_num": 1012,
+      "relation": "derived_from",
+      "note": "Cited in Exp1012 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }
