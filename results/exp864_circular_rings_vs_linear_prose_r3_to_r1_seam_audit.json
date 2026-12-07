@@ -1,0 +1,70 @@
+{
+  "experiment": "Exp864_Circular_Rings_vs_Linear_Prose_R3_to_R1_Seam_Audit",
+  "groups": {
+    "00_ALL_Circular_Rings": {
+      "n_rings": 65,
+      "n_tok": 1812,
+      "exact_pct": 71.6,
+      "lev1_pct": 92.2,
+      "with_2part_pct": 96.9,
+      "within_ring_seam_pmi": 0.0805,
+      "within_ring_seam_z": 11.71,
+      "within_ring_seam_p": 0.002,
+      "closure_last_to_first_pmi": -0.1456,
+      "closure_z": -0.13,
+      "closure_p": 0.5669
+    },
+    "01_Astro_f67_70_Rings": {
+      "n_rings": 11,
+      "n_tok": 339,
+      "exact_pct": 70.5,
+      "lev1_pct": 89.4,
+      "with_2part_pct": 95.3,
+      "within_ring_seam_pmi": 0.0165,
+      "within_ring_seam_z": 3.8,
+      "within_ring_seam_p": 0.002,
+      "closure_last_to_first_pmi": -0.2117,
+      "closure_z": -0.27,
+      "closure_p": 0.6327
+    },
+    "02_Lunar_f68_69_Rings": {
+      "n_rings": 14,
+      "n_tok": 357,
+      "exact_pct": 73.9,
+      "lev1_pct": 93.6,
+      "with_2part_pct": 96.9,
+      "within_ring_seam_pmi": -0.0395,
+      "within_ring_seam_z": 2.81,
+      "within_ring_seam_p": 0.002,
+      "closure_last_to_first_pmi": -0.143,
+      "closure_z": -0.14,
+      "closure_p": 0.5689
+    },
+    "03_Zodiac_Rings": {
+      "n_rings": 36,
+      "n_tok": 947,
+      "exact_pct": 69.9,
+      "lev1_pct": 91.8,
+      "with_2part_pct": 97.1,
+      "within_ring_seam_pmi": 0.099,
+      "within_ring_seam_z": 11.01,
+      "within_ring_seam_p": 0.002,
+      "closure_last_to_first_pmi": -0.1297,
+      "closure_z": 0.27,
+      "closure_p": 0.3912
+    },
+    "04_Cosmo_f57v_Rings": {
+      "n_rings": 4,
+      "n_tok": 169,
+      "exact_pct": 78.7,
+      "lev1_pct": 97.6,
+      "with_2part_pct": 98.8,
+      "within_ring_seam_pmi": 0.3551,
+      "within_ring_seam_z": 3.1,
+      "within_ring_seam_p": 0.002,
+      "closure_last_to_first_pmi": -0.1165,
+      "closure_z": -1.44,
+      "closure_p": 0.9082
+    }
+  }
+}

@@ -795,6 +795,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r858 = load("exp858_18x18_r3_to_r1_seam_domino_matrix_cross_scribe_universality.json")
     r860 = load("exp860_860exp_milestone_v5_plus_18x18_seam_unified_simulation.json")
     r861 = load("exp861_within_section_page_by_page_d2_driver_audit_herbalA_and_balneo.json")
+    r863 = load("exp863_v5_plus_seam_blind_even_mdl_compression_audit.json")
+    r864 = load("exp864_circular_rings_vs_linear_prose_r3_to_r1_seam_audit.json")
+    r865 = load("exp865_865exp_milestone_4transcriber_zl_it_fg_cd_volvelle_and_seam_replication.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2299,6 +2302,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp860_v5_plus_seam_wrap_reset_null", "null_control", float(r860["models"]["V5_Concentric_PlusSeam"]["seam_wrap_p"])),
         ("exp860_v5_noseam_inline_null", "null_control", float(r860["models"]["V5_Concentric_NoSeam"]["seam_inline_p"])),
         ("exp861_within_section_d2_layout_min_fdr_null", "null_control", float(r861["min_bh_fdr_q"])),
+        ("exp863_m2_seam_vs_m1_volvelle_blind_even_wilcoxon", "positive_claim", float(r863["quire_tests"]["m2_beats_m1_wilcoxon_p"])),
+        ("exp864_all_circular_rings_zeroshot_seam_perm", "positive_claim", float(r864["groups"]["00_ALL_Circular_Rings"]["within_ring_seam_p"])),
+        ("exp864_circular_rings_closure_last_to_first_null", "null_control", float(r864["groups"]["00_ALL_Circular_Rings"]["closure_p"])),
+        ("exp865_fg2a_fsg_non_eva_seam_inline_perm", "positive_claim", float(r865["transcribers"]["FG2a_FSG"]["seam_inline_p"])),
+        ("exp865_cd2a_currier_non_eva_seam_inline_perm", "positive_claim", float(r865["transcribers"]["CD2a_Currier"]["seam_inline_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -24415,6 +24415,84 @@ def build_fig273_exp860_862(r860: dict, r861: dict, r862: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig274_exp863_865(r863: dict, r864: dict, r865: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 274 (865-Experiment Milestone): Blind Even-Quire MDL Advantage of 108-Slot Volvelle (Exp863), Circular Rings Zero-Shot Seam Transfer (Exp864) & 4-Transcriber 3-Alphabet Replication (Exp865)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 274 (865-Exp Milestone) — Volvelle MDL +12.6kb (Exp863), Circular Rings Seam (Exp864) &amp; 4-Transcriber Replication (Exp865)</text>')
+    lines.append('  <text x="28" y="53" class="note">108-Volvelle saves +12,567 MDL bits vs Flat Lexicon; ALL 4/4 Circular Ring groups obey prose R3-&gt;R1 seam (z=+11.7); FSG (97.3%) &amp; Currier (96.1%) BEAT EVA!</text>')
+
+    # Panel A (Top-Left): Exp863 Blind Even-Quire MDL Compression Audit
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp863: Blind Even-Quire MDL Compression (N=17,938)</text>')
+    ax0 = 152.0
+    m63 = r863["models"]
+    a_rows = [
+        ("M0 Flat Lexicon", 100.0, f"MDL=284.4kb (k=3,984 params, Raw 14.30 b/w)", "#dc2626"),
+        ("M1 108-Volvelle", 86.0, f"MDL=271.9kb (k=1,086, NET SAVED +12,567b!)", "#059669"),
+        ("M2 Volv + Seam", 87.0, f"MDL=272.5kb (+11,984b vs M0; beats M1 7/7q!)", "#0284c7"),
+        ("Seam 7/7 Quires", 95.0, f"M2 < M1 raw CE on 7/7 blind Even quires (p=0.0078)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 30
+        bw = min(max((rv / 100.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.7px;fill:#059669">3.67x fewer parameters save +12,567 net MDL bits on blind Even quires!</text>')
+
+    # Panel B (Bottom-Left): Exp864 Circular Rings Zero-Shot 108-Volvelle & Seam Transfer
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp864: Circular Rings Zero-Shot Prose Seam Transfer</text>')
+    bx0 = 152.0
+    g64 = r864["groups"]
+    b_rows = [
+        ("ALL 65 Rings", g64["00_ALL_Circular_Rings"]["with_2part_pct"], f"<=L1 92.2% +2P 96.9% | Seam z=+11.71 (p=0.002)!", "#059669"),
+        ("Zodiac (36r)", g64["03_Zodiac_Rings"]["with_2part_pct"], f"<=L1 91.8% +2P 97.1% | Seam z=+11.01 (p=0.002)", "#0284c7"),
+        ("Astro &amp; Lunar", g64["02_Lunar_f68_69_Rings"]["with_2part_pct"], f"Astro z=+3.80 | Lunar z=+2.81 (both p=0.002)", "#0284c7"),
+        ("f57v (4r)", g64["04_Cosmo_f57v_Rings"]["with_2part_pct"], f"<=L1 97.6% +2P 98.8% | Seam z=+3.10 (p=0.002)", "#7c3aed"),
+        ("Ring Closure", 10.0, f"Last->First closure z=-0.13 (p=0.57 NULL — open!)", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((rv / 100.0) * 76.0, 8.0), 76.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.7px;fill:#0284c7">4/4 Circular Ring groups obey linear prose R3-&gt;R1 seam &amp; 108-slot wheel!</text>')
+
+    # Panel C (Right): Exp865 4-Transcriber 3-Alphabet Independent Replication
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp865 (865-Exp Milestone): 4-Transcriber 3-Alphabet Proof</text>')
+    cx0 = 588.0
+    t65 = r865["transcribers"]
+    c_rows = [
+        ("ZL3b (EVA)", t65["ZL3b_EVA"]["blind_even_lev1_pct"], f"<=L1=93.9% | top72=78.9% | MIr=0.20 | z=+240 (8.0%)", "#059669"),
+        ("IT2a (EVA)", t65["IT2a_EVA"]["blind_even_lev1_pct"], f"<=L1=94.1% | top72=78.1% | MIr=0.20 | z=+252 (7.6%)", "#059669"),
+        ("FG2a (FSG!)", t65["FG2a_FSG"]["blind_even_lev1_pct"], f"<=L1=97.3% | top72=84.3% | MIr=0.23 | z=+236 (11.6%)", "#0284c7"),
+        ("CD2a (Cur!)", t65["CD2a_Currier"]["blind_even_lev1_pct"], f"<=L1=96.1% | top72=83.9% | MIr=0.23 | z=+85 (27.5%)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 118 + idx * 42
+        bw = min(max((rv / 100.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="296" x2="882" y2="296" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="322" class="subtitle" style="font-size:8.6px">Zero-EVA-Artifact Verification Verdict:</text>')
+    lines.append('  <text x="482" y="348" class="val" style="font-size:7.1px;fill:#0284c7">• Non-EVA FSG (1940s-60s) &amp; Currier (1970s) BEAT EVA:</text>')
+    lines.append('  <text x="482" y="366" class="axis" style="font-size:7.1px;fill:#1e293b">  97.28% &amp; 96.12% &lt;=L1 (top-72 = 84.3% / 83.9%, H2 = 6.2b)!</text>')
+    lines.append('  <text x="482" y="390" class="val" style="font-size:7.1px;fill:#059669">• Concentric MI Ratio (0.20-0.23) &amp; Seam Domino (z=+85..+252)</text>')
+    lines.append('  <text x="482" y="408" class="axis" style="font-size:7.1px;fill:#1e293b">  replicate across ALL 4 historical transliterations &amp; 3 alphabets.</text>')
+    lines.append('  <text x="482" y="436" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer 4 remains 0% (0 historical plaintext words claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.154.0 (865-Exp Milestone, Exp863-865): +12.6kb MDL win, 4/4 circular ring seam (z=+11.7) &amp; 4-transcriber 3-alphabet proof.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -25266,6 +25344,9 @@ def generate_figures() -> list[Path]:
     r860 = json.loads((RESULTS_DIR / "exp860_860exp_milestone_v5_plus_18x18_seam_unified_simulation.json").read_text(encoding="utf-8"))
     r861 = json.loads((RESULTS_DIR / "exp861_within_section_page_by_page_d2_driver_audit_herbalA_and_balneo.json").read_text(encoding="utf-8"))
     r862 = json.loads((RESULTS_DIR / "exp862_1500test_grand_milestone_cross_family_fdr_and_epistemic_audit.json").read_text(encoding="utf-8"))
+    r863 = json.loads((RESULTS_DIR / "exp863_v5_plus_seam_blind_even_mdl_compression_audit.json").read_text(encoding="utf-8"))
+    r864 = json.loads((RESULTS_DIR / "exp864_circular_rings_vs_linear_prose_r3_to_r1_seam_audit.json").read_text(encoding="utf-8"))
+    r865 = json.loads((RESULTS_DIR / "exp865_865exp_milestone_4transcriber_zl_it_fg_cd_volvelle_and_seam_replication.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -25541,6 +25622,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig271_exp854_856_855exp_milestone_3x3_domino_4quad_outliers_and_crib_power.svg", build_fig271_exp854_856(r854, r855, r856)),
         (FIGURES_DIR / "fig272_exp857_859_rv_dial_lock_cross_scribe_18x18_seam_and_6folio_parse.svg", build_fig272_exp857_859(r857, r858, r859)),
         (FIGURES_DIR / "fig273_exp860_862_860exp_1500test_grand_milestone_v5_seam_d2_null_and_fdr_audit.svg", build_fig273_exp860_862(r860, r861, r862)),
+        (FIGURES_DIR / "fig274_exp863_865_865exp_milestone_mdl_circular_seam_and_4transcribers.svg", build_fig274_exp863_865(r863, r864, r865)),
     ]
     written = []
     for path, content in outputs:

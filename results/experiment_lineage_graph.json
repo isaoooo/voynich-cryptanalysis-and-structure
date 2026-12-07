@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 862,
-  "n_edges": 1279,
+  "n_nodes": 865,
+  "n_edges": 1283,
   "status_counts": {
     "refuted": 44,
-    "supported": 718,
+    "supported": 721,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 998,
+    "derived_from": 1001,
     "refutes": 19,
-    "synthesizes": 223,
+    "synthesizes": 224,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -29139,6 +29139,11 @@
           "exp_id": "Exp860",
           "exp_num": 860,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp864",
+          "exp_num": 864,
+          "relation": "derived_from"
         }
       ]
     },
@@ -29201,6 +29206,21 @@
           "exp_id": "Exp862",
           "exp_num": 862,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp863",
+          "exp_num": 863,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp864",
+          "exp_num": 864,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp865",
+          "exp_num": 865,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -29262,6 +29282,81 @@
           "exp_id": "Exp861",
           "exp_num": 861,
           "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp863",
+      "exp_num": 863,
+      "title": "Exp863_V5_Plus_Seam_Blind_Even_MDL_Compression_Audit",
+      "headline": "Exp863 (Solid 1 — Track B): Blind Even-Quire Minimum Description Length (MDL) Compression Audit of the 1-Sheet 108-Slot Volvelle + 18x18 Seam vs Flat Lexicon",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 274",
+      "script": "src/exp863_v5_plus_seam_blind_even_mdl_compression_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp860",
+          "exp_num": 860,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp864",
+      "exp_num": 864,
+      "title": "Exp864_Circular_Rings_vs_Linear_Prose_R3_to_R1_Seam_Audit",
+      "headline": "Exp864 (Solid 2 — Track A): Do Circular Diagram Rings (@Cc/@Cr on Astro, Zodiac, and f57v) Obey the Exact Same 108-Slot Volvelle & 18x18 R3->R1 Seam",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 274",
+      "script": "src/exp864_circular_rings_vs_linear_prose_r3_to_r1_seam_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp858",
+          "exp_num": 858,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp860",
+          "exp_num": 860,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp865",
+      "exp_num": 865,
+      "title": "Exp865_865Exp_Milestone_4Transcriber_ZL_IT_FG_CD_Volvelle_and_Seam_Replication",
+      "headline": "Exp865 (Core Bet — 865-Experiment Milestone, Track B) 4-Transcriber, 3-Alphabet Independent Replication of the K*=108 Concentric",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 274",
+      "script": "src/exp865_865exp_milestone_4transcriber_zl_it_fg_cd_volvelle_and_seam_replication.py",
+      "parents": [
+        {
+          "exp_id": "Exp860",
+          "exp_num": 860,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -40762,12 +40857,48 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp858",
+      "target": "Exp864",
+      "source_num": 858,
+      "target_num": 864,
+      "relation": "derived_from",
+      "note": "Zero-shot transfer of prose-only 108-slot wheel & R3->R1 seam to ALL 65 Circular Rings (1,812 tokens): <=L1=92.2%, +2P=96.9%, Within-Ring Seam z=+11.71 (p=0.0020 across 4/4 groups; f57v 98.8%; closure NULL z=-0.13)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp860",
       "target": "Exp862",
       "source_num": 860,
       "target_num": 862,
       "relation": "synthesizes",
       "note": "1,500-Test Grand Milestone cross-family FDR & epistemic audit: 1,502 primary tests (1,067 positive + 435 honest nulls) with 96.8-100.0% Global BH-FDR survival across ALL 5 families (97.84% overall, 98.13% family, 20/20 Frozen Core; 0 plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp860",
+      "target": "Exp863",
+      "source_num": 860,
+      "target_num": 863,
+      "relation": "derived_from",
+      "note": "Blind Even-quire MDL compression audit: 108-slot volvelle (3.67x fewer params) saves +12,567.1 net MDL bits vs Flat Lexicon; M2+Seam beats M1 raw CE on 7/7 Even quires (Wilcoxon p=0.0078)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp860",
+      "target": "Exp864",
+      "source_num": 860,
+      "target_num": 864,
+      "relation": "derived_from",
+      "note": "Cited in Exp864 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp860",
+      "target": "Exp865",
+      "source_num": 860,
+      "target_num": 865,
+      "relation": "synthesizes",
+      "note": "865-Exp Milestone 4-transcriber 3-alphabet replication (ZL, IT, FG-FSG, CD-Currier): non-EVA FSG (97.28% <=L1, top-72=84.3%, z=+235.8) & Currier (96.12%, top-72=83.9%, z=+84.7) BEAT EVA, refuting EVA artifacts",
       "evidence_source": "curated"
     },
     {

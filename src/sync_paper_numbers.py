@@ -740,6 +740,9 @@ def sync_paper_numbers() -> Path:
     r860 = load("exp860_860exp_milestone_v5_plus_18x18_seam_unified_simulation.json")
     r861 = load("exp861_within_section_page_by_page_d2_driver_audit_herbalA_and_balneo.json")
     r862 = load("exp862_1500test_grand_milestone_cross_family_fdr_and_epistemic_audit.json")
+    r863 = load("exp863_v5_plus_seam_blind_even_mdl_compression_audit.json")
+    r864 = load("exp864_circular_rings_vs_linear_prose_r3_to_r1_seam_audit.json")
+    r865 = load("exp865_865exp_milestone_4transcriber_zl_it_fg_cd_volvelle_and_seam_replication.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1647,6 +1650,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightSixZeroPass}}{{{r860['v5_plus_seam_pass_of_5']}}}",
         f"\\newcommand{{\\ExpEightSixOneFdr}}{{{r861['n_bh_fdr_survivors']}}}",
         f"\\newcommand{{\\ExpEightSixTwoTot}}{{{r862['grand_totals']['n_total_primary_tests']}}}",
+        f"\\newcommand{{\\ExpEightSixThreeMdl}}{{{r863['models']['M1_108Volvelle_Concentric']['net_mdl_saved_vs_m0']:,.1f}}}",
+        f"\\newcommand{{\\ExpEightSixFourCircZ}}{{{r864['groups']['00_ALL_Circular_Rings']['within_ring_seam_z']:+.2f}}}",
+        f"\\newcommand{{\\ExpEightSixFiveFsgCov}}{{{r865['transcribers']['FG2a_FSG']['blind_even_lev1_pct']:.2f}\\%}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -482,6 +482,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (858, 860, "synthesizes", "860-Exp Milestone unified V5 Concentric + 18x18 Seam simulation: passes 5/5 joint Within+Between gates (H2=5.81b, MI(1;3)=0.35b, Within-Line R3->R1=+0.1426b z=+291.5 vs MS408 +0.1539b z=+289.8, Wrap 5.1% p=0.082 NULL)"),
     (857, 861, "derived_from", "Within-section page-by-page D2 (ok-/ot-) layout/header driver audit across Herbal_A (38f), Balneo (17f) & Stars (24f): 0/18 covariates survive BH-FDR < 0.05 (min q=0.160), proving page-level D2 is an independent dial"),
     (860, 862, "synthesizes", "1,500-Test Grand Milestone cross-family FDR & epistemic audit: 1,502 primary tests (1,067 positive + 435 honest nulls) with 96.8-100.0% Global BH-FDR survival across ALL 5 families (97.84% overall, 98.13% family, 20/20 Frozen Core; 0 plaintext words claimed)"),
+    (860, 863, "derived_from", "Blind Even-quire MDL compression audit: 108-slot volvelle (3.67x fewer params) saves +12,567.1 net MDL bits vs Flat Lexicon; M2+Seam beats M1 raw CE on 7/7 Even quires (Wilcoxon p=0.0078)"),
+    (858, 864, "derived_from", "Zero-shot transfer of prose-only 108-slot wheel & R3->R1 seam to ALL 65 Circular Rings (1,812 tokens): <=L1=92.2%, +2P=96.9%, Within-Ring Seam z=+11.71 (p=0.0020 across 4/4 groups; f57v 98.8%; closure NULL z=-0.13)"),
+    (860, 865, "synthesizes", "865-Exp Milestone 4-transcriber 3-alphabet replication (ZL, IT, FG-FSG, CD-Currier): non-EVA FSG (97.28% <=L1, top-72=84.3%, z=+235.8) & Currier (96.12%, top-72=83.9%, z=+84.7) BEAT EVA, refuting EVA artifacts"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

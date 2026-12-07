@@ -1,0 +1,35 @@
+{
+  "experiment": "Exp863_V5_Plus_Seam_Blind_Even_MDL_Compression_Audit",
+  "n_odd_train": 16888,
+  "n_even_test": 17938,
+  "n_even_quires": 7,
+  "models": {
+    "M0_Flat_Word_Unigram": {
+      "raw_bpw": 14.2978,
+      "raw_bits": 256474.6,
+      "k_params": 3984,
+      "mdl_bits": 284449.7
+    },
+    "M1_108Volvelle_Concentric": {
+      "raw_bpw": 14.7317,
+      "raw_bits": 264256.8,
+      "k_params": 1086,
+      "mdl_bits": 271882.6,
+      "net_mdl_saved_vs_m0": 12567.1
+    },
+    "M2_108Volvelle_Plus_Seam": {
+      "raw_bpw": 14.6386,
+      "raw_bits": 262586.5,
+      "k_params": 1407,
+      "mdl_bits": 272466.2,
+      "net_mdl_saved_vs_m0": 11983.5,
+      "net_mdl_saved_vs_m1": -583.7
+    }
+  },
+  "quire_tests": {
+    "m2_beats_m0_quires": 0,
+    "m2_beats_m0_wilcoxon_p": 1.0,
+    "m2_beats_m1_quires": 7,
+    "m2_beats_m1_wilcoxon_p": 0.0078125
+  }
+}
