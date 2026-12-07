@@ -1,0 +1,48 @@
+{
+  "experiment": "Exp882_Illustration_Collision_Gap_and_ShortLine_Physical_Constraint_Audit",
+  "n_gap_lines": 596,
+  "pre_gap_m_closer": {
+    "pre_gap_pct": 2.85,
+    "interior_pct": 0.93,
+    "wlast_pct": 15.6,
+    "or_vs_interior": 3.137,
+    "p_vs_interior": 8.195006904763733e-05,
+    "or_vs_wlast": 0.159,
+    "p_vs_wlast": 3.9745682445786855e-22
+  },
+  "pre_gap_y_bare": {
+    "pre_gap_pct": 23.15,
+    "interior_pct": 11.2,
+    "wlast_pct": 18.77,
+    "or_vs_interior": 2.39,
+    "p_vs_interior": 3.503834625673266e-16
+  },
+  "post_gap_w0_opener": {
+    "post_gap_pct": 9.73,
+    "interior_pct": 2.7,
+    "w0_pct": 20.36,
+    "or_vs_interior": 3.887,
+    "p_vs_interior": 4.555667965607616e-16,
+    "or_vs_w0": 0.422
+  },
+  "word_length": {
+    "pre_gap_mean": 4.359,
+    "interior_mean": 4.963,
+    "wlast_mean": 4.795,
+    "pre_vs_int_p": 1.077598454162115e-16,
+    "short_line_mean": 5.165,
+    "long_line_mean": 4.916,
+    "short_vs_long_p": 6.91507977870564e-09
+  },
+  "seam_mi_across_gap": {
+    "inline_excess_bits": 0.15679,
+    "inline_z": 272.32,
+    "across_gap_excess_bits": 0.00076,
+    "across_gap_z": 0.03,
+    "across_gap_p": 0.4711,
+    "across_gap_retention_pct": 0.5,
+    "line_wrap_excess_bits": 0.01271,
+    "line_wrap_retention_pct": 8.1
+  },
+  "historical_plaintext_words_claimed": 0
+}

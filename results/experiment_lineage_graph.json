@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 880,
-  "n_edges": 1313,
+  "n_nodes": 883,
+  "n_edges": 1316,
   "status_counts": {
-    "refuted": 45,
-    "supported": 735,
+    "refuted": 46,
+    "supported": 737,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
     "derived_from": 1019,
-    "refutes": 19,
+    "refutes": 21,
     "synthesizes": 236,
-    "narrows": 39
+    "narrows": 40
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -28836,6 +28836,11 @@
           "exp_id": "Exp870",
           "exp_num": 870,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp881",
+          "exp_num": 881,
+          "relation": "narrows"
         }
       ]
     },
@@ -29026,6 +29031,11 @@
           "exp_id": "Exp860",
           "exp_num": 860,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp882",
+          "exp_num": 882,
+          "relation": "refutes"
         }
       ]
     },
@@ -29572,6 +29582,11 @@
           "exp_id": "Exp880",
           "exp_num": 880,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp883",
+          "exp_num": 883,
+          "relation": "refutes"
         }
       ]
     },
@@ -29943,6 +29958,75 @@
           "exp_id": "Exp879",
           "exp_num": 879,
           "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp881",
+      "exp_num": 881,
+      "title": "Exp881_Pharma_SameBlock_and_SameFolio_Label_to_Prose_1to1_Test",
+      "headline": "Exp881 ([Hole L2-1]): Pharma (f88r-f102v) Direct Same-Block & Same-Folio Illustration Label (@Lf Plants / @Lc Jars) -> Immediately Following Prose (@P0)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 280",
+      "script": "src/exp881_pharma_sameblock_and_samefolio_label_to_prose_1to1_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp849",
+          "exp_num": 849,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp882",
+      "exp_num": 882,
+      "title": "Exp882_Illustration_Collision_Gap_and_ShortLine_Physical_Constraint_Audit",
+      "headline": "Exp882 ([Hole L3-2]): Physical Layout Collision Test — Illustration Wrap (<->) & Short-Line Compression Audit (Vorlage Copying vs On-the-Fly Line Synthesis)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 280",
+      "script": "src/exp882_illustration_collision_gap_and_shortline_physical_constraint_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp854",
+          "exp_num": 854,
+          "relation": "refutes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp883",
+      "exp_num": 883,
+      "title": "Exp883_4_Competing_Mechanisms_Discriminative_Elimination_Audit",
+      "headline": "Exp883 ([Hole L3-1]): Head-to-Head Elimination of 4 Competing Historical/ Physical Mechanisms on 3 Discriminative Metrics Where They DISAGREE",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "refuted",
+      "status_reason": "Falsification / elimination test",
+      "figure": "Fig. 280",
+      "script": "src/exp883_4_competing_mechanisms_discriminative_elimination_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp869",
+          "exp_num": 869,
+          "relation": "refutes"
         }
       ],
       "children": []
@@ -41344,6 +41428,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp849",
+      "target": "Exp881",
+      "source_num": 849,
+      "target_num": 881,
+      "relation": "narrows",
+      "note": "[Hole L2-1] Pharma f88r-f102v Same-Block Label->Prose 1-to-1 test: exact-word (1.85% vs 4.09%, p=0.985) & L->R order (r=+0.099) are NULL; weak peeled-stem overlap (+3.83pp, p=0.018)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp850",
       "target": "Exp851",
       "source_num": 850,
@@ -41432,6 +41525,15 @@
       "relation": "synthesizes",
       "note": "Cited in Exp860 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp854",
+      "target": "Exp882",
+      "source_num": 854,
+      "target_num": 882,
+      "relation": "refutes",
+      "note": "[Hole L3-2] Mid-line illustration collision (<->, n=596) refutes passive continuous Vorlage copying: seam resets to 0.5% (p=0.471), pre-gap shrinks (4.359c vs 4.963c p=1.1e-16) with -y_bare 23.15% (OR=2.39), post-gap W0 surges 3.89x (p=4.6e-16)",
+      "evidence_source": "curated"
     },
     {
       "source": "Exp855",
@@ -41648,6 +41750,15 @@
       "relation": "synthesizes",
       "note": "Cited in Exp880 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp869",
+      "target": "Exp883",
+      "source_num": 869,
+      "target_num": 883,
+      "relation": "refutes",
+      "note": "[Hole L3-1] 4-mechanism discriminative elimination: M1 Memoryless Table fails D2 (1.87 vs 0.24), M2 Self-Citation fails D1 (+16.1pp vs +2.5pp), M3 Cardan Grille fails D3 (0.22 vs 0.88); M4 Latin matches D2/D3 (0.26/0.91) but misses D1 (+0.15pp)",
+      "evidence_source": "curated"
     },
     {
       "source": "Exp870",

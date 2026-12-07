@@ -1,0 +1,57 @@
+{
+  "experiment": "Exp883_4_Competing_Mechanisms_Discriminative_Elimination_Audit",
+  "n_folios_evaluated": 201,
+  "results": {
+    "MS408_Real": {
+      "D1_adj_lev1_obs_pct": 15.09,
+      "D1_adj_lev1_ctrl_pct": 12.61,
+      "D1_adj_lev1_excess_pp": 2.49,
+      "D1_adj_lev1_z": 7.6,
+      "D2_in_para_jacc": 0.0316,
+      "D2_cross_para_jacc": 0.0077,
+      "D2_cross_over_in_ratio": 0.243,
+      "D3_heaps_beta": 0.878
+    },
+    "M1_Table_18x72x18_Seam": {
+      "D1_adj_lev1_obs_pct": 8.2,
+      "D1_adj_lev1_ctrl_pct": 7.54,
+      "D1_adj_lev1_excess_pp": 0.65,
+      "D1_adj_lev1_z": 3.01,
+      "D2_in_para_jacc": 0.0021,
+      "D2_cross_para_jacc": 0.004,
+      "D2_cross_over_in_ratio": 1.87,
+      "D3_heaps_beta": 0.982
+    },
+    "M2_SelfCitation_CopyMutate": {
+      "D1_adj_lev1_obs_pct": 19.56,
+      "D1_adj_lev1_ctrl_pct": 3.44,
+      "D1_adj_lev1_excess_pp": 16.12,
+      "D1_adj_lev1_z": 59.12,
+      "D2_in_para_jacc": 0.0426,
+      "D2_cross_para_jacc": 0.0248,
+      "D2_cross_over_in_ratio": 0.582,
+      "D3_heaps_beta": 0.9638
+    },
+    "M3_CardanGrille_Sliding": {
+      "D1_adj_lev1_obs_pct": 0.75,
+      "D1_adj_lev1_ctrl_pct": 0.65,
+      "D1_adj_lev1_excess_pp": 0.1,
+      "D1_adj_lev1_z": 0.46,
+      "D2_in_para_jacc": 0.2604,
+      "D2_cross_para_jacc": 0.1037,
+      "D2_cross_over_in_ratio": 0.398,
+      "D3_heaps_beta": 0.2167
+    },
+    "M4_1Line_Latin_Medical": {
+      "D1_adj_lev1_obs_pct": 2.53,
+      "D1_adj_lev1_ctrl_pct": 2.39,
+      "D1_adj_lev1_excess_pp": 0.15,
+      "D1_adj_lev1_z": 1.03,
+      "D2_in_para_jacc": 0.0289,
+      "D2_cross_para_jacc": 0.0076,
+      "D2_cross_over_in_ratio": 0.264,
+      "D3_heaps_beta": 0.9059
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

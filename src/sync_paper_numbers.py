@@ -758,6 +758,9 @@ def sync_paper_numbers() -> Path:
     r878 = load("exp878_closed72_k4_functional_clusters_vs_2x2_plane_and_diagrams.json")
     r879 = load("exp879_blind_volvelle_rotation_cost_5scribes_and_non_eva_fsg.json")
     r880 = load("exp880_880exp_grand_milestone_10_falsifications_and_108slot_master_summary.json")
+    r881 = load("exp881_pharma_sameblock_and_samefolio_label_to_prose_1to1_test.json")
+    r882 = load("exp882_illustration_collision_gap_and_shortline_physical_constraint_audit.json")
+    r883 = load("exp883_4_competing_mechanisms_discriminative_elimination_audit.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1683,6 +1686,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightSevenEightDChi}}{{{r878['tests']['d1_chi2']:.1f}}}",
         f"\\newcommand{{\\ExpEightSevenNineFsgDeg}}{{{r879['non_eva_fsg']['saving_deg']:.2f}}}",
         f"\\newcommand{{\\ExpEightEightZeroPass}}{{{r880['n_items_verified']}}}",
+        f"\\newcommand{{\\ExpEightEightOneStemExc}}{{{r881['same_block']['peeled_stem']['excess_pp']:+.2f}}}",
+        f"\\newcommand{{\\ExpEightEightTwoGapRet}}{{{r882['seam_mi_across_gap']['across_gap_retention_pct']:.1f}}}",
+        f"\\newcommand{{\\ExpEightEightThreeParaRatio}}{{{r883['results']['MS408_Real']['D2_cross_over_in_ratio']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

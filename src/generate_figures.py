@@ -24863,6 +24863,92 @@ def build_fig279_exp878_880(r878: dict, r879: dict, r880: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig280_exp881_883(r881: dict, r882: dict, r883: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 280: Pharma Same-Block Label->Prose 1-to-1 Test (Exp881), Mid-Line Illustration Collision <-> Reset (Exp882) & 4-Mechanism Discriminative Elimination (Exp883)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 280 — Pharma 1-to-1 Test (Exp881), Mid-Line Drawing Collision &lt;-&gt; Reset (Exp882) &amp; 4-Mechanism Elimination (Exp883)</text>')
+    lines.append('  <text x="28" y="53" class="note">Pharma exact-word 1-to-1 NULL (peeled stem +3.8pp p=0.018); Drawing &lt;-&gt; resets seam to 0.5% &amp; shrinks words (p=1e-16); M1/M2/M3 all fail 4-mech test!</text>')
+
+    # Panel A (Top-Left): Exp881 Pharma Same-Block & Same-Folio 1-to-1
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp881 [Hole L2-1]: Pharma Label -&gt; Following Prose (34 Blk)</text>')
+    ax0 = 152.0
+    sb = r881["same_block"]
+    sf = r881["same_folio"]
+    a_rows = [
+        ("Blk ExactWord", sb["exact_word"]["obs_hit_pct"] * 2, f"{sb['exact_word']['obs_hit_pct']:.2f}% vs Null {sb['exact_word']['null_hit_pct']:.2f}% (p={sb['exact_word']['p']:.3f} NULL)", "#dc2626"),
+        ("Fol ExactWord", sf["exact_word"]["obs_hit_pct"] * 2, f"{sf['exact_word']['obs_hit_pct']:.2f}% vs Null {sf['exact_word']['null_hit_pct']:.2f}% (p={sf['exact_word']['p']:.3f} NULL)", "#dc2626"),
+        ("Blk PeelStem", sb["peeled_stem"]["obs_hit_pct"], f"{sb['peeled_stem']['obs_hit_pct']:.2f}% vs Null {sb['peeled_stem']['null_hit_pct']:.2f}% (+{sb['peeled_stem']['excess_pp']:.2f}pp, p={sb['peeled_stem']['p']:.3f})", "#d97706"),
+        ("Fol PeelStem", sf["peeled_stem"]["obs_hit_pct"], f"{sf['peeled_stem']['obs_hit_pct']:.2f}% vs Null {sf['peeled_stem']['null_hit_pct']:.2f}% (+{sf['peeled_stem']['excess_pp']:.2f}pp, p={sf['peeled_stem']['p']:.3f})", "#d97706"),
+        ("Blk L-&gt;R Order", 15.0, f"Mean Spearman r={r881['order_alignment']['mean_spearman_r']:+.4f} (n={r881['order_alignment']['n_blocks_ge3_matches']}, NULL)", "#64748b"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 112 + idx * 27
+        bw = min(max((rv / 50.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#dc2626">No verbatim 1-to-1 recipe recitation; weak stem overlap (+3.8pp) needs check!</text>')
+
+    # Panel B (Bottom-Left): Exp882 Illustration Collision (<->) Natural Experiment
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp882 [Hole L3-2]: Drawing Collision &lt;-&gt; (n=596 Lines)</text>')
+    bx0 = 152.0
+    sm = r882["seam_mi_across_gap"]
+    wl = r882["word_length"]
+    yb = r882["pre_gap_y_bare"]
+    op = r882["post_gap_w0_opener"]
+    b_rows = [
+        ("Seam Across &lt;-&gt;", 4.0, f"Ret={sm['across_gap_retention_pct']}% (+{sm['across_gap_excess_bits']:.4f}b, z={sm['across_gap_z']:+.2f}, p=0.47 RESET!)", "#dc2626"),
+        ("Pre-Gap -y_bare", yb["pre_gap_pct"] * 2.5, f"{yb['pre_gap_pct']:.1f}% vs Int {yb['interior_pct']:.1f}% (OR={yb['or_vs_interior']:.2f}, p=3.5e-16!)", "#059669"),
+        ("Pre-Gap -m", r882["pre_gap_m_closer"]["pre_gap_pct"] * 10.0, f"{r882['pre_gap_m_closer']['pre_gap_pct']:.2f}% vs Int {r882['pre_gap_m_closer']['interior_pct']:.2f}% (OR={r882['pre_gap_m_closer']['or_vs_interior']:.2f}, p=8e-5)", "#059669"),
+        ("Post-Gap W0", op["post_gap_pct"] * 4.0, f"{op['post_gap_pct']:.2f}% vs Int {op['interior_pct']:.2f}% (OR={op['or_vs_interior']:.2f}, p=4.6e-16!)", "#0284c7"),
+        ("Pre-Gap Len", (wl["pre_gap_mean"] / 5.5) * 65.0, f"{wl['pre_gap_mean']:.3f}c vs Int {wl['interior_mean']:.3f}c (MW p=1.1e-16 SHRINKS!)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((rv / 100.0) * 76.0, 8.0), 76.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.4px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="464" class="axis" style="font-size:6.5px;fill:#dc2626">Refutes passive continuous Vorlage copying: scribe adapts to drawing gaps!</text>')
+
+    # Panel C (Right): Exp883 4 Competing Mechanisms Discriminative Elimination
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp883 [Hole L3-1]: 4 Mechanisms on 3 Disagreeing Metrics</text>')
+    cx0 = 602.0
+    m83 = r883["results"]
+    c_rows = [
+        ("MS 408 Real", m83["MS408_Real"], "#0f172a"),
+        ("M1 Table+Seam", m83["M1_Table_18x72x18_Seam"], "#dc2626"),
+        ("M2 SelfCite", m83["M2_SelfCitation_CopyMutate"], "#dc2626"),
+        ("M3 CardanGrl", m83["M3_CardanGrille_Sliding"], "#dc2626"),
+        ("M4 Latin 1L", m83["M4_1Line_Latin_Medical"], "#0284c7"),
+    ]
+    for idx, (lbl, d, col) in enumerate(c_rows):
+        yc = 122 + idx * 42
+        bw = min(max(d["D3_heaps_beta"] * 76.0, 10.0), 76.0)
+        t1 = f"D1 Lev1={d['D1_adj_lev1_excess_pp']:+.2f}pp (z={d['D1_adj_lev1_z']:+.1f}) | D2 Para={d['D2_cross_over_in_ratio']:.3f}"
+        t2 = f"D3 Heaps beta={d['D3_heaps_beta']:.4f}"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(t1)}</text>')
+        lines.append(f'  <text x="{cx0:.1f}" y="{yc + 18}" class="axis" style="font-size:5.5px;fill:#475569">{escape(t2)}</text>')
+
+    lines.append('  <line x1="480" y1="340" x2="882" y2="340" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="364" class="subtitle" style="font-size:8.6px">Honest Elimination Verdict (Zero Inflation):</text>')
+    lines.append('  <text x="482" y="388" class="val" style="font-size:6.9px;fill:#dc2626">• M1 Memoryless Table FAILS D2 Para Cohesion (1.87 vs 0.24)</text>')
+    lines.append('  <text x="482" y="408" class="val" style="font-size:6.9px;fill:#dc2626">• M2 Self-Citation FAILS D1 (+16.1pp vs +2.5pp) &amp; D2 (0.58)</text>')
+    lines.append('  <text x="482" y="428" class="val" style="font-size:6.9px;fill:#dc2626">• M3 Cardan Grille FAILS D3 Heaps (0.22 vs 0.88)</text>')
+    lines.append('  <text x="482" y="448" class="val" style="font-size:6.9px;fill:#0284c7">• M4 Latin matches D2/D3 (0.26/0.91) but misses D1 (+0.15pp)</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.160.0 (Exp881-883): Pharma Exact NULL, Drawing &lt;-&gt; Dynamic Segment Reset (p=1e-16) &amp; 4-Mechanism Elimination (0 plaintext words).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -25732,6 +25818,9 @@ def generate_figures() -> list[Path]:
     r878 = json.loads((RESULTS_DIR / "exp878_closed72_k4_functional_clusters_vs_2x2_plane_and_diagrams.json").read_text(encoding="utf-8"))
     r879 = json.loads((RESULTS_DIR / "exp879_blind_volvelle_rotation_cost_5scribes_and_non_eva_fsg.json").read_text(encoding="utf-8"))
     r880 = json.loads((RESULTS_DIR / "exp880_880exp_grand_milestone_10_falsifications_and_108slot_master_summary.json").read_text(encoding="utf-8"))
+    r881 = json.loads((RESULTS_DIR / "exp881_pharma_sameblock_and_samefolio_label_to_prose_1to1_test.json").read_text(encoding="utf-8"))
+    r882 = json.loads((RESULTS_DIR / "exp882_illustration_collision_gap_and_shortline_physical_constraint_audit.json").read_text(encoding="utf-8"))
+    r883 = json.loads((RESULTS_DIR / "exp883_4_competing_mechanisms_discriminative_elimination_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -26013,6 +26102,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig277_exp872_874_6label_15slots_closed72_ablation_and_ring_circle.svg", build_fig277_exp872_874(r872, r873, r874)),
         (FIGURES_DIR / "fig278_exp875_877_875exp_milestone_r1s_closed72_k4_and_wheel_rotation.svg", build_fig278_exp875_877(r875, r876, r877)),
         (FIGURES_DIR / "fig279_exp878_880_880exp_grand_milestone_k4_guilds_5scribe_rotation_and_10audit.svg", build_fig279_exp878_880(r878, r879, r880)),
+        (FIGURES_DIR / "fig280_exp881_883_pharma_1to1_gap_collision_and_4mech_elimination.svg", build_fig280_exp881_883(r881, r882, r883)),
     ]
     written = []
     for path, content in outputs:

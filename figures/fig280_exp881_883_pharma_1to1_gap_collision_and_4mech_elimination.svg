@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 280: Pharma Same-Block Label-&gt;Prose 1-to-1 Test (Exp881), Mid-Line Illustration Collision &lt;-&gt; Reset (Exp882) &amp; 4-Mechanism Discriminative Elimination (Exp883)">
+  <title>Figure 280: Pharma Same-Block Label-&gt;Prose 1-to-1 Test (Exp881), Mid-Line Illustration Collision &lt;-&gt; Reset (Exp882) &amp; 4-Mechanism Discriminative Elimination (Exp883)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 280 — Pharma 1-to-1 Test (Exp881), Mid-Line Drawing Collision &lt;-&gt; Reset (Exp882) &amp; 4-Mechanism Elimination (Exp883)</text>
+  <text x="28" y="53" class="note">Pharma exact-word 1-to-1 NULL (peeled stem +3.8pp p=0.018); Drawing &lt;-&gt; resets seam to 0.5% &amp; shrinks words (p=1e-16); M1/M2/M3 all fail 4-mech test!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp881 [Hole L2-1]: Pharma Label -&gt; Following Prose (34 Blk)</text>
+  <text x="144.0" y="116" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Blk ExactWord</text>
+  <rect x="152.0" y="107" width="10.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="167.0" y="116" class="val" style="font-size:5.5px">1.85% vs Null 4.09% (p=0.985 NULL)</text>
+  <text x="144.0" y="143" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Fol ExactWord</text>
+  <rect x="152.0" y="134" width="24.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="181.0" y="143" class="val" style="font-size:5.5px">7.88% vs Null 7.20% (p=0.355 NULL)</text>
+  <text x="144.0" y="170" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Blk PeelStem</text>
+  <rect x="152.0" y="161" width="45.7" height="10" rx="2" fill="#d97706"/>
+  <text x="202.7" y="170" class="val" style="font-size:5.5px">30.09% vs Null 26.26% (+3.83pp, p=0.018)</text>
+  <text x="144.0" y="197" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Fol PeelStem</text>
+  <rect x="152.0" y="188" width="51.7" height="10" rx="2" fill="#d97706"/>
+  <text x="208.7" y="197" class="val" style="font-size:5.5px">34.02% vs Null 30.44% (+3.59pp, p=0.012)</text>
+  <text x="144.0" y="224" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Blk L-&gt;R Order</text>
+  <rect x="152.0" y="215" width="22.8" height="10" rx="2" fill="#64748b"/>
+  <text x="179.8" y="224" class="val" style="font-size:5.5px">Mean Spearman r=+0.0985 (n=8, NULL)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.5px;fill:#dc2626">No verbatim 1-to-1 recipe recitation; weak stem overlap (+3.8pp) needs check!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp882 [Hole L3-2]: Drawing Collision &lt;-&gt; (n=596 Lines)</text>
+  <text x="144.0" y="326" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Seam Across &lt;-&gt;</text>
+  <rect x="152.0" y="317" width="8.0" height="9" rx="2" fill="#dc2626"/>
+  <text x="165.0" y="326" class="val" style="font-size:5.4px">Ret=0.5% (+0.0008b, z=+0.03, p=0.47 RESET!)</text>
+  <text x="144.0" y="351" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Pre-Gap -y_bare</text>
+  <rect x="152.0" y="342" width="44.0" height="9" rx="2" fill="#059669"/>
+  <text x="201.0" y="351" class="val" style="font-size:5.4px">23.1% vs Int 11.2% (OR=2.39, p=3.5e-16!)</text>
+  <text x="144.0" y="376" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Pre-Gap -m</text>
+  <rect x="152.0" y="367" width="21.7" height="9" rx="2" fill="#059669"/>
+  <text x="178.7" y="376" class="val" style="font-size:5.4px">2.85% vs Int 0.93% (OR=3.14, p=8e-5)</text>
+  <text x="144.0" y="401" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Post-Gap W0</text>
+  <rect x="152.0" y="392" width="29.6" height="9" rx="2" fill="#0284c7"/>
+  <text x="186.6" y="401" class="val" style="font-size:5.4px">9.73% vs Int 2.70% (OR=3.89, p=4.6e-16!)</text>
+  <text x="144.0" y="426" text-anchor="end" class="axis" style="font-size:6.5px;fill:#1e293b">Pre-Gap Len</text>
+  <rect x="152.0" y="417" width="39.2" height="9" rx="2" fill="#7c3aed"/>
+  <text x="196.2" y="426" class="val" style="font-size:5.4px">4.359c vs Int 4.963c (MW p=1.1e-16 SHRINKS!)</text>
+  <text x="40" y="464" class="axis" style="font-size:6.5px;fill:#dc2626">Refutes passive continuous Vorlage copying: scribe adapts to drawing gaps!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp883 [Hole L3-1]: 4 Mechanisms on 3 Disagreeing Metrics</text>
+  <text x="594.0" y="126" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">MS 408 Real</text>
+  <rect x="602.0" y="117" width="66.7" height="10" rx="2" fill="#0f172a"/>
+  <text x="673.7" y="126" class="val" style="font-size:5.5px">D1 Lev1=+2.49pp (z=+7.6) | D2 Para=0.243</text>
+  <text x="602.0" y="140" class="axis" style="font-size:5.5px;fill:#475569">D3 Heaps beta=0.8780</text>
+  <text x="594.0" y="168" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">M1 Table+Seam</text>
+  <rect x="602.0" y="159" width="74.6" height="10" rx="2" fill="#dc2626"/>
+  <text x="681.6" y="168" class="val" style="font-size:5.5px">D1 Lev1=+0.65pp (z=+3.0) | D2 Para=1.870</text>
+  <text x="602.0" y="182" class="axis" style="font-size:5.5px;fill:#475569">D3 Heaps beta=0.9820</text>
+  <text x="594.0" y="210" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">M2 SelfCite</text>
+  <rect x="602.0" y="201" width="73.2" height="10" rx="2" fill="#dc2626"/>
+  <text x="680.2" y="210" class="val" style="font-size:5.5px">D1 Lev1=+16.12pp (z=+59.1) | D2 Para=0.582</text>
+  <text x="602.0" y="224" class="axis" style="font-size:5.5px;fill:#475569">D3 Heaps beta=0.9638</text>
+  <text x="594.0" y="252" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">M3 CardanGrl</text>
+  <rect x="602.0" y="243" width="16.5" height="10" rx="2" fill="#dc2626"/>
+  <text x="623.5" y="252" class="val" style="font-size:5.5px">D1 Lev1=+0.10pp (z=+0.5) | D2 Para=0.398</text>
+  <text x="602.0" y="266" class="axis" style="font-size:5.5px;fill:#475569">D3 Heaps beta=0.2167</text>
+  <text x="594.0" y="294" text-anchor="end" class="axis" style="font-size:6.6px;fill:#1e293b">M4 Latin 1L</text>
+  <rect x="602.0" y="285" width="68.8" height="10" rx="2" fill="#0284c7"/>
+  <text x="675.8" y="294" class="val" style="font-size:5.5px">D1 Lev1=+0.15pp (z=+1.0) | D2 Para=0.264</text>
+  <text x="602.0" y="308" class="axis" style="font-size:5.5px;fill:#475569">D3 Heaps beta=0.9059</text>
+  <line x1="480" y1="340" x2="882" y2="340" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="364" class="subtitle" style="font-size:8.6px">Honest Elimination Verdict (Zero Inflation):</text>
+  <text x="482" y="388" class="val" style="font-size:6.9px;fill:#dc2626">• M1 Memoryless Table FAILS D2 Para Cohesion (1.87 vs 0.24)</text>
+  <text x="482" y="408" class="val" style="font-size:6.9px;fill:#dc2626">• M2 Self-Citation FAILS D1 (+16.1pp vs +2.5pp) &amp; D2 (0.58)</text>
+  <text x="482" y="428" class="val" style="font-size:6.9px;fill:#dc2626">• M3 Cardan Grille FAILS D3 Heaps (0.22 vs 0.88)</text>
+  <text x="482" y="448" class="val" style="font-size:6.9px;fill:#0284c7">• M4 Latin matches D2/D3 (0.26/0.91) but misses D1 (+0.15pp)</text>
+  <text x="28" y="498" class="note">v15.160.0 (Exp881-883): Pharma Exact NULL, Drawing &lt;-&gt; Dynamic Segment Reset (p=1e-16) &amp; 4-Mechanism Elimination (0 plaintext words).</text>
+</svg>

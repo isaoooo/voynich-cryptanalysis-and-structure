@@ -1,0 +1,56 @@
+{
+  "experiment": "Exp881_Pharma_SameBlock_and_SameFolio_Label_to_Prose_1to1_Test",
+  "n_blocks": 34,
+  "n_folios": 15,
+  "same_block": {
+    "exact_word": {
+      "obs_hit_pct": 1.85,
+      "null_hit_pct": 4.09,
+      "excess_pp": -2.24,
+      "z": -1.89,
+      "p": 0.98501
+    },
+    "peeled_stem": {
+      "obs_hit_pct": 30.09,
+      "null_hit_pct": 26.26,
+      "excess_pp": 3.83,
+      "z": 2.25,
+      "p": 0.01798
+    },
+    "lev1_word": {
+      "obs_hit_pct": 22.22,
+      "null_hit_pct": 19.69,
+      "excess_pp": 2.53,
+      "z": 1.09,
+      "p": 0.16783
+    }
+  },
+  "same_folio": {
+    "exact_word": {
+      "obs_hit_pct": 7.88,
+      "null_hit_pct": 7.2,
+      "excess_pp": 0.68,
+      "z": 0.5,
+      "p": 0.35465
+    },
+    "peeled_stem": {
+      "obs_hit_pct": 34.02,
+      "null_hit_pct": 30.44,
+      "excess_pp": 3.59,
+      "z": 2.54,
+      "p": 0.01199
+    },
+    "lev1_word": {
+      "obs_hit_pct": 30.71,
+      "null_hit_pct": 28.19,
+      "excess_pp": 2.52,
+      "z": 1.14,
+      "p": 0.13187
+    }
+  },
+  "order_alignment": {
+    "n_blocks_ge3_matches": 8,
+    "mean_spearman_r": 0.0985
+  },
+  "historical_plaintext_words_claimed": 0
+}

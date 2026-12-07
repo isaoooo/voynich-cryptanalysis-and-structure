@@ -807,6 +807,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r877 = load("exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit.json")
     r878 = load("exp878_closed72_k4_functional_clusters_vs_2x2_plane_and_diagrams.json")
     r879 = load("exp879_blind_volvelle_rotation_cost_5scribes_and_non_eva_fsg.json")
+    r881 = load("exp881_pharma_sameblock_and_samefolio_label_to_prose_1to1_test.json")
+    r882 = load("exp882_illustration_collision_gap_and_shortline_physical_constraint_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2344,6 +2346,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp879_loso_h2_blind_rotation_perm", "positive_claim", float(r879["loso_by_scribe"]["H2"]["p"])),
         ("exp879_loso_h3_blind_rotation_perm", "positive_claim", float(r879["loso_by_scribe"]["H3"]["p"])),
         ("exp879_non_eva_fsg_blind_rotation_perm", "positive_claim", float(r879["non_eva_fsg"]["p"])),
+        ("exp881_pharma_sameblock_exact_word_null", "null_control", float(r881["same_block"]["exact_word"]["p"])),
+        ("exp881_pharma_samefolio_peeled_stem_perm", "positive_claim", float(r881["same_folio"]["peeled_stem"]["p"])),
+        ("exp882_pre_gap_y_bare_vs_interior_fisher", "positive_claim", float(r882["pre_gap_y_bare"]["p_vs_interior"])),
+        ("exp882_post_gap_w0_vs_interior_fisher", "positive_claim", float(r882["post_gap_w0_opener"]["p_vs_interior"])),
+        ("exp882_pre_gap_word_len_shrink_mw", "positive_claim", float(r882["word_length"]["pre_vs_int_p"])),
+        ("exp882_across_gap_seam_reset_null", "null_control", float(r882["seam_mi_across_gap"]["across_gap_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

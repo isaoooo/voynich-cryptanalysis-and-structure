@@ -896,6 +896,9 @@ from exp877_875exp_milestone_108slot_volvelle_angular_rotation_cost_audit import
 from exp878_closed72_k4_functional_clusters_vs_2x2_plane_and_diagrams import run_exp878
 from exp879_blind_volvelle_rotation_cost_5scribes_and_non_eva_fsg import run_exp879
 from exp880_880exp_grand_milestone_10_falsifications_and_108slot_master_summary import run_exp880
+from exp881_pharma_sameblock_and_samefolio_label_to_prose_1to1_test import run_exp881
+from exp882_illustration_collision_gap_and_shortline_physical_constraint_audit import run_exp882
+from exp883_4_competing_mechanisms_discriminative_elimination_audit import run_exp883
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1803,6 +1806,9 @@ def main():
     r878 = run_exp878()
     r879 = run_exp879()
     r880 = run_exp880()
+    r881 = run_exp881()
+    r882 = run_exp882()
+    r883 = run_exp883()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2893,6 +2899,9 @@ def main():
             "exp878_k4_d1_chi2": r878["tests"]["d1_chi2"],
             "exp879_loso_5scribes_sig": r879["n_scribes_sig_p005"],
             "exp880_master_audit_pass_of_10": r880["n_items_verified"],
+            "exp881_pharma_sameblock_stem_exc_pp": r881["same_block"]["peeled_stem"]["excess_pp"],
+            "exp882_across_gap_seam_ret_pct": r882["seam_mi_across_gap"]["across_gap_retention_pct"],
+            "exp883_ms408_para_drop_ratio": r883["results"]["MS408_Real"]["D2_cross_over_in_ratio"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

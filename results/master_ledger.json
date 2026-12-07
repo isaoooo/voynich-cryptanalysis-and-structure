@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 880,
+  "n_experiments_indexed": 883,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -701,7 +701,7 @@
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877/880が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877/880/883が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
     }
   ],
   "experiments": [
@@ -24933,6 +24933,92 @@
       "status_reason": "Falsification / elimination test",
       "title": "Exp880_880Exp_Grand_Milestone_10_Falsifications_and_108Slot_Master_Summary",
       "headline": "Exp880 (Core Bet — 880-Experiment Grand Milestone, Track A + Track B) Master 10-Item Empirical Falsification & Confirmation Audit of MS 408's",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 881,
+      "exp_id": "Exp881",
+      "script": "src/exp881_pharma_sameblock_and_samefolio_label_to_prose_1to1_test.py",
+      "result_json": "results/exp881_pharma_sameblock_and_samefolio_label_to_prose_1to1_test.json",
+      "figure": "Fig. 280",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp881_Pharma_SameBlock_and_SameFolio_Label_to_Prose_1to1_Test",
+      "headline": "Exp881 ([Hole L2-1]): Pharma (f88r-f102v) Direct Same-Block & Same-Folio Illustration Label (@Lf Plants / @Lc Jars) -> Immediately Following Prose (@P0)",
+      "fdr_tests": [
+        {
+          "test_id": "exp881_pharma_sameblock_exact_word_null",
+          "role": "null_control",
+          "raw_p": 0.98501,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp881_pharma_samefolio_peeled_stem_perm",
+          "role": "positive_claim",
+          "raw_p": 0.01199,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 882,
+      "exp_id": "Exp882",
+      "script": "src/exp882_illustration_collision_gap_and_shortline_physical_constraint_audit.py",
+      "result_json": "results/exp882_illustration_collision_gap_and_shortline_physical_constraint_audit.json",
+      "figure": "Fig. 280",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp882_Illustration_Collision_Gap_and_ShortLine_Physical_Constraint_Audit",
+      "headline": "Exp882 ([Hole L3-2]): Physical Layout Collision Test — Illustration Wrap (<->) & Short-Line Compression Audit (Vorlage Copying vs On-the-Fly Line Synthesis)",
+      "fdr_tests": [
+        {
+          "test_id": "exp882_pre_gap_y_bare_vs_interior_fisher",
+          "role": "positive_claim",
+          "raw_p": 3.503834625673266e-16,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp882_post_gap_w0_vs_interior_fisher",
+          "role": "positive_claim",
+          "raw_p": 4.555667965607616e-16,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp882_pre_gap_word_len_shrink_mw",
+          "role": "positive_claim",
+          "raw_p": 1.077598454162115e-16,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp882_across_gap_seam_reset_null",
+          "role": "null_control",
+          "raw_p": 0.4711,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 883,
+      "exp_id": "Exp883",
+      "script": "src/exp883_4_competing_mechanisms_discriminative_elimination_audit.py",
+      "result_json": "results/exp883_4_competing_mechanisms_discriminative_elimination_audit.json",
+      "figure": "Fig. 280",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "refuted",
+      "status_reason": "Falsification / elimination test",
+      "title": "Exp883_4_Competing_Mechanisms_Discriminative_Elimination_Audit",
+      "headline": "Exp883 ([Hole L3-1]): Head-to-Head Elimination of 4 Competing Historical/ Physical Mechanisms on 3 Discriminative Metrics Where They DISAGREE",
       "fdr_tests": []
     }
   ]

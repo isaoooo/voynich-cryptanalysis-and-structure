@@ -500,6 +500,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (876, 878, "derived_from", "Functional & 2x2-plane anatomy of K*=4 closed-72 stem clusters (Sec p<1e-300, D1 p=8.1e-175, Lab/Prs p=3.5e-29): C1 Closer (WL=70.2%), C2 Core (39 stems), C3 Opener (W0=27.5% Herbal_A), C4 LabelHub (Lab=4.34% = 3x Core)"),
     (877, 879, "derived_from", "5/5 LOSO Davis scribe & non-EVA FG2a-FSG replication of blind wheel rotation saving: ALL 5/5 scribes pass (H1 -8.2 deg p=0.026 .. H2 -15.7 deg p=0.001) & non-EVA FSG beats EVA (-15.37 deg, z=-4.00, p=0.0010, <=90d=62.5%)"),
     (879, 880, "synthesizes", "880-Exp Grand Milestone 10/10 master falsification & confirmation audit (4/4 alternatives refuted + 6/6 Track A+B core pillars confirmed; 0 plaintext words claimed)"),
+    (849, 881, "narrows", "[Hole L2-1] Pharma f88r-f102v Same-Block Label->Prose 1-to-1 test: exact-word (1.85% vs 4.09%, p=0.985) & L->R order (r=+0.099) are NULL; weak peeled-stem overlap (+3.83pp, p=0.018)"),
+    (854, 882, "refutes", "[Hole L3-2] Mid-line illustration collision (<->, n=596) refutes passive continuous Vorlage copying: seam resets to 0.5% (p=0.471), pre-gap shrinks (4.359c vs 4.963c p=1.1e-16) with -y_bare 23.15% (OR=2.39), post-gap W0 surges 3.89x (p=4.6e-16)"),
+    (869, 883, "refutes", "[Hole L3-1] 4-mechanism discriminative elimination: M1 Memoryless Table fails D2 (1.87 vs 0.24), M2 Self-Citation fails D1 (+16.1pp vs +2.5pp), M3 Cardan Grille fails D3 (0.22 vs 0.88); M4 Latin matches D2/D3 (0.26/0.91) but misses D1 (+0.15pp)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
