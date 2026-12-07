@@ -422,6 +422,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (799, 800, "derived_from", "800-Exp Grand Milestone f57v physical 4-ring volvelle audit: Ring 2 (4x13) hits 92.3% lag-13 periodicity (z=+25.09) yet lacks 'e' (p=0.34), whereas Ring 4 tracks Exp776 +e/+o/+l/+d insertions (r=+0.609, p=0.0012)"),
     (798, 801, "derived_from", "Solstice plane projection (z(D1)-z(D6), r=+0.849): Stars 25 folios split BIMODALLY (Ashman D=6.87, dBIC=+7.48) and all 6 label classes align cleanly from Dry Pharma @Lc/@Lf (+1.38/+1.36) to Celestial @Lz/@Ls (-0.64/-0.69) to Wet Balneo @Lt/@Ln (-4.13/-5.86)"),
     (797, 802, "synthesizes", "5,000x token-bootstrap phase CI of Zodiac @Lz: Joint Solstice peak=84.5 deg, 95% CI [72.8, 96.9] deg (SE=6.2 deg) — consistent with Tropical Zodiac Solstice (90 deg, p=0.37), rejecting Galenic Heat (p=0.0002), Weather (p=0.0002) & 1420 Julian June 12 (p=0.043)"),
+    (801, 803, "derived_from", "Dissects Exp801 bimodal Stars split (D=6.87): cleanly separates Quire-8 f58r/f58v (S_sol=+0.89/+0.44, right beside f57v) from ALL 23 Quire-20 Stars folios (mean -3.43) within the SAME Hand 3 (24/25); Recto/Verso NULL (p=0.221); Winter stems ched/eed/chd (r=-0.54..-0.44)"),
+    (801, 804, "derived_from", "Strict within-scribe control proves D1(V:a) Dry/Summer vs Wet/Winter polarity passes 4/5 contrasts across ALL 4 hands (H1 p=4.8e-6, H2 p=7.5e-36, H3 p=2.1e-9, H4 p=1.6e-10) — NOT a scribe artifact"),
+    (800, 805, "refutes", "805-Exp Milestone operational word-generation test falsifies literal f57v 4-ring wheel as a direct char-concatenation word generator (WordCov NULL vs freq-matched null z=+0.08..+0.85, p=0.19..0.51; BigramCov worse than random 47.5% vs 95.3%, z=-12.12)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

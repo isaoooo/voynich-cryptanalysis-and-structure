@@ -1,0 +1,99 @@
+{
+  "experiment": "Exp803_Dissecting_Bimodal_Stars_25Folios_Two_Regimes",
+  "cluster_split": {
+    "threshold": -1.39,
+    "n_high_s_sol": 2,
+    "n_low_s_sol": 23,
+    "high_folios": [
+      "f58r",
+      "f58v"
+    ],
+    "hands": {
+      "3": 24,
+      "@": 1
+    }
+  },
+  "recto_vs_verso": {
+    "high_R": 1,
+    "high_V": 1,
+    "low_R": 12,
+    "low_V": 11,
+    "fisher_or": 0.92,
+    "fisher_p": 1.0,
+    "recto_mean_s_sol": -3.28,
+    "verso_mean_s_sol": -2.91,
+    "mw_p": 0.221
+  },
+  "domain_vocab_correlations": {
+    "pharma_lf_r": 0.2038,
+    "pharma_lf_p": 0.3284,
+    "herbalA_spec_r": -0.05,
+    "herbalA_spec_p": 0.8124,
+    "balneo_spec_r": -0.3092,
+    "balneo_spec_p": 0.1325
+  },
+  "top_pos_stems": [
+    {
+      "stem": "air",
+      "count": 140,
+      "r": 0.3223,
+      "p": 0.1161
+    },
+    {
+      "stem": "alk",
+      "count": 27,
+      "r": 0.3013,
+      "p": 0.1434
+    },
+    {
+      "stem": "ckh",
+      "count": 60,
+      "r": 0.2895,
+      "p": 0.1605
+    },
+    {
+      "stem": "aii",
+      "count": 35,
+      "r": 0.2178,
+      "p": 0.2957
+    },
+    {
+      "stem": "alch",
+      "count": 21,
+      "r": 0.1841,
+      "p": 0.3782
+    }
+  ],
+  "top_neg_stems": [
+    {
+      "stem": "tch",
+      "count": 35,
+      "r": -0.3112,
+      "p": 0.1299
+    },
+    {
+      "stem": "lch",
+      "count": 113,
+      "r": -0.3541,
+      "p": 0.0824
+    },
+    {
+      "stem": "chd",
+      "count": 19,
+      "r": -0.4403,
+      "p": 0.0276
+    },
+    {
+      "stem": "eed",
+      "count": 73,
+      "r": -0.4613,
+      "p": 0.0203
+    },
+    {
+      "stem": "ched",
+      "count": 26,
+      "r": -0.5377,
+      "p": 0.0056
+    }
+  ]
+}

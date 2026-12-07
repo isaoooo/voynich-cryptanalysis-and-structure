@@ -1,17 +1,17 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 802,
-  "n_edges": 1170,
+  "n_nodes": 805,
+  "n_edges": 1174,
   "status_counts": {
-    "refuted": 42,
-    "supported": 660,
+    "refuted": 43,
+    "supported": 662,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 932,
-    "refutes": 18,
+    "derived_from": 935,
+    "refutes": 19,
     "synthesizes": 181,
     "narrows": 39
   },
@@ -26948,6 +26948,11 @@
           "exp_id": "Exp800",
           "exp_num": 800,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp805",
+          "exp_num": 805,
+          "relation": "derived_from"
         }
       ]
     },
@@ -26977,7 +26982,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp805",
+          "exp_num": 805,
+          "relation": "refutes"
+        }
+      ]
     },
     {
       "id": "Exp801",
@@ -27005,7 +27016,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp803",
+          "exp_num": 803,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp804",
+          "exp_num": 804,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp802",
@@ -27026,6 +27048,81 @@
           "exp_id": "Exp797",
           "exp_num": 797,
           "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp803",
+      "exp_num": 803,
+      "title": "Exp803_Dissecting_Bimodal_Stars_25Folios_Two_Regimes",
+      "headline": "Exp803 (Solid 1 — Track A): Dissecting the Bimodal Stars 25-Folio Split (Ashman D = 6.87, dBIC = +7.48) — Recto/Verso, Bifolia, or Dry-vs-Wet Vocab?",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 254",
+      "script": "src/exp803_dissecting_bimodal_stars_25folios_two_regimes.py",
+      "parents": [
+        {
+          "exp_id": "Exp801",
+          "exp_num": 801,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp804",
+      "exp_num": 804,
+      "title": "Exp804_Within_Scribe_Control_Dry_Summer_vs_Wet_Winter_Polarity",
+      "headline": "Exp804 (Solid 2 — Track A): Strict Within-Scribe Confound Control of the Dry/Summer (V:a, 0% -edy) vs Wet/Winter (V:e, high -edy) Polarity",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 254",
+      "script": "src/exp804_within_scribe_control_dry_summer_vs_wet_winter_polarity.py",
+      "parents": [
+        {
+          "exp_id": "Exp801",
+          "exp_num": 801,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp805",
+      "exp_num": 805,
+      "title": "Exp805_805Exp_Milestone_Operational_WordGen_Test_of_Literal_f57v",
+      "headline": "Exp805 (Core Bet — 805-Experiment Milestone, Track B): Direct Operational Test of MS 408's Own f57v 4-Ring Volvelle — Can Reading f57v's Literal 4",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "refuted",
+      "status_reason": "Operational word-generation test falsifies literal f57v 4-ring wheel as a direct character-concatenation word generator (WordCov NULL vs freq-matched wheel z=+0.08..+0.85 p=0.19..0.51; BigramCov worse than random 47.5% vs 95.3% z=-12.12)",
+      "figure": "Fig. 254",
+      "script": "src/exp805_805exp_milestone_operational_wordgen_test_of_literal_f57v.py",
+      "parents": [
+        {
+          "exp_id": "Exp799",
+          "exp_num": 799,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp800",
+          "exp_num": 800,
+          "relation": "refutes"
         }
       ],
       "children": []
@@ -37560,6 +37657,42 @@
       "target_num": 800,
       "relation": "derived_from",
       "note": "800-Exp Grand Milestone f57v physical 4-ring volvelle audit: Ring 2 (4x13) hits 92.3% lag-13 periodicity (z=+25.09) yet lacks 'e' (p=0.34), whereas Ring 4 tracks Exp776 +e/+o/+l/+d insertions (r=+0.609, p=0.0012)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp799",
+      "target": "Exp805",
+      "source_num": 799,
+      "target_num": 805,
+      "relation": "derived_from",
+      "note": "Cited in Exp805 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp800",
+      "target": "Exp805",
+      "source_num": 800,
+      "target_num": 805,
+      "relation": "refutes",
+      "note": "805-Exp Milestone operational word-generation test falsifies literal f57v 4-ring wheel as a direct char-concatenation word generator (WordCov NULL vs freq-matched null z=+0.08..+0.85, p=0.19..0.51; BigramCov worse than random 47.5% vs 95.3%, z=-12.12)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp801",
+      "target": "Exp803",
+      "source_num": 801,
+      "target_num": 803,
+      "relation": "derived_from",
+      "note": "Dissects Exp801 bimodal Stars split (D=6.87): cleanly separates Quire-8 f58r/f58v (S_sol=+0.89/+0.44, right beside f57v) from ALL 23 Quire-20 Stars folios (mean -3.43) within the SAME Hand 3 (24/25); Recto/Verso NULL (p=0.221); Winter stems ched/eed/chd (r=-0.54..-0.44)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp801",
+      "target": "Exp804",
+      "source_num": 801,
+      "target_num": 804,
+      "relation": "derived_from",
+      "note": "Strict within-scribe control proves D1(V:a) Dry/Summer vs Wet/Winter polarity passes 4/5 contrasts across ALL 4 hands (H1 p=4.8e-6, H2 p=7.5e-36, H3 p=2.1e-9, H4 p=1.6e-10) — NOT a scribe artifact",
       "evidence_source": "curated"
     }
   ]

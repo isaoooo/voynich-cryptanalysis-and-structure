@@ -22782,6 +22782,90 @@ def build_fig253_exp800_802(r800: dict, r801: dict, r802: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig254_exp803_805(r803: dict, r804: dict, r805: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 254 (805-Experiment Milestone): Stars Bimodal Dissection (Exp803), Strict Within-Scribe Dry/Wet Polarity Control (Exp804) & Operational Word-Generation Test of Literal f57v (Exp805)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 254 (805-Exp Milestone) — Stars Bimodal Split (Exp803), Within-Scribe Control (Exp804) &amp; Literal f57v Test (Exp805)</text>')
+    lines.append('  <text x="28" y="53" class="note">Bimodal Stars = f58r/v (+0.66) vs 23 Q20 folios (-3.43, same H3!); D1(V:a) passes 4/5 within-scribe (p&lt;1e-5); literal f57v wordgen FALSIFIED vs freq-matched null.</text>')
+
+    # Panel A (Top-Left): Exp803 Dissecting the Bimodal Stars 25-Folio Split
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp803: Stars Bimodal Split = f58r/v vs 23 Q20 Folios</text>')
+    ax0 = 152.0
+    cs = r803["cluster_split"]
+    rv = r803["recto_vs_verso"]
+    tn = r803["top_neg_stems"]
+    a_rows = [
+        ("High S_sol (n=2)", 85.0, "f58r (+0.89), f58v (+0.44) — Q8 next to f57v! (H3)", "#d97706"),
+        ("Low S_sol (n=23)", 20.0, "ALL 23 Quire-20 Stars folios (mean -3.43, range -5.4..-2.0)", "#0284c7"),
+        ("Recto vs Verso", 40.0, f"R mean {rv['recto_mean_s_sol']:+.2f} vs V {rv['verso_mean_s_sol']:+.2f} (MW p={rv['mw_p']:.3f} NULL)", "#64748b"),
+        ("Winter Stems", 72.0, f"ched r={tn[4]['r']:+.3f} (p={tn[4]['p']:.4f}) | eed r={tn[3]['r']:+.3f} | chd r={tn[2]['r']:+.3f}", "#7c3aed"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yc = 116 + idx * 30
+        bw = min(max((val / 100.0) * 84.0, 10.0), 84.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#d97706">Same Hand 3 (24/25) writes Summer/Dry f58r/v (+0.66) &amp; Winter/Wet Q20 (-3.43)!</text>')
+
+    # Panel B (Bottom-Left): Exp804 Strict Within-Scribe Control of D1(V:a)
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp804: Within-Scribe D1(V:a) Dry/Summer vs Wet/Winter</text>')
+    bx0 = 152.0
+    wc = r804["within_scribe_contrasts"]
+    b_rows = [
+        ("H1 @Lf/Lc vs HA", wc["H1_PharmaLabels_vs_HerbalA"], "#059669"),
+        ("H2 HB vs Balneo", wc["H2_HerbalB_vs_BalneoProse"], "#059669"),
+        ("H3 HB vs Stars", wc["H3_HerbalB_vs_Stars"], "#059669"),
+        ("H4 Zod Sum/Win", wc["H4_Zodiac_Summer_vs_Winter"], "#059669"),
+        ("H2 HB vs @Lt/Ln", wc["H2_HerbalB_vs_BalneoLabels"], "#d97706"),
+    ]
+    for idx, (lbl, v, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((v["dry_d1_pct"] / 100.0) * 80.0, 10.0), 80.0)
+        tag = "PASS" if v["d1_matches_polarity"] else "LBL-UP"
+        txt = f"{v['dry_d1_pct']:.1f}% vs {v['wet_d1_pct']:.1f}% | OR={v['d1_or']:.2f} (p={v['d1_p']:.1e}) {tag}"
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.9px;fill:#059669">4/5 PASS across Hands 1, 2, 3 &amp; 4 (p&lt;5e-6): NOT a scribe artifact!</text>')
+
+    # Panel C (Right): Exp805 Operational Word-Generation Test of Literal f57v
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp805 (805-Exp): Literal f57v Word-Gen Test (33,012 words)</text>')
+    cx0 = 602.0
+    res = r805["results"]
+    c_rows = [
+        ("Prose WordCov", res["Prose_All"]["f57v_word_cov_pct"], f"f57v {res['Prose_All']['f57v_word_cov_pct']:.1f}% vs FreqCtrl {res['Prose_All']['freq_ctrl_word_cov_pct']:.1f}% (z={res['Prose_All']['vs_freq_word_z']:+.2f}, p={res['Prose_All']['vs_freq_word_p']:.2f})", "#d97706"),
+        ("Zodiac WordCov", res["Zodiac_Lz"]["f57v_word_cov_pct"], f"f57v {res['Zodiac_Lz']['f57v_word_cov_pct']:.1f}% vs FreqCtrl {res['Zodiac_Lz']['freq_ctrl_word_cov_pct']:.1f}% (z={res['Zodiac_Lz']['vs_freq_word_z']:+.2f}, p={res['Zodiac_Lz']['vs_freq_word_p']:.2f})", "#d97706"),
+        ("Stars WordCov", res["Stars_Ls"]["f57v_word_cov_pct"], f"f57v {res['Stars_Ls']['f57v_word_cov_pct']:.1f}% vs FreqCtrl {res['Stars_Ls']['freq_ctrl_word_cov_pct']:.1f}% (z={res['Stars_Ls']['vs_freq_word_z']:+.2f}, p={res['Stars_Ls']['vs_freq_word_p']:.2f})", "#d97706"),
+        ("Prose BigrCov", res["Prose_All"]["f57v_bigram_cov_pct"], f"f57v {res['Prose_All']['f57v_bigram_cov_pct']:.1f}% vs FreqCtrl {res['Prose_All']['freq_ctrl_bigram_cov_pct']:.1f}% (z={res['Prose_All']['vs_freq_bigram_z']:+.1f} WORSE!)", "#dc2626"),
+        ("Zodiac BigrCov", res["Zodiac_Lz"]["f57v_bigram_cov_pct"], f"f57v {res['Zodiac_Lz']['f57v_bigram_cov_pct']:.1f}% vs FreqCtrl {res['Zodiac_Lz']['freq_ctrl_bigram_cov_pct']:.1f}% (z={res['Zodiac_Lz']['vs_freq_bigram_z']:+.1f} WORSE!)", "#dc2626"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(c_rows):
+        yc = 118 + idx * 35
+        bw = min(max((rv / 100.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.0px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="302" x2="882" y2="302" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="328" class="subtitle" style="font-size:8.6px">805-Experiment Milestone Verdict (Track A + Track B):</text>')
+    lines.append('  <text x="482" y="354" class="val" style="font-size:7.1px;fill:#059669">• Track A: Dry/Summer vs Wet/Winter D1(V:a) dial survives</text>')
+    lines.append('  <text x="482" y="372" class="axis" style="font-size:7.1px;fill:#1e293b">  strictly within ALL 4 scribes (H1/H2/H3/H4, p&lt;5e-6) and</text>')
+    lines.append('  <text x="482" y="390" class="axis" style="font-size:7.1px;fill:#1e293b">  separates Hand 3 f58r/v (+0.66) from Q20 Stars (-3.43).</text>')
+    lines.append('  <text x="482" y="414" class="val" style="font-size:7.1px;fill:#dc2626">• Track B: Literal f57v 4-ring wheel is FALSIFIED as a direct</text>')
+    lines.append('  <text x="482" y="432" class="axis" style="font-size:7.1px;fill:#1e293b">  char-level word generator (WordCov NULL, Bigr z=-12.1).</text>')
+    lines.append('  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 805 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.134.0 (805-Exp Milestone, Exp803-805): Stars split = f58r/v vs Q20; Within-scribe D1 4/5 PASS; literal f57v wordgen FALSIFIED.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -23573,6 +23657,9 @@ def generate_figures() -> list[Path]:
     r800 = json.loads((RESULTS_DIR / "exp800_800exp_grand_milestone_f57v_physical_volvelle_audit.json").read_text(encoding="utf-8"))
     r801 = json.loads((RESULTS_DIR / "exp801_projecting_stars_25folios_and_6label_classes_onto_solstice_plane.json").read_text(encoding="utf-8"))
     r802 = json.loads((RESULTS_DIR / "exp802_1420ce_julian_calendar_solstice_shift_bootstrap_phase_audit.json").read_text(encoding="utf-8"))
+    r803 = json.loads((RESULTS_DIR / "exp803_dissecting_bimodal_stars_25folios_two_regimes.json").read_text(encoding="utf-8"))
+    r804 = json.loads((RESULTS_DIR / "exp804_within_scribe_control_dry_summer_vs_wet_winter_polarity.json").read_text(encoding="utf-8"))
+    r805 = json.loads((RESULTS_DIR / "exp805_805exp_milestone_operational_wordgen_test_of_literal_f57v.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -23828,6 +23915,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig251_exp794_796_w4_signatures_s3_audit_and_demut_visual_null.svg", build_fig251_exp794_796(r794, r795, r796)),
         (FIGURES_DIR / "fig252_exp797_799_zodiac_astron_stars_q20_and_15c_volvelle.svg", build_fig252_exp797_799(r797, r798, r799)),
         (FIGURES_DIR / "fig253_exp800_802_800exp_grand_milestone_f57v_solstice_and_phase_ci.svg", build_fig253_exp800_802(r800, r801, r802)),
+        (FIGURES_DIR / "fig254_exp803_805_805exp_milestone_stars_bimodal_scribe_ctrl_and_f57v_gen.svg", build_fig254_exp803_805(r803, r804, r805)),
     ]
     written = []
     for path, content in outputs:

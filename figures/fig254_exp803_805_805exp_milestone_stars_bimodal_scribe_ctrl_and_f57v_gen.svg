@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 254 (805-Experiment Milestone): Stars Bimodal Dissection (Exp803), Strict Within-Scribe Dry/Wet Polarity Control (Exp804) &amp; Operational Word-Generation Test of Literal f57v (Exp805)">
+  <title>Figure 254 (805-Experiment Milestone): Stars Bimodal Dissection (Exp803), Strict Within-Scribe Dry/Wet Polarity Control (Exp804) &amp; Operational Word-Generation Test of Literal f57v (Exp805)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 254 (805-Exp Milestone) — Stars Bimodal Split (Exp803), Within-Scribe Control (Exp804) &amp; Literal f57v Test (Exp805)</text>
+  <text x="28" y="53" class="note">Bimodal Stars = f58r/v (+0.66) vs 23 Q20 folios (-3.43, same H3!); D1(V:a) passes 4/5 within-scribe (p&lt;1e-5); literal f57v wordgen FALSIFIED vs freq-matched null.</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp803: Stars Bimodal Split = f58r/v vs 23 Q20 Folios</text>
+  <text x="144.0" y="120" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">High S_sol (n=2)</text>
+  <rect x="152.0" y="111" width="71.4" height="10" rx="2" fill="#d97706"/>
+  <text x="228.4" y="120" class="val" style="font-size:6.2px">f58r (+0.89), f58v (+0.44) — Q8 next to f57v! (H3)</text>
+  <text x="144.0" y="150" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Low S_sol (n=23)</text>
+  <rect x="152.0" y="141" width="16.8" height="10" rx="2" fill="#0284c7"/>
+  <text x="173.8" y="150" class="val" style="font-size:6.2px">ALL 23 Quire-20 Stars folios (mean -3.43, range -5.4..-2.0)</text>
+  <text x="144.0" y="180" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Recto vs Verso</text>
+  <rect x="152.0" y="171" width="33.6" height="10" rx="2" fill="#64748b"/>
+  <text x="190.6" y="180" class="val" style="font-size:6.2px">R mean -3.28 vs V -2.91 (MW p=0.221 NULL)</text>
+  <text x="144.0" y="210" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Winter Stems</text>
+  <rect x="152.0" y="201" width="60.5" height="10" rx="2" fill="#7c3aed"/>
+  <text x="217.5" y="210" class="val" style="font-size:6.2px">ched r=-0.538 (p=0.0056) | eed r=-0.461 | chd r=-0.440</text>
+  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#d97706">Same Hand 3 (24/25) writes Summer/Dry f58r/v (+0.66) &amp; Winter/Wet Q20 (-3.43)!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp804: Within-Scribe D1(V:a) Dry/Summer vs Wet/Winter</text>
+  <text x="144.0" y="326" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H1 @Lf/Lc vs HA</text>
+  <rect x="152.0" y="317" width="71.3" height="9" rx="2" fill="#059669"/>
+  <text x="228.3" y="326" class="val" style="font-size:6.0px">89.1% vs 70.2% | OR=3.48 (p=4.8e-06) PASS</text>
+  <text x="144.0" y="351" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H2 HB vs Balneo</text>
+  <rect x="152.0" y="342" width="47.8" height="9" rx="2" fill="#059669"/>
+  <text x="204.8" y="351" class="val" style="font-size:6.0px">59.7% vs 39.6% | OR=2.25 (p=7.5e-36) PASS</text>
+  <text x="144.0" y="376" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H3 HB vs Stars</text>
+  <rect x="152.0" y="367" width="57.0" height="9" rx="2" fill="#059669"/>
+  <text x="214.0" y="376" class="val" style="font-size:6.0px">71.2% vs 54.4% | OR=2.08 (p=2.1e-09) PASS</text>
+  <text x="144.0" y="401" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H4 Zod Sum/Win</text>
+  <rect x="152.0" y="392" width="73.6" height="9" rx="2" fill="#059669"/>
+  <text x="230.6" y="401" class="val" style="font-size:6.0px">92.0% vs 54.9% | OR=9.51 (p=1.6e-10) PASS</text>
+  <text x="144.0" y="426" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H2 HB vs @Lt/Ln</text>
+  <rect x="152.0" y="417" width="47.8" height="9" rx="2" fill="#d97706"/>
+  <text x="204.8" y="426" class="val" style="font-size:6.0px">59.7% vs 76.6% | OR=0.45 (p=8.3e-03) LBL-UP</text>
+  <text x="40" y="462" class="axis" style="font-size:6.9px;fill:#059669">4/5 PASS across Hands 1, 2, 3 &amp; 4 (p&lt;5e-6): NOT a scribe artifact!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp805 (805-Exp): Literal f57v Word-Gen Test (33,012 words)</text>
+  <text x="594.0" y="122" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Prose WordCov</text>
+  <rect x="602.0" y="113" width="30.8" height="10" rx="2" fill="#d97706"/>
+  <text x="637.8" y="122" class="val" style="font-size:6.0px">f57v 38.6% vs FreqCtrl 36.5% (z=+0.85, p=0.19)</text>
+  <text x="594.0" y="157" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Zodiac WordCov</text>
+  <rect x="602.0" y="148" width="18.8" height="10" rx="2" fill="#d97706"/>
+  <text x="625.8" y="157" class="val" style="font-size:6.0px">f57v 23.6% vs FreqCtrl 23.3% (z=+0.08, p=0.51)</text>
+  <text x="594.0" y="192" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Stars WordCov</text>
+  <rect x="602.0" y="183" width="16.2" height="10" rx="2" fill="#d97706"/>
+  <text x="623.2" y="192" class="val" style="font-size:6.0px">f57v 20.2% vs FreqCtrl 19.5% (z=+0.27, p=0.45)</text>
+  <text x="594.0" y="227" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Prose BigrCov</text>
+  <rect x="602.0" y="218" width="38.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="645.0" y="227" class="val" style="font-size:6.0px">f57v 47.5% vs FreqCtrl 95.3% (z=-12.1 WORSE!)</text>
+  <text x="594.0" y="262" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">Zodiac BigrCov</text>
+  <rect x="602.0" y="253" width="52.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="659.0" y="262" class="val" style="font-size:6.0px">f57v 65.0% vs FreqCtrl 92.0% (z=-5.2 WORSE!)</text>
+  <line x1="480" y1="302" x2="882" y2="302" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="328" class="subtitle" style="font-size:8.6px">805-Experiment Milestone Verdict (Track A + Track B):</text>
+  <text x="482" y="354" class="val" style="font-size:7.1px;fill:#059669">• Track A: Dry/Summer vs Wet/Winter D1(V:a) dial survives</text>
+  <text x="482" y="372" class="axis" style="font-size:7.1px;fill:#1e293b">  strictly within ALL 4 scribes (H1/H2/H3/H4, p&lt;5e-6) and</text>
+  <text x="482" y="390" class="axis" style="font-size:7.1px;fill:#1e293b">  separates Hand 3 f58r/v (+0.66) from Q20 Stars (-3.43).</text>
+  <text x="482" y="414" class="val" style="font-size:7.1px;fill:#dc2626">• Track B: Literal f57v 4-ring wheel is FALSIFIED as a direct</text>
+  <text x="482" y="432" class="axis" style="font-size:7.1px;fill:#1e293b">  char-level word generator (WordCov NULL, Bigr z=-12.1).</text>
+  <text x="482" y="458" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 805 experiments.</text>
+  <text x="28" y="498" class="note">v15.134.0 (805-Exp Milestone, Exp803-805): Stars split = f58r/v vs Q20; Within-scribe D1 4/5 PASS; literal f57v wordgen FALSIFIED.</text>
+</svg>

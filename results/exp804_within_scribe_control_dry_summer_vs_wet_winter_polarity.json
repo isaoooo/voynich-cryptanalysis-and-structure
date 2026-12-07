@@ -1,0 +1,189 @@
+{
+  "experiment": "Exp804_Within_Scribe_Control_Dry_Summer_vs_Wet_Winter_Polarity",
+  "bucket_stats": {
+    "H1_HerbalA_Prose": {
+      "n_tok": 7967,
+      "na": 1772,
+      "ne": 754,
+      "D1_va_pct": 70.2,
+      "ned": 5,
+      "ney": 768,
+      "D6_edy_pct": 0.6
+    },
+    "H2_HerbalB_DryPlants": {
+      "n_tok": 2351,
+      "na": 759,
+      "ne": 513,
+      "D1_va_pct": 59.7,
+      "ned": 318,
+      "ney": 210,
+      "D6_edy_pct": 60.2
+    },
+    "H3_Stars_Recipes": {
+      "n_tok": 11126,
+      "na": 3976,
+      "ne": 3337,
+      "D1_va_pct": 54.4,
+      "ned": 1526,
+      "ney": 2007,
+      "D6_edy_pct": 43.2
+    },
+    "H3_HerbalB_DryPlants": {
+      "n_tok": 577,
+      "na": 225,
+      "ne": 91,
+      "D1_va_pct": 71.2,
+      "ned": 54,
+      "ney": 39,
+      "D6_edy_pct": 58.1
+    },
+    "H4_Zodiac_Rings_Cc": {
+      "n_tok": 1644,
+      "na": 509,
+      "ne": 425,
+      "D1_va_pct": 54.5,
+      "ned": 61,
+      "ney": 400,
+      "D6_edy_pct": 13.2
+    },
+    "H4_Astro_Stars_Ls": {
+      "n_tok": 84,
+      "na": 23,
+      "ne": 9,
+      "D1_va_pct": 71.9,
+      "ned": 2,
+      "ney": 9,
+      "D6_edy_pct": 18.2
+    },
+    "H4_Zodiac_Winter_Lz": {
+      "n_tok": 187,
+      "na": 62,
+      "ne": 51,
+      "D1_va_pct": 54.9,
+      "ned": 13,
+      "ney": 44,
+      "D6_edy_pct": 22.8
+    },
+    "H4_Zodiac_Summer_Lz": {
+      "n_tok": 157,
+      "na": 104,
+      "ne": 9,
+      "D1_va_pct": 92.0,
+      "ned": 0,
+      "ney": 14,
+      "D6_edy_pct": 0.0
+    },
+    "H2_Balneo_WetProse": {
+      "n_tok": 6240,
+      "na": 1604,
+      "ne": 2443,
+      "D1_va_pct": 39.6,
+      "ned": 1630,
+      "ney": 865,
+      "D6_edy_pct": 65.3
+    },
+    "H2_Balneo_WaterLabels": {
+      "n_tok": 120,
+      "na": 49,
+      "ne": 15,
+      "D1_va_pct": 76.6,
+      "ned": 14,
+      "ney": 4,
+      "D6_edy_pct": 77.8
+    },
+    "H1_Pharma_Labels_LfLc": {
+      "n_tok": 241,
+      "na": 98,
+      "ne": 12,
+      "D1_va_pct": 89.1,
+      "ned": 0,
+      "ney": 17,
+      "D6_edy_pct": 0.0
+    },
+    "H1_Pharma_Prose": {
+      "n_tok": 2306,
+      "na": 476,
+      "ne": 475,
+      "D1_va_pct": 50.1,
+      "ned": 12,
+      "ney": 476,
+      "D6_edy_pct": 2.5
+    }
+  },
+  "within_scribe_contrasts": {
+    "H1_PharmaLabels_vs_HerbalA": {
+      "dry_or_summer": "H1_Pharma_Labels_LfLc",
+      "wet_or_winter": "H1_HerbalA_Prose",
+      "dry_d1_pct": 89.1,
+      "wet_d1_pct": 70.2,
+      "d1_or": 3.475,
+      "d1_p": 4.833923730481621e-06,
+      "d1_matches_polarity": true,
+      "dry_d6_pct": 0.0,
+      "wet_d6_pct": 0.6,
+      "d6_or": 0.0,
+      "d6_p": 1.0,
+      "d6_matches_polarity": false
+    },
+    "H2_HerbalB_vs_BalneoProse": {
+      "dry_or_summer": "H2_HerbalB_DryPlants",
+      "wet_or_winter": "H2_Balneo_WetProse",
+      "dry_d1_pct": 59.7,
+      "wet_d1_pct": 39.6,
+      "d1_or": 2.253,
+      "d1_p": 7.506505320255521e-36,
+      "d1_matches_polarity": true,
+      "dry_d6_pct": 60.2,
+      "wet_d6_pct": 65.3,
+      "d6_or": 0.804,
+      "d6_p": 0.027696646485512236,
+      "d6_matches_polarity": true
+    },
+    "H2_HerbalB_vs_BalneoLabels": {
+      "dry_or_summer": "H2_HerbalB_DryPlants",
+      "wet_or_winter": "H2_Balneo_WaterLabels",
+      "dry_d1_pct": 59.7,
+      "wet_d1_pct": 76.6,
+      "d1_or": 0.453,
+      "d1_p": 0.008290920213855623,
+      "d1_matches_polarity": false,
+      "dry_d6_pct": 60.2,
+      "wet_d6_pct": 77.8,
+      "d6_or": 0.433,
+      "d6_p": 0.1493757247469269,
+      "d6_matches_polarity": false
+    },
+    "H3_HerbalB_vs_Stars": {
+      "dry_or_summer": "H3_HerbalB_DryPlants",
+      "wet_or_winter": "H3_Stars_Recipes",
+      "dry_d1_pct": 71.2,
+      "wet_d1_pct": 54.4,
+      "d1_or": 2.075,
+      "d1_p": 2.0877363623797428e-09,
+      "d1_matches_polarity": true,
+      "dry_d6_pct": 58.1,
+      "wet_d6_pct": 43.2,
+      "d6_or": 1.821,
+      "d6_p": 0.00561377808884793,
+      "d6_matches_polarity": false
+    },
+    "H4_Zodiac_Summer_vs_Winter": {
+      "dry_or_summer": "H4_Zodiac_Summer_Lz",
+      "wet_or_winter": "H4_Zodiac_Winter_Lz",
+      "dry_d1_pct": 92.0,
+      "wet_d1_pct": 54.9,
+      "d1_or": 9.505,
+      "d1_p": 1.5971735708908635e-10,
+      "d1_matches_polarity": true,
+      "dry_d6_pct": 0.0,
+      "wet_d6_pct": 22.8,
+      "d6_or": 0.0,
+      "d6_p": 0.05817396628158827,
+      "d6_matches_polarity": false
+    }
+  },
+  "summary": {
+    "n_d1_sig_of_5": 4,
+    "n_d6_sig_of_5": 1
+  }
+}

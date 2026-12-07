@@ -818,6 +818,9 @@ from exp799_15th_century_pen_and_paper_instrument_showdown import run_exp799
 from exp800_800exp_grand_milestone_f57v_physical_volvelle_audit import run_exp800
 from exp801_projecting_stars_25folios_and_6label_classes_onto_solstice_plane import run_exp801
 from exp802_1420ce_julian_calendar_solstice_shift_bootstrap_phase_audit import run_exp802
+from exp803_dissecting_bimodal_stars_25folios_two_regimes import run_exp803
+from exp804_within_scribe_control_dry_summer_vs_wet_winter_polarity import run_exp804
+from exp805_805exp_milestone_operational_wordgen_test_of_literal_f57v import run_exp805
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -827,7 +830,7 @@ from sync_paper_numbers import sync_paper_numbers
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.133.0 — 802 Experiments, 253 Figures)")
+    parser = argparse.ArgumentParser(description="Voynich MS 408 Reproducibility Suite (v15.134.0 — 805 Experiments, 254 Figures)")
     parser.add_argument(
         "--fast-structural-only",
         action="store_true",
@@ -1647,6 +1650,9 @@ def main():
     r800 = run_exp800()
     r801 = run_exp801()
     r802 = run_exp802()
+    r803 = run_exp803()
+    r804 = run_exp804()
+    r805 = run_exp805()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2659,6 +2665,9 @@ def main():
             "exp800_f57v_r4_ins_r": r800["alphabet_correlations"]["r4_vs_exp776_ins_r"],
             "exp801_stars_ashman_d": r801["stars_25_folios"]["bimodality"]["ashman_d"],
             "exp802_joint_peak_deg": r802["peaks_and_ci95"]["Joint_Solstice"]["peak_deg"],
+            "exp803_high_ssol_folios": r803["cluster_split"]["n_high_s_sol"],
+            "exp804_within_scribe_d1_pass": r804["summary"]["n_d1_sig_of_5"],
+            "exp805_f57v_prose_word_z": r805["results"]["Prose_All"]["vs_freq_word_z"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

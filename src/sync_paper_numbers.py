@@ -680,6 +680,9 @@ def sync_paper_numbers() -> Path:
     r800 = load("exp800_800exp_grand_milestone_f57v_physical_volvelle_audit.json")
     r801 = load("exp801_projecting_stars_25folios_and_6label_classes_onto_solstice_plane.json")
     r802 = load("exp802_1420ce_julian_calendar_solstice_shift_bootstrap_phase_audit.json")
+    r803 = load("exp803_dissecting_bimodal_stars_25folios_two_regimes.json")
+    r804 = load("exp804_within_scribe_control_dry_summer_vs_wet_winter_polarity.json")
+    r805 = load("exp805_805exp_milestone_operational_wordgen_test_of_literal_f57v.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1527,6 +1530,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightZeroZeroRFourR}}{{{r800['alphabet_correlations']['r4_vs_exp776_ins_r']:+.3f}}}",
         f"\\newcommand{{\\ExpEightZeroOneAshD}}{{{r801['stars_25_folios']['bimodality']['ashman_d']:.2f}}}",
         f"\\newcommand{{\\ExpEightZeroTwoPeak}}{{{r802['peaks_and_ci95']['Joint_Solstice']['peak_deg']:.1f}}}",
+        f"\\newcommand{{\\ExpEightZeroThreeHighN}}{{{r803['cluster_split']['n_high_s_sol']}}}",
+        f"\\newcommand{{\\ExpEightZeroFourDPass}}{{{r804['summary']['n_d1_sig_of_5']}}}",
+        f"\\newcommand{{\\ExpEightZeroFiveWordZ}}{{{r805['results']['Prose_All']['vs_freq_word_z']:+.2f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

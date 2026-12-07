@@ -228,24 +228,24 @@ CURATED_CLAIMS = [
 
 OPEN_QUESTIONS = [
     {
-        "id": "Q1_Dissecting_Bimodal_Stars_25Folios_Two_Regimes_Ashman687",
-        "title_ja": "疑問1：【堅実1・方針A】`Exp801` で星付きレシピ章の25葉が夏至・冬至軸上で強い二峰性（`Ashman D=6.87, ΔBIC=+7.48`）を示した2群は、具体的にどの葉（`f103r`〜`f116r`）に対応し、共役二葉・書記交代・薬学 `@Lf` 語幹 vs 浴場語幹のどちらで分かれているか？（W3）",
-        "why_new_ja": "星付きレシピ章を2分する二峰性の正体が「乾/植物レシピ群 vs 湿/液体レシピ群」なのか書誌境界なのかを直接特定できる。",
+        "id": "Q1_Quire8_f58rv_Forensic_Bridge_Audit_Beside_f57v",
+        "title_ja": "疑問1：【堅実1・方針A】`Exp803` で同じ書記3が書いたにもかかわらず、第8折丁の `f58r/f58v`（`f57v` 4重円盤の直後）だけが夏至・乾極（`S_sol=+0.89/+0.44`）に立ち、第20折丁の全23葉（`-3.43`）と真っ二つに分かれた理由を特定するため、`f58r/f58v` の語彙・語幹・見出し構造を `f57v`・黄道夏・薬学・薬草B・星付き23葉と直接照合する。（W3）",
+        "why_new_ja": "`f57v` 円盤の直後に綴じられた `f58r/f58v` が「夏至・乾燥側の説明書／対応レシピ」なのか独立断片なのかを直接検証できる。",
     },
     {
-        "id": "Q2_Scribe_Controlled_Dry_Summer_vs_Wet_Winter_Polarity_Across_6Labels_5Sections",
-        "title_ja": "疑問2：【堅実2・方針A】`Exp801` で乾燥薬草・薬瓶（`@Lf/@Lc: +1.36/+1.38`）が夏至極、水浴ニンフ・管（`@Lt/@Ln: -4.13/-5.86`）が冬至極に並んだ物理極性は、同一書記内（書記1内・書記2内・書記3内・書記4内）で統制しても厳密に保存されるか？（W3）",
-        "why_new_ja": "書記交絡を100%排除した上で、MS 408 全編を貫く「乾/夏＝`V:a`、湿/冬＝`V:e + -edy`」という意味的極性の実在を検証できる。",
+        "id": "Q2_Same_Stem_Within_Scribe_D1_Va_Ve_Flip_Audit_H1_to_H4",
+        "title_ja": "疑問2：【堅実2・方針A】`Exp804` で全4書記（`H1/H2/H3/H4`）の内部で `D1(V:a)` の乾/夏 vs 湿/冬極性が成立（`4/5, p<5e-6`）したが、各書記内で「全く同じ母音中立語幹（same-base）」を固定したとき、同一語幹自身が `V:a ↔ V:e` を切り替えるのか、それとも語彙の入れ替わりによるものかを検証する。（W3）",
+        "why_new_ja": "乾/夏 vs 湿/冬の極性が「単なるテーマ語彙差」なのか「全4書記が同一語幹に適用した生産的母音ダイヤル」なのかを厳密に切り分けられる。",
     },
     {
-        "id": "Q3_Direct_f57v_4Ring_Glyph_Coverage_of_Zodiac_and_Stars_Words",
-        "title_ja": "疑問3：【本丸・方針B】`Exp800` で `f57v` の内輪 `Ring 4` が MS 408 の `+e/+o/+l/+d` 変異表と一致（`r=+0.609, p=0.0012`）し、`Ring 2` が `92.3%` の `4×13` 周期を持つと判明したため、実際に `f57v` の4つの輪に書かれた文字・語片のみを読み合わせる同心円盤操作で、黄道 `@Lz`・星 `@Ls`・散文の現実の語形を同サイズのランダム円盤よりどれだけ多く生成できるかを直接検証する。（W2/W3）",
-        "why_new_ja": "写本内の実物円盤 `f57v` が単なる象徴図なのか、実際に黄道・星・散文の語形を生成する15世紀の実用ボルベルなのかを直接決着できる。",
+        "id": "Q3_f57v_4x13_Calendar_Audit_and_Morpheme_Slot_Volvelle_WordGen",
+        "title_ja": "疑問3：【本丸・方針A＋B】`Exp805` で `f57v` 実物円盤の文字連結による直接語生成が棄却（`WordCov` 帰無・`Bigram z=-12.1`）されたため、(A) `f57v` の `4×13=52` 周期が15世紀の「4季節×13週＝52週」暦円盤（コンプトゥス／アルマナック）と構造一致するか、および (B) 文字連結ではなく「接頭辞×核語幹×接尾辞（`<=108`項目・1枚）」の形態素スロット回転円盤なら頻度一致帰無円盤を `WordCov/BigramCov` で破れるかを直接検証する。（W2/W3）",
+        "why_new_ja": "文字連結ボルベル棄却後の本命として、暦図版としての `f57v`（方針A）と実用形態素ボルベルの生成能力（方針B）を同時に決着できる。",
     },
     {
         "id": "Q4_External_Bilingual_Crib_Bridge",
         "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
+        "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。",
     },
 ]
 
@@ -383,6 +383,7 @@ EXPLICIT_STATUS = {
     746: ("null", "Open two-page facing spreads (fNv <-> f(N+1)r, n=50) show NULL 2D (V:a, -l) coherence (d2D=1.170 vs distant 1.226, MW p=0.389), confirming coherence is leaf-specific (R/V p=0.0406)"),
     747: ("null", "Line-edge-only (w_0 n=46 & W_last n=52) 16D botanical visual scan in Scribe-1 Herbal-A yields 0/32 raw and 0/32 partial BH-FDR survivors on BOTH edges (min q=0.829 / 0.907)"),
     753: ("partial", "Pharma @Lf Herbal-A vs Q20 freq-rank correlation (r=+0.462) sits moderately above 2000x freq-matched non-label controls (r=+0.320, z=+1.48, p=0.0705 borderline), honestly narrowing Wall U2"),
+    805: ("refuted", "Operational word-generation test falsifies literal f57v 4-ring wheel as a direct character-concatenation word generator (WordCov NULL vs freq-matched wheel z=+0.08..+0.85 p=0.19..0.51; BigramCov worse than random 47.5% vs 95.3% z=-12.12)"),
 }
 
 

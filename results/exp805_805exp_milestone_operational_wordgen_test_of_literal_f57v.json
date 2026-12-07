@@ -1,0 +1,43 @@
+{
+  "experiment": "Exp805_805Exp_Milestone_Operational_WordGen_Test_of_Literal_f57v",
+  "f57v_generated_vocab_size": 33012,
+  "f57v_generated_bigrams": 248,
+  "results": {
+    "Zodiac_Lz": {
+      "f57v_word_cov_pct": 23.55,
+      "unif_ctrl_word_cov_pct": 0.62,
+      "freq_ctrl_word_cov_pct": 23.27,
+      "vs_freq_word_z": 0.08,
+      "vs_freq_word_p": 0.5075,
+      "f57v_bigram_cov_pct": 65.02,
+      "unif_ctrl_bigram_cov_pct": 86.37,
+      "freq_ctrl_bigram_cov_pct": 91.97,
+      "vs_freq_bigram_z": -5.21,
+      "vs_freq_bigram_p": 1.0
+    },
+    "Stars_Ls": {
+      "f57v_word_cov_pct": 20.24,
+      "unif_ctrl_word_cov_pct": 0.52,
+      "freq_ctrl_word_cov_pct": 19.52,
+      "vs_freq_word_z": 0.27,
+      "vs_freq_word_p": 0.4478,
+      "f57v_bigram_cov_pct": 63.38,
+      "unif_ctrl_bigram_cov_pct": 86.58,
+      "freq_ctrl_bigram_cov_pct": 94.58,
+      "vs_freq_bigram_z": -6.38,
+      "vs_freq_bigram_p": 1.0
+    },
+    "Prose_All": {
+      "f57v_word_cov_pct": 38.56,
+      "unif_ctrl_word_cov_pct": 0.75,
+      "freq_ctrl_word_cov_pct": 36.45,
+      "vs_freq_word_z": 0.85,
+      "vs_freq_word_p": 0.194,
+      "f57v_bigram_cov_pct": 47.49,
+      "unif_ctrl_bigram_cov_pct": 86.64,
+      "freq_ctrl_bigram_cov_pct": 95.27,
+      "vs_freq_bigram_z": -12.12,
+      "vs_freq_bigram_p": 1.0
+    }
+  }
+}

@@ -750,6 +750,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r800 = load("exp800_800exp_grand_milestone_f57v_physical_volvelle_audit.json")
     r801 = load("exp801_projecting_stars_25folios_and_6label_classes_onto_solstice_plane.json")
     r802 = load("exp802_1420ce_julian_calendar_solstice_shift_bootstrap_phase_audit.json")
+    r803 = load("exp803_dissecting_bimodal_stars_25folios_two_regimes.json")
+    r804 = load("exp804_within_scribe_control_dry_summer_vs_wet_winter_polarity.json")
+    r805 = load("exp805_805exp_milestone_operational_wordgen_test_of_literal_f57v.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2152,6 +2155,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp801_zodiac_joint_solstice_axis_spearman", "positive_claim", float(r801["zodiac_calibration"]["p"])),
         ("exp802_galenic_45deg_rejected_boot", "positive_claim", float(r802["calendar_hypotheses"]["H1_Galenic_Heat_45deg"]["two_sided_boot_p"])),
         ("exp802_tropical_90deg_consistent_null", "null_control", float(r802["calendar_hypotheses"]["H4_Tropical_Zodiac_Solstice_90deg"]["two_sided_boot_p"])),
+        ("exp803_stars_ched_vs_ssol_spearman", "positive_claim", float(r803["top_neg_stems"][4]["p"])),
+        ("exp803_stars_recto_verso_ssol_null", "null_control", float(r803["recto_vs_verso"]["mw_p"])),
+        ("exp804_within_h2_herbalb_vs_balneo_d1_fisher", "positive_claim", float(r804["within_scribe_contrasts"]["H2_HerbalB_vs_BalneoProse"]["d1_p"])),
+        ("exp804_within_h4_zodiac_sum_vs_win_d1_fisher", "positive_claim", float(r804["within_scribe_contrasts"]["H4_Zodiac_Summer_vs_Winter"]["d1_p"])),
+        ("exp805_f57v_literal_wordgen_vs_freq_ctrl_null", "null_control", float(r805["results"]["Prose_All"]["vs_freq_word_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

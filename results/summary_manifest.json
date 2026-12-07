@@ -1,5 +1,5 @@
 {
-  "version": "15.133.0",
+  "version": "15.134.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -990,6 +990,9 @@
     "exp799_volvelle_pass_of_6": 5,
     "exp800_f57v_r4_ins_r": 0.6091,
     "exp801_stars_ashman_d": 6.867,
-    "exp802_joint_peak_deg": 84.5
+    "exp802_joint_peak_deg": 84.5,
+    "exp803_high_ssol_folios": 2,
+    "exp804_within_scribe_d1_pass": 4,
+    "exp805_f57v_prose_word_z": 0.85
   }
 }
