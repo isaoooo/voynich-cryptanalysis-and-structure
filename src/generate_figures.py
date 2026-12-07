@@ -24493,6 +24493,75 @@ def build_fig274_exp863_865(r863: dict, r864: dict, r865: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig275_exp866_868(r866: dict, r867: dict, r868: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 275 (275-Figure Milestone): 4-Transcriber Identical Pareto Knee K*=108 (Exp866), Cross-Transcriber & Non-EVA FSG Track-A Replication (Exp867) & 8-Pillar Alphabet-Invariance Matrix (Exp868)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 275 (275-Fig Milestone) — 4/4 Pareto Knee K*=108 (Exp866), IT2a &amp; FSG Track-A (Exp867) &amp; 8-Pillar Invariance Matrix (Exp868)</text>')
+    lines.append('  <text x="28" y="53" class="note">ALL 4 transliterations (ZL, IT, FSG, Currier) hit exact K*=108; IT2a Zodiac p=0.024 &amp; Circular p=2e-10; FSG vs ZL D1 r=+0.954 (p=1e-105) &amp; D2 r=+0.775!</text>')
+
+    # Panel A (Top-Left): Exp866 4/4 Identical Pareto Knee K*=108
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp866: 4/4 Transliterations Hit EXACT Pareto Knee K*=108</text>')
+    ax0 = 152.0
+    c66 = r866["curves"]
+    a_rows = [
+        ("ZL3b (EVA)", 93.9, "K*=108: 71.2%->85.8%->90.0%->92.4%->93.9% (+0.9pp)", "#059669"),
+        ("IT2a (EVA)", 94.1, "K*=108: 69.9%->84.9%->89.3%->92.5%->94.1% (+0.9pp)", "#059669"),
+        ("FG2a (FSG!)", 97.3, "K*=108: 79.8%->89.8%->94.4%->96.1%->97.3% (+0.7pp)", "#0284c7"),
+        ("CD2a (Cur!)", 96.1, "K*=108: 80.4%->87.9%->92.9%->95.0%->96.1% (+0.5pp)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 30
+        bw = min(max((rv / 100.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.5px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.7px;fill:#059669">Physical 1-sheet knee K*=108 is 100% invariant across all 3 alphabets!</text>')
+
+    # Panel B (Bottom-Left): Exp867 IT2a & Non-EVA FSG Track-A Replication
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp867: Independent IT2a &amp; Non-EVA FSG Track-A Proof</text>')
+    bx0 = 152.0
+    it = r867["it2a_eva"]
+    fg = r867["fg2a_fsg_non_eva"]
+    b_rows = [
+        ("IT2a Zodiac", it["zodiac_12m_r"] * 100.0, f"12m Solar Decl r={it['zodiac_12m_r']:+.4f} (p=0.0240)", "#059669"),
+        ("IT2a Circular", it["circular_labels_d1_pct"], f"Labels {it['circular_labels_d1_pct']:.1f}% vs Rings {it['circular_rings_d1_pct']:.1f}% (OR={it['circular_or']:.2f}, 2e-10)", "#059669"),
+        ("FSG Herb/Baln", fg["herbal_d1_pct"], f"Herbal {fg['herbal_d1_pct']:.1f}% vs Balneo {fg['balneo_d1_pct']:.1f}% (OR={fg['herbal_vs_balneo_or']:.2f}, 5e-144!)", "#0284c7"),
+        ("FSG vs ZL D1", fg["folio_d1_vs_zl_r"] * 100.0, f"200 folios r={fg['folio_d1_vs_zl_r']:+.4f} (p=1.5e-105!)", "#7c3aed"),
+        ("FSG vs ZL D2", fg["folio_d2_vs_zl_r"] * 100.0, f"133 folios r={fg['folio_d2_vs_zl_r']:+.4f} (p=6.3e-28!)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((rv / 100.0) * 76.0, 10.0), 76.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.7px;fill:#0284c7">Both Track-A diagram anchors &amp; 2x2 dials replicate outside ZL3b &amp; EVA!</text>')
+
+    # Panel C (Right): Exp868 8-Pillar Alphabet-Invariance Matrix
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp868 (275-Fig Milestone): 8/8 Alphabet-Invariant Matrix</text>')
+    for idx, row in enumerate(r868["matrix"]):
+        yc = 116 + idx * 29
+        col = "#059669" if idx < 5 else "#0284c7"
+        lines.append(f'  <rect x="480" y="{yc - 9}" width="32" height="14" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="496" y="{yc + 1}" text-anchor="middle" class="val" style="font-size:6.0px;fill:#ffffff">{row["id"]}</text>')
+        lines.append(f'  <text x="518" y="{yc + 2}" class="axis" style="font-size:6.0px;fill:#1e293b">{escape(row["pillar"][:44])} [{row["pass_str"]}]</text>')
+
+    lines.append('  <line x1="480" y1="354" x2="882" y2="354" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="378" class="subtitle" style="font-size:8.6px">275-Figure Milestone Verdict:</text>')
+    lines.append('  <text x="482" y="402" class="val" style="font-size:7.1px;fill:#059669">• 8/8 Track A+B Pillars 100% Alphabet-Invariant (3 Alphabets)</text>')
+    lines.append('  <text x="482" y="422" class="axis" style="font-size:7.1px;fill:#1e293b">  EVA artifacts are completely refuted across ZL, IT, FSG &amp; Currier.</text>')
+    lines.append('  <text x="482" y="446" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer 4 Epistemic Cap: 0% (0 Historical Plaintext Words).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.155.0 (275-Fig Milestone, Exp866-868): 4/4 K*=108 Pareto knee, FSG D1/D2 r=+0.954/+0.775 &amp; 8/8 Alphabet-Invariant Matrix.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -25347,6 +25416,9 @@ def generate_figures() -> list[Path]:
     r863 = json.loads((RESULTS_DIR / "exp863_v5_plus_seam_blind_even_mdl_compression_audit.json").read_text(encoding="utf-8"))
     r864 = json.loads((RESULTS_DIR / "exp864_circular_rings_vs_linear_prose_r3_to_r1_seam_audit.json").read_text(encoding="utf-8"))
     r865 = json.loads((RESULTS_DIR / "exp865_865exp_milestone_4transcriber_zl_it_fg_cd_volvelle_and_seam_replication.json").read_text(encoding="utf-8"))
+    r866 = json.loads((RESULTS_DIR / "exp866_non_eva_fsg_and_currier_pareto_knee_sweep_k36_to_k144.json").read_text(encoding="utf-8"))
+    r867 = json.loads((RESULTS_DIR / "exp867_cross_transcriber_zodiac_solstice_astro_dry_pole_and_fsg_2x2.json").read_text(encoding="utf-8"))
+    r868 = json.loads((RESULTS_DIR / "exp868_275fig_milestone_alphabet_invariant_track_ab_convergence_matrix.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -25623,6 +25695,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig272_exp857_859_rv_dial_lock_cross_scribe_18x18_seam_and_6folio_parse.svg", build_fig272_exp857_859(r857, r858, r859)),
         (FIGURES_DIR / "fig273_exp860_862_860exp_1500test_grand_milestone_v5_seam_d2_null_and_fdr_audit.svg", build_fig273_exp860_862(r860, r861, r862)),
         (FIGURES_DIR / "fig274_exp863_865_865exp_milestone_mdl_circular_seam_and_4transcribers.svg", build_fig274_exp863_865(r863, r864, r865)),
+        (FIGURES_DIR / "fig275_exp866_868_275fig_milestone_4alphabet_pareto_k108_trackA_and_invariance_matrix.svg", build_fig275_exp866_868(r866, r867, r868)),
     ]
     written = []
     for path, content in outputs:

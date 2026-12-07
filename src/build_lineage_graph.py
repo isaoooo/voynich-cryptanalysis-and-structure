@@ -485,6 +485,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (860, 863, "derived_from", "Blind Even-quire MDL compression audit: 108-slot volvelle (3.67x fewer params) saves +12,567.1 net MDL bits vs Flat Lexicon; M2+Seam beats M1 raw CE on 7/7 Even quires (Wilcoxon p=0.0078)"),
     (858, 864, "derived_from", "Zero-shot transfer of prose-only 108-slot wheel & R3->R1 seam to ALL 65 Circular Rings (1,812 tokens): <=L1=92.2%, +2P=96.9%, Within-Ring Seam z=+11.71 (p=0.0020 across 4/4 groups; f57v 98.8%; closure NULL z=-0.13)"),
     (860, 865, "synthesizes", "865-Exp Milestone 4-transcriber 3-alphabet replication (ZL, IT, FG-FSG, CD-Currier): non-EVA FSG (97.28% <=L1, top-72=84.3%, z=+235.8) & Currier (96.12%, top-72=83.9%, z=+84.7) BEAT EVA, refuting EVA artifacts"),
+    (865, 866, "derived_from", "Cross-alphabet Pareto knee sweep (K=36..144): ALL 4/4 transliterations (ZL3b, IT2a, non-EVA FG2a-FSG, non-EVA CD2a-Currier) hit the EXACT same Pareto optimal knee K*=108"),
+    (865, 867, "derived_from", "Cross-transcriber & non-EVA FSG Track-A replication: IT2a Zodiac r=+0.643 (p=0.024) & Circular OR=2.48 (p=2.0e-10); FSG Herbal vs Balneo OR=3.33 (p=5.1e-144) & FSG vs ZL folio concordance D1 r=+0.954 (200f) / D2 r=+0.775 (133f)"),
+    (866, 868, "synthesizes", "275-Fig Milestone 8/8 Alphabet-Invariant Track A+B convergence matrix across 4 historical transliterations & 3 distinct alphabets (ZL, IT, FSG, Currier; 0 plaintext words claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

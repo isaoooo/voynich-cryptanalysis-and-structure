@@ -881,6 +881,9 @@ from exp862_1500test_grand_milestone_cross_family_fdr_and_epistemic_audit import
 from exp863_v5_plus_seam_blind_even_mdl_compression_audit import run_exp863
 from exp864_circular_rings_vs_linear_prose_r3_to_r1_seam_audit import run_exp864
 from exp865_865exp_milestone_4transcriber_zl_it_fg_cd_volvelle_and_seam_replication import run_exp865
+from exp866_non_eva_fsg_and_currier_pareto_knee_sweep_k36_to_k144 import run_exp866
+from exp867_cross_transcriber_zodiac_solstice_astro_dry_pole_and_fsg_2x2 import run_exp867
+from exp868_275fig_milestone_alphabet_invariant_track_ab_convergence_matrix import run_exp868
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1773,6 +1776,9 @@ def main():
     r863 = run_exp863()
     r864 = run_exp864()
     r865 = run_exp865()
+    r866 = run_exp866()
+    r867 = run_exp867()
+    r868 = run_exp868()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -2848,6 +2854,9 @@ def main():
             "exp863_m1_net_mdl_saved_bits": r863["models"]["M1_108Volvelle_Concentric"]["net_mdl_saved_vs_m0"],
             "exp864_all_circular_seam_z": r864["groups"]["00_ALL_Circular_Rings"]["within_ring_seam_z"],
             "exp865_fsg_non_eva_lev1_pct": r865["transcribers"]["FG2a_FSG"]["blind_even_lev1_pct"],
+            "exp866_fsg_pareto_knee_k": r866["pareto_knees"]["FG2a_FSG"],
+            "exp867_fsg_vs_zl_d1_r": r867["fg2a_fsg_non_eva"]["folio_d1_vs_zl_r"],
+            "exp868_alphabet_inv_pillars": r868["n_pillars_verified"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

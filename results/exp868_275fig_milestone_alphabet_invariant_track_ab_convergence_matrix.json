@@ -1,0 +1,79 @@
+{
+  "experiment": "Exp868_275Fig_Milestone_Alphabet_Invariant_Track_AB_Convergence_Matrix",
+  "n_pillars_verified": 8,
+  "matrix": [
+    {
+      "id": "I1",
+      "pillar": "Blind Odd->Even K=108 <=Lev1 >= 93%",
+      "ZL3b": "93.91%",
+      "IT2a": "94.08%",
+      "FG2a_FSG": "97.28%",
+      "CD2a_Cur": "96.12%",
+      "pass_str": "4/4"
+    },
+    {
+      "id": "I2",
+      "pillar": "1-Sheet Pareto Knee K* <= 108",
+      "ZL3b": "K*=108",
+      "IT2a": "K*=108",
+      "FG2a_FSG": "K*=108",
+      "CD2a_Cur": "K*=108",
+      "pass_str": "4/4"
+    },
+    {
+      "id": "I3",
+      "pillar": "Closed-Class Ring-2 Top-72 >= 78% (vs Latin 48%)",
+      "ZL3b": "78.94%",
+      "IT2a": "78.07%",
+      "FG2a_FSG": "84.3%",
+      "CD2a_Cur": "83.94%",
+      "pass_str": "4/4"
+    },
+    {
+      "id": "I4",
+      "pillar": "Concentric Outer-to-Hub MI Ratio <= 0.25",
+      "ZL3b": "0.205",
+      "IT2a": "0.204",
+      "FG2a_FSG": "0.228",
+      "CD2a_Cur": "0.227",
+      "pass_str": "4/4"
+    },
+    {
+      "id": "I5",
+      "pillar": "Within-Line R3->R1 Seam Domino (z >= +80)",
+      "ZL3b": "z=+240",
+      "IT2a": "z=+252",
+      "FG2a_FSG": "z=+236",
+      "CD2a_Cur": "z=+85",
+      "pass_str": "4/4"
+    },
+    {
+      "id": "I6",
+      "pillar": "Zodiac 12-Month Solar Declination (p < 0.03)",
+      "ZL3b": "r=+0.800",
+      "IT2a": "r=+0.643",
+      "FG2a_FSG": "N/A (untranscr.)",
+      "CD2a_Cur": "N/A (untranscr.)",
+      "pass_str": "2/2"
+    },
+    {
+      "id": "I7",
+      "pillar": "Circular Dry Label Pole & FSG Herbal/Balneo D1",
+      "ZL3b": "OR=2.50",
+      "IT2a": "OR=2.48",
+      "FG2a_FSG": "H/B OR=3.33",
+      "CD2a_Cur": "N/A (untranscr.)",
+      "pass_str": "3/3"
+    },
+    {
+      "id": "I8",
+      "pillar": "Folio-Level 2x2 D1 & D2 Plane Concordance",
+      "ZL3b": "Ref",
+      "IT2a": "EVA Ref",
+      "FG2a_FSG": "D1 r=+0.954 D2 r=+0.775",
+      "CD2a_Cur": "Subset",
+      "pass_str": "PASS"
+    }
+  ],
+  "historical_plaintext_words_claimed": 0
+}

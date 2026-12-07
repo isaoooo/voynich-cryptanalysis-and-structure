@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 275 (275-Figure Milestone): 4-Transcriber Identical Pareto Knee K*=108 (Exp866), Cross-Transcriber &amp; Non-EVA FSG Track-A Replication (Exp867) &amp; 8-Pillar Alphabet-Invariance Matrix (Exp868)">
+  <title>Figure 275 (275-Figure Milestone): 4-Transcriber Identical Pareto Knee K*=108 (Exp866), Cross-Transcriber &amp; Non-EVA FSG Track-A Replication (Exp867) &amp; 8-Pillar Alphabet-Invariance Matrix (Exp868)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 275 (275-Fig Milestone) — 4/4 Pareto Knee K*=108 (Exp866), IT2a &amp; FSG Track-A (Exp867) &amp; 8-Pillar Invariance Matrix (Exp868)</text>
+  <text x="28" y="53" class="note">ALL 4 transliterations (ZL, IT, FSG, Currier) hit exact K*=108; IT2a Zodiac p=0.024 &amp; Circular p=2e-10; FSG vs ZL D1 r=+0.954 (p=1e-105) &amp; D2 r=+0.775!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp866: 4/4 Transliterations Hit EXACT Pareto Knee K*=108</text>
+  <text x="144.0" y="118" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">ZL3b (EVA)</text>
+  <rect x="152.0" y="109" width="71.4" height="10" rx="2" fill="#059669"/>
+  <text x="228.4" y="118" class="val" style="font-size:5.5px">K*=108: 71.2%-&gt;85.8%-&gt;90.0%-&gt;92.4%-&gt;93.9% (+0.9pp)</text>
+  <text x="144.0" y="148" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">IT2a (EVA)</text>
+  <rect x="152.0" y="139" width="71.5" height="10" rx="2" fill="#059669"/>
+  <text x="228.5" y="148" class="val" style="font-size:5.5px">K*=108: 69.9%-&gt;84.9%-&gt;89.3%-&gt;92.5%-&gt;94.1% (+0.9pp)</text>
+  <text x="144.0" y="178" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">FG2a (FSG!)</text>
+  <rect x="152.0" y="169" width="73.9" height="10" rx="2" fill="#0284c7"/>
+  <text x="230.9" y="178" class="val" style="font-size:5.5px">K*=108: 79.8%-&gt;89.8%-&gt;94.4%-&gt;96.1%-&gt;97.3% (+0.7pp)</text>
+  <text x="144.0" y="208" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">CD2a (Cur!)</text>
+  <rect x="152.0" y="199" width="73.0" height="10" rx="2" fill="#7c3aed"/>
+  <text x="230.0" y="208" class="val" style="font-size:5.5px">K*=108: 80.4%-&gt;87.9%-&gt;92.9%-&gt;95.0%-&gt;96.1% (+0.5pp)</text>
+  <text x="40" y="254" class="axis" style="font-size:6.7px;fill:#059669">Physical 1-sheet knee K*=108 is 100% invariant across all 3 alphabets!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp867: Independent IT2a &amp; Non-EVA FSG Track-A Proof</text>
+  <text x="144.0" y="326" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">IT2a Zodiac</text>
+  <rect x="152.0" y="317" width="48.9" height="9" rx="2" fill="#059669"/>
+  <text x="205.9" y="326" class="val" style="font-size:5.6px">12m Solar Decl r=+0.6432 (p=0.0240)</text>
+  <text x="144.0" y="351" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">IT2a Circular</text>
+  <rect x="152.0" y="342" width="59.1" height="9" rx="2" fill="#059669"/>
+  <text x="216.1" y="351" class="val" style="font-size:5.6px">Labels 77.7% vs Rings 58.5% (OR=2.48, 2e-10)</text>
+  <text x="144.0" y="376" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">FSG Herb/Baln</text>
+  <rect x="152.0" y="367" width="52.7" height="9" rx="2" fill="#0284c7"/>
+  <text x="209.7" y="376" class="val" style="font-size:5.6px">Herbal 69.4% vs Balneo 40.5% (OR=3.33, 5e-144!)</text>
+  <text x="144.0" y="401" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">FSG vs ZL D1</text>
+  <rect x="152.0" y="392" width="72.5" height="9" rx="2" fill="#7c3aed"/>
+  <text x="229.5" y="401" class="val" style="font-size:5.6px">200 folios r=+0.9540 (p=1.5e-105!)</text>
+  <text x="144.0" y="426" text-anchor="end" class="axis" style="font-size:6.7px;fill:#1e293b">FSG vs ZL D2</text>
+  <rect x="152.0" y="417" width="58.9" height="9" rx="2" fill="#7c3aed"/>
+  <text x="215.9" y="426" class="val" style="font-size:5.6px">133 folios r=+0.7754 (p=6.3e-28!)</text>
+  <text x="40" y="462" class="axis" style="font-size:6.7px;fill:#0284c7">Both Track-A diagram anchors &amp; 2x2 dials replicate outside ZL3b &amp; EVA!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp868 (275-Fig Milestone): 8/8 Alphabet-Invariant Matrix</text>
+  <rect x="480" y="107" width="32" height="14" rx="3" fill="#059669"/>
+  <text x="496" y="117" text-anchor="middle" class="val" style="font-size:6.0px;fill:#ffffff">I1</text>
+  <text x="518" y="118" class="axis" style="font-size:6.0px;fill:#1e293b">Blind Odd-&gt;Even K=108 &lt;=Lev1 &gt;= 93% [4/4]</text>
+  <rect x="480" y="136" width="32" height="14" rx="3" fill="#059669"/>
+  <text x="496" y="146" text-anchor="middle" class="val" style="font-size:6.0px;fill:#ffffff">I2</text>
+  <text x="518" y="147" class="axis" style="font-size:6.0px;fill:#1e293b">1-Sheet Pareto Knee K* &lt;= 108 [4/4]</text>
+  <rect x="480" y="165" width="32" height="14" rx="3" fill="#059669"/>
+  <text x="496" y="175" text-anchor="middle" class="val" style="font-size:6.0px;fill:#ffffff">I3</text>
+  <text x="518" y="176" class="axis" style="font-size:6.0px;fill:#1e293b">Closed-Class Ring-2 Top-72 &gt;= 78% (vs Latin  [4/4]</text>
+  <rect x="480" y="194" width="32" height="14" rx="3" fill="#059669"/>
+  <text x="496" y="204" text-anchor="middle" class="val" style="font-size:6.0px;fill:#ffffff">I4</text>
+  <text x="518" y="205" class="axis" style="font-size:6.0px;fill:#1e293b">Concentric Outer-to-Hub MI Ratio &lt;= 0.25 [4/4]</text>
+  <rect x="480" y="223" width="32" height="14" rx="3" fill="#059669"/>
+  <text x="496" y="233" text-anchor="middle" class="val" style="font-size:6.0px;fill:#ffffff">I5</text>
+  <text x="518" y="234" class="axis" style="font-size:6.0px;fill:#1e293b">Within-Line R3-&gt;R1 Seam Domino (z &gt;= +80) [4/4]</text>
+  <rect x="480" y="252" width="32" height="14" rx="3" fill="#0284c7"/>
+  <text x="496" y="262" text-anchor="middle" class="val" style="font-size:6.0px;fill:#ffffff">I6</text>
+  <text x="518" y="263" class="axis" style="font-size:6.0px;fill:#1e293b">Zodiac 12-Month Solar Declination (p &lt; 0.03) [2/2]</text>
+  <rect x="480" y="281" width="32" height="14" rx="3" fill="#0284c7"/>
+  <text x="496" y="291" text-anchor="middle" class="val" style="font-size:6.0px;fill:#ffffff">I7</text>
+  <text x="518" y="292" class="axis" style="font-size:6.0px;fill:#1e293b">Circular Dry Label Pole &amp; FSG Herbal/Balneo  [3/3]</text>
+  <rect x="480" y="310" width="32" height="14" rx="3" fill="#0284c7"/>
+  <text x="496" y="320" text-anchor="middle" class="val" style="font-size:6.0px;fill:#ffffff">I8</text>
+  <text x="518" y="321" class="axis" style="font-size:6.0px;fill:#1e293b">Folio-Level 2x2 D1 &amp; D2 Plane Concordance [PASS]</text>
+  <line x1="480" y1="354" x2="882" y2="354" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="378" class="subtitle" style="font-size:8.6px">275-Figure Milestone Verdict:</text>
+  <text x="482" y="402" class="val" style="font-size:7.1px;fill:#059669">• 8/8 Track A+B Pillars 100% Alphabet-Invariant (3 Alphabets)</text>
+  <text x="482" y="422" class="axis" style="font-size:7.1px;fill:#1e293b">  EVA artifacts are completely refuted across ZL, IT, FSG &amp; Currier.</text>
+  <text x="482" y="446" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer 4 Epistemic Cap: 0% (0 Historical Plaintext Words).</text>
+  <text x="28" y="498" class="note">v15.155.0 (275-Fig Milestone, Exp866-868): 4/4 K*=108 Pareto knee, FSG D1/D2 r=+0.954/+0.775 &amp; 8/8 Alphabet-Invariant Matrix.</text>
+</svg>

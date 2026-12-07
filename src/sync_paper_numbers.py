@@ -743,6 +743,9 @@ def sync_paper_numbers() -> Path:
     r863 = load("exp863_v5_plus_seam_blind_even_mdl_compression_audit.json")
     r864 = load("exp864_circular_rings_vs_linear_prose_r3_to_r1_seam_audit.json")
     r865 = load("exp865_865exp_milestone_4transcriber_zl_it_fg_cd_volvelle_and_seam_replication.json")
+    r866 = load("exp866_non_eva_fsg_and_currier_pareto_knee_sweep_k36_to_k144.json")
+    r867 = load("exp867_cross_transcriber_zodiac_solstice_astro_dry_pole_and_fsg_2x2.json")
+    r868 = load("exp868_275fig_milestone_alphabet_invariant_track_ab_convergence_matrix.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1653,6 +1656,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightSixThreeMdl}}{{{r863['models']['M1_108Volvelle_Concentric']['net_mdl_saved_vs_m0']:,.1f}}}",
         f"\\newcommand{{\\ExpEightSixFourCircZ}}{{{r864['groups']['00_ALL_Circular_Rings']['within_ring_seam_z']:+.2f}}}",
         f"\\newcommand{{\\ExpEightSixFiveFsgCov}}{{{r865['transcribers']['FG2a_FSG']['blind_even_lev1_pct']:.2f}\\%}}",
+        f"\\newcommand{{\\ExpEightSixSixFsgKnee}}{{{r866['pareto_knees']['FG2a_FSG']}}}",
+        f"\\newcommand{{\\ExpEightSixSevenFsgR}}{{{r867['fg2a_fsg_non_eva']['folio_d1_vs_zl_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpEightSixEightInv}}{{{r868['n_pillars_verified']}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

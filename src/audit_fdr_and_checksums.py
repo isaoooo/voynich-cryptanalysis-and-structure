@@ -798,6 +798,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r863 = load("exp863_v5_plus_seam_blind_even_mdl_compression_audit.json")
     r864 = load("exp864_circular_rings_vs_linear_prose_r3_to_r1_seam_audit.json")
     r865 = load("exp865_865exp_milestone_4transcriber_zl_it_fg_cd_volvelle_and_seam_replication.json")
+    r867 = load("exp867_cross_transcriber_zodiac_solstice_astro_dry_pole_and_fsg_2x2.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2307,6 +2308,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp864_circular_rings_closure_last_to_first_null", "null_control", float(r864["groups"]["00_ALL_Circular_Rings"]["closure_p"])),
         ("exp865_fg2a_fsg_non_eva_seam_inline_perm", "positive_claim", float(r865["transcribers"]["FG2a_FSG"]["seam_inline_p"])),
         ("exp865_cd2a_currier_non_eva_seam_inline_perm", "positive_claim", float(r865["transcribers"]["CD2a_Currier"]["seam_inline_p"])),
+        ("exp867_it2a_zodiac_12m_solar_decl_spearman", "positive_claim", float(r867["it2a_eva"]["zodiac_12m_p"])),
+        ("exp867_it2a_all_circular_dry_label_pole_fisher", "positive_claim", float(r867["it2a_eva"]["circular_p"])),
+        ("exp867_fsg_herbal_vs_balneo_d1_fisher", "positive_claim", float(r867["fg2a_fsg_non_eva"]["herbal_vs_balneo_p"])),
+        ("exp867_fsg_vs_zl_200folio_d1_spearman", "positive_claim", float(r867["fg2a_fsg_non_eva"]["folio_d1_vs_zl_p"])),
+        ("exp867_fsg_vs_zl_133folio_d2_spearman", "positive_claim", float(r867["fg2a_fsg_non_eva"]["folio_d2_vs_zl_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

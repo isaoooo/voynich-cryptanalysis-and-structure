@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 865,
-  "n_edges": 1283,
+  "n_nodes": 868,
+  "n_edges": 1289,
   "status_counts": {
     "refuted": 44,
-    "supported": 721,
+    "supported": 724,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1001,
+    "derived_from": 1004,
     "refutes": 19,
-    "synthesizes": 224,
+    "synthesizes": 227,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -28449,6 +28449,11 @@
           "exp_id": "Exp844",
           "exp_num": 844,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp866",
+          "exp_num": 866,
+          "relation": "derived_from"
         }
       ]
     },
@@ -29356,6 +29361,119 @@
         {
           "exp_id": "Exp860",
           "exp_num": 860,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp866",
+          "exp_num": 866,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp867",
+          "exp_num": 867,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp868",
+          "exp_num": 868,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp866",
+      "exp_num": 866,
+      "title": "Exp866_NonEVA_FSG_and_Currier_Pareto_Knee_Sweep_K36_to_K144",
+      "headline": "Exp866 (Solid 1 — Track B): Cross-Alphabet Pareto Knee Sweep (K = 36..144) Across ZL3b-EVA, IT2a-EVA, Non-EVA FG2a-FSG, and Non-EVA CD2a-Currier",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 275",
+      "script": "src/exp866_non_eva_fsg_and_currier_pareto_knee_sweep_k36_to_k144.py",
+      "parents": [
+        {
+          "exp_id": "Exp838",
+          "exp_num": 838,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp865",
+          "exp_num": 865,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp868",
+          "exp_num": 868,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp867",
+      "exp_num": 867,
+      "title": "Exp867_Cross_Transcriber_Zodiac_Solstice_Astro_Dry_Pole_and_FSG_2x2",
+      "headline": "Exp867 (Solid 2 — Track A): Cross-Transcriber & Non-EVA (FSG) Replication of Zodiac 12-Month Solar Declination, Astro Dry Label Pole & Folio 2x2 Plane",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (5/5)",
+      "figure": "Fig. 275",
+      "script": "src/exp867_cross_transcriber_zodiac_solstice_astro_dry_pole_and_fsg_2x2.py",
+      "parents": [
+        {
+          "exp_id": "Exp865",
+          "exp_num": 865,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp868",
+          "exp_num": 868,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp868",
+      "exp_num": 868,
+      "title": "Exp868_275Fig_Milestone_Alphabet_Invariant_Track_AB_Convergence_Matrix",
+      "headline": "Exp868 (Core Bet — 275-Figure Milestone, Track A + Track B) Complete Alphabet-Invariant Track A + Track B Convergence Matrix Across",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 275",
+      "script": "src/exp868_275fig_milestone_alphabet_invariant_track_ab_convergence_matrix.py",
+      "parents": [
+        {
+          "exp_id": "Exp865",
+          "exp_num": 865,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp866",
+          "exp_num": 866,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp867",
+          "exp_num": 867,
           "relation": "synthesizes"
         }
       ],
@@ -40605,6 +40723,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp838",
+      "target": "Exp866",
+      "source_num": 838,
+      "target_num": 866,
+      "relation": "derived_from",
+      "note": "Cited in Exp866 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp840",
       "target": "Exp841",
       "source_num": 840,
@@ -40908,6 +41035,51 @@
       "target_num": 862,
       "relation": "derived_from",
       "note": "Cited in Exp862 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp865",
+      "target": "Exp866",
+      "source_num": 865,
+      "target_num": 866,
+      "relation": "derived_from",
+      "note": "Cross-alphabet Pareto knee sweep (K=36..144): ALL 4/4 transliterations (ZL3b, IT2a, non-EVA FG2a-FSG, non-EVA CD2a-Currier) hit the EXACT same Pareto optimal knee K*=108",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp865",
+      "target": "Exp867",
+      "source_num": 865,
+      "target_num": 867,
+      "relation": "derived_from",
+      "note": "Cross-transcriber & non-EVA FSG Track-A replication: IT2a Zodiac r=+0.643 (p=0.024) & Circular OR=2.48 (p=2.0e-10); FSG Herbal vs Balneo OR=3.33 (p=5.1e-144) & FSG vs ZL folio concordance D1 r=+0.954 (200f) / D2 r=+0.775 (133f)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp865",
+      "target": "Exp868",
+      "source_num": 865,
+      "target_num": 868,
+      "relation": "synthesizes",
+      "note": "Cited in Exp868 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp866",
+      "target": "Exp868",
+      "source_num": 866,
+      "target_num": 868,
+      "relation": "synthesizes",
+      "note": "275-Fig Milestone 8/8 Alphabet-Invariant Track A+B convergence matrix across 4 historical transliterations & 3 distinct alphabets (ZL, IT, FSG, Currier; 0 plaintext words claimed)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp867",
+      "target": "Exp868",
+      "source_num": 867,
+      "target_num": 868,
+      "relation": "synthesizes",
+      "note": "Cited in Exp868 docstring",
       "evidence_source": "docstring"
     }
   ]

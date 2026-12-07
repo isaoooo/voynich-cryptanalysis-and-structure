@@ -1,0 +1,24 @@
+{
+  "experiment": "Exp867_Cross_Transcriber_Zodiac_Solstice_Astro_Dry_Pole_and_FSG_2x2",
+  "it2a_eva": {
+    "zodiac_12m_n": 12,
+    "zodiac_12m_r": 0.6432,
+    "zodiac_12m_p": 0.02403860919722506,
+    "circular_labels_d1_pct": 77.7,
+    "circular_rings_d1_pct": 58.5,
+    "circular_or": 2.48,
+    "circular_p": 2.041591123024089e-10
+  },
+  "fg2a_fsg_non_eva": {
+    "herbal_d1_pct": 69.4,
+    "balneo_d1_pct": 40.5,
+    "herbal_vs_balneo_or": 3.326,
+    "herbal_vs_balneo_p": 5.05124969781224e-144,
+    "folio_d1_vs_zl_n": 200,
+    "folio_d1_vs_zl_r": 0.954,
+    "folio_d1_vs_zl_p": 1.5374271147438944e-105,
+    "folio_d2_vs_zl_n": 133,
+    "folio_d2_vs_zl_r": 0.7754,
+    "folio_d2_vs_zl_p": 6.310733722428219e-28
+  }
+}
