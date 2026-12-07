@@ -22618,6 +22618,86 @@ def build_fig251_exp794_796(r794: dict, r795: dict, r796: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig252_exp797_799(r797: dict, r798: dict, r799: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 252: Exact Medieval Astronomical/Galenic Models vs Zodiac @Lz (Exp797), Stars W4 vs Zodiac Dial (Exp798) & 15th-Century Pen-and-Paper Instrument Showdown (Exp799)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 252 — Zodiac Astronomy vs Galenic (Exp797), Stars W4 x Zodiac Dial (Exp798) &amp; 15c Instrument Showdown (Exp799)</text>')
+    lines.append('  <text x="28" y="53" class="note">Both Zodiac dials peak at 84.3-84.8 deg (beating Galenic/Weather); Stars locks V:a (F=7.08, p=9.6e-18); 15c 3-Ring Volvelle wins #1 (5/6 PASS).</text>')
+
+    # Panel A (Top-Left): Exp797 Medieval Astronomical vs Galenic Models on D1 (LOO R^2)
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp797 (Track A): Zodiac @Lz D1 Model LOO R^2</text>')
+    ax0 = 166.0
+    d1_rows = sorted([r for r in r797["model_x_dial_results"] if r["dial"] == "D1_Va_vs_Ve"], key=lambda x: x["loo_r2"], reverse=True)[:5]
+    for idx, r in enumerate(d1_rows):
+        yc = 114 + idx * 26
+        val = max(r["loo_r2"], 0.0)
+        bw = min(max((val / 0.75) * 95.0, 6.0), 95.0)
+        col = "#059669" if r["sig_fdr_005"] else "#94a3b8"
+        nm = r["model"].replace("M1_", "").replace("M2_", "").replace("M3_", "").replace("M6_", "").replace("M8_", "")[:18]
+        txt = f"LOO R2={r['loo_r2']:+.3f} | r={r['spearman_r']:+.3f} | AICc={r['aicc']:.1f}"
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(nm)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.3px">{escape(txt)}</text>')
+    ph1 = r797["circular_phase"]["D1_Va_vs_Ve"]
+    ph6 = r797["circular_phase"]["D6_Edy_inv"]
+    lines.append(f'  <text x="40" y="254" class="axis" style="font-size:6.9px;fill:#059669">Exact circular peaks agree to 0.5 deg: D1={ph1["peak_ecl_deg"]} deg &amp; D6={ph6["peak_ecl_deg"]} deg (~5.5 deg pre-Solstice)!</text>')
+
+    # Panel B (Bottom-Left): Exp798 Stars W4 Signature Folios vs Zodiac Dial
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp798 (Track A): Stars Q20 (n=25 fols, 292 paras) x Zodiac Dial</text>')
+    bx0 = 158.0
+    oe = r798["odd_even_reliability"]
+    an = r798["paragraph_anova"]
+    w4 = r798["w4_signature_parent_links"]
+    b_rows = [
+        ("Stars O->E V:a", oe["va_r"], f"r={oe['va_r']:+.3f} (p={oe['va_p']:.1e}) | Para ANOVA F={an['va_F']:.2f} (eta2={an['va_eta2']:.2f})", "#059669"),
+        ("Stars O->E -edy", oe["edy_r"], f"r={oe['edy_r']:+.3f} (p={oe['edy_p']:.1e}) | Q20 order r={r798['q20_correlations']['order_vs_edy_r']:+.3f} (p=0.04)", "#0284c7"),
+        ("W4 'ched' x -edy", w4["ched"]["vs_edy_r"], f"r={w4['ched']['vs_edy_r']:+.3f} (p={w4['ched']['vs_edy_p']:.4f}) — #1 Stars signature!", "#7c3aed"),
+        ("W4 'ksh' x V:a", w4["ksh"]["vs_va_r"], f"r={w4['ksh']['vs_va_r']:+.3f} (p={w4['ksh']['vs_va_p']:.4f}) | V:a vs -edy r={r798['q20_correlations']['va_vs_edy_r']:+.3f}", "#d97706"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 324 + idx * 30
+        bw = min(max((abs(rv) / 0.90) * 85.0, 12.0), 85.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="458" class="axis" style="font-size:6.9px;fill:#059669">Stars folios lock BOTH Zodiac dials (39% para var) &amp; couple to W4 cores (ched, ksh).</text>')
+
+    # Panel C (Right): Exp799 Track B 15th-Century Pen-and-Paper Instrument Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp799 (Track B): 15c Pen-and-Paper Instrument Showdown</text>')
+    cx0 = 602.0
+    insts = [
+        ("MS 408 (Real)", r799["MS408_Real"], "#059669"),
+        ("I1 Volvelle 3Ring", r799["I1_Volvelle_3Ring"], "#0284c7"),
+        ("I3 Shorthand Grid", r799["I3_Shorthand_Grid"], "#d97706"),
+        ("I2 Polygraphic Tbl", r799["I2_Polygraphic_Table"], "#dc2626"),
+    ]
+    for idx, (lbl, d, col) in enumerate(insts):
+        yc = 122 + idx * 42
+        m = d["metrics"]
+        bw = min(max((d["pass_of_6"] / 6.0) * 90.0, 12.0), 90.0)
+        txt = f"{d['pass_of_6']}/6 | S3={m['s3_rep_pct']:.1f}% | Ord={m['demut_interior_bits']:+.2f}b | Zod={m['zodiac_r']:+.2f}"
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.9px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.2px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="300" x2="882" y2="300" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="326" class="subtitle" style="font-size:8.6px">15th-Century Instrument Verdict (Track B):</text>')
+    lines.append('  <text x="482" y="352" class="val" style="font-size:7.1px;fill:#0284c7">• #1 Concentric 3-Ring Volvelle (f57v/Llull, 108 entries, 1 sheet):</text>')
+    lines.append('  <text x="482" y="370" class="axis" style="font-size:7.1px;fill:#1e293b">  5/6 PASS (S3=0%, Ord=-1.10b, Reset=0.1%, Zod=+0.93, W4 PASS).</text>')
+    lines.append('  <text x="482" y="392" class="val" style="font-size:7.1px;fill:#d97706">• #2 Notarial Shorthand Grid (3/6): Latin stream breaks S3=24.7%.</text>')
+    lines.append('  <text x="482" y="412" class="val" style="font-size:7.1px;fill:#dc2626">• #3 Polygraphic Column Table (1/6): FALSIFIED (Ord=+2.42b).</text>')
+    lines.append('  <text x="482" y="446" class="axis" style="font-size:6.9px;fill:#64748b">0 historical plaintext words claimed across all 799 experiments.</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.132.0 (Exp797-799): Zodiac peaks at 84.3-84.8 deg (~5.5 deg pre-Solstice); Stars locks V:a/-edy; 15c 3-Ring Volvelle wins #1 (5/6).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -23403,6 +23483,9 @@ def generate_figures() -> list[Path]:
     r794 = json.loads((RESULTS_DIR / "exp794_w4_folio_signature_core_parents_anatomy.json").read_text(encoding="utf-8"))
     r795 = json.loads((RESULTS_DIR / "exp795_audit_of_15_crossfolio_s3_and_14_repeated_s2l2_stems.json").read_text(encoding="utf-8"))
     r796 = json.loads((RESULTS_DIR / "exp796_demutated_r2_herbalA_folio_signature_vs_16d_visuals.json").read_text(encoding="utf-8"))
+    r797 = json.loads((RESULTS_DIR / "exp797_zodiac_12month_exact_medieval_astronomical_and_galenic_models.json").read_text(encoding="utf-8"))
+    r798 = json.loads((RESULTS_DIR / "exp798_stars_w4_signature_folios_vs_zodiac_solar_dial_and_q20_structure.json").read_text(encoding="utf-8"))
+    r799 = json.loads((RESULTS_DIR / "exp799_15th_century_pen_and_paper_instrument_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -23656,6 +23739,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig249_exp788_790_790exp_milestone_hapax_curAB_and_hoax10.svg", build_fig249_exp788_790(r788, r789, r790)),
         (FIGURES_DIR / "fig250_exp791_793_250fig_grand_milestone_line0_cliff_and_hoax11.svg", build_fig250_exp791_793(r791, r792, r793)),
         (FIGURES_DIR / "fig251_exp794_796_w4_signatures_s3_audit_and_demut_visual_null.svg", build_fig251_exp794_796(r794, r795, r796)),
+        (FIGURES_DIR / "fig252_exp797_799_zodiac_astron_stars_q20_and_15c_volvelle.svg", build_fig252_exp797_799(r797, r798, r799)),
     ]
     written = []
     for path, content in outputs:

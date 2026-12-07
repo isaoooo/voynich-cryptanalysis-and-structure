@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 796,
+  "n_experiments_indexed": 799,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_Zodiac_12Month_Exact_Medieval_Astronomical_and_Galenic_Curve",
-      "title_ja": "疑問1：【堅実1・層2/4・方針A】黄道 `@Lz` の2つの生存ダイヤル（`V:a/V:e` と `-edy/-ey`）は、真の太陽赤緯・北緯45度/50度の日照時間・ユリウス暦月日数・中世ガレノス四気質（温湿/温乾/冷乾/冷湿）のどの実在体系と最も厳密に一致するか？（W3）",
-      "why_new_ja": "無意味モデルが破れない唯一の明確な図版ロック `W10` が、天文学的スカラーか中世医学の季節気質表かを直接特定できる。"
+      "id": "Q1_800Exp_Milestone_f57v_Physical_Volvelle_vs_Mutation_Alphabet",
+      "title_ja": "疑問1：【堅実1（800実験大節目）・方針B】`Exp799` で15世紀実在道具1位となった同心回転円盤（ボルベル）の仕様は、MS 408 自身の `f57v` 4重同心円盤図（Ring 1〜4）に刻まれた実文字・`4×13` 周期・`+e/+o/+l/+d` および `V:a/V:e` 記号群と直接一致するか？（W2/W3）",
+      "why_new_ja": "抽象モデルではなく、写本自身に描かれた物理円盤 `f57v` が本当に語幹変異・ダイヤル切替の道具表かを直接照合できる。"
     },
     {
-      "id": "Q2_Stars_W4_Signature_Folios_vs_Zodiac_Solar_Dial_and_Marginal_Stars",
-      "title_ja": "疑問2：【堅実2・層2/4・方針A】`Exp794` で最強の葉固有署名（`+26.3pp`）を示した星付きレシピ章（`f103r`〜`f116r`・25葉）の `V:a/V:e` 分布と上位代表親語幹は、黄道12ヶ月の季節ダイヤル（`Exp760` で `r=+0.757` 転移）や余白の星印数・段落構造と連動しているか？（W3）",
-      "why_new_ja": "`W4`（星付きの葉固有署名）と `W10`（黄道太陽ダイヤル）を直接接続し、星付きレシピ群が季節・体液カテゴリで分類されているかを検証できる。"
+      "id": "Q2_Projecting_Stars_25Folios_and_6Label_Classes_onto_Solstice_Axis",
+      "title_ja": "疑問2：【堅実2・方針A】`Exp797/798` で確定した黄道の夏至・冬至軸（`D1 V:a/V:e` × `D6 -edy/-ey`）上に、星付きレシピ章の25葉と全6図版ラベル群（`@Lz/@Lf/@Lc/@Lt/@Ln/@Ls`）を同時投影した場合、星付きレシピ群は夏至（乾/温）型と冬至（湿/冷）型の2つの実在レシピ群に分かれるか？（W3）",
+      "why_new_ja": "黄道と星付きレシピ章を同一の季節・天文学座標系へ統合し、レシピ章の組織原理を直接検証できる。"
     },
     {
-      "id": "Q3_15th_Century_PenAndPaper_Instrument_Showdown_Volvelle_vs_Table_vs_Shorthand",
-      "title_ja": "疑問3：【本丸・層3/4・方針B】「約100親語幹＋語端DAG1文字変異（`+e/+o/+l/+d`）＋`L1→L2` 急落（`S3=0/560`）＋黄道 `V:a/V:e` 季節切替」という MS 408 の構造を、15世紀の人間が紙とペンで実行可能な実在道具3種（①`f57v` 型同心回転円盤ボルベル、②15世紀アルベルティ/トリテミウス式多表列グリッド、③中世速記・語根修飾グリッド）のどれが最も忠実に再現できるか？（W1/W2/W4）",
-      "why_new_ja": "Hoax調整を終了し、15世紀の歴史的実在メカニズム（紙とペンで実行可能な道具）の特定へ直接踏み込む。"
+      "id": "Q3_1420CE_Julian_Calendar_Solstice_Shift_84deg_vs_90deg_Precision_Test",
+      "title_ja": "疑問3：【本丸・方針A＋B】`Exp797` で黄道2ダイヤルが `0.5°` 精度で一致した夏至前オフセット（`84.3°`・`84.8°`、夏至 `90°` から `-5.5°` 先行）は、MS 408 の放射性炭素年代（1404〜1438年）における「15世紀ユリウス暦の夏至ズレ（6月12〜13日＝約9日先行）」と統計的に整合するか？（W3）",
+      "why_new_ja": "ブートストラップ信頼区間付きで15世紀ユリウス暦（1420年）vs 現代グレゴリオ暦 vs 占星術境界を直接対決させ、暦体系そのものを特定できる。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -22640,6 +22640,87 @@
           "survives_fdr_005": false
         }
       ]
+    },
+    {
+      "exp_num": 797,
+      "exp_id": "Exp797",
+      "script": "src/exp797_zodiac_12month_exact_medieval_astronomical_and_galenic_models.py",
+      "result_json": "results/exp797_zodiac_12month_exact_medieval_astronomical_and_galenic_models.json",
+      "figure": "Fig. 252",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp797_Zodiac_12Month_Exact_Medieval_Astronomical_and_Galenic_Models",
+      "headline": "Exp797 (Solid 1 — Track A): Exact Medieval Astronomical, Calendrical & Galenic Temperament Models vs Zodiac @Lz's Two BH-FDR Surviving Dials",
+      "fdr_tests": [
+        {
+          "test_id": "exp797_zodiac_d6_edy_solar_decl_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.00024623428809173,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp797_zodiac_d1_julian_days_null",
+          "role": "null_control",
+          "raw_p": 0.8872948204834684,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 798,
+      "exp_id": "Exp798",
+      "script": "src/exp798_stars_w4_signature_folios_vs_zodiac_solar_dial_and_q20_structure.py",
+      "result_json": "results/exp798_stars_w4_signature_folios_vs_zodiac_solar_dial_and_q20_structure.json",
+      "figure": "Fig. 252",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp798_Stars_W4_Signature_Folios_vs_Zodiac_Solar_Dial_and_Q20_Structure",
+      "headline": "Exp798 (Solid 2 — Track A): Connecting W4 Stars Folio Signatures (+26.3pp) to W10 Zodiac Solar Dial (V:a/V:e) & Quire-20 Starred Paragraph Structure",
+      "fdr_tests": [
+        {
+          "test_id": "exp798_stars_oe_va_reliability_spearman",
+          "role": "positive_claim",
+          "raw_p": 2.483367511114886e-07,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp798_stars_para_va_folio_anova",
+          "role": "positive_claim",
+          "raw_p": 9.599242601885215e-18,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp798_stars_w4_ched_vs_edy_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.0022,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 799,
+      "exp_id": "Exp799",
+      "script": "src/exp799_15th_century_pen_and_paper_instrument_showdown.py",
+      "result_json": "results/exp799_15th_century_pen_and_paper_instrument_showdown.json",
+      "figure": "Fig. 252",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp799_15th_Century_PenAndPaper_Instrument_Showdown",
+      "headline": "Exp799 (Core Bet — Track B): 15th-Century Pen-and-Paper Historical Instrument Showdown — Concentric Volvelle (f57v/Llull) vs Polygraphic Table (Alberti/",
+      "fdr_tests": []
     }
   ]
 }

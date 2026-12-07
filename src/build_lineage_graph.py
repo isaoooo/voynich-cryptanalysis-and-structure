@@ -416,6 +416,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (793, 794, "derived_from", "Dissects W4 folio-signature core parents: within-section Odd->Even Top-3 TF-IDF signatures persist at 22.0% vs 13.6% (+8.4pp, z=+3.26, p=0.0020), led by Stars (+26.3pp) & Herbal_A (+6.8pp)"),
     (792, 795, "derived_from", "Exhaustive audit of 15 cross-folio S3 & 14 repeated S2_L2 stems: 0/15 Same-Leaf R/V, 0/15 Diagram Labels; mostly long Line-0 p-/t- headers (pchdair, psheol), not hidden botanical cribs"),
     (745, 796, "synthesizes", "Even after r=2 de-mutation, Scribe-1 Herbal_A (n=87) shows 0/240 BH-FDR links to 16D visuals (Mantel perm p=0.915, R/V vis-vs-text p=0.399 NULL), proving Herbal_A R/V sharing is codicological/session continuity"),
+    (764, 797, "derived_from", "Both independent Zodiac @Lz dials peak at 84.3 deg & 84.8 deg (0.5 deg agreement, ~5.5 deg pre-Solstice); Solar Declination/Daylight 45N-50N (LOO R^2=+0.698) decisively beat Galenic Heat (+0.436), Ambient Weather (+0.323) & Julian Days (NULL)"),
+    (794, 798, "derived_from", "Stars Q20 (n=25 fols, 292 paras) locks BOTH Zodiac dials at folio level (V:a O->E r=+0.832, Para ANOVA F=7.08 p=9.6e-18, eta2=0.389), coupling directly to #1 W4 signature 'ched' (-edy r=+0.583, p=0.0022) & 'ksh' (V:a r=+0.448)"),
+    (793, 799, "synthesizes", "15th-century pen-and-paper instrument showdown (MS 408 6/6): #1 Concentric 3-Ring Volvelle (f57v/Llull, 108 entries, 1 sheet) wins 5/6 PASS over Notarial Shorthand (3/6, S3=24.7%) & Polygraphic Column Table (1/6 FALSIFIED, Ord=+2.42b)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

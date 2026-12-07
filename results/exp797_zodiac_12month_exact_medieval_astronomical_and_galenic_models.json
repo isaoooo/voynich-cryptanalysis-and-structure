@@ -1,0 +1,198 @@
+{
+  "experiment": "Exp797_Zodiac_12Month_Exact_Medieval_Astronomical_and_Galenic_Models",
+  "circular_phase": {
+    "D1_Va_vs_Ve": {
+      "peak_ecl_deg": 84.3,
+      "trough_ecl_deg": 264.3,
+      "offset_from_solstice_90deg": -5.7,
+      "harmonic_r2": 0.7779,
+      "amplitude_pp": 31.22
+    },
+    "D6_Edy_inv": {
+      "peak_ecl_deg": 84.8,
+      "trough_ecl_deg": 264.8,
+      "offset_from_solstice_90deg": -5.2,
+      "harmonic_r2": 0.6559,
+      "amplitude_pp": 15.19
+    }
+  },
+  "model_x_dial_results": [
+    {
+      "dial": "D1_Va_vs_Ve",
+      "model": "M1_Solar_Declination",
+      "spearman_r": 0.8366,
+      "p": 0.0006933663849484285,
+      "ols_r2": 0.7702,
+      "loo_r2": 0.6959,
+      "aicc": 68.64,
+      "q_fdr": 0.0028,
+      "sig_fdr_005": true
+    },
+    {
+      "dial": "D1_Va_vs_Ve",
+      "model": "M2_Daylight_45N_NItaly",
+      "spearman_r": 0.7951,
+      "p": 0.001994597846301114,
+      "ols_r2": 0.7712,
+      "loo_r2": 0.6979,
+      "aicc": 68.58,
+      "q_fdr": 0.0046,
+      "sig_fdr_005": true
+    },
+    {
+      "dial": "D1_Va_vs_Ve",
+      "model": "M3_Daylight_50N_CEurope",
+      "spearman_r": 0.8201,
+      "p": 0.0010873017665286408,
+      "ols_r2": 0.7713,
+      "loo_r2": 0.6981,
+      "aicc": 68.58,
+      "q_fdr": 0.0035,
+      "sig_fdr_005": true
+    },
+    {
+      "dial": "D1_Va_vs_Ve",
+      "model": "M4_Julian_Month_Days",
+      "spearman_r": -0.0459,
+      "p": 0.8872948204834684,
+      "ols_r2": 0.034,
+      "loo_r2": -0.42,
+      "aicc": 85.87,
+      "q_fdr": 0.8873,
+      "sig_fdr_005": false
+    },
+    {
+      "dial": "D1_Va_vs_Ve",
+      "model": "M5_Equinox_Cos_Ctrl",
+      "spearman_r": 0.207,
+      "p": 0.5185538923212871,
+      "ols_r2": 0.0077,
+      "loo_r2": -0.3558,
+      "aicc": 86.19,
+      "q_fdr": 0.6914,
+      "sig_fdr_005": false
+    },
+    {
+      "dial": "D1_Va_vs_Ve",
+      "model": "M6_Galenic_Heat_Binary",
+      "spearman_r": 0.6287,
+      "p": 0.028524614812521887,
+      "ols_r2": 0.6085,
+      "loo_r2": 0.4363,
+      "aicc": 75.03,
+      "q_fdr": 0.0507,
+      "sig_fdr_005": false
+    },
+    {
+      "dial": "D1_Va_vs_Ve",
+      "model": "M7_Galenic_Moisture",
+      "spearman_r": 0.1451,
+      "p": 0.6527646713666976,
+      "ols_r2": 0.0052,
+      "loo_r2": -0.4325,
+      "aicc": 86.22,
+      "q_fdr": 0.746,
+      "sig_fdr_005": false
+    },
+    {
+      "dial": "D1_Va_vs_Ve",
+      "model": "M8_Ambient_Temp_Lag30",
+      "spearman_r": 0.5825,
+      "p": 0.046893815401411874,
+      "ols_r2": 0.5127,
+      "loo_r2": 0.3228,
+      "aicc": 77.66,
+      "q_fdr": 0.075,
+      "sig_fdr_005": false
+    },
+    {
+      "dial": "D6_Edy_vs_Ey",
+      "model": "M1_Solar_Declination",
+      "spearman_r": -0.8686,
+      "p": 0.00024623428809173,
+      "ols_r2": 0.6505,
+      "loo_r2": 0.4623,
+      "aicc": 58.43,
+      "q_fdr": 0.002,
+      "sig_fdr_005": true
+    },
+    {
+      "dial": "D6_Edy_vs_Ey",
+      "model": "M2_Daylight_45N_NItaly",
+      "spearman_r": -0.8654,
+      "p": 0.00027658015313855746,
+      "ols_r2": 0.6525,
+      "loo_r2": 0.4606,
+      "aicc": 58.36,
+      "q_fdr": 0.002,
+      "sig_fdr_005": true
+    },
+    {
+      "dial": "D6_Edy_vs_Ey",
+      "model": "M3_Daylight_50N_CEurope",
+      "spearman_r": -0.856,
+      "p": 0.00038110293539798473,
+      "ols_r2": 0.6528,
+      "loo_r2": 0.4601,
+      "aicc": 58.35,
+      "q_fdr": 0.002,
+      "sig_fdr_005": true
+    },
+    {
+      "dial": "D6_Edy_vs_Ey",
+      "model": "M4_Julian_Month_Days",
+      "spearman_r": 0.1778,
+      "p": 0.5803246156924156,
+      "ols_r2": 0.0765,
+      "loo_r2": -0.1967,
+      "aicc": 70.09,
+      "q_fdr": 0.7142,
+      "sig_fdr_005": false
+    },
+    {
+      "dial": "D6_Edy_vs_Ey",
+      "model": "M5_Equinox_Cos_Ctrl",
+      "spearman_r": -0.2578,
+      "p": 0.4185603362988497,
+      "ols_r2": 0.0054,
+      "loo_r2": -0.3195,
+      "aicc": 70.98,
+      "q_fdr": 0.6088,
+      "sig_fdr_005": false
+    },
+    {
+      "dial": "D6_Edy_vs_Ey",
+      "model": "M6_Galenic_Heat_Binary",
+      "spearman_r": -0.8076,
+      "p": 0.0014892562831989099,
+      "ols_r2": 0.4933,
+      "loo_r2": 0.2704,
+      "aicc": 62.88,
+      "q_fdr": 0.004,
+      "sig_fdr_005": true
+    },
+    {
+      "dial": "D6_Edy_vs_Ey",
+      "model": "M7_Galenic_Moisture",
+      "spearman_r": -0.1077,
+      "p": 0.7390690322057565,
+      "ols_r2": 0.0021,
+      "loo_r2": -0.437,
+      "aicc": 71.02,
+      "q_fdr": 0.7883,
+      "sig_fdr_005": false
+    },
+    {
+      "dial": "D6_Edy_vs_Ey",
+      "model": "M8_Ambient_Temp_Lag30",
+      "spearman_r": -0.6484,
+      "p": 0.022579682175790212,
+      "ols_r2": 0.4378,
+      "loo_r2": 0.1601,
+      "aicc": 64.13,
+      "q_fdr": 0.0452,
+      "sig_fdr_005": true
+    }
+  ],
+  "galenic_2d_d1_ols_r2": 0.6137
+}

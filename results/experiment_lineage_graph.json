@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 796,
-  "n_edges": 1159,
+  "n_nodes": 799,
+  "n_edges": 1165,
   "status_counts": {
     "refuted": 42,
-    "supported": 654,
+    "supported": 657,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 923,
+    "derived_from": 928,
     "refutes": 18,
-    "synthesizes": 179,
+    "synthesizes": 180,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -25437,6 +25437,11 @@
           "exp_id": "Exp757",
           "exp_num": 757,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp797",
+          "exp_num": 797,
+          "relation": "derived_from"
         }
       ]
     },
@@ -25627,6 +25632,11 @@
           "exp_id": "Exp763",
           "exp_num": 763,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp798",
+          "exp_num": 798,
+          "relation": "derived_from"
         }
       ]
     },
@@ -25725,6 +25735,11 @@
           "exp_id": "Exp766",
           "exp_num": 766,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp797",
+          "exp_num": 797,
+          "relation": "derived_from"
         }
       ]
     },
@@ -25758,6 +25773,11 @@
         {
           "exp_id": "Exp771",
           "exp_num": 771,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp797",
+          "exp_num": 797,
           "relation": "derived_from"
         }
       ]
@@ -26730,6 +26750,11 @@
           "exp_id": "Exp794",
           "exp_num": 794,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp799",
+          "exp_num": 799,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -26754,7 +26779,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp798",
+          "exp_num": 798,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp795",
@@ -26803,6 +26834,91 @@
           "exp_id": "Exp777",
           "exp_num": 777,
           "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp797",
+      "exp_num": 797,
+      "title": "Exp797_Zodiac_12Month_Exact_Medieval_Astronomical_and_Galenic_Models",
+      "headline": "Exp797 (Solid 1 — Track A): Exact Medieval Astronomical, Calendrical & Galenic Temperament Models vs Zodiac @Lz's Two BH-FDR Surviving Dials",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 252",
+      "script": "src/exp797_zodiac_12month_exact_medieval_astronomical_and_galenic_models.py",
+      "parents": [
+        {
+          "exp_id": "Exp754",
+          "exp_num": 754,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp763",
+          "exp_num": 763,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp764",
+          "exp_num": 764,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp798",
+      "exp_num": 798,
+      "title": "Exp798_Stars_W4_Signature_Folios_vs_Zodiac_Solar_Dial_and_Q20_Structure",
+      "headline": "Exp798 (Solid 2 — Track A): Connecting W4 Stars Folio Signatures (+26.3pp) to W10 Zodiac Solar Dial (V:a/V:e) & Quire-20 Starred Paragraph Structure",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 252",
+      "script": "src/exp798_stars_w4_signature_folios_vs_zodiac_solar_dial_and_q20_structure.py",
+      "parents": [
+        {
+          "exp_id": "Exp760",
+          "exp_num": 760,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp794",
+          "exp_num": 794,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp799",
+      "exp_num": 799,
+      "title": "Exp799_15th_Century_PenAndPaper_Instrument_Showdown",
+      "headline": "Exp799 (Core Bet — Track B): 15th-Century Pen-and-Paper Historical Instrument Showdown — Concentric Volvelle (f57v/Llull) vs Polygraphic Table (Alberti/",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 252",
+      "script": "src/exp799_15th_century_pen_and_paper_instrument_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp793",
+          "exp_num": 793,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -36755,6 +36871,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp754",
+      "target": "Exp797",
+      "source_num": 754,
+      "target_num": 797,
+      "relation": "derived_from",
+      "note": "Cited in Exp797 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp755",
       "target": "Exp758",
       "source_num": 755,
@@ -36836,6 +36961,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp760",
+      "target": "Exp798",
+      "source_num": 760,
+      "target_num": 798,
+      "relation": "derived_from",
+      "note": "Cited in Exp798 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp761",
       "target": "Exp765",
       "source_num": 761,
@@ -36863,6 +36997,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp763",
+      "target": "Exp797",
+      "source_num": 763,
+      "target_num": 797,
+      "relation": "derived_from",
+      "note": "Cited in Exp797 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp764",
       "target": "Exp768",
       "source_num": 764,
@@ -36879,6 +37022,15 @@
       "relation": "derived_from",
       "note": "Cited in Exp771 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp764",
+      "target": "Exp797",
+      "source_num": 764,
+      "target_num": 797,
+      "relation": "derived_from",
+      "note": "Both independent Zodiac @Lz dials peak at 84.3 deg & 84.8 deg (0.5 deg agreement, ~5.5 deg pre-Solstice); Solar Declination/Daylight 45N-50N (LOO R^2=+0.698) decisively beat Galenic Heat (+0.436), Ambient Weather (+0.323) & Julian Days (NULL)",
+      "evidence_source": "curated"
     },
     {
       "source": "Exp765",
@@ -37238,6 +37390,24 @@
       "target_num": 794,
       "relation": "derived_from",
       "note": "Dissects W4 folio-signature core parents: within-section Odd->Even Top-3 TF-IDF signatures persist at 22.0% vs 13.6% (+8.4pp, z=+3.26, p=0.0020), led by Stars (+26.3pp) & Herbal_A (+6.8pp)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp793",
+      "target": "Exp799",
+      "source_num": 793,
+      "target_num": 799,
+      "relation": "synthesizes",
+      "note": "15th-century pen-and-paper instrument showdown (MS 408 6/6): #1 Concentric 3-Ring Volvelle (f57v/Llull, 108 entries, 1 sheet) wins 5/6 PASS over Notarial Shorthand (3/6, S3=24.7%) & Polygraphic Column Table (1/6 FALSIFIED, Ord=+2.42b)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp794",
+      "target": "Exp798",
+      "source_num": 794,
+      "target_num": 798,
+      "relation": "derived_from",
+      "note": "Stars Q20 (n=25 fols, 292 paras) locks BOTH Zodiac dials at folio level (V:a O->E r=+0.832, Para ANOVA F=7.08 p=9.6e-18, eta2=0.389), coupling directly to #1 W4 signature 'ched' (-edy r=+0.583, p=0.0022) & 'ksh' (V:a r=+0.448)",
       "evidence_source": "curated"
     }
   ]

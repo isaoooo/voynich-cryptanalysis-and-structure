@@ -744,6 +744,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r794 = load("exp794_w4_folio_signature_core_parents_anatomy.json")
     r795 = load("exp795_audit_of_15_crossfolio_s3_and_14_repeated_s2l2_stems.json")
     r796 = load("exp796_demutated_r2_herbalA_folio_signature_vs_16d_visuals.json")
+    r797 = load("exp797_zodiac_12month_exact_medieval_astronomical_and_galenic_models.json")
+    r798 = load("exp798_stars_w4_signature_folios_vs_zodiac_solar_dial_and_q20_structure.json")
+    r799 = load("exp799_15th_century_pen_and_paper_instrument_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2136,6 +2139,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp794_ms408_within_sec_top3_sig_perm", "positive_claim", float(r794["within_section_top3_sig_match"]["perm_p"])),
         ("exp796_demut_r2_herbalA_mantel_null", "null_control", float(r796["mantel_16d_vs_core_cos"]["demut_r2_node_perm_p"])),
         ("exp796_demut_r2_herbalA_rv_vis_txt_null", "null_control", float(r796["same_leaf_rv_visual_vs_text"]["p"])),
+        ("exp797_zodiac_d6_edy_solar_decl_spearman", "positive_claim", float(next(r["p"] for r in r797["model_x_dial_results"] if r["dial"] == "D6_Edy_vs_Ey" and r["model"] == "M1_Solar_Declination"))),
+        ("exp797_zodiac_d1_julian_days_null", "null_control", float(next(r["p"] for r in r797["model_x_dial_results"] if r["dial"] == "D1_Va_vs_Ve" and r["model"] == "M4_Julian_Month_Days"))),
+        ("exp798_stars_oe_va_reliability_spearman", "positive_claim", float(r798["odd_even_reliability"]["va_p"])),
+        ("exp798_stars_para_va_folio_anova", "positive_claim", float(r798["paragraph_anova"]["va_p"])),
+        ("exp798_stars_w4_ched_vs_edy_spearman", "positive_claim", float(r798["w4_signature_parent_links"]["ched"]["vs_edy_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

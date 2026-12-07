@@ -1,5 +1,5 @@
 {
-  "version": "15.131.0",
+  "version": "15.132.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -984,6 +984,9 @@
     "exp793_hoax11_pass_of_10": 5,
     "exp794_top3_sig_z": 3.26,
     "exp795_s3_rv_count": 0,
-    "exp796_demut_fdr_of_240": 0
+    "exp796_demut_fdr_of_240": 0,
+    "exp797_d1_peak_deg": 84.3,
+    "exp798_stars_va_anova_F": 7.08,
+    "exp799_volvelle_pass_of_6": 5
   }
 }

@@ -1,0 +1,112 @@
+{
+  "experiment": "Exp799_15th_Century_PenAndPaper_Instrument_Showdown",
+  "MS408_Real": {
+    "pass_of_6": 6,
+    "checks": {
+      "H1_edge_dag_mut": true,
+      "H2_l1_l2_cliff_s3_low": true,
+      "H3_w4_folio_sig": true,
+      "H4_zero_order_and_reset": true,
+      "H5_zodiac_solar_dial": true,
+      "H6_15c_1page_feasible": true
+    },
+    "metrics": {
+      "edge_share_pct": 78.0,
+      "dag_comp_pct": 73.2,
+      "l1_rep_pct": 4.1,
+      "l2_rep_pct": 1.2,
+      "l1_l2_ratio": 3.42,
+      "s3_rep_pct": 0.0,
+      "w4_sig_delta_pp": 9.66,
+      "w4_sig_z": 3.79,
+      "demut_interior_bits": -0.6547,
+      "inline_mi_bits": 0.1882,
+      "wrap_ret_pct": 8.3,
+      "zodiac_r": 0.8366,
+      "zodiac_p": 0.0006933663849484285,
+      "ref_sheet_entries": 100
+    }
+  },
+  "I1_Volvelle_3Ring": {
+    "pass_of_6": 5,
+    "checks": {
+      "H1_edge_dag_mut": false,
+      "H2_l1_l2_cliff_s3_low": true,
+      "H3_w4_folio_sig": true,
+      "H4_zero_order_and_reset": true,
+      "H5_zodiac_solar_dial": true,
+      "H6_15c_1page_feasible": true
+    },
+    "metrics": {
+      "edge_share_pct": 85.0,
+      "dag_comp_pct": 69.9,
+      "l1_rep_pct": 43.81,
+      "l2_rep_pct": 0.69,
+      "l1_l2_ratio": 63.79,
+      "s3_rep_pct": 0.0,
+      "w4_sig_delta_pp": 79.95,
+      "w4_sig_z": 37.13,
+      "demut_interior_bits": -1.1002,
+      "inline_mi_bits": 0.6322,
+      "wrap_ret_pct": 0.1,
+      "zodiac_r": 0.9296,
+      "zodiac_p": 1.210990693067353e-05,
+      "ref_sheet_entries": 108
+    }
+  },
+  "I2_Polygraphic_Table": {
+    "pass_of_6": 1,
+    "checks": {
+      "H1_edge_dag_mut": false,
+      "H2_l1_l2_cliff_s3_low": true,
+      "H3_w4_folio_sig": false,
+      "H4_zero_order_and_reset": false,
+      "H5_zodiac_solar_dial": false,
+      "H6_15c_1page_feasible": false
+    },
+    "metrics": {
+      "edge_share_pct": 50.0,
+      "dag_comp_pct": 68.0,
+      "l1_rep_pct": 22.88,
+      "l2_rep_pct": 0.0,
+      "l1_l2_ratio": 457.57,
+      "s3_rep_pct": 0.0,
+      "w4_sig_delta_pp": 3.23,
+      "w4_sig_z": 1.22,
+      "demut_interior_bits": 2.4245,
+      "inline_mi_bits": 0.9965,
+      "wrap_ret_pct": 0.0,
+      "zodiac_r": 0.4026,
+      "zodiac_p": 0.19450008458006626,
+      "ref_sheet_entries": 144
+    }
+  },
+  "I3_Shorthand_Grid": {
+    "pass_of_6": 3,
+    "checks": {
+      "H1_edge_dag_mut": false,
+      "H2_l1_l2_cliff_s3_low": false,
+      "H3_w4_folio_sig": true,
+      "H4_zero_order_and_reset": false,
+      "H5_zodiac_solar_dial": true,
+      "H6_15c_1page_feasible": true
+    },
+    "metrics": {
+      "edge_share_pct": 82.0,
+      "dag_comp_pct": 69.9,
+      "l1_rep_pct": 24.74,
+      "l2_rep_pct": 22.96,
+      "l1_l2_ratio": 1.08,
+      "s3_rep_pct": 24.66,
+      "w4_sig_delta_pp": 17.53,
+      "w4_sig_z": 6.82,
+      "demut_interior_bits": -0.999,
+      "inline_mi_bits": 0.0,
+      "wrap_ret_pct": 0.0,
+      "zodiac_r": 0.7972,
+      "zodiac_p": 0.001900556132001986,
+      "ref_sheet_entries": 108
+    }
+  },
+  "winner": "I1_Volvelle_3Ring"
+}

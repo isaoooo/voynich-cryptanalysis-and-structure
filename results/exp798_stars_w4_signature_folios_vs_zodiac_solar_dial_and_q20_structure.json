@@ -1,0 +1,57 @@
+{
+  "experiment": "Exp798_Stars_W4_Signature_Folios_vs_Zodiac_Solar_Dial_and_Q20_Structure",
+  "n_folios": 25,
+  "n_valid_paragraphs": 292,
+  "odd_even_reliability": {
+    "va_r": 0.8323,
+    "va_p": 2.483367511114886e-07,
+    "edy_r": 0.7092,
+    "edy_p": 7.207021355975451e-05
+  },
+  "paragraph_anova": {
+    "va_F": 7.079,
+    "va_p": 9.599242601885215e-18,
+    "va_eta2": 0.3889,
+    "edy_F": 3.132,
+    "edy_p": 3.2164833634048368e-06,
+    "edy_eta2": 0.2197
+  },
+  "q20_correlations": {
+    "order_vs_va_r": -0.2031,
+    "order_vs_va_p": 0.3303,
+    "order_vs_edy_r": 0.4131,
+    "order_vs_edy_p": 0.0401,
+    "nparas_vs_va_r": 0.0417,
+    "nparas_vs_va_p": 0.8431,
+    "nparas_vs_edy_r": 0.1844,
+    "nparas_vs_edy_p": 0.3776,
+    "va_vs_edy_r": -0.4108,
+    "va_vs_edy_p": 0.0414
+  },
+  "w4_signature_parent_links": {
+    "ched": {
+      "vs_va_r": -0.3027,
+      "vs_va_p": 0.1413,
+      "vs_edy_r": 0.5832,
+      "vs_edy_p": 0.0022
+    },
+    "lkch": {
+      "vs_va_r": -0.0104,
+      "vs_va_p": 0.9606,
+      "vs_edy_r": -0.0139,
+      "vs_edy_p": 0.9474
+    },
+    "pched": {
+      "vs_va_r": -0.1944,
+      "vs_va_p": 0.3519,
+      "vs_edy_r": 0.1681,
+      "vs_edy_p": 0.4218
+    },
+    "ksh": {
+      "vs_va_r": 0.4478,
+      "vs_va_p": 0.0248,
+      "vs_edy_r": -0.0441,
+      "vs_edy_p": 0.8341
+    }
+  }
+}
