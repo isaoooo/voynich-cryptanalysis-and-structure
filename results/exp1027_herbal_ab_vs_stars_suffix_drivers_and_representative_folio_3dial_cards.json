@@ -1,0 +1,1551 @@
+{
+  "experiment": "Exp1027",
+  "title": "Herbal-A/B Shared PC1 vs Stars Orthogonal Suffix Drivers & Representative Stars 3-Dial Cards",
+  "suffix_driver_summary": {
+    "n_herbal_ab_shared_drivers": 7,
+    "herbal_ab_shared_suffixes": [
+      "al",
+      "edy",
+      "ey",
+      "iin",
+      "in",
+      "n",
+      "ol"
+    ],
+    "n_stars_strong_drivers": 8,
+    "stars_strong_suffixes": [
+      "ain",
+      "edy",
+      "ey",
+      "iin",
+      "n",
+      "ol",
+      "or",
+      "r"
+    ]
+  },
+  "suffix_driver_table_18": [
+    {
+      "suffix": "edy",
+      "global_pc1_loading": -0.381,
+      "herbal_A_log2OR_poleB": -3.951,
+      "herbal_B_log2OR_poleB": -1.191,
+      "stars_log2OR_poleB": -0.525,
+      "role": "shared_all_three"
+    },
+    {
+      "suffix": "dy",
+      "global_pc1_loading": -0.372,
+      "herbal_A_log2OR_poleB": -0.301,
+      "herbal_B_log2OR_poleB": -0.708,
+      "stars_log2OR_poleB": 0.269,
+      "role": "neutral"
+    },
+    {
+      "suffix": "ey",
+      "global_pc1_loading": -0.307,
+      "herbal_A_log2OR_poleB": -0.409,
+      "herbal_B_log2OR_poleB": -2.128,
+      "stars_log2OR_poleB": -1.746,
+      "role": "shared_all_three"
+    },
+    {
+      "suffix": "hy",
+      "global_pc1_loading": 0.291,
+      "herbal_A_log2OR_poleB": 0.83,
+      "herbal_B_log2OR_poleB": -0.194,
+      "stars_log2OR_poleB": -0.372,
+      "role": "neutral"
+    },
+    {
+      "suffix": "al",
+      "global_pc1_loading": -0.271,
+      "herbal_A_log2OR_poleB": -1.258,
+      "herbal_B_log2OR_poleB": -0.794,
+      "stars_log2OR_poleB": -0.081,
+      "role": "herbal_ab_shared_only"
+    },
+    {
+      "suffix": "or",
+      "global_pc1_loading": 0.261,
+      "herbal_A_log2OR_poleB": 0.068,
+      "herbal_B_log2OR_poleB": 0.786,
+      "stars_log2OR_poleB": 0.473,
+      "role": "stars_specific_driver"
+    },
+    {
+      "suffix": "NULL",
+      "global_pc1_loading": 0.256,
+      "herbal_A_log2OR_poleB": -0.27,
+      "herbal_B_log2OR_poleB": 0.056,
+      "stars_log2OR_poleB": 0.245,
+      "role": "neutral"
+    },
+    {
+      "suffix": "y",
+      "global_pc1_loading": -0.254,
+      "herbal_A_log2OR_poleB": 0.683,
+      "herbal_B_log2OR_poleB": -0.363,
+      "stars_log2OR_poleB": -0.322,
+      "role": "neutral"
+    },
+    {
+      "suffix": "ar",
+      "global_pc1_loading": -0.24,
+      "herbal_A_log2OR_poleB": -1.818,
+      "herbal_B_log2OR_poleB": 0.494,
+      "stars_log2OR_poleB": 0.253,
+      "role": "neutral"
+    },
+    {
+      "suffix": "ol",
+      "global_pc1_loading": 0.234,
+      "herbal_A_log2OR_poleB": -0.729,
+      "herbal_B_log2OR_poleB": -1.404,
+      "stars_log2OR_poleB": 0.493,
+      "role": "herbal_ab_vs_stars_inverted"
+    },
+    {
+      "suffix": "in",
+      "global_pc1_loading": 0.221,
+      "herbal_A_log2OR_poleB": 1.188,
+      "herbal_B_log2OR_poleB": 0.73,
+      "stars_log2OR_poleB": -0.372,
+      "role": "herbal_ab_shared_only"
+    },
+    {
+      "suffix": "n",
+      "global_pc1_loading": 0.198,
+      "herbal_A_log2OR_poleB": 0.897,
+      "herbal_B_log2OR_poleB": 1.717,
+      "stars_log2OR_poleB": -1.932,
+      "role": "herbal_ab_vs_stars_inverted"
+    },
+    {
+      "suffix": "eey",
+      "global_pc1_loading": -0.165,
+      "herbal_A_log2OR_poleB": -0.066,
+      "herbal_B_log2OR_poleB": 0.027,
+      "stars_log2OR_poleB": -0.442,
+      "role": "neutral"
+    },
+    {
+      "suffix": "ain",
+      "global_pc1_loading": -0.144,
+      "herbal_A_log2OR_poleB": 0.305,
+      "herbal_B_log2OR_poleB": 1.257,
+      "stars_log2OR_poleB": -0.789,
+      "role": "stars_specific_driver"
+    },
+    {
+      "suffix": "iin",
+      "global_pc1_loading": 0.087,
+      "herbal_A_log2OR_poleB": 0.58,
+      "herbal_B_log2OR_poleB": 1.45,
+      "stars_log2OR_poleB": 1.181,
+      "role": "shared_all_three"
+    },
+    {
+      "suffix": "hey",
+      "global_pc1_loading": -0.082,
+      "herbal_A_log2OR_poleB": 0.107,
+      "herbal_B_log2OR_poleB": -0.562,
+      "stars_log2OR_poleB": -0.242,
+      "role": "neutral"
+    },
+    {
+      "suffix": "r",
+      "global_pc1_loading": -0.052,
+      "herbal_A_log2OR_poleB": -0.287,
+      "herbal_B_log2OR_poleB": 0.57,
+      "stars_log2OR_poleB": 1.047,
+      "role": "stars_specific_driver"
+    },
+    {
+      "suffix": "l",
+      "global_pc1_loading": 0.015,
+      "herbal_A_log2OR_poleB": -0.943,
+      "herbal_B_log2OR_poleB": 0.828,
+      "stars_log2OR_poleB": 0.155,
+      "role": "neutral"
+    }
+  ],
+  "representative_stars_cards": {
+    "mode_1_leaf": {
+      "folio": "f103r",
+      "stars_mode": "Mode_1",
+      "n_paragraphs": 18,
+      "leaf_D1_Va_rate": 0.277,
+      "paragraph_cards": [
+        {
+          "para_idx": 1,
+          "n_lines": 4,
+          "n_tokens": 48,
+          "W0": "pchedal",
+          "line0_head4": "pchedal shdy ytechypchy otey",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.146
+            ],
+            [
+              "o",
+              0.104
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.486
+            ],
+            [
+              "C5",
+              0.378
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "y",
+              0.208
+            ],
+            [
+              "NULL",
+              0.146
+            ]
+          ],
+          "D1_Va_rate": 0.471,
+          "peak_within_leaf_feature": "L:y (z=+2.46)"
+        },
+        {
+          "para_idx": 2,
+          "n_lines": 3,
+          "n_tokens": 32,
+          "W0": "pocharal",
+          "line0_head4": "pocharal okedar shedy oteey",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "ok",
+              0.188
+            ],
+            [
+              "she",
+              0.188
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.621
+            ],
+            [
+              "C5",
+              0.241
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "y",
+              0.25
+            ],
+            [
+              "NULL",
+              0.188
+            ]
+          ],
+          "D1_Va_rate": 0.308,
+          "peak_within_leaf_feature": "R:n (z=+2.21)"
+        },
+        {
+          "para_idx": 3,
+          "n_lines": 5,
+          "n_tokens": 59,
+          "W0": "daroal",
+          "line0_head4": "daroal okey chedy okey",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "ot",
+              0.169
+            ],
+            [
+              "NULL",
+              0.153
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.542
+            ],
+            [
+              "C5",
+              0.438
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.254
+            ],
+            [
+              "y",
+              0.169
+            ]
+          ],
+          "D1_Va_rate": 0.385,
+          "peak_within_leaf_feature": "L:a (z=+2.05)"
+        },
+        {
+          "para_idx": 4,
+          "n_lines": 3,
+          "n_tokens": 30,
+          "W0": "podar",
+          "line0_head4": "podar sheor qotedy okeey",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.233
+            ],
+            [
+              "qok",
+              0.2
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C5",
+              0.6
+            ],
+            [
+              "C4",
+              0.36
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.2
+            ],
+            [
+              "ey",
+              0.1
+            ]
+          ],
+          "D1_Va_rate": 0.3,
+          "peak_within_leaf_feature": "R:r (z=+2.22)"
+        },
+        {
+          "para_idx": 5,
+          "n_lines": 2,
+          "n_tokens": 21,
+          "W0": "dshol",
+          "line0_head4": "dshol sholkar shdaiin cheey",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "sh",
+              0.19
+            ],
+            [
+              "NULL",
+              0.143
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C5",
+              0.444
+            ],
+            [
+              "C4",
+              0.444
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "y",
+              0.143
+            ],
+            [
+              "edy",
+              0.143
+            ]
+          ],
+          "D1_Va_rate": 0.286,
+          "peak_within_leaf_feature": "L:sh (z=+2.82)"
+        },
+        {
+          "para_idx": 6,
+          "n_lines": 3,
+          "n_tokens": 28,
+          "W0": "polchedy",
+          "line0_head4": "polchedy qokeol okain checthy",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "qok",
+              0.25
+            ],
+            [
+              "NULL",
+              0.143
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.682
+            ],
+            [
+              "C5",
+              0.273
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.179
+            ],
+            [
+              "in",
+              0.143
+            ]
+          ],
+          "D1_Va_rate": 0.429,
+          "peak_within_leaf_feature": "R:in (z=+2.47)"
+        },
+        {
+          "para_idx": 7,
+          "n_lines": 3,
+          "n_tokens": 29,
+          "W0": "pcheam",
+          "line0_head4": "pcheam sokedy dalkar otal",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.138
+            ],
+            [
+              "qok",
+              0.138
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.556
+            ],
+            [
+              "C5",
+              0.259
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "edy",
+              0.172
+            ],
+            [
+              "hy",
+              0.172
+            ]
+          ],
+          "D1_Va_rate": 0.3,
+          "peak_within_leaf_feature": "M:C3 (z=+3.02)"
+        },
+        {
+          "para_idx": 8,
+          "n_lines": 3,
+          "n_tokens": 31,
+          "W0": "tchoky",
+          "line0_head4": "tchoky okeal shedy qokal",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "ok",
+              0.161
+            ],
+            [
+              "ot",
+              0.161
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.5
+            ],
+            [
+              "C5",
+              0.429
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.258
+            ],
+            [
+              "y",
+              0.097
+            ]
+          ],
+          "D1_Va_rate": 0.5,
+          "peak_within_leaf_feature": "L:ot (z=+1.80)"
+        },
+        {
+          "para_idx": 9,
+          "n_lines": 3,
+          "n_tokens": 28,
+          "W0": "qokechy",
+          "line0_head4": "qokechy okeey qokeey lkeeody",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "qok",
+              0.321
+            ],
+            [
+              "NULL",
+              0.143
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.792
+            ],
+            [
+              "C5",
+              0.125
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "ey",
+              0.25
+            ],
+            [
+              "y",
+              0.179
+            ]
+          ],
+          "D1_Va_rate": 0.077,
+          "peak_within_leaf_feature": "R:ey (z=+2.33)"
+        },
+        {
+          "para_idx": 10,
+          "n_lines": 3,
+          "n_tokens": 28,
+          "W0": "pcholkchdy",
+          "line0_head4": "pcholkchdy sheckhy qokey okaiin",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "she",
+              0.143
+            ],
+            [
+              "qok",
+              0.143
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.64
+            ],
+            [
+              "C5",
+              0.24
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "y",
+              0.214
+            ],
+            [
+              "iin",
+              0.214
+            ]
+          ],
+          "D1_Va_rate": 0.143,
+          "peak_within_leaf_feature": "R:iin (z=+2.99)"
+        },
+        {
+          "para_idx": 11,
+          "n_lines": 2,
+          "n_tokens": 14,
+          "W0": "qokeey",
+          "line0_head4": "qokeey chechy qokey shckhy",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "qok",
+              0.214
+            ],
+            [
+              "she",
+              0.214
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.5
+            ],
+            [
+              "C5",
+              0.333
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "y",
+              0.214
+            ],
+            [
+              "hy",
+              0.143
+            ]
+          ],
+          "D1_Va_rate": 0.0,
+          "peak_within_leaf_feature": "L:cho (z=+2.62)"
+        },
+        {
+          "para_idx": 12,
+          "n_lines": 2,
+          "n_tokens": 18,
+          "W0": "qokecar",
+          "line0_head4": "qokecar chain olain chey",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "qok",
+              0.278
+            ],
+            [
+              "che",
+              0.111
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.625
+            ],
+            [
+              "C5",
+              0.375
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "edy",
+              0.222
+            ],
+            [
+              "ain",
+              0.167
+            ]
+          ],
+          "D1_Va_rate": 0.4,
+          "peak_within_leaf_feature": "R:ain (z=+3.15)"
+        },
+        {
+          "para_idx": 13,
+          "n_lines": 3,
+          "n_tokens": 24,
+          "W0": "pchedy",
+          "line0_head4": "pchedy qokeey qokeodair qokshy",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "qok",
+              0.292
+            ],
+            [
+              "NULL",
+              0.208
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.722
+            ],
+            [
+              "C5",
+              0.167
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "edy",
+              0.208
+            ],
+            [
+              "ey",
+              0.167
+            ]
+          ],
+          "D1_Va_rate": 0.143,
+          "peak_within_leaf_feature": "R:edy (z=+1.82)"
+        },
+        {
+          "para_idx": 14,
+          "n_lines": 3,
+          "n_tokens": 27,
+          "W0": "qokeey",
+          "line0_head4": "qokeey sheeol shckhy sheol",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "she",
+              0.222
+            ],
+            [
+              "ot",
+              0.148
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C5",
+              0.5
+            ],
+            [
+              "C4",
+              0.409
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.259
+            ],
+            [
+              "l",
+              0.148
+            ]
+          ],
+          "D1_Va_rate": 0.3,
+          "peak_within_leaf_feature": "M:C6 (z=+1.86)"
+        },
+        {
+          "para_idx": 15,
+          "n_lines": 2,
+          "n_tokens": 16,
+          "W0": "tar",
+          "line0_head4": "tar cheal ol sheey",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "she",
+              0.312
+            ],
+            [
+              "qok",
+              0.188
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.571
+            ],
+            [
+              "C5",
+              0.357
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "l",
+              0.25
+            ],
+            [
+              "NULL",
+              0.125
+            ]
+          ],
+          "D1_Va_rate": 0.25,
+          "peak_within_leaf_feature": "R:l (z=+2.91)"
+        },
+        {
+          "para_idx": 16,
+          "n_lines": 3,
+          "n_tokens": 28,
+          "W0": "qokeedy",
+          "line0_head4": "qokeedy qokeedy shol shedar",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.25
+            ],
+            [
+              "qok",
+              0.214
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.5
+            ],
+            [
+              "C5",
+              0.375
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "edy",
+              0.179
+            ],
+            [
+              "NULL",
+              0.179
+            ]
+          ],
+          "D1_Va_rate": 0.167,
+          "peak_within_leaf_feature": "L:cho (z=+2.62)"
+        },
+        {
+          "para_idx": 17,
+          "n_lines": 4,
+          "n_tokens": 37,
+          "W0": "polarar",
+          "line0_head4": "polarar lshedy qotolaiin qokeey",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.189
+            ],
+            [
+              "qok",
+              0.189
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.406
+            ],
+            [
+              "C5",
+              0.406
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.297
+            ],
+            [
+              "ey",
+              0.162
+            ]
+          ],
+          "D1_Va_rate": 0.231,
+          "peak_within_leaf_feature": "M:C6 (z=+2.94)"
+        },
+        {
+          "para_idx": 18,
+          "n_lines": 3,
+          "n_tokens": 25,
+          "W0": "pchedal",
+          "line0_head4": "pchedal oteey qol keedy",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "qok",
+              0.28
+            ],
+            [
+              "NULL",
+              0.2
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.571
+            ],
+            [
+              "C5",
+              0.238
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "y",
+              0.28
+            ],
+            [
+              "ey",
+              0.2
+            ]
+          ],
+          "D1_Va_rate": 0.083,
+          "peak_within_leaf_feature": "L:qo (z=+3.15)"
+        }
+      ]
+    },
+    "mode_2_leaf": {
+      "folio": "f113r",
+      "stars_mode": "Mode_2",
+      "n_paragraphs": 16,
+      "leaf_D1_Va_rate": 0.329,
+      "paragraph_cards": [
+        {
+          "para_idx": 1,
+          "n_lines": 3,
+          "n_tokens": 28,
+          "W0": "ypcheedy",
+          "line0_head4": "ypcheedy fchdy chetar qopchedaiin",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "ot",
+              0.179
+            ],
+            [
+              "a",
+              0.179
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C5",
+              0.556
+            ],
+            [
+              "C4",
+              0.389
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.321
+            ],
+            [
+              "dy",
+              0.107
+            ]
+          ],
+          "D1_Va_rate": 0.333,
+          "peak_within_leaf_feature": "L:ot (z=+2.76)"
+        },
+        {
+          "para_idx": 2,
+          "n_lines": 4,
+          "n_tokens": 49,
+          "W0": "kcheeos",
+          "line0_head4": "kcheeos olkeedy shoaiin cheeody",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "che",
+              0.163
+            ],
+            [
+              "NULL",
+              0.122
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.425
+            ],
+            [
+              "C5",
+              0.4
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.265
+            ],
+            [
+              "y",
+              0.122
+            ]
+          ],
+          "D1_Va_rate": 0.455,
+          "peak_within_leaf_feature": "L:o (z=+1.87)"
+        },
+        {
+          "para_idx": 3,
+          "n_lines": 2,
+          "n_tokens": 22,
+          "W0": "pchosos",
+          "line0_head4": "pchosos cheoarkeeol qokeey lkchey",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.182
+            ],
+            [
+              "qok",
+              0.136
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.5
+            ],
+            [
+              "C5",
+              0.357
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.273
+            ],
+            [
+              "iin",
+              0.182
+            ]
+          ],
+          "D1_Va_rate": 0.0,
+          "peak_within_leaf_feature": "R:ey (z=+2.68)"
+        },
+        {
+          "para_idx": 4,
+          "n_lines": 3,
+          "n_tokens": 36,
+          "W0": "pcheody",
+          "line0_head4": "pcheody qokeody cheoar chy",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.278
+            ],
+            [
+              "cho",
+              0.167
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C5",
+              0.667
+            ],
+            [
+              "C4",
+              0.167
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.333
+            ],
+            [
+              "dy",
+              0.111
+            ]
+          ],
+          "D1_Va_rate": 0.417,
+          "peak_within_leaf_feature": "M:C6 (z=+2.85)"
+        },
+        {
+          "para_idx": 5,
+          "n_lines": 3,
+          "n_tokens": 30,
+          "W0": "polchor",
+          "line0_head4": "polchor cheody qotedy lkeches",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.5
+            ],
+            [
+              "cho",
+              0.1
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C5",
+              0.75
+            ],
+            [
+              "C1",
+              0.125
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.4
+            ],
+            [
+              "edy",
+              0.167
+            ]
+          ],
+          "D1_Va_rate": 0.125,
+          "peak_within_leaf_feature": "L:NULL (z=+2.07)"
+        },
+        {
+          "para_idx": 6,
+          "n_lines": 4,
+          "n_tokens": 40,
+          "W0": "pcheoor",
+          "line0_head4": "pcheoor olkeedy qokeedy shdy",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "che",
+              0.175
+            ],
+            [
+              "NULL",
+              0.125
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C5",
+              0.433
+            ],
+            [
+              "C4",
+              0.4
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.175
+            ],
+            [
+              "iin",
+              0.15
+            ]
+          ],
+          "D1_Va_rate": 0.385,
+          "peak_within_leaf_feature": "R:or (z=+1.59)"
+        },
+        {
+          "para_idx": 7,
+          "n_lines": 2,
+          "n_tokens": 20,
+          "W0": "kshoraiin",
+          "line0_head4": "kshoraiin qokeeoar shoteol lklcheol",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "sh",
+              0.25
+            ],
+            [
+              "NULL",
+              0.15
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.417
+            ],
+            [
+              "C5",
+              0.333
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "r",
+              0.2
+            ],
+            [
+              "dy",
+              0.15
+            ]
+          ],
+          "D1_Va_rate": 0.4,
+          "peak_within_leaf_feature": "L:sh (z=+3.17)"
+        },
+        {
+          "para_idx": 8,
+          "n_lines": 3,
+          "n_tokens": 28,
+          "W0": "tchoar",
+          "line0_head4": "tchoar sheeodaiin chkaiin otchod",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.25
+            ],
+            [
+              "qok",
+              0.143
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C5",
+              0.474
+            ],
+            [
+              "C4",
+              0.368
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "iin",
+              0.25
+            ],
+            [
+              "NULL",
+              0.143
+            ]
+          ],
+          "D1_Va_rate": 0.5,
+          "peak_within_leaf_feature": "R:iin (z=+2.60)"
+        },
+        {
+          "para_idx": 9,
+          "n_lines": 2,
+          "n_tokens": 20,
+          "W0": "pchedair",
+          "line0_head4": "pchedair shotedy qopchody chfchol",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.4
+            ],
+            [
+              "ch",
+              0.2
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.5
+            ],
+            [
+              "C5",
+              0.25
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "r",
+              0.15
+            ],
+            [
+              "edy",
+              0.15
+            ]
+          ],
+          "D1_Va_rate": 0.0,
+          "peak_within_leaf_feature": "L:ch (z=+2.67)"
+        },
+        {
+          "para_idx": 10,
+          "n_lines": 3,
+          "n_tokens": 36,
+          "W0": "tchol",
+          "line0_head4": "tchol chol lsheol shor",
+          "line0_has_C3": false,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.417
+            ],
+            [
+              "she",
+              0.083
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C5",
+              0.481
+            ],
+            [
+              "C1",
+              0.222
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.25
+            ],
+            [
+              "iin",
+              0.139
+            ]
+          ],
+          "D1_Va_rate": 0.125,
+          "peak_within_leaf_feature": "M:C1 (z=+2.33)"
+        },
+        {
+          "para_idx": 11,
+          "n_lines": 4,
+          "n_tokens": 40,
+          "W0": "folchear",
+          "line0_head4": "folchear oteol lshedy lkshedy",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.15
+            ],
+            [
+              "ok",
+              0.15
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.567
+            ],
+            [
+              "C5",
+              0.267
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "iin",
+              0.15
+            ],
+            [
+              "ar",
+              0.125
+            ]
+          ],
+          "D1_Va_rate": 0.692,
+          "peak_within_leaf_feature": "L:ok (z=+2.48)"
+        },
+        {
+          "para_idx": 12,
+          "n_lines": 3,
+          "n_tokens": 27,
+          "W0": "palshsar",
+          "line0_head4": "palshsar lshdaiin otshsaiin shocfhy",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.296
+            ],
+            [
+              "qo",
+              0.185
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C5",
+              0.375
+            ],
+            [
+              "C4",
+              0.25
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.222
+            ],
+            [
+              "dy",
+              0.148
+            ]
+          ],
+          "D1_Va_rate": 0.333,
+          "peak_within_leaf_feature": "L:qo (z=+2.74)"
+        },
+        {
+          "para_idx": 13,
+          "n_lines": 2,
+          "n_tokens": 17,
+          "W0": "tshedy",
+          "line0_head4": "tshedy qokaiin shedar sheocphy",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "she",
+              0.235
+            ],
+            [
+              "NULL",
+              0.176
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C5",
+              0.417
+            ],
+            [
+              "C4",
+              0.25
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "edy",
+              0.235
+            ],
+            [
+              "in",
+              0.176
+            ]
+          ],
+          "D1_Va_rate": 0.222,
+          "peak_within_leaf_feature": "L:da (z=+3.44)"
+        },
+        {
+          "para_idx": 14,
+          "n_lines": 3,
+          "n_tokens": 34,
+          "W0": "pcheockhy",
+          "line0_head4": "pcheockhy l kchey qofsheeey",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.382
+            ],
+            [
+              "qo",
+              0.088
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.368
+            ],
+            [
+              "C5",
+              0.316
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.265
+            ],
+            [
+              "eey",
+              0.147
+            ]
+          ],
+          "D1_Va_rate": 0.125,
+          "peak_within_leaf_feature": "R:n (z=+3.87)"
+        },
+        {
+          "para_idx": 15,
+          "n_lines": 3,
+          "n_tokens": 28,
+          "W0": "pcheodaiin",
+          "line0_head4": "pcheodaiin sholkeechy ar alkar",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.321
+            ],
+            [
+              "a",
+              0.25
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C5",
+              0.409
+            ],
+            [
+              "C4",
+              0.409
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.286
+            ],
+            [
+              "ar",
+              0.107
+            ]
+          ],
+          "D1_Va_rate": 0.5,
+          "peak_within_leaf_feature": "L:a (z=+2.78)"
+        },
+        {
+          "para_idx": 16,
+          "n_lines": 7,
+          "n_tokens": 73,
+          "W0": "tchodairos",
+          "line0_head4": "tchodairos or chey qotaiin",
+          "line0_has_C3": true,
+          "top2_Left18": [
+            [
+              "NULL",
+              0.26
+            ],
+            [
+              "che",
+              0.137
+            ]
+          ],
+          "top2_Center6": [
+            [
+              "C4",
+              0.491
+            ],
+            [
+              "C5",
+              0.364
+            ]
+          ],
+          "top2_Right18": [
+            [
+              "NULL",
+              0.26
+            ],
+            [
+              "iin",
+              0.151
+            ]
+          ],
+          "D1_Va_rate": 0.227,
+          "peak_within_leaf_feature": "R:al (z=+1.55)"
+        }
+      ]
+    }
+  }
+}

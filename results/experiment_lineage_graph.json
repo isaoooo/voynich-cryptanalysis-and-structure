@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1024,
-  "n_edges": 1548,
+  "n_nodes": 1027,
+  "n_edges": 1551,
   "status_counts": {
     "refuted": 48,
-    "supported": 874,
+    "supported": 877,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1195,
+    "derived_from": 1197,
     "refutes": 22,
     "synthesizes": 276,
-    "narrows": 55
+    "narrows": 56
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -34986,7 +34986,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1025",
+          "exp_num": 1025,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1023",
@@ -35009,7 +35015,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1026",
+          "exp_num": 1026,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp1024",
@@ -35030,6 +35042,83 @@
           "exp_id": "Exp1020",
           "exp_num": 1020,
           "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1027",
+          "exp_num": 1027,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1025",
+      "exp_num": 1025,
+      "title": "Stars 292 Paragraphs: Adjacent Chaining vs Independent Entries (42D 3-Dial Audit)",
+      "headline": "Exp1025 (Layer-4 Pivot — Stars 292 Paragraphs: Adjacent Chaining vs Independent Entries) In Exp1022, Stars paragraphs varied continuously within each folio (no sharp discrete within-folio",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 328",
+      "script": "src/exp1025_stars_292_paragraphs_adjacent_chaining_vs_independent_entries.py",
+      "parents": [
+        {
+          "exp_id": "Exp1022",
+          "exp_num": 1022,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1026",
+      "exp_num": 1026,
+      "title": "Stars Line-0 vs Line-1/Last-Line Header Specialness Control & Word-Slot Decomposition",
+      "headline": "Exp1026 (Layer-4 Pivot — Line-0 Header Specialness Control & Word-Slot Decomposition) In Exp1023, Stars Line-0 previewed its own body on Left-18 (p=8.00e-7), Right-18 (p=3.23e-5),",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 328",
+      "script": "src/exp1026_stars_line0_word_slot_decomposition_and_line1_lastline_header_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp1023",
+          "exp_num": 1023,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1027",
+      "exp_num": 1027,
+      "title": "Herbal-A/B Shared PC1 vs Stars Orthogonal Suffix Drivers & Representative Stars 3-Dial Cards",
+      "headline": "Exp1027 (Layer-4 Pivot — Suffix Drivers of Herbal-A/B Shared PC1 Axis vs Stars Orthogonal Axis & Representative Stars Leaf 3-Dial Paragraph Cards)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 328",
+      "script": "src/exp1027_herbal_ab_vs_stars_suffix_drivers_and_representative_folio_3dial_cards.py",
+      "parents": [
+        {
+          "exp_id": "Exp1024",
+          "exp_num": 1024,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -48966,6 +49055,33 @@
       "target_num": 1023,
       "relation": "derived_from",
       "note": "[Layer-4 Pivot] Same-folio controlled Line-0 -> Own-Body preview across 272 Stars paras: Left-18 Prefix (+0.0442, p=8.0e-7) & Right-18 Suffix (+0.0298, p=3.2e-5) preview strongly, while Para-Length & C3 presence are 100% NULL",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1022",
+      "target": "Exp1025",
+      "source_num": 1022,
+      "target_num": 1025,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Stars 292 paragraphs chain sequentially on Left-18 (z=+5.11, p=2.0e-4) & Right-18 (demeaned z=+4.70, p=2.0e-4) — plus top->bottom drift (6/42 BH-FDR<0.05) & recto->verso turn continuity (p=9.3e-3) — while Center-6 is 100% independent NULL",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1023",
+      "target": "Exp1026",
+      "source_num": 1023,
+      "target_num": 1026,
+      "relation": "narrows",
+      "note": "[Critical Header Control] Falsifies special Line-0 preview: Line-0 equals Line-1 & Last-Line on all 3 dials (L0-L1 p=0.54..0.80, raw & token-matched) and W0 (gallows opener) is 100% NULL (p=0.37..0.76) -> Exp1023 is uniform whole-paragraph coherence",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1024",
+      "target": "Exp1027",
+      "source_num": 1024,
+      "target_num": 1027,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Dissects Pole-B suffix drivers (shared -edy/-ey, HA/HB-only -al, HA/HB-vs-Stars inverted -ol, Stars-specific -or) & exports complete 3-Dial Paragraph Cards for f103r (Mode 1, 18 paras) & f113r (Mode 2, 16 paras)",
       "evidence_source": "curated"
     }
   ]

@@ -896,6 +896,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r1022 = load("exp1022_stars_292_paragraphs_3dial_state_clustering_discrete_vs_continuous.json")
     r1023 = load("exp1023_stars_line0_header_to_body_3dial_preview_and_paragraph_length_audit.json")
     r1024 = load("exp1024_all_224_folios_3dial_coordinate_map_herbal_ab_polarity_audit_and_viewer_sync.json")
+    r1025 = load("exp1025_stars_292_paragraphs_adjacent_chaining_vs_independent_entries.json")
+    r1026 = load("exp1026_stars_line0_word_slot_decomposition_and_line1_lastline_header_control.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2605,6 +2607,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1023_line0_to_body_right18_wilcoxon", "positive_claim", float(r1023["line0_to_body_3dial_preview"]["Right_Suffix_18"]["wilcoxon_p"])),
         ("exp1023_line0_c3_vs_body_c4_null", "null_control", float(r1023["c3_header_presence_vs_body_p"]["center_c4_p"])),
         ("exp1024_herbalA_vs_herbalB_global_pc1_spearman", "positive_claim", float(r1024["exp1020_herbal_ab_polarity_audit"]["pole_B_global_224f_PC1"]["p"])),
+        ("exp1025_stars_left18_lag1_chaining_perm", "positive_claim", float(r1025["adjacent_chaining_tests"]["Left_Prefix_18_Raw"]["lag1_perm_p_two"])),
+        ("exp1025_stars_right18_lag1_chaining_perm", "positive_claim", float(r1025["adjacent_chaining_tests"]["Right_Suffix_18_Demeaned"]["lag1_perm_p_two"])),
+        ("exp1025_stars_center6_lag1_chaining_null", "null_control", float(r1025["adjacent_chaining_tests"]["Center_Class_6_Raw"]["lag1_perm_p_two"])),
+        ("exp1025_stars_recto_verso_42d_boundary_wilcoxon", "positive_claim", float(r1025["recto_to_verso_boundary_chaining"]["Combined_42D"]["wilcoxon_p"])),
+        ("exp1026_stars_line0_vs_line1_left18_null", "null_control", float(r1026["header_control_ge3_lines"]["Left_Prefix_18"]["p_L0_vs_L1_two_sided"])),
+        ("exp1026_stars_line0_w0_only_left18_null", "null_control", float(r1026["line0_word_slot_decomposition"]["L0_W0_only"]["Left_Prefix_18"]["wilcoxon_p_greater"])),
+        ("exp1026_stars_line0_w1_to_wlast_left18_wilcoxon", "positive_claim", float(r1026["line0_word_slot_decomposition"]["L0_W1_to_Wlast_excl_W0"]["Left_Prefix_18"]["wilcoxon_p_greater"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

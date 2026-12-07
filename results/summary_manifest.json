@@ -1,5 +1,5 @@
 {
-  "version": "15.207.0",
+  "version": "15.208.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1212,6 +1212,9 @@
     "exp1022_demeaned_k4_sil": 0.0306,
     "exp1023_line0_left18_p": 8e-07,
     "exp1024_ha_hb_global_pc1_r": 0.505,
-    "audit_positive_claims_surviving_bh_fdr_005": 1200
+    "exp1025_left18_lag1_z": 5.11,
+    "exp1026_l0_vs_l1_left18_p": 0.5382,
+    "exp1027_n_ha_hb_shared_sufs": 7,
+    "audit_positive_claims_surviving_bh_fdr_005": 1204
   }
 }

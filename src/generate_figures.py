@@ -28557,6 +28557,85 @@ def build_fig327_exp1022_1024(r1022: dict, r1023: dict, r1024: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig328_exp1025_1027(r1025: dict, r1026: dict, r1027: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 328: Stars Adjacent-Para Chaining (exp1025), Line-0 vs Line-1/Last Control (exp1026) & Suffix Drivers + 3-Dial Cards (exp1027)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 328 — Stars Para Chaining (exp1025), Line-0 Header Control (exp1026) &amp; Suffix Drivers (exp1027)</text>')
+    lines.append('  <text x="28" y="53" class="note">Left-18 &amp; Right-18 chain across adjacent paras (z=+4.1..+5.1) &amp; r-&gt;v turns; Line-0 equals Line-1/Last (W0=NULL); ol inverts HA/HB vs Stars!</text>')
+
+    # Panel A (Top-Left): Exp1025 Adjacent-Paragraph Chaining (Lag-1 Excess & Perm z)
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1025: Stars Para Chaining (Lag-1 vs Non-Adj)</text>')
+    ch = r1025["adjacent_chaining_tests"]
+    a_rows = [
+        ("Left-18 Raw", ch["Left_Prefix_18_Raw"], "#2563eb"),
+        ("Right-18 Raw", ch["Right_Suffix_18_Raw"], "#d97706"),
+        ("Center-6 Raw", ch["Center_Class_6_Raw"], "#94a3b8"),
+        ("Left-18 Demean", ch["Left_Prefix_18_Demeaned"], "#1d4ed8"),
+        ("Right-18 Demean", ch["Right_Suffix_18_Demeaned"], "#b45309"),
+        ("Center-6 Demean", ch["Center_Class_6_Demeaned"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yb = 104 + idx * 22
+        zv = d["lag1_perm_z"]
+        bw = max(6, min(135, int(max(0.0, zv) / 5.5 * 135)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:5.9px">{lbl}</text>')
+        lines.append(f'  <rect x="136" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{142+bw}" y="{yb+10}" class="val" style="font-size:5.6px;fill:#0f172a">z={zv:+.2f} (exc={d["lag1_excess"]:+.4f}, p={d["lag1_perm_p_two"]:.1e})</text>')
+    rv = r1025["recto_to_verso_boundary_chaining"]["Combined_42D"]
+    lines.append(f'  <text x="38" y="250" class="note" style="font-size:5.8px">Top-&gt;Bottom gradient: {r1025["top_to_bottom_gradient"]["n_sig_bh_fdr_005"]}/42 BH-FDR&lt;0.05 (P:NULL rho=+0.253, q=5.0e-4).</text>')
+    lines.append(f'  <text x="38" y="264" class="note" style="font-size:5.8px">Recto-&gt;Verso boundary 42D: {rv["boundary_cos"]:.4f} vs verso-other {rv["verso_other_paras_cos"]:.4f} (p={rv["wilcoxon_p"]:.3f})!</text>')
+
+    # Panel B (Bottom-Left): Exp1026 Line-0 vs Line-1 vs Last-Line Control & W0 Slot Decomposition
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1026: Line-0 vs Line-1/Last Control &amp; W0 Slot</text>')
+    hc = r1026["header_control_ge3_lines"]
+    sl = r1026["line0_word_slot_decomposition"]
+    b_rows = [
+        ("L0 -> Rest (Left-18)", hc["Left_Prefix_18"]["line0_to_rest_excess"], f"+{hc['Left_Prefix_18']['line0_to_rest_excess']:.4f} (L0-L1 p={hc['Left_Prefix_18']['p_L0_vs_L1_two_sided']:.2f} NS)", "#2563eb"),
+        ("L1 -> Rest (Left-18)", hc["Left_Prefix_18"]["line1_to_rest_excess"], f"+{hc['Left_Prefix_18']['line1_to_rest_excess']:.4f} (equal/higher!)", "#1d4ed8"),
+        ("Last -> Rest (Left-18)", hc["Left_Prefix_18"]["last_to_rest_excess"], f"+{hc['Left_Prefix_18']['last_to_rest_excess']:.4f} (p=9.0e-6)", "#60a5fa"),
+        ("L0 W0 Only (Left-18)", max(0.0, sl["L0_W0_only"]["Left_Prefix_18"]["excess_cos"]), f"{sl['L0_W0_only']['Left_Prefix_18']['excess_cos']:+.4f} (p=0.37 NULL!)", "#dc2626"),
+        ("L0 W1..Wlast (Left-18)", sl["L0_W1_to_Wlast_excl_W0"]["Left_Prefix_18"]["excess_cos"], f"+{sl['L0_W1_to_Wlast_excl_W0']['Left_Prefix_18']['excess_cos']:.4f} (p=1.3e-7!)", "#16a34a"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yb = 320 + idx * 26
+        bw = max(6, min(125, int(val / 0.065 * 125)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:5.9px">{lbl}</text>')
+        lines.append(f'  <rect x="166" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{172+bw}" y="{yb+10}" class="val" style="font-size:5.6px;fill:#0f172a">{txt}</text>')
+    lines.append('  <text x="38" y="460" class="note" style="font-size:5.8px">Falsifies special Line-0 preview: L0=L1=Last on all 3 dials (p=0.54..0.80, incl. token-matched)!</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:5.8px">W0 (gallows opener) is 100% NULL on all 3 dials (p=0.37..0.76); coherence lives in W1..Wlast.</text>')
+
+    # Panel C (Right): Exp1027 Suffix Drivers (HA/HB Shared PC1 vs Stars Orthogonal) & Leaf Cards
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1027: Suffix Drivers (Pole B) &amp; Leaf 3-Dial Cards</text>')
+    lines.append('  <text x="482" y="114" class="val" style="font-size:6.2px;fill:#0f172a">Suffix   PC1    HA     HB    Stars   Role</text>')
+    lines.append('  <line x1="482" y1="120" x2="882" y2="120" stroke="#cbd5e1" stroke-width="1"/>')
+    top_drv = r1027["suffix_driver_table_18"][:10]
+    for idx, r in enumerate(top_drv):
+        yc = 136 + idx * 21
+        col = "#16a34a" if r["role"] == "shared_all_three" else ("#dc2626" if "inverted" in r["role"] else ("#2563eb" if "herbal_ab" in r["role"] else ("#d97706" if "stars" in r["role"] else "#475569")))
+        lines.append(
+            f'  <text x="486" y="{yc}" class="axis" style="font-size:5.9px;fill:{col}">'
+            f'{r["suffix"]:5s} {r["global_pc1_loading"]:+.2f}  {r["herbal_A_log2OR_poleB"]:+.2f}  {r["herbal_B_log2OR_poleB"]:+.2f}  {r["stars_log2OR_poleB"]:+.2f}  [{r["role"]}]</text>'
+        )
+    lines.append('  <line x1="482" y1="354" x2="882" y2="354" stroke="#cbd5e1" stroke-width="1"/>')
+    c1 = r1027["representative_stars_cards"]["mode_1_leaf"]
+    c2 = r1027["representative_stars_cards"]["mode_2_leaf"]
+    lines.append('  <text x="482" y="374" class="val" style="font-size:6.5px;fill:#0f172a">Representative Stars Leaf 3-Dial Cards Exported:</text>')
+    lines.append(f'  <text x="486" y="394" class="axis" style="font-size:5.9px;fill:#2563eb">• Mode 1: {c1["folio"]} ({c1["n_paragraphs"]} paras, leaf D1={c1["leaf_D1_Va_rate"]:.3f})</text>')
+    lines.append(f'  <text x="486" y="410" class="axis" style="font-size:5.9px;fill:#d97706">• Mode 2: {c2["folio"]} ({c2["n_paragraphs"]} paras, leaf D1={c2["leaf_D1_Va_rate"]:.3f})</text>')
+    lines.append('  <text x="486" y="432" class="axis" style="font-size:5.8px;fill:#0f172a">Shared all 3: -edy, -ey | HA/HB-only: -al | Inverted vs Stars: -ol!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,027 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.208.0 (Exp1025-1027, Fig. 328): Stars Para Chaining, Line-0 Header Control Falsification &amp; Suffix Drivers + 3-Dial Cards.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -29570,6 +29649,9 @@ def generate_figures() -> list[Path]:
     r1022 = json.loads((RESULTS_DIR / "exp1022_stars_292_paragraphs_3dial_state_clustering_discrete_vs_continuous.json").read_text(encoding="utf-8"))
     r1023 = json.loads((RESULTS_DIR / "exp1023_stars_line0_header_to_body_3dial_preview_and_paragraph_length_audit.json").read_text(encoding="utf-8"))
     r1024 = json.loads((RESULTS_DIR / "exp1024_all_224_folios_3dial_coordinate_map_herbal_ab_polarity_audit_and_viewer_sync.json").read_text(encoding="utf-8"))
+    r1025 = json.loads((RESULTS_DIR / "exp1025_stars_292_paragraphs_adjacent_chaining_vs_independent_entries.json").read_text(encoding="utf-8"))
+    r1026 = json.loads((RESULTS_DIR / "exp1026_stars_line0_word_slot_decomposition_and_line1_lastline_header_control.json").read_text(encoding="utf-8"))
+    r1027 = json.loads((RESULTS_DIR / "exp1027_herbal_ab_vs_stars_suffix_drivers_and_representative_folio_3dial_cards.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -29899,6 +29981,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig325_exp1016_1018_325fig_milestone_wrapper_coherence_pref_suf_and_8d_closure.svg", build_fig325_exp1016_1018(r1016, r1017, r1018)),
         (FIGURES_DIR / "fig326_exp1019_1021_1020exp_milestone_left18_right18_and_3dial_86slot_spec.svg", build_fig326_exp1019_1021(r1019, r1020, r1021)),
         (FIGURES_DIR / "fig327_exp1022_1024_stars_42d_paras_line0_3dial_preview_and_polarity_audit.svg", build_fig327_exp1022_1024(r1022, r1023, r1024)),
+        (FIGURES_DIR / "fig328_exp1025_1027_stars_para_chaining_line0_header_ctrl_and_suffix_drivers.svg", build_fig328_exp1025_1027(r1025, r1026, r1027)),
     ]
     written = []
     for path, content in outputs:

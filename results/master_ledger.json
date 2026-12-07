@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1024,
+  "n_experiments_indexed": 1027,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -28400,6 +28400,100 @@
           "survives_fdr_005": true
         }
       ]
+    },
+    {
+      "exp_num": 1025,
+      "exp_id": "Exp1025",
+      "script": "src/exp1025_stars_292_paragraphs_adjacent_chaining_vs_independent_entries.py",
+      "result_json": "results/exp1025_stars_292_paragraphs_adjacent_chaining_vs_independent_entries.json",
+      "figure": "Fig. 328",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Stars 292 Paragraphs: Adjacent Chaining vs Independent Entries (42D 3-Dial Audit)",
+      "headline": "Exp1025 (Layer-4 Pivot — Stars 292 Paragraphs: Adjacent Chaining vs Independent Entries) In Exp1022, Stars paragraphs varied continuously within each folio (no sharp discrete within-folio",
+      "fdr_tests": [
+        {
+          "test_id": "exp1025_stars_left18_lag1_chaining_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00019996,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1025_stars_right18_lag1_chaining_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00019996,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1025_stars_center6_lag1_chaining_null",
+          "role": "null_control",
+          "raw_p": 0.25595,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1025_stars_recto_verso_42d_boundary_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 0.0092773,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1026,
+      "exp_id": "Exp1026",
+      "script": "src/exp1026_stars_line0_word_slot_decomposition_and_line1_lastline_header_control.py",
+      "result_json": "results/exp1026_stars_line0_word_slot_decomposition_and_line1_lastline_header_control.json",
+      "figure": "Fig. 328",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Stars Line-0 vs Line-1/Last-Line Header Specialness Control & Word-Slot Decomposition",
+      "headline": "Exp1026 (Layer-4 Pivot — Line-0 Header Specialness Control & Word-Slot Decomposition) In Exp1023, Stars Line-0 previewed its own body on Left-18 (p=8.00e-7), Right-18 (p=3.23e-5),",
+      "fdr_tests": [
+        {
+          "test_id": "exp1026_stars_line0_vs_line1_left18_null",
+          "role": "null_control",
+          "raw_p": 0.53831,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1026_stars_line0_w0_only_left18_null",
+          "role": "null_control",
+          "raw_p": 0.36882,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1026_stars_line0_w1_to_wlast_left18_wilcoxon",
+          "role": "positive_claim",
+          "raw_p": 1.2999e-07,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1027,
+      "exp_id": "Exp1027",
+      "script": "src/exp1027_herbal_ab_vs_stars_suffix_drivers_and_representative_folio_3dial_cards.py",
+      "result_json": "results/exp1027_herbal_ab_vs_stars_suffix_drivers_and_representative_folio_3dial_cards.json",
+      "figure": "Fig. 328",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure",
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Herbal-A/B Shared PC1 vs Stars Orthogonal Suffix Drivers & Representative Stars 3-Dial Cards",
+      "headline": "Exp1027 (Layer-4 Pivot — Suffix Drivers of Herbal-A/B Shared PC1 Axis vs Stars Orthogonal Axis & Representative Stars Leaf 3-Dial Paragraph Cards)",
+      "fdr_tests": []
     }
   ]
 }

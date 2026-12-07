@@ -1,0 +1,198 @@
+{
+  "experiment": "Exp1025",
+  "title": "Stars 292 Paragraphs: Adjacent Chaining vs Independent Entries (42D 3-Dial Audit)",
+  "n_valid_paragraphs": 292,
+  "n_folios_ge3_paras": 25,
+  "n_permutations": 5000,
+  "adjacent_chaining_tests": {
+    "Left_Prefix_18_Raw": {
+      "n_folios_ge3": 25,
+      "lag1_cos": 0.756,
+      "lag2_cos": 0.7379,
+      "nonadj_cos": 0.7203,
+      "lag1_excess": 0.0357,
+      "lag1_perm_z": 5.11,
+      "lag1_perm_p_greater": 0.00019996,
+      "lag1_perm_p_two": 0.00019996,
+      "lag2_excess": 0.0176,
+      "lag2_perm_z": 2.51,
+      "lag2_perm_p_two": 0.010398,
+      "folio_paired_wilcoxon_p": 0.0041752,
+      "folio_pos_frac": 0.64
+    },
+    "Center_Class_6_Raw": {
+      "n_folios_ge3": 25,
+      "lag1_cos": 0.9183,
+      "lag2_cos": 0.9207,
+      "nonadj_cos": 0.9196,
+      "lag1_excess": -0.0013,
+      "lag1_perm_z": -1.14,
+      "lag1_perm_p_greater": 0.87363,
+      "lag1_perm_p_two": 0.25595,
+      "lag2_excess": 0.0011,
+      "lag2_perm_z": -0.35,
+      "lag2_perm_p_two": 0.72605,
+      "folio_paired_wilcoxon_p": 0.63383,
+      "folio_pos_frac": 0.44
+    },
+    "Right_Suffix_18_Raw": {
+      "n_folios_ge3": 25,
+      "lag1_cos": 0.7615,
+      "lag2_cos": 0.7409,
+      "nonadj_cos": 0.7293,
+      "lag1_excess": 0.0322,
+      "lag1_perm_z": 3.85,
+      "lag1_perm_p_greater": 0.00019996,
+      "lag1_perm_p_two": 0.00019996,
+      "lag2_excess": 0.0116,
+      "lag2_perm_z": 0.68,
+      "lag2_perm_p_two": 0.4959,
+      "folio_paired_wilcoxon_p": 0.021908,
+      "folio_pos_frac": 0.76
+    },
+    "Combined_42D_Raw": {
+      "n_folios_ge3": 25,
+      "lag1_cos": 0.8242,
+      "lag2_cos": 0.8138,
+      "nonadj_cos": 0.8058,
+      "lag1_excess": 0.0183,
+      "lag1_perm_z": 3.82,
+      "lag1_perm_p_greater": 0.00019996,
+      "lag1_perm_p_two": 0.00019996,
+      "lag2_excess": 0.0079,
+      "lag2_perm_z": 1.09,
+      "lag2_perm_p_two": 0.28094,
+      "folio_paired_wilcoxon_p": 0.0020251,
+      "folio_pos_frac": 0.72
+    },
+    "Left_Prefix_18_Demeaned": {
+      "n_folios_ge3": 25,
+      "lag1_cos": -0.0093,
+      "lag2_cos": -0.0654,
+      "nonadj_cos": -0.0922,
+      "lag1_excess": 0.0829,
+      "lag1_perm_z": 4.08,
+      "lag1_perm_p_greater": 0.00019996,
+      "lag1_perm_p_two": 0.00019996,
+      "lag2_excess": 0.0268,
+      "lag2_perm_z": 1.7,
+      "lag2_perm_p_two": 0.091982,
+      "folio_paired_wilcoxon_p": 0.021908,
+      "folio_pos_frac": 0.68
+    },
+    "Center_Class_6_Demeaned": {
+      "n_folios_ge3": 25,
+      "lag1_cos": -0.0876,
+      "lag2_cos": -0.1017,
+      "nonadj_cos": -0.0672,
+      "lag1_excess": -0.0204,
+      "lag1_perm_z": -0.29,
+      "lag1_perm_p_greater": 0.61248,
+      "lag1_perm_p_two": 0.77245,
+      "lag2_excess": -0.0345,
+      "lag2_perm_z": -0.8,
+      "lag2_perm_p_two": 0.41732,
+      "folio_paired_wilcoxon_p": 0.69152,
+      "folio_pos_frac": 0.44
+    },
+    "Right_Suffix_18_Demeaned": {
+      "n_folios_ge3": 25,
+      "lag1_cos": 0.0037,
+      "lag2_cos": -0.077,
+      "nonadj_cos": -0.0897,
+      "lag1_excess": 0.0933,
+      "lag1_perm_z": 4.7,
+      "lag1_perm_p_greater": 0.00019996,
+      "lag1_perm_p_two": 0.00019996,
+      "lag2_excess": 0.0126,
+      "lag2_perm_z": 0.98,
+      "lag2_perm_p_two": 0.33733,
+      "folio_paired_wilcoxon_p": 0.0027848,
+      "folio_pos_frac": 0.8
+    },
+    "Combined_42D_Demeaned": {
+      "n_folios_ge3": 25,
+      "lag1_cos": -0.0224,
+      "lag2_cos": -0.0811,
+      "nonadj_cos": -0.0901,
+      "lag1_excess": 0.0677,
+      "lag1_perm_z": 4.62,
+      "lag1_perm_p_greater": 0.00019996,
+      "lag1_perm_p_two": 0.00019996,
+      "lag2_excess": 0.009,
+      "lag2_perm_z": 1.11,
+      "lag2_perm_p_two": 0.26475,
+      "folio_paired_wilcoxon_p": 0.00012022,
+      "folio_pos_frac": 0.84
+    }
+  },
+  "top_to_bottom_gradient": {
+    "n_sig_bh_fdr_005": 6,
+    "top_5_features": [
+      {
+        "feature": "P:NULL",
+        "spearman_rho": 0.2531,
+        "p": 1.1941e-05,
+        "q_bh": 0.00050153
+      },
+      {
+        "feature": "S:edy",
+        "spearman_rho": -0.1807,
+        "p": 0.0019325,
+        "q_bh": 0.019718
+      },
+      {
+        "feature": "S:eey",
+        "spearman_rho": 0.1775,
+        "p": 0.0023356,
+        "q_bh": 0.019718
+      },
+      {
+        "feature": "S:hey",
+        "spearman_rho": 0.1907,
+        "p": 0.0010594,
+        "q_bh": 0.019718
+      },
+      {
+        "feature": "S:or",
+        "spearman_rho": -0.1774,
+        "p": 0.0023473,
+        "q_bh": 0.019718
+      }
+    ],
+    "para_n_lines_rho": -0.0612,
+    "para_n_lines_p": 0.29747,
+    "para_n_tokens_rho": -0.0778,
+    "para_n_tokens_p": 0.18489
+  },
+  "recto_to_verso_boundary_chaining": {
+    "Left_Prefix_18": {
+      "n_recto_verso_pairs": 12,
+      "boundary_cos": 0.793,
+      "verso_other_paras_cos": 0.7089,
+      "excess": 0.0841,
+      "wilcoxon_p": 0.020996
+    },
+    "Center_Class_6": {
+      "n_recto_verso_pairs": 12,
+      "boundary_cos": 0.9474,
+      "verso_other_paras_cos": 0.9341,
+      "excess": 0.0133,
+      "wilcoxon_p": 0.063965
+    },
+    "Right_Suffix_18": {
+      "n_recto_verso_pairs": 12,
+      "boundary_cos": 0.8201,
+      "verso_other_paras_cos": 0.7494,
+      "excess": 0.0708,
+      "wilcoxon_p": 0.026855
+    },
+    "Combined_42D": {
+      "n_recto_verso_pairs": 12,
+      "boundary_cos": 0.8699,
+      "verso_other_paras_cos": 0.8159,
+      "excess": 0.054,
+      "wilcoxon_p": 0.0092773
+    }
+  }
+}

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 328: Stars Adjacent-Para Chaining (exp1025), Line-0 vs Line-1/Last Control (exp1026) &amp; Suffix Drivers + 3-Dial Cards (exp1027)">
+  <title>Figure 328: Stars Adjacent-Para Chaining (exp1025), Line-0 vs Line-1/Last Control (exp1026) &amp; Suffix Drivers + 3-Dial Cards (exp1027)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 328 — Stars Para Chaining (exp1025), Line-0 Header Control (exp1026) &amp; Suffix Drivers (exp1027)</text>
+  <text x="28" y="53" class="note">Left-18 &amp; Right-18 chain across adjacent paras (z=+4.1..+5.1) &amp; r-&gt;v turns; Line-0 equals Line-1/Last (W0=NULL); ol inverts HA/HB vs Stars!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1025: Stars Para Chaining (Lag-1 vs Non-Adj)</text>
+  <text x="38" y="114" class="axis" style="font-size:5.9px">Left-18 Raw</text>
+  <rect x="136" y="104" width="125" height="11" rx="2" fill="#2563eb"/>
+  <text x="267" y="114" class="val" style="font-size:5.6px;fill:#0f172a">z=+5.11 (exc=+0.0357, p=2.0e-04)</text>
+  <text x="38" y="136" class="axis" style="font-size:5.9px">Right-18 Raw</text>
+  <rect x="136" y="126" width="94" height="11" rx="2" fill="#d97706"/>
+  <text x="236" y="136" class="val" style="font-size:5.6px;fill:#0f172a">z=+3.85 (exc=+0.0322, p=2.0e-04)</text>
+  <text x="38" y="158" class="axis" style="font-size:5.9px">Center-6 Raw</text>
+  <rect x="136" y="148" width="6" height="11" rx="2" fill="#94a3b8"/>
+  <text x="148" y="158" class="val" style="font-size:5.6px;fill:#0f172a">z=-1.14 (exc=-0.0013, p=2.6e-01)</text>
+  <text x="38" y="180" class="axis" style="font-size:5.9px">Left-18 Demean</text>
+  <rect x="136" y="170" width="100" height="11" rx="2" fill="#1d4ed8"/>
+  <text x="242" y="180" class="val" style="font-size:5.6px;fill:#0f172a">z=+4.08 (exc=+0.0829, p=2.0e-04)</text>
+  <text x="38" y="202" class="axis" style="font-size:5.9px">Right-18 Demean</text>
+  <rect x="136" y="192" width="115" height="11" rx="2" fill="#b45309"/>
+  <text x="257" y="202" class="val" style="font-size:5.6px;fill:#0f172a">z=+4.70 (exc=+0.0933, p=2.0e-04)</text>
+  <text x="38" y="224" class="axis" style="font-size:5.9px">Center-6 Demean</text>
+  <rect x="136" y="214" width="6" height="11" rx="2" fill="#94a3b8"/>
+  <text x="148" y="224" class="val" style="font-size:5.6px;fill:#0f172a">z=-0.29 (exc=-0.0204, p=7.7e-01)</text>
+  <text x="38" y="250" class="note" style="font-size:5.8px">Top-&gt;Bottom gradient: 6/42 BH-FDR&lt;0.05 (P:NULL rho=+0.253, q=5.0e-4).</text>
+  <text x="38" y="264" class="note" style="font-size:5.8px">Recto-&gt;Verso boundary 42D: 0.8699 vs verso-other 0.8159 (p=0.009)!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1026: Line-0 vs Line-1/Last Control &amp; W0 Slot</text>
+  <text x="38" y="330" class="axis" style="font-size:5.9px">L0 -> Rest (Left-18)</text>
+  <rect x="166" y="320" width="94" height="11" rx="2" fill="#2563eb"/>
+  <text x="266" y="330" class="val" style="font-size:5.6px;fill:#0f172a">+0.0493 (L0-L1 p=0.54 NS)</text>
+  <text x="38" y="356" class="axis" style="font-size:5.9px">L1 -> Rest (Left-18)</text>
+  <rect x="166" y="346" width="117" height="11" rx="2" fill="#1d4ed8"/>
+  <text x="289" y="356" class="val" style="font-size:5.6px;fill:#0f172a">+0.0613 (equal/higher!)</text>
+  <text x="38" y="382" class="axis" style="font-size:5.9px">Last -> Rest (Left-18)</text>
+  <rect x="166" y="372" width="75" height="11" rx="2" fill="#60a5fa"/>
+  <text x="247" y="382" class="val" style="font-size:5.6px;fill:#0f172a">+0.0393 (p=9.0e-6)</text>
+  <text x="38" y="408" class="axis" style="font-size:5.9px">L0 W0 Only (Left-18)</text>
+  <rect x="166" y="398" width="8" height="11" rx="2" fill="#dc2626"/>
+  <text x="180" y="408" class="val" style="font-size:5.6px;fill:#0f172a">+0.0044 (p=0.37 NULL!)</text>
+  <text x="38" y="434" class="axis" style="font-size:5.9px">L0 W1..Wlast (Left-18)</text>
+  <rect x="166" y="424" width="92" height="11" rx="2" fill="#16a34a"/>
+  <text x="264" y="434" class="val" style="font-size:5.6px;fill:#0f172a">+0.0479 (p=1.3e-7!)</text>
+  <text x="38" y="460" class="note" style="font-size:5.8px">Falsifies special Line-0 preview: L0=L1=Last on all 3 dials (p=0.54..0.80, incl. token-matched)!</text>
+  <text x="38" y="476" class="note" style="font-size:5.8px">W0 (gallows opener) is 100% NULL on all 3 dials (p=0.37..0.76); coherence lives in W1..Wlast.</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1027: Suffix Drivers (Pole B) &amp; Leaf 3-Dial Cards</text>
+  <text x="482" y="114" class="val" style="font-size:6.2px;fill:#0f172a">Suffix   PC1    HA     HB    Stars   Role</text>
+  <line x1="482" y1="120" x2="882" y2="120" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="486" y="136" class="axis" style="font-size:5.9px;fill:#16a34a">edy   -0.38  -3.95  -1.19  -0.53  [shared_all_three]</text>
+  <text x="486" y="157" class="axis" style="font-size:5.9px;fill:#475569">dy    -0.37  -0.30  -0.71  +0.27  [neutral]</text>
+  <text x="486" y="178" class="axis" style="font-size:5.9px;fill:#16a34a">ey    -0.31  -0.41  -2.13  -1.75  [shared_all_three]</text>
+  <text x="486" y="199" class="axis" style="font-size:5.9px;fill:#475569">hy    +0.29  +0.83  -0.19  -0.37  [neutral]</text>
+  <text x="486" y="220" class="axis" style="font-size:5.9px;fill:#2563eb">al    -0.27  -1.26  -0.79  -0.08  [herbal_ab_shared_only]</text>
+  <text x="486" y="241" class="axis" style="font-size:5.9px;fill:#d97706">or    +0.26  +0.07  +0.79  +0.47  [stars_specific_driver]</text>
+  <text x="486" y="262" class="axis" style="font-size:5.9px;fill:#475569">NULL  +0.26  -0.27  +0.06  +0.24  [neutral]</text>
+  <text x="486" y="283" class="axis" style="font-size:5.9px;fill:#475569">y     -0.25  +0.68  -0.36  -0.32  [neutral]</text>
+  <text x="486" y="304" class="axis" style="font-size:5.9px;fill:#475569">ar    -0.24  -1.82  +0.49  +0.25  [neutral]</text>
+  <text x="486" y="325" class="axis" style="font-size:5.9px;fill:#dc2626">ol    +0.23  -0.73  -1.40  +0.49  [herbal_ab_vs_stars_inverted]</text>
+  <line x1="482" y1="354" x2="882" y2="354" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="374" class="val" style="font-size:6.5px;fill:#0f172a">Representative Stars Leaf 3-Dial Cards Exported:</text>
+  <text x="486" y="394" class="axis" style="font-size:5.9px;fill:#2563eb">• Mode 1: f103r (18 paras, leaf D1=0.277)</text>
+  <text x="486" y="410" class="axis" style="font-size:5.9px;fill:#d97706">• Mode 2: f113r (16 paras, leaf D1=0.329)</text>
+  <text x="486" y="432" class="axis" style="font-size:5.8px;fill:#0f172a">Shared all 3: -edy, -ey | HA/HB-only: -al | Inverted vs Stars: -ol!</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,027 experiments).</text>
+  <text x="28" y="505" class="note">v15.208.0 (Exp1025-1027, Fig. 328): Stars Para Chaining, Line-0 Header Control Falsification &amp; Suffix Drivers + 3-Dial Cards.</text>
+</svg>

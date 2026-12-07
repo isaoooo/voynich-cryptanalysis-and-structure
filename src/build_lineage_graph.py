@@ -649,6 +649,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (1019, 1022, "derived_from", "[Layer-4 Pivot] Stars 292 paragraphs 42D clustering (Left-18 + Center-6 + Right-18): Between-Folio R2=21.6%-33.6%, within-folio demeaned paras vary continuously (weak K=4 Sil=0.031, z=+2.90, p=0.012 vs Folio Mode 0.191)"),
     (1021, 1023, "derived_from", "[Layer-4 Pivot] Same-folio controlled Line-0 -> Own-Body preview across 272 Stars paras: Left-18 Prefix (+0.0442, p=8.0e-7) & Right-18 Suffix (+0.0298, p=3.2e-5) preview strongly, while Para-Length & C3 presence are 100% NULL"),
     (1020, 1024, "narrows", "[Polarity Resolution & 226-Folio Map] Re-orienting Herbal-A & Herbal-B on Global 226f Right-18 PC1 flips Exp1020 r=-0.505 to r=+0.505 (p=0.033, 65.4 deg: D1 V:a pointed toward CurB in HA!), while BOTH remain orthogonal to Stars (r=-0.24/+0.07 NULL)"),
+    (1022, 1025, "derived_from", "[Layer-4 Pivot] Stars 292 paragraphs chain sequentially on Left-18 (z=+5.11, p=2.0e-4) & Right-18 (demeaned z=+4.70, p=2.0e-4) — plus top->bottom drift (6/42 BH-FDR<0.05) & recto->verso turn continuity (p=9.3e-3) — while Center-6 is 100% independent NULL"),
+    (1023, 1026, "narrows", "[Critical Header Control] Falsifies special Line-0 preview: Line-0 equals Line-1 & Last-Line on all 3 dials (L0-L1 p=0.54..0.80, raw & token-matched) and W0 (gallows opener) is 100% NULL (p=0.37..0.76) -> Exp1023 is uniform whole-paragraph coherence"),
+    (1024, 1027, "derived_from", "[Layer-4 Pivot] Dissects Pole-B suffix drivers (shared -edy/-ey, HA/HB-only -al, HA/HB-vs-Stars inverted -ol, Stars-specific -or) & exports complete 3-Dial Paragraph Cards for f103r (Mode 1, 18 paras) & f113r (Mode 2, 16 paras)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
