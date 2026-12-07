@@ -1,0 +1,55 @@
+{
+  "experiment": "Exp998_Bifolium_Locked_4Comp_Model_12D_Spatial_and_Parametric_Closure",
+  "tier3_physical_lock": {
+    "same_leaf_rv": {
+      "match": 32,
+      "total": 32,
+      "pct": 100.0,
+      "fisher_p": 3.44e-10
+    },
+    "conjoint_bif": {
+      "match": 64,
+      "total": 64,
+      "pct": 100.0,
+      "fisher_p": 1.972e-19
+    },
+    "facing_spread": {
+      "match": 10,
+      "total": 27,
+      "pct": 37.0,
+      "fisher_p": 0.9403
+    },
+    "baseline_diff": {
+      "match": 950,
+      "total": 1893,
+      "pct": 50.2,
+      "fisher_p": 1.0
+    }
+  },
+  "parametric_3d": {
+    "name": "Bifolium_4Comp_Model",
+    "top50_topic_share_pct": 89.8,
+    "atomic_topic_share_pct": 1.7,
+    "svd_pr_60": 10.59,
+    "total_topic_mi_bits": 0.1287,
+    "d_3d": 0.752
+  },
+  "hv_8d": {
+    "name": "Bifolium_4Comp_Model",
+    "n_tokens": 34826,
+    "n_paras": 745,
+    "M1_top50_pct": 79.62,
+    "M2_zipf_alpha": 1.197,
+    "M3_hapax_pct": 42.23,
+    "M5_1d_slot_share_pct": 5.7,
+    "M6_pure_local_pp": 14.15,
+    "M7_wrap_ret_pct": -10.66,
+    "M8_body_echo_excess_pp": 2.18,
+    "M9_l0_minus_body_pp": -2.71,
+    "inline_seam_mi_bits": 0.05874,
+    "body_echo_z": 8.92
+  },
+  "d_8d": 1.842,
+  "d_11d_joint": 1.619,
+  "plaintext_words_claimed": 0
+}

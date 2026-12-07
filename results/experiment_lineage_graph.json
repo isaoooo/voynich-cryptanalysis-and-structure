@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 997,
-  "n_edges": 1502,
+  "n_nodes": 1000,
+  "n_edges": 1510,
   "status_counts": {
     "refuted": 48,
-    "supported": 847,
+    "supported": 850,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1158,
+    "derived_from": 1164,
     "refutes": 22,
-    "synthesizes": 268,
+    "synthesizes": 270,
     "narrows": 54
   },
   "theme_labels_ja": {
@@ -128,6 +128,11 @@
         {
           "exp_id": "Exp862",
           "exp_num": 862,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1000",
+          "exp_num": 1000,
           "relation": "derived_from"
         }
       ]
@@ -30028,6 +30033,11 @@
           "exp_id": "Exp970",
           "exp_num": 970,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp999",
+          "exp_num": 999,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32478,6 +32488,11 @@
           "exp_id": "Exp991",
           "exp_num": 991,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp998",
+          "exp_num": 998,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33722,6 +33737,11 @@
           "exp_id": "Exp991",
           "exp_num": 991,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp998",
+          "exp_num": 998,
+          "relation": "derived_from"
         }
       ]
     },
@@ -33858,7 +33878,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp998",
+          "exp_num": 998,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp992",
@@ -34023,7 +34049,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp998",
+          "exp_num": 998,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp997",
@@ -34050,6 +34082,112 @@
           "exp_id": "Exp993",
           "exp_num": 993,
           "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp998",
+      "exp_num": 998,
+      "title": "Exp998_Bifolium_Locked_4Comp_Model_12D_Spatial_and_Parametric_Closure",
+      "headline": "Exp998 ([Hole L3-1 / L4-1]): Conjoint-Bifolium-Locked 4-Component Model Simultaneous Closure on 3-Tier Physical Units (Bifolium vs Facing NULL),",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 319",
+      "script": "src/exp998_bifolium_locked_4comp_model_12d_spatial_and_parametric_closure.py",
+      "parents": [
+        {
+          "exp_id": "Exp954",
+          "exp_num": 954,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp987",
+          "exp_num": 987,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp991",
+          "exp_num": 991,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp996",
+          "exp_num": 996,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp999",
+          "exp_num": 999,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp999",
+      "exp_num": 999,
+      "title": "Exp999_120Exp_Post_Reset_Machine_Audit_Refuted_Confirmed_and_Layer4_Walls",
+      "headline": "Exp999 ([Hole L1-L4 Machine Audit]): Complete 120-Experiment Post-Reset Machine Audit (Exp881-Exp998) — Hard Laws, 13 Honest Self-Corrections/NULLs",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 319",
+      "script": "src/exp999_120exp_post_reset_machine_audit_refuted_confirmed_and_layer4_walls.py",
+      "parents": [
+        {
+          "exp_id": "Exp881",
+          "exp_num": 881,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp998",
+          "exp_num": 998,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1000",
+          "exp_num": 1000,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp1000",
+      "exp_num": 1000,
+      "title": "Exp1000_1000Exp_Grand_Milestone_Final_Epistemic_Synthesis_and_Layer4_Verdict",
+      "headline": "Exp1000 ([1,000-EXPERIMENT GRAND MILESTONE]): Final Epistemic Synthesis of 1,000 Reproducible Experiments on Yale Beinecke MS 408 — Ruled-Out Classes,",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 319",
+      "script": "src/exp1000_1000exp_grand_milestone_final_epistemic_synthesis_and_layer4_verdict.py",
+      "parents": [
+        {
+          "exp_id": "Exp1",
+          "exp_num": 1,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp999",
+          "exp_num": 999,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -34216,6 +34354,15 @@
       "target_num": 862,
       "relation": "derived_from",
       "note": "Cited in Exp862 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1",
+      "target": "Exp1000",
+      "source_num": 1,
+      "target_num": 1000,
+      "relation": "derived_from",
+      "note": "Cited in Exp1000 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -45982,6 +46129,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp881",
+      "target": "Exp999",
+      "source_num": 881,
+      "target_num": 999,
+      "relation": "derived_from",
+      "note": "Cited in Exp999 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp882",
       "target": "Exp885",
       "source_num": 882,
@@ -46981,6 +47137,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp954",
+      "target": "Exp998",
+      "source_num": 954,
+      "target_num": 998,
+      "relation": "derived_from",
+      "note": "Cited in Exp998 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp955",
       "target": "Exp957",
       "source_num": 955,
@@ -47476,6 +47641,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp987",
+      "target": "Exp998",
+      "source_num": 987,
+      "target_num": 998,
+      "relation": "derived_from",
+      "note": "Cited in Exp998 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp988",
       "target": "Exp989",
       "source_num": 988,
@@ -47539,6 +47713,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp991",
+      "target": "Exp998",
+      "source_num": 991,
+      "target_num": 998,
+      "relation": "derived_from",
+      "note": "Upgrades Exp991 LeafMode_4Comp_Model to 4-page conjoint bifolium locking inside nested 8-leaf quires",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp992",
       "target": "Exp995",
       "source_num": 992,
@@ -47573,6 +47756,33 @@
       "relation": "derived_from",
       "note": "Cited in Exp995 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp996",
+      "target": "Exp998",
+      "source_num": 996,
+      "target_num": 998,
+      "relation": "derived_from",
+      "note": "[Hole L3-1/L4-1] Conjoint-Bifolium-Locked 4-Component Model reproduces Bifolium 100% (p=2.0e-19) == R/V 100% vs Facing NULL (37.0%, p=0.94), 3D parametric plane (d3D=0.752) & 8D reset (Joint d11D=1.619 vs Ext 6.15-6.62)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp998",
+      "target": "Exp999",
+      "source_num": 998,
+      "target_num": 999,
+      "relation": "synthesizes",
+      "note": "[Machine Audit] Programmatically audits all 118 post-reset JSONs (Exp881-Exp998), 118 zero-plaintext assertions (max=0), 13 honest NULLs/self-corrections & 5 hard empirical pillars",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp999",
+      "target": "Exp1000",
+      "source_num": 999,
+      "target_num": 1000,
+      "relation": "synthesizes",
+      "note": "[1,000-EXPERIMENT GRAND MILESTONE] Final epistemic synthesis of 1,000 experiments: 6 falsified classes, 5 hard structural laws, exact Layer-4 encoding class & minimal external condition for >0 plaintext words (0 claimed)",
+      "evidence_source": "curated"
     }
   ]
 }

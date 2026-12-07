@@ -1,0 +1,102 @@
+{
+  "experiment": "Exp999_120Exp_Post_Reset_Machine_Audit_Refuted_Confirmed_and_Layer4_Walls",
+  "n_post_reset_exps_verified_881_to_998": 118,
+  "n_zero_plaintext_assertions_verified": 118,
+  "max_plaintext_words_claimed": 0,
+  "n_honest_nulls_and_self_corrections": 13,
+  "honest_nulls_and_self_corrections": [
+    {
+      "exp": "Exp889",
+      "item": "Zodiac Pisces f70v2 does NOT wrap back to winter (96.0% V:a)",
+      "value": 96.0
+    },
+    {
+      "exp": "Exp891",
+      "item": "Balneo figures/tubes vs prose: 0/15 BH-FDR (complete NULL)",
+      "value": 0
+    },
+    {
+      "exp": "Exp897",
+      "item": "P0_w0 grammar break occurs in Stars/Balneo too -> refutes plant-title-only claim",
+      "value": 0.78
+    },
+    {
+      "exp": "Exp911",
+      "item": "Stars 33 shared rare stems -> Herbal-B 1:1 plant pairing NULL",
+      "value": 0.1329
+    },
+    {
+      "exp": "Exp923",
+      "item": "Within-folio demeaned bare-core wrap retention collapses to NULL (dialect confound)",
+      "value": 25.1
+    },
+    {
+      "exp": "Exp935",
+      "item": "Paleographic 1-glyph collapse reduces Exp933 1.98x Lev=1 web to OR=1.00 (EVA artifact)",
+      "value": 1.0
+    },
+    {
+      "exp": "Exp950",
+      "item": "Blind 13x13 QAP MS 408 vs Latin ingredients NULL",
+      "value": 0.3171
+    },
+    {
+      "exp": "Exp962",
+      "item": "CMH Vowel x Ending control collapses Zodiac Early/Late prose split to NULL (Pharma survives OR=2.49)",
+      "value": 2.491
+    },
+    {
+      "exp": "Exp968",
+      "item": "Real MS 408 29x29 blind QAP collapses to NULL under Section-Stratified Folio-Perm",
+      "value": 0.1154
+    },
+    {
+      "exp": "Exp969",
+      "item": "Marginalia @Lx & f66r key column Anchor-33 enrichment NULL",
+      "value": 1.0
+    },
+    {
+      "exp": "Exp971",
+      "item": "Pharma-12 vs Herbal-A 16D visual features: 0/192 BH-FDR (NULL)",
+      "value": 0
+    },
+    {
+      "exp": "Exp976",
+      "item": "Cross-author Latin 29x29 seeded QAP collapses 0/4 even at k=10 true cribs",
+      "value": 9.9
+    },
+    {
+      "exp": "Exp997",
+      "item": "Within-paragraph deduplication collapses Herbal-A within-leaf RareSide MI to 0.000b",
+      "value": 0.0
+    }
+  ],
+  "hard_empirical_pillars": [
+    {
+      "id": "P1_Physical_Reset",
+      "exp": "Exp882",
+      "fact": "Illustration gap <-> resets seam MI to 0.5% (refuting passive continuous copying)"
+    },
+    {
+      "id": "P2_Lossy_Capacity_Bound",
+      "exp": "Exp977/978",
+      "fact": "Core18 deficit -3.13b vs Celsus stems + 5.05x wrapper entropy inflation (rules out 1:1 lossless Latin word cipher)"
+    },
+    {
+      "id": "P3_5of5_Topic_Inversion",
+      "exp": "Exp984/985",
+      "fact": "5/5 MS 408 sections have Top-50 >73% & Atomic Rare <=0.6%; CurB SVD PR=16.82 (1.5-1.8x below Euro)"
+    },
+    {
+      "id": "P4_Conjoint_Bifolium_Law",
+      "exp": "Exp988/992/996",
+      "fact": "Codex-wide Conjoint Bifolium mode lock 88.3% (p=1.928e-13) == Same-Leaf R/V 88.5% vs Facing NULL (65.1%); Herbal-A 0/16 visual"
+    },
+    {
+      "id": "P5_Joint_11D_Closure",
+      "exp": "Exp954/991/998",
+      "fact": "Leaf/Bifolium-Mode 4-Comp Model wins Joint 11D at d11D=1.387 (Bifolium_4Comp d11D=1.619, Bif=100.0%) vs all external corpora/ciphers (6.15-6.62)"
+    }
+  ],
+  "plaintext_words_claimed": 0
+}

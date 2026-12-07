@@ -878,6 +878,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r994 = load("exp994_stars_mode1_vs_mode2_33_physical_anchors_distribution_audit.json")
     r995 = load("exp995_herbalA_mode1_vs_mode2_currierB_proximity_and_33_anchors.json")
     r996 = load("exp996_codex_wide_3tier_physical_unit_mode_lock_leaf_bifolio_facing.json")
+    r998 = load("exp998_bifolium_locked_4comp_model_12d_spatial_and_parametric_closure.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2546,6 +2547,9 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp996_codex_same_leaf_rv_mode_lock_fisher", "positive_claim", float(r996["pooled_codex_hierarchy"]["same_leaf_rv"]["fisher_p_vs_baseline"])),
         ("exp996_codex_conjoint_bifolium_mode_lock_fisher", "positive_claim", float(r996["pooled_codex_hierarchy"]["conjoint_bif"]["fisher_p_vs_baseline"])),
         ("exp996_codex_facing_spread_mode_lock_null", "null_control", float(r996["pooled_codex_hierarchy"]["facing_spread"]["fisher_p_vs_baseline"])),
+        ("exp998_bifolium_4comp_same_leaf_rv_fisher", "positive_claim", float(r998["tier3_physical_lock"]["same_leaf_rv"]["fisher_p"])),
+        ("exp998_bifolium_4comp_conjoint_bif_fisher", "positive_claim", float(r998["tier3_physical_lock"]["conjoint_bif"]["fisher_p"])),
+        ("exp998_bifolium_4comp_facing_spread_null", "null_control", float(r998["tier3_physical_lock"]["facing_spread"]["fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

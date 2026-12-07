@@ -27887,6 +27887,76 @@ def build_fig318_exp995_997(r995: dict, r996: dict, r997: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig319_exp998_1000(r998: dict, r999: dict, r1000: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 319 (1,000-Experiment Grand Milestone): Bifolium 4-Comp Closure, 120-Exp Machine Audit & Final Layer-4 Epistemic Verdict (Exp998-1000)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.0px">Fig. 319 (1,000-EXP GRAND MILESTONE) — Bifolium Closure, 120-Exp Audit &amp; Layer-4 Verdict</text>')
+    lines.append('  <text x="28" y="53" class="note">1,000 Reproducible Experiments | 6 Falsified Classes | 5 Hard Structural Laws | 13 Honest NULLs/Self-Corrections | 0 Historical Plaintext Words Claimed</text>')
+
+    # Panel A (Left Top): Exp998 Conjoint-Bifolium-Locked 4-Component Model Closure
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp998: Conjoint-Bifolium 4-Comp Model — 3-Tier &amp; 11D</text>')
+    t3 = r998["tier3_physical_lock"]
+    rows_a = [
+        ("Same-Leaf R/V", t3["same_leaf_rv"]["pct"], f'{t3["same_leaf_rv"]["pct"]:.1f}% (p={t3["same_leaf_rv"]["fisher_p"]:.2e})', "#16a34a"),
+        ("Conjoint Bifolium", t3["conjoint_bif"]["pct"], f'{t3["conjoint_bif"]["pct"]:.1f}% (p={t3["conjoint_bif"]["fisher_p"]:.2e})', "#16a34a"),
+        ("Facing Spread", t3["facing_spread"]["pct"], f'{t3["facing_spread"]["pct"]:.1f}% (p={t3["facing_spread"]["fisher_p"]:.2f} NULL)', "#94a3b8"),
+        ("Baseline Diff", t3["baseline_diff"]["pct"], f'{t3["baseline_diff"]["pct"]:.1f}% baseline', "#94a3b8"),
+    ]
+    for idx, (lbl, pct, txt, col) in enumerate(rows_a):
+        yb = 110 + idx * 29
+        bw = max(8, int(pct / 100.0 * 145))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.2px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="136" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{142+bw}" y="{yb+10}" class="val" style="font-size:6.0px;fill:#0f172a">{escape(txt)}</text>')
+    lines.append(f'  <text x="38" y="240" class="val" style="font-size:6.5px;fill:#16a34a">Joint 11D: d11D={r998["d_11d_joint"]:.3f} (8D={r998["d_8d"]:.2f}, 3D={r998["parametric_3d"]["d_3d"]:.3f}) vs Ext 6.15-6.62!</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:6.0px">Reproduces Bifolium==R/V &gt;&gt; Facing NULL, 3D parametric inversion &amp; 8D reset simultaneously!</text>')
+
+    # Panel B (Left Bottom): Exp999 120-Exp Post-Reset Machine Audit
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp999: 120-Exp Post-Reset Audit &amp; 6 Falsified Classes</text>')
+    lines.append(f'  <text x="38" y="318" class="val" style="font-size:6.5px;fill:#dc2626">Machine-Verified Zero Inflation: {r999["n_zero_plaintext_assertions_verified"]}/{r999["n_post_reset_exps_verified_881_to_998"]} JSONs = 0 plaintext words | {r999["n_honest_nulls_and_self_corrections"]} Honest NULLs</text>')
+    fals = [
+        "1. 1:1 Lossless Latin Cipher / Naibbe (-3.13b core, Naibbe MI=0.002b)",
+        "2. Verbatim Prose / Continuous Vorlage (0-0.5% line/gap reset)",
+        "3. Page-Specific Plant Visual Captioning (0/240, 0/192, 0/16 visual)",
+        "4. Uncoupled Self-Citation / Cardan Grille (Timm-Schinner d8D=7.28)",
+        "5. Marginalia Shortcuts & Blind Cross-Author QAP (0/4 even k=10)",
+        "6. Unproven Historical Physical Volvelle (retracted to formal probe)",
+    ]
+    for idx, txt in enumerate(fals):
+        yb = 338 + idx * 21
+        lines.append(f'  <text x="40" y="{yb}" class="axis" style="font-size:6.1px;fill:#0f172a">{escape(txt)}</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:6.0px">Every shortcut &amp; confound audited honestly (Exp889/891/911/923/935/950/962/968/969/971/976/997).</text>')
+
+    # Panel C (Right): Exp1000 Final 5 Hard Structural Laws & Layer-4 Epistemic Verdict
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.3px">C. Exp1000: 5 Hard Structural Laws &amp; Layer-4 Final Verdict</text>')
+    laws_short = [
+        ("Law 1: Line & Gap Autonomy", "Mid-para wrap & <-> gap reset seam MI to 0-0.5% (zero-EVA pixels too)"),
+        ("Law 2: Lossy Core + Online Wrap", "Core18 H1=6.67b (-3.13b vs Latin); H(Wrap|Stem)=3.12b (5.05x Euro)"),
+        ("Law 3: 5/5 Parametric Inversion", "5/5 sections Top50=73-94%, Atomic<=0.6%; CurB SVD PR=16.82"),
+        ("Law 4: Conjoint Bifolium Lock", "Bifolium 88.3% (p=1.9e-13) == R/V 88.5% vs Facing NULL (65.1%)"),
+        ("Law 5: 4-Comp + Bifolium 11D", "Beats ALL languages/ciphers/SelfCit 4.4x-4.8x (d11D=1.39-1.62)"),
+    ]
+    for idx, (h_txt, b_txt) in enumerate(laws_short):
+        yb = 116 + idx * 44
+        lines.append(f'  <text x="484" y="{yb}" class="val" style="font-size:6.8px;fill:#16a34a">{escape(h_txt)}</text>')
+        lines.append(f'  <text x="490" y="{yb+15}" class="axis" style="font-size:6.0px;fill:#0f172a">{escape(b_txt)}</text>')
+
+    lines.append('  <line x1="482" y1="336" x2="882" y2="336" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="356" class="val" style="font-size:7.1px;fill:#2563eb">Layer-4 Encoding Class Identified (Exp1000):</text>')
+    lines.append('  <text x="488" y="374" class="axis" style="font-size:6.2px;fill:#0f172a">Low-Dimensional, Conjoint-Bifolium-Locked, Closed-Class Parametric</text>')
+    lines.append('  <text x="488" y="389" class="axis" style="font-size:6.2px;fill:#0f172a">Record System with Online L-&gt;R Circumfix Wrapping &amp; Line Reset.</text>')
+    lines.append('  <text x="482" y="414" class="val" style="font-size:7.0px;fill:#d97706">Exact Minimal Condition for Layer-4 Plaintext (&gt;0 words):</text>')
+    lines.append('  <text x="488" y="432" class="axis" style="font-size:6.1px;fill:#0f172a">Internal stats hit formal ceiling (Exp976/977). Requires EXTERNAL</text>')
+    lines.append('  <text x="488" y="447" class="axis" style="font-size:6.1px;fill:#0f172a">same-tradition parallel text, bilingual key, or 15c template ledger.</text>')
+    lines.append('  <text x="488" y="472" class="val" style="font-size:6.7px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,000 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.199.0 (1,000-EXP GRAND MILESTONE · Exp998-1000, Fig. 319): Bifolium Closure, 120-Exp Audit &amp; Final Layer-4 Verdict.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28873,6 +28943,9 @@ def generate_figures() -> list[Path]:
     r995 = json.loads((RESULTS_DIR / "exp995_herbalA_mode1_vs_mode2_currierB_proximity_and_33_anchors.json").read_text(encoding="utf-8"))
     r996 = json.loads((RESULTS_DIR / "exp996_codex_wide_3tier_physical_unit_mode_lock_leaf_bifolio_facing.json").read_text(encoding="utf-8"))
     r997 = json.loads((RESULTS_DIR / "exp997_herbalA_residual_within_leaf_rare_mi_paragraph_echo_ablation.json").read_text(encoding="utf-8"))
+    r998 = json.loads((RESULTS_DIR / "exp998_bifolium_locked_4comp_model_12d_spatial_and_parametric_closure.json").read_text(encoding="utf-8"))
+    r999 = json.loads((RESULTS_DIR / "exp999_120exp_post_reset_machine_audit_refuted_confirmed_and_layer4_walls.json").read_text(encoding="utf-8"))
+    r1000 = json.loads((RESULTS_DIR / "exp1000_1000exp_grand_milestone_final_epistemic_synthesis_and_layer4_verdict.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -29193,6 +29266,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig316_exp989_991_990exp_milestone_mode_anatomy_rv_census_and_11d_closure.svg", build_fig316_exp989_991(r989, r990, r991)),
         (FIGURES_DIR / "fig317_exp992_994_herbalA_bifolium_lock_within_leaf_mi_and_stars_anchors.svg", build_fig317_exp992_994(r992, r993, r994)),
         (FIGURES_DIR / "fig318_exp995_997_herbalA_mode2_bridge_codex_bifolium_lock_and_paradedup.svg", build_fig318_exp995_997(r995, r996, r997)),
+        (FIGURES_DIR / "fig319_exp998_1000_1000exp_grand_milestone_bifolium_closure_and_layer4_verdict.svg", build_fig319_exp998_1000(r998, r999, r1000)),
     ]
     written = []
     for path, content in outputs:

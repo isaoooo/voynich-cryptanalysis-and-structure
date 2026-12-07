@@ -621,6 +621,10 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (992, 995, "derived_from", "[Hole L4-1/L4-2] Herbal-A Mode 2 (23 folios, Scribe 1) is significantly closer to Currier B (cos 0.655 vs 0.584, p=1.4e-4) and enriched 2.8x in Pharma-12 (p=3.9e-5) & 3.8x in Dual-5 anchors (p=6.9e-4)"),
     (992, 996, "derived_from", "[Hole L4-1/L3-2 Codicological Law] Pooled 3-tier hierarchy across 4 sections: Conjoint Bifolium (113/128 = 88.3%, OR=5.40, p=1.93e-13) == Same-Leaf R/V (69/78 = 88.5%, p=7.07e-9), while Facing Spreads are NULL (28/43 = 65.1%, p=0.228)"),
     (993, 997, "narrows", "[Hole L4-1 Ablation] Within-paragraph rare-stem deduplication collapses Herbal-A (0.0000b z=-1.5), Stars (0.0042b z=+0.6) & Balneo (0.0000b) within-leaf RareSide MI to NULL (Celsus survives z=+3.9; Macer also NULL)"),
+    (996, 998, "derived_from", "[Hole L3-1/L4-1] Conjoint-Bifolium-Locked 4-Component Model reproduces Bifolium 100% (p=2.0e-19) == R/V 100% vs Facing NULL (37.0%, p=0.94), 3D parametric plane (d3D=0.752) & 8D reset (Joint d11D=1.619 vs Ext 6.15-6.62)"),
+    (991, 998, "derived_from", "Upgrades Exp991 LeafMode_4Comp_Model to 4-page conjoint bifolium locking inside nested 8-leaf quires"),
+    (998, 999, "synthesizes", "[Machine Audit] Programmatically audits all 118 post-reset JSONs (Exp881-Exp998), 118 zero-plaintext assertions (max=0), 13 honest NULLs/self-corrections & 5 hard empirical pillars"),
+    (999, 1000, "synthesizes", "[1,000-EXPERIMENT GRAND MILESTONE] Final epistemic synthesis of 1,000 experiments: 6 falsified classes, 5 hard structural laws, exact Layer-4 encoding class & minimal external condition for >0 plaintext words (0 claimed)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
@@ -642,13 +646,13 @@ def _extract_docstring_refs(script_path: Path, exp_num: int) -> list[int]:
         doc = ""
     refs = []
     seen = set()
-    for m in re.finditer(r"\bexp\s*(\d{1,3})\b", doc, flags=re.I):
+    for m in re.finditer(r"\bexp\s*(\d{1,4})\b", doc, flags=re.I):
         ref = int(m.group(1))
         if 1 <= ref < exp_num and ref not in seen:
             refs.append(ref)
             seen.add(ref)
     # Also detect ranges like Exp401-Exp411 or exp1-exp50 only if small span (<=4)
-    for m in re.finditer(r"\bexp(\d{1,3})\s*[-–]\s*(?:exp)?(\d{1,3})\b", doc, flags=re.I):
+    for m in re.finditer(r"\bexp(\d{1,4})\s*[-–]\s*(?:exp)?(\d{1,4})\b", doc, flags=re.I):
         a, b = int(m.group(1)), int(m.group(2))
         if 1 <= a < b < exp_num and (b - a) <= 4:
             for r in range(a, b + 1):

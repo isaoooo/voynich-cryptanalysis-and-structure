@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 997,
+  "n_experiments_indexed": 1000,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -27691,6 +27691,73 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp997_HerbalA_Residual_Within_Leaf_Rare_MI_Paragraph_Echo_Ablation",
       "headline": "Exp997 ([Hole L4-1 Decisive Ablation]): Does Herbal-A's Residual Within-Leaf RareSide MI (0.0111b) Survive Within-Paragraph Deduplication?",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 998,
+      "exp_id": "Exp998",
+      "script": "src/exp998_bifolium_locked_4comp_model_12d_spatial_and_parametric_closure.py",
+      "result_json": "results/exp998_bifolium_locked_4comp_model_12d_spatial_and_parametric_closure.json",
+      "figure": "Fig. 319",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp998_Bifolium_Locked_4Comp_Model_12D_Spatial_and_Parametric_Closure",
+      "headline": "Exp998 ([Hole L3-1 / L4-1]): Conjoint-Bifolium-Locked 4-Component Model Simultaneous Closure on 3-Tier Physical Units (Bifolium vs Facing NULL),",
+      "fdr_tests": [
+        {
+          "test_id": "exp998_bifolium_4comp_same_leaf_rv_fisher",
+          "role": "positive_claim",
+          "raw_p": 3.44e-10,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp998_bifolium_4comp_conjoint_bif_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.972e-19,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp998_bifolium_4comp_facing_spread_null",
+          "role": "null_control",
+          "raw_p": 0.9403,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 999,
+      "exp_id": "Exp999",
+      "script": "src/exp999_120exp_post_reset_machine_audit_refuted_confirmed_and_layer4_walls.py",
+      "result_json": "results/exp999_120exp_post_reset_machine_audit_refuted_confirmed_and_layer4_walls.json",
+      "figure": "Fig. 319",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp999_120Exp_Post_Reset_Machine_Audit_Refuted_Confirmed_and_Layer4_Walls",
+      "headline": "Exp999 ([Hole L1-L4 Machine Audit]): Complete 120-Experiment Post-Reset Machine Audit (Exp881-Exp998) — Hard Laws, 13 Honest Self-Corrections/NULLs",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1000,
+      "exp_id": "Exp1000",
+      "script": "src/exp1000_1000exp_grand_milestone_final_epistemic_synthesis_and_layer4_verdict.py",
+      "result_json": "results/exp1000_1000exp_grand_milestone_final_epistemic_synthesis_and_layer4_verdict.json",
+      "figure": "Fig. 319",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp1000_1000Exp_Grand_Milestone_Final_Epistemic_Synthesis_and_Layer4_Verdict",
+      "headline": "Exp1000 ([1,000-EXPERIMENT GRAND MILESTONE]): Final Epistemic Synthesis of 1,000 Reproducible Experiments on Yale Beinecke MS 408 — Ruled-Out Classes,",
       "fdr_tests": []
     }
   ]
