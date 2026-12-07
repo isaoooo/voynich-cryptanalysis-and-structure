@@ -1,0 +1,45 @@
+{
+  "experiment": "Exp845_845Exp_Milestone_68Slot_Invariant_Core_D1_D2_and_Zodiac_Test",
+  "core68_dims": {
+    "r1": 14,
+    "r2": 41,
+    "r3": 13,
+    "total_slots": 68
+  },
+  "folio_preservation": {
+    "d1_n": 205,
+    "d1_r": 0.9467,
+    "d1_p": 8.201997459981314e-102,
+    "d2_n": 143,
+    "d2_r": 0.9358,
+    "d2_p": 9.778381906917729e-66
+  },
+  "within_scribe_d2_core68": {
+    "h1_pharma_mean": 78.6,
+    "h1_herbalA_mean": 47.7,
+    "h1_mw_p": 3.1789961056906925e-05,
+    "h2_herbalB_mean": 67.0,
+    "h2_balneo_mean": 54.1,
+    "h2_mw_p": 0.021635465716614465
+  },
+  "zodiac_12m_solar_decl": {
+    "full": {
+      "n_months": 12,
+      "n_va_ve": 253,
+      "r": 0.7592,
+      "p": 0.004183783010297046
+    },
+    "core68_only": {
+      "n_months": 12,
+      "n_va_ve": 70,
+      "r": 0.6359,
+      "p": 0.02623888714062165
+    },
+    "peripheral_only": {
+      "n_months": 12,
+      "n_va_ve": 183,
+      "r": 0.7926,
+      "p": 0.002108941856250933
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "experiment": "Exp847_845Exp_Milestone_V5_Volvelle_3Ring_Entropy_and_Outer_MI_Showdown",
+  "models": {
+    "MS408_Real": {
+      "n_tokens": 38190,
+      "H_word": 10.369,
+      "H_R1": 3.942,
+      "H_R2": 6.826,
+      "H_R3": 3.682,
+      "top72_R2_pct": 78.78,
+      "MI_R1_R2": 1.728,
+      "MI_R2_R3": 2.087,
+      "MI_R1_R3": 0.384,
+      "outer_to_hub_MI_ratio": 0.202,
+      "dist_7d_to_ms408": 0.0
+    },
+    "M1_Concentric_108Volvelle_V5": {
+      "n_tokens": 38190,
+      "H_word": 9.975,
+      "H_R1": 3.949,
+      "H_R2": 5.923,
+      "H_R3": 3.747,
+      "top72_R2_pct": 88.77,
+      "MI_R1_R2": 1.546,
+      "MI_R2_R3": 1.871,
+      "MI_R1_R3": 0.376,
+      "outer_to_hub_MI_ratio": 0.22,
+      "dist_7d_to_ms408": 0.361
+    },
+    "M2_Uncoupled_3Ring_Product": {
+      "n_tokens": 38190,
+      "H_word": 12.495,
+      "H_R1": 4.03,
+      "H_R2": 6.068,
+      "H_R3": 3.722,
+      "top72_R2_pct": 86.61,
+      "MI_R1_R2": 0.4,
+      "MI_R2_R3": 0.507,
+      "MI_R1_R3": 0.011,
+      "outer_to_hub_MI_ratio": 0.024,
+      "dist_7d_to_ms408": 1.54
+    },
+    "M3_Celsus_Latin_Medical": {
+      "n_tokens": 38190,
+      "H_word": 10.601,
+      "H_R1": 3.938,
+      "H_R2": 9.402,
+      "H_R3": 3.741,
+      "top72_R2_pct": 48.41,
+      "MI_R1_R2": 3.302,
+      "MI_R2_R3": 2.824,
+      "MI_R1_R3": 0.467,
+      "outer_to_hub_MI_ratio": 0.153,
+      "dist_7d_to_ms408": 1.004
+    },
+    "M4_Random_Char_Bag": {
+      "n_tokens": 38190,
+      "H_word": 14.614,
+      "H_R1": 3.996,
+      "H_R2": 12.051,
+      "H_R3": 3.961,
+      "top72_R2_pct": 27.51,
+      "MI_R1_R2": 2.192,
+      "MI_R2_R3": 2.35,
+      "MI_R1_R3": 0.078,
+      "outer_to_hub_MI_ratio": 0.034,
+      "dist_7d_to_ms408": 1.812
+    }
+  },
+  "ranking": [
+    [
+      "M1_Concentric_108Volvelle_V5",
+      0.361
+    ],
+    [
+      "M3_Celsus_Latin_Medical",
+      1.004
+    ],
+    [
+      "M2_Uncoupled_3Ring_Product",
+      1.54
+    ],
+    [
+      "M4_Random_Char_Bag",
+      1.812
+    ]
+  ],
+  "winner": "M1_Concentric_108Volvelle_V5",
+  "winner_d7d": 0.361,
+  "runner_up": "M3_Celsus_Latin_Medical",
+  "runner_up_d7d": 1.004,
+  "winner_advantage_factor": 2.78
+}

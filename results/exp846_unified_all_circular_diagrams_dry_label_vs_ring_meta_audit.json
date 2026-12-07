@@ -1,0 +1,79 @@
+{
+  "experiment": "Exp846_Unified_All_Circular_Diagrams_Dry_Label_vs_Ring_Meta_Audit",
+  "paired_strata": {
+    "S1_Astro_f67_f70": {
+      "labels_d1_pct": 88.0,
+      "labels_va": 44,
+      "labels_ve": 6,
+      "rings_d1_pct": 61.8,
+      "rings_va": 118,
+      "rings_ve": 73,
+      "delta_pp": 26.2,
+      "fisher_or": 4.537,
+      "fisher_p": 0.00031738520676048243
+    },
+    "S2_Astro_LunarSolar_f68_f69": {
+      "labels_d1_pct": 72.3,
+      "labels_va": 34,
+      "labels_ve": 13,
+      "rings_d1_pct": 40.4,
+      "rings_va": 67,
+      "rings_ve": 99,
+      "delta_pp": 31.9,
+      "fisher_or": 3.865,
+      "fisher_p": 0.0001226977901204626
+    },
+    "S3_Zodiac_Summer_HiDecl": {
+      "labels_d1_pct": 88.3,
+      "labels_va": 136,
+      "labels_ve": 18,
+      "rings_d1_pct": 58.7,
+      "rings_va": 215,
+      "rings_ve": 151,
+      "delta_pp": 29.6,
+      "fisher_or": 5.306,
+      "fisher_p": 5.735113793196289e-12
+    },
+    "S4_Zodiac_Winter_LoDecl": {
+      "labels_d1_pct": 57.6,
+      "labels_va": 57,
+      "labels_ve": 42,
+      "rings_d1_pct": 62.6,
+      "rings_va": 166,
+      "rings_ve": 99,
+      "delta_pp": -5.0,
+      "fisher_or": 0.809,
+      "fisher_p": 0.3987590777384602
+    }
+  },
+  "meta_cmh": {
+    "n_strata_positive": 3,
+    "n_strata_total": 4,
+    "pooled_labels_d1_pct": 77.4,
+    "pooled_rings_d1_pct": 57.3,
+    "pooled_fisher_or": 2.558,
+    "pooled_fisher_p": 1.0731150418667175e-11,
+    "cmh_or": 2.502,
+    "cmh_p": 7.30677740534702e-11
+  },
+  "standalone_circular_diagrams": {
+    "f57v_All": {
+      "n_tok": 178,
+      "va": 38,
+      "ve": 12,
+      "d1_va_pct": 76.0
+    },
+    "f57v_R1_C": {
+      "n_tok": 169,
+      "va": 31,
+      "ve": 11,
+      "d1_va_pct": 73.8
+    },
+    "Rosettes_fRos": {
+      "n_tok": 509,
+      "va": 220,
+      "ve": 72,
+      "d1_va_pct": 75.3
+    }
+  }
+}

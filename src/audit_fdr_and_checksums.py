@@ -783,6 +783,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r839 = load("exp839_f67r2_12_radial_sectors_cyclic_d1_d2_wave_test.json")
     r842 = load("exp842_ring_by_ring_h1_h2_h3_k108_volvelle_slot_overlap.json")
     r843 = load("exp843_astro_lunar_solar_f68_f69_folio_ring_d1_d2_audit.json")
+    r845 = load("exp845_845exp_milestone_68slot_invariant_core_d1_d2_and_zodiac_test.json")
+    r846 = load("exp846_unified_all_circular_diagrams_dry_label_vs_ring_meta_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2255,6 +2257,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp843_f68_f69_labels_vs_nonlabels_d1_fisher", "positive_claim", float(r843["tests"]["labels_vs_nonlabels_d1"]["p"])),
         ("exp843_f68_f69_labels_vs_rings_d1_fisher", "positive_claim", float(r843["tests"]["labels_vs_rings_d1"]["p"])),
         ("exp843_f68_f69_labels_vs_nonlabels_d2_null", "null_control", float(r843["tests"]["labels_vs_nonlabels_d2"]["p"])),
+        ("exp845_core68_folio_d1_spearman", "positive_claim", float(r845["folio_preservation"]["d1_p"])),
+        ("exp845_core68_folio_d2_spearman", "positive_claim", float(r845["folio_preservation"]["d2_p"])),
+        ("exp845_core68_h1_pharma_vs_ha_mw", "positive_claim", float(r845["within_scribe_d2_core68"]["h1_mw_p"])),
+        ("exp845_core68_zodiac_12m_spearman", "positive_claim", float(r845["zodiac_12m_solar_decl"]["core68_only"]["p"])),
+        ("exp846_all_circular_4stratum_cmh_meta", "positive_claim", float(r846["meta_cmh"]["cmh_p"])),
+        ("exp846_zodiac_winter_labels_vs_rings_null", "null_control", float(r846["paired_strata"]["S4_Zodiac_Winter_LoDecl"]["fisher_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

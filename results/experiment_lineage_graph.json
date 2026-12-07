@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 844,
-  "n_edges": 1247,
+  "n_nodes": 847,
+  "n_edges": 1252,
   "status_counts": {
     "refuted": 43,
-    "supported": 701,
+    "supported": 704,
     "null": 81,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 982,
+    "derived_from": 983,
     "refutes": 19,
-    "synthesizes": 207,
+    "synthesizes": 211,
     "narrows": 39
   },
   "theme_labels_ja": {
@@ -28183,6 +28183,11 @@
           "exp_id": "Exp843",
           "exp_num": 843,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp846",
+          "exp_num": 846,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -28274,6 +28279,11 @@
           "exp_id": "Exp843",
           "exp_num": 843,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp846",
+          "exp_num": 846,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -28543,7 +28553,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp845",
+          "exp_num": 845,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp843",
@@ -28576,7 +28592,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp846",
+          "exp_num": 846,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp844",
@@ -28596,6 +28618,91 @@
         {
           "exp_id": "Exp838",
           "exp_num": 838,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp847",
+          "exp_num": 847,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp845",
+      "exp_num": 845,
+      "title": "Exp845_845Exp_Milestone_68Slot_Invariant_Core_D1_D2_and_Zodiac_Test",
+      "headline": "Exp845 (Solid 1 — 845-Experiment Milestone, Track B) Does the 68-Slot 3-Way Scribe-Invariant Volvelle Core (14 x 41 x 13) Alone",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "figure": "Fig. 268",
+      "script": "src/exp845_845exp_milestone_68slot_invariant_core_d1_d2_and_zodiac_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp842",
+          "exp_num": 842,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp846",
+      "exp_num": 846,
+      "title": "Exp846_Unified_All_Circular_Diagrams_Dry_Label_vs_Ring_Meta_Audit",
+      "headline": "Exp846 (Solid 2 — Track A): Unified Codex-Wide Meta-Audit of ALL Circular Diagrams (f57v, Astro f67/f70, Lunar/Solar f68-f69, Zodiac f70v-f73v,",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 268",
+      "script": "src/exp846_unified_all_circular_diagrams_dry_label_vs_ring_meta_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp831",
+          "exp_num": 831,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp834",
+          "exp_num": 834,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp843",
+          "exp_num": 843,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp847",
+      "exp_num": 847,
+      "title": "Exp847_845Exp_Milestone_V5_Volvelle_3Ring_Entropy_and_Outer_MI_Showdown",
+      "headline": "Exp847 (Core Bet — 845-Experiment Milestone, Track B) Can a Live 1-Sheet Concentric 108-Entry Volvelle (V5) Reproduce MS 408's",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 268",
+      "script": "src/exp847_845exp_milestone_v5_volvelle_3ring_entropy_and_outer_mi_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp844",
+          "exp_num": 844,
           "relation": "synthesizes"
         }
       ],
@@ -39728,6 +39835,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp831",
+      "target": "Exp846",
+      "source_num": 831,
+      "target_num": 846,
+      "relation": "synthesizes",
+      "note": "Cited in Exp846 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp832",
       "target": "Exp835",
       "source_num": 832,
@@ -39753,6 +39869,15 @@
       "relation": "derived_from",
       "note": "Astro lunar/solar f68-f69 folio & layer audit: Labels sit at the Dry Label Pole (D1=72.3%) vs Circular Rings (40.4%, OR=3.86, p=1.23e-4) and Non-Labels (44.9%, p=5.52e-4), replicating the Astro/f57v/fRos Dry Label Pole",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp834",
+      "target": "Exp846",
+      "source_num": 834,
+      "target_num": 846,
+      "relation": "synthesizes",
+      "note": "Cited in Exp846 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp835",
@@ -39824,6 +39949,33 @@
       "target_num": 842,
       "relation": "derived_from",
       "note": "Ring-by-ring H1/H2/H3 K*=108 overlap: H2∩H3 share 17/18 prefixes (p=2.0e-33) & 17/18 suffixes (p=2.9e-33), while 3-way invariant core (14x41x13=68 slots) covers 60.8-67.8% exact, isolating CurA-only [chy,hol,hor,o,or] vs CurB-only [ain,al,edy,eey]",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp842",
+      "target": "Exp845",
+      "source_num": 842,
+      "target_num": 845,
+      "relation": "derived_from",
+      "note": "845-Exp Milestone 68-slot invariant core preservation: stripping 100% of scribe-specific peripheral slots preserves folio D1 (r=+0.9467, p=8.2e-102), D2 (r=+0.9358, p=9.8e-66), H1 Pharma vs HA (p=3.2e-5) & Zodiac 12m Solar Declination (r=+0.636, p=0.026)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp843",
+      "target": "Exp846",
+      "source_num": 843,
+      "target_num": 846,
+      "relation": "synthesizes",
+      "note": "Unified all-circular-diagrams Dry Label Pole meta-audit (Astro f67/f70, Lunar f68-69, Zodiac Summer/Winter, f57v, <fRos>): pooled 4-stratum CMH OR=2.502 (p=7.31e-11; Labels 77.4% vs Rings 57.3%), with Zodiac Winter flipping NULL (p=0.399) and f57v/fRos at 75-76%",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp844",
+      "target": "Exp847",
+      "source_num": 844,
+      "target_num": 847,
+      "relation": "synthesizes",
+      "note": "845-Exp Milestone V5 concentric 108-entry volvelle 7D entropy & MI showdown: R1<-R2->R3 (ZERO direct R1<->R3 link) reproduces MS 408 I(R1;R3)=0.38b vs 0.38b EXACTLY (d7D=0.361), beating Celsus Latin (1.004, 2.78x), Uncoupled Product (1.540, 4.27x) & Random Bag (1.812, 5.02x)",
       "evidence_source": "curated"
     }
   ]

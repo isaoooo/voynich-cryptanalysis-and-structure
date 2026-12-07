@@ -23930,6 +23930,88 @@ def build_fig267_exp842_844(r842: dict, r843: dict, r844: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig268_exp845_847(r845: dict, r846: dict, r847: dict) -> str:
+    w, h = 920, 515
+    lines = _svg_header(
+        w, h,
+        "Figure 268 (845-Experiment Milestone): 68-Slot Invariant Core Preservation (Exp845), Unified All-Circular-Diagrams Dry Label Pole CMH Meta-Audit (Exp846) & V5 Concentric Volvelle 3-Ring Entropy/MI Showdown (Exp847)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 268 (845-Exp Milestone) — 68-Slot Core (Exp845), All-Circular Meta (Exp846) &amp; V5 Concentric MI Showdown (Exp847)</text>')
+    lines.append('  <text x="28" y="53" class="note">68-slot core alone preserves D1 r=+0.947, D2 r=+0.936 &amp; Zodiac (p=0.026); All-Circular CMH OR=2.50 (p=7.3e-11); V5 matches I(R1;R3)=0.38b EXACTLY (d7D=0.361, 2.78x #2)!</text>')
+
+    # Panel A (Top-Left): Exp845 68-Slot Invariant Core Preservation
+    lines.append('  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Exp845 (845-Exp Milestone): 68-Slot Core Alone</text>')
+    ax0 = 152.0
+    fp = r845["folio_preservation"]
+    ws = r845["within_scribe_d2_core68"]
+    zc = r845["zodiac_12m_solar_decl"]
+    a_rows = [
+        ("Folio D1 (205f)", fp["d1_r"] * 100.0, f"Core-68 vs Full r={fp['d1_r']:+.4f} (p=8.2e-102)", "#059669"),
+        ("Folio D2 (143f)", fp["d2_r"] * 100.0, f"Core-68 vs Full r={fp['d2_r']:+.4f} (p=9.8e-66)", "#059669"),
+        ("H1 Ph vs HA D2", ws["h1_pharma_mean"], f"Pharma {ws['h1_pharma_mean']:.1f}% vs HA {ws['h1_herbalA_mean']:.1f}% (p=3.2e-5)", "#0284c7"),
+        ("Zodiac Core-68", zc["core68_only"]["r"] * 100.0, f"Core r={zc['core68_only']['r']:+.3f} (p=0.026) | Peri r={zc['peripheral_only']['r']:+.3f}", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(a_rows):
+        yc = 114 + idx * 30
+        bw = min(max((rv / 100.0) * 82.0, 10.0), 82.0)
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.8px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="254" class="axis" style="font-size:6.8px;fill:#059669">Entire 2x2 Botanical-Compounding &amp; Solstice dial system lives inside the 68-slot core!</text>')
+
+    # Panel B (Bottom-Left): Exp846 Unified All-Circular-Diagrams CMH Meta-Audit
+    lines.append('  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="302" class="subtitle">B. Exp846: All Circular Diagrams Dry Label Pole (CMH)</text>')
+    bx0 = 152.0
+    ps = r846["paired_strata"]
+    mc = r846["meta_cmh"]
+    st = r846["standalone_circular_diagrams"]
+    b_rows = [
+        ("Astro f67/f70", ps["S1_Astro_f67_f70"]["labels_d1_pct"], f"L {ps['S1_Astro_f67_f70']['labels_d1_pct']:.1f}% vs C {ps['S1_Astro_f67_f70']['rings_d1_pct']:.1f}% (OR=4.54, p=3.2e-4)", "#059669"),
+        ("Lunar f68-f69", ps["S2_Astro_LunarSolar_f68_f69"]["labels_d1_pct"], f"L {ps['S2_Astro_LunarSolar_f68_f69']['labels_d1_pct']:.1f}% vs C {ps['S2_Astro_LunarSolar_f68_f69']['rings_d1_pct']:.1f}% (OR=3.87, p=1.2e-4)", "#059669"),
+        ("Zodiac Summer", ps["S3_Zodiac_Summer_HiDecl"]["labels_d1_pct"], f"L {ps['S3_Zodiac_Summer_HiDecl']['labels_d1_pct']:.1f}% vs C {ps['S3_Zodiac_Summer_HiDecl']['rings_d1_pct']:.1f}% (OR=5.31, p=5.7e-12)", "#0284c7"),
+        ("Zodiac Winter", ps["S4_Zodiac_Winter_LoDecl"]["labels_d1_pct"], f"L {ps['S4_Zodiac_Winter_LoDecl']['labels_d1_pct']:.1f}% vs C {ps['S4_Zodiac_Winter_LoDecl']['rings_d1_pct']:.1f}% (p=0.40 NULL!)", "#d97706"),
+        ("f57v &amp; fRos", st["f57v_All"]["d1_va_pct"], f"f57v={st['f57v_All']['d1_va_pct']:.1f}% | fRos={st['Rosettes_fRos']['d1_va_pct']:.1f}% | CMH OR={mc['cmh_or']:.2f} (7e-11)", "#7c3aed"),
+    ]
+    for idx, (lbl, rv, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 25
+        bw = min(max((rv / 100.0) * 80.0, 10.0), 80.0)
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{lbl}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.6px">{escape(txt)}</text>')
+    lines.append('  <text x="40" y="462" class="axis" style="font-size:6.8px;fill:#0284c7">All non-winter circular diagrams lock Labels to 72-88% Dry Pole (CMH p=7.3e-11)!</text>')
+
+    # Panel C (Right): Exp847 V5 Concentric Volvelle 7D Entropy & MI Showdown
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Exp847 (845-Exp Milestone): 7D Entropy &amp; MI Showdown</text>')
+    cx0 = 612.0
+    ms = r847["models"]
+    c_rows = [
+        ("MS 408 Real", 0.0, f"H2=6.83b | MI(1;2)=1.73 MI(2;3)=2.09 MI(1;3)=0.38b", "#059669"),
+        ("#1 V5 Volvelle", ms["M1_Concentric_108Volvelle_V5"]["dist_7d_to_ms408"], f"d7D={ms['M1_Concentric_108Volvelle_V5']['dist_7d_to_ms408']:.3f} | MI(1;3)=0.38b EXACT! (ratio=0.22)", "#0284c7"),
+        ("#2 Celsus Lat", ms["M3_Celsus_Latin_Medical"]["dist_7d_to_ms408"], f"d7D={ms['M3_Celsus_Latin_Medical']['dist_7d_to_ms408']:.3f} | H2=9.40b top72=48.4% (2.78x worse)", "#d97706"),
+        ("#3 Uncoupled", ms["M2_Uncoupled_3Ring_Product"]["dist_7d_to_ms408"], f"d7D={ms['M2_Uncoupled_3Ring_Product']['dist_7d_to_ms408']:.3f} | MI(1;2)=0.40b MI(1;3)=0.01b (4.27x)", "#dc2626"),
+        ("#4 Rand Bag", ms["M4_Random_Char_Bag"]["dist_7d_to_ms408"], f"d7D={ms['M4_Random_Char_Bag']['dist_7d_to_ms408']:.3f} | H2=12.05b top72=27.5% (5.02x)", "#dc2626"),
+    ]
+    for idx, (lbl, dv, txt, col) in enumerate(c_rows):
+        yc = 116 + idx * 36
+        bw = max(6.0, min((dv / 2.0) * 76.0, 76.0)) if dv > 0 else 6.0
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:5.7px">{escape(txt)}</text>')
+
+    lines.append('  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="330" class="subtitle" style="font-size:8.6px">845-Experiment Milestone Information-Geometry Verdict:</text>')
+    lines.append('  <text x="482" y="356" class="val" style="font-size:7.1px;fill:#0284c7">• Exact Markov Concentric Signature: R1 &lt;- R2 -&gt; R3 (0 direct link)</text>')
+    lines.append('  <text x="482" y="374" class="axis" style="font-size:7.1px;fill:#1e293b">  reproduces MS 408 I(R1;R3) = 0.38b vs 0.38b TO 2 DECIMALS!</text>')
+    lines.append('  <text x="482" y="398" class="val" style="font-size:7.1px;fill:#059669">• Beats Celsus Latin (2.78x), Uncoupled (4.27x) &amp; Random (5.02x)</text>')
+    lines.append('  <text x="482" y="422" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer 4 remains 0% (0 historical plaintext words claimed).</text>')
+    lines.append('  <text x="28" y="498" class="note">v15.148.0 (845-Exp Milestone, Exp845-847): 68-slot core preserves 2x2+Zodiac; All-Circular CMH p=7.3e-11; V5 reproduces I(R1;R3)=0.38b exact.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -24763,6 +24845,9 @@ def generate_figures() -> list[Path]:
     r842 = json.loads((RESULTS_DIR / "exp842_ring_by_ring_h1_h2_h3_k108_volvelle_slot_overlap.json").read_text(encoding="utf-8"))
     r843 = json.loads((RESULTS_DIR / "exp843_astro_lunar_solar_f68_f69_folio_ring_d1_d2_audit.json").read_text(encoding="utf-8"))
     r844 = json.loads((RESULTS_DIR / "exp844_18x72x18_ring_cardinality_vs_15c_vademecum_inventories.json").read_text(encoding="utf-8"))
+    r845 = json.loads((RESULTS_DIR / "exp845_845exp_milestone_68slot_invariant_core_d1_d2_and_zodiac_test.json").read_text(encoding="utf-8"))
+    r846 = json.loads((RESULTS_DIR / "exp846_unified_all_circular_diagrams_dry_label_vs_ring_meta_audit.json").read_text(encoding="utf-8"))
+    r847 = json.loads((RESULTS_DIR / "exp847_845exp_milestone_v5_volvelle_3ring_entropy_and_outer_mi_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -25032,6 +25117,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig265_exp836_838_265fig_milestone_otv_meta_f67r2_12plus27_and_pareto_knee.svg", build_fig265_exp836_838(r836, r837, r838)),
         (FIGURES_DIR / "fig266_exp839_841_840exp_grand_milestone_f67r2_loso_5scribes_and_10pillars.svg", build_fig266_exp839_841(r839, r840, r841)),
         (FIGURES_DIR / "fig267_exp842_844_scribe_ring_overlap_f68_f69_and_vademecum_entropy.svg", build_fig267_exp842_844(r842, r843, r844)),
+        (FIGURES_DIR / "fig268_exp845_847_845exp_milestone_core68_circular_meta_and_v5_mi.svg", build_fig268_exp845_847(r845, r846, r847)),
     ]
     written = []
     for path, content in outputs:

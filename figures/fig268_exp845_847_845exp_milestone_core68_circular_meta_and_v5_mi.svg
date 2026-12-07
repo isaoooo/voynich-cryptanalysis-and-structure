@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 515" width="920" height="515" role="img" aria-label="Figure 268 (845-Experiment Milestone): 68-Slot Invariant Core Preservation (Exp845), Unified All-Circular-Diagrams Dry Label Pole CMH Meta-Audit (Exp846) &amp; V5 Concentric Volvelle 3-Ring Entropy/MI Showdown (Exp847)">
+  <title>Figure 268 (845-Experiment Milestone): 68-Slot Invariant Core Preservation (Exp845), Unified All-Circular-Diagrams Dry Label Pole CMH Meta-Audit (Exp846) &amp; V5 Concentric Volvelle 3-Ring Entropy/MI Showdown (Exp847)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="513" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 268 (845-Exp Milestone) — 68-Slot Core (Exp845), All-Circular Meta (Exp846) &amp; V5 Concentric MI Showdown (Exp847)</text>
+  <text x="28" y="53" class="note">68-slot core alone preserves D1 r=+0.947, D2 r=+0.936 &amp; Zodiac (p=0.026); All-Circular CMH OR=2.50 (p=7.3e-11); V5 matches I(R1;R3)=0.38b EXACTLY (d7D=0.361, 2.78x #2)!</text>
+  <rect x="24" y="68" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Exp845 (845-Exp Milestone): 68-Slot Core Alone</text>
+  <text x="144.0" y="118" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Folio D1 (205f)</text>
+  <rect x="152.0" y="109" width="77.6" height="10" rx="2" fill="#059669"/>
+  <text x="234.6" y="118" class="val" style="font-size:5.8px">Core-68 vs Full r=+0.9467 (p=8.2e-102)</text>
+  <text x="144.0" y="148" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Folio D2 (143f)</text>
+  <rect x="152.0" y="139" width="76.7" height="10" rx="2" fill="#059669"/>
+  <text x="233.7" y="148" class="val" style="font-size:5.8px">Core-68 vs Full r=+0.9358 (p=9.8e-66)</text>
+  <text x="144.0" y="178" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">H1 Ph vs HA D2</text>
+  <rect x="152.0" y="169" width="64.5" height="10" rx="2" fill="#0284c7"/>
+  <text x="221.5" y="178" class="val" style="font-size:5.8px">Pharma 78.6% vs HA 47.7% (p=3.2e-5)</text>
+  <text x="144.0" y="208" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Zodiac Core-68</text>
+  <rect x="152.0" y="199" width="52.1" height="10" rx="2" fill="#7c3aed"/>
+  <text x="209.1" y="208" class="val" style="font-size:5.8px">Core r=+0.636 (p=0.026) | Peri r=+0.793</text>
+  <text x="40" y="254" class="axis" style="font-size:6.8px;fill:#059669">Entire 2x2 Botanical-Compounding &amp; Solstice dial system lives inside the 68-slot core!</text>
+  <rect x="24" y="280" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="302" class="subtitle">B. Exp846: All Circular Diagrams Dry Label Pole (CMH)</text>
+  <text x="144.0" y="326" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Astro f67/f70</text>
+  <rect x="152.0" y="317" width="70.4" height="9" rx="2" fill="#059669"/>
+  <text x="227.4" y="326" class="val" style="font-size:5.6px">L 88.0% vs C 61.8% (OR=4.54, p=3.2e-4)</text>
+  <text x="144.0" y="351" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Lunar f68-f69</text>
+  <rect x="152.0" y="342" width="57.8" height="9" rx="2" fill="#059669"/>
+  <text x="214.8" y="351" class="val" style="font-size:5.6px">L 72.3% vs C 40.4% (OR=3.87, p=1.2e-4)</text>
+  <text x="144.0" y="376" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Zodiac Summer</text>
+  <rect x="152.0" y="367" width="70.6" height="9" rx="2" fill="#0284c7"/>
+  <text x="227.6" y="376" class="val" style="font-size:5.6px">L 88.3% vs C 58.7% (OR=5.31, p=5.7e-12)</text>
+  <text x="144.0" y="401" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">Zodiac Winter</text>
+  <rect x="152.0" y="392" width="46.1" height="9" rx="2" fill="#d97706"/>
+  <text x="203.1" y="401" class="val" style="font-size:5.6px">L 57.6% vs C 62.6% (p=0.40 NULL!)</text>
+  <text x="144.0" y="426" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">f57v &amp; fRos</text>
+  <rect x="152.0" y="417" width="60.8" height="9" rx="2" fill="#7c3aed"/>
+  <text x="217.8" y="426" class="val" style="font-size:5.6px">f57v=76.0% | fRos=75.3% | CMH OR=2.50 (7e-11)</text>
+  <text x="40" y="462" class="axis" style="font-size:6.8px;fill:#0284c7">All non-winter circular diagrams lock Labels to 72-88% Dry Pole (CMH p=7.3e-11)!</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Exp847 (845-Exp Milestone): 7D Entropy &amp; MI Showdown</text>
+  <text x="604.0" y="120" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">MS 408 Real</text>
+  <rect x="612.0" y="111" width="6.0" height="10" rx="2" fill="#059669"/>
+  <text x="623.0" y="120" class="val" style="font-size:5.7px">H2=6.83b | MI(1;2)=1.73 MI(2;3)=2.09 MI(1;3)=0.38b</text>
+  <text x="604.0" y="156" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">#1 V5 Volvelle</text>
+  <rect x="612.0" y="147" width="13.7" height="10" rx="2" fill="#0284c7"/>
+  <text x="630.7" y="156" class="val" style="font-size:5.7px">d7D=0.361 | MI(1;3)=0.38b EXACT! (ratio=0.22)</text>
+  <text x="604.0" y="192" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">#2 Celsus Lat</text>
+  <rect x="612.0" y="183" width="38.2" height="10" rx="2" fill="#d97706"/>
+  <text x="655.2" y="192" class="val" style="font-size:5.7px">d7D=1.004 | H2=9.40b top72=48.4% (2.78x worse)</text>
+  <text x="604.0" y="228" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">#3 Uncoupled</text>
+  <rect x="612.0" y="219" width="58.5" height="10" rx="2" fill="#dc2626"/>
+  <text x="675.5" y="228" class="val" style="font-size:5.7px">d7D=1.540 | MI(1;2)=0.40b MI(1;3)=0.01b (4.27x)</text>
+  <text x="604.0" y="264" text-anchor="end" class="axis" style="font-size:6.8px;fill:#1e293b">#4 Rand Bag</text>
+  <rect x="612.0" y="255" width="68.9" height="10" rx="2" fill="#dc2626"/>
+  <text x="685.9" y="264" class="val" style="font-size:5.7px">d7D=1.812 | H2=12.05b top72=27.5% (5.02x)</text>
+  <line x1="480" y1="306" x2="882" y2="306" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="330" class="subtitle" style="font-size:8.6px">845-Experiment Milestone Information-Geometry Verdict:</text>
+  <text x="482" y="356" class="val" style="font-size:7.1px;fill:#0284c7">• Exact Markov Concentric Signature: R1 &lt;- R2 -&gt; R3 (0 direct link)</text>
+  <text x="482" y="374" class="axis" style="font-size:7.1px;fill:#1e293b">  reproduces MS 408 I(R1;R3) = 0.38b vs 0.38b TO 2 DECIMALS!</text>
+  <text x="482" y="398" class="val" style="font-size:7.1px;fill:#059669">• Beats Celsus Latin (2.78x), Uncoupled (4.27x) &amp; Random (5.02x)</text>
+  <text x="482" y="422" class="val" style="font-size:7.1px;fill:#b91c1c">• Layer 4 remains 0% (0 historical plaintext words claimed).</text>
+  <text x="28" y="498" class="note">v15.148.0 (845-Exp Milestone, Exp845-847): 68-slot core preserves 2x2+Zodiac; All-Circular CMH p=7.3e-11; V5 reproduces I(R1;R3)=0.38b exact.</text>
+</svg>

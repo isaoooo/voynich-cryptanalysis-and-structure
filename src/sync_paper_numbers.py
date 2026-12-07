@@ -722,6 +722,9 @@ def sync_paper_numbers() -> Path:
     r842 = load("exp842_ring_by_ring_h1_h2_h3_k108_volvelle_slot_overlap.json")
     r843 = load("exp843_astro_lunar_solar_f68_f69_folio_ring_d1_d2_audit.json")
     r844 = load("exp844_18x72x18_ring_cardinality_vs_15c_vademecum_inventories.json")
+    r845 = load("exp845_845exp_milestone_68slot_invariant_core_d1_d2_and_zodiac_test.json")
+    r846 = load("exp846_unified_all_circular_diagrams_dry_label_vs_ring_meta_audit.json")
+    r847 = load("exp847_845exp_milestone_v5_volvelle_3ring_entropy_and_outer_mi_showdown.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1611,6 +1614,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpEightFourTwoOverlap}}{{{r842['rings']['R1']['h2_cap_h3']}}}",
         f"\\newcommand{{\\ExpEightFourThreeLblD}}{{{r843['summary']['labels_d1_pct']:.1f}\\%}}",
         f"\\newcommand{{\\ExpEightFourFourGap}}{{{r844['key_contrasts']['ring2_top72_mass_advantage_pp']:.2f}pp}}",
+        f"\\newcommand{{\\ExpEightFourFiveCoreD}}{{{r845['folio_preservation']['d1_r']:+.4f}}}",
+        f"\\newcommand{{\\ExpEightFourSixCmhOr}}{{{r846['meta_cmh']['cmh_or']:.2f}}}",
+        f"\\newcommand{{\\ExpEightFourSevenVFiveD}}{{{r847['winner_d7d']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

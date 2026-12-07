@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 844,
+  "n_experiments_indexed": 847,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,24 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_68Slot_Invariant_Core_D1_D2_and_Zodiac_Preservation",
-      "title_ja": "疑問1：【堅実1・方針B】`Exp842` で抽出した全3書記不変の `68` 項目コア（`14×41×13`）だけを残し、書記固有の周辺項目をすべて除去しても、直交 `2×2` 薬草調合平面と黄道12ヶ月回帰夏至サイン波がそのまま保存されるかを検証する。（W2/W3）",
-      "why_new_ja": "「中核の物理刻印68項目だけで図版・暦法連動が完結しているか、それとも周辺40項目が必要か」を直接切り分けられる。"
+      "id": "Q1_41_Invariant_Ring2_Stems_Hub_Conditioning_Entropy_Audit",
+      "title_ja": "疑問1：【堅実1・方針B】`Exp847` で同心円盤ハブ結合（`R1 <- R2 -> R3`）が `I(R1;R3)=0.38b` を完全再現した。全3書記不変の `41` 個の Ring-2 語幹それぞれについて条件付きエントロピー `H(R1|R2)`・`H(R3|R2)` を算出し、「特定接辞に固定されたロック語幹」と「広く結合する自由ハブ語幹」を1語幹単位で分類する。（W2/W3）",
+      "why_new_ja": "どの語幹がダイヤル切替の自由ハブであり、どの語幹が固定テンプレートかを物理円盤設計図レベルで特定できる。"
     },
     {
-      "id": "Q2_Unified_All_Circular_Diagrams_Dry_Label_vs_Ring_Pole",
-      "title_ja": "疑問2：【堅実2・方針A】`Exp843` の `f68–f69`（ラベル `72.3%` vs 円環 `40.4%`, `p=1.2e-4`）を、`f57v`・`f67–f70`・ロゼッタ `<fRos>`・黄道 `f70v–f73v` の全円形図版へ統合し、「円形図版のラベルは乾極（D1>70%）・円環テキストは湿/中立極」という法則が写本全域で成立するかを層別メタ分析する。（W3）",
-      "why_new_ja": "MS 408 の全円形図版（天文・宇宙・黄道・ロゼッタ）を一貫した1つの図版ラベル規則で統一検証できる。"
+      "id": "Q2_Complete_NonCircular_and_Circular_Physical_Diagram_D1_D2_Atlas",
+      "title_ja": "疑問2：【堅実2・方針A】`Exp846` の全円形図版統合（`CMH OR = 2.50, p = 7.3e-11`）を、非円形の物理図版（薬局方 `@Lf` 植物 vs `@Lc` 薬瓶、浴場 `@Lt` 管 vs `@Ln` 人物）へ拡張し、MS 408 の全物理図版ラベルを網羅する完全 `D1 × D2` アトラスを構築する。（W3）",
+      "why_new_ja": "円形図版と非円形図版の双方を含む写本全域の図版ラベル配置を1つの直交2D座標系で完結できる。"
     },
     {
-      "id": "Q3_V5_Live_Volvelle_3Ring_Entropy_and_Outer_Independence_Test",
-      "title_ja": "疑問3：【本丸・845実験節目・方針B】`Exp844` で発見した「Ring-2 の 6.0倍閉クラス圧縮（`6.83b` vs ケルススラテン語 `9.40b`）」と「外輪間の条件付き独立性（`I(R1;R3)=0.38b << I(R1;R2)=1.73b, I(R2;R3)=2.09b`）」を、実動1枚円盤シミュレータ `V5` がゼロ調整で再現できるか検証する。（W2/W3）",
-      "why_new_ja": "同心3重円盤という物理構造の決定的な情報理論的指紋（外輪どうしの低相互情報量）を実動モデルと自然言語・ランダム袋で直接対決できる。"
+      "id": "Q3_850Exp_Grand_Milestone_Complete_108Slot_Physical_Volvelle_Blueprint",
+      "title_ja": "疑問3：【本丸・850実験大節目・方針A＋B】`Exp1`–`Exp849` の全成果を統合し、15世紀ハイブリッド医療暦 `108` 項目（`18×72×18`）物理回転円盤の**全108スロット完全設計図（不変68コア vs 方言A/B可変40スロット・`D1×D2` 象限・図版対応・条件付きエントロピー）**を機械可読形式で完成・監査する。（W2/W3）",
+      "why_new_ja": "850実験大節目として、15世紀の書記が実際に手元で回せる1枚物理円盤の全108項目仕様を再現可能な形で確定する。"
     },
     {
       "id": "Q4_External_Bilingual_Crib_Bridge",
       "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
+      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準を維持する。"
     }
   ],
   "experiments": [
@@ -23935,6 +23935,92 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp844_18x72x18_Ring_Cardinality_vs_15c_Vademecum_Inventories",
       "headline": "Exp844 (Core Bet — Track A+B): Quantitative Comparison of MS 408's 18x72x18 Volvelle Ring Cardinality & Entropy vs Documented 15th-Century Vademecum",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 845,
+      "exp_id": "Exp845",
+      "script": "src/exp845_845exp_milestone_68slot_invariant_core_d1_d2_and_zodiac_test.py",
+      "result_json": "results/exp845_845exp_milestone_68slot_invariant_core_d1_d2_and_zodiac_test.json",
+      "figure": "Fig. 268",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "title": "Exp845_845Exp_Milestone_68Slot_Invariant_Core_D1_D2_and_Zodiac_Test",
+      "headline": "Exp845 (Solid 1 — 845-Experiment Milestone, Track B) Does the 68-Slot 3-Way Scribe-Invariant Volvelle Core (14 x 41 x 13) Alone",
+      "fdr_tests": [
+        {
+          "test_id": "exp845_core68_folio_d1_spearman",
+          "role": "positive_claim",
+          "raw_p": 8.201997459981314e-102,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp845_core68_folio_d2_spearman",
+          "role": "positive_claim",
+          "raw_p": 9.778381906917729e-66,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp845_core68_h1_pharma_vs_ha_mw",
+          "role": "positive_claim",
+          "raw_p": 3.1789961056906925e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp845_core68_zodiac_12m_spearman",
+          "role": "positive_claim",
+          "raw_p": 0.02623888714062165,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 846,
+      "exp_id": "Exp846",
+      "script": "src/exp846_unified_all_circular_diagrams_dry_label_vs_ring_meta_audit.py",
+      "result_json": "results/exp846_unified_all_circular_diagrams_dry_label_vs_ring_meta_audit.json",
+      "figure": "Fig. 268",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Exp846_Unified_All_Circular_Diagrams_Dry_Label_vs_Ring_Meta_Audit",
+      "headline": "Exp846 (Solid 2 — Track A): Unified Codex-Wide Meta-Audit of ALL Circular Diagrams (f57v, Astro f67/f70, Lunar/Solar f68-f69, Zodiac f70v-f73v,",
+      "fdr_tests": [
+        {
+          "test_id": "exp846_all_circular_4stratum_cmh_meta",
+          "role": "positive_claim",
+          "raw_p": 7.30677740534702e-11,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp846_zodiac_winter_labels_vs_rings_null",
+          "role": "null_control",
+          "raw_p": 0.3987590777384602,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 847,
+      "exp_id": "Exp847",
+      "script": "src/exp847_845exp_milestone_v5_volvelle_3ring_entropy_and_outer_mi_showdown.py",
+      "result_json": "results/exp847_845exp_milestone_v5_volvelle_3ring_entropy_and_outer_mi_showdown.json",
+      "figure": "Fig. 268",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp847_845Exp_Milestone_V5_Volvelle_3Ring_Entropy_and_Outer_MI_Showdown",
+      "headline": "Exp847 (Core Bet — 845-Experiment Milestone, Track B) Can a Live 1-Sheet Concentric 108-Entry Volvelle (V5) Reproduce MS 408's",
       "fdr_tests": []
     }
   ]
