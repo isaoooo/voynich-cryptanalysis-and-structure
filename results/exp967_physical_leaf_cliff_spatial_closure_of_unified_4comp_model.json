@@ -1,0 +1,18 @@
+{
+  "experiment": "Exp967_Physical_Leaf_Cliff_Spatial_Closure_of_Unified_4Comp_Model",
+  "real_ms408_stars": {
+    "baseline_diff_leaf_jaccard": 0.0084,
+    "same_page_d1_ratio": 1.433,
+    "same_page_d3plus_ratio": 1.622,
+    "same_leaf_rv_ratio": 1.353,
+    "facing_spread_ratio": 0.957
+  },
+  "leaf_locked_4comp_model": {
+    "baseline_diff_leaf_jaccard": 0.00756,
+    "same_page_d1_ratio": 1.536,
+    "same_page_d3plus_ratio": 1.259,
+    "same_leaf_rv_ratio": 1.163,
+    "facing_spread_ratio": 0.984
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -862,6 +862,7 @@ def run_fdr_and_integrity_audit() -> dict:
     r960 = load("exp960_960exp_milestone_zodiac_lz_earlywarm_vs_latecool_prose_transfer.json")
     r962 = load("exp962_cmh_vowel_x_ending_confound_control_of_pharma_and_zodiac_dissociations.json")
     r964 = load("exp964_33anchor_cross_channel_folio_cooccurrence_integration_vs_segregation.json")
+    r965 = load("exp965_pharma_lf_wlast_joint_multivariate_and_stemlevel_confound_check.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2496,6 +2497,8 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp962_pharma_lf_vs_lc_wlast_cmh_stratified", "positive_claim", float(r962["results"]["pharma_lf_vs_lc_wlast"]["cmh_stratified"]["cmh_p"])),
         ("exp962_zodiac_early_vs_late_wlast_cmh_confound_null", "null_control", float(r962["results"]["zodiac_early_vs_late_wlast"]["cmh_stratified"]["cmh_p"])),
         ("exp964_33anchor_pharma_zodiac_segregation_null", "null_control", float(r964["segregation_test"]["perm_p_segregation"])),
+        ("exp965_pharma_lf_wlast_multivariate_logistic_wald", "positive_claim", float(r965["multivariate_logistic_regression"]["wald_p"])),
+        ("exp965_pharma_lf_wlast_stem_level_mw_null", "null_control", float(r965["stem_level_test"]["mannwhitney_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

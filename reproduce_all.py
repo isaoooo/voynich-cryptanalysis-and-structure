@@ -980,6 +980,9 @@ from exp961_960exp_milestone_open_layer4_physical_anchor_crib_benchmark import r
 from exp962_cmh_vowel_x_ending_confound_control_of_pharma_and_zodiac_dissociations import run_exp962
 from exp963_precision_anatomy_of_5_dual_channel_physical_anchors import run_exp963
 from exp964_33anchor_cross_channel_folio_cooccurrence_integration_vs_segregation import run_exp964
+from exp965_pharma_lf_wlast_joint_multivariate_and_stemlevel_confound_check import run_exp965
+from exp966_29x29_seeded_qap_scaling_test_celsus_posctrl import run_exp966
+from exp967_physical_leaf_cliff_spatial_closure_of_unified_4comp_model import run_exp967
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -1971,6 +1974,9 @@ def main():
     r962 = run_exp962()
     r963 = run_exp963()
     r964 = run_exp964()
+    r965 = run_exp965()
+    r966 = run_exp966()
+    r967 = run_exp967()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3145,6 +3151,9 @@ def main():
             "exp962_pharma_wlast_cmh_or": r962["results"]["pharma_lf_vs_lc_wlast"]["cmh_stratified"]["cmh_or"],
             "exp963_dual5_kee_tokens": r963["dossiers"][4]["prose_tokens"],
             "exp964_cross_channel_seg_p": r964["segregation_test"]["perm_p_segregation"],
+            "exp965_pharma_adj_or": r965["multivariate_logistic_regression"]["adjusted_or"],
+            "exp966_29x29_k5_lift": r966["crib_power_curve_29x29"][2]["acc_lift_over_chance"],
+            "exp967_4comp_facing_ratio": r967["leaf_locked_4comp_model"]["facing_spread_ratio"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

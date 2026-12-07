@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 308: Pharma Lf Multivariate Confound Check, 29x29 Seeded QAP Scaling &amp; Leaf-Cliff Spatial Closure (Exp965-967)">
+  <title>Figure 308: Pharma Lf Multivariate Confound Check, 29x29 Seeded QAP Scaling &amp; Leaf-Cliff Spatial Closure (Exp965-967)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:12.8px">Fig. 308 — Pharma Lf Logistic Check, 29x29 Crib-Power Scaling (9.2x) &amp; Leaf-Cliff Spatial Closure</text>
+  <text x="28" y="53" class="note">Exp965: Logistic Adj OR=2.80 (p=0.012), Stem MW p=0.185 | Exp966: 29x29 k=5 hits 100% power (7.75x) | Exp967: 4/4 leaf-cliff closure.</text>
+  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp965: Pharma @Lf -&gt; W_last Final Confound Check</text>
+  <text x="38" y="116" class="val" style="font-size:7.2px;fill:#16a34a">Token-Level Multivariate Logistic (Len + LogFreq + Vowel + End):</text>
+  <text x="48" y="136" class="val" style="font-size:7.0px;fill:#0f172a">Adjusted OR = 2.796 (beta=+1.028, z=+2.53, p=0.01153) [PASS]</text>
+  <text x="38" y="164" class="val" style="font-size:7.2px;fill:#d97706">Stem-Level Non-Pseudoreplicated Mann-Whitney U (n=57 vs n=7):</text>
+  <text x="48" y="185" class="axis" style="font-size:6.6px">@Lf Plant (n=57)</text>
+  <rect x="148" y="175" width="112" height="12" rx="2" fill="#16a34a"/>
+  <text x="266" y="185" class="val" style="font-size:6.4px;fill:#0f172a">mean 32.1% (med 26.7%)</text>
+  <text x="48" y="205" class="axis" style="font-size:6.6px">@Lc Jar (n=7)</text>
+  <rect x="148" y="195" width="43" height="12" rx="2" fill="#dc2626"/>
+  <text x="197" y="205" class="val" style="font-size:6.4px;fill:#0f172a">mean 12.5% (med 2.3%, MW p=0.185)</text>
+  <text x="38" y="232" class="note" style="font-size:6.4px">Covariates balanced (len 3.35 vs 3.43, freq 7.0 vs 5.0);</text>
+  <text x="38" y="248" class="note" style="font-size:6.4px">honest nuance: strong at token level (p=0.012), underpowered at stem level (n=7 jars).</text>
+  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp967: Stars Physical Leaf-Cliff Spatial Closure (Real vs 4-Comp)</text>
+  <text x="38" y="330" class="axis" style="font-size:6.6px">Same-Page d=1</text>
+  <rect x="138" y="316" width="115" height="10" rx="2" fill="#dc2626"/>
+  <rect x="138" y="328" width="123" height="10" rx="2" fill="#16a34a"/>
+  <text x="267" y="330" class="val" style="font-size:6.3px;fill:#0f172a">MS=1.43x | 4C=1.54x</text>
+  <text x="38" y="366" class="axis" style="font-size:6.6px">Same-Page d&gt;=3</text>
+  <rect x="138" y="352" width="130" height="10" rx="2" fill="#dc2626"/>
+  <rect x="138" y="364" width="101" height="10" rx="2" fill="#16a34a"/>
+  <text x="274" y="366" class="val" style="font-size:6.3px;fill:#0f172a">MS=1.62x | 4C=1.26x</text>
+  <text x="38" y="402" class="axis" style="font-size:6.6px">Same-Leaf R/V</text>
+  <rect x="138" y="388" width="108" height="10" rx="2" fill="#dc2626"/>
+  <rect x="138" y="400" width="93" height="10" rx="2" fill="#16a34a"/>
+  <text x="252" y="402" class="val" style="font-size:6.3px;fill:#0f172a">MS=1.35x | 4C=1.16x</text>
+  <text x="38" y="438" class="axis" style="font-size:6.6px">Facing Spread</text>
+  <rect x="138" y="424" width="77" height="10" rx="2" fill="#dc2626"/>
+  <rect x="138" y="436" width="79" height="10" rx="2" fill="#16a34a"/>
+  <text x="223" y="438" class="val" style="font-size:6.3px;fill:#0f172a">MS=0.96x | 4C=0.98x</text>
+  <text x="38" y="474" class="note" style="font-size:6.4px">Red=Real MS 408 | Green=Leaf-Locked 4-Comp: exact 4/4 spatial closure (d&gt;=3 + R/V + cliff ~1.0x).</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.4px">C. Exp966: 29x29 Integrated Network Seeded QAP Scaling</text>
+  <text x="482" y="114" class="note" style="font-size:6.6px">Celsus Odd&lt;-&gt;Even 29x29 Free-Node Exact Recovery vs Chance (3.4%-5.3%):</text>
+  <text x="482" y="143" class="val" style="font-size:6.9px">k= 0 (29 free)</text>
+  <rect x="560" y="132" width="36" height="11" rx="2" fill="#94a3b8"/>
+  <rect x="560" y="145" width="12" height="7" rx="2" fill="#cbd5e1"/>
+  <text x="602" y="142" class="val" style="font-size:6.3px;fill:#0f172a">9.8% (2.83x)</text>
+  <text x="560" y="164" class="axis" style="font-size:6.1px;fill:#475569">r=0.684 vs Null=0.689 (z=-0.37, Pow@p&lt;.05=8%)</text>
+  <text x="482" y="189" class="val" style="font-size:6.9px">k= 3 (26 free)</text>
+  <rect x="560" y="178" width="100" height="11" rx="2" fill="#2563eb"/>
+  <rect x="560" y="191" width="14" height="7" rx="2" fill="#cbd5e1"/>
+  <text x="666" y="188" class="val" style="font-size:6.3px;fill:#0f172a">27.2% (7.08x)</text>
+  <text x="560" y="210" class="axis" style="font-size:6.1px;fill:#475569">r=0.674 vs Null=0.595 (z=+1.90, Pow@p&lt;.05=58%)</text>
+  <text x="482" y="235" class="val" style="font-size:6.9px">k= 5 (24 free)</text>
+  <rect x="560" y="224" width="119" height="11" rx="2" fill="#16a34a"/>
+  <rect x="560" y="237" width="15" height="7" rx="2" fill="#cbd5e1"/>
+  <text x="685" y="234" class="val" style="font-size:6.3px;fill:#0f172a">32.3% (7.75x)</text>
+  <text x="560" y="256" class="axis" style="font-size:6.1px;fill:#475569">r=0.676 vs Null=0.555 (z=+2.15, Pow@p&lt;.05=100%)</text>
+  <text x="482" y="281" class="val" style="font-size:6.9px">k= 7 (22 free)</text>
+  <rect x="560" y="270" width="154" height="11" rx="2" fill="#16a34a"/>
+  <rect x="560" y="283" width="16" height="7" rx="2" fill="#cbd5e1"/>
+  <text x="720" y="280" class="val" style="font-size:6.3px;fill:#0f172a">41.7% (9.17x)</text>
+  <text x="560" y="302" class="axis" style="font-size:6.1px;fill:#475569">r=0.665 vs Null=0.477 (z=+3.78, Pow@p&lt;.05=100%)</text>
+  <text x="482" y="327" class="val" style="font-size:6.9px">k=10 (19 free)</text>
+  <rect x="560" y="316" width="170" height="11" rx="2" fill="#16a34a"/>
+  <rect x="560" y="329" width="19" height="7" rx="2" fill="#cbd5e1"/>
+  <text x="736" y="326" class="val" style="font-size:6.3px;fill:#0f172a">46.0% (8.75x)</text>
+  <text x="560" y="348" class="axis" style="font-size:6.1px;fill:#475569">r=0.660 vs Null=0.393 (z=+9.35, Pow@p&lt;.05=100%)</text>
+  <line x1="482" y1="368" x2="882" y2="368" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="390" class="val" style="font-size:7.3px;fill:#16a34a">Key Scaling Breakthrough (29x29 vs 13x13):</text>
+  <text x="488" y="410" class="axis" style="font-size:6.7px;fill:#0f172a">• Blind k=0 stays NULL (z=-0.37, Power 8.3%) even at 29x29.</text>
+  <text x="488" y="428" class="axis" style="font-size:6.7px;fill:#0f172a">• k=5 cribs jumps to 100% power (7.75x chance, 32.3% free acc).</text>
+  <text x="488" y="446" class="axis" style="font-size:6.7px;fill:#0f172a">• k=7 reaches 9.17x chance (41.7% free acc, z=+3.78).</text>
+  <text x="488" y="464" class="axis" style="font-size:6.7px;fill:#0f172a">• Historical Plaintext Words Claimed: 0 (across 967 experiments).</text>
+  <text x="28" y="505" class="note">v15.188.0 (Exp965-967, Fig. 308): Pharma Lf Joint Confound Check, 29x29 Seeded QAP Scaling &amp; Leaf-Cliff Spatial Closure.</text>
+</svg>

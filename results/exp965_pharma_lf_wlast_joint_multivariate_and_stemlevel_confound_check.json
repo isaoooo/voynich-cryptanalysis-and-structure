@@ -1,0 +1,28 @@
+{
+  "experiment": "Exp965_Pharma_Lf_Wlast_Joint_Multivariate_and_StemLevel_Confound_Check",
+  "n_tokens": 950,
+  "multivariate_logistic_regression": {
+    "beta_is_Lf": 1.0283,
+    "se_is_Lf": 0.407,
+    "adjusted_or": 2.796,
+    "wald_z": 2.526,
+    "wald_p": 0.01153,
+    "converged": true
+  },
+  "stem_level_test": {
+    "n_lf_stems": 57,
+    "n_lc_stems": 7,
+    "lf_mean_wlast_pct": 32.11,
+    "lf_median_wlast_pct": 26.67,
+    "lc_mean_wlast_pct": 12.53,
+    "lc_median_wlast_pct": 2.33,
+    "mannwhitney_p": 0.18496
+  },
+  "covariate_balance": {
+    "lf_mean_stem_len": 3.35,
+    "lc_mean_stem_len": 3.43,
+    "lf_median_prose_freq": 7.0,
+    "lc_median_prose_freq": 5.0
+  },
+  "historical_plaintext_words_claimed": 0
+}

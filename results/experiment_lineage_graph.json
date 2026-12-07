@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 964,
-  "n_edges": 1442,
+  "n_nodes": 967,
+  "n_edges": 1447,
   "status_counts": {
     "refuted": 48,
-    "supported": 814,
+    "supported": 817,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1112,
+    "derived_from": 1116,
     "refutes": 22,
     "synthesizes": 261,
-    "narrows": 47
+    "narrows": 48
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -30751,6 +30751,11 @@
           "exp_id": "Exp909",
           "exp_num": 909,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp967",
+          "exp_num": 967,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32404,6 +32409,11 @@
           "exp_id": "Exp958",
           "exp_num": 958,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp967",
+          "exp_num": 967,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32472,6 +32482,11 @@
           "exp_id": "Exp961",
           "exp_num": 961,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp966",
+          "exp_num": 966,
+          "relation": "derived_from"
         }
       ]
     },
@@ -32780,7 +32795,13 @@
           "relation": "narrows"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp965",
+          "exp_num": 965,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp963",
@@ -32823,6 +32844,92 @@
         {
           "exp_id": "Exp961",
           "exp_num": 961,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp966",
+          "exp_num": 966,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp965",
+      "exp_num": 965,
+      "title": "Exp965_Pharma_Lf_Wlast_Joint_Multivariate_and_StemLevel_Confound_Check",
+      "headline": "Exp965 ([Hole L2-1]): Final Confound Check on Pharma @Lf (Plant-Part) -> W_last — Joint Multivariate Logistic Regression (Length + LogFreq + Vowel +",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 308",
+      "script": "src/exp965_pharma_lf_wlast_joint_multivariate_and_stemlevel_confound_check.py",
+      "parents": [
+        {
+          "exp_id": "Exp962",
+          "exp_num": 962,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp966",
+      "exp_num": 966,
+      "title": "Exp966_29x29_Seeded_QAP_Scaling_Test_Celsus_PosCtrl",
+      "headline": "Exp966 ([Hole L4-2]): Scaling Seeded QAP Crib Power from 13x13 to 29x29 (Matching MS 408's 29 Integrated Pharma+Zodiac Physical Anchors)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 308",
+      "script": "src/exp966_29x29_seeded_qap_scaling_test_celsus_posctrl.py",
+      "parents": [
+        {
+          "exp_id": "Exp955",
+          "exp_num": 955,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp964",
+          "exp_num": 964,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp967",
+      "exp_num": 967,
+      "title": "Exp967_Physical_Leaf_Cliff_Spatial_Closure_of_Unified_4Comp_Model",
+      "headline": "Exp967 ([Hole L3-1 / L4-1]): Physical Leaf-Cliff Spatial Closure Test of the Unified 4-Component Model on Stars (Same-Page d1/d3+, Same-Leaf R/V, Facing",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 308",
+      "script": "src/exp967_physical_leaf_cliff_spatial_closure_of_unified_4comp_model.py",
+      "parents": [
+        {
+          "exp_id": "Exp902",
+          "exp_num": 902,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp953",
+          "exp_num": 953,
           "relation": "derived_from"
         }
       ],
@@ -45080,6 +45187,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp902",
+      "target": "Exp967",
+      "source_num": 902,
+      "target_num": 967,
+      "relation": "derived_from",
+      "note": "Cited in Exp967 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp903",
       "target": "Exp907",
       "source_num": 903,
@@ -45665,6 +45781,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp953",
+      "target": "Exp967",
+      "source_num": 953,
+      "target_num": 967,
+      "relation": "derived_from",
+      "note": "[Hole L3-1/L4-1] Physical Leaf-Cliff Spatial Closure of Unified 4-Comp Model on Stars: reproduces all 4 zones (d1 1.54x vs 1.43x, d>=3 1.26x vs 1.62x, Same-Leaf R/V 1.16x vs 1.35x, Facing-Spread Cliff 0.98x vs 0.96x)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp954",
       "target": "Exp958",
       "source_num": 954,
@@ -45698,6 +45823,15 @@
       "target_num": 961,
       "relation": "synthesizes",
       "note": "Cited in Exp961 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp955",
+      "target": "Exp966",
+      "source_num": 955,
+      "target_num": 966,
+      "relation": "derived_from",
+      "note": "Cited in Exp966 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -45806,6 +45940,24 @@
       "target_num": 964,
       "relation": "derived_from",
       "note": "[Hole L4-1/L4-2] 33-Anchor (29 prose-attested) cross-channel folio co-occurrence test: Within (0.1243) vs Cross (0.1113) is NULL (z=+0.71, p=0.2349), proving Pharma & Zodiac anchors share one integrated codex vocabulary",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp962",
+      "target": "Exp965",
+      "source_num": 962,
+      "target_num": 965,
+      "relation": "narrows",
+      "note": "[Hole L2-1] Final joint confound check on Pharma @Lf->W_last: survives Multivariate Logistic (Len+LogFreq+Vowel+End Adj OR=2.80, z=+2.53, p=0.0115), while Stem-Level MW (n=57 vs 7) is underpowered (32.1% vs 12.5%, p=0.185)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp964",
+      "target": "Exp966",
+      "source_num": 964,
+      "target_num": 966,
+      "relation": "derived_from",
+      "note": "[Hole L4-2] Scaling Seeded QAP from 13x13 to 29x29 on Celsus PosCtrl boosts crib power dramatically: blind k=0 stays NULL (z=-0.37), while k=5 hits 100% power@p<.05 (32.3% = 7.75x chance) and k=7 hits 41.7% (9.17x, z=+3.78)",
       "evidence_source": "curated"
     }
   ]

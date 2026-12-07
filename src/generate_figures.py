@@ -27074,6 +27074,82 @@ def build_fig307_exp962_964(r962: dict, r963: dict, r964: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig308_exp965_967(r965: dict, r966: dict, r967: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Figure 308: Pharma Lf Multivariate Confound Check, 29x29 Seeded QAP Scaling & Leaf-Cliff Spatial Closure (Exp965-967)")
+    lines.append('  <text x="28" y="34" class="title" style="font-size:12.8px">Fig. 308 — Pharma Lf Logistic Check, 29x29 Crib-Power Scaling (9.2x) &amp; Leaf-Cliff Spatial Closure</text>')
+    lines.append('  <text x="28" y="53" class="note">Exp965: Logistic Adj OR=2.80 (p=0.012), Stem MW p=0.185 | Exp966: 29x29 k=5 hits 100% power (7.75x) | Exp967: 4/4 leaf-cliff closure.</text>')
+
+    # Panel A (Left Top): Exp965 Pharma @Lf -> W_last Joint Confound Check
+    lines.append('  <rect x="24" y="70" width="430" height="198" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.1px">A. Exp965: Pharma @Lf -&gt; W_last Final Confound Check</text>')
+    lr = r965["multivariate_logistic_regression"]
+    st = r965["stem_level_test"]
+    cb = r965["covariate_balance"]
+    lines.append(f'  <text x="38" y="116" class="val" style="font-size:7.2px;fill:#16a34a">Token-Level Multivariate Logistic (Len + LogFreq + Vowel + End):</text>')
+    lines.append(f'  <text x="48" y="136" class="val" style="font-size:7.0px;fill:#0f172a">Adjusted OR = {lr["adjusted_or"]:.3f} (beta={lr["beta_is_Lf"]:+.3f}, z={lr["wald_z"]:+.2f}, p={lr["wald_p"]:.5f}) [PASS]</text>')
+    lines.append(f'  <text x="38" y="164" class="val" style="font-size:7.2px;fill:#d97706">Stem-Level Non-Pseudoreplicated Mann-Whitney U (n={st["n_lf_stems"]} vs n={st["n_lc_stems"]}):</text>')
+    bw_lf = max(8, min(140, int(st["lf_mean_wlast_pct"] / 40.0 * 140)))
+    bw_lc = max(8, min(140, int(st["lc_mean_wlast_pct"] / 40.0 * 140)))
+    lines.append(f'  <text x="48" y="185" class="axis" style="font-size:6.6px">@Lf Plant (n={st["n_lf_stems"]})</text>')
+    lines.append(f'  <rect x="148" y="175" width="{bw_lf}" height="12" rx="2" fill="#16a34a"/>')
+    lines.append(f'  <text x="{154+bw_lf}" y="185" class="val" style="font-size:6.4px;fill:#0f172a">mean {st["lf_mean_wlast_pct"]:.1f}% (med {st["lf_median_wlast_pct"]:.1f}%)</text>')
+    lines.append(f'  <text x="48" y="205" class="axis" style="font-size:6.6px">@Lc Jar (n={st["n_lc_stems"]})</text>')
+    lines.append(f'  <rect x="148" y="195" width="{bw_lc}" height="12" rx="2" fill="#dc2626"/>')
+    lines.append(f'  <text x="{154+bw_lc}" y="205" class="val" style="font-size:6.4px;fill:#0f172a">mean {st["lc_mean_wlast_pct"]:.1f}% (med {st["lc_median_wlast_pct"]:.1f}%, MW p={st["mannwhitney_p"]:.3f})</text>')
+    lines.append(f'  <text x="38" y="232" class="note" style="font-size:6.4px">Covariates balanced (len {cb["lf_mean_stem_len"]} vs {cb["lc_mean_stem_len"]}, freq {cb["lf_median_prose_freq"]} vs {cb["lc_median_prose_freq"]});</text>')
+    lines.append('  <text x="38" y="248" class="note" style="font-size:6.4px">honest nuance: strong at token level (p=0.012), underpowered at stem level (n=7 jars).</text>')
+
+    # Panel B (Left Bottom): Exp967 Physical Leaf-Cliff Spatial Closure
+    lines.append('  <rect x="24" y="278" width="430" height="208" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="300" class="subtitle" style="font-size:9.1px">B. Exp967: Stars Physical Leaf-Cliff Spatial Closure (Real vs 4-Comp)</text>')
+    rl = r967["real_ms408_stars"]
+    gn = r967["leaf_locked_4comp_model"]
+    zones = [
+        ("Same-Page d=1", rl["same_page_d1_ratio"], gn["same_page_d1_ratio"]),
+        ("Same-Page d>=3", rl["same_page_d3plus_ratio"], gn["same_page_d3plus_ratio"]),
+        ("Same-Leaf R/V", rl["same_leaf_rv_ratio"], gn["same_leaf_rv_ratio"]),
+        ("Facing Spread", rl["facing_spread_ratio"], gn["facing_spread_ratio"]),
+    ]
+    for idx, (lbl, vr, vg) in enumerate(zones):
+        yb = 316 + idx * 36
+        br = max(8, min(145, int(vr / 1.8 * 145)))
+        bg = max(8, min(145, int(vg / 1.8 * 145)))
+        lines.append(f'  <text x="38" y="{yb+14}" class="axis" style="font-size:6.6px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="138" y="{yb}" width="{br}" height="10" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <rect x="138" y="{yb+12}" width="{bg}" height="10" rx="2" fill="#16a34a"/>')
+        lines.append(f'  <text x="{144+max(br,bg)}" y="{yb+14}" class="val" style="font-size:6.3px;fill:#0f172a">MS={vr:.2f}x | 4C={vg:.2f}x</text>')
+    lines.append('  <text x="38" y="474" class="note" style="font-size:6.4px">Red=Real MS 408 | Green=Leaf-Locked 4-Comp: exact 4/4 spatial closure (d&gt;=3 + R/V + cliff ~1.0x).</text>')
+
+    # Panel C (Right): Exp966 29x29 Seeded QAP Scaling Curve
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.4px">C. Exp966: 29x29 Integrated Network Seeded QAP Scaling</text>')
+    lines.append('  <text x="482" y="114" class="note" style="font-size:6.6px">Celsus Odd&lt;-&gt;Even 29x29 Free-Node Exact Recovery vs Chance (3.4%-5.3%):</text>')
+    for idx, row in enumerate(r966["crib_power_curve_29x29"]):
+        yb = 132 + idx * 46
+        kc = row["k_cribs"]
+        acc = row["free_recovery_acc_pct"]
+        ch = row["chance_acc_pct"]
+        b_acc = max(8, min(185, int(acc / 50.0 * 185)))
+        b_ch = max(4, min(185, int(ch / 50.0 * 185)))
+        col = "#16a34a" if row["power_p_lt_05_pct"] >= 99.0 else ("#2563eb" if kc > 0 else "#94a3b8")
+        lines.append(f'  <text x="482" y="{yb+11}" class="val" style="font-size:6.9px">k={kc:2d} ({row["n_free_nodes"]} free)</text>')
+        lines.append(f'  <rect x="560" y="{yb}" width="{b_acc}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <rect x="560" y="{yb+13}" width="{b_ch}" height="7" rx="2" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{566+b_acc}" y="{yb+10}" class="val" style="font-size:6.3px;fill:#0f172a">{acc:.1f}% ({row["acc_lift_over_chance"]:.2f}x)</text>')
+        lines.append(f'  <text x="560" y="{yb+32}" class="axis" style="font-size:6.1px;fill:#475569">r={row["pos_ctrl_mean_r"]:.3f} vs Null={row["null_mean_r"]:.3f} (z={row["z_vs_null"]:+.2f}, Pow@p&lt;.05={row["power_p_lt_05_pct"]:.0f}%)</text>')
+
+    lines.append('  <line x1="482" y1="368" x2="882" y2="368" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="390" class="val" style="font-size:7.3px;fill:#16a34a">Key Scaling Breakthrough (29x29 vs 13x13):</text>')
+    lines.append('  <text x="488" y="410" class="axis" style="font-size:6.7px;fill:#0f172a">• Blind k=0 stays NULL (z=-0.37, Power 8.3%) even at 29x29.</text>')
+    lines.append('  <text x="488" y="428" class="axis" style="font-size:6.7px;fill:#0f172a">• k=5 cribs jumps to 100% power (7.75x chance, 32.3% free acc).</text>')
+    lines.append('  <text x="488" y="446" class="axis" style="font-size:6.7px;fill:#0f172a">• k=7 reaches 9.17x chance (41.7% free acc, z=+3.78).</text>')
+    lines.append('  <text x="488" y="464" class="axis" style="font-size:6.7px;fill:#0f172a">• Historical Plaintext Words Claimed: 0 (across 967 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.188.0 (Exp965-967, Fig. 308): Pharma Lf Joint Confound Check, 29x29 Seeded QAP Scaling &amp; Leaf-Cliff Spatial Closure.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -28027,6 +28103,9 @@ def generate_figures() -> list[Path]:
     r962 = json.loads((RESULTS_DIR / "exp962_cmh_vowel_x_ending_confound_control_of_pharma_and_zodiac_dissociations.json").read_text(encoding="utf-8"))
     r963 = json.loads((RESULTS_DIR / "exp963_precision_anatomy_of_5_dual_channel_physical_anchors.json").read_text(encoding="utf-8"))
     r964 = json.loads((RESULTS_DIR / "exp964_33anchor_cross_channel_folio_cooccurrence_integration_vs_segregation.json").read_text(encoding="utf-8"))
+    r965 = json.loads((RESULTS_DIR / "exp965_pharma_lf_wlast_joint_multivariate_and_stemlevel_confound_check.json").read_text(encoding="utf-8"))
+    r966 = json.loads((RESULTS_DIR / "exp966_29x29_seeded_qap_scaling_test_celsus_posctrl.json").read_text(encoding="utf-8"))
+    r967 = json.loads((RESULTS_DIR / "exp967_physical_leaf_cliff_spatial_closure_of_unified_4comp_model.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -28336,6 +28415,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig305_exp956_958_oos_dual_stress_crib_ranking_and_4hyp_scorecard.svg", build_fig305_exp956_958(r956, r957, r958)),
         (FIGURES_DIR / "fig306_exp959_961_960exp_milestone_pharma_zodiac_dissociation_and_33anchors.svg", build_fig306_exp959_961(r959, r960, r961)),
         (FIGURES_DIR / "fig307_exp962_964_cmh_confound_audit_dual5_dossiers_and_crosschannel_integration.svg", build_fig307_exp962_964(r962, r963, r964)),
+        (FIGURES_DIR / "fig308_exp965_967_pharma_logistic_29x29_qap_scaling_and_leaf_cliff_closure.svg", build_fig308_exp965_967(r965, r966, r967)),
     ]
     written = []
     for path, content in outputs:

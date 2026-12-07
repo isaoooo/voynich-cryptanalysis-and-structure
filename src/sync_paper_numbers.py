@@ -842,6 +842,9 @@ def sync_paper_numbers() -> Path:
     r962 = load("exp962_cmh_vowel_x_ending_confound_control_of_pharma_and_zodiac_dissociations.json")
     r963 = load("exp963_precision_anatomy_of_5_dual_channel_physical_anchors.json")
     r964 = load("exp964_33anchor_cross_channel_folio_cooccurrence_integration_vs_segregation.json")
+    r965 = load("exp965_pharma_lf_wlast_joint_multivariate_and_stemlevel_confound_check.json")
+    r966 = load("exp966_29x29_seeded_qap_scaling_test_celsus_posctrl.json")
+    r967 = load("exp967_physical_leaf_cliff_spatial_closure_of_unified_4comp_model.json")
 
     mts = fdr["multiple_testing_summary"]
     macros = [
@@ -1851,6 +1854,9 @@ def sync_paper_numbers() -> Path:
         f"\\newcommand{{\\ExpNineSixTwoPharmaCmhOr}}{{{r962['results']['pharma_lf_vs_lc_wlast']['cmh_stratified']['cmh_or']:.2f}}}",
         f"\\newcommand{{\\ExpNineSixThreeKeeTokens}}{{{r963['dossiers'][4]['prose_tokens']}}}",
         f"\\newcommand{{\\ExpNineSixFourSegP}}{{{r964['segregation_test']['perm_p_segregation']:.4f}}}",
+        f"\\newcommand{{\\ExpNineSixFiveAdjOr}}{{{r965['multivariate_logistic_regression']['adjusted_or']:.3f}}}",
+        f"\\newcommand{{\\ExpNineSixSixFiveCribLift}}{{{r966['crib_power_curve_29x29'][2]['acc_lift_over_chance']:.2f}}}",
+        f"\\newcommand{{\\ExpNineSixSevenFacingRatio}}{{{r967['leaf_locked_4comp_model']['facing_spread_ratio']:.3f}}}",
     ]
     out_path = ROOT / "paper/numbers.tex"
     out_path.parent.mkdir(parents=True, exist_ok=True)

@@ -585,6 +585,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (960, 962, "narrows", "[Hole L2-1/L2-3] Honest CMH Vowel x Ending confound audit: Zodiac Early/Late prose split collapses to NULL (CMH OR=1.33 p=0.436; CurA p=0.148), while Pharma @Lf->W_last survives (CMH OR=2.49, p=0.0405 across 10 strata)"),
     (961, 963, "derived_from", "[Hole L4-2] Precision contextual & morphological dossiers of the 5 dual-channel physical anchors (ees, eod, eol, eos, kee: 10-36 folios, 6-15 surface forms each)"),
     (961, 964, "derived_from", "[Hole L4-1/L4-2] 33-Anchor (29 prose-attested) cross-channel folio co-occurrence test: Within (0.1243) vs Cross (0.1113) is NULL (z=+0.71, p=0.2349), proving Pharma & Zodiac anchors share one integrated codex vocabulary"),
+    (962, 965, "narrows", "[Hole L2-1] Final joint confound check on Pharma @Lf->W_last: survives Multivariate Logistic (Len+LogFreq+Vowel+End Adj OR=2.80, z=+2.53, p=0.0115), while Stem-Level MW (n=57 vs 7) is underpowered (32.1% vs 12.5%, p=0.185)"),
+    (964, 966, "derived_from", "[Hole L4-2] Scaling Seeded QAP from 13x13 to 29x29 on Celsus PosCtrl boosts crib power dramatically: blind k=0 stays NULL (z=-0.37), while k=5 hits 100% power@p<.05 (32.3% = 7.75x chance) and k=7 hits 41.7% (9.17x, z=+3.78)"),
+    (953, 967, "derived_from", "[Hole L3-1/L4-1] Physical Leaf-Cliff Spatial Closure of Unified 4-Comp Model on Stars: reproduces all 4 zones (d1 1.54x vs 1.43x, d>=3 1.26x vs 1.62x, Same-Leaf R/V 1.16x vs 1.35x, Facing-Spread Cliff 0.98x vs 0.96x)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),
