@@ -1,0 +1,114 @@
+{
+  "experiment": "Exp1016_Free_Wrapper_Channel_2Bit_Within_Para_and_Leaf_Coherence_Decider",
+  "currier_b_3stem_frames": {
+    "tiers": {
+      "T1_Same_Para": {
+        "n_pairs": 179,
+        "wrap_match_pct": 22.91,
+        "pref_match_pct": 35.75,
+        "suf_match_pct": 54.19
+      },
+      "T2_Same_Leaf_Diff_Para": {
+        "n_pairs": 435,
+        "wrap_match_pct": 25.75,
+        "pref_match_pct": 43.22,
+        "suf_match_pct": 55.86
+      },
+      "T3_Diff_Leaf_Same_Mode": {
+        "n_pairs": 5712,
+        "wrap_match_pct": 21.67,
+        "pref_match_pct": 39.72,
+        "suf_match_pct": 51.31
+      },
+      "T4_Diff_Mode_or_Sec": {
+        "n_pairs": 14793,
+        "wrap_match_pct": 16.94,
+        "pref_match_pct": 35.56,
+        "suf_match_pct": 46.1
+      }
+    },
+    "same_para_vs_same_mode_or": 1.074,
+    "same_para_vs_same_mode_p": 0.7126,
+    "same_leaf_vs_same_mode_or": 1.253,
+    "same_leaf_vs_same_mode_p": 0.05435,
+    "same_mode_vs_diff_mode_or": 1.357,
+    "same_mode_vs_diff_mode_p": 9.082e-15,
+    "same_para_pref_or": 0.844,
+    "same_para_pref_p": 0.3132,
+    "same_para_suf_or": 1.122,
+    "same_para_suf_p": 0.4944
+  },
+  "stars_3stem_frames": {
+    "tiers": {
+      "T1_Same_Para": {
+        "n_pairs": 76,
+        "wrap_match_pct": 14.47,
+        "pref_match_pct": 28.95,
+        "suf_match_pct": 43.42
+      },
+      "T2_Same_Leaf_Diff_Para": {
+        "n_pairs": 269,
+        "wrap_match_pct": 19.7,
+        "pref_match_pct": 38.66,
+        "suf_match_pct": 45.35
+      },
+      "T3_Diff_Leaf_Same_Mode": {
+        "n_pairs": 2574,
+        "wrap_match_pct": 16.36,
+        "pref_match_pct": 36.13,
+        "suf_match_pct": 39.43
+      },
+      "T4_Diff_Mode_or_Sec": {
+        "n_pairs": 1898,
+        "wrap_match_pct": 14.96,
+        "pref_match_pct": 35.99,
+        "suf_match_pct": 37.62
+      }
+    },
+    "same_para_vs_same_mode_or": 0.865,
+    "same_para_vs_same_mode_p": 0.7542,
+    "same_leaf_vs_same_mode_or": 1.255,
+    "same_leaf_vs_same_mode_p": 0.1689,
+    "same_mode_vs_diff_mode_or": 1.111,
+    "same_mode_vs_diff_mode_p": 0.2131,
+    "same_para_pref_or": 0.72,
+    "same_para_pref_p": 0.2257,
+    "same_para_suf_or": 1.179,
+    "same_para_suf_p": 0.4781
+  },
+  "stars_single_stem_highpower": {
+    "tiers": {
+      "T1_Same_Para": {
+        "n_pairs": 1226,
+        "wrap_match_pct": 20.39,
+        "pref_match_pct": 40.29,
+        "suf_match_pct": 51.79
+      },
+      "T2_Same_Leaf_Diff_Para": {
+        "n_pairs": 8441,
+        "wrap_match_pct": 17.62,
+        "pref_match_pct": 33.95,
+        "suf_match_pct": 49.44
+      },
+      "T3_Diff_Leaf_Same_Mode": {
+        "n_pairs": 90775,
+        "wrap_match_pct": 15.75,
+        "pref_match_pct": 31.79,
+        "suf_match_pct": 47.77
+      },
+      "T4_Diff_Mode_or_Sec": {
+        "n_pairs": 82102,
+        "wrap_match_pct": 13.23,
+        "pref_match_pct": 30.17,
+        "suf_match_pct": 43.29
+      }
+    },
+    "same_para_vs_same_mode_or": 1.37,
+    "same_para_vs_same_mode_p": 2.001e-05,
+    "same_leaf_vs_same_mode_or": 1.144,
+    "same_leaf_vs_same_mode_p": 9.213e-06,
+    "same_mode_vs_diff_mode_or": 1.226,
+    "same_mode_vs_diff_mode_p": 8.91e-50
+  },
+  "plaintext_words_claimed": 0
+}

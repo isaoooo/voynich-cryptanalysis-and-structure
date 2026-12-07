@@ -28314,6 +28314,81 @@ def build_fig324_exp1013_1015(r1013: dict, r1014: dict, r1015: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig325_exp1016_1018(r1016: dict, r1017: dict, r1018: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 325 (325-Figure Milestone): 2-Bit Wrapper Coherence Ladder (exp1016), Prefix vs Suffix Independent Dials (exp1017) & 8D Closure (exp1018)",
+    )
+    lines.append('  <text x="28" y="34" class="title">Fig. 325 (325-Figure Milestone) — Wrapper Coherence Ladder, Prefix vs Suffix Dials &amp; 8D Closure</text>')
+    lines.append('  <text x="28" y="53" class="note">Same-Para OR=1.37 (p=2.0e-5) &amp; Same-Leaf OR=1.14 (p=9.2e-6); Pref/Suf 96.2% independent (Pref=Seam 5.1x/Slot 2.9x, Suf=Mode 1.5x); #1 2-Dial 8D!</text>')
+
+    # Panel A (Top-Left): Exp1016 4-Tier Wrapper Coherence Ladder (Stars Single-Stem High-Power)
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1016: 2-Bit Wrapper 4-Tier Spatial Coherence (Stars)</text>')
+    sh = r1016["stars_single_stem_highpower"]
+    lines.append(f'  <text x="38" y="109" class="note" style="font-size:5.9px">Same-Para vs Same-Mode OR={sh["same_para_vs_same_mode_or"]:.2f} (p={sh["same_para_vs_same_mode_p"]:.1e}) | Same-Leaf OR={sh["same_leaf_vs_same_mode_or"]:.2f} (p={sh["same_leaf_vs_same_mode_p"]:.1e})</text>')
+    tiers_a = [
+        ("T1: Same Paragraph", sh["tiers"]["T1_Same_Para"], "#16a34a"),
+        ("T2: Same Leaf (Diff Para)", sh["tiers"]["T2_Same_Leaf_Diff_Para"], "#2563eb"),
+        ("T3: Diff Leaf (Same Mode)", sh["tiers"]["T3_Diff_Leaf_Same_Mode"], "#d97706"),
+        ("T4: Diff Mode", sh["tiers"]["T4_Diff_Mode_or_Sec"], "#dc2626"),
+    ]
+    for idx, (lbl, d, col) in enumerate(tiers_a):
+        yb = 122 + idx * 30
+        bw = max(8, min(140, int(d["wrap_match_pct"] / 25.0 * 140)))
+        lines.append(f'  <text x="38" y="{yb+10}" class="axis" style="font-size:6.0px">{lbl}</text>')
+        lines.append(f'  <rect x="176" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{182+bw}" y="{yb+10}" class="val" style="font-size:5.7px;fill:#0f172a">{d["wrap_match_pct"]:.2f}% (P={d["pref_match_pct"]:.1f}%, S={d["suf_match_pct"]:.1f}%)</text>')
+    lines.append('  <text x="38" y="264" class="note" style="font-size:5.8px">Real within-para (+4.6pp) &amp; within-leaf (+1.9pp) coherence inside same mode, yet ~80% still varies!</text>')
+
+    # Panel B (Bottom-Left): Exp1017 Prefix Dial vs Suffix Dial Independence & Role Split
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1017: Prefix vs Suffix Dials (96.2% Independent!)</text>')
+    lines.append(f'  <text x="38" y="322" class="note" style="font-size:5.9px">NMI(Pref;Suf|Stem)={r1017["pref_suf_given_stem"]["nmi_cond"]:.3f} | NMI(Pref;Suf|3-Stem Frame)={r1017["pref_suf_given_3stem_frame"]["nmi_cond"]:.3f} -&gt; 2 separate dials!</text>')
+    rows_b = [
+        ("Prev-Word Seam MI", r1017["prev_word_seam_mi"]["prefix"]["excess_bits"], r1017["prev_word_seam_mi"]["suffix"]["excess_bits"], 0.32),
+        ("Line-Position Slot MI", r1017["line_slot_mi"]["prefix"]["excess_bits"], r1017["line_slot_mi"]["suffix"]["excess_bits"], 0.12),
+        ("Stars Leaf MI | Stem", r1017["stars_leaf_mi_given_stem"]["prefix"]["excess_mi_bits"], r1017["stars_leaf_mi_given_stem"]["suffix"]["excess_mi_bits"], 0.10),
+        ("Stars Mode 1&lt;-&gt;2 JSD", r1017["stars_mode_jsd"]["prefix_bits"], r1017["stars_mode_jsd"]["suffix_bits"], 0.04),
+    ]
+    for idx, (lbl, pv, sv, vmax) in enumerate(rows_b):
+        yb = 334 + idx * 33
+        bw_p = max(4, min(115, int(pv / vmax * 115)))
+        bw_s = max(4, min(115, int(sv / vmax * 115)))
+        lines.append(f'  <text x="38" y="{yb+12}" class="axis" style="font-size:6.0px">{lbl}</text>')
+        lines.append(f'  <rect x="166" y="{yb}" width="{bw_p}" height="8" rx="1.5" fill="#2563eb"/>')
+        lines.append(f'  <text x="{172+bw_p}" y="{yb+7}" class="val" style="font-size:5.5px;fill:#2563eb">Pref {pv:.4f}b</text>')
+        lines.append(f'  <rect x="166" y="{yb+11}" width="{bw_s}" height="8" rx="1.5" fill="#d97706"/>')
+        lines.append(f'  <text x="{172+bw_s}" y="{yb+18}" class="val" style="font-size:5.5px;fill:#d97706">Suf  {sv:.4f}b</text>')
+    lines.append('  <text x="38" y="476" class="note" style="font-size:5.8px">Role Split: Prefix owns Seam (5.1x), Slot (2.9x) &amp; Leaf MI (1.4x); Suffix owns Mode 1&lt;-&gt;2 (1.5x) &amp; Solstice!</text>')
+
+    # Panel C (Right): Exp1018 8D Two-Dial Factorized Code Showdown
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1018: 8D Two-Dial Factorized Code Closure Showdown</text>')
+    lines.append('  <text x="482" y="114" class="note" style="font-size:6.0px">8D Distance to MS 408 (5D + Fill=20.1% + FrameH=2.04b + W/S=1.45x):</text>')
+    ranks = [r for r in r1018["ranked_systems_8d"] if r["name"] != "MS408_CurrierB_Real"]
+    for idx, r in enumerate(ranks):
+        yb = 132 + idx * 39
+        bw = max(8, min(140, int(r["d_8d"] / 2.0 * 140)))
+        col = "#16a34a" if "2Dial" in r["name"] else ("#2563eb" if "Llullian" in r["name"] else ("#d97706" if "Ledger" in r["name"] or "Cappelli" in r["name"] else "#dc2626"))
+        short = r["name"].replace("Model_", "").replace("Sys1_", "").replace("Sys2_", "").replace("Sys3_", "").replace("Sys4_", "").replace("Base_", "")
+        lines.append(f'  <text x="484" y="{yb+10}" class="axis" style="font-size:6.0px">{escape(short[:22])}</text>')
+        lines.append(f'  <rect x="614" y="{yb}" width="{bw}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{620+bw}" y="{yb+10}" class="val" style="font-size:5.8px;fill:#0f172a">d8D={r["d_8d"]:.3f}</text>')
+        lines.append(f'  <text x="488" y="{yb+23}" class="note" style="font-size:5.4px">Fill={r["D6_matrix_fill_pct"]:4.1f}% | FrameH={r["D7_frame_wrapper_h_bits"]:.2f}b | W/S={r["D8_mode_wrap_over_stem"]:.2f}x | Top50={r["D3_top50_topic_share_pct"]:4.0f}% | Asym={r["D5_top50_asym_pct"]:2.0f}%</text>')
+
+    lines.append('  <line x1="482" y1="370" x2="882" y2="370" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="392" class="val" style="font-size:7.0px;fill:#16a34a">325-Figure Milestone Synthesis:</text>')
+    lines.append('  <text x="488" y="410" class="axis" style="font-size:6.1px;fill:#0f172a">• #1 Two-Dial Factorized Code (d8D=0.586) beats Llull (0.822), Ledger</text>')
+    lines.append('  <text x="488" y="426" class="axis" style="font-size:6.1px;fill:#0f172a">  (1.098), Cappelli (1.188), Celsus (1.477) &amp; Galenic 4x4 (1.751)!</text>')
+    lines.append('  <text x="488" y="442" class="axis" style="font-size:6.1px;fill:#0f172a">• Matches MS 408 PR60 (15.9 vs 17.7), FrameH (1.73b vs 2.04b) &amp; Asym.</text>')
+    lines.append('  <text x="488" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,018 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.205.0 (Exp1016-1018, Fig. 325 — 325-Figure Milestone): Wrapper Coherence, Prefix/Suffix Dials &amp; 8D Closure.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -29318,6 +29393,9 @@ def generate_figures() -> list[Path]:
     r1013 = json.loads((RESULTS_DIR / "exp1013_identical_3stem_wrapper_switch_86pct_causal_factor_decomposition.json").read_text(encoding="utf-8"))
     r1014 = json.loads((RESULTS_DIR / "exp1014_c4_c5_151_forbidden_cells_phonotactic_vs_functional_constraint_audit.json").read_text(encoding="utf-8"))
     r1015 = json.loads((RESULTS_DIR / "exp1015_codex_wide_bifolium_mode_stem_x_wrapper_factorization_universality.json").read_text(encoding="utf-8"))
+    r1016 = json.loads((RESULTS_DIR / "exp1016_free_wrapper_channel_2bit_within_para_and_leaf_coherence_decider.json").read_text(encoding="utf-8"))
+    r1017 = json.loads((RESULTS_DIR / "exp1017_prefix_dial_vs_suffix_dial_independence_and_information_role_split.json").read_text(encoding="utf-8"))
+    r1018 = json.loads((RESULTS_DIR / "exp1018_325fig_milestone_two_dial_factorized_combinatorial_code_8d_closure.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -29644,6 +29722,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig322_exp1007_1009_paradigm_6classes_stars_template_lflc_and_closed_code_5d.svg", build_fig322_exp1007_1009(r1007, r1008, r1009)),
         (FIGURES_DIR / "fig323_exp1010_1012_1010exp_milestone_c4c5_matrix_6label_atlas_and_minimal_pairs.svg", build_fig323_exp1010_1012(r1010, r1011, r1012)),
         (FIGURES_DIR / "fig324_exp1013_1015_wrapper_2bit_freedom_forbidden_cells_and_codex_2dial.svg", build_fig324_exp1013_1015(r1013, r1014, r1015)),
+        (FIGURES_DIR / "fig325_exp1016_1018_325fig_milestone_wrapper_coherence_pref_suf_and_8d_closure.svg", build_fig325_exp1016_1018(r1016, r1017, r1018)),
     ]
     written = []
     for path, content in outputs:

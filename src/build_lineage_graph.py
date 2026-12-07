@@ -640,6 +640,9 @@ CURATED_EDGES: list[tuple[int, int, str, str]] = [
     (1012, 1013, "derived_from", "[Layer-4 Pivot] Dissects wrapper switching inside 813 identical Currier B 3-stem frames (81.5% switch, H=2.037b vs Celsus 8.8%, 0.095b = 21x): Mode/Sec (z=+8.4) & Seam (z=+3.7) explain only 1-3%, leaving 2.018b (99.0%) as an independent free channel"),
     (1010, 1014, "derived_from", "[Layer-4 Pivot] Waterfall of 151 forbidden C4/C5 cells (exp>=5): 15.2% strip ambiguity + 24.5% phonotactic (rare bigrams p=1.4e-9), leaving 60.3% (91/151) phonotactically legal yet forbidden — enriched in Moist/Dry polarity mismatch (OR=2.28, p=0.010)"),
     (1010, 1015, "derived_from", "[Layer-4 Pivot] Codex-wide 2-dial factorization holds across ALL 5/5 bimodal MS 408 sections (mean Wrap/Stem=1.13x, Joint/Indep=1.13x; Herbal-A 0.99x) vs 3/3 Euro prose (Wrap/Stem=0.49x = 2.3x lower, 3-10x less Joint JSD)"),
+    (1013, 1016, "derived_from", "[Layer-4 Pivot Decider] 2.02-bit free wrapper channel shows real 4-tier spatial coherence strictly within same mode (SamePara 20.4% OR=1.37 p=2.0e-5 > SameLeaf 17.6% OR=1.14 p=9.2e-6 > SameMode 15.8% > DiffMode 13.2%), yet ~80% still varies freely"),
+    (1013, 1017, "derived_from", "[Layer-4 Pivot] Prefix & Suffix are 91.9%-96.2% independent sub-dials (NMI=0.081|Stem, 0.038|Frame) with sharp role split: Prefix owns Seam (5.1x), Slot (2.9x) & Leaf MI (1.4x), while Suffix owns Mode 1<->2 (1.5x) & Zodiac Solstice"),
+    (1015, 1018, "synthesizes", "[325-Figure Milestone] Two-Dial Factorized Combinatorial Code wins #1 on 8D (d8D=0.586, PR60=15.9, FrameH=1.73b, Asym=20.1%) beating Llull (0.822), Ledger (1.098), Cappelli (1.188), Celsus (1.477) & Galenic 4x4 (1.751)"),
     # Earlier core syntheses
     (14, 77, "derived_from", "Conjoint bifolio similarity extended to 50/52 singulion audit"),
     (18, 352, "derived_from", "Paragraph burstiness & ingredient echo vs Latin positive controls"),

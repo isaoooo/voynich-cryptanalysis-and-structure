@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 325 (325-Figure Milestone): 2-Bit Wrapper Coherence Ladder (exp1016), Prefix vs Suffix Independent Dials (exp1017) &amp; 8D Closure (exp1018)">
+  <title>Figure 325 (325-Figure Milestone): 2-Bit Wrapper Coherence Ladder (exp1016), Prefix vs Suffix Independent Dials (exp1017) &amp; 8D Closure (exp1018)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 325 (325-Figure Milestone) — Wrapper Coherence Ladder, Prefix vs Suffix Dials &amp; 8D Closure</text>
+  <text x="28" y="53" class="note">Same-Para OR=1.37 (p=2.0e-5) &amp; Same-Leaf OR=1.14 (p=9.2e-6); Pref/Suf 96.2% independent (Pref=Seam 5.1x/Slot 2.9x, Suf=Mode 1.5x); #1 2-Dial 8D!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:9.0px">A. Exp1016: 2-Bit Wrapper 4-Tier Spatial Coherence (Stars)</text>
+  <text x="38" y="109" class="note" style="font-size:5.9px">Same-Para vs Same-Mode OR=1.37 (p=2.0e-05) | Same-Leaf OR=1.14 (p=9.2e-06)</text>
+  <text x="38" y="132" class="axis" style="font-size:6.0px">T1: Same Paragraph</text>
+  <rect x="176" y="122" width="114" height="12" rx="2" fill="#16a34a"/>
+  <text x="296" y="132" class="val" style="font-size:5.7px;fill:#0f172a">20.39% (P=40.3%, S=51.8%)</text>
+  <text x="38" y="162" class="axis" style="font-size:6.0px">T2: Same Leaf (Diff Para)</text>
+  <rect x="176" y="152" width="98" height="12" rx="2" fill="#2563eb"/>
+  <text x="280" y="162" class="val" style="font-size:5.7px;fill:#0f172a">17.62% (P=34.0%, S=49.4%)</text>
+  <text x="38" y="192" class="axis" style="font-size:6.0px">T3: Diff Leaf (Same Mode)</text>
+  <rect x="176" y="182" width="88" height="12" rx="2" fill="#d97706"/>
+  <text x="270" y="192" class="val" style="font-size:5.7px;fill:#0f172a">15.75% (P=31.8%, S=47.8%)</text>
+  <text x="38" y="222" class="axis" style="font-size:6.0px">T4: Diff Mode</text>
+  <rect x="176" y="212" width="74" height="12" rx="2" fill="#dc2626"/>
+  <text x="256" y="222" class="val" style="font-size:5.7px;fill:#0f172a">13.23% (P=30.2%, S=43.3%)</text>
+  <text x="38" y="264" class="note" style="font-size:5.8px">Real within-para (+4.6pp) &amp; within-leaf (+1.9pp) coherence inside same mode, yet ~80% still varies!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:9.0px">B. Exp1017: Prefix vs Suffix Dials (96.2% Independent!)</text>
+  <text x="38" y="322" class="note" style="font-size:5.9px">NMI(Pref;Suf|Stem)=0.081 | NMI(Pref;Suf|3-Stem Frame)=0.038 -&gt; 2 separate dials!</text>
+  <text x="38" y="346" class="axis" style="font-size:6.0px">Prev-Word Seam MI</text>
+  <rect x="166" y="334" width="104" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="276" y="341" class="val" style="font-size:5.5px;fill:#2563eb">Pref 0.2898b</text>
+  <rect x="166" y="345" width="20" height="8" rx="1.5" fill="#d97706"/>
+  <text x="192" y="352" class="val" style="font-size:5.5px;fill:#d97706">Suf  0.0570b</text>
+  <text x="38" y="379" class="axis" style="font-size:6.0px">Line-Position Slot MI</text>
+  <rect x="166" y="367" width="101" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="273" y="374" class="val" style="font-size:5.5px;fill:#2563eb">Pref 0.1054b</text>
+  <rect x="166" y="378" width="34" height="8" rx="1.5" fill="#d97706"/>
+  <text x="206" y="385" class="val" style="font-size:5.5px;fill:#d97706">Suf  0.0360b</text>
+  <text x="38" y="412" class="axis" style="font-size:6.0px">Stars Leaf MI | Stem</text>
+  <rect x="166" y="400" width="91" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="263" y="407" class="val" style="font-size:5.5px;fill:#2563eb">Pref 0.0799b</text>
+  <rect x="166" y="411" width="63" height="8" rx="1.5" fill="#d97706"/>
+  <text x="235" y="418" class="val" style="font-size:5.5px;fill:#d97706">Suf  0.0554b</text>
+  <text x="38" y="445" class="axis" style="font-size:6.0px">Stars Mode 1&lt;-&gt;2 JSD</text>
+  <rect x="166" y="433" width="63" height="8" rx="1.5" fill="#2563eb"/>
+  <text x="235" y="440" class="val" style="font-size:5.5px;fill:#2563eb">Pref 0.0220b</text>
+  <rect x="166" y="444" width="92" height="8" rx="1.5" fill="#d97706"/>
+  <text x="264" y="451" class="val" style="font-size:5.5px;fill:#d97706">Suf  0.0321b</text>
+  <text x="38" y="476" class="note" style="font-size:5.8px">Role Split: Prefix owns Seam (5.1x), Slot (2.9x) &amp; Leaf MI (1.4x); Suffix owns Mode 1&lt;-&gt;2 (1.5x) &amp; Solstice!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.1px">C. Exp1018: 8D Two-Dial Factorized Code Closure Showdown</text>
+  <text x="482" y="114" class="note" style="font-size:6.0px">8D Distance to MS 408 (5D + Fill=20.1% + FrameH=2.04b + W/S=1.45x):</text>
+  <text x="484" y="142" class="axis" style="font-size:6.0px">2Dial_Factorized_Code</text>
+  <rect x="614" y="132" width="41" height="12" rx="2" fill="#16a34a"/>
+  <text x="661" y="142" class="val" style="font-size:5.8px;fill:#0f172a">d8D=0.586</text>
+  <text x="488" y="155" class="note" style="font-size:5.4px">Fill=35.2% | FrameH=1.73b | W/S=2.38x | Top50=  90% | Asym=20%</text>
+  <text x="484" y="181" class="axis" style="font-size:6.0px">Llullian_Combinatorial</text>
+  <rect x="614" y="171" width="57" height="12" rx="2" fill="#2563eb"/>
+  <text x="677" y="181" class="val" style="font-size:5.8px;fill:#0f172a">d8D=0.822</text>
+  <text x="488" y="194" class="note" style="font-size:5.4px">Fill=64.8% | FrameH=1.41b | W/S=3.00x | Top50=  97% | Asym=25%</text>
+  <text x="484" y="220" class="axis" style="font-size:6.0px">Formulaic_Recipe_Ledge</text>
+  <rect x="614" y="210" width="76" height="12" rx="2" fill="#d97706"/>
+  <text x="696" y="220" class="val" style="font-size:5.8px;fill:#0f172a">d8D=1.098</text>
+  <text x="488" y="233" class="note" style="font-size:5.4px">Fill=86.8% | FrameH=1.65b | W/S=3.00x | Top50= 100% | Asym=19%</text>
+  <text x="484" y="259" class="axis" style="font-size:6.0px">Cappelli_Abbrev_Latin</text>
+  <rect x="614" y="249" width="83" height="12" rx="2" fill="#d97706"/>
+  <text x="703" y="259" class="val" style="font-size:5.8px;fill:#0f172a">d8D=1.188</text>
+  <text x="488" y="272" class="note" style="font-size:5.4px">Fill=20.4% | FrameH=0.11b | W/S=0.14x | Top50=  35% | Asym=52%</text>
+  <text x="484" y="298" class="axis" style="font-size:6.0px">Celsus_Narrative_Prose</text>
+  <rect x="614" y="288" width="103" height="12" rx="2" fill="#dc2626"/>
+  <text x="723" y="298" class="val" style="font-size:5.8px;fill:#0f172a">d8D=1.477</text>
+  <text x="488" y="311" class="note" style="font-size:5.4px">Fill= 2.9% | FrameH=0.00b | W/S=1.00x | Top50=  28% | Asym=86%</text>
+  <text x="484" y="337" class="axis" style="font-size:6.0px">Galenic_Humoral_4x4</text>
+  <rect x="614" y="327" width="122" height="12" rx="2" fill="#dc2626"/>
+  <text x="742" y="337" class="val" style="font-size:5.8px;fill:#0f172a">d8D=1.751</text>
+  <text x="488" y="350" class="note" style="font-size:5.4px">Fill=100.0% | FrameH=2.48b | W/S=0.09x | Top50= 100% | Asym=84%</text>
+  <line x1="482" y1="370" x2="882" y2="370" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="392" class="val" style="font-size:7.0px;fill:#16a34a">325-Figure Milestone Synthesis:</text>
+  <text x="488" y="410" class="axis" style="font-size:6.1px;fill:#0f172a">• #1 Two-Dial Factorized Code (d8D=0.586) beats Llull (0.822), Ledger</text>
+  <text x="488" y="426" class="axis" style="font-size:6.1px;fill:#0f172a">  (1.098), Cappelli (1.188), Celsus (1.477) &amp; Galenic 4x4 (1.751)!</text>
+  <text x="488" y="442" class="axis" style="font-size:6.1px;fill:#0f172a">• Matches MS 408 PR60 (15.9 vs 17.7), FrameH (1.73b vs 2.04b) &amp; Asym.</text>
+  <text x="488" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,018 experiments).</text>
+  <text x="28" y="505" class="note">v15.205.0 (Exp1016-1018, Fig. 325 — 325-Figure Milestone): Wrapper Coherence, Prefix/Suffix Dials &amp; 8D Closure.</text>
+</svg>

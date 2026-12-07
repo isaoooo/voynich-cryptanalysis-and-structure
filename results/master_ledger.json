@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1015,
+  "n_experiments_indexed": 1018,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -28161,6 +28161,86 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Exp1015_Codex_Wide_Bifolium_Mode_Stem_x_Wrapper_Factorization_Universality",
       "headline": "Exp1015 (Layer-4 Pivot Phase 3) Codex-Wide Universality of Stem x Wrapper Factorization Across All 5 Bimodal Sections",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1016,
+      "exp_id": "Exp1016",
+      "script": "src/exp1016_free_wrapper_channel_2bit_within_para_and_leaf_coherence_decider.py",
+      "result_json": "results/exp1016_free_wrapper_channel_2bit_within_para_and_leaf_coherence_decider.json",
+      "figure": "Fig. 325",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Exp1016_Free_Wrapper_Channel_2Bit_Within_Para_and_Leaf_Coherence_Decider",
+      "headline": "Exp1016 (Layer-4 Pivot — Decisive Test of the 2.02-Bit Free Wrapper Channel) Within-Paragraph, Within-Leaf & Same-Mode Coherence of Wrapper Choice Inside Identical 3-Stem Frames.",
+      "fdr_tests": [
+        {
+          "test_id": "exp1016_stars_same_para_wrapper_coherence_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.001e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1016_stars_same_leaf_wrapper_coherence_fisher",
+          "role": "positive_claim",
+          "raw_p": 9.213e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1016_curB_3stem_same_mode_vs_diff_fisher",
+          "role": "positive_claim",
+          "raw_p": 9.082e-15,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1017,
+      "exp_id": "Exp1017",
+      "script": "src/exp1017_prefix_dial_vs_suffix_dial_independence_and_information_role_split.py",
+      "result_json": "results/exp1017_prefix_dial_vs_suffix_dial_independence_and_information_role_split.json",
+      "figure": "Fig. 325",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Exp1017_Prefix_Dial_vs_Suffix_Dial_Independence_and_Information_Role_Split",
+      "headline": "Exp1017 (Layer-4 Pivot — Prefix Dial vs Suffix Dial Independence & Role Split) Decomposing MS 408's 2.02-Bit Free Wrapper Channel into Left (18 Prefixes) vs Right (18 Suffixes).",
+      "fdr_tests": [
+        {
+          "test_id": "exp1017_stars_pref_leaf_mi_given_stem_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0099,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1017_stars_suf_leaf_mi_given_stem_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0099,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1018,
+      "exp_id": "Exp1018",
+      "script": "src/exp1018_325fig_milestone_two_dial_factorized_combinatorial_code_8d_closure.py",
+      "result_json": "results/exp1018_325fig_milestone_two_dial_factorized_combinatorial_code_8d_closure.json",
+      "figure": "Fig. 325",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exp1018_325Fig_Milestone_Two_Dial_Factorized_Combinatorial_Code_8D_Closure",
+      "headline": "Exp1018 (325-Figure Milestone — Layer-4 Pivot Synthesis) Two-Dial Factorized Combinatorial Code (Llull-Ledger Hybrid) 8D Structural Closure Showdown.",
       "fdr_tests": []
     }
   ]

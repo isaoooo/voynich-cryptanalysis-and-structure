@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1015,
-  "n_edges": 1533,
+  "n_nodes": 1018,
+  "n_edges": 1539,
   "status_counts": {
     "refuted": 48,
-    "supported": 865,
+    "supported": 868,
     "null": 83,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1186,
+    "derived_from": 1188,
     "refutes": 22,
-    "synthesizes": 271,
+    "synthesizes": 275,
     "narrows": 54
   },
   "theme_labels_ja": {
@@ -34468,6 +34468,11 @@
           "exp_id": "Exp1010",
           "exp_num": 1010,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1018",
+          "exp_num": 1018,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -34539,6 +34544,11 @@
           "exp_id": "Exp1012",
           "exp_num": 1012,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1018",
+          "exp_num": 1018,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -34661,7 +34671,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1016",
+          "exp_num": 1016,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1017",
+          "exp_num": 1017,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1014",
@@ -34707,6 +34728,102 @@
           "exp_id": "Exp1010",
           "exp_num": 1010,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1018",
+          "exp_num": 1018,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp1016",
+      "exp_num": 1016,
+      "title": "Exp1016_Free_Wrapper_Channel_2Bit_Within_Para_and_Leaf_Coherence_Decider",
+      "headline": "Exp1016 (Layer-4 Pivot — Decisive Test of the 2.02-Bit Free Wrapper Channel) Within-Paragraph, Within-Leaf & Same-Mode Coherence of Wrapper Choice Inside Identical 3-Stem Frames.",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 325",
+      "script": "src/exp1016_free_wrapper_channel_2bit_within_para_and_leaf_coherence_decider.py",
+      "parents": [
+        {
+          "exp_id": "Exp1013",
+          "exp_num": 1013,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1017",
+      "exp_num": 1017,
+      "title": "Exp1017_Prefix_Dial_vs_Suffix_Dial_Independence_and_Information_Role_Split",
+      "headline": "Exp1017 (Layer-4 Pivot — Prefix Dial vs Suffix Dial Independence & Role Split) Decomposing MS 408's 2.02-Bit Free Wrapper Channel into Left (18 Prefixes) vs Right (18 Suffixes).",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 325",
+      "script": "src/exp1017_prefix_dial_vs_suffix_dial_independence_and_information_role_split.py",
+      "parents": [
+        {
+          "exp_id": "Exp1013",
+          "exp_num": 1013,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1018",
+          "exp_num": 1018,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp1018",
+      "exp_num": 1018,
+      "title": "Exp1018_325Fig_Milestone_Two_Dial_Factorized_Combinatorial_Code_8D_Closure",
+      "headline": "Exp1018 (325-Figure Milestone — Layer-4 Pivot Synthesis) Two-Dial Factorized Combinatorial Code (Llull-Ledger Hybrid) 8D Structural Closure Showdown.",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 325",
+      "script": "src/exp1018_325fig_milestone_two_dial_factorized_combinatorial_code_8d_closure.py",
+      "parents": [
+        {
+          "exp_id": "Exp1007",
+          "exp_num": 1007,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1009",
+          "exp_num": 1009,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1015",
+          "exp_num": 1015,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1017",
+          "exp_num": 1017,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -48448,6 +48565,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1007",
+      "target": "Exp1018",
+      "source_num": 1007,
+      "target_num": 1018,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1018 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1008",
       "target": "Exp1011",
       "source_num": 1008,
@@ -48484,6 +48610,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1009",
+      "target": "Exp1018",
+      "source_num": 1009,
+      "target_num": 1018,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1018 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1010",
       "target": "Exp1014",
       "source_num": 1010,
@@ -48509,6 +48644,42 @@
       "relation": "derived_from",
       "note": "[Layer-4 Pivot] Dissects wrapper switching inside 813 identical Currier B 3-stem frames (81.5% switch, H=2.037b vs Celsus 8.8%, 0.095b = 21x): Mode/Sec (z=+8.4) & Seam (z=+3.7) explain only 1-3%, leaving 2.018b (99.0%) as an independent free channel",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1013",
+      "target": "Exp1016",
+      "source_num": 1013,
+      "target_num": 1016,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot Decider] 2.02-bit free wrapper channel shows real 4-tier spatial coherence strictly within same mode (SamePara 20.4% OR=1.37 p=2.0e-5 > SameLeaf 17.6% OR=1.14 p=9.2e-6 > SameMode 15.8% > DiffMode 13.2%), yet ~80% still varies freely",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1013",
+      "target": "Exp1017",
+      "source_num": 1013,
+      "target_num": 1017,
+      "relation": "derived_from",
+      "note": "[Layer-4 Pivot] Prefix & Suffix are 91.9%-96.2% independent sub-dials (NMI=0.081|Stem, 0.038|Frame) with sharp role split: Prefix owns Seam (5.1x), Slot (2.9x) & Leaf MI (1.4x), while Suffix owns Mode 1<->2 (1.5x) & Zodiac Solstice",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1015",
+      "target": "Exp1018",
+      "source_num": 1015,
+      "target_num": 1018,
+      "relation": "synthesizes",
+      "note": "[325-Figure Milestone] Two-Dial Factorized Combinatorial Code wins #1 on 8D (d8D=0.586, PR60=15.9, FrameH=1.73b, Asym=20.1%) beating Llull (0.822), Ledger (1.098), Cappelli (1.188), Celsus (1.477) & Galenic 4x4 (1.751)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1017",
+      "target": "Exp1018",
+      "source_num": 1017,
+      "target_num": 1018,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1018 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

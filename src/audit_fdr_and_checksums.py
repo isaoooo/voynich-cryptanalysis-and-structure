@@ -889,6 +889,8 @@ def run_fdr_and_integrity_audit() -> dict:
     r1012 = load("exp1012_stars_line_class_code_strings_and_1slot_minimal_discrimination_pairs.json")
     r1013 = load("exp1013_identical_3stem_wrapper_switch_86pct_causal_factor_decomposition.json")
     r1014 = load("exp1014_c4_c5_151_forbidden_cells_phonotactic_vs_functional_constraint_audit.json")
+    r1016 = load("exp1016_free_wrapper_channel_2bit_within_para_and_leaf_coherence_decider.json")
+    r1017 = load("exp1017_prefix_dial_vs_suffix_dial_independence_and_information_role_split.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2584,6 +2586,11 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1014_forbidden_rare_bigram_fisher", "positive_claim", float(r1014["predictors"]["P2_rare_char_bigram"]["fisher_p"])),
         ("exp1014_forbidden_clean_polarity_fisher", "positive_claim", float(r1014["clean_non_phonotactic_polarity_test"]["fisher_p"])),
         ("exp1014_forbidden_same_char_null", "null_control", float(r1014["predictors"]["P3_same_char_collision"]["fisher_p"])),
+        ("exp1016_stars_same_para_wrapper_coherence_fisher", "positive_claim", float(r1016["stars_single_stem_highpower"]["same_para_vs_same_mode_p"])),
+        ("exp1016_stars_same_leaf_wrapper_coherence_fisher", "positive_claim", float(r1016["stars_single_stem_highpower"]["same_leaf_vs_same_mode_p"])),
+        ("exp1016_curB_3stem_same_mode_vs_diff_fisher", "positive_claim", float(r1016["currier_b_3stem_frames"]["same_mode_vs_diff_mode_p"])),
+        ("exp1017_stars_pref_leaf_mi_given_stem_perm", "positive_claim", float(r1017["stars_leaf_mi_given_stem"]["prefix"]["p"])),
+        ("exp1017_stars_suf_leaf_mi_given_stem_perm", "positive_claim", float(r1017["stars_leaf_mi_given_stem"]["suffix"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

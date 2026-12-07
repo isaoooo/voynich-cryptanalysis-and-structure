@@ -1,0 +1,94 @@
+{
+  "experiment": "Exp1017_Prefix_Dial_vs_Suffix_Dial_Independence_and_Information_Role_Split",
+  "pref_suf_given_stem": {
+    "n_groups": 257,
+    "n_tokens": 20861,
+    "h_x_cond_bits": 2.2576,
+    "h_y_cond_bits": 1.6852,
+    "obs_mi_bits": 0.2513,
+    "null_mi_bits": 0.1153,
+    "excess_mi_bits": 0.136,
+    "nmi_cond": 0.0807,
+    "z": 78.75,
+    "p": 0.0099
+  },
+  "pref_suf_given_3stem_frame": {
+    "n_groups": 369,
+    "n_tokens": 3495,
+    "h_x_cond_bits": 1.5159,
+    "h_y_cond_bits": 1.2943,
+    "obs_mi_bits": 0.5064,
+    "null_mi_bits": 0.4566,
+    "excess_mi_bits": 0.0497,
+    "nmi_cond": 0.0384,
+    "z": 6.72,
+    "p": 0.0099
+  },
+  "stars_leaf_mi_given_stem": {
+    "prefix": {
+      "n_groups": 171,
+      "n_tokens": 9451,
+      "h_x_cond_bits": 2.1957,
+      "h_y_cond_bits": 4.0779,
+      "obs_mi_bits": 0.5928,
+      "null_mi_bits": 0.5128,
+      "excess_mi_bits": 0.0799,
+      "nmi_cond": 0.0364,
+      "z": 18.22,
+      "p": 0.0099
+    },
+    "suffix": {
+      "n_groups": 171,
+      "n_tokens": 9451,
+      "h_x_cond_bits": 1.7374,
+      "h_y_cond_bits": 4.0779,
+      "obs_mi_bits": 0.4576,
+      "null_mi_bits": 0.4022,
+      "excess_mi_bits": 0.0554,
+      "nmi_cond": 0.0319,
+      "z": 13.37,
+      "p": 0.0099
+    },
+    "suf_over_pref_ratio": 0.693
+  },
+  "stars_mode_jsd": {
+    "prefix_bits": 0.022,
+    "suffix_bits": 0.0321,
+    "suf_over_pref_ratio": 1.459
+  },
+  "line_slot_mi": {
+    "prefix": {
+      "obs_bits": 0.1075,
+      "null_bits": 0.0021,
+      "excess_bits": 0.1054,
+      "z": 303.64,
+      "p": 0.0099
+    },
+    "suffix": {
+      "obs_bits": 0.0382,
+      "null_bits": 0.0021,
+      "excess_bits": 0.036,
+      "z": 101.8,
+      "p": 0.0099
+    },
+    "suf_over_pref_ratio": 0.342
+  },
+  "prev_word_seam_mi": {
+    "prefix": {
+      "obs_bits": 0.2997,
+      "null_bits": 0.01,
+      "excess_bits": 0.2898,
+      "z": 425.43,
+      "p": 0.0099
+    },
+    "suffix": {
+      "obs_bits": 0.067,
+      "null_bits": 0.01,
+      "excess_bits": 0.057,
+      "z": 79.03,
+      "p": 0.0099
+    },
+    "pref_over_suf_ratio": 5.084
+  },
+  "plaintext_words_claimed": 0
+}

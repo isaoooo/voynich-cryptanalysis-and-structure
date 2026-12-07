@@ -1031,6 +1031,9 @@ from exp1012_stars_line_class_code_strings_and_1slot_minimal_discrimination_pair
 from exp1013_identical_3stem_wrapper_switch_86pct_causal_factor_decomposition import run_exp1013
 from exp1014_c4_c5_151_forbidden_cells_phonotactic_vs_functional_constraint_audit import run_exp1014
 from exp1015_codex_wide_bifolium_mode_stem_x_wrapper_factorization_universality import run_exp1015
+from exp1016_free_wrapper_channel_2bit_within_para_and_leaf_coherence_decider import run_exp1016
+from exp1017_prefix_dial_vs_suffix_dial_independence_and_information_role_split import run_exp1017
+from exp1018_325fig_milestone_two_dial_factorized_combinatorial_code_8d_closure import run_exp1018
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2073,6 +2076,9 @@ def main():
     r1013 = run_exp1013()
     r1014 = run_exp1014()
     r1015 = run_exp1015()
+    r1016 = run_exp1016()
+    r1017 = run_exp1017()
+    r1018 = run_exp1018()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3298,6 +3304,9 @@ def main():
             "exp1013_free_wrapper_bits": r1013["currier_b_residual_free_bits"],
             "exp1014_clean_polarity_or": r1014["clean_non_phonotactic_polarity_test"]["or"],
             "exp1015_ms5sec_wrap_over_stem": r1015["ms408_5sec_mean_wrap_over_stem"],
+            "exp1016_same_para_wrap_or": r1016["stars_single_stem_highpower"]["same_para_vs_same_mode_or"],
+            "exp1017_pref_suf_frame_nmi": r1017["pref_suf_given_3stem_frame"]["nmi_cond"],
+            "exp1018_2dial_code_d8d": r1018["ranked_systems_8d"][1]["d_8d"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

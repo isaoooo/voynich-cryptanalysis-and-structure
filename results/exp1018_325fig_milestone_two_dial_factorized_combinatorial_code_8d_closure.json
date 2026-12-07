@@ -1,0 +1,90 @@
+{
+  "experiment": "Exp1018_325Fig_Milestone_Two_Dial_Factorized_Combinatorial_Code_8D_Closure",
+  "ranked_systems_8d": [
+    {
+      "name": "MS408_CurrierB_Real",
+      "D1_exclusivity_delta_pmi": -0.338,
+      "D2_slot_mi_bits": 0.087,
+      "D3_top50_topic_share_pct": 86.7,
+      "D4_svd_pr_60": 17.68,
+      "D5_top50_asym_pct": 24.9,
+      "D6_matrix_fill_pct": 20.1,
+      "D7_frame_wrapper_h_bits": 2.037,
+      "D8_mode_wrap_over_stem": 1.449,
+      "d_8d": 0.0
+    },
+    {
+      "name": "Model_2Dial_Factorized_Code",
+      "D1_exclusivity_delta_pmi": -1.403,
+      "D2_slot_mi_bits": 0.258,
+      "D3_top50_topic_share_pct": 90.2,
+      "D4_svd_pr_60": 15.93,
+      "D5_top50_asym_pct": 20.1,
+      "D6_matrix_fill_pct": 35.2,
+      "D7_frame_wrapper_h_bits": 1.726,
+      "D8_mode_wrap_over_stem": 2.385,
+      "d_8d": 0.586
+    },
+    {
+      "name": "Sys2_Llullian_Combinatorial",
+      "D1_exclusivity_delta_pmi": -0.346,
+      "D2_slot_mi_bits": 0.2244,
+      "D3_top50_topic_share_pct": 96.8,
+      "D4_svd_pr_60": 11.13,
+      "D5_top50_asym_pct": 25.0,
+      "D6_matrix_fill_pct": 64.8,
+      "D7_frame_wrapper_h_bits": 1.406,
+      "D8_mode_wrap_over_stem": 3.0,
+      "d_8d": 0.822
+    },
+    {
+      "name": "Sys3_Formulaic_Recipe_Ledger",
+      "D1_exclusivity_delta_pmi": -0.277,
+      "D2_slot_mi_bits": 0.0399,
+      "D3_top50_topic_share_pct": 100.4,
+      "D4_svd_pr_60": 6.38,
+      "D5_top50_asym_pct": 18.7,
+      "D6_matrix_fill_pct": 86.8,
+      "D7_frame_wrapper_h_bits": 1.651,
+      "D8_mode_wrap_over_stem": 3.0,
+      "d_8d": 1.098
+    },
+    {
+      "name": "Sys4_Cappelli_Abbrev_Latin",
+      "D1_exclusivity_delta_pmi": 0.258,
+      "D2_slot_mi_bits": 0.0173,
+      "D3_top50_topic_share_pct": 35.3,
+      "D4_svd_pr_60": 22.08,
+      "D5_top50_asym_pct": 51.8,
+      "D6_matrix_fill_pct": 20.4,
+      "D7_frame_wrapper_h_bits": 0.112,
+      "D8_mode_wrap_over_stem": 0.138,
+      "d_8d": 1.188
+    },
+    {
+      "name": "Base_Celsus_Narrative_Prose",
+      "D1_exclusivity_delta_pmi": 0.45,
+      "D2_slot_mi_bits": 0.024,
+      "D3_top50_topic_share_pct": 28.0,
+      "D4_svd_pr_60": 25.45,
+      "D5_top50_asym_pct": 86.4,
+      "D6_matrix_fill_pct": 2.9,
+      "D7_frame_wrapper_h_bits": 0.0,
+      "D8_mode_wrap_over_stem": 1.0,
+      "d_8d": 1.477
+    },
+    {
+      "name": "Sys1_Galenic_Humoral_4x4",
+      "D1_exclusivity_delta_pmi": -2.145,
+      "D2_slot_mi_bits": 1.8681,
+      "D3_top50_topic_share_pct": 99.9,
+      "D4_svd_pr_60": 19.0,
+      "D5_top50_asym_pct": 83.7,
+      "D6_matrix_fill_pct": 100.0,
+      "D7_frame_wrapper_h_bits": 2.478,
+      "D8_mode_wrap_over_stem": 0.089,
+      "d_8d": 1.751
+    }
+  ],
+  "plaintext_words_claimed": 0
+}
