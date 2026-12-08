@@ -955,6 +955,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1085 = load("exp1085_stars_q20_recipe_paragraph_remention_and_first_vs_second_half_shift_vs_real_recipes.json")
     r1086 = load("exp1086_pharma_f88_f102_raw_image_jar_plant_ink_and_lc_lf_label_audit.json")
     r1087 = load("exp1087_herbalA_freq_matched_non_hapax_remention_and_first_vs_second_half_shift_vs_controls.json")
+    r1088 = load("exp1088_stars_q20_interior_shift_3dial_residual_3way_and_balneo_showdown.json")
+    r1089 = load("exp1089_five_object_label_vocab_independence_and_body_slot_mapping.json")
+    r1090 = load("exp1090_balneo_q13_and_astro_cosmo_rosettes_raw_image_pigment_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2822,6 +2825,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1086_pharma_ink_warmth_vs_ha_frozen_l18_null", "null_control", float(next(t["p_partial"] for t in r1086["visual_vs_text_tests"] if t["visual_feature"]=="ink_warmth_rb" and t["text_target"]=="ha_frozen_l18_score"))),
         ("exp1087_herbalA_no_ae_top3_nh_freq_matched_null", "null_control", float(r1087["results"]["MS408_HerbalA_NoAE_Skeleton"]["part_a_remention_and_sharing"]["top3_nonhapax_vs_freq_matched"]["p_2sided"])),
         ("exp1087_herbalA_pure_interior_1st_to_2nd_shift_null", "null_control", float(r1087["results"]["MS408_HerbalA_RawWord"]["part_b_pure_interior_1st_vs_2nd_shift"]["jsd_swap_p"])),
+        ("exp1088_stars_q20_interior_left18_shift", "positive_claim", float(r1088["stars_q20"]["part_a_3dial_and_residual"]["left_18"]["jsd_swap_p"])),
+        ("exp1088_stars_q20_stem50_residual_ctrl_36affixes_null", "null_control", float(r1088["stars_q20"]["part_a_3dial_and_residual"]["stem50_residual_ctrl_36affixes"]["residual_stem_p"])),
+        ("exp1088_balneo_q13_interior_shift_null", "null_control", float(r1088["balneo_q13"]["part_a_3dial_and_residual"]["raw_word_top100"]["jsd_swap_p"])),
+        ("exp1089_five_label_no_ae_stem_independence", "positive_claim", float(r1089["part1_lexical_independence"]["NoAE_Stripped_Stem"]["five_way_ctrl_currier_and_length"]["p_perm"])),
+        ("exp1089_lz_vs_ls_no_ae_stem_independence", "positive_claim", float(r1089["part1_lexical_independence"]["NoAE_Stripped_Stem"]["lz_vs_ls_ctrl_currier_and_length"]["p_perm"])),
+        ("exp1089_lc_vs_lf_stem_within_curA_null", "null_control", float(r1089["part1_lexical_independence"]["Affix_Stripped_Stem"]["lc_vs_lf_within_curA_ctrl_length"]["p_perm"])),
+        ("exp1090_balneo_q13_pool_green_vs_r18_null", "null_control", float(next(t["p_perm"] for t in r1090["part1_balneo_q13"]["tests"] if t["visual_feature"]=="pool_green_frac" and t["text_target"]=="r18_zodiac_score"))),
+        ("exp1090_astro_cosmo_blue_vs_r18_null", "null_control", float(next(t["p_partial"] for t in r1090["part2_astro_cosmo"]["tests"] if t["visual_feature"]=="blue_frac" and t["text_target"]=="r18_zodiac_score"))),
     ]
 
     def _assign_claim_family(tid: str) -> str:

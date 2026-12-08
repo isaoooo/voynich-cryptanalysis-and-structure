@@ -30434,6 +30434,105 @@ def build_fig348_exp1085_1087(r1085: dict, r1086: dict, r1087: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+
+
+def build_fig349_exp1088_1090(r1088: dict, r1089: dict, r1090: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 349 — Exp1088-Exp1090: Q20 Shift Dissection, 5-Object Label Audit, and Balneo/Astro Raw-Image Pigment Null")
+    lines.append('  <text x="28" y="34" class="title">Fig. 349 — Q20 Shift Dissection (Exp1088), 5-Object Labels (Exp1089) &amp; Balneo/Astro Pigments (Exp1090)</text>')
+    lines.append('  <text x="28" y="53" class="note">Q20 shift is 100% Left-18 prefix drift (stem residual NULL); @Lz vs @Ls is deep consonant-stem distinct; Balneo &amp; Astro pigments test 0/52 NULL.</text>')
+
+    # Panel A: Exp1088 Q20 vs Balneo Q13 vs Shanghan Lun (3-Dial & Affix-Residualized Stem z)
+    lines.append('  <rect x="24" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="92" class="subtitle">A. Q20 Shift Dissection (Exp1088)</text>')
+    lines.append('  <text x="38" y="110" class="note">Pure-Interior 1st-&gt;2nd z-score by Dial</text>')
+    q20a = r1088["stars_q20"]["part_a_3dial_and_residual"]
+    bala = r1088["balneo_q13"]["part_a_3dial_and_residual"]
+    sha = r1088["shanghan_lun_control"]
+    rows88 = [
+        ("Q20 Left-18", q20a["left_18"]["jsd_swap_z"], "#2563eb"),
+        ("Q20 Right-18", q20a["right_18"]["jsd_swap_z"], "#94a3b8"),
+        ("Q20 Stem50", q20a["stem_top50"]["jsd_swap_z"], "#94a3b8"),
+        ("Q20 StemResid", q20a["stem50_residual_ctrl_36affixes"]["residual_stem_z"], "#dc2626"),
+        ("Q20 SkelResid", q20a["no_ae_skeleton_residual_ctrl_36affixes"]["residual_stem_z"], "#dc2626"),
+        ("Balneo Raw", bala["raw_word_top100"]["jsd_swap_z"], "#64748b"),
+        ("Shanghan Resid", sha["content100_residual_ctrl_top36"]["residual_stem_z"], "#059669"),
+    ]
+    ax0 = 152.0
+    for idx, (lbl, zv, col) in enumerate(rows88):
+        yc = 138 + idx * 32
+        bw = max(min(abs(zv), 9.0) * 12.0, 4.0)
+        x_bar = ax0 if zv >= 0 else max(ax0 - bw, 118.0)
+        lines.append(f'  <text x="112" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.6px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{x_bar:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{max(x_bar + bw + 4, ax0 + 4):.1f}" y="{yc + 4}" class="val" style="font-size:8.4px">{zv:+.2f}</text>')
+    lines.append('  <rect x="38" y="366" width="258" height="102" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>')
+    lines.append('  <text x="48" y="386" class="badge" style="fill:#1e40af">PREFIX DRIFT, ZERO STEM RESIDUAL</text>')
+    lines.append('  <text x="48" y="404" class="note">• Q20 Left-18 z=+8.05 (6/18 BH-FDR);</text>')
+    lines.append('  <text x="48" y="420" class="note">  StemResid z=-0.71 / SkelResid z=+0.05</text>')
+    lines.append('  <text x="48" y="438" class="note">• Deep[2:-2] NULL (Raw z=-0.37); Balneo</text>')
+    lines.append('  <text x="48" y="454" class="note">  NULL (z=-1.03) vs Shanghan Resid +3.74</text>')
+
+    # Panel B: Exp1089 5 Object-Linked Label Vocabularies
+    lines.append('  <rect x="322" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="336" y="92" class="subtitle">B. 5-Object Labels (Exp1089)</text>')
+    lines.append('  <text x="336" y="110" class="note">Stratified Independence z (Currier+Len)</text>')
+    p1 = r1089["part1_lexical_independence"]
+    rows89 = [
+        ("5-Way Raw", p1["Raw_Word"]["five_way_ctrl_currier_and_length"]["z_score"], "#0ea5e9"),
+        ("5-Way No-a/e", p1["NoAE_Skeleton"]["five_way_ctrl_currier_and_length"]["z_score"], "#0ea5e9"),
+        ("5-Way Stem", p1["Affix_Stripped_Stem"]["five_way_ctrl_currier_and_length"]["z_score"], "#0284c7"),
+        ("5-Way NoAE-St", p1["NoAE_Stripped_Stem"]["five_way_ctrl_currier_and_length"]["z_score"], "#38bdf8"),
+        ("@Lz vs @Ls St", p1["NoAE_Stripped_Stem"]["lz_vs_ls_ctrl_currier_and_length"]["z_score"], "#059669"),
+        ("@Lc vs @Lf St", p1["Affix_Stripped_Stem"]["lc_vs_lf_within_curA_ctrl_length"]["z_score"], "#dc2626"),
+    ]
+    bx0 = 434.0
+    for idx, (lbl, zv, col) in enumerate(rows89):
+        yc = 140 + idx * 35
+        bw = max(min(abs(zv), 10.0) * 12.5, 4.0)
+        lines.append(f'  <text x="{bx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.6px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.4px">{zv:+.2f}</text>')
+    lines.append('  <rect x="336" y="366" width="258" height="102" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>')
+    lines.append('  <text x="346" y="386" class="badge" style="fill:#166534">@Lz vs @Ls DEEP; Q20 HALF = 0/15</text>')
+    lines.append('  <text x="346" y="404" class="note">• @Lz vs @Ls survives NoAE-Stem (z=+7.43)</text>')
+    lines.append('  <text x="346" y="420" class="note">• @Lc vs @Lf collapses on stem (z=+0.38)</text>')
+    lines.append('  <text x="346" y="438" class="note">• Q20 1st vs 2nd half mapping: 0/15 BH;</text>')
+    lines.append('  <text x="346" y="454" class="note">  @Lf-&gt;HerbalA 1.49x, Wlast 1.67x (q&lt;1e-4)</text>')
+
+    # Panel C: Exp1090 Balneo Q13 (20pp) & Astro/Cosmo (20 Panels) Pigment Audit
+    lines.append('  <rect x="620" y="68" width="276" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="634" y="92" class="subtitle">C. Balneo &amp; Astro Image (Exp1090)</text>')
+    lines.append('  <text x="634" y="110" class="note">Top Raw |r| (0/20 Balneo, 0/32 Astro BH)</text>')
+    tb = sorted(r1090["part1_balneo_q13"]["tests"], key=lambda z: z["p_perm"])[:3]
+    ta = sorted(r1090["part2_astro_cosmo"]["tests"], key=lambda z: z["p_partial"])[:3]
+    cx0 = 748.0
+    rows90 = [
+        ("Bal:Illus x chedy", tb[0]["r"], tb[0]["q_bh"]),
+        ("Bal:UpGrn x R18", tb[1]["r"], tb[1]["q_bh"]),
+        ("Bal:GrnInt x chd", tb[2]["r"], tb[2]["q_bh"]),
+        ("Ast:InkRd x L18", ta[0]["r_partial_ctrl_foldout"], ta[0]["q_bh"]),
+        ("Ast:Yel x L18", ta[1]["r_partial_ctrl_foldout"], ta[1]["q_bh"]),
+        ("Ast:InkWm x L18", ta[2]["r_partial_ctrl_foldout"], ta[2]["q_bh"]),
+    ]
+    for idx, (lbl, rv, qv) in enumerate(rows90):
+        yc = 140 + idx * 35
+        bw = max(abs(rv) * 105.0, 4.0)
+        lines.append(f'  <text x="{cx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.3px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{cx0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.2px">{rv:+.2f} (q={qv:.2f})</text>')
+    lines.append('  <rect x="634" y="366" width="248" height="102" rx="6" fill="#fef2f2" stroke="#fecaca"/>')
+    lines.append('  <text x="644" y="386" class="badge" style="fill:#991b1b">ALL-SECTION PIGMENT AUDIT = NULL</text>')
+    lines.append('  <text x="644" y="404" class="note">Balneo Q13 (20pp OCR): 0/20 BH-FDR.</text>')
+    lines.append('  <text x="644" y="420" class="note">Astro/Cosmo (20 panels): 0/32 BH-FDR.</text>')
+    lines.append('  <text x="644" y="438" class="note">Across all 7 MS408 sections, pigments</text>')
+    lines.append('  <text x="644" y="454" class="note">are 100% NULL; only Herbal-A ink links.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">v15.229.0 Summary: Q20 shift is Left-18 prefix drift (0 stem residual); @Lz/@Ls is deep stem separation; all-manuscript pigment audit completes NULL.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31510,6 +31609,9 @@ def generate_figures() -> list[Path]:
     r1085 = json.loads((RESULTS_DIR / "exp1085_stars_q20_recipe_paragraph_remention_and_first_vs_second_half_shift_vs_real_recipes.json").read_text(encoding="utf-8"))
     r1086 = json.loads((RESULTS_DIR / "exp1086_pharma_f88_f102_raw_image_jar_plant_ink_and_lc_lf_label_audit.json").read_text(encoding="utf-8"))
     r1087 = json.loads((RESULTS_DIR / "exp1087_herbalA_freq_matched_non_hapax_remention_and_first_vs_second_half_shift_vs_controls.json").read_text(encoding="utf-8"))
+    r1088 = json.loads((RESULTS_DIR / "exp1088_stars_q20_interior_shift_3dial_residual_3way_and_balneo_showdown.json").read_text(encoding="utf-8"))
+    r1089 = json.loads((RESULTS_DIR / "exp1089_five_object_label_vocab_independence_and_body_slot_mapping.json").read_text(encoding="utf-8"))
+    r1090 = json.loads((RESULTS_DIR / "exp1090_balneo_q13_and_astro_cosmo_rosettes_raw_image_pigment_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -31860,6 +31962,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig346_exp1079_1081_q20_stars_zodiac_no_ae_and_herbalA_ink_lock.svg", build_fig346_exp1079_1081(r1079, r1080, r1081)),
         (FIGURES_DIR / "fig347_exp1082_1084_curB_zodiac_raw_ink_and_herbalA_headword_showdown.svg", build_fig347_exp1082_1084(r1082, r1083, r1084)),
         (FIGURES_DIR / "fig348_exp1085_1087_q20_recipe_shift_pharma_ink_and_herbalA_freq_matched.svg", build_fig348_exp1085_1087(r1085, r1086, r1087)),
+        (FIGURES_DIR / "fig349_exp1088_1090_q20_shift_dissection_5labels_and_balneo_astro_pigments.svg", build_fig349_exp1088_1090(r1088, r1089, r1090)),
     ]
     written = []
     for path, content in outputs:

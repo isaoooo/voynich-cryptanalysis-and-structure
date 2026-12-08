@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1087,
+  "n_experiments_indexed": 1090,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -30440,6 +30440,107 @@
           "test_id": "exp1087_herbalA_pure_interior_1st_to_2nd_shift_null",
           "role": "null_control",
           "raw_p": 0.088911,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1088,
+      "exp_id": "Exp1088",
+      "script": "src/exp1088_stars_q20_interior_shift_3dial_residual_3way_and_balneo_showdown.py",
+      "result_json": "results/exp1088_stars_q20_interior_shift_3dial_residual_3way_and_balneo_showdown.json",
+      "figure": "Fig. 349",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Stars Q20 Pure-Interior 1st->2nd Half Shift Dissection: 3-Dial Residualization, 3-Way Gradation vs Step, Balneo Q13 & Shanghan Lun",
+      "headline": "Exp1088 (Layer-4 Direct Dissection — Stars Q20 Pure-Interior 1st->2nd Half Shift 3-Dial Decomposition, 36-Affix Linear Residualization, 3-Way Early/Mid/Late &",
+      "fdr_tests": [
+        {
+          "test_id": "exp1088_stars_q20_interior_left18_shift",
+          "role": "positive_claim",
+          "raw_p": 0.000999,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1088_stars_q20_stem50_residual_ctrl_36affixes_null",
+          "role": "null_control",
+          "raw_p": 0.76124,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1088_balneo_q13_interior_shift_null",
+          "role": "null_control",
+          "raw_p": 0.83916,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1089,
+      "exp_id": "Exp1089",
+      "script": "src/exp1089_five_object_label_vocab_independence_and_body_slot_mapping.py",
+      "result_json": "results/exp1089_five_object_label_vocab_independence_and_body_slot_mapping.json",
+      "figure": "Fig. 349",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "5 Object-Linked Label Vocabularies (@Lc, @Lf, @Ln, @Lz, @Ls): Lexical Independence & Frequency-Matched Body-Slot Mapping",
+      "headline": "Exp1089 (Layer-4 Direct Test — 5 Object-Linked Label Vocabularies [@Lc, @Lf, @Ln, @Lz, @Ls] Lexical Independence Controlling Currier A/B, Length & a/e Vowels + Frequency-Matched Body-Slot Mapping)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1089_five_label_no_ae_stem_independence",
+          "role": "positive_claim",
+          "raw_p": 0.026487,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1089_lz_vs_ls_no_ae_stem_independence",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1089_lc_vs_lf_stem_within_curA_null",
+          "role": "null_control",
+          "raw_p": 0.33083,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1090,
+      "exp_id": "Exp1090",
+      "script": "src/exp1090_balneo_q13_and_astro_cosmo_rosettes_raw_image_pigment_audit.py",
+      "result_json": "results/exp1090_balneo_q13_and_astro_cosmo_rosettes_raw_image_pigment_audit.json",
+      "figure": "Fig. 349",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Unified Raw-Image Pigment & Layout Audit: Balneo Q13 (All 20 Pages) + Astro/Cosmo (20 Panels f67-f70 & f85-f86 + p159 Rosettes)",
+      "headline": "Exp1090 (Final Untapped Raw-Image Pigment & Layout Audit — Balneo Q13 [All 20 Pages] + Astro/Cosmo [f67-f70 & f85-f86 Rosettes Foldout, All 19 IVTFF Panels + Rosettes Metadata])",
+      "fdr_tests": [
+        {
+          "test_id": "exp1090_balneo_q13_pool_green_vs_r18_null",
+          "role": "null_control",
+          "raw_p": 0.29614,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1090_astro_cosmo_blue_vs_r18_null",
+          "role": "null_control",
+          "raw_p": 0.47331,
           "survives_fdr_005": false
         }
       ]

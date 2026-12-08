@@ -1103,6 +1103,9 @@ from exp1084_herbalA_headword_plant_name_remention_and_recipe_citation_vs_real_h
 from exp1085_stars_q20_recipe_paragraph_remention_and_first_vs_second_half_shift_vs_real_recipes import run_exp1085
 from exp1086_pharma_f88_f102_raw_image_jar_plant_ink_and_lc_lf_label_audit import run_exp1086
 from exp1087_herbalA_freq_matched_non_hapax_remention_and_first_vs_second_half_shift_vs_controls import run_exp1087
+from exp1088_stars_q20_interior_shift_3dial_residual_3way_and_balneo_showdown import run_exp1088
+from exp1089_five_object_label_vocab_independence_and_body_slot_mapping import run_exp1089
+from exp1090_balneo_q13_and_astro_cosmo_rosettes_raw_image_pigment_audit import run_exp1090
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2217,6 +2220,9 @@ def main():
     r1085 = run_exp1085()
     r1086 = run_exp1086()
     r1087 = run_exp1087()
+    r1088 = run_exp1088()
+    r1089 = run_exp1089()
+    r1090 = run_exp1090()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3514,6 +3520,9 @@ def main():
             "exp1085_q20_interior_1st_2nd_jsd_z": r1085["results"]["MS408_StarsQ20_RawWord"]["part_b_pure_interior_1st_vs_2nd_shift"]["jsd_swap_z"],
             "exp1086_pharma_visual_text_bh_fdr": r1086.get("n_bh_fdr_005"),
             "exp1087_herbalA_no_ae_top3_nh_fm_ratio": r1087["results"]["MS408_HerbalA_NoAE_Skeleton"]["part_a_remention_and_sharing"]["top3_nonhapax_vs_freq_matched"]["ratio_vs_base"],
+            "exp1088_q20_stem_resid_z": r1088["stars_q20"]["part_a_3dial_and_residual"]["stem50_residual_ctrl_36affixes"]["residual_stem_z"],
+            "exp1089_lz_vs_ls_no_ae_stem_z": r1089["part1_lexical_independence"]["NoAE_Stripped_Stem"]["lz_vs_ls_ctrl_currier_and_length"]["z_score"],
+            "exp1090_balneo_astro_bh_fdr": r1090["part1_balneo_q13"]["n_bh_fdr_005"] + r1090["part2_astro_cosmo"]["n_bh_fdr_005"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

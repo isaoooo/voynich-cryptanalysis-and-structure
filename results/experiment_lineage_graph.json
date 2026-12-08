@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1087,
-  "n_edges": 1634,
+  "n_nodes": 1090,
+  "n_edges": 1639,
   "status_counts": {
     "refuted": 48,
-    "supported": 935,
+    "supported": 938,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1262,
+    "derived_from": 1265,
     "refutes": 24,
-    "synthesizes": 284,
-    "narrows": 64
+    "synthesizes": 285,
+    "narrows": 65
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -36977,7 +36977,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1090",
+          "exp_num": 1090,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1083",
@@ -37058,7 +37064,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1088",
+          "exp_num": 1088,
+          "relation": "narrows"
+        }
+      ]
     },
     {
       "id": "Exp1086",
@@ -37081,7 +37093,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1089",
+          "exp_num": 1089,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1090",
+          "exp_num": 1090,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp1087",
@@ -37103,6 +37126,93 @@
           "exp_id": "Exp1084",
           "exp_num": 1084,
           "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1088",
+      "exp_num": 1088,
+      "title": "Stars Q20 Pure-Interior 1st->2nd Half Shift Dissection: 3-Dial Residualization, 3-Way Gradation vs Step, Balneo Q13 & Shanghan Lun",
+      "headline": "Exp1088 (Layer-4 Direct Dissection — Stars Q20 Pure-Interior 1st->2nd Half Shift 3-Dial Decomposition, 36-Affix Linear Residualization, 3-Way Early/Mid/Late &",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 349",
+      "script": "src/exp1088_stars_q20_interior_shift_3dial_residual_3way_and_balneo_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp1085",
+          "exp_num": 1085,
+          "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1089",
+          "exp_num": 1089,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1089",
+      "exp_num": 1089,
+      "title": "5 Object-Linked Label Vocabularies (@Lc, @Lf, @Ln, @Lz, @Ls): Lexical Independence & Frequency-Matched Body-Slot Mapping",
+      "headline": "Exp1089 (Layer-4 Direct Test — 5 Object-Linked Label Vocabularies [@Lc, @Lf, @Ln, @Lz, @Ls] Lexical Independence Controlling Currier A/B, Length & a/e Vowels + Frequency-Matched Body-Slot Mapping)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 349",
+      "script": "src/exp1089_five_object_label_vocab_independence_and_body_slot_mapping.py",
+      "parents": [
+        {
+          "exp_id": "Exp1086",
+          "exp_num": 1086,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1088",
+          "exp_num": 1088,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1090",
+      "exp_num": 1090,
+      "title": "Unified Raw-Image Pigment & Layout Audit: Balneo Q13 (All 20 Pages) + Astro/Cosmo (20 Panels f67-f70 & f85-f86 + p159 Rosettes)",
+      "headline": "Exp1090 (Final Untapped Raw-Image Pigment & Layout Audit — Balneo Q13 [All 20 Pages] + Astro/Cosmo [f67-f70 & f85-f86 Rosettes Foldout, All 19 IVTFF Panels + Rosettes Metadata])",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 349",
+      "script": "src/exp1090_balneo_q13_and_astro_cosmo_rosettes_raw_image_pigment_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1082",
+          "exp_num": 1082,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1086",
+          "exp_num": 1086,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -51798,6 +51908,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1082",
+      "target": "Exp1090",
+      "source_num": 1082,
+      "target_num": 1090,
+      "relation": "derived_from",
+      "note": "Cited in Exp1090 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1084",
       "target": "Exp1085",
       "source_num": 1084,
@@ -51814,6 +51933,42 @@
       "relation": "narrows",
       "note": "[Herbal-A Frequency-Matched Non-Hapax Audit & Pure-Interior 1st->2nd Shift] Controlling corpus frequency & removing hapaxes resolves Exp1084's <1x deficit completely: Herbal-A Top3_NH snaps from 0.30x->1.53x Raw (5.3% vs 3.4%, p2s=0.169 NS) and 0.12x->1.02x No-a/e (6.0% vs 5.9%, p2s=0.890 NS), ruling out anti-repetition while confirming Herbal-A lacks real herbal re-mention (Shennong 27.7% [2.65x], Bencao 39.3% [1.96x]) and lacks pure-interior 1st->2nd shift (Raw z=+1.43 p=0.089 NS, No-a/e z=+0.34 p=0.336 NS vs Shennong z=+70.75, Bencao z=+5.18)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1085",
+      "target": "Exp1088",
+      "source_num": 1085,
+      "target_num": 1088,
+      "relation": "narrows",
+      "note": "[Stars Q20 Pure-Interior 1st->2nd Shift Dissection] 100% of Q20's interior shift (Raw z=+3.23) is driven by Left-18 prefixes (z=+8.05, 6/18 BH-FDR: d/she/y -> NULL/a/ot) plus line-final stem m (q=0.0044); linearly residualizing all 36 affixes collapses pure stem & skeleton residuals to complete NULL (Stem50 z=-0.71 p=0.761 CV5=45.8%; NoAE Skel z=+0.05 p=0.445) vs real Shanghan Lun content residual (z=+3.74 p=0.0010); Deep[2:-2] (n=22) is NULL (z=-0.37) and Balneo Q13 (n=78) is complete NULL (Raw z=-1.03, L18 z=-0.13)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1086",
+      "target": "Exp1089",
+      "source_num": 1086,
+      "target_num": 1089,
+      "relation": "derived_from",
+      "note": "[5 Object-Linked Label Vocabularies Independence & Body-Slot Mapping] Controlling Currier A/B & word length, 5-way separation survives through NoAE_Stripped_Stem (z=+1.91 p=0.0265; Affix_Stem z=+4.28 p=0.0005), driven heavily by deep @Lz vs @Ls separation (NoAE_Stem z=+7.43 p=0.0005), whereas within-Currier-A @Lc vs @Lf collapses on stripped stems (z=+0.38 p=0.331 NS). Frequency-matched body-slot mapping yields 0/15 BH-FDR on Stars Q20 1st-vs-2nd half, while confirming @Lf->HerbalA (1.49x) & Wlast (1.67x) and @Lz avoiding W0 (0.53x)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1086",
+      "target": "Exp1090",
+      "source_num": 1086,
+      "target_num": 1090,
+      "relation": "synthesizes",
+      "note": "[Final Untapped Raw-Image Pigment Audit: Balneo Q13 (20pp) + Astro/Cosmo (20 Panels + Rosettes)] Across all 20 OCR-verified Balneo Q13 pages (0/20 BH-FDR) and 20 OCR-verified Astro/Cosmo panels controlling foldout scale (0/32 BH-FDR, 0 OCR mismatches), visual pigments and layout features show ZERO BH-FDR links to text, completing the all-7-section raw-image audit of MS 408",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1088",
+      "target": "Exp1089",
+      "source_num": 1088,
+      "target_num": 1089,
+      "relation": "derived_from",
+      "note": "Cited in Exp1089 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }
