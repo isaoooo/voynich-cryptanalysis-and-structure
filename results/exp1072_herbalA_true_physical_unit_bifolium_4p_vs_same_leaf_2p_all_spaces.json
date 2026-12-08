@@ -1,0 +1,240 @@
+{
+  "experiment": "Exp1072",
+  "title": "Herbal-A True Physical Lock Unit \u2014 Conjoint Bifolium (4p) vs Same-Leaf R/V (2p) Across All 4 Spaces & Confounds",
+  "part_a_4spaces_raw_vs_post_confound": {
+    "Raw": {
+      "Right_18": {
+        "n_rv_pairs": 51,
+        "n_conjoint_pairs": 94,
+        "n_nonconjoint_pairs": 380,
+        "cos_same_leaf_rv": 0.0162,
+        "cos_conjoint_diff_leaf": -0.0041,
+        "cos_nonconjoint_bg": -0.1177,
+        "rv_minus_bg": 0.1339,
+        "p_rv_gt_bg": 0.0049975,
+        "conjoint_minus_bg": 0.1136,
+        "p_conjoint_gt_bg": 0.011994,
+        "rv_minus_conjoint": 0.0203,
+        "pc1_vd": {
+          "pct_quire": 11.72,
+          "pct_bif_in_q": 29.96,
+          "p_bif_in_q": 0.17083,
+          "pct_leaf_in_bif": 27.36,
+          "pct_rv": 30.96,
+          "conjoint_qdm_r": 0.078,
+          "same_leaf_rv_r": 0.4039
+        }
+      },
+      "Left_18": {
+        "n_rv_pairs": 51,
+        "n_conjoint_pairs": 94,
+        "n_nonconjoint_pairs": 380,
+        "cos_same_leaf_rv": 0.1089,
+        "cos_conjoint_diff_leaf": 0.1123,
+        "cos_nonconjoint_bg": -0.1615,
+        "rv_minus_bg": 0.2704,
+        "p_rv_gt_bg": 0.00049975,
+        "conjoint_minus_bg": 0.2738,
+        "p_conjoint_gt_bg": 0.00049975,
+        "rv_minus_conjoint": -0.0034,
+        "pc1_vd": {
+          "pct_quire": 20.0,
+          "pct_bif_in_q": 57.28,
+          "p_bif_in_q": 0.000999,
+          "pct_leaf_in_bif": 3.94,
+          "pct_rv": 18.78,
+          "conjoint_qdm_r": 0.8698,
+          "same_leaf_rv_r": 0.6288
+        }
+      },
+      "Top_50": {
+        "n_rv_pairs": 51,
+        "n_conjoint_pairs": 94,
+        "n_nonconjoint_pairs": 380,
+        "cos_same_leaf_rv": -0.0303,
+        "cos_conjoint_diff_leaf": 0.0309,
+        "cos_nonconjoint_bg": -0.1224,
+        "rv_minus_bg": 0.0921,
+        "p_rv_gt_bg": 0.003998,
+        "conjoint_minus_bg": 0.1533,
+        "p_conjoint_gt_bg": 0.0009995,
+        "rv_minus_conjoint": -0.0612,
+        "pc1_vd": {
+          "pct_quire": 38.66,
+          "pct_bif_in_q": 25.73,
+          "p_bif_in_q": 0.001998,
+          "pct_leaf_in_bif": 8.26,
+          "pct_rv": 27.35,
+          "conjoint_qdm_r": 0.5282,
+          "same_leaf_rv_r": 0.4877
+        }
+      },
+      "All_86D": {
+        "n_rv_pairs": 51,
+        "n_conjoint_pairs": 94,
+        "n_nonconjoint_pairs": 380,
+        "cos_same_leaf_rv": 0.0557,
+        "cos_conjoint_diff_leaf": 0.0488,
+        "cos_nonconjoint_bg": -0.1406,
+        "rv_minus_bg": 0.1963,
+        "p_rv_gt_bg": 0.00049975,
+        "conjoint_minus_bg": 0.1894,
+        "p_conjoint_gt_bg": 0.0009995,
+        "rv_minus_conjoint": 0.0068,
+        "pc1_vd": {
+          "pct_quire": 19.94,
+          "pct_bif_in_q": 35.77,
+          "p_bif_in_q": 0.01998,
+          "pct_leaf_in_bif": 20.05,
+          "pct_rv": 24.24,
+          "conjoint_qdm_r": 0.3122,
+          "same_leaf_rv_r": 0.5032
+        }
+      }
+    },
+    "Post_5Confound_Residual": {
+      "Right_18": {
+        "n_rv_pairs": 51,
+        "n_conjoint_pairs": 94,
+        "n_nonconjoint_pairs": 380,
+        "cos_same_leaf_rv": -0.0326,
+        "cos_conjoint_diff_leaf": -0.0471,
+        "cos_nonconjoint_bg": -0.1011,
+        "rv_minus_bg": 0.0685,
+        "p_rv_gt_bg": 0.034983,
+        "conjoint_minus_bg": 0.0539,
+        "p_conjoint_gt_bg": 0.011494,
+        "rv_minus_conjoint": 0.0146,
+        "pc1_vd": {
+          "pct_quire": 26.04,
+          "pct_bif_in_q": 16.12,
+          "p_bif_in_q": 0.2018,
+          "pct_leaf_in_bif": 18.06,
+          "pct_rv": 39.78,
+          "conjoint_qdm_r": 0.0355,
+          "same_leaf_rv_r": 0.1923
+        }
+      },
+      "Left_18": {
+        "n_rv_pairs": 51,
+        "n_conjoint_pairs": 94,
+        "n_nonconjoint_pairs": 380,
+        "cos_same_leaf_rv": 0.0512,
+        "cos_conjoint_diff_leaf": 0.0513,
+        "cos_nonconjoint_bg": -0.1387,
+        "rv_minus_bg": 0.19,
+        "p_rv_gt_bg": 0.00049975,
+        "conjoint_minus_bg": 0.19,
+        "p_conjoint_gt_bg": 0.00049975,
+        "rv_minus_conjoint": -0.0001,
+        "pc1_vd": {
+          "pct_quire": 12.8,
+          "pct_bif_in_q": 53.7,
+          "p_bif_in_q": 0.000999,
+          "pct_leaf_in_bif": 8.99,
+          "pct_rv": 24.51,
+          "conjoint_qdm_r": 0.7094,
+          "same_leaf_rv_r": 0.5242
+        }
+      },
+      "Top_50": {
+        "n_rv_pairs": 51,
+        "n_conjoint_pairs": 94,
+        "n_nonconjoint_pairs": 380,
+        "cos_same_leaf_rv": -0.0597,
+        "cos_conjoint_diff_leaf": -0.0144,
+        "cos_nonconjoint_bg": -0.108,
+        "rv_minus_bg": 0.0483,
+        "p_rv_gt_bg": 0.030485,
+        "conjoint_minus_bg": 0.0936,
+        "p_conjoint_gt_bg": 0.0009995,
+        "rv_minus_conjoint": -0.0453,
+        "pc1_vd": {
+          "pct_quire": 13.24,
+          "pct_bif_in_q": 20.75,
+          "p_bif_in_q": 0.16384,
+          "pct_leaf_in_bif": 17.73,
+          "pct_rv": 48.28,
+          "conjoint_qdm_r": 0.0456,
+          "same_leaf_rv_r": 0.0876
+        }
+      },
+      "All_86D": {
+        "n_rv_pairs": 51,
+        "n_conjoint_pairs": 94,
+        "n_nonconjoint_pairs": 380,
+        "cos_same_leaf_rv": -0.0061,
+        "cos_conjoint_diff_leaf": 0.002,
+        "cos_nonconjoint_bg": -0.1209,
+        "rv_minus_bg": 0.1148,
+        "p_rv_gt_bg": 0.00049975,
+        "conjoint_minus_bg": 0.1229,
+        "p_conjoint_gt_bg": 0.00049975,
+        "rv_minus_conjoint": -0.0081,
+        "pc1_vd": {
+          "pct_quire": 21.99,
+          "pct_bif_in_q": 27.24,
+          "p_bif_in_q": 0.001998,
+          "pct_leaf_in_bif": 16.54,
+          "pct_rv": 34.23,
+          "conjoint_qdm_r": 0.3427,
+          "same_leaf_rv_r": 0.3088
+        }
+      }
+    }
+  },
+  "part_b_intact_quires_reconciliation": {
+    "intact_quires": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "G"
+    ],
+    "n_folios": 69,
+    "all86d_raw": {
+      "n_rv_pairs": 34,
+      "n_conjoint_pairs": 66,
+      "n_nonconjoint_pairs": 348,
+      "cos_same_leaf_rv": 0.1211,
+      "cos_conjoint_diff_leaf": 0.1117,
+      "cos_nonconjoint_bg": -0.1292,
+      "rv_minus_bg": 0.2503,
+      "p_rv_gt_bg": 0.00049975,
+      "conjoint_minus_bg": 0.2409,
+      "p_conjoint_gt_bg": 0.00049975,
+      "rv_minus_conjoint": 0.0094,
+      "pc1_vd": {
+        "pct_quire": 9.8,
+        "pct_bif_in_q": 41.14,
+        "p_bif_in_q": 0.036963,
+        "pct_leaf_in_bif": 23.39,
+        "pct_rv": 25.67,
+        "conjoint_qdm_r": 0.3315,
+        "same_leaf_rv_r": 0.5025
+      }
+    },
+    "all86d_post_5confound": {
+      "n_rv_pairs": 34,
+      "n_conjoint_pairs": 66,
+      "n_nonconjoint_pairs": 348,
+      "cos_same_leaf_rv": 0.0197,
+      "cos_conjoint_diff_leaf": 0.05,
+      "cos_nonconjoint_bg": -0.1076,
+      "rv_minus_bg": 0.1273,
+      "p_rv_gt_bg": 0.003998,
+      "conjoint_minus_bg": 0.1576,
+      "p_conjoint_gt_bg": 0.0009995,
+      "rv_minus_conjoint": -0.0303,
+      "pc1_vd": {
+        "pct_quire": 21.92,
+        "pct_bif_in_q": 24.46,
+        "p_bif_in_q": 0.042957,
+        "pct_leaf_in_bif": 14.88,
+        "pct_rv": 38.74,
+        "conjoint_qdm_r": 0.2524,
+        "same_leaf_rv_r": 0.2491
+      }
+    }
+  }
+}

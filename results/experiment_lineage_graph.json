@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1069,
-  "n_edges": 1612,
+  "n_nodes": 1072,
+  "n_edges": 1617,
   "status_counts": {
     "refuted": 48,
-    "supported": 918,
-    "null": 84,
+    "supported": 920,
+    "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1243,
+    "derived_from": 1248,
     "refutes": 23,
     "synthesizes": 284,
     "narrows": 62
@@ -33980,6 +33980,11 @@
           "exp_id": "Exp996",
           "exp_num": 996,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1072",
+          "exp_num": 1072,
+          "relation": "derived_from"
         }
       ]
     },
@@ -36194,7 +36199,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1071",
+          "exp_num": 1071,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1059",
@@ -36475,7 +36486,13 @@
           "relation": "refutes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1070",
+          "exp_num": 1070,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1068",
@@ -36503,6 +36520,11 @@
           "exp_id": "Exp1069",
           "exp_num": 1069,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1072",
+          "exp_num": 1072,
+          "relation": "derived_from"
         }
       ]
     },
@@ -36526,6 +36548,93 @@
         {
           "exp_id": "Exp1064",
           "exp_num": 1064,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1068",
+          "exp_num": 1068,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1071",
+          "exp_num": 1071,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1070",
+      "exp_num": 1070,
+      "title": "Stars Post-Affix Residual Stem Information Budget vs Latin Recipes & Heavy-Tail Ablation",
+      "headline": "Exp1070 (Layer-4 Pivot — Stars Post-Affix Residual Stem Information Budget vs Latin Recipes & Heavy-Tail Confound Audit)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 343",
+      "script": "src/exp1070_stars_post_affix_residual_stem_info_budget_latin_and_heavytail.py",
+      "parents": [
+        {
+          "exp_id": "Exp1067",
+          "exp_num": 1067,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1071",
+      "exp_num": 1071,
+      "title": "Currier-B 3-Section Within-Quire 3-Tier Variance (Right-18 & Left-18) & Multi-Scribe Shared-Quire Test",
+      "headline": "Exp1071 (Layer-4 Pivot — Currier B 3-Section Within-Quire 3-Tier Variance Decomposition [Right-18 ZodiacSummer & Left-18 IndepAR1] & Shared Multi-Scribe Quire Polarity Test)",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "null",
+      "status_reason": "Primary positive claim(s) did not survive BH-FDR < 0.05 (0/1)",
+      "figure": "Fig. 343",
+      "script": "src/exp1071_currierB_3section_within_quire_3tier_variance_r18_l18_and_shared_quire.py",
+      "parents": [
+        {
+          "exp_id": "Exp1058",
+          "exp_num": 1058,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1069",
+          "exp_num": 1069,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1072",
+      "exp_num": 1072,
+      "title": "Herbal-A True Physical Lock Unit — Conjoint Bifolium (4p) vs Same-Leaf R/V (2p) Across All 4 Spaces & Confounds",
+      "headline": "Exp1072 (Layer-4 Pivot — Overfitting-Guarded Test of Herbal-A's True Physical Lock Unit Conjoint Bifolium [4-page sheet] vs Same-Leaf Recto/Verso [2-page leaf] Across All 4 Spaces)",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 343",
+      "script": "src/exp1072_herbalA_true_physical_unit_bifolium_4p_vs_same_leaf_2p_all_spaces.py",
+      "parents": [
+        {
+          "exp_id": "Exp992",
+          "exp_num": 992,
           "relation": "derived_from"
         },
         {
@@ -50192,6 +50301,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp992",
+      "target": "Exp1072",
+      "source_num": 992,
+      "target_num": 1072,
+      "relation": "derived_from",
+      "note": "Cited in Exp1072 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp993",
       "target": "Exp997",
       "source_num": 993,
@@ -50957,6 +51075,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1058",
+      "target": "Exp1071",
+      "source_num": 1058,
+      "target_num": 1071,
+      "relation": "derived_from",
+      "note": "Cited in Exp1071 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1059",
       "target": "Exp1063",
       "source_num": 1059,
@@ -51038,6 +51165,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1067",
+      "target": "Exp1070",
+      "source_num": 1067,
+      "target_num": 1070,
+      "relation": "derived_from",
+      "note": "[Stars Post-Affix Stem Info Budget vs Latin & Heavy-Tail Ablation] 11-leaf/277-para matched template: 91.9% of Stars 50D stem leaf variance (raw 0.1584) is shared with 36 affix dims, leaving absolute post-36affix Leaf R^2 excess 0.0128 (8.1%, p=5.99e-3) comparable to Celsus 0.0161 (47.1% of raw 0.0342, p=9.99e-4), while Rare LeafMI is 2.5x lower (0.0987b vs 0.2428b); 4-stage heavy-tail ablation collapses Drop_e_49 StepCV z +3.07->+0.61 (p=0.55 NS) & Top10E z +3.59->+1.15 (p=0.25 NS), halving ExKurt z +5.52->+2.79",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp1068",
       "target": "Exp1069",
       "source_num": 1068,
@@ -51045,6 +51181,24 @@
       "relation": "derived_from",
       "note": "Cited in Exp1069 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1068",
+      "target": "Exp1072",
+      "source_num": 1068,
+      "target_num": 1072,
+      "relation": "derived_from",
+      "note": "[Herbal-A Physical Lock Unit: 4p Conjoint Bifolium == 2p Same-Leaf R/V > BG] Across all 4 spaces raw & post-5-confound, 4p conjoint diff-leaf cosine matches 2p same-leaf R/V and exceeds non-conjoint BG in 4/4 spaces (post-5-confound Left-18 Conj=+0.0513 vs R/V=+0.0512 vs BG=-0.1387, both p=5.0e-4, PC1 Bif-in-Q=53.7% p=9.99e-4; All-86D PC1 Bif-in-Q=27.2% p=2.0e-3; intact 8-leaf quires A,B,C,D,G Conj +0.0500 & R/V +0.0197 both > BG -0.1076)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1069",
+      "target": "Exp1071",
+      "source_num": 1069,
+      "target_num": 1071,
+      "relation": "derived_from",
+      "note": "[Currier-B 3-Section Within-Quire 3-Tier Variance & Shared-Quire Tendency] Unified within-quire 3-tier variance shows NULL Bifolium-in-Quire across all 4 groups on Right-18 (p=0.106-0.524) & Left-18 (p>0.66); Herbal-B WithinQ-DiffScribe (0.0503, n=16 pairs in Quire F) < CrossQ-SameScribe (0.0697, n=152) yields leaf-block quire-label perm p=0.0474 (folio-level perm p=8.00e-4; Quire T H@ is n=1, H5 is all-Winter), suggesting quire-block clustering consistent with Vorlage, session, or assignment",
+      "evidence_source": "curated"
     }
   ]
 }

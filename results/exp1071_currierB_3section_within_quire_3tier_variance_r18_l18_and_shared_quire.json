@@ -1,0 +1,319 @@
+{
+  "experiment": "Exp1071",
+  "title": "Currier-B 3-Section Within-Quire 3-Tier Variance (Right-18 & Left-18) & Multi-Scribe Shared-Quire Test",
+  "part_a_within_quire_3tier": {
+    "Right18_ZodiacSummer": {
+      "Stars_Q20": {
+        "n_folios": 23,
+        "n_quires": 1,
+        "n_bifolia": 6,
+        "n_leaves": 12,
+        "pct_between_quire": 0.0,
+        "pct_within_quire_between_bifolium": 30.02,
+        "pct_within_bifolium_between_leaf": 40.71,
+        "pct_within_leaf_rv": 29.27,
+        "within_quire_bifolium_share_of_leaf_var_obs": 0.4245,
+        "within_quire_bifolium_share_null": 0.4637,
+        "within_quire_bifolium_perm_p": 0.52374,
+        "n_conjoint_leaf_pairs": 6,
+        "conjoint_raw_r": -0.2399,
+        "conjoint_raw_p": 0.64708,
+        "conjoint_quire_demeaned_r": -0.2399,
+        "conjoint_quire_demeaned_p": 0.64708,
+        "n_same_leaf_rv_pairs": 11,
+        "same_leaf_rv_r": 0.4744,
+        "same_leaf_rv_p": 0.14039,
+        "wq_norm_pct_bifolium": 30.02,
+        "wq_norm_pct_leaf_in_bif": 40.71,
+        "wq_norm_pct_rv_in_leaf": 29.27
+      },
+      "Balneo_Q13": {
+        "n_folios": 19,
+        "n_quires": 1,
+        "n_bifolia": 5,
+        "n_leaves": 10,
+        "pct_between_quire": 0.0,
+        "pct_within_quire_between_bifolium": 54.8,
+        "pct_within_bifolium_between_leaf": 23.7,
+        "pct_within_leaf_rv": 21.51,
+        "within_quire_bifolium_share_of_leaf_var_obs": 0.6981,
+        "within_quire_bifolium_share_null": 0.4557,
+        "within_quire_bifolium_perm_p": 0.10645,
+        "n_conjoint_leaf_pairs": 5,
+        "conjoint_raw_r": 0.5607,
+        "conjoint_raw_p": 0.32553,
+        "conjoint_quire_demeaned_r": 0.5607,
+        "conjoint_quire_demeaned_p": 0.32553,
+        "n_same_leaf_rv_pairs": 9,
+        "same_leaf_rv_r": 0.6418,
+        "same_leaf_rv_p": 0.062402,
+        "wq_norm_pct_bifolium": 54.79,
+        "wq_norm_pct_leaf_in_bif": 23.7,
+        "wq_norm_pct_rv_in_leaf": 21.51
+      },
+      "HerbalB_All": {
+        "n_folios": 32,
+        "n_quires": 6,
+        "n_bifolia": 8,
+        "n_leaves": 16,
+        "pct_between_quire": 66.82,
+        "pct_within_quire_between_bifolium": 3.52,
+        "pct_within_bifolium_between_leaf": 18.43,
+        "pct_within_leaf_rv": 11.23,
+        "within_quire_bifolium_share_of_leaf_var_obs": 0.1604,
+        "within_quire_bifolium_share_null": 0.1997,
+        "within_quire_bifolium_perm_p": 0.47176,
+        "n_conjoint_leaf_pairs": 8,
+        "conjoint_raw_r": 0.8764,
+        "conjoint_raw_p": 0.0042898,
+        "conjoint_quire_demeaned_r": -0.357,
+        "conjoint_quire_demeaned_p": 0.38533,
+        "n_same_leaf_rv_pairs": 13,
+        "same_leaf_rv_r": 0.8187,
+        "same_leaf_rv_p": 0.00061996,
+        "wq_norm_pct_bifolium": 10.61,
+        "wq_norm_pct_leaf_in_bif": 55.55,
+        "wq_norm_pct_rv_in_leaf": 33.85
+      },
+      "HerbalB_Hand2": {
+        "n_folios": 20,
+        "n_quires": 4,
+        "n_bifolia": 5,
+        "n_leaves": 10,
+        "pct_between_quire": 63.89,
+        "pct_within_quire_between_bifolium": 2.41,
+        "pct_within_bifolium_between_leaf": 23.36,
+        "pct_within_leaf_rv": 10.33,
+        "within_quire_bifolium_share_of_leaf_var_obs": 0.0936,
+        "within_quire_bifolium_share_null": 0.0876,
+        "within_quire_bifolium_perm_p": 0.29785,
+        "n_conjoint_leaf_pairs": 5,
+        "conjoint_raw_r": 0.8551,
+        "conjoint_raw_p": 0.064736,
+        "conjoint_quire_demeaned_r": -0.5445,
+        "conjoint_quire_demeaned_p": 0.34266,
+        "n_same_leaf_rv_pairs": 10,
+        "same_leaf_rv_r": 0.8036,
+        "same_leaf_rv_p": 0.0050983,
+        "wq_norm_pct_bifolium": 6.68,
+        "wq_norm_pct_leaf_in_bif": 64.71,
+        "wq_norm_pct_rv_in_leaf": 28.61
+      }
+    },
+    "Left18_IndepAR1": {
+      "Stars_Q20": {
+        "n_folios": 23,
+        "n_quires": 1,
+        "n_bifolia": 6,
+        "n_leaves": 12,
+        "pct_between_quire": 0.0,
+        "pct_within_quire_between_bifolium": 15.2,
+        "pct_within_bifolium_between_leaf": 55.18,
+        "pct_within_leaf_rv": 29.62,
+        "within_quire_bifolium_share_of_leaf_var_obs": 0.216,
+        "within_quire_bifolium_share_null": 0.4656,
+        "within_quire_bifolium_perm_p": 0.87106,
+        "n_conjoint_leaf_pairs": 6,
+        "conjoint_raw_r": -0.7447,
+        "conjoint_raw_p": 0.089479,
+        "conjoint_quire_demeaned_r": -0.7447,
+        "conjoint_quire_demeaned_p": 0.089479,
+        "n_same_leaf_rv_pairs": 11,
+        "same_leaf_rv_r": 0.4359,
+        "same_leaf_rv_p": 0.18022,
+        "wq_norm_pct_bifolium": 15.2,
+        "wq_norm_pct_leaf_in_bif": 55.18,
+        "wq_norm_pct_rv_in_leaf": 29.62
+      },
+      "Balneo_Q13": {
+        "n_folios": 19,
+        "n_quires": 1,
+        "n_bifolia": 5,
+        "n_leaves": 10,
+        "pct_between_quire": 0.0,
+        "pct_within_quire_between_bifolium": 15.75,
+        "pct_within_bifolium_between_leaf": 33.98,
+        "pct_within_leaf_rv": 50.27,
+        "within_quire_bifolium_share_of_leaf_var_obs": 0.3167,
+        "within_quire_bifolium_share_null": 0.4286,
+        "within_quire_bifolium_perm_p": 0.66617,
+        "n_conjoint_leaf_pairs": 5,
+        "conjoint_raw_r": -0.4026,
+        "conjoint_raw_p": 0.50155,
+        "conjoint_quire_demeaned_r": -0.4026,
+        "conjoint_quire_demeaned_p": 0.50155,
+        "n_same_leaf_rv_pairs": 9,
+        "same_leaf_rv_r": -0.0416,
+        "same_leaf_rv_p": 0.91535,
+        "wq_norm_pct_bifolium": 15.75,
+        "wq_norm_pct_leaf_in_bif": 33.98,
+        "wq_norm_pct_rv_in_leaf": 50.27
+      },
+      "HerbalB_All": {
+        "n_folios": 32,
+        "n_quires": 6,
+        "n_bifolia": 8,
+        "n_leaves": 16,
+        "pct_between_quire": 6.13,
+        "pct_within_quire_between_bifolium": 2.16,
+        "pct_within_bifolium_between_leaf": 60.71,
+        "pct_within_leaf_rv": 31.0,
+        "within_quire_bifolium_share_of_leaf_var_obs": 0.0343,
+        "within_quire_bifolium_share_null": 0.3112,
+        "within_quire_bifolium_perm_p": 0.91254,
+        "n_conjoint_leaf_pairs": 8,
+        "conjoint_raw_r": -0.7334,
+        "conjoint_raw_p": 0.038411,
+        "conjoint_quire_demeaned_r": -0.9311,
+        "conjoint_quire_demeaned_p": 0.00077528,
+        "n_same_leaf_rv_pairs": 13,
+        "same_leaf_rv_r": 0.4543,
+        "same_leaf_rv_p": 0.1189,
+        "wq_norm_pct_bifolium": 2.3,
+        "wq_norm_pct_leaf_in_bif": 64.67,
+        "wq_norm_pct_rv_in_leaf": 33.02
+      },
+      "HerbalB_Hand2": {
+        "n_folios": 20,
+        "n_quires": 4,
+        "n_bifolia": 5,
+        "n_leaves": 10,
+        "pct_between_quire": 2.99,
+        "pct_within_quire_between_bifolium": 0.31,
+        "pct_within_bifolium_between_leaf": 37.44,
+        "pct_within_leaf_rv": 59.27,
+        "within_quire_bifolium_share_of_leaf_var_obs": 0.0082,
+        "within_quire_bifolium_share_null": 0.0875,
+        "within_quire_bifolium_perm_p": 1.0,
+        "n_conjoint_leaf_pairs": 5,
+        "conjoint_raw_r": -0.8806,
+        "conjoint_raw_p": 0.048611,
+        "conjoint_quire_demeaned_r": -0.986,
+        "conjoint_quire_demeaned_p": 0.0019945,
+        "n_same_leaf_rv_pairs": 10,
+        "same_leaf_rv_r": -0.1868,
+        "same_leaf_rv_p": 0.6054,
+        "wq_norm_pct_bifolium": 0.32,
+        "wq_norm_pct_leaf_in_bif": 38.59,
+        "wq_norm_pct_rv_in_leaf": 61.09
+      }
+    }
+  },
+  "part_b_shared_multi_scribe_quires": {
+    "shared_quires": {
+      "Quire_F": {
+        "n_folios": 8,
+        "sections": [
+          "H"
+        ],
+        "same_polarity_across_hands": true,
+        "by_hand": {
+          "Hand_2": {
+            "n_folios": 4,
+            "folios": [
+              "f43r",
+              "f43v",
+              "f46r",
+              "f46v"
+            ],
+            "r18_zodiac_mean": -0.0397,
+            "r18_zodiac_sd": 0.0252,
+            "polarity": "Winter(-)"
+          },
+          "Hand_5": {
+            "n_folios": 4,
+            "folios": [
+              "f41r",
+              "f41v",
+              "f48r",
+              "f48v"
+            ],
+            "r18_zodiac_mean": -0.0742,
+            "r18_zodiac_sd": 0.0507,
+            "polarity": "Winter(-)"
+          }
+        }
+      },
+      "Quire_T": {
+        "n_folios": 23,
+        "sections": [
+          "S"
+        ],
+        "same_polarity_across_hands": true,
+        "by_hand": {
+          "Hand_3": {
+            "n_folios": 22,
+            "folios": [
+              "f103r",
+              "f103v",
+              "f104r",
+              "f104v",
+              "f105r",
+              "f105v",
+              "f106r",
+              "f106v",
+              "f107r",
+              "f107v",
+              "f108r",
+              "f108v",
+              "f111r",
+              "f111v",
+              "f112r",
+              "f112v",
+              "f113r",
+              "f113v",
+              "f114r",
+              "f114v",
+              "f115v",
+              "f116r"
+            ],
+            "r18_zodiac_mean": 0.0197,
+            "r18_zodiac_sd": 0.0405,
+            "polarity": "Summer(+)"
+          },
+          "Hand_@": {
+            "n_folios": 1,
+            "folios": [
+              "f115r"
+            ],
+            "r18_zodiac_mean": 0.0169,
+            "r18_zodiac_sd": 0.0,
+            "polarity": "Summer(+)"
+          }
+        }
+      }
+    },
+    "herbalB_quire_vs_scribe_pair_contrast": {
+      "within_quire_diff_scribe": {
+        "n_pairs": 16,
+        "mean_abs_diff": 0.0503
+      },
+      "cross_quire_same_scribe": {
+        "n_pairs": 152,
+        "mean_abs_diff": 0.0697
+      },
+      "within_quire_same_scribe": {
+        "n_pairs": 68,
+        "mean_abs_diff": 0.0394
+      },
+      "cross_quire_diff_scribe": {
+        "n_pairs": 260,
+        "mean_abs_diff": 0.0722
+      },
+      "obs_diff_withinQ_diffScribe_minus_crossQ_sameScribe": -0.0194,
+      "mw_p_within_quire_diff_scribe_lt_cross_quire_same_scribe": 0.038849,
+      "quire_label_perm_folio_5000x_p": 0.00079984,
+      "quire_label_perm_leaf_block_5000x_p": 0.0474,
+      "n_herbalB_leaves": 16,
+      "herbalB_quire_hand_counts": {
+        "QD_H2": 4,
+        "QE_H2": 8,
+        "QF_H2": 4,
+        "QF_H5": 4,
+        "QG_H2": 4,
+        "QH_H5": 2,
+        "QQ_H3": 6
+      }
+    }
+  }
+}

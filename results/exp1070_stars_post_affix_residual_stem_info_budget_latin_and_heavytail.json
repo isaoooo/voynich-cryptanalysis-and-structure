@@ -1,0 +1,281 @@
+{
+  "experiment": "Exp1070",
+  "title": "Stars Post-Affix Residual Stem Information Budget vs Latin Recipes & Heavy-Tail Ablation",
+  "part_a_stem_info_budget_vs_latin": {
+    "MS408_Stars": {
+      "n_leaves": 11,
+      "n_paras": 277,
+      "mi_budget": {
+        "All_Stems": {
+          "n_tokens": 10291,
+          "n_types": 1170,
+          "leaf_mi_obs_bits": 0.6297,
+          "leaf_mi_excess_bits": 0.1175,
+          "leaf_mi_z": 31.21,
+          "para_within_leaf_mi_obs_bits": 1.6715,
+          "para_within_leaf_mi_excess_bits": 0.0771,
+          "para_within_leaf_mi_z": 11.56
+        },
+        "Top50_Stems": {
+          "n_tokens": 7697,
+          "n_types": 50,
+          "leaf_mi_obs_bits": 0.1602,
+          "leaf_mi_excess_bits": 0.1113,
+          "leaf_mi_z": 39.4,
+          "para_within_leaf_mi_obs_bits": 0.8823,
+          "para_within_leaf_mi_excess_bits": 0.0767,
+          "para_within_leaf_mi_z": 10.22
+        },
+        "Drop_e_49": {
+          "n_tokens": 6608,
+          "n_types": 49,
+          "leaf_mi_obs_bits": 0.1558,
+          "leaf_mi_excess_bits": 0.1001,
+          "leaf_mi_z": 27.32,
+          "para_within_leaf_mi_obs_bits": 0.978,
+          "para_within_leaf_mi_excess_bits": 0.0714,
+          "para_within_leaf_mi_z": 8.7
+        },
+        "Rare_51plus": {
+          "n_tokens": 2594,
+          "n_types": 1120,
+          "leaf_mi_obs_bits": 1.9755,
+          "leaf_mi_excess_bits": 0.0987,
+          "leaf_mi_z": 9.14,
+          "para_within_leaf_mi_obs_bits": 3.9274,
+          "para_within_leaf_mi_excess_bits": 0.0258,
+          "para_within_leaf_mi_z": 4.85
+        }
+      },
+      "post_affix_50d_leaf_r2": {
+        "raw_leaf_r2": 0.1947,
+        "raw_leaf_r2_excess": 0.1584,
+        "raw_perm_p": 0.000999,
+        "post_36affix_leaf_r2": 0.0492,
+        "post_36affix_leaf_r2_excess": 0.0128,
+        "post_36affix_perm_p": 0.005994,
+        "retention_pct": 8.1
+      }
+    },
+    "Latin_Celsus": {
+      "n_leaves": 11,
+      "n_paras": 277,
+      "mi_budget": {
+        "All_Stems": {
+          "n_tokens": 10291,
+          "n_types": 2578,
+          "leaf_mi_obs_bits": 1.3343,
+          "leaf_mi_excess_bits": 0.181,
+          "leaf_mi_z": 37.87,
+          "para_within_leaf_mi_obs_bits": 2.7885,
+          "para_within_leaf_mi_excess_bits": 0.0574,
+          "para_within_leaf_mi_z": 9.7
+        },
+        "Top50_Stems": {
+          "n_tokens": 4334,
+          "n_types": 49,
+          "leaf_mi_obs_bits": 0.1803,
+          "leaf_mi_excess_bits": 0.0935,
+          "leaf_mi_z": 17.91,
+          "para_within_leaf_mi_obs_bits": 1.2907,
+          "para_within_leaf_mi_excess_bits": 0.084,
+          "para_within_leaf_mi_z": 8.37
+        },
+        "Drop_e_49": {
+          "n_tokens": 3724,
+          "n_types": 48,
+          "leaf_mi_obs_bits": 0.2059,
+          "leaf_mi_excess_bits": 0.1066,
+          "leaf_mi_z": 17.36,
+          "para_within_leaf_mi_obs_bits": 1.4322,
+          "para_within_leaf_mi_excess_bits": 0.09,
+          "para_within_leaf_mi_z": 7.83
+        },
+        "Rare_51plus": {
+          "n_tokens": 5957,
+          "n_types": 2529,
+          "leaf_mi_obs_bits": 2.1698,
+          "leaf_mi_excess_bits": 0.2428,
+          "leaf_mi_z": 32.95,
+          "para_within_leaf_mi_obs_bits": 3.8466,
+          "para_within_leaf_mi_excess_bits": 0.0349,
+          "para_within_leaf_mi_z": 8.98
+        }
+      },
+      "post_affix_50d_leaf_r2": {
+        "raw_leaf_r2": 0.0706,
+        "raw_leaf_r2_excess": 0.0342,
+        "raw_perm_p": 0.000999,
+        "post_36affix_leaf_r2": 0.0522,
+        "post_36affix_leaf_r2_excess": 0.0161,
+        "post_36affix_perm_p": 0.000999,
+        "retention_pct": 47.1
+      }
+    },
+    "Latin_Apicius": {
+      "n_leaves": 3,
+      "n_paras": 77,
+      "mi_budget": {
+        "All_Stems": {
+          "n_tokens": 2671,
+          "n_types": 822,
+          "leaf_mi_obs_bits": 0.7186,
+          "leaf_mi_excess_bits": 0.2106,
+          "leaf_mi_z": 23.6,
+          "para_within_leaf_mi_obs_bits": 2.7886,
+          "para_within_leaf_mi_excess_bits": 0.1307,
+          "para_within_leaf_mi_z": 12.34
+        },
+        "Top50_Stems": {
+          "n_tokens": 1274,
+          "n_types": 50,
+          "leaf_mi_obs_bits": 0.299,
+          "leaf_mi_excess_bits": 0.2405,
+          "leaf_mi_z": 28.9,
+          "para_within_leaf_mi_obs_bits": 1.4014,
+          "para_within_leaf_mi_excess_bits": 0.1309,
+          "para_within_leaf_mi_z": 6.6
+        },
+        "Drop_e_49": {
+          "n_tokens": 1024,
+          "n_types": 49,
+          "leaf_mi_obs_bits": 0.36,
+          "leaf_mi_excess_bits": 0.2887,
+          "leaf_mi_z": 29.66,
+          "para_within_leaf_mi_obs_bits": 1.677,
+          "para_within_leaf_mi_excess_bits": 0.158,
+          "para_within_leaf_mi_z": 7.65
+        },
+        "Rare_51plus": {
+          "n_tokens": 1397,
+          "n_types": 772,
+          "leaf_mi_obs_bits": 1.0946,
+          "leaf_mi_excess_bits": 0.1853,
+          "leaf_mi_z": 13.18,
+          "para_within_leaf_mi_obs_bits": 4.0013,
+          "para_within_leaf_mi_excess_bits": 0.13,
+          "para_within_leaf_mi_z": 17.86
+        }
+      },
+      "post_affix_50d_leaf_r2": {
+        "raw_leaf_r2": 0.0976,
+        "raw_leaf_r2_excess": 0.0712,
+        "raw_perm_p": 0.000999,
+        "post_36affix_leaf_r2": 0.0235,
+        "post_36affix_leaf_r2_excess": -0.0028,
+        "post_36affix_perm_p": 0.63536,
+        "retention_pct": -3.9
+      }
+    }
+  },
+  "part_b_heavy_tail_ablation": {
+    "S0_Raw_Drop_e_49": {
+      "excess_kurtosis": {
+        "obs": 1.5995,
+        "null": -0.0333,
+        "z": 5.52,
+        "p_two": 0.00049975
+      },
+      "step_abs_cv": {
+        "obs": 0.8577,
+        "null": 0.7525,
+        "z": 3.07,
+        "p_two": 0.0029985
+      },
+      "top10_energy": {
+        "obs": 0.5211,
+        "null": 0.4295,
+        "z": 3.59,
+        "p_two": 0.0009995
+      },
+      "time_reversal": {
+        "obs": -0.0,
+        "null": 0.0004,
+        "z": -0.0,
+        "p_two": 0.9985
+      },
+      "skewness": -0.3813
+    },
+    "S1_Affix_Residualized": {
+      "excess_kurtosis": {
+        "obs": 1.3024,
+        "null": -0.0261,
+        "z": 4.36,
+        "p_two": 0.0009995
+      },
+      "step_abs_cv": {
+        "obs": 0.7756,
+        "null": 0.7532,
+        "z": 0.65,
+        "p_two": 0.52774
+      },
+      "top10_energy": {
+        "obs": 0.4726,
+        "null": 0.4299,
+        "z": 1.59,
+        "p_two": 0.11044
+      },
+      "time_reversal": {
+        "obs": -0.0,
+        "null": -0.0021,
+        "z": 0.02,
+        "p_two": 0.98351
+      },
+      "skewness": -0.3478
+    },
+    "S2_ParaLen_VarStabilized": {
+      "excess_kurtosis": {
+        "obs": 0.9212,
+        "null": -0.0177,
+        "z": 3.15,
+        "p_two": 0.009995
+      },
+      "step_abs_cv": {
+        "obs": 0.8538,
+        "null": 0.7538,
+        "z": 2.87,
+        "p_two": 0.0064968
+      },
+      "top10_energy": {
+        "obs": 0.4987,
+        "null": 0.4308,
+        "z": 2.59,
+        "p_two": 0.012994
+      },
+      "time_reversal": {
+        "obs": -0.0081,
+        "null": 0.0029,
+        "z": -0.11,
+        "p_two": 0.91504
+      },
+      "skewness": -0.3641
+    },
+    "S3_Joint_Affix_And_LenStd": {
+      "excess_kurtosis": {
+        "obs": 0.8264,
+        "null": -0.0349,
+        "z": 2.79,
+        "p_two": 0.013493
+      },
+      "step_abs_cv": {
+        "obs": 0.7734,
+        "null": 0.7519,
+        "z": 0.61,
+        "p_two": 0.54523
+      },
+      "top10_energy": {
+        "obs": 0.4598,
+        "null": 0.4291,
+        "z": 1.15,
+        "p_two": 0.24788
+      },
+      "time_reversal": {
+        "obs": -0.0046,
+        "null": 0.0007,
+        "z": -0.04,
+        "p_two": 0.96402
+      },
+      "skewness": -0.3439
+    }
+  }
+}

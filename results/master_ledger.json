@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1069,
+  "n_experiments_indexed": 1072,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -29840,6 +29840,113 @@
           "role": "null_control",
           "raw_p": 0.26973,
           "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1070,
+      "exp_id": "Exp1070",
+      "script": "src/exp1070_stars_post_affix_residual_stem_info_budget_latin_and_heavytail.py",
+      "result_json": "results/exp1070_stars_post_affix_residual_stem_info_budget_latin_and_heavytail.json",
+      "figure": "Fig. 343",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Stars Post-Affix Residual Stem Information Budget vs Latin Recipes & Heavy-Tail Ablation",
+      "headline": "Exp1070 (Layer-4 Pivot — Stars Post-Affix Residual Stem Information Budget vs Latin Recipes & Heavy-Tail Confound Audit)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1070_stars_post_36affix_50d_leaf_r2_perm",
+          "role": "positive_claim",
+          "raw_p": 0.005994,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1070_celsus_post_36affix_50d_leaf_r2_perm",
+          "role": "positive_claim",
+          "raw_p": 0.000999,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1070_drop_e_joint_stepcv_null",
+          "role": "null_control",
+          "raw_p": 0.54523,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1071,
+      "exp_id": "Exp1071",
+      "script": "src/exp1071_currierB_3section_within_quire_3tier_variance_r18_l18_and_shared_quire.py",
+      "result_json": "results/exp1071_currierB_3section_within_quire_3tier_variance_r18_l18_and_shared_quire.json",
+      "figure": "Fig. 343",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "null",
+      "status_reason": "Primary positive claim(s) did not survive BH-FDR < 0.05 (0/1)",
+      "title": "Currier-B 3-Section Within-Quire 3-Tier Variance (Right-18 & Left-18) & Multi-Scribe Shared-Quire Test",
+      "headline": "Exp1071 (Layer-4 Pivot — Currier B 3-Section Within-Quire 3-Tier Variance Decomposition [Right-18 ZodiacSummer & Left-18 IndepAR1] & Shared Multi-Scribe Quire Polarity Test)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1071_herbalB_quire_label_perm_leaf_block",
+          "role": "positive_claim",
+          "raw_p": 0.0474,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1071_stars_q20_r18_bifolium_in_quire_null",
+          "role": "null_control",
+          "raw_p": 0.52374,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1071_balneo_q13_r18_bifolium_in_quire_null",
+          "role": "null_control",
+          "raw_p": 0.10645,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1072,
+      "exp_id": "Exp1072",
+      "script": "src/exp1072_herbalA_true_physical_unit_bifolium_4p_vs_same_leaf_2p_all_spaces.py",
+      "result_json": "results/exp1072_herbalA_true_physical_unit_bifolium_4p_vs_same_leaf_2p_all_spaces.json",
+      "figure": "Fig. 343",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Herbal-A True Physical Lock Unit — Conjoint Bifolium (4p) vs Same-Leaf R/V (2p) Across All 4 Spaces & Confounds",
+      "headline": "Exp1072 (Layer-4 Pivot — Overfitting-Guarded Test of Herbal-A's True Physical Lock Unit Conjoint Bifolium [4-page sheet] vs Same-Leaf Recto/Verso [2-page leaf] Across All 4 Spaces)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1072_herbalA_left18_post_conf_conjoint_gt_bg",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1072_herbalA_all86d_post_conf_conjoint_gt_bg",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1072_herbalA_left18_post_conf_pc1_bif_perm",
+          "role": "positive_claim",
+          "raw_p": 0.000999,
+          "survives_fdr_005": true
         }
       ]
     }

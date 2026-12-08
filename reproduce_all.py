@@ -1085,6 +1085,9 @@ from exp1066_herbalA_bimodal_3dial_anatomy_pharma_transfer_and_visual_quire_audi
 from exp1067_stars_drop_e_49stem_ar1_anatomy_jumps_transfer_and_affix_residual import run_exp1067
 from exp1068_herbalA_orthogonal_r18_scale_variance_decomp_and_confound_audit import run_exp1068
 from exp1069_herbalB_hand2_bimodality_conjoint_bifolium_and_3scribe_quire_map import run_exp1069
+from exp1070_stars_post_affix_residual_stem_info_budget_latin_and_heavytail import run_exp1070
+from exp1071_currierB_3section_within_quire_3tier_variance_r18_l18_and_shared_quire import run_exp1071
+from exp1072_herbalA_true_physical_unit_bifolium_4p_vs_same_leaf_2p_all_spaces import run_exp1072
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2181,6 +2184,9 @@ def main():
     r1067 = run_exp1067()
     r1068 = run_exp1068()
     r1069 = run_exp1069()
+    r1070 = run_exp1070()
+    r1071 = run_exp1071()
+    r1072 = run_exp1072()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3460,6 +3466,9 @@ def main():
             "exp1067_drop_e_resid_49d_lag1_z": r1067["part_b_affix_independence_and_residual"]["residualized_49d_ar1"]["lag1_cos_z"],
             "exp1068_herbalA_5confound_r2": r1068["part_c_confound_audit"]["joint_5confound_r2"],
             "exp1069_hand2_between_quire_pct": r1069["part_b_variance_decomposition"]["hand2_only_20"]["pct_between_quire"],
+            "exp1070_stars_post_36affix_leaf_r2_ret_pct": r1070["part_a_stem_info_budget_vs_latin"]["MS408_Stars"]["post_affix_50d_leaf_r2"]["retention_pct"],
+            "exp1071_herbalB_quire_perm_leaf_p": r1071["part_b_shared_multi_scribe_quires"]["herbalB_quire_vs_scribe_pair_contrast"]["quire_label_perm_leaf_block_5000x_p"],
+            "exp1072_herbalA_left18_post_conf_bif_pct": r1072["part_a_4spaces_raw_vs_post_confound"]["Post_5Confound_Residual"]["Left_18"]["pc1_vd"]["pct_bif_in_q"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

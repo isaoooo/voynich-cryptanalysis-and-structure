@@ -937,6 +937,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1067 = load("exp1067_stars_drop_e_49stem_ar1_anatomy_jumps_transfer_and_affix_residual.json")
     r1068 = load("exp1068_herbalA_orthogonal_r18_scale_variance_decomp_and_confound_audit.json")
     r1069 = load("exp1069_herbalB_hand2_bimodality_conjoint_bifolium_and_3scribe_quire_map.json")
+    r1070 = load("exp1070_stars_post_affix_residual_stem_info_budget_latin_and_heavytail.json")
+    r1071 = load("exp1071_currierB_3section_within_quire_3tier_variance_r18_l18_and_shared_quire.json")
+    r1072 = load("exp1072_herbalA_true_physical_unit_bifolium_4p_vs_same_leaf_2p_all_spaces.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2757,6 +2760,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1069_herbalB_hand2_same_leaf_rv_r", "positive_claim", float(r1069["part_b_variance_decomposition"]["hand2_only_20"]["same_leaf_rv_p"])),
         ("exp1069_herbalB_hand2_bifolium_in_quire_null", "null_control", float(r1069["part_b_variance_decomposition"]["hand2_only_20"]["within_quire_bifolium_perm_p"])),
         ("exp1069_herbalB_hand2_1d_bimodality_boot_null", "null_control", float(r1069["part_a_bimodality"]["hand2_zodiac_summer"]["boot_p_dbic"])),
+        ("exp1070_stars_post_36affix_50d_leaf_r2_perm", "positive_claim", float(r1070["part_a_stem_info_budget_vs_latin"]["MS408_Stars"]["post_affix_50d_leaf_r2"]["post_36affix_perm_p"])),
+        ("exp1070_celsus_post_36affix_50d_leaf_r2_perm", "positive_claim", float(r1070["part_a_stem_info_budget_vs_latin"]["Latin_Celsus"]["post_affix_50d_leaf_r2"]["post_36affix_perm_p"])),
+        ("exp1070_drop_e_joint_stepcv_null", "null_control", float(r1070["part_b_heavy_tail_ablation"]["S3_Joint_Affix_And_LenStd"]["step_abs_cv"]["p_two"])),
+        ("exp1071_herbalB_quire_label_perm_leaf_block", "positive_claim", float(r1071["part_b_shared_multi_scribe_quires"]["herbalB_quire_vs_scribe_pair_contrast"]["quire_label_perm_leaf_block_5000x_p"])),
+        ("exp1071_stars_q20_r18_bifolium_in_quire_null", "null_control", float(r1071["part_a_within_quire_3tier"]["Right18_ZodiacSummer"]["Stars_Q20"]["within_quire_bifolium_perm_p"])),
+        ("exp1071_balneo_q13_r18_bifolium_in_quire_null", "null_control", float(r1071["part_a_within_quire_3tier"]["Right18_ZodiacSummer"]["Balneo_Q13"]["within_quire_bifolium_perm_p"])),
+        ("exp1072_herbalA_left18_post_conf_conjoint_gt_bg", "positive_claim", float(r1072["part_a_4spaces_raw_vs_post_confound"]["Post_5Confound_Residual"]["Left_18"]["p_conjoint_gt_bg"])),
+        ("exp1072_herbalA_all86d_post_conf_conjoint_gt_bg", "positive_claim", float(r1072["part_a_4spaces_raw_vs_post_confound"]["Post_5Confound_Residual"]["All_86D"]["p_conjoint_gt_bg"])),
+        ("exp1072_herbalA_left18_post_conf_pc1_bif_perm", "positive_claim", float(r1072["part_a_4spaces_raw_vs_post_confound"]["Post_5Confound_Residual"]["Left_18"]["pc1_vd"]["p_bif_in_q"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
