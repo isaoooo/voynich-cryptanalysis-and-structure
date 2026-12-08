@@ -1,0 +1,327 @@
+{
+  "experiment": "Exp1097",
+  "title": "Minimal Sufficient 7/7 Human-Executable Spec & Information-Theoretic Plaintext Survival Frontier",
+  "results": {
+    "MS408_StarsQ20_Real": {
+      "scorecard": {
+        "score_out_of_7": 7,
+        "flags": "PPPPPPP",
+        "metrics": {
+          "fp1_stZ": 0.46,
+          "fp1_afZ": 1.67,
+          "fp1_jmp": 1.46,
+          "fp2_rho": 0.015,
+          "fp2_p": 0.8071,
+          "fp3_c2": 1.79,
+          "fp4_resZ": -1.19,
+          "fp4_p": 0.9037,
+          "fp5_h2": 1.765,
+          "fp5_len": 5.27,
+          "fp5_std": 1.8,
+          "fp6_rv_exc": 0.394,
+          "fp6_bif_exc": 0.294,
+          "fp7_wlast_m_pct": 27.48,
+          "fp7_int_m_pct": 0.6,
+          "fp7_mi_ret_pct": 0.0
+        }
+      },
+      "info_survival": null
+    },
+    "Ital_Stage1_5of7_Base": {
+      "scorecard": {
+        "score_out_of_7": 6,
+        "flags": "PPFPPPP",
+        "metrics": {
+          "fp1_stZ": 0.12,
+          "fp1_afZ": 1.01,
+          "fp1_jmp": 0.96,
+          "fp2_rho": -0.068,
+          "fp2_p": 0.28,
+          "fp3_c2": 0.94,
+          "fp4_resZ": -0.17,
+          "fp4_p": 0.5449,
+          "fp5_h2": 1.789,
+          "fp5_len": 4.9,
+          "fp5_std": 1.83,
+          "fp6_rv_exc": 0.141,
+          "fp6_bif_exc": 0.294,
+          "fp7_wlast_m_pct": 26.16,
+          "fp7_int_m_pct": 3.11,
+          "fp7_mi_ret_pct": 5.4
+        }
+      },
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 9.202,
+        "h_cipher_bits": 9.077,
+        "mi_raw_bits": 6.672,
+        "mi_excess_bits": 1.527,
+        "info_survival_raw_pct": 72.5,
+        "info_survival_excess_pct": 16.59,
+        "mean_collision_types_per_cipher": 5.46,
+        "tok_weighted_collision": 13.09,
+        "bayes_word_recovery_pct": 46.18,
+        "bayes_content_recovery_pct": 14.83
+      }
+    },
+    "Ital_Stage2_StrongSeam": {
+      "scorecard": {
+        "score_out_of_7": 5,
+        "flags": "FPFPPPP",
+        "metrics": {
+          "fp1_stZ": 0.15,
+          "fp1_afZ": 0.37,
+          "fp1_jmp": 1.47,
+          "fp2_rho": 0.014,
+          "fp2_p": 0.8298,
+          "fp3_c2": 1.17,
+          "fp4_resZ": -0.68,
+          "fp4_p": 0.7442,
+          "fp5_h2": 1.792,
+          "fp5_len": 4.75,
+          "fp5_std": 1.92,
+          "fp6_rv_exc": 0.234,
+          "fp6_bif_exc": 0.438,
+          "fp7_wlast_m_pct": 27.21,
+          "fp7_int_m_pct": 3.05,
+          "fp7_mi_ret_pct": 0.0
+        }
+      },
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 9.202,
+        "h_cipher_bits": 8.851,
+        "mi_raw_bits": 6.62,
+        "mi_excess_bits": 1.663,
+        "info_survival_raw_pct": 71.93,
+        "info_survival_excess_pct": 18.08,
+        "mean_collision_types_per_cipher": 5.48,
+        "tok_weighted_collision": 14.78,
+        "bayes_word_recovery_pct": 46.13,
+        "bayes_content_recovery_pct": 14.79
+      }
+    },
+    "Ital_Stage3_Full7of7Spec": {
+      "scorecard": {
+        "score_out_of_7": 6,
+        "flags": "FPPPPPP",
+        "metrics": {
+          "fp1_stZ": 0.07,
+          "fp1_afZ": 0.52,
+          "fp1_jmp": 1.39,
+          "fp2_rho": -0.074,
+          "fp2_p": 0.2389,
+          "fp3_c2": 1.81,
+          "fp4_resZ": 1.14,
+          "fp4_p": 0.1163,
+          "fp5_h2": 1.847,
+          "fp5_len": 4.84,
+          "fp5_std": 1.97,
+          "fp6_rv_exc": 0.074,
+          "fp6_bif_exc": 0.349,
+          "fp7_wlast_m_pct": 24.31,
+          "fp7_int_m_pct": 2.65,
+          "fp7_mi_ret_pct": 3.3
+        }
+      },
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 9.202,
+        "h_cipher_bits": 9.157,
+        "mi_raw_bits": 6.886,
+        "mi_excess_bits": 1.641,
+        "info_survival_raw_pct": 74.83,
+        "info_survival_excess_pct": 17.83,
+        "mean_collision_types_per_cipher": 3.86,
+        "tok_weighted_collision": 12.76,
+        "bayes_word_recovery_pct": 50.51,
+        "bayes_content_recovery_pct": 21.96
+      }
+    },
+    "Ital_Stage4_HiCap_500_1to1": {
+      "scorecard": {
+        "score_out_of_7": 3,
+        "flags": "FPFPPFF",
+        "metrics": {
+          "fp1_stZ": -0.45,
+          "fp1_afZ": 0.47,
+          "fp1_jmp": 1.85,
+          "fp2_rho": -0.032,
+          "fp2_p": 0.6099,
+          "fp3_c2": 1.1,
+          "fp4_resZ": -1.5,
+          "fp4_p": 0.9535,
+          "fp5_h2": 1.707,
+          "fp5_len": 5.31,
+          "fp5_std": 1.77,
+          "fp6_rv_exc": -0.107,
+          "fp6_bif_exc": -0.021,
+          "fp7_wlast_m_pct": 6.47,
+          "fp7_int_m_pct": 2.09,
+          "fp7_mi_ret_pct": 95.4
+        }
+      },
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 9.202,
+        "h_cipher_bits": 8.329,
+        "mi_raw_bits": 8.251,
+        "mi_excess_bits": 3.681,
+        "info_survival_raw_pct": 89.66,
+        "info_survival_excess_pct": 40.0,
+        "mean_collision_types_per_cipher": 3.35,
+        "tok_weighted_collision": 4.92,
+        "bayes_word_recovery_pct": 78.23,
+        "bayes_content_recovery_pct": 64.86
+      }
+    },
+    "Lat_Stage1_5of7_Base": {
+      "scorecard": {
+        "score_out_of_7": 5,
+        "flags": "FPPPPFP",
+        "metrics": {
+          "fp1_stZ": 0.31,
+          "fp1_afZ": 1.14,
+          "fp1_jmp": 4.53,
+          "fp2_rho": -0.116,
+          "fp2_p": 0.0639,
+          "fp3_c2": 1.45,
+          "fp4_resZ": 1.73,
+          "fp4_p": 0.0465,
+          "fp5_h2": 1.778,
+          "fp5_len": 5.03,
+          "fp5_std": 1.78,
+          "fp6_rv_exc": 0.013,
+          "fp6_bif_exc": 0.339,
+          "fp7_wlast_m_pct": 28.27,
+          "fp7_int_m_pct": 3.43,
+          "fp7_mi_ret_pct": 0.0
+        }
+      },
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 10.165,
+        "h_cipher_bits": 9.076,
+        "mi_raw_bits": 7.1,
+        "mi_excess_bits": 1.092,
+        "info_survival_raw_pct": 69.85,
+        "info_survival_excess_pct": 10.74,
+        "mean_collision_types_per_cipher": 6.6,
+        "tok_weighted_collision": 16.35,
+        "bayes_word_recovery_pct": 34.6,
+        "bayes_content_recovery_pct": 13.43
+      }
+    },
+    "Lat_Stage2_StrongSeam": {
+      "scorecard": {
+        "score_out_of_7": 5,
+        "flags": "FPFPPPP",
+        "metrics": {
+          "fp1_stZ": 0.24,
+          "fp1_afZ": 0.79,
+          "fp1_jmp": 3.78,
+          "fp2_rho": 0.049,
+          "fp2_p": 0.4343,
+          "fp3_c2": 1.04,
+          "fp4_resZ": 0.76,
+          "fp4_p": 0.2259,
+          "fp5_h2": 1.78,
+          "fp5_len": 4.88,
+          "fp5_std": 1.88,
+          "fp6_rv_exc": 0.08,
+          "fp6_bif_exc": 0.373,
+          "fp7_wlast_m_pct": 28.4,
+          "fp7_int_m_pct": 3.47,
+          "fp7_mi_ret_pct": 7.6
+        }
+      },
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 10.165,
+        "h_cipher_bits": 8.846,
+        "mi_raw_bits": 6.985,
+        "mi_excess_bits": 1.182,
+        "info_survival_raw_pct": 68.72,
+        "info_survival_excess_pct": 11.63,
+        "mean_collision_types_per_cipher": 6.8,
+        "tok_weighted_collision": 19.3,
+        "bayes_word_recovery_pct": 34.06,
+        "bayes_content_recovery_pct": 12.7
+      }
+    },
+    "Lat_Stage3_Full7of7Spec": {
+      "scorecard": {
+        "score_out_of_7": 4,
+        "flags": "FPFPFPP",
+        "metrics": {
+          "fp1_stZ": 0.26,
+          "fp1_afZ": 0.58,
+          "fp1_jmp": 5.67,
+          "fp2_rho": -0.075,
+          "fp2_p": 0.23,
+          "fp3_c2": 3.18,
+          "fp4_resZ": 1.4,
+          "fp4_p": 0.093,
+          "fp5_h2": 1.854,
+          "fp5_len": 5.03,
+          "fp5_std": 1.94,
+          "fp6_rv_exc": 0.118,
+          "fp6_bif_exc": 0.181,
+          "fp7_wlast_m_pct": 28.8,
+          "fp7_int_m_pct": 3.08,
+          "fp7_mi_ret_pct": 0.3
+        }
+      },
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 10.165,
+        "h_cipher_bits": 9.284,
+        "mi_raw_bits": 7.378,
+        "mi_excess_bits": 1.158,
+        "info_survival_raw_pct": 72.58,
+        "info_survival_excess_pct": 11.39,
+        "mean_collision_types_per_cipher": 4.48,
+        "tok_weighted_collision": 15.54,
+        "bayes_word_recovery_pct": 39.57,
+        "bayes_content_recovery_pct": 20.34
+      }
+    },
+    "Lat_Stage4_HiCap_500_1to1": {
+      "scorecard": {
+        "score_out_of_7": 3,
+        "flags": "FPFPPFF",
+        "metrics": {
+          "fp1_stZ": -0.15,
+          "fp1_afZ": 0.84,
+          "fp1_jmp": 1.58,
+          "fp2_rho": -0.101,
+          "fp2_p": 0.1092,
+          "fp3_c2": 0.98,
+          "fp4_resZ": 1.5,
+          "fp4_p": 0.0797,
+          "fp5_h2": 1.784,
+          "fp5_len": 5.29,
+          "fp5_std": 1.8,
+          "fp6_rv_exc": 0.023,
+          "fp6_bif_exc": 0.044,
+          "fp7_wlast_m_pct": 11.89,
+          "fp7_int_m_pct": 2.46,
+          "fp7_mi_ret_pct": 5.8
+        }
+      },
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 10.165,
+        "h_cipher_bits": 8.845,
+        "mi_raw_bits": 8.676,
+        "mi_excess_bits": 2.864,
+        "info_survival_raw_pct": 85.35,
+        "info_survival_excess_pct": 28.18,
+        "mean_collision_types_per_cipher": 4.25,
+        "tok_weighted_collision": 7.85,
+        "bayes_word_recovery_pct": 67.17,
+        "bayes_content_recovery_pct": 55.64
+      }
+    }
+  }
+}

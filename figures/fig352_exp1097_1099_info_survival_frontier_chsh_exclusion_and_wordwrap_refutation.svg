@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 352 — Exp1097-Exp1099: 7-FP Info-Survival Frontier, @Lz/@Ls ch/sh Exclusion, and Simple Word-Wrap Refutation">
+  <title>Fig. 352 — Exp1097-Exp1099: 7-FP Info-Survival Frontier, @Lz/@Ls ch/sh Exclusion, and Simple Word-Wrap Refutation</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 352 — 7-FP Info Frontier (Exp1097), @Lz/@Ls ch/sh Control (Exp1098) &amp; Word-Wrap Refutation (Exp1099)</text>
+  <text x="28" y="53" class="note">Approaching 7/7 forces 11-18% plaintext MI survival; @Lz/@Ls survives ch/sh removal (rho=-0.77); simple greedy word-wrap is refuted at Post-&lt;-&gt;.</text>
+  <rect x="24" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="92" class="subtitle">A. 7-FP vs Info Survival (Exp1097)</text>
+  <text x="38" y="110" class="note">Score/7 vs Excess MI% &amp; Content Ceiling</text>
+  <text x="126.0" y="142" text-anchor="end" class="axis" style="font-size:8.2px">Ital Stg1 (6/7)</text>
+  <rect x="132.0" y="132" width="43.1" height="12" rx="2.5" fill="#0ea5e9"/>
+  <text x="179.1" y="142" class="val" style="font-size:8.0px">MI=16.6% C=15%</text>
+  <text x="126.0" y="178" text-anchor="end" class="axis" style="font-size:8.2px">Ital Stg3 (6/7)</text>
+  <rect x="132.0" y="168" width="46.4" height="12" rx="2.5" fill="#059669"/>
+  <text x="182.4" y="178" class="val" style="font-size:8.0px">MI=17.8% C=22%</text>
+  <text x="126.0" y="214" text-anchor="end" class="axis" style="font-size:8.2px">Ital HiCap(3/7)</text>
+  <rect x="132.0" y="204" width="104.0" height="12" rx="2.5" fill="#dc2626"/>
+  <text x="240.0" y="214" class="val" style="font-size:8.0px">MI=40.0% C=65%</text>
+  <text x="126.0" y="250" text-anchor="end" class="axis" style="font-size:8.2px">Lat Stg1 (5/7)</text>
+  <rect x="132.0" y="240" width="27.9" height="12" rx="2.5" fill="#38bdf8"/>
+  <text x="163.9" y="250" class="val" style="font-size:8.0px">MI=10.7% C=13%</text>
+  <text x="126.0" y="286" text-anchor="end" class="axis" style="font-size:8.2px">Lat Stg3 (4/7)</text>
+  <rect x="132.0" y="276" width="29.6" height="12" rx="2.5" fill="#10b981"/>
+  <text x="165.6" y="286" class="val" style="font-size:8.0px">MI=11.4% C=20%</text>
+  <text x="126.0" y="322" text-anchor="end" class="axis" style="font-size:8.2px">Lat HiCap (3/7)</text>
+  <rect x="132.0" y="312" width="73.3" height="12" rx="2.5" fill="#ef4444"/>
+  <text x="209.3" y="322" class="val" style="font-size:8.0px">MI=28.2% C=56%</text>
+  <rect x="38" y="366" width="258" height="102" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="48" y="386" class="badge" style="fill:#1e40af">INFO-THEORETIC TRADE-OFF FRONTIER</text>
+  <text x="48" y="404" class="note">• 6/7 Spec: only 17.8% MI survives (Lat 11%),</text>
+  <text x="48" y="420" class="note">  12.8x collision, Bayes content max 22%.</text>
+  <text x="48" y="438" class="note">• High-capacity (65% content recovery)</text>
+  <text x="48" y="454" class="note">  immediately collapses to 3/7 [FPFPPFF].</text>
+  <rect x="322" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="336" y="92" class="subtitle">B. @Lz/@Ls ch/sh Control (Exp1098)</text>
+  <text x="336" y="110" class="note">Folio-Block z &amp; Zodiac Decl |rho|</text>
+  <text x="428.0" y="146" text-anchor="end" class="axis" style="font-size:8.4px">Base All(CurAB)</text>
+  <rect x="434.0" y="136" width="122.3" height="12" rx="2.5" fill="#0284c7"/>
+  <text x="560.3" y="146" class="val" style="font-size:8.4px">z=+5.56</text>
+  <text x="428.0" y="184" text-anchor="end" class="axis" style="font-size:8.4px">Strip ch/sh All</text>
+  <rect x="434.0" y="174" width="90.6" height="12" rx="2.5" fill="#059669"/>
+  <text x="528.6" y="184" class="val" style="font-size:8.4px">z=+4.12</text>
+  <text x="428.0" y="222" text-anchor="end" class="axis" style="font-size:8.4px">Drop ch/sh All</text>
+  <rect x="434.0" y="212" width="77.9" height="12" rx="2.5" fill="#10b981"/>
+  <text x="515.9" y="222" class="val" style="font-size:8.4px">z=+3.54</text>
+  <text x="428.0" y="260" text-anchor="end" class="axis" style="font-size:8.4px">Drop ch/sh Iso</text>
+  <rect x="434.0" y="250" width="80.1" height="12" rx="2.5" fill="#0ea5e9"/>
+  <text x="518.1" y="260" class="val" style="font-size:8.4px">z=+3.64</text>
+  <text x="428.0" y="298" text-anchor="end" class="axis" style="font-size:8.4px">Drop ch/sh Blk</text>
+  <rect x="434.0" y="288" width="94.4" height="12" rx="2.5" fill="#2563eb"/>
+  <text x="532.4" y="298" class="val" style="font-size:8.4px">z=+4.29</text>
+  <rect x="336" y="346" width="258" height="122" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="346" y="366" class="badge" style="fill:#166534">SURVIVES ch/sh REMOVAL INTACT</text>
+  <text x="346" y="384" class="note">• Drop ch/sh tokens (Lz=295, Ls=52):</text>
+  <text x="346" y="400" class="note">  FolioBlk z=+4.29 (p=0.0016), Iso +3.64!</text>
+  <text x="346" y="416" class="note">• Zodiac decl rho strengthens to -0.768</text>
+  <text x="346" y="432" class="note">  (p=0.004) without ch/sh!</text>
+  <text x="346" y="448" class="note">• -m peaks in @Lz iso (17.1%) vs @Ls 0%.</text>
+  <rect x="620" y="68" width="276" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="634" y="92" class="subtitle">C. Word-Wrap Refutation (Exp1099)</text>
+  <text x="634" y="110" class="note">Post-&lt;-&gt; Minus Interior Length (chars)</text>
+  <text x="716" y="146" text-anchor="end" class="axis" style="font-size:8.3px">Real Full MS408</text>
+  <rect x="736.2" y="136" width="7.8" height="12" rx="2.5" fill="#059669"/>
+  <text x="748.0" y="146" class="val" style="font-size:8.3px">-0.09c</text>
+  <text x="716" y="184" text-anchor="end" class="axis" style="font-size:8.3px">Real Herbal-A</text>
+  <rect x="744.0" y="174" width="16.9" height="12" rx="2.5" fill="#10b981"/>
+  <text x="764.9" y="184" class="val" style="font-size:8.3px">+0.19c</text>
+  <text x="716" y="222" text-anchor="end" class="axis" style="font-size:8.3px">Wrap MS408 Sim</text>
+  <rect x="744.0" y="212" width="47.9" height="12" rx="2.5" fill="#dc2626"/>
+  <text x="795.9" y="222" class="val" style="font-size:8.3px">+0.53c</text>
+  <text x="716" y="260" text-anchor="end" class="axis" style="font-size:8.3px">Wrap Latin Sim</text>
+  <rect x="744.0" y="250" width="93.9" height="12" rx="2.5" fill="#ef4444"/>
+  <text x="841.9" y="260" class="val" style="font-size:8.3px">+1.04c</text>
+  <text x="716" y="298" text-anchor="end" class="axis" style="font-size:8.3px">Wrap Ital Sim</text>
+  <rect x="744.0" y="288" width="93.1" height="12" rx="2.5" fill="#f97316"/>
+  <text x="841.1" y="298" class="val" style="font-size:8.3px">+1.03c</text>
+  <rect x="634" y="346" width="248" height="122" rx="6" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="644" y="366" class="badge" style="fill:#991b1b">SIMPLE WORD-WRAP REFUTED (4/4)</text>
+  <text x="644" y="384" class="note">• Wrap predicts huge Post-&lt;-&gt; overflow:</text>
+  <text x="644" y="400" class="note">  +0.53c..+1.04c (p&lt;6e-25); Real = -0.09c!</text>
+  <text x="644" y="416" class="note">• Real Pre-&lt;-&gt; shortens -0.58c (vs -0.04c</text>
+  <text x="644" y="432" class="note">  wrap) &amp; r(span,len)=+0.25 (vs -0.00 wrap)</text>
+  <text x="644" y="448" class="note">-&gt; Active short-word placement confirmed!</text>
+  <text x="28" y="505" class="note">v15.232.0 Summary: 7-FP imposes an 11-18% plaintext MI ceiling; @Lz/@Ls survives ch/sh removal; simple word-wrap is refuted on 4/4 predictions.</text>
+</svg>

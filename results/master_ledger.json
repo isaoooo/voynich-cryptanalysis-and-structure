@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1096,
+  "n_experiments_indexed": 1099,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -30717,6 +30717,93 @@
           "test_id": "exp1096_herbalA_left_span_px_vs_word_len",
           "role": "positive_claim",
           "raw_p": 0.0063987,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1097,
+      "exp_id": "Exp1097",
+      "script": "src/exp1097_seven_fp_minimal_sufficient_spec_and_plaintext_information_survival.py",
+      "result_json": "results/exp1097_seven_fp_minimal_sufficient_spec_and_plaintext_information_survival.json",
+      "figure": "Fig. 352",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Minimal Sufficient 7/7 Human-Executable Spec & Information-Theoretic Plaintext Survival Frontier",
+      "headline": "Exp1097 (Layer-4 Decisive Information-Theoretic Frontier — Minimal Sufficient 7/7 Human-Executable Spec & Plaintext Information Survival Ratio I(Plain;Cipher)/H(Plain))",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1098,
+      "exp_id": "Exp1098",
+      "script": "src/exp1098_lz_vs_ls_ch_sh_exclusion_and_amp_lz_m_end_position_audit.py",
+      "result_json": "results/exp1098_lz_vs_ls_ch_sh_exclusion_and_amp_lz_m_end_position_audit.json",
+      "figure": "Fig. 352",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Dissecting @Lz vs @Ls: `ch`/`sh` Exclusion Audit & `&Lz` Ring-Final `-m` Position Check",
+      "headline": "Exp1098 (Layer-4 Direct Confound Elimination — @Lz vs @Ls `ch`/`sh` Exclusion Audit & `&Lz` Ring-Final `-m` Position Check)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1098_lz_vs_ls_drop_chsh_folio_block",
+          "role": "positive_claim",
+          "raw_p": 0.0015997,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1098_lz_vs_ls_drop_chsh_zodiac_decl",
+          "role": "positive_claim",
+          "raw_p": 0.0038,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1098_amp_lz_m_multi_final_vs_nonfinal_null",
+          "role": "null_control",
+          "raw_p": 0.32124,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1099,
+      "exp_id": "Exp1099",
+      "script": "src/exp1099_pre_and_post_gap_wordwrap_simulation_showdown.py",
+      "result_json": "results/exp1099_pre_and_post_gap_wordwrap_simulation_showdown.json",
+      "figure": "Fig. 352",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Simple Word-Wrap vs On-the-Fly Short-Word Selection at <-> Barriers (Pre/Post-<-> & Greedy Wrap Simulation)",
+      "headline": "Exp1099 (Layer-4 Direct Decision — Simple Word-Wrap [Verbatim Copying] vs On-the-Fly Short-Word Selection/Editing at <-> Illustration Barriers)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1099_real_full_pre_gap_shortening",
+          "role": "positive_claim",
+          "raw_p": 3.4642e-16,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1099_real_full_post_gap_overflow_null",
+          "role": "null_control",
+          "raw_p": 0.11099,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1099_sim_wordwrap_ms408_post_overflow",
+          "role": "positive_claim",
+          "raw_p": 5.8785e-25,
           "survives_fdr_005": true
         }
       ]

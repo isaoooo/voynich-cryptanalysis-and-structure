@@ -1,0 +1,133 @@
+{
+  "experiment": "Exp1099",
+  "title": "Simple Word-Wrap vs On-the-Fly Short-Word Selection at <-> Barriers (Pre/Post-<-> & Greedy Wrap Simulation)",
+  "part1_real_ms408_positions": {
+    "full_ivtff": {
+      "pre_gap": {
+        "n": 614,
+        "mean_len": 4.366,
+        "short_le4_pct": 53.91,
+        "long_ge7_pct": 14.66,
+        "reg_att_ge1_pct": 78.01
+      },
+      "post_gap": {
+        "n": 614,
+        "mean_len": 4.862,
+        "short_le4_pct": 40.72,
+        "long_ge7_pct": 15.8,
+        "reg_att_ge1_pct": 78.83
+      },
+      "next_line_w0": {
+        "n": 591,
+        "mean_len": 5.1,
+        "short_le4_pct": 34.01,
+        "long_ge7_pct": 19.29,
+        "reg_att_ge1_pct": 73.43
+      },
+      "normal_w0": {
+        "n": 3289,
+        "mean_len": 5.377,
+        "short_le4_pct": 27.33,
+        "long_ge7_pct": 24.48,
+        "reg_att_ge1_pct": 69.08
+      },
+      "interior": {
+        "n": 22917,
+        "mean_len": 4.949,
+        "short_le4_pct": 36.64,
+        "long_ge7_pct": 17.84,
+        "reg_att_ge1_pct": 87.87
+      },
+      "delta_pre_minus_int": -0.583,
+      "delta_post_minus_int": -0.087,
+      "p_mw_pre_vs_int": 3.4642e-16,
+      "p_mw_post_vs_int": 0.11099,
+      "p_mw_post_vs_pre": 4.9313e-07,
+      "p_mw_post_vs_norm_w0": 3.651e-11
+    },
+    "herbalA_scribe1": {
+      "pre_gap": {
+        "n": 352,
+        "mean_len": 4.284,
+        "short_le4_pct": 54.83,
+        "long_ge7_pct": 13.64,
+        "reg_att_ge1_pct": 78.41
+      },
+      "post_gap": {
+        "n": 352,
+        "mean_len": 4.75,
+        "short_le4_pct": 46.31,
+        "long_ge7_pct": 15.06,
+        "reg_att_ge1_pct": 78.41
+      },
+      "next_line_w0": {
+        "n": 348,
+        "mean_len": 5.095,
+        "short_le4_pct": 35.63,
+        "long_ge7_pct": 20.4,
+        "reg_att_ge1_pct": 73.28
+      },
+      "normal_w0": {
+        "n": 702,
+        "mean_len": 5.147,
+        "short_le4_pct": 32.62,
+        "long_ge7_pct": 20.51,
+        "reg_att_ge1_pct": 70.37
+      },
+      "interior": {
+        "n": 3013,
+        "mean_len": 4.562,
+        "short_le4_pct": 48.39,
+        "long_ge7_pct": 12.84,
+        "reg_att_ge1_pct": 85.03
+      },
+      "delta_pre_minus_int": -0.278,
+      "delta_post_minus_int": 0.188,
+      "p_mw_pre_vs_int": 0.001659,
+      "p_mw_post_vs_int": 0.091302,
+      "p_mw_post_vs_pre": 0.00039273,
+      "p_mw_post_vs_norm_w0": 0.00038472
+    }
+  },
+  "part2_greedy_wordwrap_simulations": {
+    "Sim_WordWrap_MS408_HerbalA": {
+      "n_sim_gaps": 1760,
+      "mean_pre_len": 4.527,
+      "mean_post_len": 5.094,
+      "mean_int_len": 4.562,
+      "delta_pre_minus_int": -0.036,
+      "delta_post_minus_int": 0.532,
+      "p_mw_pre_vs_int": 0.42147,
+      "p_mw_post_vs_int": 5.8785e-25,
+      "r_box_cap_vs_pre_len": -0.0008,
+      "reg_att_diff_vs_lenmatch_pp": -0.68,
+      "post_long_ge7_pct": 18.3
+    },
+    "Sim_WordWrap_Latin_Celsus": {
+      "n_sim_gaps": 1760,
+      "mean_pre_len": 5.643,
+      "mean_post_len": 6.721,
+      "mean_int_len": 5.678,
+      "delta_pre_minus_int": -0.036,
+      "delta_post_minus_int": 1.043,
+      "p_mw_pre_vs_int": 0.51446,
+      "p_mw_post_vs_int": 1.101e-48,
+      "r_box_cap_vs_pre_len": -0.0726,
+      "reg_att_diff_vs_lenmatch_pp": 0.0,
+      "post_long_ge7_pct": 49.49
+    },
+    "Sim_WordWrap_Old_Italian": {
+      "n_sim_gaps": 1760,
+      "mean_pre_len": 3.721,
+      "mean_post_len": 4.905,
+      "mean_int_len": 3.871,
+      "delta_pre_minus_int": -0.15,
+      "delta_post_minus_int": 1.035,
+      "p_mw_pre_vs_int": 0.031472,
+      "p_mw_post_vs_int": 8.6302e-68,
+      "r_box_cap_vs_pre_len": -0.0246,
+      "reg_att_diff_vs_lenmatch_pp": 0.0,
+      "post_long_ge7_pct": 25.4
+    }
+  }
+}

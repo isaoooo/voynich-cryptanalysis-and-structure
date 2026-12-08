@@ -964,6 +964,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1094 = load("exp1094_lz_vs_ls_tag_confound_folio_block_lofo_and_bigram_drivers.json")
     r1095 = load("exp1095_seven_fingerprint_hard_scorecard_and_15c_human_encoders.json")
     r1096 = load("exp1096_herbalA_pre_gap_truncation_vs_regular_short_words_and_contour_dist.json")
+    r1097 = load("exp1097_seven_fp_minimal_sufficient_spec_and_plaintext_information_survival.json")
+    r1098 = load("exp1098_lz_vs_ls_ch_sh_exclusion_and_amp_lz_m_end_position_audit.json")
+    r1099 = load("exp1099_pre_and_post_gap_wordwrap_simulation_showdown.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2851,6 +2854,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1094_top_ch_bigram_ls_vs_lz", "positive_claim", float(r1094["part3_consonant_bigram_drivers"]["top_12_bigrams"][0]["p_fisher"])),
         ("exp1096_herbalA_pre_gap_trunc_prefix_vs_lm_null", "null_control", float(r1096["part1_truncation_vs_regular_short_word"]["herbalA_scribe1"]["p_fisher_trunc_prefix_vs_lm"])),
         ("exp1096_herbalA_left_span_px_vs_word_len", "positive_claim", float(r1096["part2_herbalA_raw_image_contour_distance"]["correlations"]["left_span_px_vs_word_len"]["p"])),
+        ("exp1098_lz_vs_ls_drop_chsh_folio_block", "positive_claim", float(r1098["part1_chsh_exclusion"]["Drop_CHSH_Tokens_NoAE"]["folio_block_perm"]["p_perm"])),
+        ("exp1098_lz_vs_ls_drop_chsh_zodiac_decl", "positive_claim", float(r1098["part1_chsh_exclusion"]["Drop_CHSH_Tokens_NoAE"]["zodiac_decl_p"])),
+        ("exp1098_amp_lz_m_multi_final_vs_nonfinal_null", "null_control", float(r1098["part2_lz_m_end_position"]["p_fisher_multi_final_vs_nonfinal"])),
+        ("exp1099_real_full_pre_gap_shortening", "positive_claim", float(r1099["part1_real_ms408_positions"]["full_ivtff"]["p_mw_pre_vs_int"])),
+        ("exp1099_real_full_post_gap_overflow_null", "null_control", float(r1099["part1_real_ms408_positions"]["full_ivtff"]["p_mw_post_vs_int"])),
+        ("exp1099_sim_wordwrap_ms408_post_overflow", "positive_claim", float(r1099["part2_greedy_wordwrap_simulations"]["Sim_WordWrap_MS408_HerbalA"]["p_mw_post_vs_int"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

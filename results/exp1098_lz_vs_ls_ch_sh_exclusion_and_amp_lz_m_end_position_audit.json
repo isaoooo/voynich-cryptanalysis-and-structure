@@ -1,0 +1,253 @@
+{
+  "experiment": "Exp1098",
+  "title": "Dissecting @Lz vs @Ls: `ch`/`sh` Exclusion Audit & `&Lz` Ring-Final `-m` Position Check",
+  "part1_chsh_exclusion": {
+    "Baseline_NoAE_Stem": {
+      "n_lz": 356,
+      "n_ls": 86,
+      "all_ctrl_len_curAB": {
+        "n0": 356,
+        "n1": 86,
+        "obs_jsd_bits": 0.14886,
+        "null_jsd_bits": 0.07107,
+        "z_score": 5.56,
+        "p_perm": 0.00019996
+      },
+      "isolated_ctrl_len_curAB": {
+        "n0": 35,
+        "n1": 63,
+        "obs_jsd_bits": 0.28531,
+        "null_jsd_bits": 0.19795,
+        "z_score": 2.25,
+        "p_perm": 0.027794
+      },
+      "folio_block_perm": {
+        "n_folios_0": 12,
+        "n_folios_1": 4,
+        "obs_jsd_bits": 0.14886,
+        "null_jsd_bits": 0.06828,
+        "z_score": 4.3,
+        "p_perm": 0.00079984
+      },
+      "lofo_auroc_base": 0.5031,
+      "lofo_auroc_full": 0.6361,
+      "lofo_delta": 0.133,
+      "n_bigrams_bh_005": 5,
+      "top_5_bigrams": [
+        {
+          "bigram": "ch",
+          "ls_pct": 6.85,
+          "lz_pct": 1.45,
+          "p": 4.0623e-06,
+          "q_bh": 0.0002
+        },
+        {
+          "bigram": "^c",
+          "ls_pct": 5.14,
+          "lz_pct": 1.09,
+          "p": 7.0729e-05,
+          "q_bh": 0.0015
+        },
+        {
+          "bigram": "h$",
+          "ls_pct": 3.77,
+          "lz_pct": 0.82,
+          "p": 0.00078158,
+          "q_bh": 0.0109
+        },
+        {
+          "bigram": "m$",
+          "ls_pct": 0.0,
+          "lz_pct": 2.72,
+          "p": 0.0011302,
+          "q_bh": 0.0119
+        },
+        {
+          "bigram": "ho",
+          "ls_pct": 3.08,
+          "lz_pct": 0.82,
+          "p": 0.005603,
+          "q_bh": 0.0471
+        }
+      ],
+      "zodiac_decl_rho": -0.7088,
+      "zodiac_decl_p": 0.0099
+    },
+    "Strip_CHSH_NoAE_Stem": {
+      "n_lz": 356,
+      "n_ls": 86,
+      "all_ctrl_len_curAB": {
+        "n0": 356,
+        "n1": 86,
+        "obs_jsd_bits": 0.13801,
+        "null_jsd_bits": 0.07763,
+        "z_score": 4.12,
+        "p_perm": 0.0009998
+      },
+      "isolated_ctrl_len_curAB": {
+        "n0": 35,
+        "n1": 63,
+        "obs_jsd_bits": 0.3405,
+        "null_jsd_bits": 0.205,
+        "z_score": 3.81,
+        "p_perm": 0.0011998
+      },
+      "folio_block_perm": {
+        "n_folios_0": 12,
+        "n_folios_1": 4,
+        "obs_jsd_bits": 0.13801,
+        "null_jsd_bits": 0.07013,
+        "z_score": 3.47,
+        "p_perm": 0.0053989
+      },
+      "lofo_auroc_base": 0.5323,
+      "lofo_auroc_full": 0.5984,
+      "lofo_delta": 0.0661,
+      "n_bigrams_bh_005": 0,
+      "top_5_bigrams": [
+        {
+          "bigram": "m$",
+          "ls_pct": 0.0,
+          "lz_pct": 2.84,
+          "p": 0.0019243,
+          "q_bh": 0.075
+        },
+        {
+          "bigram": "to",
+          "ls_pct": 2.24,
+          "lz_pct": 0.38,
+          "p": 0.0065457,
+          "q_bh": 0.1276
+        },
+        {
+          "bigram": "^r",
+          "ls_pct": 0.75,
+          "lz_pct": 3.5,
+          "p": 0.014011,
+          "q_bh": 0.163
+        },
+        {
+          "bigram": "^t",
+          "ls_pct": 2.99,
+          "lz_pct": 0.95,
+          "p": 0.01672,
+          "q_bh": 0.163
+        },
+        {
+          "bigram": "^l",
+          "ls_pct": 2.24,
+          "lz_pct": 5.58,
+          "p": 0.025401,
+          "q_bh": 0.1645
+        }
+      ],
+      "zodiac_decl_rho": -0.7684,
+      "zodiac_decl_p": 0.0035
+    },
+    "Drop_CHSH_Tokens_NoAE": {
+      "n_lz": 295,
+      "n_ls": 52,
+      "all_ctrl_len_curAB": {
+        "n0": 295,
+        "n1": 52,
+        "obs_jsd_bits": 0.18203,
+        "null_jsd_bits": 0.1127,
+        "z_score": 3.54,
+        "p_perm": 0.0019996
+      },
+      "isolated_ctrl_len_curAB": {
+        "n0": 28,
+        "n1": 34,
+        "obs_jsd_bits": 0.39592,
+        "null_jsd_bits": 0.24605,
+        "z_score": 3.64,
+        "p_perm": 0.0011998
+      },
+      "folio_block_perm": {
+        "n_folios_0": 12,
+        "n_folios_1": 4,
+        "obs_jsd_bits": 0.18203,
+        "null_jsd_bits": 0.08406,
+        "z_score": 4.29,
+        "p_perm": 0.0015997
+      },
+      "lofo_auroc_base": 0.5078,
+      "lofo_auroc_full": 0.5704,
+      "lofo_delta": 0.0626,
+      "n_bigrams_bh_005": 0,
+      "top_5_bigrams": [
+        {
+          "bigram": "^t",
+          "ls_pct": 3.68,
+          "lz_pct": 1.04,
+          "p": 0.020738,
+          "q_bh": 0.1574
+        },
+        {
+          "bigram": "m$",
+          "ls_pct": 0.0,
+          "lz_pct": 2.88,
+          "p": 0.023118,
+          "q_bh": 0.1574
+        },
+        {
+          "bigram": "to",
+          "ls_pct": 2.45,
+          "lz_pct": 0.46,
+          "p": 0.025172,
+          "q_bh": 0.1574
+        },
+        {
+          "bigram": "od",
+          "ls_pct": 3.07,
+          "lz_pct": 0.81,
+          "p": 0.028821,
+          "q_bh": 0.1574
+        },
+        {
+          "bigram": "^y",
+          "ls_pct": 5.52,
+          "lz_pct": 2.19,
+          "p": 0.03033,
+          "q_bh": 0.1574
+        }
+      ],
+      "zodiac_decl_rho": -0.7649,
+      "zodiac_decl_p": 0.0038
+    }
+  },
+  "part2_lz_m_end_position": {
+    "lz_all_m_end": {
+      "hits": 29,
+      "total": 356,
+      "pct": 8.15
+    },
+    "ls_all_m_end": {
+      "hits": 0,
+      "total": 86,
+      "pct": 0.0
+    },
+    "at_lz_isolated_m_end": {
+      "hits": 6,
+      "total": 35,
+      "pct": 17.14
+    },
+    "amp_lz_single_word_locus": {
+      "hits": 19,
+      "total": 227,
+      "pct": 8.37
+    },
+    "amp_lz_multi_word_final": {
+      "hits": 3,
+      "total": 42,
+      "pct": 7.14
+    },
+    "amp_lz_multi_word_nonfinal": {
+      "hits": 1,
+      "total": 52,
+      "pct": 1.92
+    },
+    "p_fisher_multi_final_vs_nonfinal": 0.32124,
+    "p_fisher_amp_single_vs_ls": 0.0026448
+  }
+}

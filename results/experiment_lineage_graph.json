@@ -1,17 +1,17 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1096,
-  "n_edges": 1653,
+  "n_nodes": 1099,
+  "n_edges": 1657,
   "status_counts": {
     "refuted": 48,
-    "supported": 944,
+    "supported": 947,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1270,
-    "refutes": 24,
+    "derived_from": 1273,
+    "refutes": 25,
     "synthesizes": 294,
     "narrows": 65
   },
@@ -37330,6 +37330,11 @@
           "exp_id": "Exp1096",
           "exp_num": 1096,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1098",
+          "exp_num": 1098,
+          "relation": "derived_from"
         }
       ]
     },
@@ -37400,7 +37405,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1098",
+          "exp_num": 1098,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1095",
@@ -37448,7 +37459,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1097",
+          "exp_num": 1097,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1096",
@@ -37469,6 +37486,87 @@
           "exp_id": "Exp1092",
           "exp_num": 1092,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1099",
+          "exp_num": 1099,
+          "relation": "refutes"
+        }
+      ]
+    },
+    {
+      "id": "Exp1097",
+      "exp_num": 1097,
+      "title": "Minimal Sufficient 7/7 Human-Executable Spec & Information-Theoretic Plaintext Survival Frontier",
+      "headline": "Exp1097 (Layer-4 Decisive Information-Theoretic Frontier — Minimal Sufficient 7/7 Human-Executable Spec & Plaintext Information Survival Ratio I(Plain;Cipher)/H(Plain))",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 352",
+      "script": "src/exp1097_seven_fp_minimal_sufficient_spec_and_plaintext_information_survival.py",
+      "parents": [
+        {
+          "exp_id": "Exp1095",
+          "exp_num": 1095,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1098",
+      "exp_num": 1098,
+      "title": "Dissecting @Lz vs @Ls: `ch`/`sh` Exclusion Audit & `&Lz` Ring-Final `-m` Position Check",
+      "headline": "Exp1098 (Layer-4 Direct Confound Elimination — @Lz vs @Ls `ch`/`sh` Exclusion Audit & `&Lz` Ring-Final `-m` Position Check)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 352",
+      "script": "src/exp1098_lz_vs_ls_ch_sh_exclusion_and_amp_lz_m_end_position_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1092",
+          "exp_num": 1092,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1094",
+          "exp_num": 1094,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1099",
+      "exp_num": 1099,
+      "title": "Simple Word-Wrap vs On-the-Fly Short-Word Selection at <-> Barriers (Pre/Post-<-> & Greedy Wrap Simulation)",
+      "headline": "Exp1099 (Layer-4 Direct Decision — Simple Word-Wrap [Verbatim Copying] vs On-the-Fly Short-Word Selection/Editing at <-> Illustration Barriers)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 352",
+      "script": "src/exp1099_pre_and_post_gap_wordwrap_simulation_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp1096",
+          "exp_num": 1096,
+          "relation": "refutes"
         }
       ],
       "children": []
@@ -52344,12 +52442,48 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1092",
+      "target": "Exp1098",
+      "source_num": 1092,
+      "target_num": 1098,
+      "relation": "derived_from",
+      "note": "Cited in Exp1098 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1093",
       "target": "Exp1095",
       "source_num": 1093,
       "target_num": 1095,
       "relation": "derived_from",
       "note": "[7-Fingerprint Hard Scorecard & 15c Human-Executable Encoders] Tightening FP5 to h2<=1.85 and adding FP6 (Bifolium/R-V) & FP7 (Wlast -m & Line-Break Reset): MS408_StarsQ20_Real scores 7/7 while NO tested 15c human-executable encoder hits 7/7 (best HumanEnc5_Ital_FullSlotAR1 = 5/7, failing FP3 c2=1.09x & FP7 seam MI strength; Plain OldItalian = 4/7 failing FP5/6/7; Plain Latin & Timm-Schinner = 1/7)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1094",
+      "target": "Exp1098",
+      "source_num": 1094,
+      "target_num": 1098,
+      "relation": "derived_from",
+      "note": "[@Lz vs @Ls ch/sh Exclusion & &Lz Ring-Final -m Audit] Stripping ch/sh or dropping ALL ch/sh tokens (Lz=295, Ls=52) preserves @Lz vs @Ls separation (FolioBlock z=+4.29 p=0.0016, Iso z=+3.64 p=0.0012) and STRENGTHENS Zodiac solar declination correlation (rho=-0.765 p=0.004); @Lz -m (8.15% vs @Ls 0.0%) peaks in isolated @Lz (17.14%, 6/35) rather than multi-word &Lz final vs non-final (p=0.321 NS)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1095",
+      "target": "Exp1097",
+      "source_num": 1095,
+      "target_num": 1097,
+      "relation": "derived_from",
+      "note": "[7-FP Minimal Sufficient Spec & Plaintext Information Survival Frontier] Adding strong left->right seam reset & leaf rare-stem sheet lifts Old Italian encoder to 6/7 (clearing FP2-FP7: c2=1.81x, h2=1.85, ret=3%), yet excess plaintext MI survival is only 17.8% (Latin 11.4%), collision=12.8x (15.5x), Bayes content-word decoding ceiling=22.0% (20.3%); raising capacity to preserve 56-65% content recovery immediately collapses structural fidelity to 3/7",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1096",
+      "target": "Exp1099",
+      "source_num": 1096,
+      "target_num": 1099,
+      "relation": "refutes",
+      "note": "[Simple Greedy Word-Wrap Refutation at <-> Barriers] Pure greedy word-wrap on the exact Herbal-A gap template (MS408, Latin, Old Italian) predicts massive Post-<-> overflow lengthening (+0.532c to +1.043c, p<=5.88e-25), near-zero Pre-<-> shortening (-0.036c NS), zero cap-length correlation (r=-0.001), and zero RegAtt deficit (-0.68pp); Real MS408 shows the opposite on 4/4 predictions (Full Pre -0.583c p=3.46e-16, Post -0.087c p=0.111 NS; Herbal-A Pre -0.278c p=1.66e-3, Post +0.188c p=0.091 NS), refuting simple verbatim word-wrap",
       "evidence_source": "curated"
     }
   ]

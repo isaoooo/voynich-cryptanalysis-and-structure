@@ -30720,6 +30720,102 @@ def build_fig351_exp1094_1096(r1094: dict, r1095: dict, r1096: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+
+
+def build_fig352_exp1097_1099(r1097: dict, r1098: dict, r1099: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 352 — Exp1097-Exp1099: 7-FP Info-Survival Frontier, @Lz/@Ls ch/sh Exclusion, and Simple Word-Wrap Refutation")
+    lines.append('  <text x="28" y="34" class="title">Fig. 352 — 7-FP Info Frontier (Exp1097), @Lz/@Ls ch/sh Control (Exp1098) &amp; Word-Wrap Refutation (Exp1099)</text>')
+    lines.append('  <text x="28" y="53" class="note">Approaching 7/7 forces 11-18% plaintext MI survival; @Lz/@Ls survives ch/sh removal (rho=-0.77); simple greedy word-wrap is refuted at Post-&lt;-&gt;.</text>')
+
+    # Panel A: Exp1097 Trade-off between 7-FP Score and Plaintext Info Survival (%)
+    lines.append('  <rect x="24" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="92" class="subtitle">A. 7-FP vs Info Survival (Exp1097)</text>')
+    lines.append('  <text x="38" y="110" class="note">Score/7 vs Excess MI% &amp; Content Ceiling</text>')
+    d97 = r1097["results"]
+    rows97 = [
+        ("Ital Stg1 (6/7)", d97["Ital_Stage1_5of7_Base"]["info_survival"]["info_survival_excess_pct"], d97["Ital_Stage1_5of7_Base"]["info_survival"]["bayes_content_recovery_pct"], "#0ea5e9"),
+        ("Ital Stg3 (6/7)", d97["Ital_Stage3_Full7of7Spec"]["info_survival"]["info_survival_excess_pct"], d97["Ital_Stage3_Full7of7Spec"]["info_survival"]["bayes_content_recovery_pct"], "#059669"),
+        ("Ital HiCap(3/7)", d97["Ital_Stage4_HiCap_500_1to1"]["info_survival"]["info_survival_excess_pct"], d97["Ital_Stage4_HiCap_500_1to1"]["info_survival"]["bayes_content_recovery_pct"], "#dc2626"),
+        ("Lat Stg1 (5/7)", d97["Lat_Stage1_5of7_Base"]["info_survival"]["info_survival_excess_pct"], d97["Lat_Stage1_5of7_Base"]["info_survival"]["bayes_content_recovery_pct"], "#38bdf8"),
+        ("Lat Stg3 (4/7)", d97["Lat_Stage3_Full7of7Spec"]["info_survival"]["info_survival_excess_pct"], d97["Lat_Stage3_Full7of7Spec"]["info_survival"]["bayes_content_recovery_pct"], "#10b981"),
+        ("Lat HiCap (3/7)", d97["Lat_Stage4_HiCap_500_1to1"]["info_survival"]["info_survival_excess_pct"], d97["Lat_Stage4_HiCap_500_1to1"]["info_survival"]["bayes_content_recovery_pct"], "#ef4444"),
+    ]
+    ax0 = 132.0
+    for idx, (lbl, mi_p, cont_p, col) in enumerate(rows97):
+        yc = 138 + idx * 36
+        bw = max(mi_p * 2.6, 4.0)
+        lines.append(f'  <text x="{ax0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.2px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.0px">MI={mi_p:.1f}% C={cont_p:.0f}%</text>')
+    lines.append('  <rect x="38" y="366" width="258" height="102" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>')
+    lines.append('  <text x="48" y="386" class="badge" style="fill:#1e40af">INFO-THEORETIC TRADE-OFF FRONTIER</text>')
+    lines.append('  <text x="48" y="404" class="note">• 6/7 Spec: only 17.8% MI survives (Lat 11%),</text>')
+    lines.append('  <text x="48" y="420" class="note">  12.8x collision, Bayes content max 22%.</text>')
+    lines.append('  <text x="48" y="438" class="note">• High-capacity (65% content recovery)</text>')
+    lines.append('  <text x="48" y="454" class="note">  immediately collapses to 3/7 [FPFPPFF].</text>')
+
+    # Panel B: Exp1098 @Lz vs @Ls ch/sh Exclusion & Zodiac Declination rho
+    lines.append('  <rect x="322" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="336" y="92" class="subtitle">B. @Lz/@Ls ch/sh Control (Exp1098)</text>')
+    lines.append('  <text x="336" y="110" class="note">Folio-Block z &amp; Zodiac Decl |rho|</text>')
+    p1 = r1098["part1_chsh_exclusion"]
+    rows98 = [
+        ("Base All(CurAB)", p1["Baseline_NoAE_Stem"]["all_ctrl_len_curAB"]["z_score"], "#0284c7"),
+        ("Strip ch/sh All", p1["Strip_CHSH_NoAE_Stem"]["all_ctrl_len_curAB"]["z_score"], "#059669"),
+        ("Drop ch/sh All", p1["Drop_CHSH_Tokens_NoAE"]["all_ctrl_len_curAB"]["z_score"], "#10b981"),
+        ("Drop ch/sh Iso", p1["Drop_CHSH_Tokens_NoAE"]["isolated_ctrl_len_curAB"]["z_score"], "#0ea5e9"),
+        ("Drop ch/sh Blk", p1["Drop_CHSH_Tokens_NoAE"]["folio_block_perm"]["z_score"], "#2563eb"),
+    ]
+    bx0 = 434.0
+    for idx, (lbl, zv, col) in enumerate(rows98):
+        yc = 142 + idx * 38
+        bw = max(min(zv, 6.0) * 22.0, 4.0)
+        lines.append(f'  <text x="{bx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.4px">z={zv:+.2f}</text>')
+    lines.append('  <rect x="336" y="346" width="258" height="122" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>')
+    lines.append('  <text x="346" y="366" class="badge" style="fill:#166534">SURVIVES ch/sh REMOVAL INTACT</text>')
+    lines.append('  <text x="346" y="384" class="note">• Drop ch/sh tokens (Lz=295, Ls=52):</text>')
+    lines.append('  <text x="346" y="400" class="note">  FolioBlk z=+4.29 (p=0.0016), Iso +3.64!</text>')
+    lines.append('  <text x="346" y="416" class="note">• Zodiac decl rho strengthens to -0.768</text>')
+    lines.append('  <text x="346" y="432" class="note">  (p=0.004) without ch/sh!</text>')
+    lines.append('  <text x="346" y="448" class="note">• -m peaks in @Lz iso (17.1%) vs @Ls 0%.</text>')
+
+    # Panel C: Exp1099 Pre-<-> & Post-<-> Delta Length vs Greedy Word-Wrap Simulations
+    lines.append('  <rect x="620" y="68" width="276" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="634" y="92" class="subtitle">C. Word-Wrap Refutation (Exp1099)</text>')
+    lines.append('  <text x="634" y="110" class="note">Post-&lt;-&gt; Minus Interior Length (chars)</text>')
+    r99r = r1099["part1_real_ms408_positions"]
+    r99s = r1099["part2_greedy_wordwrap_simulations"]
+    rows99 = [
+        ("Real Full MS408", r99r["full_ivtff"]["delta_post_minus_int"], "#059669"),
+        ("Real Herbal-A", r99r["herbalA_scribe1"]["delta_post_minus_int"], "#10b981"),
+        ("Wrap MS408 Sim", r99s["Sim_WordWrap_MS408_HerbalA"]["delta_post_minus_int"], "#dc2626"),
+        ("Wrap Latin Sim", r99s["Sim_WordWrap_Latin_Celsus"]["delta_post_minus_int"], "#ef4444"),
+        ("Wrap Ital Sim", r99s["Sim_WordWrap_Old_Italian"]["delta_post_minus_int"], "#f97316"),
+    ]
+    cx0 = 744.0
+    for idx, (lbl, dv, col) in enumerate(rows99):
+        yc = 142 + idx * 38
+        bw = max(min(abs(dv), 1.2) * 90.0, 4.0)
+        xb = cx0 if dv >= 0 else max(cx0 - bw, 718.0)
+        lines.append(f'  <text x="716" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.3px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{xb:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{max(xb + bw + 4, cx0 + 4):.1f}" y="{yc + 4}" class="val" style="font-size:8.3px">{dv:+.2f}c</text>')
+    lines.append('  <rect x="634" y="346" width="248" height="122" rx="6" fill="#fef2f2" stroke="#fecaca"/>')
+    lines.append('  <text x="644" y="366" class="badge" style="fill:#991b1b">SIMPLE WORD-WRAP REFUTED (4/4)</text>')
+    lines.append('  <text x="644" y="384" class="note">• Wrap predicts huge Post-&lt;-&gt; overflow:</text>')
+    lines.append('  <text x="644" y="400" class="note">  +0.53c..+1.04c (p&lt;6e-25); Real = -0.09c!</text>')
+    lines.append('  <text x="644" y="416" class="note">• Real Pre-&lt;-&gt; shortens -0.58c (vs -0.04c</text>')
+    lines.append('  <text x="644" y="432" class="note">  wrap) &amp; r(span,len)=+0.25 (vs -0.00 wrap)</text>')
+    lines.append('  <text x="644" y="448" class="note">-&gt; Active short-word placement confirmed!</text>')
+
+    lines.append('  <text x="28" y="505" class="note">v15.232.0 Summary: 7-FP imposes an 11-18% plaintext MI ceiling; @Lz/@Ls survives ch/sh removal; simple word-wrap is refuted on 4/4 predictions.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31805,6 +31901,9 @@ def generate_figures() -> list[Path]:
     r1094 = json.loads((RESULTS_DIR / "exp1094_lz_vs_ls_tag_confound_folio_block_lofo_and_bigram_drivers.json").read_text(encoding="utf-8"))
     r1095 = json.loads((RESULTS_DIR / "exp1095_seven_fingerprint_hard_scorecard_and_15c_human_encoders.json").read_text(encoding="utf-8"))
     r1096 = json.loads((RESULTS_DIR / "exp1096_herbalA_pre_gap_truncation_vs_regular_short_words_and_contour_dist.json").read_text(encoding="utf-8"))
+    r1097 = json.loads((RESULTS_DIR / "exp1097_seven_fp_minimal_sufficient_spec_and_plaintext_information_survival.json").read_text(encoding="utf-8"))
+    r1098 = json.loads((RESULTS_DIR / "exp1098_lz_vs_ls_ch_sh_exclusion_and_amp_lz_m_end_position_audit.json").read_text(encoding="utf-8"))
+    r1099 = json.loads((RESULTS_DIR / "exp1099_pre_and_post_gap_wordwrap_simulation_showdown.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -32158,6 +32257,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig349_exp1088_1090_q20_shift_dissection_5labels_and_balneo_astro_pigments.svg", build_fig349_exp1088_1090(r1088, r1089, r1090)),
         (FIGURES_DIR / "fig350_exp1091_1093_lz_ls_currier_ctrl_wlast_margin_and_5fp_scorecard.svg", build_fig350_exp1091_1093(r1091, r1092, r1093)),
         (FIGURES_DIR / "fig351_exp1094_1096_lz_ls_tag_lofo_7fp_scorecard_and_pre_gap_anatomy.svg", build_fig351_exp1094_1096(r1094, r1095, r1096)),
+        (FIGURES_DIR / "fig352_exp1097_1099_info_survival_frontier_chsh_exclusion_and_wordwrap_refutation.svg", build_fig352_exp1097_1099(r1097, r1098, r1099)),
     ]
     written = []
     for path, content in outputs:

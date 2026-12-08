@@ -1,5 +1,5 @@
 {
-  "version": "15.231.0",
+  "version": "15.232.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1284,6 +1284,9 @@
     "exp1093_many_to_1_cont_ar1_score": 5,
     "exp1094_lz_vs_ls_folio_block_no_ae_z": 4.37,
     "exp1095_best_15c_human_encoder_score": 5,
-    "exp1096_herbalA_left_span_len_r": 0.2474
+    "exp1096_herbalA_left_span_len_r": 0.2474,
+    "exp1097_ital_6of7_info_survival_exc_pct": 17.83,
+    "exp1098_drop_chsh_folio_block_z": 4.29,
+    "exp1099_real_full_post_delta_c": -0.087
   }
 }
