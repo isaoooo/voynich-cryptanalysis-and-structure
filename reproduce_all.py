@@ -1067,6 +1067,9 @@ from exp1048_five_section_line_and_paragraph_update_clock_map import run_exp1048
 from exp1049_external_cipher_closed_code_verse_and_self_citation_jump_showdown import run_exp1049
 from exp1050_stars_3x3_horizontal_zone_r0_vs_r3_ablation_bias_and_cross_section import run_exp1050
 from exp1051_currier_ab_illustration_break_control_and_herbalA_lag2_paradox import run_exp1051
+from exp1052_bias_free_line_and_calibrated_para_word_clock_showdown import run_exp1052
+from exp1053_closed_code_40class_and_state_affix_triple_signature_showdown import run_exp1053
+from exp1054_currierB_herbalB_vs_balneo_interruption_and_gap_anatomy import run_exp1054
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2145,6 +2148,9 @@ def main():
     r1049 = run_exp1049()
     r1050 = run_exp1050()
     r1051 = run_exp1051()
+    r1052 = run_exp1052()
+    r1053 = run_exp1053()
+    r1054 = run_exp1054()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3406,6 +3412,9 @@ def main():
             "exp1049_timm_schinner_rare_stepcv_z": r1049["systems"]["TimmSchinner_Rare_51_200"]["step_cv_vs_ar1"]["z"],
             "exp1050_stars_r0_lr_p": r1050["Stars"]["R0_Raw"]["L->R"]["p_mw"],
             "exp1051_herbalB_clean_xp1_p": r1051["part_a_illustration_break_control"]["Herbal_B_All"]["p_clean_vs_bg"],
+            "exp1052_celsus_calibrated_sec_p": r1052["part_a_para_clock_calibrated"]["Latin_Celsus_StarsLen"]["section_demean"]["perm_p_less"],
+            "exp1053_celsus_state_affix_cv_z": r1053["systems"]["Celsus_M3_RandHash40_StateAffix"]["affix_jump_test"]["step_cv_z"],
+            "exp1054_balneo_gap_para_p": r1054["part_a_boundary_subtypes"]["Balneo"]["C86"]["IllusGap_Present"]["p_vs_bg"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1051,
+  "n_experiments_indexed": 1054,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -5543,7 +5543,7 @@
           "test_id": "exp187_parchment_vs_lexical_jump_spearman_perm",
           "role": "exploratory",
           "raw_p": 0.03539,
-          "survives_fdr_005": false
+          "survives_fdr_005": true
         },
         {
           "test_id": "exp187_parchment_vs_bigram_jump_spearman_perm",
@@ -29234,6 +29234,106 @@
           "test_id": "exp1051_herbalA_k3_order_perm_null",
           "role": "null_control",
           "raw_p": 0.076462,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1052,
+      "exp_id": "Exp1052",
+      "script": "src/exp1052_bias_free_line_and_calibrated_para_word_clock_showdown.py",
+      "result_json": "results/exp1052_bias_free_line_and_calibrated_para_word_clock_showdown.json",
+      "figure": "Fig. 337",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Bias-Free Line-Level & Order-Permutation-Calibrated Paragraph Word-Count Clock Across MS 408 & Latin",
+      "headline": "Exp1052 (Layer-4 Pivot — Bias-Free Line-Level & Order-Permutation-Calibrated Paragraph Word-Count Clock Across Stars, Balneo, Herbal-B, Herbal-A & Authentic Latin Celsus/Apicius)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1052_celsus_starslen_calibrated_clock_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0034983,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1052_apicius_starslen_calibrated_clock_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0009995,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1052_stars_calibrated_clock_null",
+          "role": "null_control",
+          "raw_p": 0.30085,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1053,
+      "exp_id": "Exp1053",
+      "script": "src/exp1053_closed_code_40class_and_state_affix_triple_signature_showdown.py",
+      "result_json": "results/exp1053_closed_code_40class_and_state_affix_triple_signature_showdown.json",
+      "figure": "Fig. 337",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "40-Class Many-to-One Closed-Code Stems + Latin Affixes vs State-Affix Code Showdown Against MS 408 Stars",
+      "headline": "Exp1053 (Layer-4 Pivot — Testing the Triple Signature of MS 408 Stars 40-Class Many-to-One Closed-Code Stems + Latin Grammatical Affixes vs State-Affix Code)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1053_celsus_state_affix_jump_explosion_perm",
+          "role": "positive_claim",
+          "raw_p": 0.004975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1053_apicius_state_affix_jump_explosion_perm",
+          "role": "positive_claim",
+          "raw_p": 0.004975,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1054,
+      "exp_id": "Exp1054",
+      "script": "src/exp1054_currierB_herbalB_vs_balneo_interruption_and_gap_anatomy.py",
+      "result_json": "results/exp1054_currierB_herbalB_vs_balneo_interruption_and_gap_anatomy.json",
+      "figure": "Fig. 337",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Currier B Herbal-B vs Balneo Physical Interruption Subtypes (Label vs <-> Gap) & Within-Line <-> Gap Continuity",
+      "headline": "Exp1054 (Layer-4 Pivot — Currier B Herbal-B vs Balneo Physical Interruption Anatomy Decomposing Intervening Labels vs <-> Illustration-Wrap Gaps & Within-Line <-> Gap Reset)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1054_balneo_illus_gap_cross_para_flow_mw",
+          "role": "positive_claim",
+          "raw_p": 0.0049626,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1054_herbalA_inline_gap_drop_mw",
+          "role": "positive_claim",
+          "raw_p": 0.011638,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1054_balneo_inline_gap_null",
+          "role": "null_control",
+          "raw_p": 0.76402,
           "survives_fdr_005": false
         }
       ]

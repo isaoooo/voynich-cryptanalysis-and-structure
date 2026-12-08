@@ -1,0 +1,308 @@
+{
+  "experiment": "Exp1054",
+  "title": "Currier B Herbal-B vs Balneo Physical Interruption Subtypes (Label vs <-> Gap) & Within-Line <-> Gap Continuity",
+  "part_a_boundary_subtypes": {
+    "Herbal_B": {
+      "L18": {
+        "bg_mean": -0.1109,
+        "Clean_Unbroken": {
+          "n": 23,
+          "mean": 0.1618,
+          "p_vs_bg": 8.1229e-05,
+          "top_folios": [
+            "f46r",
+            "f95v1",
+            "f31r",
+            "f39r",
+            "f43r"
+          ]
+        },
+        "Label_Only": {
+          "n": 0,
+          "mean": null,
+          "p_vs_bg": 1.0,
+          "top_folios": []
+        },
+        "IllusGap_Present": {
+          "n": 11,
+          "mean": -0.0407,
+          "p_vs_bg": 0.5062,
+          "top_folios": [
+            "f94v",
+            "f26r",
+            "f33v",
+            "f34r",
+            "f39v"
+          ]
+        }
+      },
+      "T50": {
+        "bg_mean": -0.0913,
+        "Clean_Unbroken": {
+          "n": 23,
+          "mean": 0.0084,
+          "p_vs_bg": 0.03433,
+          "top_folios": [
+            "f46r",
+            "f95v1",
+            "f31r",
+            "f39r",
+            "f43r"
+          ]
+        },
+        "Label_Only": {
+          "n": 0,
+          "mean": null,
+          "p_vs_bg": 1.0,
+          "top_folios": []
+        },
+        "IllusGap_Present": {
+          "n": 11,
+          "mean": -0.2024,
+          "p_vs_bg": 0.12788,
+          "top_folios": [
+            "f94v",
+            "f26r",
+            "f33v",
+            "f34r",
+            "f39v"
+          ]
+        }
+      },
+      "R18": {
+        "bg_mean": -0.1007,
+        "Clean_Unbroken": {
+          "n": 23,
+          "mean": 0.1061,
+          "p_vs_bg": 0.010041,
+          "top_folios": [
+            "f46r",
+            "f95v1",
+            "f31r",
+            "f39r",
+            "f43r"
+          ]
+        },
+        "Label_Only": {
+          "n": 0,
+          "mean": null,
+          "p_vs_bg": 1.0,
+          "top_folios": []
+        },
+        "IllusGap_Present": {
+          "n": 11,
+          "mean": -0.1061,
+          "p_vs_bg": 0.94627,
+          "top_folios": [
+            "f94v",
+            "f26r",
+            "f33v",
+            "f34r",
+            "f39v"
+          ]
+        }
+      },
+      "C86": {
+        "bg_mean": -0.0996,
+        "Clean_Unbroken": {
+          "n": 23,
+          "mean": 0.0927,
+          "p_vs_bg": 3.7909e-05,
+          "top_folios": [
+            "f46r",
+            "f95v1",
+            "f31r",
+            "f39r",
+            "f43r"
+          ]
+        },
+        "Label_Only": {
+          "n": 0,
+          "mean": null,
+          "p_vs_bg": 1.0,
+          "top_folios": []
+        },
+        "IllusGap_Present": {
+          "n": 11,
+          "mean": -0.1113,
+          "p_vs_bg": 0.77103,
+          "top_folios": [
+            "f94v",
+            "f26r",
+            "f33v",
+            "f34r",
+            "f39v"
+          ]
+        }
+      }
+    },
+    "Balneo": {
+      "L18": {
+        "bg_mean": -0.0374,
+        "Clean_Unbroken": {
+          "n": 60,
+          "mean": -0.0003,
+          "p_vs_bg": 0.4169,
+          "top_folios": [
+            "f79r",
+            "f80v",
+            "f79v",
+            "f84r",
+            "f76v"
+          ]
+        },
+        "Label_Only": {
+          "n": 4,
+          "mean": 0.0051,
+          "p_vs_bg": 0.72803,
+          "top_folios": [
+            "f83r",
+            "f75v",
+            "f82r"
+          ]
+        },
+        "IllusGap_Present": {
+          "n": 8,
+          "mean": 0.2191,
+          "p_vs_bg": 0.013176,
+          "top_folios": [
+            "f75v",
+            "f75r",
+            "f83v"
+          ]
+        }
+      },
+      "T50": {
+        "bg_mean": -0.0338,
+        "Clean_Unbroken": {
+          "n": 60,
+          "mean": -0.0021,
+          "p_vs_bg": 0.39566,
+          "top_folios": [
+            "f79r",
+            "f80v",
+            "f79v",
+            "f84r",
+            "f76v"
+          ]
+        },
+        "Label_Only": {
+          "n": 4,
+          "mean": 0.077,
+          "p_vs_bg": 0.52938,
+          "top_folios": [
+            "f83r",
+            "f75v",
+            "f82r"
+          ]
+        },
+        "IllusGap_Present": {
+          "n": 8,
+          "mean": 0.1742,
+          "p_vs_bg": 0.02505,
+          "top_folios": [
+            "f75v",
+            "f75r",
+            "f83v"
+          ]
+        }
+      },
+      "R18": {
+        "bg_mean": -0.0388,
+        "Clean_Unbroken": {
+          "n": 60,
+          "mean": 0.0224,
+          "p_vs_bg": 0.19139,
+          "top_folios": [
+            "f79r",
+            "f80v",
+            "f79v",
+            "f84r",
+            "f76v"
+          ]
+        },
+        "Label_Only": {
+          "n": 4,
+          "mean": -0.0153,
+          "p_vs_bg": 0.90443,
+          "top_folios": [
+            "f83r",
+            "f75v",
+            "f82r"
+          ]
+        },
+        "IllusGap_Present": {
+          "n": 8,
+          "mean": 0.0186,
+          "p_vs_bg": 0.5074,
+          "top_folios": [
+            "f75v",
+            "f75r",
+            "f83v"
+          ]
+        }
+      },
+      "C86": {
+        "bg_mean": -0.0375,
+        "Clean_Unbroken": {
+          "n": 60,
+          "mean": 0.0087,
+          "p_vs_bg": 0.20126,
+          "top_folios": [
+            "f79r",
+            "f80v",
+            "f79v",
+            "f84r",
+            "f76v"
+          ]
+        },
+        "Label_Only": {
+          "n": 4,
+          "mean": 0.0281,
+          "p_vs_bg": 0.6329,
+          "top_folios": [
+            "f83r",
+            "f75v",
+            "f82r"
+          ]
+        },
+        "IllusGap_Present": {
+          "n": 8,
+          "mean": 0.1507,
+          "p_vs_bg": 0.0049626,
+          "top_folios": [
+            "f75v",
+            "f75r",
+            "f83v"
+          ]
+        }
+      }
+    }
+  },
+  "part_b_within_line_gap_continuity": {
+    "Herbal_B": {
+      "n_gap_lines": 114,
+      "gap_lr_cos": 0.0445,
+      "n_clean_lines": 207,
+      "clean_lr_cos": 0.0825,
+      "diff_gap_minus_clean": -0.0379,
+      "p_mw": 0.15505
+    },
+    "Balneo": {
+      "n_gap_lines": 54,
+      "gap_lr_cos": 0.0495,
+      "n_clean_lines": 602,
+      "clean_lr_cos": 0.0582,
+      "diff_gap_minus_clean": -0.0087,
+      "p_mw": 0.76402
+    },
+    "Herbal_A": {
+      "n_gap_lines": 335,
+      "gap_lr_cos": 0.0355,
+      "n_clean_lines": 395,
+      "clean_lr_cos": 0.0768,
+      "diff_gap_minus_clean": -0.0413,
+      "p_mw": 0.011638
+    }
+  }
+}

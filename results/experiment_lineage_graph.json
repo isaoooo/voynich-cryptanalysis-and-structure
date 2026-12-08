@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1051,
-  "n_edges": 1583,
+  "n_nodes": 1054,
+  "n_edges": 1589,
   "status_counts": {
     "refuted": 48,
-    "supported": 900,
+    "supported": 903,
     "null": 84,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1221,
+    "derived_from": 1224,
     "refutes": 22,
-    "synthesizes": 281,
+    "synthesizes": 284,
     "narrows": 59
   },
   "theme_labels_ja": {
@@ -35453,6 +35453,11 @@
           "exp_id": "Exp1037",
           "exp_num": 1037,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1053",
+          "exp_num": 1053,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -35497,6 +35502,11 @@
           "exp_id": "Exp1042",
           "exp_num": 1042,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1053",
+          "exp_num": 1053,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -35770,6 +35780,11 @@
           "exp_id": "Exp1049",
           "exp_num": 1049,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1053",
+          "exp_num": 1053,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -35854,7 +35869,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1053",
+          "exp_num": 1053,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1050",
@@ -35898,6 +35919,102 @@
           "exp_id": "Exp1048",
           "exp_num": 1048,
           "relation": "narrows"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1052",
+          "exp_num": 1052,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1054",
+          "exp_num": 1054,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1052",
+      "exp_num": 1052,
+      "title": "Bias-Free Line-Level & Order-Permutation-Calibrated Paragraph Word-Count Clock Across MS 408 & Latin",
+      "headline": "Exp1052 (Layer-4 Pivot — Bias-Free Line-Level & Order-Permutation-Calibrated Paragraph Word-Count Clock Across Stars, Balneo, Herbal-B, Herbal-A & Authentic Latin Celsus/Apicius)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 337",
+      "script": "src/exp1052_bias_free_line_and_calibrated_para_word_clock_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp1051",
+          "exp_num": 1051,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1053",
+      "exp_num": 1053,
+      "title": "40-Class Many-to-One Closed-Code Stems + Latin Affixes vs State-Affix Code Showdown Against MS 408 Stars",
+      "headline": "Exp1053 (Layer-4 Pivot — Testing the Triple Signature of MS 408 Stars 40-Class Many-to-One Closed-Code Stems + Latin Grammatical Affixes vs State-Affix Code)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 337",
+      "script": "src/exp1053_closed_code_40class_and_state_affix_triple_signature_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp1036",
+          "exp_num": 1036,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1037",
+          "exp_num": 1037,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1046",
+          "exp_num": 1046,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1049",
+          "exp_num": 1049,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1054",
+      "exp_num": 1054,
+      "title": "Currier B Herbal-B vs Balneo Physical Interruption Subtypes (Label vs <-> Gap) & Within-Line <-> Gap Continuity",
+      "headline": "Exp1054 (Layer-4 Pivot — Currier B Herbal-B vs Balneo Physical Interruption Anatomy Decomposing Intervening Labels vs <-> Illustration-Wrap Gaps & Within-Line <-> Gap Reset)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 337",
+      "script": "src/exp1054_currierB_herbalB_vs_balneo_interruption_and_gap_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp1051",
+          "exp_num": 1051,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -50026,6 +50143,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1036",
+      "target": "Exp1053",
+      "source_num": 1036,
+      "target_num": 1053,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1053 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1037",
       "target": "Exp1038",
       "source_num": 1037,
@@ -50051,6 +50177,15 @@
       "relation": "derived_from",
       "note": "[Cross-Section Audit] No per-para star-mark metadata in data/; Stars Persistent-12 chaining (z=+5.91) is weak in Balneo (z=+1.76) & NULL in Pharma/Herbal-A/Herbal-B (p=0.24..0.35), with 36-affix z-profile uncorrelated across all 4 sections (p=0.07..0.63)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1037",
+      "target": "Exp1053",
+      "source_num": 1037,
+      "target_num": 1053,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1053 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp1038",
@@ -50134,6 +50269,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1046",
+      "target": "Exp1053",
+      "source_num": 1046,
+      "target_num": 1053,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1053 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1047",
       "target": "Exp1050",
       "source_num": 1047,
@@ -50149,6 +50293,33 @@
       "target_num": 1051,
       "relation": "narrows",
       "note": "[Illustration Control & Small-K Demeaning Self-Correction] Currier B Herbal-B clean unbroken boundaries flow strongly (p=3.8e-5; Scribe-2 p=1.5e-4) while illustration-interrupted reset (p=0.77), whereas Currier A clean boundaries are NULL (p=0.17..0.76); critically, 2000x order-permutation proves Herbal-A's rho=-0.687 (16/18 K=3, permNull=-0.482, perm_p=0.076) & Balneo's Exp1041 folio-demeaned rho=-0.415 (permNull=-0.259, perm_p=0.119) suffer small-K demeaning bias",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1049",
+      "target": "Exp1053",
+      "source_num": 1049,
+      "target_num": 1053,
+      "relation": "derived_from",
+      "note": "[40-Class + State-Affix Triple-Signature Falsification] RandHash40 shrinks Latin StemZ (+0.66->+0.19) and hides stem jumps, YET Latin grammatical affixes are too weak (BH=0 vs MS408 13/36), while routing Latin topic state onto the Affix dial EXPLODES affix jumps (StepCV +5.97..+11.95, Skew3 +3.59..+6.49 vs MS408 -0.21/-1.51)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1051",
+      "target": "Exp1052",
+      "source_num": 1051,
+      "target_num": 1052,
+      "relation": "derived_from",
+      "note": "[Bias-Free Word-Clock Re-Audit] Under 2000x order-permutation calibration, authentic Latin Celsus (StarsLen SecExc=-0.171 p=3.5e-3) & Apicius (FolExc=-0.323 p=9.99e-4) confirm genuine word-count clocks, whereas MS 408 Stars is clean NULL (SecExc=-0.029 p=0.301) and Balneo shows matching negative trend (SecExc=-0.185 p=0.082, underpowered at N=54)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1051",
+      "target": "Exp1054",
+      "source_num": 1051,
+      "target_num": 1054,
+      "relation": "derived_from",
+      "note": "[Herbal-B vs Balneo <-> Gap Anatomy] All 11 Herbal-B interrupted para breaks are <-> plant-drawing wraps that reset flow (-0.111 p=0.771; Herbal-A inline <-> drops p=0.012), whereas Balneo flows right through pipe/nymph <-> wraps (para +0.151 p=4.96e-3; inline p=0.764 flat)",
       "evidence_source": "curated"
     }
   ]

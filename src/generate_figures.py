@@ -29278,6 +29278,91 @@ def build_fig336_exp1049_1051(r1049: dict, r1050: dict, r1051: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig337_exp1052_1054(r1052: dict, r1053: dict, r1054: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 337: Bias-Free Calibrated Word Clock (exp1052), 40-Class + State-Affix Triple-Signature Showdown (exp1053) & Herbal-B vs Balneo <-> Gap Anatomy (exp1054)",
+    )
+    lines.append('  <text x="28" y="34" class="title" style="font-size:11.3px">Fig. 337 — Bias-Free Word Clock (exp1052), State-Affix Triple-Signature Showdown (exp1053) &amp; Gap Anatomy (exp1054)</text>')
+    lines.append('  <text x="28" y="53" class="note" style="font-size:6.3px">Celsus/Apicius word-clock survives 2000x perm (p=0.001..0.006) vs Stars NULL; Latin State-Affix explodes in jumps (CV +5.97..+11.95); Herbal &lt;-&gt; breaks flow while Balneo flows through!</text>')
+
+    # Panel A (Top-Left): Exp1052 Bias-Free Order-Permutation-Calibrated Paragraph Clock
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:8.8px">A. Exp1052: Bias-Free Calibrated Para Clock (Excess rho)</text>')
+    pa = r1052["part_a_para_clock_calibrated"]
+    a_rows = [
+        ("MS408 Stars (N=242)", pa["MS408_Stars"]["section_demean"], "#2563eb"),
+        ("MS408 Balneo (N=54)", pa["MS408_Balneo"]["section_demean"], "#60a5fa"),
+        ("MS408 Herbal-A (20)", pa["MS408_Herbal_A"]["section_demean"], "#94a3b8"),
+        ("Celsus StarsLen (242)", pa["Latin_Celsus_StarsLen"]["section_demean"], "#dc2626"),
+        ("Apicius StarsLen (78)", pa["Latin_Apicius_StarsLen"]["section_demean"], "#b91c1c"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yb = 108 + idx * 26
+        ex = d["excess_rho"]
+        bw = max(6, min(115, int(abs(min(0.0, ex)) / 0.28 * 115)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="150" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156+bw}" y="{yb+9}" class="val" style="font-size:5.3px;fill:#0f172a">SecExc={ex:+.4f} (perm_p={d["perm_p_less"]:.2e})</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:5.7px">Bias-free: Celsus &amp; Apicius pass (p=0.0035/0.0195); Stars NULL (p=0.30); Balneo trending (p=0.082)!</text>')
+
+    # Panel B (Bottom-Left): Exp1054 Herbal-B vs Balneo Interruption & Within-Line <-> Gap
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:8.8px">B. Exp1054: Herbal-B vs Balneo &lt;-&gt; Gap Interruption</text>')
+    hb54 = r1054["part_a_boundary_subtypes"]["Herbal_B"]["C86"]
+    ba54 = r1054["part_a_boundary_subtypes"]["Balneo"]["C86"]
+    pb54 = r1054["part_b_within_line_gap_continuity"]
+    b_rows = [
+        ("Herbal-B Clean (23)", hb54["Clean_Unbroken"]["mean"], f"XP1={hb54['Clean_Unbroken']['mean']:+.4f} (p={hb54['Clean_Unbroken']['p_vs_bg']:.1e} FLOWS!)", "#16a34a"),
+        ("Herbal-B &lt;-&gt; Gap (11)", hb54["IllusGap_Present"]["mean"], f"XP1={hb54['IllusGap_Present']['mean']:+.4f} (p={hb54['IllusGap_Present']['p_vs_bg']:.2f} RESET!)", "#dc2626"),
+        ("Balneo &lt;-&gt; Gap (8)", ba54["IllusGap_Present"]["mean"], f"XP1={ba54['IllusGap_Present']['mean']:+.4f} (p={ba54['IllusGap_Present']['p_vs_bg']:.1e} FLOWS!)", "#2563eb"),
+        ("Herbal-A In-Line &lt;-&gt;", pb54["Herbal_A"]["diff_gap_minus_clean"], f"Gap-Clean={pb54['Herbal_A']['diff_gap_minus_clean']:+.4f} (p={pb54['Herbal_A']['p_mw']:.2e} DROP!)", "#d97706"),
+        ("Balneo In-Line &lt;-&gt;", pb54["Balneo"]["diff_gap_minus_clean"], f"Gap-Clean={pb54['Balneo']['diff_gap_minus_clean']:+.4f} (p={pb54['Balneo']['p_mw']:.2f} FLAT)", "#60a5fa"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yb = 320 + idx * 24
+        bw = max(6, min(105, int(max(0.0, (val + 0.12) / 0.28) * 105)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+9}" class="val" style="font-size:5.2px;fill:#0f172a">{txt}</text>')
+    lines.append('  <text x="38" y="458" class="note" style="font-size:5.7px">Herbal plant drawings (&lt;-&gt;) break continuity; Balneo flows continuously around pipes/nymphs!</text>')
+
+    # Panel C (Right): Exp1053 40-Class Closed-Code + State-Affix Triple-Signature Showdown
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:8.9px">C. Exp1053: 40-Class + State-Affix Triple-Signature Test</text>')
+    s53 = r1053["systems"]
+    c_rows = [
+        ("MS408_Stars_Real", "MS 408 Stars Real", "#2563eb"),
+        ("Celsus_M1_RandHash40_LatAffix", "Celsus Rand40 + LatAffix", "#64748b"),
+        ("Celsus_M3_RandHash40_StateAffix", "Celsus Rand40 + StateAff", "#dc2626"),
+        ("Apicius_M1_RandHash40_LatAffix", "Apicius Rand40 + LatAffix", "#64748b"),
+        ("Apicius_M2_Semantic40_LatAffix", "Apicius Sem40 + LatAffix", "#ea580c"),
+        ("Apicius_M3_RandHash40_StateAffix", "Apicius Rand40 + StateAff", "#b91c1c"),
+    ]
+    for idx, (sk, lbl, col) in enumerate(c_rows):
+        d = s53[sk]
+        yc = 116 + idx * 40
+        stz = d["stem_chaining"]["mean_z"]
+        afz = d["affix_chaining"]["mean_z"]
+        af_bh = d["affix_chaining"]["n_bh_fdr_005"]
+        af_cv = d["affix_jump_test"]["step_cv_z"]
+        af_sk = d["affix_jump_test"]["skew3_z"]
+        bw = max(6, min(105, int(max(0.0, afz) / 2.0 * 105)))
+        lines.append(f'  <text x="486" y="{yc}" class="val" style="font-size:5.9px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="486" y="{yc+4}" width="{bw}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{492+bw}" y="{yc+12}" class="axis" style="font-size:5.2px;fill:#0f172a">StZ={stz:+.2f} | AfZ={afz:+.2f} (BH={af_bh}) | AfJump Sk/CV={af_sk:+.1f}/{af_cv:+.1f}</text>')
+    lines.append('  <line x1="482" y1="364" x2="882" y2="364" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="384" class="val" style="font-size:6.3px;fill:#dc2626">Double Falsification of Latin-Derived Affix Models:</text>')
+    lines.append('  <text x="486" y="404" class="axis" style="font-size:5.7px;fill:#0f172a">• Rand40 shrinks Latin StemZ (+0.66-&gt;+0.19), YET LatAffix is too weak (BH=0).</text>')
+    lines.append('  <text x="486" y="420" class="axis" style="font-size:5.7px;fill:#0f172a">• Routing Latin topic state to Affixes EXPLODES Affix jumps (CV=+6.0..+12.0)!</text>')
+    lines.append('  <text x="486" y="436" class="val" style="font-size:5.7px;fill:#2563eb">MS 408 Stars affixes require an intrinsically smooth, jump-free state walk!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,054 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.217.0 (Exp1052-1054, Fig. 337): Bias-Free Word Clock, State-Affix Triple-Signature Showdown &amp; Herbal-B vs Balneo Gap Anatomy.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -30318,6 +30403,9 @@ def generate_figures() -> list[Path]:
     r1049 = json.loads((RESULTS_DIR / "exp1049_external_cipher_closed_code_verse_and_self_citation_jump_showdown.json").read_text(encoding="utf-8"))
     r1050 = json.loads((RESULTS_DIR / "exp1050_stars_3x3_horizontal_zone_r0_vs_r3_ablation_bias_and_cross_section.json").read_text(encoding="utf-8"))
     r1051 = json.loads((RESULTS_DIR / "exp1051_currier_ab_illustration_break_control_and_herbalA_lag2_paradox.json").read_text(encoding="utf-8"))
+    r1052 = json.loads((RESULTS_DIR / "exp1052_bias_free_line_and_calibrated_para_word_clock_showdown.json").read_text(encoding="utf-8"))
+    r1053 = json.loads((RESULTS_DIR / "exp1053_closed_code_40class_and_state_affix_triple_signature_showdown.json").read_text(encoding="utf-8"))
+    r1054 = json.loads((RESULTS_DIR / "exp1054_currierB_herbalB_vs_balneo_interruption_and_gap_anatomy.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -30656,6 +30744,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig334_exp1043_1045_balneo_latin_clock_l18_ablation_and_latin_jumps.svg", build_fig334_exp1043_1045(r1043, r1044, r1045)),
         (FIGURES_DIR / "fig335_exp1046_1048_stem_band_jump_null_l18_r3_anatomy_and_5sec_clock.svg", build_fig335_exp1046_1048(r1046, r1047, r1048)),
         (FIGURES_DIR / "fig336_exp1049_1051_cipher_closed_code_jumps_3x3_r0_r3_and_smallk_audit.svg", build_fig336_exp1049_1051(r1049, r1050, r1051)),
+        (FIGURES_DIR / "fig337_exp1052_1054_bias_free_clock_state_affix_showdown_and_gap_anatomy.svg", build_fig337_exp1052_1054(r1052, r1053, r1054)),
     ]
     written = []
     for path, content in outputs:

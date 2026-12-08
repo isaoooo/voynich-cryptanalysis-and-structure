@@ -1,5 +1,5 @@
 {
-  "version": "15.216.0",
+  "version": "15.217.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1239,6 +1239,9 @@
     "exp1049_timm_schinner_rare_stepcv_z": 4.7,
     "exp1050_stars_r0_lr_p": 0.0055,
     "exp1051_herbalB_clean_xp1_p": 3.79e-05,
-    "audit_positive_claims_surviving_bh_fdr_005": 1237
+    "exp1052_celsus_calibrated_sec_p": 0.0035,
+    "exp1053_celsus_state_affix_cv_z": 11.95,
+    "exp1054_balneo_gap_para_p": 0.00496,
+    "audit_positive_claims_surviving_bh_fdr_005": 1243
   }
 }

@@ -1,0 +1,232 @@
+{
+  "experiment": "Exp1052",
+  "title": "Bias-Free Line-Level & Order-Permutation-Calibrated Paragraph Word-Count Clock Across MS 408 & Latin",
+  "part_a_para_clock_calibrated": {
+    "MS408_Stars": {
+      "n_blocks": 25,
+      "n_lag2": 242,
+      "folio_demean": {
+        "obs_rho": -0.0154,
+        "perm_null_rho": -0.0619,
+        "excess_rho": 0.0465,
+        "perm_p_less": 0.76662
+      },
+      "section_demean": {
+        "obs_rho": 0.0348,
+        "perm_null_rho": 0.064,
+        "excess_rho": -0.0292,
+        "perm_p_less": 0.30085
+      }
+    },
+    "MS408_Balneo": {
+      "n_blocks": 15,
+      "n_lag2": 54,
+      "folio_demean": {
+        "obs_rho": -0.4149,
+        "perm_null_rho": -0.2589,
+        "excess_rho": -0.156,
+        "perm_p_less": 0.11944
+      },
+      "section_demean": {
+        "obs_rho": -0.1746,
+        "perm_null_rho": 0.0101,
+        "excess_rho": -0.1847,
+        "perm_p_less": 0.081959
+      }
+    },
+    "MS408_Herbal_A": {
+      "n_blocks": 18,
+      "n_lag2": 20,
+      "folio_demean": {
+        "obs_rho": -0.6867,
+        "perm_null_rho": -0.4815,
+        "excess_rho": -0.2053,
+        "perm_p_less": 0.076462
+      },
+      "section_demean": {
+        "obs_rho": -0.2888,
+        "perm_null_rho": -0.2239,
+        "excess_rho": -0.0649,
+        "perm_p_less": 0.36382
+      }
+    },
+    "Latin_Celsus_StarsLen": {
+      "n_blocks": 25,
+      "n_lag2": 242,
+      "folio_demean": {
+        "obs_rho": -0.2222,
+        "perm_null_rho": -0.0702,
+        "excess_rho": -0.152,
+        "perm_p_less": 0.0064968
+      },
+      "section_demean": {
+        "obs_rho": -0.1564,
+        "perm_null_rho": 0.0142,
+        "excess_rho": -0.1706,
+        "perm_p_less": 0.0034983
+      }
+    },
+    "Latin_Celsus_BalneoLen": {
+      "n_blocks": 15,
+      "n_lag2": 54,
+      "folio_demean": {
+        "obs_rho": -0.2697,
+        "perm_null_rho": -0.3036,
+        "excess_rho": 0.0339,
+        "perm_p_less": 0.61019
+      },
+      "section_demean": {
+        "obs_rho": -0.0944,
+        "perm_null_rho": 0.0908,
+        "excess_rho": -0.1852,
+        "perm_p_less": 0.091454
+      }
+    },
+    "Latin_Apicius_StarsLen": {
+      "n_blocks": 7,
+      "n_lag2": 78,
+      "folio_demean": {
+        "obs_rho": -0.3522,
+        "perm_null_rho": -0.0292,
+        "excess_rho": -0.3231,
+        "perm_p_less": 0.0009995
+      },
+      "section_demean": {
+        "obs_rho": -0.2254,
+        "perm_null_rho": 0.0049,
+        "excess_rho": -0.2303,
+        "perm_p_less": 0.01949
+      }
+    },
+    "Latin_Apicius_BalneoLen": {
+      "n_blocks": 8,
+      "n_lag2": 30,
+      "folio_demean": {
+        "obs_rho": -0.4487,
+        "perm_null_rho": -0.2532,
+        "excess_rho": -0.1955,
+        "perm_p_less": 0.13543
+      },
+      "section_demean": {
+        "obs_rho": -0.2071,
+        "perm_null_rho": -0.0522,
+        "excess_rho": -0.1549,
+        "perm_p_less": 0.2004
+      }
+    }
+  },
+  "part_b_line_clock_calibrated": {
+    "MS408_Stars": {
+      "all_folio_lines": {
+        "n_lag2": 1097,
+        "obs_rho": -0.074,
+        "perm_null_rho": -0.0034,
+        "excess_rho": -0.0706,
+        "perm_p_less": 0.006993
+      },
+      "within_para_lines": {
+        "n_lag2": 565,
+        "obs_rho": -0.1575,
+        "perm_null_rho": -0.0773,
+        "excess_rho": -0.0803,
+        "perm_p_less": 0.016983
+      }
+    },
+    "MS408_Balneo": {
+      "all_folio_lines": {
+        "n_lag2": 678,
+        "obs_rho": 0.0622,
+        "perm_null_rho": -0.0006,
+        "excess_rho": 0.0628,
+        "perm_p_less": 0.94705
+      },
+      "within_para_lines": {
+        "n_lag2": 542,
+        "obs_rho": 0.0819,
+        "perm_null_rho": 0.0119,
+        "excess_rho": 0.07,
+        "perm_p_less": 0.94505
+      }
+    },
+    "MS408_Herbal_B": {
+      "all_folio_lines": {
+        "n_lag2": 300,
+        "obs_rho": 0.1074,
+        "perm_null_rho": -0.0339,
+        "excess_rho": 0.1413,
+        "perm_p_less": 0.996
+      },
+      "within_para_lines": {
+        "n_lag2": 232,
+        "obs_rho": 0.0434,
+        "perm_null_rho": -0.0352,
+        "excess_rho": 0.0786,
+        "perm_p_less": 0.90709
+      }
+    },
+    "MS408_Herbal_A": {
+      "all_folio_lines": {
+        "n_lag2": 912,
+        "obs_rho": 0.0184,
+        "perm_null_rho": 0.0069,
+        "excess_rho": 0.0115,
+        "perm_p_less": 0.63936
+      },
+      "within_para_lines": {
+        "n_lag2": 744,
+        "obs_rho": 0.0381,
+        "perm_null_rho": 0.0038,
+        "excess_rho": 0.0343,
+        "perm_p_less": 0.84615
+      }
+    },
+    "MS408_Pharma": {
+      "all_folio_lines": {
+        "n_lag2": 188,
+        "obs_rho": -0.0584,
+        "perm_null_rho": 0.0153,
+        "excess_rho": -0.0737,
+        "perm_p_less": 0.15385
+      },
+      "within_para_lines": {
+        "n_lag2": 132,
+        "obs_rho": -0.0772,
+        "perm_null_rho": -0.0301,
+        "excess_rho": -0.0471,
+        "perm_p_less": 0.29271
+      }
+    },
+    "Latin_Celsus_Lines": {
+      "all_folio_lines": {
+        "n_lag2": 1097,
+        "obs_rho": 0.0522,
+        "perm_null_rho": 0.0025,
+        "excess_rho": 0.0498,
+        "perm_p_less": 0.95405
+      },
+      "within_para_lines": {
+        "n_lag2": 565,
+        "obs_rho": 0.0634,
+        "perm_null_rho": 0.0195,
+        "excess_rho": 0.0439,
+        "perm_p_less": 0.85415
+      }
+    },
+    "Latin_Apicius_Lines": {
+      "all_folio_lines": {
+        "n_lag2": 293,
+        "obs_rho": -0.0248,
+        "perm_null_rho": -0.009,
+        "excess_rho": -0.0158,
+        "perm_p_less": 0.38561
+      },
+      "within_para_lines": {
+        "n_lag2": 125,
+        "obs_rho": -0.1337,
+        "perm_null_rho": -0.0387,
+        "excess_rho": -0.095,
+        "perm_p_less": 0.11688
+      }
+    }
+  }
+}

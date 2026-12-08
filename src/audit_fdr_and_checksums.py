@@ -919,6 +919,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1049 = load("exp1049_external_cipher_closed_code_verse_and_self_citation_jump_showdown.json")
     r1050 = load("exp1050_stars_3x3_horizontal_zone_r0_vs_r3_ablation_bias_and_cross_section.json")
     r1051 = load("exp1051_currier_ab_illustration_break_control_and_herbalA_lag2_paradox.json")
+    r1052 = load("exp1052_bias_free_line_and_calibrated_para_word_clock_showdown.json")
+    r1053 = load("exp1053_closed_code_40class_and_state_affix_triple_signature_showdown.json")
+    r1054 = load("exp1054_currierB_herbalB_vs_balneo_interruption_and_gap_anatomy.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2690,6 +2693,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1051_herbalB_s2_clean_unbroken_cross_para_mw", "positive_claim", float(r1051["part_a_illustration_break_control"]["Herbal_B_Scribe2"]["p_clean_vs_bg"])),
         ("exp1051_herbalA_clean_unbroken_cross_para_null", "null_control", float(r1051["part_a_illustration_break_control"]["Herbal_A"]["p_clean_vs_bg"])),
         ("exp1051_herbalA_k3_order_perm_null", "null_control", float(r1051["part_b_paradox_dissection"]["Herbal_A"]["order_perm_p_folio_demean"])),
+        ("exp1052_celsus_starslen_calibrated_clock_perm", "positive_claim", float(r1052["part_a_para_clock_calibrated"]["Latin_Celsus_StarsLen"]["section_demean"]["perm_p_less"])),
+        ("exp1052_apicius_starslen_calibrated_clock_perm", "positive_claim", float(r1052["part_a_para_clock_calibrated"]["Latin_Apicius_StarsLen"]["folio_demean"]["perm_p_less"])),
+        ("exp1052_stars_calibrated_clock_null", "null_control", float(r1052["part_a_para_clock_calibrated"]["MS408_Stars"]["section_demean"]["perm_p_less"])),
+        ("exp1053_celsus_state_affix_jump_explosion_perm", "positive_claim", float(r1053["systems"]["Celsus_M3_RandHash40_StateAffix"]["affix_jump_test"]["p_cv"])),
+        ("exp1053_apicius_state_affix_jump_explosion_perm", "positive_claim", float(r1053["systems"]["Apicius_M3_RandHash40_StateAffix"]["affix_jump_test"]["p_cv"])),
+        ("exp1054_balneo_illus_gap_cross_para_flow_mw", "positive_claim", float(r1054["part_a_boundary_subtypes"]["Balneo"]["C86"]["IllusGap_Present"]["p_vs_bg"])),
+        ("exp1054_herbalA_inline_gap_drop_mw", "positive_claim", float(r1054["part_b_within_line_gap_continuity"]["Herbal_A"]["p_mw"])),
+        ("exp1054_balneo_inline_gap_null", "null_control", float(r1054["part_b_within_line_gap_continuity"]["Balneo"]["p_mw"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
