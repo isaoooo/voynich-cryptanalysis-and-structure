@@ -1,5 +1,5 @@
 {
-  "version": "15.226.0",
+  "version": "15.227.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1269,6 +1269,9 @@
     "exp1078_herbalA_shared_stem_int_bif_pct": 44.33,
     "exp1079_q20_stars_matched_pct": 0.9579,
     "exp1080_zod_curB_no_ae_or": 1.171,
-    "exp1081_herbalA_ink_darkness_bif_pct": 84.84
+    "exp1081_herbalA_ink_darkness_bif_pct": 84.84,
+    "exp1082_q20_b5_ink_l2_gap": 14.276,
+    "exp1083_zodiac12_ink_warmth_part_r": -0.1494,
+    "exp1084_herbalA_galstrip_p0_remention_ratio": 0.857
   }
 }

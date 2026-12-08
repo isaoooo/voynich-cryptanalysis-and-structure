@@ -949,6 +949,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1079 = load("exp1079_stars_q20_marginal_star_image_detection_and_text_mode_audit.json")
     r1080 = load("exp1080_zodiac_summer_winter_stem_and_raw_vocab_transfer_to_currierB_and_pharma.json")
     r1081 = load("exp1081_herbalA_scribe1_raw_image_ink_pigment_layout_4p_lock_and_prefix_audit.json")
+    r1082 = load("exp1082_currierB_3section_text_masked_raw_ink_vs_r18_l18_and_b5.json")
+    r1083 = load("exp1083_zodiac_12folio_text_masked_ink_pigment_vs_solar_declination_and_page_order.json")
+    r1084 = load("exp1084_herbalA_headword_plant_name_remention_and_recipe_citation_vs_real_herbals.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2803,6 +2806,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1081_herbalA_raw_ink_luminance_4p_bif_lock", "positive_claim", float(r1081["part_a_physical_feature_4p_locks"]["ink_luminance_drop"]["p_perm"])),
         ("exp1081_herbalA_ink_warmth_vs_left18_within_quire", "positive_claim", float(next(c["p_within_quire"] for c in r1081["part_b_left18_vs_physical_corrs"] if c["feature"] == "ink_warmth_rb"))),
         ("exp1081_herbalA_post_ink3d_resid_left18_4p_lock", "positive_claim", float(r1081["part_c_post_physical_residual_4p_lock"]["Ink_3D"]["post_resid_p_perm"])),
+        ("exp1082_currierB_pooled_r18_vs_ink_lum_null", "null_control", float(next(t["p_perm_2sided"] for t in r1082["ink_vs_axis_tests"] if t["subgroup"]=="CurrierB_Pooled_WithinSection" and t["axis"]=="r18_sw" and t["ink_feature"]=="ink_luminance_drop"))),
+        ("exp1082_q20_11leaf_rv_ink_luminance_continuity", "positive_claim", float(r1082["q20_rv_same_leaf_ink_corrs"]["ink_luminance_drop"]["p"])),
+        ("exp1083_zodiac12_ink_warmth_partial_dec_null", "null_control", float(next(t["p_partial_dec"] for t in r1083["feature_tests"] if t["feature"]=="ink_warmth_rb"))),
+        ("exp1084_shennong_bencao_title_remention_pos_ctrl", "positive_claim", float(r1084["real_historical_herbals"]["Real_Shennong_Bencao_to_ShanghanLun"]["within_entry_second_half_remention"]["head_p0"]["p_fisher_gt_rand"])),
+        ("exp1084_ms408_herbalA_gallows_stripped_p0_remention_null", "null_control", float(r1084["ms408_herbalA"]["MS408_HerbalA_RawWord_GallowsStrippedP0"]["within_entry_second_half_remention"]["head_p0"]["p_fisher_gt_rand"])),
+        ("exp1084_ms408_herbalA_no_ae_p0_pharma_citation_null", "null_control", float(r1084["ms408_herbalA"]["MS408_HerbalA_NoAE_Skeleton"]["cross_section_citation"]["Pharma_Labels"]["head_p0"]["p_fisher_gt_rand"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

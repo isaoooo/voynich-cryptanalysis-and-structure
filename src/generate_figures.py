@@ -30254,6 +30254,92 @@ def build_fig346_exp1079_1081(r1079: dict, r1080: dict, r1081: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+
+
+def build_fig347_exp1082_1084(r1082: dict, r1083: dict, r1084: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 347 — Exp1082-Exp1084: Currier B & Zodiac Raw Ink Nulls, Q20 B5 Ink Jump, and Herbal-A Headword Showdown")
+    lines.append('  <text x="28" y="34" class="title">Fig. 347 — Currier B &amp; Zodiac Raw Ink (Exp1082–1083) &amp; Herbal-A Headword vs Real Herbals (Exp1084)</text>')
+    lines.append('  <text x="28" y="53" class="note">Text-masked ink across 68 Currier B + 12 Zodiac folios; B5 ink discontinuity; and 1-page=1-plant headword re-mention showdown.</text>')
+
+    # Panel A: Exp1082 Currier B Ink x Axis Null (0/36 BH-FDR) + Q20 Sheet Ink L2 Gaps (B5 outlier!)
+    lines.append('  <rect x="24" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="92" class="subtitle">A. Currier B Ink &amp; Q20 B5 (Exp1082)</text>')
+    lines.append('  <text x="38" y="110" class="note">68 text-masked folios: 0/36 BH-FDR&lt;0.05</text>')
+    lines.append('  <text x="38" y="132" class="badge" style="fill:#334155">Q20 Sheet Conjoint Ink L2 Gap:</text>')
+    ax0 = 128.0
+    for idx, sh in enumerate(r1082["q20_sheet_ink_gaps"]):
+        yc = 158 + idx * 32
+        bid = sh["bifolium"]
+        gap = sh["ink_l2_gap"]
+        bw = max(gap * 9.5, 4.0)
+        col = "#dc2626" if bid == 5 else "#64748b"
+        lbl = f"B{bid} ({sh['leaves'][0]}/{sh['leaves'][1]})"
+        lines.append(f'  <text x="{ax0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.0px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.8px">{gap:.1f}</text>')
+    lines.append('  <rect x="38" y="366" width="258" height="102" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>')
+    lines.append('  <text x="48" y="386" class="badge" style="fill:#1e40af">R18 SUMMER-WINTER != INK BATCH</text>')
+    lines.append('  <text x="48" y="404" class="note">Pooled CurB r18 x ink: r=+0.158 (p=0.19)</text>')
+    lines.append('  <text x="48" y="420" class="note">Q20 11-leaf R/V ink r=+0.713 (p=0.014)</text>')
+    lines.append('  <text x="48" y="436" class="note">B5 (f107/f112) ink jump=14.3 (&gt;2x others!)</text>')
+    lines.append('  <text x="48" y="452" class="note">Explains B5 sheet discordance physically.</text>')
+
+    # Panel B: Exp1083 Zodiac 12 Medallions Raw vs Partial (Order+Foldout Controlled)
+    lines.append('  <rect x="322" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="336" y="92" class="subtitle">B. Zodiac 12 Annular Ink (Exp1083)</text>')
+    lines.append('  <text x="336" y="110" class="note">Raw |r| (gray) vs Partial |r| (blue, ctrl ord+fold)</text>')
+    bx0 = 446.0
+    show83 = ["ink_warmth_rb", "ink_warmth_ratio", "ink_hue_rg", "ink_luminance_drop", "pigment_red_frac", "pigment_green_frac"]
+    tmap83 = {t["feature"]: t for t in r1083["feature_tests"]}
+    for idx, fn in enumerate(show83):
+        t = tmap83[fn]
+        yc = 148 + idx * 36
+        rw = abs(t["r_raw_dec"]) * 125.0
+        pw = abs(t["r_partial_dec_ctrl_order_fold"]) * 125.0
+        lines.append(f'  <text x="{bx0 - 6:.1f}" y="{yc + 3}" text-anchor="end" class="axis" style="font-size:8.8px">{escape(fn[:15])}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 9}" width="{max(rw, 3.0):.1f}" height="8" rx="2" fill="#cbd5e1"/>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc + 1}" width="{max(pw, 3.0):.1f}" height="8" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{bx0 + max(rw, pw) + 4:.1f}" y="{yc + 3}" class="val" style="font-size:8.4px">{t["r_partial_dec_ctrl_order_fold"]:+.2f} (NS)</text>')
+    lines.append('  <rect x="336" y="378" width="258" height="90" rx="6" fill="#fef2f2" stroke="#fecaca"/>')
+    lines.append('  <text x="346" y="398" class="badge" style="fill:#991b1b">0 / 8 BH-FDR AFTER SCALE+ORDER CTRL</text>')
+    lines.append('  <text x="346" y="416" class="note">Raw ink_warmth r=-0.738 was a foldout</text>')
+    lines.append('  <text x="346" y="432" class="note">scale + page-order confound (part r=-0.15).</text>')
+    lines.append('  <text x="346" y="448" class="note">Full-res 6 single pages: r=+0.026 (p=0.96).</text>')
+
+    # Panel C: Exp1084 Herbal-A Headword 2nd-Half Re-Mention vs Real Herbals
+    lines.append('  <rect x="620" y="68" width="276" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="634" y="92" class="subtitle">C. Headword Re-Mention (Exp1084)</text>')
+    lines.append('  <text x="634" y="110" class="note">2nd-half re-mention % (Headword / Top3 vs Rand)</text>')
+    m84 = r1084["ms408_herbalA"]
+    c84 = r1084["real_historical_herbals"]
+    bars84 = [
+        ("Shennong Title", c84["Real_Shennong_Bencao_to_ShanghanLun"]["within_entry_second_half_remention"]["head_p0"]["rate_pct"], "11.3x", "#059669"),
+        ("Bencao Title", c84["Real_Bencao_Gangmu_to_ShanghanLun"]["within_entry_second_half_remention"]["head_p0"]["rate_pct"], "5.4x", "#10b981"),
+        ("Celsus V Top3", c84["Real_Celsus_BookV_to_BookVI"]["within_entry_second_half_remention"]["top3_tfidf"]["rate_pct"], "1.8x", "#0ea5e9"),
+        ("MS408 No-a/e P0", m84["MS408_HerbalA_NoAE_Skeleton"]["within_entry_second_half_remention"]["head_p0"]["rate_pct"], "0.85x", "#dc2626"),
+        ("MS408 GalStrip P0", m84["MS408_HerbalA_RawWord_GallowsStrippedP0"]["within_entry_second_half_remention"]["head_p0"]["rate_pct"], "0.86x", "#ef4444"),
+        ("MS408 Raw Top3", m84["MS408_HerbalA_RawWord"]["within_entry_second_half_remention"]["top3_tfidf"]["rate_pct"], "0.55x", "#f87171"),
+        ("MS408 Raw P0", m84["MS408_HerbalA_RawWord"]["within_entry_second_half_remention"]["head_p0"]["rate_pct"], "0.08x", "#991b1b"),
+    ]
+    cx0 = 724.0
+    for idx, (lbl, pct, mult, col) in enumerate(bars84):
+        yc = 144 + idx * 32
+        bw = max(pct * 1.85, 4.0)
+        lines.append(f'  <text x="{cx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.7px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.5px">{pct:.1f}% ({mult})</text>')
+    lines.append('  <rect x="634" y="378" width="248" height="90" rx="6" fill="#fef2f2" stroke="#fecaca"/>')
+    lines.append('  <text x="644" y="398" class="badge" style="fill:#991b1b">NO HERBAL HEADWORD STRUCTURE</text>')
+    lines.append('  <text x="644" y="416" class="note">Real herbals: 58% re-mention (5-11x) &amp;</text>')
+    lines.append('  <text x="644" y="432" class="note">1.36x Shanghan Lun citation (p&lt;0.017).</text>')
+    lines.append('  <text x="644" y="448" class="note">MS408 P0/Top3 &lt; Rand in page &amp; Pharma/Q20.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">v15.227.0 Summary: R18 Summer-Winter is ink-independent in Currier B &amp; Zodiac (B5 has 2x ink jump); Herbal-A falsifies 1-page=1-plant headword re-mention.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31324,6 +31410,9 @@ def generate_figures() -> list[Path]:
     r1079 = json.loads((RESULTS_DIR / "exp1079_stars_q20_marginal_star_image_detection_and_text_mode_audit.json").read_text(encoding="utf-8"))
     r1080 = json.loads((RESULTS_DIR / "exp1080_zodiac_summer_winter_stem_and_raw_vocab_transfer_to_currierB_and_pharma.json").read_text(encoding="utf-8"))
     r1081 = json.loads((RESULTS_DIR / "exp1081_herbalA_scribe1_raw_image_ink_pigment_layout_4p_lock_and_prefix_audit.json").read_text(encoding="utf-8"))
+    r1082 = json.loads((RESULTS_DIR / "exp1082_currierB_3section_text_masked_raw_ink_vs_r18_l18_and_b5.json").read_text(encoding="utf-8"))
+    r1083 = json.loads((RESULTS_DIR / "exp1083_zodiac_12folio_text_masked_ink_pigment_vs_solar_declination_and_page_order.json").read_text(encoding="utf-8"))
+    r1084 = json.loads((RESULTS_DIR / "exp1084_herbalA_headword_plant_name_remention_and_recipe_citation_vs_real_herbals.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -31672,6 +31761,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig344_exp1073_1075_herbalA_left18_anatomy_q20_2p_vs_4p_and_stars_rare_c2.svg", build_fig344_exp1073_1075(r1073, r1074, r1075)),
         (FIGURES_DIR / "fig345_exp1076_1078_codex_c2_burstiness_q20_boundary_ar1_and_herbalA_interior_lock.svg", build_fig345_exp1076_1078(r1076, r1077, r1078)),
         (FIGURES_DIR / "fig346_exp1079_1081_q20_stars_zodiac_no_ae_and_herbalA_ink_lock.svg", build_fig346_exp1079_1081(r1079, r1080, r1081)),
+        (FIGURES_DIR / "fig347_exp1082_1084_curB_zodiac_raw_ink_and_herbalA_headword_showdown.svg", build_fig347_exp1082_1084(r1082, r1083, r1084)),
     ]
     written = []
     for path, content in outputs:

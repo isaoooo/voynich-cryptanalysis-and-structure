@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1081,
+  "n_experiments_indexed": 1084,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -30259,6 +30259,94 @@
           "role": "positive_claim",
           "raw_p": 0.00049975,
           "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1082,
+      "exp_id": "Exp1082",
+      "script": "src/exp1082_currierB_3section_text_masked_raw_ink_vs_r18_l18_and_b5.py",
+      "result_json": "results/exp1082_currierB_3section_text_masked_raw_ink_vs_r18_l18_and_b5.json",
+      "figure": "Fig. 347",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Currier B 3-Section Text-Masked Raw Ink Audit vs Right-18 Summer-Winter, Left-18, and Q20 B5 Sheet",
+      "headline": "Exp1082 (Layer-4 Raw Image x Text-Mode Audit — Currier B 3 Sections [Stars Q20, Balneo Q13, Herbal-B]) Extracts 3 writing-ink features (ink_luminance_drop, ink_warmth_rb, ink_hue_rg) strictly from",
+      "fdr_tests": [
+        {
+          "test_id": "exp1082_currierB_pooled_r18_vs_ink_lum_null",
+          "role": "null_control",
+          "raw_p": 0.18816,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1082_q20_11leaf_rv_ink_luminance_continuity",
+          "role": "positive_claim",
+          "raw_p": 0.01372,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1083,
+      "exp_id": "Exp1083",
+      "script": "src/exp1083_zodiac_12folio_text_masked_ink_pigment_vs_solar_declination_and_page_order.py",
+      "result_json": "results/exp1083_zodiac_12folio_text_masked_ink_pigment_vs_solar_declination_and_page_order.json",
+      "figure": "Fig. 347",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Zodiac 12-Medallion Annular Voynich-Text Ink & Pigment Audit vs Solar Declination, a/e Mode, and Binding Order",
+      "headline": "Exp1083 (Layer-4 Raw Image x Zodiac 12 Medallions) Extracts annular Voynich-text-only writing ink (masking out the central medallion r < 0.28*R_max",
+      "fdr_tests": [
+        {
+          "test_id": "exp1083_zodiac12_ink_warmth_partial_dec_null",
+          "role": "null_control",
+          "raw_p": 0.64167,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1084,
+      "exp_id": "Exp1084",
+      "script": "src/exp1084_herbalA_headword_plant_name_remention_and_recipe_citation_vs_real_herbals.py",
+      "result_json": "results/exp1084_herbalA_headword_plant_name_remention_and_recipe_citation_vs_real_herbals.json",
+      "figure": "Fig. 347",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Herbal-A 1-Page=1-Plant Headword Re-Mention & Cross-Section Recipe Citation Showdown vs Real Historical Herbals",
+      "headline": "Exp1084 (Layer-4 Direct Showdown — Herbal-A \"1-Page = 1-Plant Headword\" Re-Mention & Cross-Section Recipe Citation vs Real Historical Herbals [Shennong Bencao / Bencao Gangmu -> Shanghan Lun & Celsus V -> VI])",
+      "fdr_tests": [
+        {
+          "test_id": "exp1084_shennong_bencao_title_remention_pos_ctrl",
+          "role": "positive_claim",
+          "raw_p": 3.4797e-70,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1084_ms408_herbalA_gallows_stripped_p0_remention_null",
+          "role": "null_control",
+          "raw_p": 0.72173,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1084_ms408_herbalA_no_ae_p0_pharma_citation_null",
+          "role": "null_control",
+          "raw_p": 0.41915,
+          "survives_fdr_005": false
         }
       ]
     }

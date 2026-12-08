@@ -1,17 +1,17 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1081,
-  "n_edges": 1628,
+  "n_nodes": 1084,
+  "n_edges": 1631,
   "status_counts": {
     "refuted": 48,
-    "supported": 929,
+    "supported": 932,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1258,
-    "refutes": 23,
+    "derived_from": 1260,
+    "refutes": 24,
     "synthesizes": 284,
     "narrows": 63
   },
@@ -36903,7 +36903,18 @@
           "relation": "narrows"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1083",
+          "exp_num": 1083,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1084",
+          "exp_num": 1084,
+          "relation": "refutes"
+        }
+      ]
     },
     {
       "id": "Exp1081",
@@ -36930,6 +36941,82 @@
           "exp_id": "Exp1078",
           "exp_num": 1078,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1082",
+          "exp_num": 1082,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1082",
+      "exp_num": 1082,
+      "title": "Currier B 3-Section Text-Masked Raw Ink Audit vs Right-18 Summer-Winter, Left-18, and Q20 B5 Sheet",
+      "headline": "Exp1082 (Layer-4 Raw Image x Text-Mode Audit — Currier B 3 Sections [Stars Q20, Balneo Q13, Herbal-B]) Extracts 3 writing-ink features (ink_luminance_drop, ink_warmth_rb, ink_hue_rg) strictly from",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 347",
+      "script": "src/exp1082_currierB_3section_text_masked_raw_ink_vs_r18_l18_and_b5.py",
+      "parents": [
+        {
+          "exp_id": "Exp1081",
+          "exp_num": 1081,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1083",
+      "exp_num": 1083,
+      "title": "Zodiac 12-Medallion Annular Voynich-Text Ink & Pigment Audit vs Solar Declination, a/e Mode, and Binding Order",
+      "headline": "Exp1083 (Layer-4 Raw Image x Zodiac 12 Medallions) Extracts annular Voynich-text-only writing ink (masking out the central medallion r < 0.28*R_max",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 347",
+      "script": "src/exp1083_zodiac_12folio_text_masked_ink_pigment_vs_solar_declination_and_page_order.py",
+      "parents": [
+        {
+          "exp_id": "Exp1080",
+          "exp_num": 1080,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1084",
+      "exp_num": 1084,
+      "title": "Herbal-A 1-Page=1-Plant Headword Re-Mention & Cross-Section Recipe Citation Showdown vs Real Historical Herbals",
+      "headline": "Exp1084 (Layer-4 Direct Showdown — Herbal-A \"1-Page = 1-Plant Headword\" Re-Mention & Cross-Section Recipe Citation vs Real Historical Herbals [Shennong Bencao / Bencao Gangmu -> Shanghan Lun & Celsus V -> VI])",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 347",
+      "script": "src/exp1084_herbalA_headword_plant_name_remention_and_recipe_citation_vs_real_herbals.py",
+      "parents": [
+        {
+          "exp_id": "Exp1080",
+          "exp_num": 1080,
+          "relation": "refutes"
         }
       ],
       "children": []
@@ -51586,6 +51673,33 @@
       "target_num": 1081,
       "relation": "derived_from",
       "note": "[Herbal-A Scribe-1 Raw-Image Physical Production Audit] Extracting 12 ink/pigment/layout/parchment features from 87/95 Scribe-1 Herbal-A 150dpi scans proves iron-gall writing ink darkness itself locks at 4p bifolium level (Bif-in-Q=84.8%, Conj_r=+0.679, p=0.0015, q_BH=0.018), and ALL 3 ink features correlate within-quire with Left-18 PC1 (warmth r_wq=+0.432 q=0.0004, hue r_wq=+0.359 q=0.0038, darkness r_wq=-0.320 q=0.0101) while 0/9 pigment/layout/parchment features survive; Ink_3D explains R^2=20.1% of L18 PC1, and post-Ink3D residual still locks at 81.6% (p=0.0005)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1080",
+      "target": "Exp1083",
+      "source_num": 1080,
+      "target_num": 1083,
+      "relation": "derived_from",
+      "note": "[Zodiac 12-Medallion Annular Ink & Pigment Audit] Masking out central medallions (r<0.30, excluding later month glosses & animals) across all 12 Zodiac folios (p128..p135) shows raw ink warmth vs declination (r=-0.738) is a foldout-scale + binding-order confound; controlling order & foldout collapses ALL 8 features to 0/8 BH-FDR (ink_warmth part r=-0.149 p=0.642 NS; full-res 6 single pages r=+0.026 p=0.958 NS)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1080",
+      "target": "Exp1084",
+      "source_num": 1080,
+      "target_num": 1084,
+      "relation": "refutes",
+      "note": "[Herbal-A 1-Page=1-Plant Headword Re-Mention & Recipe Citation Showdown vs Real Herbals] Real 1-entry-per-herb pharmacopoeias re-mention their headword plant name in the 2nd half at 58.8% (Shennong Bencao, 11.31x rand, p=3.5e-70) and 58.4% (Bencao Gangmu, 5.41x, p=3.4e-49) and cite titles in Shanghan Lun at 1.36x rand (p<=0.017), while Celsus V Top-3 TF-IDF re-mentions at 27.0% (1.77x); by contrast MS 408 Herbal-A (n=95) falls BELOW random body words on EVERY headword definition (Raw P0=1.1% [0.08x], Gallows-Stripped P0=8.4% [0.86x], No-a/e P0=11.6% [0.85x], Top-3 TF-IDF=4.2–7.4% [0.31–0.55x]) and shows ZERO excess citation in Pharma @L or Stars Q20 (p>=0.42 NS)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1081",
+      "target": "Exp1082",
+      "source_num": 1081,
+      "target_num": 1082,
+      "relation": "derived_from",
+      "note": "[Currier B 3-Section Text-Masked Raw Ink Audit] Across 68 OCR-verified Currier B folios (Q20=23, Q13=19, Herbal-B=26) using strict text-line masking (14px paint exclusion + horizontal stroke-crossing rows), 0/36 Ink x {R18 Summer-Winter, L18} tests survive BH-FDR<0.05 (Pooled R18 x ink r=+0.158 p=0.188 NS), proving Currier B Summer-Winter a/e mode is NOT an ink-batch artifact; Q20 11-leaf R/V ink continuity is strong across all 3 channels (r=+0.693..+0.713, p<=0.018) and discordant sheet B5 (f107/f112) shows the largest conjoint ink L2 jump of all 6 sheets (14.28 vs mean 6.35)",
       "evidence_source": "curated"
     }
   ]

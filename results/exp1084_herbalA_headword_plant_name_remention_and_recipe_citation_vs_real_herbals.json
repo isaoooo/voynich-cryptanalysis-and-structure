@@ -1,0 +1,578 @@
+{
+  "experiment": "Exp1084",
+  "title": "Herbal-A 1-Page=1-Plant Headword Re-Mention & Cross-Section Recipe Citation Showdown vs Real Historical Herbals",
+  "ms408_herbalA": {
+    "MS408_HerbalA_RawWord": {
+      "n_entries": 95,
+      "within_entry_second_half_remention": {
+        "head_p0": {
+          "hits": 1,
+          "total": 95,
+          "rate_pct": 1.05,
+          "ratio_vs_rand": 0.079,
+          "p_fisher_gt_rand": 0.99999
+        },
+        "line1": {
+          "hits": 59,
+          "total": 649,
+          "rate_pct": 9.09,
+          "ratio_vs_rand": 0.682,
+          "p_fisher_gt_rand": 0.97937
+        },
+        "top3_tfidf": {
+          "hits": 21,
+          "total": 285,
+          "rate_pct": 7.37,
+          "ratio_vs_rand": 0.553,
+          "p_fisher_gt_rand": 0.99361
+        },
+        "rand_body": {
+          "hits": 38,
+          "total": 285,
+          "rate_pct": 13.33,
+          "ratio_vs_rand": 1.0,
+          "p_fisher_gt_rand": 1.0
+        }
+      },
+      "cross_section_citation": {
+        "Pharma_Labels": {
+          "head_p0": {
+            "cited_types": 1,
+            "total_types": 91,
+            "rate_pct": 1.1,
+            "ratio_vs_rand": 0.128,
+            "p_fisher_gt_rand": 0.99917
+          },
+          "line1": {
+            "cited_types": 23,
+            "total_types": 479,
+            "rate_pct": 4.8,
+            "ratio_vs_rand": 0.56,
+            "p_fisher_gt_rand": 0.97981
+          },
+          "top3_tfidf": {
+            "cited_types": 14,
+            "total_types": 264,
+            "rate_pct": 5.3,
+            "ratio_vs_rand": 0.619,
+            "p_fisher_gt_rand": 0.944
+          },
+          "rand_body": {
+            "cited_types": 18,
+            "total_types": 210,
+            "rate_pct": 8.57,
+            "ratio_vs_rand": 1.0,
+            "p_fisher_gt_rand": 1.0
+          }
+        },
+        "Stars_Q20_Recipes": {
+          "head_p0": {
+            "cited_types": 19,
+            "total_types": 91,
+            "rate_pct": 20.88,
+            "ratio_vs_rand": 0.385,
+            "p_fisher_gt_rand": 1.0
+          },
+          "line1": {
+            "cited_types": 169,
+            "total_types": 479,
+            "rate_pct": 35.28,
+            "ratio_vs_rand": 0.65,
+            "p_fisher_gt_rand": 1.0
+          },
+          "top3_tfidf": {
+            "cited_types": 96,
+            "total_types": 264,
+            "rate_pct": 36.36,
+            "ratio_vs_rand": 0.67,
+            "p_fisher_gt_rand": 0.99997
+          },
+          "rand_body": {
+            "cited_types": 114,
+            "total_types": 210,
+            "rate_pct": 54.29,
+            "ratio_vs_rand": 1.0,
+            "p_fisher_gt_rand": 1.0
+          }
+        },
+        "Herbal_B_Body": {
+          "head_p0": {
+            "cited_types": 14,
+            "total_types": 91,
+            "rate_pct": 15.38,
+            "ratio_vs_rand": 0.367,
+            "p_fisher_gt_rand": 1.0
+          },
+          "line1": {
+            "cited_types": 121,
+            "total_types": 479,
+            "rate_pct": 25.26,
+            "ratio_vs_rand": 0.603,
+            "p_fisher_gt_rand": 0.99999
+          },
+          "top3_tfidf": {
+            "cited_types": 69,
+            "total_types": 264,
+            "rate_pct": 26.14,
+            "ratio_vs_rand": 0.624,
+            "p_fisher_gt_rand": 0.9999
+          },
+          "rand_body": {
+            "cited_types": 88,
+            "total_types": 210,
+            "rate_pct": 41.9,
+            "ratio_vs_rand": 1.0,
+            "p_fisher_gt_rand": 1.0
+          }
+        }
+      }
+    },
+    "MS408_HerbalA_RawWord_GallowsStrippedP0": {
+      "n_entries": 95,
+      "within_entry_second_half_remention": {
+        "head_p0": {
+          "hits": 8,
+          "total": 95,
+          "rate_pct": 8.42,
+          "ratio_vs_rand": 0.857,
+          "p_fisher_gt_rand": 0.72173
+        },
+        "line1": {
+          "hits": 59,
+          "total": 649,
+          "rate_pct": 9.09,
+          "ratio_vs_rand": 0.925,
+          "p_fisher_gt_rand": 0.68694
+        },
+        "top3_tfidf": {
+          "hits": 21,
+          "total": 285,
+          "rate_pct": 7.37,
+          "ratio_vs_rand": 0.75,
+          "p_fisher_gt_rand": 0.88417
+        },
+        "rand_body": {
+          "hits": 28,
+          "total": 285,
+          "rate_pct": 9.82,
+          "ratio_vs_rand": 1.0,
+          "p_fisher_gt_rand": 1.0
+        }
+      },
+      "cross_section_citation": {
+        "Pharma_Labels": {
+          "head_p0": {
+            "cited_types": 7,
+            "total_types": 85,
+            "rate_pct": 8.24,
+            "ratio_vs_rand": 1.052,
+            "p_fisher_gt_rand": 0.53363
+          },
+          "line1": {
+            "cited_types": 23,
+            "total_types": 479,
+            "rate_pct": 4.8,
+            "ratio_vs_rand": 0.614,
+            "p_fisher_gt_rand": 0.96059
+          },
+          "top3_tfidf": {
+            "cited_types": 14,
+            "total_types": 264,
+            "rate_pct": 5.3,
+            "ratio_vs_rand": 0.678,
+            "p_fisher_gt_rand": 0.90644
+          },
+          "rand_body": {
+            "cited_types": 18,
+            "total_types": 230,
+            "rate_pct": 7.83,
+            "ratio_vs_rand": 1.0,
+            "p_fisher_gt_rand": 1.0
+          }
+        },
+        "Stars_Q20_Recipes": {
+          "head_p0": {
+            "cited_types": 40,
+            "total_types": 85,
+            "rate_pct": 47.06,
+            "ratio_vs_rand": 0.949,
+            "p_fisher_gt_rand": 0.69897
+          },
+          "line1": {
+            "cited_types": 169,
+            "total_types": 479,
+            "rate_pct": 35.28,
+            "ratio_vs_rand": 0.712,
+            "p_fisher_gt_rand": 0.99989
+          },
+          "top3_tfidf": {
+            "cited_types": 96,
+            "total_types": 264,
+            "rate_pct": 36.36,
+            "ratio_vs_rand": 0.734,
+            "p_fisher_gt_rand": 0.99887
+          },
+          "rand_body": {
+            "cited_types": 114,
+            "total_types": 230,
+            "rate_pct": 49.57,
+            "ratio_vs_rand": 1.0,
+            "p_fisher_gt_rand": 1.0
+          }
+        },
+        "Herbal_B_Body": {
+          "head_p0": {
+            "cited_types": 34,
+            "total_types": 85,
+            "rate_pct": 40.0,
+            "ratio_vs_rand": 1.07,
+            "p_fisher_gt_rand": 0.38334
+          },
+          "line1": {
+            "cited_types": 121,
+            "total_types": 479,
+            "rate_pct": 25.26,
+            "ratio_vs_rand": 0.676,
+            "p_fisher_gt_rand": 0.99964
+          },
+          "top3_tfidf": {
+            "cited_types": 69,
+            "total_types": 264,
+            "rate_pct": 26.14,
+            "ratio_vs_rand": 0.699,
+            "p_fisher_gt_rand": 0.99733
+          },
+          "rand_body": {
+            "cited_types": 86,
+            "total_types": 230,
+            "rate_pct": 37.39,
+            "ratio_vs_rand": 1.0,
+            "p_fisher_gt_rand": 1.0
+          }
+        }
+      }
+    },
+    "MS408_HerbalA_NoAE_Skeleton": {
+      "n_entries": 95,
+      "within_entry_second_half_remention": {
+        "head_p0": {
+          "hits": 11,
+          "total": 95,
+          "rate_pct": 11.58,
+          "ratio_vs_rand": 0.846,
+          "p_fisher_gt_rand": 0.75463
+        },
+        "line1": {
+          "hits": 32,
+          "total": 355,
+          "rate_pct": 9.01,
+          "ratio_vs_rand": 0.659,
+          "p_fisher_gt_rand": 0.97677
+        },
+        "top3_tfidf": {
+          "hits": 12,
+          "total": 285,
+          "rate_pct": 4.21,
+          "ratio_vs_rand": 0.308,
+          "p_fisher_gt_rand": 0.99999
+        },
+        "rand_body": {
+          "hits": 39,
+          "total": 285,
+          "rate_pct": 13.68,
+          "ratio_vs_rand": 1.0,
+          "p_fisher_gt_rand": 1.0
+        }
+      },
+      "cross_section_citation": {
+        "Pharma_Labels": {
+          "head_p0": {
+            "cited_types": 14,
+            "total_types": 81,
+            "rate_pct": 17.28,
+            "ratio_vs_rand": 1.123,
+            "p_fisher_gt_rand": 0.41915
+          },
+          "line1": {
+            "cited_types": 27,
+            "total_types": 203,
+            "rate_pct": 13.3,
+            "ratio_vs_rand": 0.865,
+            "p_fisher_gt_rand": 0.76273
+          },
+          "top3_tfidf": {
+            "cited_types": 20,
+            "total_types": 264,
+            "rate_pct": 7.58,
+            "ratio_vs_rand": 0.492,
+            "p_fisher_gt_rand": 0.99595
+          },
+          "rand_body": {
+            "cited_types": 24,
+            "total_types": 156,
+            "rate_pct": 15.38,
+            "ratio_vs_rand": 1.0,
+            "p_fisher_gt_rand": 1.0
+          }
+        },
+        "Stars_Q20_Recipes": {
+          "head_p0": {
+            "cited_types": 36,
+            "total_types": 81,
+            "rate_pct": 44.44,
+            "ratio_vs_rand": 0.762,
+            "p_fisher_gt_rand": 0.98504
+          },
+          "line1": {
+            "cited_types": 98,
+            "total_types": 203,
+            "rate_pct": 48.28,
+            "ratio_vs_rand": 0.828,
+            "p_fisher_gt_rand": 0.97729
+          },
+          "top3_tfidf": {
+            "cited_types": 99,
+            "total_types": 264,
+            "rate_pct": 37.5,
+            "ratio_vs_rand": 0.643,
+            "p_fisher_gt_rand": 0.99999
+          },
+          "rand_body": {
+            "cited_types": 91,
+            "total_types": 156,
+            "rate_pct": 58.33,
+            "ratio_vs_rand": 1.0,
+            "p_fisher_gt_rand": 1.0
+          }
+        },
+        "Herbal_B_Body": {
+          "head_p0": {
+            "cited_types": 34,
+            "total_types": 81,
+            "rate_pct": 41.98,
+            "ratio_vs_rand": 0.949,
+            "p_fisher_gt_rand": 0.68035
+          },
+          "line1": {
+            "cited_types": 77,
+            "total_types": 203,
+            "rate_pct": 37.93,
+            "ratio_vs_rand": 0.858,
+            "p_fisher_gt_rand": 0.90533
+          },
+          "top3_tfidf": {
+            "cited_types": 69,
+            "total_types": 264,
+            "rate_pct": 26.14,
+            "ratio_vs_rand": 0.591,
+            "p_fisher_gt_rand": 0.99995
+          },
+          "rand_body": {
+            "cited_types": 69,
+            "total_types": 156,
+            "rate_pct": 44.23,
+            "ratio_vs_rand": 1.0,
+            "p_fisher_gt_rand": 1.0
+          }
+        }
+      }
+    }
+  },
+  "real_historical_herbals": {
+    "Real_Shennong_Bencao_to_ShanghanLun": {
+      "n_entries": 250,
+      "within_entry_second_half_remention": {
+        "head_p0": {
+          "hits": 147,
+          "total": 250,
+          "rate_pct": 58.8,
+          "ratio_vs_rand": 11.308,
+          "p_fisher_gt_rand": 3.4797e-70
+        },
+        "line1": {
+          "hits": 18,
+          "total": 1808,
+          "rate_pct": 1.0,
+          "ratio_vs_rand": 0.191,
+          "p_fisher_gt_rand": 1.0
+        },
+        "top3_tfidf": {
+          "hits": 111,
+          "total": 750,
+          "rate_pct": 14.8,
+          "ratio_vs_rand": 2.846,
+          "p_fisher_gt_rand": 2.4855e-10
+        },
+        "rand_body": {
+          "hits": 39,
+          "total": 750,
+          "rate_pct": 5.2,
+          "ratio_vs_rand": 1.0,
+          "p_fisher_gt_rand": 1.0
+        }
+      },
+      "cross_section_citation": {
+        "ShanghanLun_Prescriptions": {
+          "head_p0": {
+            "cited_types": 67,
+            "total_types": 247,
+            "rate_pct": 27.13,
+            "ratio_vs_rand": 1.36,
+            "p_fisher_gt_rand": 0.013682
+          },
+          "line1": {
+            "cited_types": 195,
+            "total_types": 766,
+            "rate_pct": 25.46,
+            "ratio_vs_rand": 1.277,
+            "p_fisher_gt_rand": 0.0081627
+          },
+          "top3_tfidf": {
+            "cited_types": 102,
+            "total_types": 735,
+            "rate_pct": 13.88,
+            "ratio_vs_rand": 0.696,
+            "p_fisher_gt_rand": 0.99898
+          },
+          "rand_body": {
+            "cited_types": 129,
+            "total_types": 647,
+            "rate_pct": 19.94,
+            "ratio_vs_rand": 1.0,
+            "p_fisher_gt_rand": 1.0
+          }
+        }
+      }
+    },
+    "Real_Bencao_Gangmu_to_ShanghanLun": {
+      "n_entries": 250,
+      "within_entry_second_half_remention": {
+        "head_p0": {
+          "hits": 146,
+          "total": 250,
+          "rate_pct": 58.4,
+          "ratio_vs_rand": 5.407,
+          "p_fisher_gt_rand": 3.4441e-49
+        },
+        "line1": {
+          "hits": 204,
+          "total": 1881,
+          "rate_pct": 10.85,
+          "ratio_vs_rand": 1.004,
+          "p_fisher_gt_rand": 0.51736
+        },
+        "top3_tfidf": {
+          "hits": 290,
+          "total": 750,
+          "rate_pct": 38.67,
+          "ratio_vs_rand": 3.58,
+          "p_fisher_gt_rand": 1.9203e-37
+        },
+        "rand_body": {
+          "hits": 81,
+          "total": 750,
+          "rate_pct": 10.8,
+          "ratio_vs_rand": 1.0,
+          "p_fisher_gt_rand": 1.0
+        }
+      },
+      "cross_section_citation": {
+        "ShanghanLun_Prescriptions": {
+          "head_p0": {
+            "cited_types": 61,
+            "total_types": 240,
+            "rate_pct": 25.42,
+            "ratio_vs_rand": 1.361,
+            "p_fisher_gt_rand": 0.016707
+          },
+          "line1": {
+            "cited_types": 198,
+            "total_types": 1122,
+            "rate_pct": 17.65,
+            "ratio_vs_rand": 0.945,
+            "p_fisher_gt_rand": 0.73323
+          },
+          "top3_tfidf": {
+            "cited_types": 148,
+            "total_types": 721,
+            "rate_pct": 20.53,
+            "ratio_vs_rand": 1.099,
+            "p_fisher_gt_rand": 0.20569
+          },
+          "rand_body": {
+            "cited_types": 135,
+            "total_types": 723,
+            "rate_pct": 18.67,
+            "ratio_vs_rand": 1.0,
+            "p_fisher_gt_rand": 1.0
+          }
+        }
+      }
+    },
+    "Real_Celsus_BookV_to_BookVI": {
+      "n_entries": 201,
+      "within_entry_second_half_remention": {
+        "head_p0": {
+          "hits": 12,
+          "total": 201,
+          "rate_pct": 5.97,
+          "ratio_vs_rand": 0.391,
+          "p_fisher_gt_rand": 0.99992
+        },
+        "line1": {
+          "hits": 250,
+          "total": 1605,
+          "rate_pct": 15.58,
+          "ratio_vs_rand": 1.021,
+          "p_fisher_gt_rand": 0.45545
+        },
+        "top3_tfidf": {
+          "hits": 163,
+          "total": 603,
+          "rate_pct": 27.03,
+          "ratio_vs_rand": 1.772,
+          "p_fisher_gt_rand": 3.507e-07
+        },
+        "rand_body": {
+          "hits": 92,
+          "total": 603,
+          "rate_pct": 15.26,
+          "ratio_vs_rand": 1.0,
+          "p_fisher_gt_rand": 1.0
+        }
+      },
+      "cross_section_citation": {
+        "Celsus_BookVI_Remedies": {
+          "head_p0": {
+            "cited_types": 23,
+            "total_types": 37,
+            "rate_pct": 62.16,
+            "ratio_vs_rand": 0.749,
+            "p_fisher_gt_rand": 0.99905
+          },
+          "line1": {
+            "cited_types": 600,
+            "total_types": 832,
+            "rate_pct": 72.12,
+            "ratio_vs_rand": 0.869,
+            "p_fisher_gt_rand": 1.0
+          },
+          "top3_tfidf": {
+            "cited_types": 407,
+            "total_types": 534,
+            "rate_pct": 76.22,
+            "ratio_vs_rand": 0.919,
+            "p_fisher_gt_rand": 0.99748
+          },
+          "rand_body": {
+            "cited_types": 438,
+            "total_types": 528,
+            "rate_pct": 82.95,
+            "ratio_vs_rand": 1.0,
+            "p_fisher_gt_rand": 1.0
+          }
+        }
+      }
+    }
+  }
+}
