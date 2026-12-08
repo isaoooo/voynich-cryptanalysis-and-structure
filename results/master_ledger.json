@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1072,
+  "n_experiments_indexed": 1075,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -29946,6 +29946,114 @@
           "test_id": "exp1072_herbalA_left18_post_conf_pc1_bif_perm",
           "role": "positive_claim",
           "raw_p": 0.000999,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1073,
+      "exp_id": "Exp1073",
+      "script": "src/exp1073_herbalA_left18_4p_bifolium_prefix_anatomy_pharma_transfer_and_visual16d.py",
+      "result_json": "results/exp1073_herbalA_left18_4p_bifolium_prefix_anatomy_pharma_transfer_and_visual16d.json",
+      "figure": "Fig. 344",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Herbal-A Left-18 4p Bifolium Lock Prefix Anatomy, Pharma Currier-A Transfer & 16D Visual Audit",
+      "headline": "Exp1073 (Layer-4 Pivot — Herbal-A Left-18 4-Page Bifolium Lock Prefix Anatomy, Cross-Section Pharma Currier-A Transfer & 16D Botanical Visual Audit)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1073_herbalA_left18_cho_prefix_bif_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1073_herbalA_left18_pharma_transfer_null",
+          "role": "null_control",
+          "raw_p": 0.89722,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1073_herbalA_left18_visual16d_mantel_null",
+          "role": "null_control",
+          "raw_p": 0.64818,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1074,
+      "exp_id": "Exp1074",
+      "script": "src/exp1074_stars_q20_bifolium_4p_vs_same_leaf_2p_zodiac_vs_starsmode_vs_all86d.py",
+      "result_json": "results/exp1074_stars_q20_bifolium_4p_vs_same_leaf_2p_zodiac_vs_starsmode_vs_all86d.json",
+      "figure": "Fig. 344",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "F_Illustrations_and_Anchors",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Stars Quire-20 4p Conjoint Bifolium vs 2p Same-Leaf R/V Reconciliation (Zodiac vs StarsMode vs 86D) & B=6 Power Audit",
+      "headline": "Exp1074 (Layer-4 Pivot — Stars Quire-20 4-Page Conjoint Bifolium vs 2-Page Same-Leaf R/V Reconciliation Continuous Zodiac Axis vs Stars-Native Mode 1/2 Axis vs Left-18 vs Full 86D & B=6 Power Audit)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1074_stars_q20_all86d_pc1_bif_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0095981,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1074_stars_q20_all86d_mv_conjoint_gt_bg",
+          "role": "positive_claim",
+          "raw_p": 0.0081984,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1074_stars_q20_all86d_mv_rv_gt_conjoint_within_bif",
+          "role": "positive_claim",
+          "raw_p": 0.0009998,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1075,
+      "exp_id": "Exp1075",
+      "script": "src/exp1075_stars_post_36affix_residual_stems_localization_vs_celsus_and_rare_mi.py",
+      "result_json": "results/exp1075_stars_post_36affix_residual_stems_localization_vs_celsus_and_rare_mi.json",
+      "figure": "Fig. 344",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Stars Post-36-Affix Residual Stem Localization vs Celsus & 2.5x Rare-Stem LeafMI Gap Decomposition",
+      "headline": "Exp1075 (Layer-4 Pivot — Dissecting Stars' Post-36-Affix Residual Stem Leaf Variance [0.0128 vs Celsus 0.0161] & Decomposing the 2.5x Rare-Stem LeafMI Gap [0.0987b vs 0.2428b])",
+      "fdr_tests": [
+        {
+          "test_id": "exp1075_stars_lt_celsus_matchedN_c2_single_leaf_excl_fisher",
+          "role": "positive_claim",
+          "raw_p": 0.0022096,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1075_stars_lt_celsus_full_c2_single_leaf_excl_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.0509e-07,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1075_celsus_top_post36affix_stem_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
           "survives_fdr_005": true
         }
       ]

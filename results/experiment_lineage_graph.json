@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1072,
-  "n_edges": 1617,
+  "n_nodes": 1075,
+  "n_edges": 1620,
   "status_counts": {
     "refuted": 48,
-    "supported": 920,
+    "supported": 923,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1248,
+    "derived_from": 1251,
     "refutes": 23,
     "synthesizes": 284,
     "narrows": 62
@@ -36586,7 +36586,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1075",
+          "exp_num": 1075,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1071",
@@ -36614,7 +36620,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1074",
+          "exp_num": 1074,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1072",
@@ -36640,6 +36652,84 @@
         {
           "exp_id": "Exp1068",
           "exp_num": 1068,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1073",
+          "exp_num": 1073,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1073",
+      "exp_num": 1073,
+      "title": "Herbal-A Left-18 4p Bifolium Lock Prefix Anatomy, Pharma Currier-A Transfer & 16D Visual Audit",
+      "headline": "Exp1073 (Layer-4 Pivot — Herbal-A Left-18 4-Page Bifolium Lock Prefix Anatomy, Cross-Section Pharma Currier-A Transfer & 16D Botanical Visual Audit)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 344",
+      "script": "src/exp1073_herbalA_left18_4p_bifolium_prefix_anatomy_pharma_transfer_and_visual16d.py",
+      "parents": [
+        {
+          "exp_id": "Exp1072",
+          "exp_num": 1072,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1074",
+      "exp_num": 1074,
+      "title": "Stars Quire-20 4p Conjoint Bifolium vs 2p Same-Leaf R/V Reconciliation (Zodiac vs StarsMode vs 86D) & B=6 Power Audit",
+      "headline": "Exp1074 (Layer-4 Pivot — Stars Quire-20 4-Page Conjoint Bifolium vs 2-Page Same-Leaf R/V Reconciliation Continuous Zodiac Axis vs Stars-Native Mode 1/2 Axis vs Left-18 vs Full 86D & B=6 Power Audit)",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "F_Illustrations_and_Anchors",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 344",
+      "script": "src/exp1074_stars_q20_bifolium_4p_vs_same_leaf_2p_zodiac_vs_starsmode_vs_all86d.py",
+      "parents": [
+        {
+          "exp_id": "Exp1071",
+          "exp_num": 1071,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1075",
+      "exp_num": 1075,
+      "title": "Stars Post-36-Affix Residual Stem Localization vs Celsus & 2.5x Rare-Stem LeafMI Gap Decomposition",
+      "headline": "Exp1075 (Layer-4 Pivot — Dissecting Stars' Post-36-Affix Residual Stem Leaf Variance [0.0128 vs Celsus 0.0161] & Decomposing the 2.5x Rare-Stem LeafMI Gap [0.0987b vs 0.2428b])",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 344",
+      "script": "src/exp1075_stars_post_36affix_residual_stems_localization_vs_celsus_and_rare_mi.py",
+      "parents": [
+        {
+          "exp_id": "Exp1070",
+          "exp_num": 1070,
           "relation": "derived_from"
         }
       ],
@@ -51198,6 +51288,33 @@
       "target_num": 1071,
       "relation": "derived_from",
       "note": "[Currier-B 3-Section Within-Quire 3-Tier Variance & Shared-Quire Tendency] Unified within-quire 3-tier variance shows NULL Bifolium-in-Quire across all 4 groups on Right-18 (p=0.106-0.524) & Left-18 (p>0.66); Herbal-B WithinQ-DiffScribe (0.0503, n=16 pairs in Quire F) < CrossQ-SameScribe (0.0697, n=152) yields leaf-block quire-label perm p=0.0474 (folio-level perm p=8.00e-4; Quire T H@ is n=1, H5 is all-Winter), suggesting quire-block clustering consistent with Vorlage, session, or assignment",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1070",
+      "target": "Exp1075",
+      "source_num": 1070,
+      "target_num": 1075,
+      "relation": "derived_from",
+      "note": "[Stars Post-36-Affix Residual Stem Localization vs Celsus & Rare c=2 Contrast] Per-stem post-36affix Leaf R^2 yields 0/50 BH-FDR<0.05 in Stars (3/50 raw p<0.05: a/ek/y, q>=0.275, peaking on f111, grad |r|=0.232) vs 3/50 BH-FDR<0.05 in matched Celsus (9/50 raw); subsampling Celsus Rare (N=6350->2533) equalizes AllMI (0.0971b vs Stars 0.1080b), showing the raw 2.5x Rare MI gap was Zipf-tail size, YET c=2 single-leaf exclusivity diverges sharply: Stars 11/143 (7.7%, 0.82x null) vs Celsus Matched-N 36/189 (19.1%, 2.06x null, Fisher p=2.21e-3; Full 89/312=28.5%, p=1.05e-7)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1071",
+      "target": "Exp1074",
+      "source_num": 1071,
+      "target_num": 1074,
+      "relation": "derived_from",
+      "note": "[Stars Q20 4p Bifolium vs 2p R/V Reconciliation & B=6 Power] Exp1071 NULL (30.0% p=0.531) was specific to unweighted ZodiacDeclCorr; ZodiacPC1 (69.0% p=0.029), StarsMode PC1 (73.7% p=0.030) & All-86D PC1 (83.5% p=0.0096, Conj_r=+0.846 p=0.034) all confirm significant 4p bifolium lock (5/6 sheets ZodiacPC1 sign-concordant, B5 f107/112 splits); All-86D multivariate cosine proves strict 2p R/V (+0.4735 p=2e-4) > 4p Conj (+0.2109 p=0.0082) > BG (-0.0944) with direct within-bif perm R/V-Conj=+0.2626 (p=0.0010); B=6 power is 27.1% at 40% true var and 81.2% at 80%",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1072",
+      "target": "Exp1073",
+      "source_num": 1072,
+      "target_num": 1073,
+      "relation": "derived_from",
+      "note": "[Herbal-A Left-18 4p Lock Prefix Anatomy, Pharma Transfer & 16D Visuals] Post-5-confound Left-18 PC1 (Bif-in-Q=54.5% p=0.0010, cos=0.907 vs raw) is driven by cho- (+0.606, Bif=40.6% q=0.0090) & <NULL> (+0.241, Bif=40.3% q=0.0450) vs y- (-0.432) & da- (-0.351) (2/18 BH-FDR<0.05); ZERO transfer to Currier-A Pharma (n=16, |cos|=0.033 perm p=0.897, |r|=0.073 p=0.787); 0/16 16D visuals BH-FDR<0.05 post-5-confound (Raw 2/16, Mantel r=-0.028 Q-strat p=0.648 NS)",
       "evidence_source": "curated"
     }
   ]

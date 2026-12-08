@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 344 — Exp1073–1075: Herbal-A Left-18 Prefix Lock Anatomy, Stars Q20 2p&amp;gt;4p&amp;gt;BG Hierarchy &amp;amp; Stars Post-Affix / Rare c=2 Contrast">
+  <title>Fig. 344 — Exp1073–1075: Herbal-A Left-18 Prefix Lock Anatomy, Stars Q20 2p&amp;gt;4p&amp;gt;BG Hierarchy &amp;amp; Stars Post-Affix / Rare c=2 Contrast</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 344 — Herbal-A Left-18 Prefix Lock (Exp1073), Stars Q20 2p &gt; 4p &gt; BG (Exp1074) &amp; Stars vs Celsus Rare c=2 (Exp1075)</text>
+  <text x="28" y="53" class="note">Exp1073: cho-/&lt;NULL&gt; vs y-/da- (0 transfer to Pharma, 0/16 visuals) | Exp1074: Q20 All-86D 83.5% Bif &amp; R/V&gt;Conj | Exp1075: Stars 0/50 FDR &amp; 0.82x c=2 burst.</text>
+  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Herbal-A Left-18 4p Lock Prefix Loadings (Exp1073)</text>
+  <text x="106.0" y="116" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">cho</text>
+  <rect x="112.0" y="107" width="97.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="214.0" y="116" class="val" style="font-size:7.1px">w=+0.606 | Bif-in-Q=40.6% (q=0.0090)</text>
+  <text x="106.0" y="137" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">y</text>
+  <rect x="112.0" y="128" width="69.2" height="9" rx="2" fill="#dc2626"/>
+  <text x="186.2" y="137" class="val" style="font-size:7.1px">w=-0.432 | Bif-in-Q=36.4% (q=0.0989)</text>
+  <text x="106.0" y="158" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">da</text>
+  <rect x="112.0" y="149" width="56.2" height="9" rx="2" fill="#dc2626"/>
+  <text x="173.2" y="158" class="val" style="font-size:7.1px">w=-0.351 | Bif-in-Q=34.8% (q=0.0660)</text>
+  <text x="106.0" y="179" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">&lt;NULL&gt;</text>
+  <rect x="112.0" y="170" width="38.6" height="9" rx="2" fill="#2563eb"/>
+  <text x="155.6" y="179" class="val" style="font-size:7.1px">w=+0.241 | Bif-in-Q=40.3% (q=0.0450)</text>
+  <line x1="38" y1="194" x2="438" y2="194" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="212" class="val" style="font-size:7.3px;fill:#2563eb">• PC1 Bif-in-Q: Raw 57.3% -&gt; Post-5Conf 54.5% (p=0.0010, cos=+0.907)</text>
+  <text x="40" y="230" class="axis" style="font-size:7.3px;fill:#1e293b">• Currier-A Pharma Transfer (n=16): |cos|=0.033 (perm p=0.897 NS), |r|=0.073</text>
+  <text x="40" y="248" class="axis" style="font-size:7.3px;fill:#475569">• 16D Visuals (n=87): Post-5Conf 0/16 BH-FDR (Raw 2/16), Mantel r=-0.028 (p=0.65 NS)</text>
+  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="298" class="subtitle">B. Stars vs Celsus Post-Affix Stems &amp; Rare c=2 (Exp1075)</text>
+  <text x="146.0" y="326" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Stars Rare (N=2533)</text>
+  <rect x="152.0" y="317" width="29.2" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="186.2" y="326" class="val" style="font-size:7.1px">11/143 (7.7%, 0.82x null)</text>
+  <text x="146.0" y="350" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Celsus Match-N (2533)</text>
+  <rect x="152.0" y="341" width="72.4" height="9.5" rx="2" fill="#059669"/>
+  <text x="229.4" y="350" class="val" style="font-size:7.1px">36/189 (19.1%, 2.06x null)</text>
+  <text x="146.0" y="374" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">Celsus Full (N=6350)</text>
+  <rect x="152.0" y="365" width="108.4" height="9.5" rx="2" fill="#d97706"/>
+  <text x="265.4" y="374" class="val" style="font-size:7.1px">89/312 (28.5%, 3.08x null)</text>
+  <line x1="38" y1="396" x2="438" y2="396" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="414" class="val" style="font-size:7.3px;fill:#dc2626">• Post-36Affix Per-Stem BH-FDR&lt;0.05: Stars 0/50 (raw 3/50, q&gt;=0.27) vs Celsus 3/50 (raw 9/50)</text>
+  <text x="40" y="432" class="axis" style="font-size:7.3px;fill:#1e293b">• Matched-N Rare AllMI equalizes: Stars 0.1080b vs Celsus-MatchN 0.0971b (Full 0.2086b)</text>
+  <text x="40" y="450" class="val" style="font-size:7.3px;fill:#059669">• Yet c=2 Single-Leaf Burstiness diverges sharply (Fisher p=2.210e-03 matched-N; p=1.05e-07 full).</text>
+  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">C. Stars Q20 Reconciliation: 2p R/V &gt; 4p Conjoint &gt; BG (Exp1074)</text>
+  <text x="482" y="106" class="axis" style="font-size:7.4px">1D Bifolium-in-Quire Variance Share across 5 projections (n=23 folios, 6 bifolia, 12 leaves)</text>
+  <text x="588.0" y="132" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">All-86D PC1</text>
+  <rect x="594.0" y="123" width="121.0" height="9.5" rx="2" fill="#059669"/>
+  <text x="720.0" y="132" class="val" style="font-size:7.0px">83.5% (p=0.0096, Conj_r=+0.85)</text>
+  <text x="588.0" y="156" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">R18 StarsMode PC1</text>
+  <rect x="594.0" y="147" width="106.8" height="9.5" rx="2" fill="#2563eb"/>
+  <text x="705.8" y="156" class="val" style="font-size:7.0px">73.7% (p=0.0300, Conj_r=+0.74)</text>
+  <text x="588.0" y="180" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">R18 Zodiac PC1</text>
+  <rect x="594.0" y="171" width="100.0" height="9.5" rx="2" fill="#7c3aed"/>
+  <text x="699.0" y="180" class="val" style="font-size:7.0px">69.0% (p=0.0290, Conj_r=+0.74)</text>
+  <text x="588.0" y="204" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">L18 Stars PC1</text>
+  <rect x="594.0" y="195" width="94.5" height="9.5" rx="2" fill="#d97706"/>
+  <text x="693.5" y="204" class="val" style="font-size:7.0px">65.2% (p=0.0750, Conj_r=+0.56)</text>
+  <text x="588.0" y="228" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">R18 DeclCorr (1071)</text>
+  <rect x="594.0" y="219" width="43.5" height="9.5" rx="2" fill="#94a3b8"/>
+  <text x="642.5" y="228" class="val" style="font-size:7.0px">30.0% (p=0.5311, Conj_r=-0.24)</text>
+  <line x1="482" y1="252" x2="882" y2="252" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="486" y="270" class="badge" style="font-size:7.6px;fill:#0f172a">Multivariate Cosine Hierarchy (Within-Bifolium 4-Folio Perm for R/V&gt;Conj):</text>
+  <text x="486" y="290" class="val" style="font-size:7.4px;fill:#059669">• All-86D: 2p R/V +0.473 (p=2e-4) &gt; 4p Conj +0.211 (p=0.008) &gt; BG -0.094</text>
+  <text x="494" y="307" class="val" style="font-size:7.4px;fill:#2563eb">Direct R/V - Conj = +0.2626 (within-bif perm p=0.0010)</text>
+  <text x="486" y="326" class="axis" style="font-size:7.3px;fill:#1e293b">• Right-18: R/V +0.441 &gt; Conj +0.213 (p_diff=0.0032) | Left-18: p_diff=0.0026</text>
+  <text x="486" y="348" class="axis" style="font-size:7.3px;fill:#1e293b">• Sheet-by-Sheet (6 Bifolia): 5/6 match Zodiac PC1 sign (4/6 Mode PC1; B5 f107/112 splits)</text>
+  <text x="486" y="368" class="axis" style="font-size:7.3px;fill:#475569">• B=6 Power Sim (alpha=0.05): 20% var-&gt;11.8%, 40%-&gt;27.1%, 60%-&gt;52.1%, 80%-&gt;81.2%</text>
+  <text x="486" y="394" class="val" style="font-size:7.3px;fill:#059669">• Verdict: Q20 has BOTH real 4p lock (83.5% on 86D) AND strictly stronger 2p R/V lock (p=0.001).</text>
+  <text x="486" y="466" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,075 experiments).</text>
+  <text x="28" y="505" class="note">v15.224.0 (Exp1073-1075, Fig. 344): Herbal-A Left-18 Prefix Anatomy, Stars Q20 2p&gt;4p&gt;BG Reconciliation &amp; Stars vs Celsus Rare c=2 Contrast.</text>
+</svg>

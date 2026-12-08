@@ -1,5 +1,5 @@
 {
-  "version": "15.223.0",
+  "version": "15.224.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1260,6 +1260,9 @@
     "audit_positive_claims_surviving_bh_fdr_005": 1268,
     "exp1070_stars_post_36affix_leaf_r2_ret_pct": 8.1,
     "exp1072_herbalA_left18_post_conf_bif_pct": 53.7,
-    "exp1071_herbalB_quire_perm_leaf_p": 0.0474
+    "exp1071_herbalB_quire_perm_leaf_p": 0.0474,
+    "exp1073_herbalA_l18_cho_bif_pct": 40.6,
+    "exp1074_stars_q20_all86d_bif_pct": 83.5,
+    "exp1075_stars_c2_single_leaf_excl_pct": 7.69
   }
 }

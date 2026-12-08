@@ -29924,6 +29924,129 @@ def build_fig343_exp1070_1072(r1070: dict, r1071: dict, r1072: dict) -> str:
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
+def build_fig344_exp1073_1075(r1073: dict, r1074: dict, r1075: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Fig. 344 — Exp1073–1075: Herbal-A Left-18 Prefix Lock Anatomy, Stars Q20 2p&gt;4p&gt;BG Hierarchy &amp; Stars Post-Affix / Rare c=2 Contrast",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 344 — Herbal-A Left-18 Prefix Lock (Exp1073), Stars Q20 2p &gt; 4p &gt; BG (Exp1074) &amp; Stars vs Celsus Rare c=2 (Exp1075)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Exp1073: cho-/&lt;NULL&gt; vs y-/da- (0 transfer to Pharma, 0/16 visuals) | Exp1074: Q20 All-86D 83.5% Bif &amp; R/V&gt;Conj | Exp1075: Stars 0/50 FDR &amp; 0.82x c=2 burst.</text>'
+    )
+
+    # Panel A (Top-Left): Exp1073 Herbal-A Left-18 Prefix Anatomy, Pharma Transfer & Visuals
+    lines.append('  <rect x="24" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Herbal-A Left-18 4p Lock Prefix Loadings (Exp1073)</text>')
+    pa73 = r1073["part_a_prefix_anatomy"]
+    pb73 = r1073["part_b_pharma_transfer"]
+    pc73 = r1073["part_c_visual16d_and_quire"]
+    top4_p = pa73["prefixes_sorted_by_abs_loading_post"][:4]
+    ax0 = 112.0
+    for idx, pr in enumerate(top4_p):
+        yc = 112 + idx * 21
+        val = pr["loading_post"]
+        bw = min(max(abs(val) * 160.0, 4.0), 110.0)
+        col = "#2563eb" if val >= 0 else "#dc2626"
+        lines.append(f'  <text x="{ax0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.6px;fill:#1e293b">{escape(pr["prefix"])}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">w={val:+.3f} | Bif-in-Q={pr["pct_bif_in_q"]:.1f}% (q={pr["q_bh_bif_in_q"]:.4f})</text>')
+    lines.append('  <line x1="38" y1="194" x2="438" y2="194" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="212" class="val" style="font-size:7.3px;fill:#2563eb">• PC1 Bif-in-Q: Raw {pa73["pc1_vd_raw"]["pct_within_quire_between_bifolium"]:.1f}% -&gt; Post-5Conf {pa73["pc1_vd_post_5conf"]["pct_within_quire_between_bifolium"]:.1f}% (p=0.0010, cos={pa73["cos_loadings_raw_vs_post"]:+.3f})</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="230" class="axis" style="font-size:7.3px;fill:#1e293b">• Currier-A Pharma Transfer (n={pb73["n_pharma_folios"]}): |cos|={pb73["abs_cos_wHA_vs_wPharma_post_5conf"]:.3f} (perm p={pb73["p_cos_post_5000x_prefix_perm"]:.3f} NS), |r|={pb73["abs_r_proj_vs_pharma_pc1_post_5conf"]:.3f}</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="248" class="axis" style="font-size:7.3px;fill:#475569">• 16D Visuals (n={pc73["n_visual_matched"]}): Post-5Conf {pc73["n_visual_bh_fdr_005_post_5conf"]}/16 BH-FDR (Raw 2/16), Mantel r={pc73["mantel_16d_visual_vs_l18_post_5conf_r"]:+.3f} (p={pc73["mantel_quire_stratified_2000x_p"]:.2f} NS)</text>'
+    )
+
+    # Panel B (Bottom-Left): Exp1075 Stars vs Celsus Post-36-Affix Residual & Rare c=2 Contrast
+    lines.append('  <rect x="24" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="298" class="subtitle">B. Stars vs Celsus Post-Affix Stems &amp; Rare c=2 (Exp1075)</text>')
+    pa75_s = r1075["part_a_per_stem_residual_localization"]["MS408_Stars"]
+    pa75_c = r1075["part_a_per_stem_residual_localization"]["Latin_Celsus"]
+    pb75 = r1075["part_b_rare_stem_leaf_mi_gap"]
+    b_rows = [
+        ("Stars Rare (N=2533)", pb75["MS408_Stars_Rare"]["single_leaf_excl_c2_types"] * 100.0, f"{pb75['MS408_Stars_Rare']['c2_single_leaf_count']}/{pb75['MS408_Stars_Rare']['c2_n_types']} ({pb75['MS408_Stars_Rare']['single_leaf_excl_c2_types']*100:.1f}%, 0.82x null)", "#2563eb"),
+        ("Celsus Match-N (2533)", pb75["Celsus_Rare_MatchedN"]["single_leaf_excl_c2_types"] * 100.0, f"{pb75['Celsus_Rare_MatchedN']['c2_single_leaf_count']}/{pb75['Celsus_Rare_MatchedN']['c2_n_types']} ({pb75['Celsus_Rare_MatchedN']['single_leaf_excl_c2_types']*100:.1f}%, 2.06x null)", "#059669"),
+        ("Celsus Full (N=6350)", pb75["Celsus_Rare_Full"]["single_leaf_excl_c2_types"] * 100.0, f"{pb75['Celsus_Rare_Full']['c2_single_leaf_count']}/{pb75['Celsus_Rare_Full']['c2_n_types']} ({pb75['Celsus_Rare_Full']['single_leaf_excl_c2_types']*100:.1f}%, 3.08x null)", "#d97706"),
+    ]
+    bx0 = 152.0
+    for idx, (lbl, pct_v, txt, col) in enumerate(b_rows):
+        yc = 322 + idx * 24
+        bw = min(max(pct_v * 3.8, 4.0), 120.0)
+        lines.append(f'  <text x="{bx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.5px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.1px">{escape(txt)}</text>')
+    lines.append('  <line x1="38" y1="396" x2="438" y2="396" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="40" y="414" class="val" style="font-size:7.3px;fill:#dc2626">• Post-36Affix Per-Stem BH-FDR&lt;0.05: Stars {pa75_s["n_sig_bh_fdr_005"]}/50 (raw {pa75_s["n_sig_raw_p005"]}/50, q&gt;=0.27) vs Celsus {pa75_c["n_sig_bh_fdr_005"]}/50 (raw {pa75_c["n_sig_raw_p005"]}/50)</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="432" class="axis" style="font-size:7.3px;fill:#1e293b">• Matched-N Rare AllMI equalizes: Stars {pb75["MS408_Stars_Rare"]["excess_leaf_mi_all_rare_bits"]:.4f}b vs Celsus-MatchN {pb75["Celsus_Rare_MatchedN"]["excess_leaf_mi_all_rare_bits"]:.4f}b (Full {pb75["Celsus_Rare_Full"]["excess_leaf_mi_all_rare_bits"]:.4f}b)</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="450" class="val" style="font-size:7.3px;fill:#059669">• Yet c=2 Single-Leaf Burstiness diverges sharply (Fisher p={pb75["fisher_p_stars_lt_celsus_matchedN_c2_excl"]:.3e} matched-N; p={pb75["fisher_p_stars_lt_celsus_full_c2_excl"]:.2e} full).</text>'
+    )
+
+    # Panel C (Right, full height): Exp1074 Stars Q20 4p Bifolium vs 2p R/V Reconciliation & Power
+    lines.append('  <rect x="466" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">C. Stars Q20 Reconciliation: 2p R/V &gt; 4p Conjoint &gt; BG (Exp1074)</text>')
+    lines.append('  <text x="482" y="106" class="axis" style="font-size:7.4px">1D Bifolium-in-Quire Variance Share across 5 projections (n=23 folios, 6 bifolia, 12 leaves)</text>')
+    a74_1d = r1074["part_a_1d_axes"]
+    a74_mv = r1074["part_a_multivariate_cosines"]
+    c_1d = [
+        ("All-86D PC1", "All86D_StarsPC1_1D", "#059669"),
+        ("R18 StarsMode PC1", "Right18_StarsMode_PC1_1D", "#2563eb"),
+        ("R18 Zodiac PC1", "Right18_ZodiacPC1_1D", "#7c3aed"),
+        ("L18 Stars PC1", "Left18_StarsPC1_1D", "#d97706"),
+        ("R18 DeclCorr (1071)", "Right18_ZodiacDeclCorr_Exp1071_1D", "#94a3b8"),
+    ]
+    cx0 = 594.0
+    for idx, (lbl, k1d, col) in enumerate(c_1d):
+        yc = 128 + idx * 24
+        vd = a74_1d[k1d]
+        bpct = vd["pct_within_quire_between_bifolium"]
+        bw = min(max(bpct * 1.45, 4.0), 130.0)
+        lines.append(f'  <text x="{cx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9.5" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">{bpct:.1f}% (p={vd["within_quire_bifolium_perm_p"]:.4f}, Conj_r={vd["conjoint_quire_demeaned_r"]:+.2f})</text>')
+
+    lines.append('  <line x1="482" y1="252" x2="882" y2="252" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="486" y="270" class="badge" style="font-size:7.6px;fill:#0f172a">Multivariate Cosine Hierarchy (Within-Bifolium 4-Folio Perm for R/V&gt;Conj):</text>')
+    mv86 = a74_mv["All_86D"]
+    mvr18 = a74_mv["Right_18"]
+    mvl18 = a74_mv["Left_18"]
+    lines.append(
+        f'  <text x="486" y="290" class="val" style="font-size:7.4px;fill:#059669">• All-86D: 2p R/V +{mv86["cos_same_leaf_rv"]:.3f} (p=2e-4) &gt; 4p Conj +{mv86["cos_conjoint_diff_leaf"]:.3f} (p=0.008) &gt; BG {mv86["cos_nonconjoint_bg"]:+.3f}</text>'
+    )
+    lines.append(
+        f'  <text x="494" y="307" class="val" style="font-size:7.4px;fill:#2563eb">Direct R/V - Conj = +{mv86["rv_minus_conjoint"]:.4f} (within-bif perm p={mv86["p_rv_gt_conjoint_within_bif_perm"]:.4f})</text>'
+    )
+    lines.append(
+        f'  <text x="486" y="326" class="axis" style="font-size:7.3px;fill:#1e293b">• Right-18: R/V +{mvr18["cos_same_leaf_rv"]:.3f} &gt; Conj +{mvr18["cos_conjoint_diff_leaf"]:.3f} (p_diff={mvr18["p_rv_gt_conjoint_within_bif_perm"]:.4f}) | Left-18: p_diff={mvl18["p_rv_gt_conjoint_within_bif_perm"]:.4f}</text>'
+    )
+    sh74 = r1074["part_b_sheet_by_sheet_audit"]
+    pw74 = r1074["part_b_power_simulation_b6"]
+    lines.append(
+        f'  <text x="486" y="348" class="axis" style="font-size:7.3px;fill:#1e293b">• Sheet-by-Sheet (6 Bifolia): {sh74["n_zodiac_sign_concordant"]}/6 match Zodiac PC1 sign ({sh74["n_stars_mode_sign_concordant"]}/6 Mode PC1; B5 f107/112 splits)</text>'
+    )
+    lines.append(
+        f'  <text x="486" y="368" class="axis" style="font-size:7.3px;fill:#475569">• B=6 Power Sim (alpha=0.05): 20% var-&gt;{pw74["true_bif_var_20pct"]["power_alpha_005"]*100:.1f}%, 40%-&gt;{pw74["true_bif_var_40pct"]["power_alpha_005"]*100:.1f}%, 60%-&gt;{pw74["true_bif_var_60pct"]["power_alpha_005"]*100:.1f}%, 80%-&gt;{pw74["true_bif_var_80pct"]["power_alpha_005"]*100:.1f}%</text>'
+    )
+    lines.append(
+        '  <text x="486" y="394" class="val" style="font-size:7.3px;fill:#059669">• Verdict: Q20 has BOTH real 4p lock (83.5% on 86D) AND strictly stronger 2p R/V lock (p=0.001).</text>'
+    )
+    lines.append('  <text x="486" y="466" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,075 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.224.0 (Exp1073-1075, Fig. 344): Herbal-A Left-18 Prefix Anatomy, Stars Q20 2p&gt;4p&gt;BG Reconciliation &amp; Stars vs Celsus Rare c=2 Contrast.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -30985,6 +31108,9 @@ def generate_figures() -> list[Path]:
     r1070 = json.loads((RESULTS_DIR / "exp1070_stars_post_affix_residual_stem_info_budget_latin_and_heavytail.json").read_text(encoding="utf-8"))
     r1071 = json.loads((RESULTS_DIR / "exp1071_currierB_3section_within_quire_3tier_variance_r18_l18_and_shared_quire.json").read_text(encoding="utf-8"))
     r1072 = json.loads((RESULTS_DIR / "exp1072_herbalA_true_physical_unit_bifolium_4p_vs_same_leaf_2p_all_spaces.json").read_text(encoding="utf-8"))
+    r1073 = json.loads((RESULTS_DIR / "exp1073_herbalA_left18_4p_bifolium_prefix_anatomy_pharma_transfer_and_visual16d.json").read_text(encoding="utf-8"))
+    r1074 = json.loads((RESULTS_DIR / "exp1074_stars_q20_bifolium_4p_vs_same_leaf_2p_zodiac_vs_starsmode_vs_all86d.json").read_text(encoding="utf-8"))
+    r1075 = json.loads((RESULTS_DIR / "exp1075_stars_post_36affix_residual_stems_localization_vs_celsus_and_rare_mi.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -31330,6 +31456,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig341_exp1064_1066_herbalB_single_scribe_pure49_ar1_and_herbalA_ortho_axis.svg", build_fig341_exp1064_1066(r1064, r1065, r1066)),
         (FIGURES_DIR / "fig342_exp1067_1069_drop_e_residual_collapse_herbalA_confounds_and_hand2_quire_blocks.svg", build_fig342_exp1067_1069(r1067, r1068, r1069)),
         (FIGURES_DIR / "fig343_exp1070_1072_post_affix_stem_budget_curB_shared_quire_and_herbalA_4p_bifolium.svg", build_fig343_exp1070_1072(r1070, r1071, r1072)),
+        (FIGURES_DIR / "fig344_exp1073_1075_herbalA_left18_anatomy_q20_2p_vs_4p_and_stars_rare_c2.svg", build_fig344_exp1073_1075(r1073, r1074, r1075)),
     ]
     written = []
     for path, content in outputs:

@@ -1088,6 +1088,9 @@ from exp1069_herbalB_hand2_bimodality_conjoint_bifolium_and_3scribe_quire_map im
 from exp1070_stars_post_affix_residual_stem_info_budget_latin_and_heavytail import run_exp1070
 from exp1071_currierB_3section_within_quire_3tier_variance_r18_l18_and_shared_quire import run_exp1071
 from exp1072_herbalA_true_physical_unit_bifolium_4p_vs_same_leaf_2p_all_spaces import run_exp1072
+from exp1073_herbalA_left18_4p_bifolium_prefix_anatomy_pharma_transfer_and_visual16d import run_exp1073
+from exp1074_stars_q20_bifolium_4p_vs_same_leaf_2p_zodiac_vs_starsmode_vs_all86d import run_exp1074
+from exp1075_stars_post_36affix_residual_stems_localization_vs_celsus_and_rare_mi import run_exp1075
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2187,6 +2190,9 @@ def main():
     r1070 = run_exp1070()
     r1071 = run_exp1071()
     r1072 = run_exp1072()
+    r1073 = run_exp1073()
+    r1074 = run_exp1074()
+    r1075 = run_exp1075()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3469,6 +3475,9 @@ def main():
             "exp1070_stars_post_36affix_leaf_r2_ret_pct": r1070["part_a_stem_info_budget_vs_latin"]["MS408_Stars"]["post_affix_50d_leaf_r2"]["retention_pct"],
             "exp1071_herbalB_quire_perm_leaf_p": r1071["part_b_shared_multi_scribe_quires"]["herbalB_quire_vs_scribe_pair_contrast"]["quire_label_perm_leaf_block_5000x_p"],
             "exp1072_herbalA_left18_post_conf_bif_pct": r1072["part_a_4spaces_raw_vs_post_confound"]["Post_5Confound_Residual"]["Left_18"]["pc1_vd"]["pct_bif_in_q"],
+            "exp1073_herbalA_l18_cho_bif_pct": r1073["part_a_prefix_anatomy"]["prefixes_sorted_by_abs_loading_post"][0]["pct_bif_in_q"],
+            "exp1074_stars_q20_all86d_bif_pct": r1074["part_a_1d_axes"]["All86D_StarsPC1_1D"]["pct_within_quire_between_bifolium"],
+            "exp1075_stars_c2_single_leaf_excl_pct": round(100.0 * r1075["part_b_rare_stem_leaf_mi_gap"]["MS408_Stars_Rare"]["single_leaf_excl_c2_types"], 2),
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

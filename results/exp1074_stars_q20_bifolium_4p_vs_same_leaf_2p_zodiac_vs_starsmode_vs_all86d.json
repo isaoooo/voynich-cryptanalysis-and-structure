@@ -1,0 +1,415 @@
+{
+  "experiment": "Exp1074",
+  "title": "Stars Quire-20 4p Conjoint Bifolium vs 2p Same-Leaf R/V Reconciliation (Zodiac vs StarsMode vs 86D) & B=6 Power Audit",
+  "sample_counts": {
+    "n_folios": 23,
+    "n_bifolia": 6,
+    "n_leaves": 12,
+    "folios": [
+      "f103r",
+      "f103v",
+      "f104r",
+      "f104v",
+      "f105r",
+      "f105v",
+      "f106r",
+      "f106v",
+      "f107r",
+      "f107v",
+      "f108r",
+      "f108v",
+      "f111r",
+      "f111v",
+      "f112r",
+      "f112v",
+      "f113r",
+      "f113v",
+      "f114r",
+      "f114v",
+      "f115r",
+      "f115v",
+      "f116r"
+    ],
+    "pearson_r_zodiac_vs_starsmode": 0.9052,
+    "pearson_r_starsmode_vs_all86d_pc1": 0.9334
+  },
+  "part_a_1d_axes": {
+    "Right18_ZodiacDeclCorr_Exp1071_1D": {
+      "n_folios": 23,
+      "n_quires": 1,
+      "n_bifolia": 6,
+      "n_leaves": 12,
+      "pct_between_quire": 0.0,
+      "pct_within_quire_between_bifolium": 30.02,
+      "pct_within_bifolium_between_leaf": 40.71,
+      "pct_within_leaf_rv": 29.27,
+      "within_quire_bifolium_share_of_leaf_var_obs": 0.4245,
+      "within_quire_bifolium_share_null": 0.4652,
+      "within_quire_bifolium_perm_p": 0.53109,
+      "n_conjoint_leaf_pairs": 6,
+      "conjoint_raw_r": -0.2399,
+      "conjoint_raw_p": 0.64708,
+      "conjoint_quire_demeaned_r": -0.2399,
+      "conjoint_quire_demeaned_p": 0.64708,
+      "n_same_leaf_rv_pairs": 11,
+      "same_leaf_rv_r": 0.4744,
+      "same_leaf_rv_p": 0.14039
+    },
+    "Right18_ZodiacPC1_1D": {
+      "n_folios": 23,
+      "n_quires": 1,
+      "n_bifolia": 6,
+      "n_leaves": 12,
+      "pct_between_quire": 0.0,
+      "pct_within_quire_between_bifolium": 68.99,
+      "pct_within_bifolium_between_leaf": 14.18,
+      "pct_within_leaf_rv": 16.83,
+      "within_quire_bifolium_share_of_leaf_var_obs": 0.8295,
+      "within_quire_bifolium_share_null": 0.4705,
+      "within_quire_bifolium_perm_p": 0.028994,
+      "n_conjoint_leaf_pairs": 6,
+      "conjoint_raw_r": 0.7369,
+      "conjoint_raw_p": 0.094743,
+      "conjoint_quire_demeaned_r": 0.7369,
+      "conjoint_quire_demeaned_p": 0.094743,
+      "n_same_leaf_rv_pairs": 11,
+      "same_leaf_rv_r": 0.6735,
+      "same_leaf_rv_p": 0.023089
+    },
+    "Right18_StarsMode_PC1_1D": {
+      "n_folios": 23,
+      "n_quires": 1,
+      "n_bifolia": 6,
+      "n_leaves": 12,
+      "pct_between_quire": 0.0,
+      "pct_within_quire_between_bifolium": 73.65,
+      "pct_within_bifolium_between_leaf": 12.27,
+      "pct_within_leaf_rv": 14.09,
+      "within_quire_bifolium_share_of_leaf_var_obs": 0.8572,
+      "within_quire_bifolium_share_null": 0.4637,
+      "within_quire_bifolium_perm_p": 0.029994,
+      "n_conjoint_leaf_pairs": 6,
+      "conjoint_raw_r": 0.7446,
+      "conjoint_raw_p": 0.089536,
+      "conjoint_quire_demeaned_r": 0.7446,
+      "conjoint_quire_demeaned_p": 0.089536,
+      "n_same_leaf_rv_pairs": 11,
+      "same_leaf_rv_r": 0.7263,
+      "same_leaf_rv_p": 0.01137
+    },
+    "Left18_StarsPC1_1D": {
+      "n_folios": 23,
+      "n_quires": 1,
+      "n_bifolia": 6,
+      "n_leaves": 12,
+      "pct_between_quire": 0.0,
+      "pct_within_quire_between_bifolium": 65.15,
+      "pct_within_bifolium_between_leaf": 19.55,
+      "pct_within_leaf_rv": 15.3,
+      "within_quire_bifolium_share_of_leaf_var_obs": 0.7692,
+      "within_quire_bifolium_share_null": 0.4705,
+      "within_quire_bifolium_perm_p": 0.074985,
+      "n_conjoint_leaf_pairs": 6,
+      "conjoint_raw_r": 0.565,
+      "conjoint_raw_p": 0.24266,
+      "conjoint_quire_demeaned_r": 0.565,
+      "conjoint_quire_demeaned_p": 0.24266,
+      "n_same_leaf_rv_pairs": 11,
+      "same_leaf_rv_r": 0.6966,
+      "same_leaf_rv_p": 0.017236
+    },
+    "All86D_StarsPC1_1D": {
+      "n_folios": 23,
+      "n_quires": 1,
+      "n_bifolia": 6,
+      "n_leaves": 12,
+      "pct_between_quire": 0.0,
+      "pct_within_quire_between_bifolium": 83.48,
+      "pct_within_bifolium_between_leaf": 8.94,
+      "pct_within_leaf_rv": 7.59,
+      "within_quire_bifolium_share_of_leaf_var_obs": 0.9033,
+      "within_quire_bifolium_share_null": 0.4714,
+      "within_quire_bifolium_perm_p": 0.0095981,
+      "n_conjoint_leaf_pairs": 6,
+      "conjoint_raw_r": 0.8459,
+      "conjoint_raw_p": 0.033776,
+      "conjoint_quire_demeaned_r": 0.8459,
+      "conjoint_quire_demeaned_p": 0.033776,
+      "n_same_leaf_rv_pairs": 11,
+      "same_leaf_rv_r": 0.8571,
+      "same_leaf_rv_p": 0.00074866
+    }
+  },
+  "part_a_multivariate_cosines": {
+    "Right_18": {
+      "n_rv_pairs": 11,
+      "n_conjoint_pairs": 22,
+      "n_nonconjoint_pairs": 220,
+      "cos_same_leaf_rv": 0.4406,
+      "cos_conjoint_diff_leaf": 0.2132,
+      "cos_nonconjoint_bg": -0.0902,
+      "rv_minus_bg": 0.5308,
+      "p_rv_gt_bg_folio_perm": 0.00019996,
+      "conjoint_minus_bg": 0.3034,
+      "p_conjoint_gt_bg_leaf_perm": 0.020796,
+      "rv_minus_conjoint": 0.2274,
+      "p_rv_gt_conjoint_within_bif_perm": 0.0031994
+    },
+    "Left_18": {
+      "n_rv_pairs": 11,
+      "n_conjoint_pairs": 22,
+      "n_nonconjoint_pairs": 220,
+      "cos_same_leaf_rv": 0.4672,
+      "cos_conjoint_diff_leaf": 0.2113,
+      "cos_nonconjoint_bg": -0.0925,
+      "rv_minus_bg": 0.5597,
+      "p_rv_gt_bg_folio_perm": 0.00019996,
+      "conjoint_minus_bg": 0.3038,
+      "p_conjoint_gt_bg_leaf_perm": 0.010998,
+      "rv_minus_conjoint": 0.2559,
+      "p_rv_gt_conjoint_within_bif_perm": 0.0025995
+    },
+    "Top_50": {
+      "n_rv_pairs": 11,
+      "n_conjoint_pairs": 22,
+      "n_nonconjoint_pairs": 220,
+      "cos_same_leaf_rv": 0.5123,
+      "cos_conjoint_diff_leaf": 0.2816,
+      "cos_nonconjoint_bg": -0.1002,
+      "rv_minus_bg": 0.6125,
+      "p_rv_gt_bg_folio_perm": 0.00019996,
+      "conjoint_minus_bg": 0.3819,
+      "p_conjoint_gt_bg_leaf_perm": 0.026995,
+      "rv_minus_conjoint": 0.2306,
+      "p_rv_gt_conjoint_within_bif_perm": 0.073585
+    },
+    "All_86D": {
+      "n_rv_pairs": 11,
+      "n_conjoint_pairs": 22,
+      "n_nonconjoint_pairs": 220,
+      "cos_same_leaf_rv": 0.4735,
+      "cos_conjoint_diff_leaf": 0.2109,
+      "cos_nonconjoint_bg": -0.0944,
+      "rv_minus_bg": 0.5679,
+      "p_rv_gt_bg_folio_perm": 0.00019996,
+      "conjoint_minus_bg": 0.3053,
+      "p_conjoint_gt_bg_leaf_perm": 0.0081984,
+      "rv_minus_conjoint": 0.2626,
+      "p_rv_gt_conjoint_within_bif_perm": 0.0009998
+    }
+  },
+  "part_b_sheet_by_sheet_audit": {
+    "n_sheets": 6,
+    "n_stars_mode_sign_concordant": 4,
+    "n_zodiac_sign_concordant": 5,
+    "sheets": [
+      {
+        "bifolium_B": "1",
+        "leaves": [
+          {
+            "leaf": "f103",
+            "folios": [
+              "f103r",
+              "f103v"
+            ],
+            "zodiac_mean": -0.0854,
+            "stars_mode_mean": -0.086,
+            "all86d_pc1_mean": -0.1359,
+            "stars_mode_sign": "-",
+            "zodiac_sign": "-"
+          },
+          {
+            "leaf": "f116",
+            "folios": [
+              "f116r"
+            ],
+            "zodiac_mean": -0.026,
+            "stars_mode_mean": -0.0549,
+            "all86d_pc1_mean": -0.0539,
+            "stars_mode_sign": "-",
+            "zodiac_sign": "-"
+          }
+        ],
+        "stars_mode_sign_concordant": true,
+        "zodiac_sign_concordant": true
+      },
+      {
+        "bifolium_B": "2",
+        "leaves": [
+          {
+            "leaf": "f104",
+            "folios": [
+              "f104r",
+              "f104v"
+            ],
+            "zodiac_mean": 0.0354,
+            "stars_mode_mean": 0.0356,
+            "all86d_pc1_mean": 0.0741,
+            "stars_mode_sign": "+",
+            "zodiac_sign": "+"
+          },
+          {
+            "leaf": "f115",
+            "folios": [
+              "f115r",
+              "f115v"
+            ],
+            "zodiac_mean": 0.026,
+            "stars_mode_mean": -0.0019,
+            "all86d_pc1_mean": 0.0579,
+            "stars_mode_sign": "-",
+            "zodiac_sign": "+"
+          }
+        ],
+        "stars_mode_sign_concordant": false,
+        "zodiac_sign_concordant": true
+      },
+      {
+        "bifolium_B": "3",
+        "leaves": [
+          {
+            "leaf": "f105",
+            "folios": [
+              "f105r",
+              "f105v"
+            ],
+            "zodiac_mean": 0.05,
+            "stars_mode_mean": 0.0601,
+            "all86d_pc1_mean": 0.1048,
+            "stars_mode_sign": "+",
+            "zodiac_sign": "+"
+          },
+          {
+            "leaf": "f114",
+            "folios": [
+              "f114r",
+              "f114v"
+            ],
+            "zodiac_mean": 0.0304,
+            "stars_mode_mean": 0.0569,
+            "all86d_pc1_mean": 0.1082,
+            "stars_mode_sign": "+",
+            "zodiac_sign": "+"
+          }
+        ],
+        "stars_mode_sign_concordant": true,
+        "zodiac_sign_concordant": true
+      },
+      {
+        "bifolium_B": "4",
+        "leaves": [
+          {
+            "leaf": "f106",
+            "folios": [
+              "f106r",
+              "f106v"
+            ],
+            "zodiac_mean": 0.0049,
+            "stars_mode_mean": 0.0256,
+            "all86d_pc1_mean": 0.0391,
+            "stars_mode_sign": "+",
+            "zodiac_sign": "+"
+          },
+          {
+            "leaf": "f113",
+            "folios": [
+              "f113r",
+              "f113v"
+            ],
+            "zodiac_mean": 0.0428,
+            "stars_mode_mean": 0.051,
+            "all86d_pc1_mean": 0.0623,
+            "stars_mode_sign": "+",
+            "zodiac_sign": "+"
+          }
+        ],
+        "stars_mode_sign_concordant": true,
+        "zodiac_sign_concordant": true
+      },
+      {
+        "bifolium_B": "5",
+        "leaves": [
+          {
+            "leaf": "f107",
+            "folios": [
+              "f107r",
+              "f107v"
+            ],
+            "zodiac_mean": 0.0008,
+            "stars_mode_mean": 0.0422,
+            "all86d_pc1_mean": 0.012,
+            "stars_mode_sign": "+",
+            "zodiac_sign": "+"
+          },
+          {
+            "leaf": "f112",
+            "folios": [
+              "f112r",
+              "f112v"
+            ],
+            "zodiac_mean": -0.0248,
+            "stars_mode_mean": -0.033,
+            "all86d_pc1_mean": -0.063,
+            "stars_mode_sign": "-",
+            "zodiac_sign": "-"
+          }
+        ],
+        "stars_mode_sign_concordant": false,
+        "zodiac_sign_concordant": false
+      },
+      {
+        "bifolium_B": "6",
+        "leaves": [
+          {
+            "leaf": "f108",
+            "folios": [
+              "f108r",
+              "f108v"
+            ],
+            "zodiac_mean": -0.0519,
+            "stars_mode_mean": -0.0726,
+            "all86d_pc1_mean": -0.1574,
+            "stars_mode_sign": "-",
+            "zodiac_sign": "-"
+          },
+          {
+            "leaf": "f111",
+            "folios": [
+              "f111r",
+              "f111v"
+            ],
+            "zodiac_mean": -0.0152,
+            "stars_mode_mean": -0.0506,
+            "all86d_pc1_mean": -0.0752,
+            "stars_mode_sign": "-",
+            "zodiac_sign": "-"
+          }
+        ],
+        "stars_mode_sign_concordant": true,
+        "zodiac_sign_concordant": true
+      }
+    ]
+  },
+  "part_b_power_simulation_b6": {
+    "true_bif_var_20pct": {
+      "true_bif_var_share": 0.2,
+      "mean_sample_bif_share_of_leaf_var": 0.5538,
+      "power_alpha_005": 0.1175
+    },
+    "true_bif_var_40pct": {
+      "true_bif_var_share": 0.4,
+      "mean_sample_bif_share_of_leaf_var": 0.6585,
+      "power_alpha_005": 0.271
+    },
+    "true_bif_var_60pct": {
+      "true_bif_var_share": 0.6,
+      "mean_sample_bif_share_of_leaf_var": 0.7605,
+      "power_alpha_005": 0.5215
+    },
+    "true_bif_var_80pct": {
+      "true_bif_var_share": 0.8,
+      "mean_sample_bif_share_of_leaf_var": 0.8673,
+      "power_alpha_005": 0.8125
+    }
+  }
+}
