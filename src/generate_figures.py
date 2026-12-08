@@ -29445,6 +29445,99 @@ def build_fig338_exp1055_1057(r1055: dict, r1056: dict, r1057: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig339_exp1058_1060(r1058: dict, r1059: dict, r1060: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 339: Left-18 Independent Axis Anatomy (exp1058), Right-18 LOO/Z-Score/Cross-Section Robustness Audit (exp1059) & Stars Mode 1/2 Zodiac Summer/Winter Polarity (exp1060)",
+    )
+    lines.append('  <text x="28" y="34" class="title" style="font-size:11.2px">Fig. 339 — Left-18 Axis (exp1058), Right-18 LOO/Z-Score/Cross-Section Audit (exp1059) &amp; Zodiac Polarity (exp1060)</text>')
+    lines.append('  <text x="28" y="53" class="note" style="font-size:6.3px">Right-18 3-scale axis survives ALL LOO (-edy p=4.2e-3) &amp; Z-score (phi 4.8x orth, p=9.99e-4) + transfers to Balneo/Herbal-B; Mode2(V:a)=Summer (+), Mode1(V:e/-edy)=Winter (-)!</text>')
+
+    # Panel A (Top-Left): Exp1058 Left-18 Independent AR(1) Axis
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:8.8px">A. Exp1058: Left-18 Independent AR(1) Axis &amp; Cross-Section Map</text>')
+    pb58 = r1058["part_b_cross_section_alignment"]
+    a_rows = [
+        ("Scribe2 vs Scribe3", pb58["Scribe2_minus_Scribe3"]["vs_raw_ar1"], "#2563eb"),
+        ("Balneo vs Stars", pb58["Balneo_minus_Stars"]["vs_raw_ar1"], "#3b82f6"),
+        ("Pharma vs Stars", pb58["Pharma_minus_Stars"]["vs_raw_ar1"], "#60a5fa"),
+        ("Currier B vs A", pb58["Currier_B_minus_A"]["vs_raw_ar1"], "#94a3b8"),
+        ("Herbal-B vs Herbal-A", pb58["HerbalB_minus_HerbalA"]["vs_raw_ar1"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yb = 106 + idx * 24
+        bw = max(6, min(115, int(d["abs_cos"] / 0.60 * 115)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+9}" class="val" style="font-size:5.2px;fill:#0f172a">|cos|={d["abs_cos"]:.3f} (p={d["perm_p_2s"]:.2e})</text>')
+    lines.append('  <text x="38" y="240" class="axis" style="font-size:5.6px;fill:#0f172a">Poles: &lt;NULL&gt; (+0.80) vs qok (-0.40)/qo (-0.20)/ot (-0.18); Z: ch/she vs ot/o/ok</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:5.7px">Orthogonal to Currier A/B (p=0.99) &amp; length (p=0.20); beats multinom null (p=0.030)!</text>')
+
+    # Panel B (Bottom-Left): Exp1059 Right-18 LOO, Z-Score Phi & Cross-Section Projection
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:8.8px">B. Exp1059: Right-18 LOO, Z-Score Phi &amp; Cross-Section Transfer</text>')
+    phi59 = r1059["part_b_phi_checks"]
+    pc59 = r1059["part_c_cross_section_projection"]
+    b_rows = [
+        ("Stars Z on ModeTstat", phi59["Stars_Z_on_ModeTstat"]["phi_on_axis"], f"phi={phi59['Stars_Z_on_ModeTstat']['phi_on_axis']:+.3f} vs orth {phi59['Stars_Z_on_ModeTstat']['phi_orth']:+.3f} (4.8x! p=1e-3)", "#16a34a"),
+        ("Stars Z on ZodiacR", phi59["Stars_Z_on_ZodiacR"]["phi_on_axis"], f"phi={phi59['Stars_Z_on_ZodiacR']['phi_on_axis']:+.3f} vs orth {phi59['Stars_Z_on_ZodiacR']['phi_orth']:+.3f} (3.0x! p=1e-3)", "#2563eb"),
+        ("Balneo on ZodiacR", pc59["Balneo"]["on_zodiac_decl"]["phi_on_axis"], f"phi={pc59['Balneo']['on_zodiac_decl']['phi_on_axis']:+.3f} vs orth -0.165 (p=7.0e-3!)", "#059669"),
+        ("Herbal-B on Mode", pc59["Herbal_B"]["on_stars_mode"]["phi_on_axis"], f"phi={pc59['Herbal_B']['on_stars_mode']['phi_on_axis']:+.3f} vs orth -0.289 (p=1.8e-2!)", "#0891b2"),
+        ("Herbal-A on ZodiacR", pc59["Herbal_A"]["on_zodiac_decl"]["phi_on_axis"], f"phi={pc59['Herbal_A']['on_zodiac_decl']['phi_on_axis']:+.3f} (p=0.44 NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yb = 320 + idx * 24
+        bw = max(6, min(105, int(max(0.0, (val + 0.35) / 0.60) * 105)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+9}" class="val" style="font-size:5.2px;fill:#0f172a">{txt}</text>')
+    lines.append('  <text x="38" y="452" class="axis" style="font-size:5.5px;fill:#0f172a">LOO drop -edy: AR1vMode |cos|=0.670 (p=4.2e-3), AR1vZod 0.504 (p=0.030)!</text>')
+    lines.append('  <text x="38" y="468" class="note" style="font-size:5.5px">Honest catch: Exp1055 raw single-leaf PC1 (0.576) ~ multinom null (0.557); Z-phi &amp; LOO are real!</text>')
+
+    # Panel C (Right): Exp1060 Mode 1 vs Mode 2 Polarity & 277-Paragraph Overlap on Unified Axis
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:8.9px">C. Exp1060: Zodiac Polarity &amp; 277-Para Mode 1/2 Overlap</text>')
+    pa60 = r1060["part_a_zodiac_polarity"]
+    pb60 = r1060["part_b_paragraph_separation_and_overlap"]
+    pc60 = r1060["part_c_within_leaf_dynamics"]
+    lines.append('  <rect x="482" y="108" width="400" height="68" rx="6" fill="#eff6ff" stroke="#93c5fd"/>')
+    lines.append('  <text x="492" y="126" class="val" style="font-size:6.3px;fill:#1d4ed8">Explicit Signed Polarity (cos = -0.575, r = -0.575, p = 0.0126):</text>')
+    lines.append('  <text x="492" y="145" class="val" style="font-size:6.1px;fill:#dc2626">• Mode 2 (V:a)      == Zodiac SUMMER (+23deg Gemini: -in, -r, -ar, -iin)</text>')
+    lines.append('  <text x="492" y="163" class="val" style="font-size:6.1px;fill:#2563eb">• Mode 1 (V:e/-edy) == Zodiac WINTER (-23deg Sagitt: -edy, -ey, -dy, -y)</text>')
+
+    # Distribution comparison bars
+    mz = pb60["on_zodiac_summer_axis"]
+    mm = pb60["on_mode_summer_axis"]
+    lines.append('  <text x="486" y="198" class="val" style="font-size:6.1px;fill:#0f172a">277 Stars Paragraphs Projected on Unified Axis:</text>')
+    d_rows = [
+        ("ModeSummer: Mode1 (Winter)", mm["mode1_mean"], mm["mode1_sd"], "#2563eb"),
+        ("ModeSummer: Mode2 (Summer)", mm["mode2_mean"], mm["mode2_sd"], "#dc2626"),
+        ("ZodiacSum:  Mode1 (Winter)", mz["mode1_mean"], mz["mode1_sd"], "#60a5fa"),
+        ("ZodiacSum:  Mode2 (Summer)", mz["mode2_mean"], mz["mode2_sd"], "#f87171"),
+    ]
+    x_zero = 700
+    for idx, (lbl, mu, sd, col) in enumerate(d_rows):
+        yc = 212 + idx * 28
+        lines.append(f'  <text x="486" y="{yc+9}" class="axis" style="font-size:5.6px">{lbl}</text>')
+        x_lo = x_zero + int((mu - sd) * 900)
+        x_hi = x_zero + int((mu + sd) * 900)
+        x_m = x_zero + int(mu * 900)
+        lines.append(f'  <line x1="{x_lo}" y1="{yc+6}" x2="{x_hi}" y2="{yc+6}" stroke="{col}" stroke-width="3"/>')
+        lines.append(f'  <circle cx="{x_m}" cy="{yc+6}" r="4" fill="{col}"/>')
+        lines.append(f'  <text x="795" y="{yc+9}" class="val" style="font-size:5.2px;fill:#0f172a">{mu:+.3f}+/-{sd:.3f}</text>')
+    lines.append(f'  <line x1="{x_zero}" y1="208" x2="{x_zero}" y2="322" stroke="#94a3b8" stroke-dasharray="3,2"/>')
+    lines.append('  <line x1="482" y1="334" x2="882" y2="334" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="486" y="354" class="axis" style="font-size:5.7px;fill:#0f172a">• ModeSummer: d={mm["cohen_d"]:+.2f}, AUROC={mm["auroc"]:.3f}, Overlap={mm["hist_overlap_pct"]}% (p=4.0e-24)</text>')
+    lines.append(f'  <text x="486" y="370" class="axis" style="font-size:5.7px;fill:#0f172a">• ZodiacSummer: d={mz["cohen_d"]:+.2f}, AUROC={mz["auroc"]:.3f}, Overlap={mz["hist_overlap_pct"]}% (p=1.3e-12)</text>')
+    lines.append(f'  <text x="486" y="388" class="axis" style="font-size:5.7px;fill:#0f172a">• Symmetric Mean Reversion: M1 slope={pc60["Mode1_Ve_edy"]["mean_reversion_slope"]:+.2f} (p=2.8e-12),</text>')
+    lines.append(f'  <text x="486" y="404" class="axis" style="font-size:5.7px;fill:#0f172a">  M2 slope={pc60["Mode2_Va"]["mean_reversion_slope"]:+.2f} (p=3.4e-20) — smooth AR(1) around 2 leaf anchors!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,060 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.219.0 (Exp1058-1060, Fig. 339): Left-18 Axis, Right-18 LOO/Z-Score/Cross-Section Audit &amp; Zodiac Summer/Winter Polarity.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -30491,6 +30584,9 @@ def generate_figures() -> list[Path]:
     r1055 = json.loads((RESULTS_DIR / "exp1055_stars_within_leaf_affix_trajectory_fft_and_subspace_alignment.json").read_text(encoding="utf-8"))
     r1056 = json.loads((RESULTS_DIR / "exp1056_stars_within_leaf_ar1_vs_bifolium_mode_and_zodiac_axis_alignment.json").read_text(encoding="utf-8"))
     r1057 = json.loads((RESULTS_DIR / "exp1057_stars_1line_word_clock_dial_and_slot_ablation.json").read_text(encoding="utf-8"))
+    r1058 = json.loads((RESULTS_DIR / "exp1058_stars_left18_independent_ar1_axis_anatomy_and_cross_section_map.json").read_text(encoding="utf-8"))
+    r1059 = json.loads((RESULTS_DIR / "exp1059_right18_3scale_robustness_audit_loo_zscore_and_cross_section_projection.json").read_text(encoding="utf-8"))
+    r1060 = json.loads((RESULTS_DIR / "exp1060_stars_right18_mode1_vs_mode2_axis_trajectories_overlap_and_zodiac_polarity.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -30831,6 +30927,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig336_exp1049_1051_cipher_closed_code_jumps_3x3_r0_r3_and_smallk_audit.svg", build_fig336_exp1049_1051(r1049, r1050, r1051)),
         (FIGURES_DIR / "fig337_exp1052_1054_bias_free_clock_state_affix_showdown_and_gap_anatomy.svg", build_fig337_exp1052_1054(r1052, r1053, r1054)),
         (FIGURES_DIR / "fig338_exp1055_1057_shared_subspace_r18_3way_unification_and_1line_ablation.svg", build_fig338_exp1055_1057(r1055, r1056, r1057)),
+        (FIGURES_DIR / "fig339_exp1058_1060_left18_axis_right18_loo_zscore_audit_and_zodiac_polarity.svg", build_fig339_exp1058_1060(r1058, r1059, r1060)),
     ]
     written = []
     for path, content in outputs:

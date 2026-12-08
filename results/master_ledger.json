@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1057,
+  "n_experiments_indexed": 1060,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -5543,7 +5543,7 @@
           "test_id": "exp187_parchment_vs_lexical_jump_spearman_perm",
           "role": "exploratory",
           "raw_p": 0.03539,
-          "survives_fdr_005": false
+          "survives_fdr_005": true
         },
         {
           "test_id": "exp187_parchment_vs_bigram_jump_spearman_perm",
@@ -29423,6 +29423,111 @@
           "role": "null_control",
           "raw_p": 0.26274,
           "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1058,
+      "exp_id": "Exp1058",
+      "script": "src/exp1058_stars_left18_independent_ar1_axis_anatomy_and_cross_section_map.py",
+      "result_json": "results/exp1058_stars_left18_independent_ar1_axis_anatomy_and_cross_section_map.json",
+      "figure": "Fig. 339",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Stars Independent Left-18 AR(1) Axis Anatomy, Cross-Section Alignment & Multinomial Control",
+      "headline": "Exp1058 (Layer-4 Pivot — Anatomy & Cross-Section Alignment of Stars' Independent Left-18 AR(1) Axis) In Exp1056, Stars' within-leaf Right-18 AR(1) axis unified directly with BOTH Stars Bifolium",
+      "fdr_tests": [
+        {
+          "test_id": "exp1058_l18_ar1_vs_currierAB_null",
+          "role": "null_control",
+          "raw_p": 0.9846,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1058_l18_cross_leaf_multinom_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0299,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1059,
+      "exp_id": "Exp1059",
+      "script": "src/exp1059_right18_3scale_robustness_audit_loo_zscore_and_cross_section_projection.py",
+      "result_json": "results/exp1059_right18_3scale_robustness_audit_loo_zscore_and_cross_section_projection.json",
+      "figure": "Fig. 339",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "title": "Right-18 3-Scale Unification Robustness Audit: Exp1020 Reconciliation, LOO, Multinomial/Z-Score Control & Cross-Section Projection",
+      "headline": "Exp1059 (Layer-4 Pivot — Rigorous Robustness Audit of Right-18 3-Scale Unification Exp1020 Reconciliation, Leave-One-Suffix-Out, Z-Score/Hellinger Multinomial Null & Cross-Section Projection)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1059_r18_loo_drop_edy_ar1_vs_mode_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0041992,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1059_r18_zscore_phi_on_mode_perm",
+          "role": "positive_claim",
+          "raw_p": 0.000999,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1059_r18_zscore_phi_on_zodiac_perm",
+          "role": "positive_claim",
+          "raw_p": 0.000999,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1059_balneo_r18_phi_on_zodiac_perm",
+          "role": "positive_claim",
+          "raw_p": 0.006993,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1060,
+      "exp_id": "Exp1060",
+      "script": "src/exp1060_stars_right18_mode1_vs_mode2_axis_trajectories_overlap_and_zodiac_polarity.py",
+      "result_json": "results/exp1060_stars_right18_mode1_vs_mode2_axis_trajectories_overlap_and_zodiac_polarity.json",
+      "figure": "Fig. 339",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Stars Mode 1 vs Mode 2 Paragraph Trajectories on Unified Right-18 Axis: Explicit Zodiac Polarity, Overlap & Mean Reversion",
+      "headline": "Exp1060 (Layer-4 Pivot — Stars Mode 1 vs Mode 2 Paragraph Trajectories on the Unified Right-18 Axis Explicit Zodiac Summer/Winter Polarity, Overlap vs Separation & Boundary Mean-Reversion)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1060_stars_mode12_zodiac_summer_polarity_r",
+          "role": "positive_claim",
+          "raw_p": 0.012607,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1060_stars_277paras_zodiac_summer_mw",
+          "role": "positive_claim",
+          "raw_p": 1.3045e-12,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1060_stars_mode2_mean_reversion_r",
+          "role": "positive_claim",
+          "raw_p": 3.4064e-20,
+          "survives_fdr_005": true
         }
       ]
     }

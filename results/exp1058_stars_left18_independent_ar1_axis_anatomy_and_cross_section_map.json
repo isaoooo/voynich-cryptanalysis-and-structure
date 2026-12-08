@@ -1,0 +1,280 @@
+{
+  "experiment": "Exp1058",
+  "title": "Stars Independent Left-18 AR(1) Axis Anatomy, Cross-Section Alignment & Multinomial Control",
+  "part_a_loadings": [
+    {
+      "prefix": "<NULL>",
+      "raw_loading": 0.7993,
+      "z_loading": 0.1426
+    },
+    {
+      "prefix": "qok",
+      "raw_loading": -0.4002,
+      "z_loading": 0.01
+    },
+    {
+      "prefix": "qo",
+      "raw_loading": -0.2,
+      "z_loading": 0.1151
+    },
+    {
+      "prefix": "ot",
+      "raw_loading": -0.1766,
+      "z_loading": -0.4066
+    },
+    {
+      "prefix": "ch",
+      "raw_loading": 0.1584,
+      "z_loading": 0.3239
+    },
+    {
+      "prefix": "she",
+      "raw_loading": 0.1507,
+      "z_loading": 0.3274
+    },
+    {
+      "prefix": "o",
+      "raw_loading": -0.1454,
+      "z_loading": -0.3902
+    },
+    {
+      "prefix": "ok",
+      "raw_loading": -0.1305,
+      "z_loading": -0.3359
+    },
+    {
+      "prefix": "a",
+      "raw_loading": 0.1292,
+      "z_loading": -0.1383
+    },
+    {
+      "prefix": "cho",
+      "raw_loading": -0.1064,
+      "z_loading": 0.2397
+    },
+    {
+      "prefix": "s",
+      "raw_loading": -0.0724,
+      "z_loading": -0.1144
+    },
+    {
+      "prefix": "sh",
+      "raw_loading": 0.0704,
+      "z_loading": 0.4625
+    },
+    {
+      "prefix": "y",
+      "raw_loading": -0.0468,
+      "z_loading": 0.0157
+    },
+    {
+      "prefix": "d",
+      "raw_loading": -0.0459,
+      "z_loading": -0.0212
+    },
+    {
+      "prefix": "da",
+      "raw_loading": -0.0227,
+      "z_loading": -0.0359
+    },
+    {
+      "prefix": "c",
+      "raw_loading": 0.0214,
+      "z_loading": 0.0974
+    },
+    {
+      "prefix": "che",
+      "raw_loading": 0.0193,
+      "z_loading": 0.0586
+    },
+    {
+      "prefix": "q",
+      "raw_loading": -0.0018,
+      "z_loading": -0.0723
+    }
+  ],
+  "part_a_raw_vs_z_alignment": {
+    "cos": 0.3619,
+    "abs_cos": 0.3619,
+    "angle_deg": 68.8,
+    "pearson_r": 0.3626,
+    "pearson_p": 0.13915,
+    "spearman_rho": 0.5067,
+    "spearman_p": 0.031873,
+    "perm_p_2s": 0.13969
+  },
+  "part_b_cross_section_alignment": {
+    "Currier_B_minus_A": {
+      "vs_raw_ar1": {
+        "cos": 0.0055,
+        "abs_cos": 0.0055,
+        "angle_deg": 89.7,
+        "pearson_r": 0.0055,
+        "pearson_p": 0.98261,
+        "spearman_rho": -0.0464,
+        "spearman_p": 0.85481,
+        "perm_p_2s": 0.9846
+      },
+      "vs_z_ar1": {
+        "cos": -0.3126,
+        "abs_cos": 0.3126,
+        "angle_deg": 71.8,
+        "pearson_r": -0.3133,
+        "pearson_p": 0.20554,
+        "spearman_rho": -0.2446,
+        "spearman_p": 0.328,
+        "perm_p_2s": 0.19708
+      }
+    },
+    "Balneo_minus_Stars": {
+      "vs_raw_ar1": {
+        "cos": -0.4662,
+        "abs_cos": 0.4662,
+        "angle_deg": 62.2,
+        "pearson_r": -0.4662,
+        "pearson_p": 0.051182,
+        "spearman_rho": -0.3003,
+        "spearman_p": 0.22596,
+        "perm_p_2s": 0.051095
+      },
+      "vs_z_ar1": {
+        "cos": 0.0481,
+        "abs_cos": 0.0481,
+        "angle_deg": 87.2,
+        "pearson_r": 0.0482,
+        "pearson_p": 0.84929,
+        "spearman_rho": 0.0093,
+        "spearman_p": 0.97082,
+        "perm_p_2s": 0.84882
+      }
+    },
+    "HerbalB_minus_HerbalA": {
+      "vs_raw_ar1": {
+        "cos": 0.0133,
+        "abs_cos": 0.0133,
+        "angle_deg": 89.2,
+        "pearson_r": 0.0133,
+        "pearson_p": 0.9582,
+        "spearman_rho": -0.0382,
+        "spearman_p": 0.88043,
+        "perm_p_2s": 0.9588
+      },
+      "vs_z_ar1": {
+        "cos": -0.4467,
+        "abs_cos": 0.4467,
+        "angle_deg": 63.5,
+        "pearson_r": -0.4476,
+        "pearson_p": 0.062506,
+        "spearman_rho": -0.418,
+        "spearman_p": 0.084353,
+        "perm_p_2s": 0.062394
+      }
+    },
+    "Pharma_minus_Stars": {
+      "vs_raw_ar1": {
+        "cos": -0.4239,
+        "abs_cos": 0.4239,
+        "angle_deg": 64.9,
+        "pearson_r": -0.4239,
+        "pearson_p": 0.079555,
+        "spearman_rho": -0.195,
+        "spearman_p": 0.43799,
+        "perm_p_2s": 0.083392
+      },
+      "vs_z_ar1": {
+        "cos": 0.0313,
+        "abs_cos": 0.0313,
+        "angle_deg": 88.2,
+        "pearson_r": 0.0314,
+        "pearson_p": 0.90157,
+        "spearman_rho": -0.0547,
+        "spearman_p": 0.82933,
+        "perm_p_2s": 0.90091
+      }
+    },
+    "Scribe2_minus_Scribe3": {
+      "vs_raw_ar1": {
+        "cos": -0.4814,
+        "abs_cos": 0.4814,
+        "angle_deg": 61.2,
+        "pearson_r": -0.4814,
+        "pearson_p": 0.043099,
+        "spearman_rho": -0.29,
+        "spearman_p": 0.24309,
+        "perm_p_2s": 0.039896
+      },
+      "vs_z_ar1": {
+        "cos": 0.0254,
+        "abs_cos": 0.0254,
+        "angle_deg": 88.5,
+        "pearson_r": 0.0254,
+        "pearson_p": 0.92017,
+        "spearman_rho": -0.0052,
+        "spearman_p": 0.98379,
+        "perm_p_2s": 0.92121
+      }
+    },
+    "Scribe1_minus_Scribe3": {
+      "vs_raw_ar1": {
+        "cos": -0.0924,
+        "abs_cos": 0.0924,
+        "angle_deg": 84.7,
+        "pearson_r": -0.0924,
+        "pearson_p": 0.71543,
+        "spearman_rho": 0.0134,
+        "spearman_p": 0.95786,
+        "perm_p_2s": 0.73913
+      },
+      "vs_z_ar1": {
+        "cos": 0.3328,
+        "abs_cos": 0.3328,
+        "angle_deg": 70.6,
+        "pearson_r": 0.3335,
+        "pearson_p": 0.17617,
+        "spearman_rho": 0.2941,
+        "spearman_p": 0.23614,
+        "perm_p_2s": 0.17288
+      }
+    }
+  },
+  "part_c_covariates": {
+    "para_token_len": {
+      "pearson_r": -0.0778,
+      "pearson_p": 0.19693,
+      "spearman_rho": -0.0738,
+      "spearman_p": 0.22054
+    },
+    "para_line_count": {
+      "pearson_r": -0.1055,
+      "pearson_p": 0.079629,
+      "spearman_rho": -0.1331,
+      "spearman_p": 0.026722
+    },
+    "w0_gallows_flag": {
+      "pearson_r": 0.0986,
+      "pearson_p": 0.10141,
+      "spearman_rho": 0.0658,
+      "spearman_p": 0.27527
+    },
+    "right18_ar1_pc1": {
+      "pearson_r": 0.1149,
+      "pearson_p": 0.056236,
+      "spearman_rho": 0.0977,
+      "spearman_p": 0.10476
+    }
+  },
+  "part_d_multinomial_subspace_control": {
+    "raw_vs_multinom": {
+      "obs": 0.3234,
+      "multinom_null": 0.2617,
+      "z": 2.14,
+      "p_ge": 0.0299
+    },
+    "z_scored_vs_multinom": {
+      "obs": 0.208,
+      "multinom_null": 0.1949,
+      "z": 0.73,
+      "p_ge": 0.24585
+    }
+  }
+}

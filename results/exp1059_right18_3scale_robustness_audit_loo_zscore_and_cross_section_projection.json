@@ -1,0 +1,411 @@
+{
+  "experiment": "Exp1059",
+  "title": "Right-18 3-Scale Unification Robustness Audit: Exp1020 Reconciliation, LOO, Multinomial/Z-Score Control & Cross-Section Projection",
+  "part_a_reconciliation": {
+    "ModeRawDiff_vs_ZodiacR": {
+      "cos": -0.5745,
+      "abs_cos": 0.5745,
+      "angle_deg": 54.9,
+      "pearson_r": -0.5747,
+      "pearson_p": 0.012607,
+      "spearman_rho": -0.5046,
+      "spearman_p": 0.032694,
+      "perm_p_2s": 0.011999
+    },
+    "ModeTstat_vs_ZodiacR_Exp1020Style": {
+      "cos": -0.4839,
+      "abs_cos": 0.4839,
+      "angle_deg": 61.1,
+      "pearson_r": -0.4864,
+      "pearson_p": 0.040695,
+      "spearman_rho": -0.4696,
+      "spearman_p": 0.049293,
+      "perm_p_2s": 0.044496
+    },
+    "ModeRawDiff_vs_ZodiacDiff": {
+      "cos": -0.4241,
+      "abs_cos": 0.4241,
+      "angle_deg": 64.9,
+      "pearson_r": -0.4241,
+      "pearson_p": 0.079431,
+      "spearman_rho": -0.3994,
+      "spearman_p": 0.1006,
+      "perm_p_2s": 0.081692
+    },
+    "AR1Raw_vs_ModeRawDiff": {
+      "cos": -0.7244,
+      "abs_cos": 0.7244,
+      "angle_deg": 43.6,
+      "pearson_r": -0.7244,
+      "pearson_p": 0.00067448,
+      "spearman_rho": -0.6574,
+      "spearman_p": 0.0030303,
+      "perm_p_2s": 0.0012999
+    },
+    "AR1Z_vs_ModeTstat": {
+      "cos": 0.65,
+      "abs_cos": 0.65,
+      "angle_deg": 49.5,
+      "pearson_r": 0.655,
+      "pearson_p": 0.0031762,
+      "spearman_rho": 0.5851,
+      "spearman_p": 0.010743,
+      "perm_p_2s": 0.0043996
+    },
+    "AR1Raw_vs_ZodiacR": {
+      "cos": 0.6603,
+      "abs_cos": 0.6603,
+      "angle_deg": 48.7,
+      "pearson_r": 0.6605,
+      "pearson_p": 0.0028506,
+      "spearman_rho": 0.5108,
+      "spearman_p": 0.03028,
+      "perm_p_2s": 0.0019998
+    },
+    "AR1Z_vs_ZodiacR": {
+      "cos": -0.4124,
+      "abs_cos": 0.4124,
+      "angle_deg": 65.6,
+      "pearson_r": -0.4118,
+      "pearson_p": 0.089516,
+      "spearman_rho": -0.4241,
+      "spearman_p": 0.079389,
+      "perm_p_2s": 0.089991
+    }
+  },
+  "part_a_loo": {
+    "drop_edy": {
+      "AR1_vs_Mode": {
+        "cos": -0.6699,
+        "abs_cos": 0.6699,
+        "angle_deg": 47.9,
+        "pearson_r": -0.6663,
+        "pearson_p": 0.0034972,
+        "spearman_rho": -0.5931,
+        "spearman_p": 0.012085,
+        "perm_p_2s": 0.0041992
+      },
+      "AR1_vs_Zodiac": {
+        "cos": 0.5042,
+        "abs_cos": 0.5042,
+        "angle_deg": 59.7,
+        "pearson_r": 0.4865,
+        "pearson_p": 0.047697,
+        "spearman_rho": 0.4191,
+        "spearman_p": 0.094018,
+        "perm_p_2s": 0.030194
+      },
+      "Mode_vs_Zodiac": {
+        "cos": -0.4735,
+        "abs_cos": 0.4735,
+        "angle_deg": 61.7,
+        "pearson_r": -0.4651,
+        "pearson_p": 0.059916,
+        "spearman_rho": -0.4118,
+        "spearman_p": 0.10054,
+        "perm_p_2s": 0.055589
+      }
+    },
+    "drop_ey": {
+      "AR1_vs_Mode": {
+        "cos": -0.7524,
+        "abs_cos": 0.7524,
+        "angle_deg": 41.2,
+        "pearson_r": -0.7543,
+        "pearson_p": 0.00046788,
+        "spearman_rho": -0.6618,
+        "spearman_p": 0.0038092,
+        "perm_p_2s": 0.00039992
+      },
+      "AR1_vs_Zodiac": {
+        "cos": 0.6794,
+        "abs_cos": 0.6794,
+        "angle_deg": 47.2,
+        "pearson_r": 0.6822,
+        "pearson_p": 0.0025549,
+        "spearman_rho": 0.4951,
+        "spearman_p": 0.043314,
+        "perm_p_2s": 0.0031994
+      },
+      "Mode_vs_Zodiac": {
+        "cos": -0.5149,
+        "abs_cos": 0.5149,
+        "angle_deg": 59.0,
+        "pearson_r": -0.5097,
+        "pearson_p": 0.0366,
+        "spearman_rho": -0.4118,
+        "spearman_p": 0.10054,
+        "perm_p_2s": 0.035393
+      }
+    },
+    "drop_y": {
+      "AR1_vs_Mode": {
+        "cos": -0.7329,
+        "abs_cos": 0.7329,
+        "angle_deg": 42.9,
+        "pearson_r": -0.7334,
+        "pearson_p": 0.00080643,
+        "spearman_rho": -0.6765,
+        "spearman_p": 0.0028651,
+        "perm_p_2s": 0.0011998
+      },
+      "AR1_vs_Zodiac": {
+        "cos": 0.6762,
+        "abs_cos": 0.6762,
+        "angle_deg": 47.5,
+        "pearson_r": 0.6783,
+        "pearson_p": 0.0027596,
+        "spearman_rho": 0.5,
+        "spearman_p": 0.040969,
+        "perm_p_2s": 0.0029994
+      },
+      "Mode_vs_Zodiac": {
+        "cos": -0.5606,
+        "abs_cos": 0.5606,
+        "angle_deg": 55.9,
+        "pearson_r": -0.5597,
+        "pearson_p": 0.019464,
+        "spearman_rho": -0.4436,
+        "spearman_p": 0.074468,
+        "perm_p_2s": 0.016397
+      }
+    },
+    "drop_in": {
+      "AR1_vs_Mode": {
+        "cos": -0.7416,
+        "abs_cos": 0.7416,
+        "angle_deg": 42.1,
+        "pearson_r": -0.7427,
+        "pearson_p": 0.00063818,
+        "spearman_rho": -0.6789,
+        "spearman_p": 0.0027281,
+        "perm_p_2s": 0.0011998
+      },
+      "AR1_vs_Zodiac": {
+        "cos": 0.661,
+        "abs_cos": 0.661,
+        "angle_deg": 48.6,
+        "pearson_r": 0.6606,
+        "pearson_p": 0.0038918,
+        "spearman_rho": 0.5098,
+        "spearman_p": 0.036568,
+        "perm_p_2s": 0.0035993
+      },
+      "Mode_vs_Zodiac": {
+        "cos": -0.6356,
+        "abs_cos": 0.6356,
+        "angle_deg": 50.5,
+        "pearson_r": -0.6378,
+        "pearson_p": 0.005878,
+        "spearman_rho": -0.6029,
+        "spearman_p": 0.010407,
+        "perm_p_2s": 0.0061988
+      }
+    },
+    "drop_r": {
+      "AR1_vs_Mode": {
+        "cos": -0.6819,
+        "abs_cos": 0.6819,
+        "angle_deg": 47.0,
+        "pearson_r": -0.6789,
+        "pearson_p": 0.002727,
+        "spearman_rho": -0.5931,
+        "spearman_p": 0.012085,
+        "perm_p_2s": 0.0033993
+      },
+      "AR1_vs_Zodiac": {
+        "cos": 0.6163,
+        "abs_cos": 0.6163,
+        "angle_deg": 52.0,
+        "pearson_r": 0.6148,
+        "pearson_p": 0.0086317,
+        "spearman_rho": 0.4363,
+        "spearman_p": 0.079989,
+        "perm_p_2s": 0.0073985
+      },
+      "Mode_vs_Zodiac": {
+        "cos": -0.5186,
+        "abs_cos": 0.5186,
+        "angle_deg": 58.8,
+        "pearson_r": -0.5165,
+        "pearson_p": 0.033792,
+        "spearman_rho": -0.4412,
+        "spearman_p": 0.076277,
+        "perm_p_2s": 0.028394
+      }
+    },
+    "drop_<NULL>": {
+      "AR1_vs_Mode": {
+        "cos": -0.7081,
+        "abs_cos": 0.7081,
+        "angle_deg": 44.9,
+        "pearson_r": -0.7071,
+        "pearson_p": 0.0015033,
+        "spearman_rho": -0.5931,
+        "spearman_p": 0.012085,
+        "perm_p_2s": 0.0025995
+      },
+      "AR1_vs_Zodiac": {
+        "cos": 0.6573,
+        "abs_cos": 0.6573,
+        "angle_deg": 48.9,
+        "pearson_r": 0.6583,
+        "pearson_p": 0.0040614,
+        "spearman_rho": 0.5221,
+        "spearman_p": 0.031585,
+        "perm_p_2s": 0.0035993
+      },
+      "Mode_vs_Zodiac": {
+        "cos": -0.5705,
+        "abs_cos": 0.5705,
+        "angle_deg": 55.2,
+        "pearson_r": -0.5718,
+        "pearson_p": 0.016487,
+        "spearman_rho": -0.5098,
+        "spearman_p": 0.036568,
+        "perm_p_2s": 0.012398
+      }
+    }
+  },
+  "part_b_multinomial_control": {
+    "raw_pc1": {
+      "obs": 0.5762,
+      "multinom_null": 0.5572,
+      "z": 0.23,
+      "p_ge": 0.39203
+    },
+    "raw_ar1": {
+      "obs": 0.2741,
+      "multinom_null": 0.2601,
+      "z": 0.42,
+      "p_ge": 0.30233
+    },
+    "z_pc1": {
+      "obs": 0.195,
+      "multinom_null": 0.189,
+      "z": 0.31,
+      "p_ge": 0.34551
+    },
+    "z_ar1": {
+      "obs": 0.2092,
+      "multinom_null": 0.1935,
+      "z": 0.83,
+      "p_ge": 0.19269
+    },
+    "hell_pc1": {
+      "obs": 0.2484,
+      "multinom_null": 0.2012,
+      "z": 2.27,
+      "p_ge": 0.013289
+    },
+    "hell_ar1": {
+      "obs": 0.2114,
+      "multinom_null": 0.197,
+      "z": 0.79,
+      "p_ge": 0.20266
+    }
+  },
+  "part_b_phi_checks": {
+    "Stars_Raw_on_ModeRaw": {
+      "phi_on_axis": 0.1981,
+      "phi_orth": 0.0533,
+      "perm_null_on": -0.041,
+      "perm_p_on_gt_null": 0.000999
+    },
+    "Stars_Raw_on_ZodiacR": {
+      "phi_on_axis": 0.1767,
+      "phi_orth": 0.0574,
+      "perm_null_on": -0.0424,
+      "perm_p_on_gt_null": 0.000999
+    },
+    "Stars_Z_on_ModeTstat": {
+      "phi_on_axis": 0.2166,
+      "phi_orth": 0.045,
+      "perm_null_on": -0.0394,
+      "perm_p_on_gt_null": 0.000999
+    },
+    "Stars_Z_on_ZodiacR": {
+      "phi_on_axis": 0.1525,
+      "phi_orth": 0.0513,
+      "perm_null_on": -0.0416,
+      "perm_p_on_gt_null": 0.000999
+    }
+  },
+  "part_c_cross_section_projection": {
+    "Stars": {
+      "n_blocks": 11,
+      "on_stars_mode": {
+        "phi_on_axis": 0.1981,
+        "phi_orth": 0.0533,
+        "perm_null_on": -0.041,
+        "perm_p_on_gt_null": 0.000999
+      },
+      "on_zodiac_decl": {
+        "phi_on_axis": 0.1767,
+        "phi_orth": 0.0574,
+        "perm_null_on": -0.0424,
+        "perm_p_on_gt_null": 0.000999
+      }
+    },
+    "Balneo": {
+      "n_blocks": 15,
+      "on_stars_mode": {
+        "phi_on_axis": -0.2168,
+        "phi_orth": -0.1181,
+        "perm_null_on": -0.1796,
+        "perm_p_on_gt_null": 0.65335
+      },
+      "on_zodiac_decl": {
+        "phi_on_axis": 0.0838,
+        "phi_orth": -0.1654,
+        "perm_null_on": -0.161,
+        "perm_p_on_gt_null": 0.006993
+      }
+    },
+    "Herbal_B": {
+      "n_blocks": 8,
+      "on_stars_mode": {
+        "phi_on_axis": -0.0196,
+        "phi_orth": -0.2887,
+        "perm_null_on": -0.2832,
+        "perm_p_on_gt_null": 0.017982
+      },
+      "on_zodiac_decl": {
+        "phi_on_axis": -0.1314,
+        "phi_orth": -0.2898,
+        "perm_null_on": -0.2871,
+        "perm_p_on_gt_null": 0.12088
+      }
+    },
+    "Herbal_A": {
+      "n_blocks": 18,
+      "on_stars_mode": {
+        "phi_on_axis": -0.4161,
+        "phi_orth": -0.3395,
+        "perm_null_on": -0.3233,
+        "perm_p_on_gt_null": 0.86913
+      },
+      "on_zodiac_decl": {
+        "phi_on_axis": -0.2989,
+        "phi_orth": -0.3463,
+        "perm_null_on": -0.3136,
+        "perm_p_on_gt_null": 0.43756
+      }
+    },
+    "Pharma": {
+      "n_blocks": 11,
+      "on_stars_mode": {
+        "phi_on_axis": -0.2868,
+        "phi_orth": -0.2696,
+        "perm_null_on": -0.3095,
+        "perm_p_on_gt_null": 0.43457
+      },
+      "on_zodiac_decl": {
+        "phi_on_axis": -0.328,
+        "phi_orth": -0.267,
+        "perm_null_on": -0.3157,
+        "perm_p_on_gt_null": 0.57443
+      }
+    }
+  }
+}

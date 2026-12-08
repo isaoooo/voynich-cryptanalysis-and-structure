@@ -1,5 +1,5 @@
 {
-  "version": "15.218.0",
+  "version": "15.219.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1245,6 +1245,9 @@
     "exp1055_36affix_2d_subspace_z": 22.39,
     "exp1056_r18_ar1_vs_zodiac_cos": 0.66,
     "exp1057_pure_body_c86_p": 0.263,
-    "audit_positive_claims_surviving_bh_fdr_005": 1246
+    "exp1058_l18_multinom_z": 2.14,
+    "exp1059_zscore_phi_on_mode": 0.2166,
+    "exp1060_mode_zodiac_signed_cos": -0.5745,
+    "audit_positive_claims_surviving_bh_fdr_005": 1254
   }
 }

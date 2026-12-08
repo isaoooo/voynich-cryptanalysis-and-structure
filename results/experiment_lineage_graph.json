@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1057,
-  "n_edges": 1595,
+  "n_nodes": 1060,
+  "n_edges": 1600,
   "status_counts": {
     "refuted": 48,
-    "supported": 906,
+    "supported": 909,
     "null": 84,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1229,
+    "derived_from": 1233,
     "refutes": 22,
     "synthesizes": 284,
-    "narrows": 60
+    "narrows": 61
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -34958,6 +34958,11 @@
           "exp_id": "Exp1024",
           "exp_num": 1024,
           "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp1059",
+          "exp_num": 1059,
+          "relation": "derived_from"
         }
       ]
     },
@@ -36072,6 +36077,11 @@
           "exp_id": "Exp1056",
           "exp_num": 1056,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1059",
+          "exp_num": 1059,
+          "relation": "derived_from"
         }
       ]
     },
@@ -36112,7 +36122,23 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1058",
+          "exp_num": 1058,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1059",
+          "exp_num": 1059,
+          "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp1060",
+          "exp_num": 1060,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1057",
@@ -36133,6 +36159,85 @@
           "exp_id": "Exp1052",
           "exp_num": 1052,
           "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1058",
+      "exp_num": 1058,
+      "title": "Stars Independent Left-18 AR(1) Axis Anatomy, Cross-Section Alignment & Multinomial Control",
+      "headline": "Exp1058 (Layer-4 Pivot — Anatomy & Cross-Section Alignment of Stars' Independent Left-18 AR(1) Axis) In Exp1056, Stars' within-leaf Right-18 AR(1) axis unified directly with BOTH Stars Bifolium",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 339",
+      "script": "src/exp1058_stars_left18_independent_ar1_axis_anatomy_and_cross_section_map.py",
+      "parents": [
+        {
+          "exp_id": "Exp1056",
+          "exp_num": 1056,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1059",
+      "exp_num": 1059,
+      "title": "Right-18 3-Scale Unification Robustness Audit: Exp1020 Reconciliation, LOO, Multinomial/Z-Score Control & Cross-Section Projection",
+      "headline": "Exp1059 (Layer-4 Pivot — Rigorous Robustness Audit of Right-18 3-Scale Unification Exp1020 Reconciliation, Leave-One-Suffix-Out, Z-Score/Hellinger Multinomial Null & Cross-Section Projection)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "figure": "Fig. 339",
+      "script": "src/exp1059_right18_3scale_robustness_audit_loo_zscore_and_cross_section_projection.py",
+      "parents": [
+        {
+          "exp_id": "Exp1020",
+          "exp_num": 1020,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1055",
+          "exp_num": 1055,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1056",
+          "exp_num": 1056,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1060",
+      "exp_num": 1060,
+      "title": "Stars Mode 1 vs Mode 2 Paragraph Trajectories on Unified Right-18 Axis: Explicit Zodiac Polarity, Overlap & Mean Reversion",
+      "headline": "Exp1060 (Layer-4 Pivot — Stars Mode 1 vs Mode 2 Paragraph Trajectories on the Unified Right-18 Axis Explicit Zodiac Summer/Winter Polarity, Overlap vs Separation & Boundary Mean-Reversion)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 339",
+      "script": "src/exp1060_stars_right18_mode1_vs_mode2_axis_trajectories_overlap_and_zodiac_polarity.py",
+      "parents": [
+        {
+          "exp_id": "Exp1056",
+          "exp_num": 1056,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -50117,6 +50222,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1020",
+      "target": "Exp1059",
+      "source_num": 1020,
+      "target_num": 1059,
+      "relation": "derived_from",
+      "note": "Cited in Exp1059 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1021",
       "target": "Exp1023",
       "source_num": 1021,
@@ -50492,6 +50606,42 @@
       "target_num": 1056,
       "relation": "derived_from",
       "note": "[Right-18 3-Scale Axis Unification vs Left-18 Orthogonality] In Right-18 suffixes, Stars within-leaf AR(1) PC1 aligns directly with BOTH Bifolium Mode 1<->2 (|cos|=0.693 p=1.80e-3, phi OnMode=+0.160 = 2.9x Orth +0.056) AND Zodiac 12-Month Solar Declination (|cos|=0.660 p=2.00e-3), whereas Left-18 prefixes walk on an orthogonal axis (p=0.189/0.831 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1055",
+      "target": "Exp1059",
+      "source_num": 1055,
+      "target_num": 1059,
+      "relation": "derived_from",
+      "note": "Cited in Exp1059 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1056",
+      "target": "Exp1058",
+      "source_num": 1056,
+      "target_num": 1058,
+      "relation": "derived_from",
+      "note": "[Left-18 Independent Axis Anatomy] Stars Left-18 AR(1) PC1 is <NULL> (+0.80) vs qok (-0.40)/qo (-0.20)/ot (-0.18) (Z: ch/she vs ot/o/ok), orthogonal to Currier A<->B (p=0.985), length (p=0.20) & W0 gallows (p=0.10), mildly aligned with Scribe2-vs-Scribe3 (|cos|=0.481 p=0.040), and beats multinomial null (p=0.030)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1056",
+      "target": "Exp1059",
+      "source_num": 1056,
+      "target_num": 1059,
+      "relation": "narrows",
+      "note": "[Right-18 LOO/Z-Score/Cross-Section Audit] Right-18 3-scale axis survives ALL 6 LOO drops (drop -edy AR1vMode |cos|=0.670 p=4.2e-3, AR1vZod 0.504 p=0.030) & unit-variance Z-score (phi OnMode +0.217 = 4.8x Orth +0.045 p=9.99e-4; OnZodiac +0.153 = 3.0x Orth p=9.99e-4), and transfers to Balneo (OnZodiac p=7.0e-3) & Herbal-B (OnMode p=0.018); catches that Exp1055 raw single-leaf PC1 (0.576) ~ multinom null (0.557)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1056",
+      "target": "Exp1060",
+      "source_num": 1056,
+      "target_num": 1060,
+      "relation": "derived_from",
+      "note": "[Explicit Zodiac Polarity & 277-Para Overlap] Mode2(V:a) == Zodiac Summer (+23deg Gemini: -in/-r/-ar/-iin) & Mode1(V:e/-edy) == Zodiac Winter (-23deg Sagitt: -edy/-ey/-dy/-y) (signed cos=-0.575 p=0.0126); 277 paras separate cleanly (AUROC=0.876/0.763) with 41.3%-57.6% overlap & symmetric linear mean reversion around shifted leaf anchors (slope -0.92/-0.77, p<3e-12)",
       "evidence_source": "curated"
     }
   ]

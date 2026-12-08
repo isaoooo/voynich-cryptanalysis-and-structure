@@ -925,6 +925,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1055 = load("exp1055_stars_within_leaf_affix_trajectory_fft_and_subspace_alignment.json")
     r1056 = load("exp1056_stars_within_leaf_ar1_vs_bifolium_mode_and_zodiac_axis_alignment.json")
     r1057 = load("exp1057_stars_1line_word_clock_dial_and_slot_ablation.json")
+    r1058 = load("exp1058_stars_left18_independent_ar1_axis_anatomy_and_cross_section_map.json")
+    r1059 = load("exp1059_right18_3scale_robustness_audit_loo_zscore_and_cross_section_projection.json")
+    r1060 = load("exp1060_stars_right18_mode1_vs_mode2_axis_trajectories_overlap_and_zodiac_polarity.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2710,6 +2713,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1056_r18_ar1_vs_zodiac_decl_perm", "positive_claim", float(r1056["spaces"]["Right_18"]["ar1_pc1_vs_zodiac_decl"]["perm_p_2s"])),
         ("exp1056_l18_ar1_vs_zodiac_decl_null", "null_control", float(r1056["spaces"]["Left_18"]["ar1_pc1_vs_zodiac_decl"]["perm_p_2s"])),
         ("exp1057_stars_pure_body_1line_clock_null", "null_control", float(r1057["grid"]["WithinPara_PureBody"]["C86"]["perm_p_less"])),
+        ("exp1058_l18_ar1_vs_currierAB_null", "null_control", float(r1058["part_b_cross_section_alignment"]["Currier_B_minus_A"]["vs_raw_ar1"]["perm_p_2s"])),
+        ("exp1058_l18_cross_leaf_multinom_perm", "positive_claim", float(r1058["part_d_multinomial_subspace_control"]["raw_vs_multinom"]["p_ge"])),
+        ("exp1059_r18_loo_drop_edy_ar1_vs_mode_perm", "positive_claim", float(r1059["part_a_loo"]["drop_edy"]["AR1_vs_Mode"]["perm_p_2s"])),
+        ("exp1059_r18_zscore_phi_on_mode_perm", "positive_claim", float(r1059["part_b_phi_checks"]["Stars_Z_on_ModeTstat"]["perm_p_on_gt_null"])),
+        ("exp1059_r18_zscore_phi_on_zodiac_perm", "positive_claim", float(r1059["part_b_phi_checks"]["Stars_Z_on_ZodiacR"]["perm_p_on_gt_null"])),
+        ("exp1059_balneo_r18_phi_on_zodiac_perm", "positive_claim", float(r1059["part_c_cross_section_projection"]["Balneo"]["on_zodiac_decl"]["perm_p_on_gt_null"])),
+        ("exp1060_stars_mode12_zodiac_summer_polarity_r", "positive_claim", float(r1060["part_a_zodiac_polarity"]["signed_p"])),
+        ("exp1060_stars_277paras_zodiac_summer_mw", "positive_claim", float(r1060["part_b_paragraph_separation_and_overlap"]["on_zodiac_summer_axis"]["mw_p"])),
+        ("exp1060_stars_mode2_mean_reversion_r", "positive_claim", float(r1060["part_c_within_leaf_dynamics"]["Mode2_Va"]["p_reversion"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

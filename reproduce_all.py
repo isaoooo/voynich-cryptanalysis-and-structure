@@ -1073,6 +1073,9 @@ from exp1054_currierB_herbalB_vs_balneo_interruption_and_gap_anatomy import run_
 from exp1055_stars_within_leaf_affix_trajectory_fft_and_subspace_alignment import run_exp1055
 from exp1056_stars_within_leaf_ar1_vs_bifolium_mode_and_zodiac_axis_alignment import run_exp1056
 from exp1057_stars_1line_word_clock_dial_and_slot_ablation import run_exp1057
+from exp1058_stars_left18_independent_ar1_axis_anatomy_and_cross_section_map import run_exp1058
+from exp1059_right18_3scale_robustness_audit_loo_zscore_and_cross_section_projection import run_exp1059
+from exp1060_stars_right18_mode1_vs_mode2_axis_trajectories_overlap_and_zodiac_polarity import run_exp1060
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2157,6 +2160,9 @@ def main():
     r1055 = run_exp1055()
     r1056 = run_exp1056()
     r1057 = run_exp1057()
+    r1058 = run_exp1058()
+    r1059 = run_exp1059()
+    r1060 = run_exp1060()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3424,6 +3430,9 @@ def main():
             "exp1055_36affix_2d_subspace_z": r1055["part_b_cross_leaf_subspace_alignment"]["All_36_Affixes"]["pairwise_2d_subspace_overlap"]["z"],
             "exp1056_r18_ar1_vs_zodiac_cos": r1056["spaces"]["Right_18"]["ar1_pc1_vs_zodiac_decl"]["abs_cos"],
             "exp1057_pure_body_c86_p": r1057["grid"]["WithinPara_PureBody"]["C86"]["perm_p_less"],
+            "exp1058_l18_multinom_z": r1058["part_d_multinomial_subspace_control"]["raw_vs_multinom"]["z"],
+            "exp1059_zscore_phi_on_mode": r1059["part_b_phi_checks"]["Stars_Z_on_ModeTstat"]["phi_on_axis"],
+            "exp1060_mode_zodiac_signed_cos": r1060["part_a_zodiac_polarity"]["signed_cos_mode1_minus_mode2_vs_zodiac_summer"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

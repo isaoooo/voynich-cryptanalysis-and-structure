@@ -1,0 +1,215 @@
+{
+  "experiment": "Exp1060",
+  "title": "Stars Mode 1 vs Mode 2 Paragraph Trajectories on Unified Right-18 Axis: Explicit Zodiac Polarity, Overlap & Mean Reversion",
+  "part_a_zodiac_polarity": {
+    "signed_cos_mode1_minus_mode2_vs_zodiac_summer": -0.5745,
+    "signed_r": -0.5747,
+    "signed_p": 0.012607,
+    "polarity_verdict": "Mode2_Va == Zodiac_Summer (+HighDecl) & Mode1_Ve_edy == Zodiac_Winter (-LowDecl)",
+    "top_summer_plus_suffixes": [
+      [
+        "in",
+        0.323,
+        0.0075
+      ],
+      [
+        "r",
+        0.32,
+        -0.0356
+      ],
+      [
+        "ar",
+        0.26,
+        -0.0093
+      ],
+      [
+        "iin",
+        0.234,
+        -0.0587
+      ],
+      [
+        "eey",
+        0.172,
+        0.0095
+      ]
+    ],
+    "top_winter_minus_suffixes": [
+      [
+        "edy",
+        -0.514,
+        0.0378
+      ],
+      [
+        "ey",
+        -0.341,
+        0.0349
+      ],
+      [
+        "dy",
+        -0.319,
+        -0.0062
+      ],
+      [
+        "y",
+        -0.22,
+        0.0151
+      ],
+      [
+        "l",
+        -0.211,
+        -0.0085
+      ]
+    ]
+  },
+  "part_b_paragraph_separation_and_overlap": {
+    "on_zodiac_summer_axis": {
+      "n_mode1": 90,
+      "n_mode2": 187,
+      "mode1_mean": -0.0482,
+      "mode1_sd": 0.0676,
+      "mode1_skew": 0.04,
+      "mode2_mean": 0.0139,
+      "mode2_sd": 0.0574,
+      "mode2_skew": -0.376,
+      "cohen_d": 0.992,
+      "auroc": 0.7632,
+      "hist_overlap_pct": 57.6,
+      "mw_p": 1.3045e-12
+    },
+    "on_mode_summer_axis": {
+      "n_mode1": 90,
+      "n_mode2": 187,
+      "mode1_mean": -0.0706,
+      "mode1_sd": 0.0639,
+      "mode1_skew": -0.118,
+      "mode2_mean": 0.0334,
+      "mode2_sd": 0.0643,
+      "mode2_skew": -0.087,
+      "cohen_d": 1.622,
+      "auroc": 0.8759,
+      "hist_overlap_pct": 41.3,
+      "mw_p": 3.9894e-24
+    }
+  },
+  "part_c_within_leaf_dynamics": {
+    "Mode1_Ve_edy": {
+      "n_steps": 86,
+      "mean_reversion_slope": -0.918,
+      "r_reversion": -0.6652,
+      "p_reversion": 2.8359e-12,
+      "pull_when_above_leaf_mean": -0.0425,
+      "pull_when_below_leaf_mean": 0.0493,
+      "mean_rv_shift_v_minus_r": 0.0266
+    },
+    "Mode2_Va": {
+      "n_steps": 180,
+      "mean_reversion_slope": -0.765,
+      "r_reversion": -0.6161,
+      "p_reversion": 3.4064e-20,
+      "pull_when_above_leaf_mean": -0.0317,
+      "pull_when_below_leaf_mean": 0.0419,
+      "mean_rv_shift_v_minus_r": 0.0049
+    }
+  },
+  "leaf_summaries": [
+    {
+      "leaf": "f103",
+      "mode": "Mode1_Ve_edy",
+      "n_paras": 31,
+      "mean_on_mode_summer_axis": -0.0914,
+      "sd_within_leaf": 0.0675,
+      "within_leaf_phi": 0.115,
+      "rv_shift_v_minus_r": 0.0417
+    },
+    {
+      "leaf": "f104",
+      "mode": "Mode2_Va",
+      "n_paras": 26,
+      "mean_on_mode_summer_axis": 0.0355,
+      "sd_within_leaf": 0.0673,
+      "within_leaf_phi": 0.099,
+      "rv_shift_v_minus_r": -0.0348
+    },
+    {
+      "leaf": "f105",
+      "mode": "Mode2_Va",
+      "n_paras": 20,
+      "mean_on_mode_summer_axis": 0.0575,
+      "sd_within_leaf": 0.0734,
+      "within_leaf_phi": 0.611,
+      "rv_shift_v_minus_r": 0.1174
+    },
+    {
+      "leaf": "f106",
+      "mode": "Mode2_Va",
+      "n_paras": 30,
+      "mean_on_mode_summer_axis": 0.0178,
+      "sd_within_leaf": 0.0563,
+      "within_leaf_phi": 0.135,
+      "rv_shift_v_minus_r": 0.027
+    },
+    {
+      "leaf": "f107",
+      "mode": "Mode2_Va",
+      "n_paras": 29,
+      "mean_on_mode_summer_axis": 0.0396,
+      "sd_within_leaf": 0.0736,
+      "within_leaf_phi": 0.184,
+      "rv_shift_v_minus_r": -0.0209
+    },
+    {
+      "leaf": "f108",
+      "mode": "Mode1_Ve_edy",
+      "n_paras": 21,
+      "mean_on_mode_summer_axis": -0.0817,
+      "sd_within_leaf": 0.0467,
+      "within_leaf_phi": 0.0,
+      "rv_shift_v_minus_r": -0.0029
+    },
+    {
+      "leaf": "f111",
+      "mode": "Mode1_Ve_edy",
+      "n_paras": 14,
+      "mean_on_mode_summer_axis": -0.0558,
+      "sd_within_leaf": 0.0613,
+      "within_leaf_phi": -0.079,
+      "rv_shift_v_minus_r": 0.0289
+    },
+    {
+      "leaf": "f112",
+      "mode": "Mode1_Ve_edy",
+      "n_paras": 24,
+      "mean_on_mode_summer_axis": -0.0426,
+      "sd_within_leaf": 0.0614,
+      "within_leaf_phi": 0.145,
+      "rv_shift_v_minus_r": 0.0386
+    },
+    {
+      "leaf": "f113",
+      "mode": "Mode2_Va",
+      "n_paras": 31,
+      "mean_on_mode_summer_axis": 0.0434,
+      "sd_within_leaf": 0.0487,
+      "within_leaf_phi": -0.081,
+      "rv_shift_v_minus_r": 0.0264
+    },
+    {
+      "leaf": "f114",
+      "mode": "Mode2_Va",
+      "n_paras": 25,
+      "mean_on_mode_summer_axis": 0.0509,
+      "sd_within_leaf": 0.0528,
+      "within_leaf_phi": 0.172,
+      "rv_shift_v_minus_r": -0.0432
+    },
+    {
+      "leaf": "f115",
+      "mode": "Mode2_Va",
+      "n_paras": 26,
+      "mean_on_mode_summer_axis": -0.0047,
+      "sd_within_leaf": 0.0572,
+      "within_leaf_phi": 0.362,
+      "rv_shift_v_minus_r": -0.0377
+    }
+  ]
+}
