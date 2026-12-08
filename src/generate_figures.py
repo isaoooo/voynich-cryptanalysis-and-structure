@@ -29192,6 +29192,92 @@ def build_fig335_exp1046_1048(r1046: dict, r1047: dict, r1048: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig336_exp1049_1051(r1049: dict, r1050: dict, r1051: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 336: External Cipher/Closed-Code/Self-Citation Jump Showdown (exp1049), 3x3 Zone R0 vs R3 Matrix (exp1050) & Currier A/B Break + Small-K Demeaning Audit (exp1051)",
+    )
+    lines.append('  <text x="28" y="34" class="title" style="font-size:11.3px">Fig. 336 — Cipher/Closed-Code Jump Showdown (exp1049), 3x3 R0/R3 Matrix (exp1050) &amp; Currier A/B + Small-K Audit (exp1051)</text>')
+    lines.append('  <text x="28" y="53" class="note" style="font-size:6.3px">Timm-Schinner explodes (StepCV +4.70); 40-class many-to-one compression erases jumps like MS408; R0 already shows -&gt;R inertia; K=3 demeaning artifact caught!</text>')
+
+    # Panel A (Top-Left): Exp1049 External Jump Showdown
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:8.8px">A. Exp1049: External Systems on Exp1046 Jump Test</text>')
+    s49 = r1049["systems"]
+    a_rows = [
+        ("Timm-Schinner Rare", s49["TimmSchinner_Rare_51_200"], "step_cv_vs_ar1", "#dc2626"),
+        ("Macer Verse Mid", s49["Latin_Verse_Macer_Mid_16_100"], "skew3_vs_ar1", "#ea580c"),
+        ("Homoph3:1 Celsus", s49["Homoph3to1_Celsus_Mid_16_100"], "skew3_vs_ar1", "#d97706"),
+        ("Closed40 Sem Apic", s49["Closed40_Semantic_Apicius"], "ex_kurt_vs_ar1", "#b91c1c"),
+        ("Closed40 Sem Cels", s49["Closed40_Semantic_Celsus"], "skew3_vs_ar1", "#2563eb"),
+        ("Closed40 RandHash", s49["Closed40_RandHash_Apicius"], "skew3_vs_ar1", "#16a34a"),
+    ]
+    for idx, (lbl, d, mk, col) in enumerate(a_rows):
+        yb = 106 + idx * 23
+        zv = d[mk]["z"]
+        bw = max(6, min(105, int(max(0.0, zv) / 6.8 * 105)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="142" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{148+bw}" y="{yb+9}" class="val" style="font-size:5.2px;fill:#0f172a">Skew3={d["skew3_vs_ar1"]["z"]:+.2f} | Kurt={d["ex_kurt_vs_ar1"]["z"]:+.2f} | CV={d["step_cv_vs_ar1"]["z"]:+.2f}</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:5.7px">Timm-Schinner jumps hugely (+4.70); 40-class many-to-one compression reproduces MS408 NULL!</text>')
+
+    # Panel B (Bottom-Left): Exp1050 3x3 Zone R0 vs R3 Matrix in Stars
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:8.8px">B. Exp1050: Stars 3x3 Horizontal Zone Matrix (R0 vs R3)</text>')
+    m0 = r1050["Stars"]["R0_Raw"]
+    m3 = r1050["Stars"]["R3_Joint_Pos_NoEcho"]
+    b_rows = [
+        ("R0 L-&gt;R (0% del)", m0["L->R"], "#2563eb"),
+        ("R0 M-&gt;R / R-&gt;R", m0["R->R"], "#3b82f6"),
+        ("R0 L-&gt;L (W0 rule)", m0["L->L"], "#94a3b8"),
+        ("R3 L-&gt;R (8.4% del)", m3["L->R"], "#16a34a"),
+        ("R3 M-&gt;R (11.4% del)", m3["M->R"], "#059669"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yb = 320 + idx * 24
+        dv = d["diff"]
+        bw = max(6, min(115, int(max(0.0, dv) / 0.055 * 115)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.8px">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+9}" class="val" style="font-size:5.3px;fill:#0f172a">diff={dv:+.4f} (p={d["p_mw"]:.1e})</text>')
+    lines.append('  <text x="38" y="454" class="note" style="font-size:5.7px">NOT an ablation bias: ENTIRE -&gt;R column is sig in raw R0 (p=5.5e-3..4.2e-2),</text>')
+    lines.append('  <text x="38" y="470" class="note" style="font-size:5.7px">while -&gt;L column is masked by line-initial W0 margin rules (p=0.23..0.44 NULL)!</text>')
+
+    # Panel C (Right): Exp1051 Currier A/B Illustration Control & Small-K Demeaning Catch
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:8.9px">C. Exp1051: Illustration Control &amp; Small-K Demeaning Audit</text>')
+    pa = r1051["part_a_illustration_break_control"]
+    pb = r1051["part_b_paradox_dissection"]
+    lines.append('  <text x="486" y="116" class="val" style="font-size:6.2px;fill:#0f172a">Part A: Clean Unbroken vs Illustration-Interrupted Cross_L1:</text>')
+    c_rows = [
+        ("Stars Clean (n=267)", pa["Stars"]["clean_mean"], pa["Stars"]["p_clean_vs_bg"], "#2563eb"),
+        ("Herbal-B Clean (n=23)", pa["Herbal_B_All"]["clean_mean"], pa["Herbal_B_All"]["p_clean_vs_bg"], "#16a34a"),
+        ("Herbal-B S2 Clean (15)", pa["Herbal_B_Scribe2"]["clean_mean"], pa["Herbal_B_Scribe2"]["p_clean_vs_bg"], "#059669"),
+        ("Herbal-B Inter (n=11)", pa["Herbal_B_All"]["inter_mean"], pa["Herbal_B_All"]["p_inter_vs_bg"], "#dc2626"),
+        ("Herbal-A Clean (n=39)", pa["Herbal_A"]["clean_mean"], pa["Herbal_A"]["p_clean_vs_bg"], "#94a3b8"),
+        ("Pharma Clean (n=9)", pa["Pharma"]["clean_mean"], pa["Pharma"]["p_clean_vs_bg"], "#94a3b8"),
+    ]
+    for idx, (lbl, mv, pv, col) in enumerate(c_rows):
+        yc = 128 + idx * 24
+        bw = max(6, min(105, int(max(0.0, (mv + 0.15) / 0.30) * 105)))
+        lines.append(f'  <text x="486" y="{yc+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="610" y="{yc}" width="{bw}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{616+bw}" y="{yc+9}" class="val" style="font-size:5.3px;fill:#0f172a">XP1={mv:+.4f} (p={pv:.1e})</text>')
+    lines.append('  <line x1="482" y1="282" x2="882" y2="282" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="302" class="val" style="font-size:6.3px;fill:#dc2626">Part B: Honest Self-Correction — Small-K Demeaning Artifact!</text>')
+    lines.append(f'  <text x="486" y="322" class="axis" style="font-size:5.7px;fill:#0f172a">• Herbal-A (16/18 folios K=3): permNull={pb["Herbal_A"]["order_perm_null_folio_demean_mean_rho"]:+.4f} -&gt; perm_p={pb["Herbal_A"]["order_perm_p_folio_demean"]:.3f} NULL</text>')
+    lines.append(f'  <text x="486" y="338" class="axis" style="font-size:5.7px;fill:#0f172a">  Section-demeaned: rho={pb["Herbal_A"]["section_demean_all"]["rho"]:+.3f} (p={pb["Herbal_A"]["section_demean_all"]["p"]:.2f}, perm_p=0.395 NULL)</text>')
+    lines.append(f'  <text x="486" y="356" class="axis" style="font-size:5.7px;fill:#0f172a">• Balneo (4/15 K=3): permNull={pb["Balneo"]["order_perm_null_folio_demean_mean_rho"]:+.4f} -&gt; perm_p={pb["Balneo"]["order_perm_p_folio_demean"]:.3f} (narrows Exp1041!)</text>')
+    lines.append(f'  <text x="486" y="372" class="axis" style="font-size:5.7px;fill:#0f172a">  Section-demeaned: rho={pb["Balneo"]["section_demean_all"]["rho"]:+.3f} (p={pb["Balneo"]["section_demean_all"]["p"]:.2f}, perm_p=0.127)</text>')
+    lines.append(f'  <text x="486" y="390" class="axis" style="font-size:5.7px;fill:#2563eb">• Stars (24/25 K4+): permNull={pb["Stars"]["order_perm_null_folio_demean_mean_rho"]:+.4f}, obs={pb["Stars"]["per_folio_demean_all"]["rho"]:+.4f} (clean NULL)</text>')
+    lines.append('  <text x="486" y="422" class="val" style="font-size:5.8px;fill:#16a34a">Currier B vs A flow is genuine; small-K folio-demeaned clock was artifact!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,051 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.216.0 (Exp1049-1051, Fig. 336): Cipher/Closed-Code Jump Showdown, 3x3 R0/R3 Matrix &amp; Currier A/B + Small-K Audit.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -30229,6 +30315,9 @@ def generate_figures() -> list[Path]:
     r1046 = json.loads((RESULTS_DIR / "exp1046_ms408_stem_frequency_band_update_rule_showdown_vs_latin.json").read_text(encoding="utf-8"))
     r1047 = json.loads((RESULTS_DIR / "exp1047_stars_left18_r3_prefix_halfline_and_cross_para_reset_test.json").read_text(encoding="utf-8"))
     r1048 = json.loads((RESULTS_DIR / "exp1048_five_section_line_and_paragraph_update_clock_map.json").read_text(encoding="utf-8"))
+    r1049 = json.loads((RESULTS_DIR / "exp1049_external_cipher_closed_code_verse_and_self_citation_jump_showdown.json").read_text(encoding="utf-8"))
+    r1050 = json.loads((RESULTS_DIR / "exp1050_stars_3x3_horizontal_zone_r0_vs_r3_ablation_bias_and_cross_section.json").read_text(encoding="utf-8"))
+    r1051 = json.loads((RESULTS_DIR / "exp1051_currier_ab_illustration_break_control_and_herbalA_lag2_paradox.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -30566,6 +30655,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig333_exp1040_1042_12affix_update_stars_vs_balneo_clock_and_cross_section.svg", build_fig333_exp1040_1042(r1040, r1041, r1042)),
         (FIGURES_DIR / "fig334_exp1043_1045_balneo_latin_clock_l18_ablation_and_latin_jumps.svg", build_fig334_exp1043_1045(r1043, r1044, r1045)),
         (FIGURES_DIR / "fig335_exp1046_1048_stem_band_jump_null_l18_r3_anatomy_and_5sec_clock.svg", build_fig335_exp1046_1048(r1046, r1047, r1048)),
+        (FIGURES_DIR / "fig336_exp1049_1051_cipher_closed_code_jumps_3x3_r0_r3_and_smallk_audit.svg", build_fig336_exp1049_1051(r1049, r1050, r1051)),
     ]
     written = []
     for path, content in outputs:

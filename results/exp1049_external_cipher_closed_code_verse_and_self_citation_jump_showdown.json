@@ -1,0 +1,510 @@
+{
+  "experiment": "Exp1049",
+  "title": "External Cipher, Meaningful 40-Class Closed-Code Compression, Latin Verse & Timm-Schinner Self-Citation Jump Showdown",
+  "systems": {
+    "Naibbe_Pliny_MidFreq_16_100": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "n_features_used": 12,
+      "mean_ac1": 0.0554,
+      "phi_surrogate": 0.305,
+      "asym_vs_flip": {
+        "obs": 1.0538,
+        "null": 1.0229,
+        "z": 0.28,
+        "p_ge": 0.4146,
+        "p_2s": 0.7752
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.2067,
+        "null": 0.1965,
+        "z": 0.12,
+        "p_ge": 0.3787,
+        "p_2s": 0.897
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 8.7718,
+        "null": 11.747,
+        "z": -1.56,
+        "p_ge": 0.9767,
+        "p_2s": 0.08306
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.5148,
+        "null": 0.5558,
+        "z": -1.14,
+        "p_ge": 0.8804,
+        "p_2s": 0.2591
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.3004,
+        "null": 0.3331,
+        "z": -1.23,
+        "p_ge": 0.9236,
+        "p_2s": 0.2292
+      }
+    },
+    "Naibbe_Pliny_Rare_51_200": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "n_features_used": 12,
+      "mean_ac1": 0.091,
+      "phi_surrogate": 0.341,
+      "asym_vs_flip": {
+        "obs": 0.7782,
+        "null": 0.9192,
+        "z": -1.86,
+        "p_ge": 0.975,
+        "p_2s": 0.05495
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.5649,
+        "null": 0.2711,
+        "z": 2.04,
+        "p_ge": 0.0299,
+        "p_2s": 0.0299
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 17.862,
+        "null": 21.3695,
+        "z": -0.93,
+        "p_ge": 0.8405,
+        "p_2s": 0.3322
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.921,
+        "null": 0.8976,
+        "z": 0.36,
+        "p_ge": 0.3588,
+        "p_2s": 0.7276
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.3844,
+        "null": 0.4188,
+        "z": -0.92,
+        "p_ge": 0.8372,
+        "p_2s": 0.3256
+      }
+    },
+    "Homoph3to1_Celsus_Mid_16_100": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "n_features_used": 12,
+      "mean_ac1": 0.1214,
+      "phi_surrogate": 0.371,
+      "asym_vs_flip": {
+        "obs": 0.7005,
+        "null": 0.7198,
+        "z": -0.49,
+        "p_ge": 0.6414,
+        "p_2s": 0.6803
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.5448,
+        "null": 0.2574,
+        "z": 2.97,
+        "p_ge": 0.01329,
+        "p_2s": 0.01329
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 15.6907,
+        "null": 14.617,
+        "z": 0.47,
+        "p_ge": 0.2957,
+        "p_2s": 0.6711
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.768,
+        "null": 0.7616,
+        "z": 0.12,
+        "p_ge": 0.4086,
+        "p_2s": 0.8738
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.4198,
+        "null": 0.4064,
+        "z": 0.37,
+        "p_ge": 0.3223,
+        "p_2s": 0.7276
+      }
+    },
+    "Homoph3to1_Celsus_Rare_51_200": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "n_features_used": 12,
+      "mean_ac1": 0.1239,
+      "phi_surrogate": 0.374,
+      "asym_vs_flip": {
+        "obs": 0.5849,
+        "null": 0.6383,
+        "z": -0.74,
+        "p_ge": 0.7413,
+        "p_2s": 0.4665
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.5643,
+        "null": 0.2878,
+        "z": 1.81,
+        "p_ge": 0.03987,
+        "p_2s": 0.03987
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 19.9851,
+        "null": 21.9,
+        "z": -0.55,
+        "p_ge": 0.7143,
+        "p_2s": 0.5515
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.9494,
+        "null": 0.9429,
+        "z": 0.1,
+        "p_ge": 0.4452,
+        "p_2s": 0.9169
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.4171,
+        "null": 0.4335,
+        "z": -0.46,
+        "p_ge": 0.6478,
+        "p_2s": 0.6578
+      }
+    },
+    "Closed40_Semantic_Celsus": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "n_features_used": 12,
+      "mean_ac1": 0.057,
+      "phi_surrogate": 0.307,
+      "asym_vs_flip": {
+        "obs": 0.7401,
+        "null": 0.788,
+        "z": -0.48,
+        "p_ge": 0.6613,
+        "p_2s": 0.6633
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.1647,
+        "null": 0.1413,
+        "z": 0.68,
+        "p_ge": 0.2359,
+        "p_2s": 0.4884
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 1.4742,
+        "null": 1.8264,
+        "z": -0.89,
+        "p_ge": 0.8339,
+        "p_2s": 0.3389
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.3168,
+        "null": 0.3157,
+        "z": 0.07,
+        "p_ge": 0.4485,
+        "p_2s": 0.9502
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.2404,
+        "null": 0.2498,
+        "z": -0.64,
+        "p_ge": 0.7375,
+        "p_2s": 0.5083
+      }
+    },
+    "Closed40_Semantic_Apicius": {
+      "n_blocks": 3,
+      "n_paras": 77,
+      "n_features_used": 12,
+      "mean_ac1": 0.4958,
+      "phi_surrogate": 0.746,
+      "asym_vs_flip": {
+        "obs": 0.0737,
+        "null": 0.0797,
+        "z": -0.8,
+        "p_ge": 0.8661,
+        "p_2s": 0.4785
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.4752,
+        "null": 0.2881,
+        "z": 2.49,
+        "p_ge": 0.01993,
+        "p_2s": 0.01993
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 5.1637,
+        "null": 1.7963,
+        "z": 6.48,
+        "p_ge": 0.003322,
+        "p_2s": 0.003322
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.3634,
+        "null": 0.3149,
+        "z": 1.38,
+        "p_ge": 0.07973,
+        "p_2s": 0.1495
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.2631,
+        "null": 0.2347,
+        "z": 1.01,
+        "p_ge": 0.1528,
+        "p_2s": 0.299
+      }
+    },
+    "Closed40_RandHash_Celsus": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "n_features_used": 12,
+      "mean_ac1": 0.039,
+      "phi_surrogate": 0.289,
+      "asym_vs_flip": {
+        "obs": 0.9067,
+        "null": 0.9891,
+        "z": -1.0,
+        "p_ge": 0.8392,
+        "p_2s": 0.3167
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.1672,
+        "null": 0.136,
+        "z": 0.97,
+        "p_ge": 0.1827,
+        "p_2s": 0.3721
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 1.3702,
+        "null": 1.8228,
+        "z": -1.09,
+        "p_ge": 0.8837,
+        "p_2s": 0.2492
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.2914,
+        "null": 0.3024,
+        "z": -0.63,
+        "p_ge": 0.7542,
+        "p_2s": 0.4884
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.2344,
+        "null": 0.2414,
+        "z": -0.49,
+        "p_ge": 0.6578,
+        "p_2s": 0.6246
+      }
+    },
+    "Closed40_RandHash_Apicius": {
+      "n_blocks": 3,
+      "n_paras": 77,
+      "n_features_used": 12,
+      "mean_ac1": 0.1628,
+      "phi_surrogate": 0.413,
+      "asym_vs_flip": {
+        "obs": 0.7067,
+        "null": 0.674,
+        "z": 0.61,
+        "p_ge": 0.3447,
+        "p_2s": 0.5854
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.1825,
+        "null": 0.2224,
+        "z": -0.68,
+        "p_ge": 0.7309,
+        "p_2s": 0.515
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 0.7107,
+        "null": 1.0977,
+        "z": -0.88,
+        "p_ge": 0.7907,
+        "p_2s": 0.392
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.2496,
+        "null": 0.2858,
+        "z": -1.24,
+        "p_ge": 0.9103,
+        "p_2s": 0.1927
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.2014,
+        "null": 0.2207,
+        "z": -0.89,
+        "p_ge": 0.814,
+        "p_2s": 0.3555
+      }
+    },
+    "Latin_Verse_Macer_Mid_16_100": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "n_features_used": 12,
+      "mean_ac1": 0.1134,
+      "phi_surrogate": 0.363,
+      "asym_vs_flip": {
+        "obs": 0.7149,
+        "null": 0.7618,
+        "z": -0.49,
+        "p_ge": 0.6124,
+        "p_2s": 0.7003
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.6261,
+        "null": 0.2269,
+        "z": 4.0,
+        "p_ge": 0.009967,
+        "p_2s": 0.009967
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 17.2874,
+        "null": 16.8293,
+        "z": 0.18,
+        "p_ge": 0.3821,
+        "p_2s": 0.8671
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.9286,
+        "null": 0.8587,
+        "z": 1.23,
+        "p_ge": 0.1296,
+        "p_2s": 0.2126
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.4387,
+        "null": 0.4132,
+        "z": 0.76,
+        "p_ge": 0.2392,
+        "p_2s": 0.4684
+      }
+    },
+    "Latin_Verse_Macer_Rare_51_200": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "n_features_used": 12,
+      "mean_ac1": 0.1699,
+      "phi_surrogate": 0.42,
+      "asym_vs_flip": {
+        "obs": 0.5229,
+        "null": 0.7172,
+        "z": -1.62,
+        "p_ge": 0.983,
+        "p_2s": 0.07792
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.9001,
+        "null": 0.2904,
+        "z": 3.55,
+        "p_ge": 0.01329,
+        "p_2s": 0.01329
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 25.8129,
+        "null": 25.0638,
+        "z": 0.17,
+        "p_ge": 0.3411,
+        "p_2s": 0.8495
+      },
+      "step_cv_vs_ar1": {
+        "obs": 1.1266,
+        "null": 1.0627,
+        "z": 0.88,
+        "p_ge": 0.1827,
+        "p_2s": 0.3588
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.4971,
+        "null": 0.4661,
+        "z": 0.8,
+        "p_ge": 0.1927,
+        "p_2s": 0.3953
+      }
+    },
+    "TimmSchinner_Mid_16_100": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "n_features_used": 12,
+      "mean_ac1": 0.3032,
+      "phi_surrogate": 0.553,
+      "asym_vs_flip": {
+        "obs": 0.2089,
+        "null": 0.1724,
+        "z": 1.5,
+        "p_ge": 0.05894,
+        "p_2s": 0.1239
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.7631,
+        "null": 0.3806,
+        "z": 3.27,
+        "p_ge": 0.009967,
+        "p_2s": 0.009967
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 18.3257,
+        "null": 14.3654,
+        "z": 1.89,
+        "p_ge": 0.04319,
+        "p_2s": 0.05316
+      },
+      "step_cv_vs_ar1": {
+        "obs": 0.8035,
+        "null": 0.7044,
+        "z": 1.95,
+        "p_ge": 0.03654,
+        "p_2s": 0.05316
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.4614,
+        "null": 0.3956,
+        "z": 1.85,
+        "p_ge": 0.04319,
+        "p_2s": 0.05648
+      }
+    },
+    "TimmSchinner_Rare_51_200": {
+      "n_blocks": 11,
+      "n_paras": 277,
+      "n_features_used": 12,
+      "mean_ac1": 0.4316,
+      "phi_surrogate": 0.682,
+      "asym_vs_flip": {
+        "obs": 0.024,
+        "null": 0.0232,
+        "z": 0.8,
+        "p_ge": 0.2777,
+        "p_2s": 0.5265
+      },
+      "skew3_vs_ar1": {
+        "obs": 0.9939,
+        "null": 0.616,
+        "z": 1.63,
+        "p_ge": 0.04983,
+        "p_2s": 0.06645
+      },
+      "ex_kurt_vs_ar1": {
+        "obs": 43.9425,
+        "null": 27.1257,
+        "z": 4.34,
+        "p_ge": 0.006645,
+        "p_2s": 0.006645
+      },
+      "step_cv_vs_ar1": {
+        "obs": 1.3295,
+        "null": 0.9878,
+        "z": 4.7,
+        "p_ge": 0.003322,
+        "p_2s": 0.003322
+      },
+      "top10_jump_vs_ar1": {
+        "obs": 0.6229,
+        "null": 0.4789,
+        "z": 3.25,
+        "p_ge": 0.003322,
+        "p_2s": 0.003322
+      }
+    }
+  }
+}

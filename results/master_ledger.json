@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1048,
+  "n_experiments_indexed": 1051,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -5543,7 +5543,7 @@
           "test_id": "exp187_parchment_vs_lexical_jump_spearman_perm",
           "role": "exploratory",
           "raw_p": 0.03539,
-          "survives_fdr_005": true
+          "survives_fdr_005": false
         },
         {
           "test_id": "exp187_parchment_vs_bigram_jump_spearman_perm",
@@ -29129,6 +29129,111 @@
           "test_id": "exp1048_pharma_r1_c86_line_decay_null",
           "role": "null_control",
           "raw_p": 0.97296,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1049,
+      "exp_id": "Exp1049",
+      "script": "src/exp1049_external_cipher_closed_code_verse_and_self_citation_jump_showdown.py",
+      "result_json": "results/exp1049_external_cipher_closed_code_verse_and_self_citation_jump_showdown.json",
+      "figure": "Fig. 336",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "External Cipher, Meaningful 40-Class Closed-Code Compression, Latin Verse & Timm-Schinner Self-Citation Jump Showdown",
+      "headline": "Exp1049 (Layer-4 Pivot — External Cipher, Meaningful 40-Class Closed-Code Compression, Latin Verse & Timm-Schinner Self-Citation Showdown on Exp1046 Discrete Topic-Jump Test)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1049_timm_schinner_rare_stepcv_jump_perm",
+          "role": "positive_claim",
+          "raw_p": 0.003322,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1049_macer_verse_mid_skew3_perm",
+          "role": "positive_claim",
+          "raw_p": 0.009967,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1049_closed40_randhash_apicius_null",
+          "role": "null_control",
+          "raw_p": 0.515,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1050,
+      "exp_id": "Exp1050",
+      "script": "src/exp1050_stars_3x3_horizontal_zone_r0_vs_r3_ablation_bias_and_cross_section.py",
+      "result_json": "results/exp1050_stars_3x3_horizontal_zone_r0_vs_r3_ablation_bias_and_cross_section.json",
+      "figure": "Fig. 336",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "3x3 Horizontal Zone R0 vs R3 Ablation-Bias Diagnostic & Cross-Section Check (Stars, Balneo, Herbal-B)",
+      "headline": "Exp1050 (Layer-4 Pivot — 3x3 Horizontal Zone Transition Matrix under R0 vs R1 vs R2 vs R3 Testing Vertical-Echo Ablation Bias vs True Spatial Diagonal Shift Across Stars, Balneo & Herbal-B)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1050_stars_r0_left_to_right_mw",
+          "role": "positive_claim",
+          "raw_p": 0.0055058,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1050_stars_r3_left_to_right_mw",
+          "role": "positive_claim",
+          "raw_p": 0.0045745,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1051,
+      "exp_id": "Exp1051",
+      "script": "src/exp1051_currier_ab_illustration_break_control_and_herbalA_lag2_paradox.py",
+      "result_json": "results/exp1051_currier_ab_illustration_break_control_and_herbalA_lag2_paradox.json",
+      "figure": "Fig. 336",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Currier A vs B Illustration-Break Control & Dissection of the Herbal-A Lag-2 Word-Count Clock Paradox",
+      "headline": "Exp1051 (Layer-4 Pivot — Currier A vs B Cross-Paragraph Flow: Illustration-Break Control & Dissection of the Herbal-A Lag-2 Word-Count Clock Paradox)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1051_herbalB_clean_unbroken_cross_para_mw",
+          "role": "positive_claim",
+          "raw_p": 3.7909e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1051_herbalB_s2_clean_unbroken_cross_para_mw",
+          "role": "positive_claim",
+          "raw_p": 0.00014645,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1051_herbalA_clean_unbroken_cross_para_null",
+          "role": "null_control",
+          "raw_p": 0.16703,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1051_herbalA_k3_order_perm_null",
+          "role": "null_control",
+          "raw_p": 0.076462,
           "survives_fdr_005": false
         }
       ]

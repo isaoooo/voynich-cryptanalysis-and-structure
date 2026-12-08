@@ -916,6 +916,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1046 = load("exp1046_ms408_stem_frequency_band_update_rule_showdown_vs_latin.json")
     r1047 = load("exp1047_stars_left18_r3_prefix_halfline_and_cross_para_reset_test.json")
     r1048 = load("exp1048_five_section_line_and_paragraph_update_clock_map.json")
+    r1049 = load("exp1049_external_cipher_closed_code_verse_and_self_citation_jump_showdown.json")
+    r1050 = load("exp1050_stars_3x3_horizontal_zone_r0_vs_r3_ablation_bias_and_cross_section.json")
+    r1051 = load("exp1051_currier_ab_illustration_break_control_and_herbalA_lag2_paradox.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2678,6 +2681,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1048_herbalB_r1_r18_line_decay_mw", "positive_claim", float(r1048["sections"]["Herbal_B"]["line_level"]["R1_LinePos_Resid"]["R18"]["p_wp1_vs_wp2p"])),
         ("exp1048_herbalA_r1_cross_para_flow_null", "null_control", float(r1048["sections"]["Herbal_A"]["line_level"]["R1_LinePos_Resid"]["C86"]["p_xp1_vs_bg"])),
         ("exp1048_pharma_r1_c86_line_decay_null", "null_control", float(r1048["sections"]["Pharma"]["line_level"]["R1_LinePos_Resid"]["C86"]["p_wp1_vs_wp2p"])),
+        ("exp1049_timm_schinner_rare_stepcv_jump_perm", "positive_claim", float(r1049["systems"]["TimmSchinner_Rare_51_200"]["step_cv_vs_ar1"]["p_2s"])),
+        ("exp1049_macer_verse_mid_skew3_perm", "positive_claim", float(r1049["systems"]["Latin_Verse_Macer_Mid_16_100"]["skew3_vs_ar1"]["p_2s"])),
+        ("exp1049_closed40_randhash_apicius_null", "null_control", float(r1049["systems"]["Closed40_RandHash_Apicius"]["skew3_vs_ar1"]["p_2s"])),
+        ("exp1050_stars_r0_left_to_right_mw", "positive_claim", float(r1050["Stars"]["R0_Raw"]["L->R"]["p_mw"])),
+        ("exp1050_stars_r3_left_to_right_mw", "positive_claim", float(r1050["Stars"]["R3_Joint_Pos_NoEcho"]["L->R"]["p_mw"])),
+        ("exp1051_herbalB_clean_unbroken_cross_para_mw", "positive_claim", float(r1051["part_a_illustration_break_control"]["Herbal_B_All"]["p_clean_vs_bg"])),
+        ("exp1051_herbalB_s2_clean_unbroken_cross_para_mw", "positive_claim", float(r1051["part_a_illustration_break_control"]["Herbal_B_Scribe2"]["p_clean_vs_bg"])),
+        ("exp1051_herbalA_clean_unbroken_cross_para_null", "null_control", float(r1051["part_a_illustration_break_control"]["Herbal_A"]["p_clean_vs_bg"])),
+        ("exp1051_herbalA_k3_order_perm_null", "null_control", float(r1051["part_b_paradox_dissection"]["Herbal_A"]["order_perm_p_folio_demean"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

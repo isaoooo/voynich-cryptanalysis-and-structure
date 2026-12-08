@@ -1064,6 +1064,9 @@ from exp1045_update_rule_showdown_stars_vs_balneo_celsus_and_apicius import run_
 from exp1046_ms408_stem_frequency_band_update_rule_showdown_vs_latin import run_exp1046
 from exp1047_stars_left18_r3_prefix_halfline_and_cross_para_reset_test import run_exp1047
 from exp1048_five_section_line_and_paragraph_update_clock_map import run_exp1048
+from exp1049_external_cipher_closed_code_verse_and_self_citation_jump_showdown import run_exp1049
+from exp1050_stars_3x3_horizontal_zone_r0_vs_r3_ablation_bias_and_cross_section import run_exp1050
+from exp1051_currier_ab_illustration_break_control_and_herbalA_lag2_paradox import run_exp1051
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2139,6 +2142,9 @@ def main():
     r1046 = run_exp1046()
     r1047 = run_exp1047()
     r1048 = run_exp1048()
+    r1049 = run_exp1049()
+    r1050 = run_exp1050()
+    r1051 = run_exp1051()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3397,6 +3403,9 @@ def main():
             "exp1046_celsus_rare_stepcv_z": r1046["systems"]["Latin_Celsus_Rare_51_200"]["step_cv_vs_ar1"]["z"],
             "exp1047_l18_r3_xp1_vs_bg_p": r1047["part_a_cross_para_reset"]["R3_Joint_Pos_NoEcho"]["p_xp1_vs_bg"],
             "exp1048_herbalB_r18_line_p": r1048["sections"]["Herbal_B"]["line_level"]["R1_LinePos_Resid"]["R18"]["p_wp1_vs_wp2p"],
+            "exp1049_timm_schinner_rare_stepcv_z": r1049["systems"]["TimmSchinner_Rare_51_200"]["step_cv_vs_ar1"]["z"],
+            "exp1050_stars_r0_lr_p": r1050["Stars"]["R0_Raw"]["L->R"]["p_mw"],
+            "exp1051_herbalB_clean_xp1_p": r1051["part_a_illustration_break_control"]["Herbal_B_All"]["p_clean_vs_bg"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

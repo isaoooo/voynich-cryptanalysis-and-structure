@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 336: External Cipher/Closed-Code/Self-Citation Jump Showdown (exp1049), 3x3 Zone R0 vs R3 Matrix (exp1050) &amp; Currier A/B Break + Small-K Demeaning Audit (exp1051)">
+  <title>Figure 336: External Cipher/Closed-Code/Self-Citation Jump Showdown (exp1049), 3x3 Zone R0 vs R3 Matrix (exp1050) &amp; Currier A/B Break + Small-K Demeaning Audit (exp1051)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:11.3px">Fig. 336 — Cipher/Closed-Code Jump Showdown (exp1049), 3x3 R0/R3 Matrix (exp1050) &amp; Currier A/B + Small-K Audit (exp1051)</text>
+  <text x="28" y="53" class="note" style="font-size:6.3px">Timm-Schinner explodes (StepCV +4.70); 40-class many-to-one compression erases jumps like MS408; R0 already shows -&gt;R inertia; K=3 demeaning artifact caught!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:8.8px">A. Exp1049: External Systems on Exp1046 Jump Test</text>
+  <text x="38" y="115" class="axis" style="font-size:5.7px">Timm-Schinner Rare</text>
+  <rect x="142" y="106" width="72" height="10" rx="2" fill="#dc2626"/>
+  <text x="220" y="115" class="val" style="font-size:5.2px;fill:#0f172a">Skew3=+1.63 | Kurt=+4.34 | CV=+4.70</text>
+  <text x="38" y="138" class="axis" style="font-size:5.7px">Macer Verse Mid</text>
+  <rect x="142" y="129" width="61" height="10" rx="2" fill="#ea580c"/>
+  <text x="209" y="138" class="val" style="font-size:5.2px;fill:#0f172a">Skew3=+4.00 | Kurt=+0.18 | CV=+1.23</text>
+  <text x="38" y="161" class="axis" style="font-size:5.7px">Homoph3:1 Celsus</text>
+  <rect x="142" y="152" width="45" height="10" rx="2" fill="#d97706"/>
+  <text x="193" y="161" class="val" style="font-size:5.2px;fill:#0f172a">Skew3=+2.97 | Kurt=+0.47 | CV=+0.12</text>
+  <text x="38" y="184" class="axis" style="font-size:5.7px">Closed40 Sem Apic</text>
+  <rect x="142" y="175" width="100" height="10" rx="2" fill="#b91c1c"/>
+  <text x="248" y="184" class="val" style="font-size:5.2px;fill:#0f172a">Skew3=+2.49 | Kurt=+6.48 | CV=+1.38</text>
+  <text x="38" y="207" class="axis" style="font-size:5.7px">Closed40 Sem Cels</text>
+  <rect x="142" y="198" width="10" height="10" rx="2" fill="#2563eb"/>
+  <text x="158" y="207" class="val" style="font-size:5.2px;fill:#0f172a">Skew3=+0.68 | Kurt=-0.89 | CV=+0.07</text>
+  <text x="38" y="230" class="axis" style="font-size:5.7px">Closed40 RandHash</text>
+  <rect x="142" y="221" width="6" height="10" rx="2" fill="#16a34a"/>
+  <text x="154" y="230" class="val" style="font-size:5.2px;fill:#0f172a">Skew3=-0.68 | Kurt=-0.88 | CV=-1.24</text>
+  <text x="38" y="256" class="note" style="font-size:5.7px">Timm-Schinner jumps hugely (+4.70); 40-class many-to-one compression reproduces MS408 NULL!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:8.8px">B. Exp1050: Stars 3x3 Horizontal Zone Matrix (R0 vs R3)</text>
+  <text x="38" y="329" class="axis" style="font-size:5.8px">R0 L-&gt;R (0% del)</text>
+  <rect x="148" y="320" width="90" height="10" rx="2" fill="#2563eb"/>
+  <text x="244" y="329" class="val" style="font-size:5.3px;fill:#0f172a">diff=+0.0434 (p=5.5e-03)</text>
+  <text x="38" y="353" class="axis" style="font-size:5.8px">R0 M-&gt;R / R-&gt;R</text>
+  <rect x="148" y="344" width="80" height="10" rx="2" fill="#3b82f6"/>
+  <text x="234" y="353" class="val" style="font-size:5.3px;fill:#0f172a">diff=+0.0383 (p=1.2e-02)</text>
+  <text x="38" y="377" class="axis" style="font-size:5.8px">R0 L-&gt;L (W0 rule)</text>
+  <rect x="148" y="368" width="21" height="10" rx="2" fill="#94a3b8"/>
+  <text x="175" y="377" class="val" style="font-size:5.3px;fill:#0f172a">diff=+0.0103 (p=4.4e-01)</text>
+  <text x="38" y="401" class="axis" style="font-size:5.8px">R3 L-&gt;R (8.4% del)</text>
+  <rect x="148" y="392" width="83" height="10" rx="2" fill="#16a34a"/>
+  <text x="237" y="401" class="val" style="font-size:5.3px;fill:#0f172a">diff=+0.0400 (p=4.6e-03)</text>
+  <text x="38" y="425" class="axis" style="font-size:5.8px">R3 M-&gt;R (11.4% del)</text>
+  <rect x="148" y="416" width="85" height="10" rx="2" fill="#059669"/>
+  <text x="239" y="425" class="val" style="font-size:5.3px;fill:#0f172a">diff=+0.0411 (p=1.3e-02)</text>
+  <text x="38" y="454" class="note" style="font-size:5.7px">NOT an ablation bias: ENTIRE -&gt;R column is sig in raw R0 (p=5.5e-3..4.2e-2),</text>
+  <text x="38" y="470" class="note" style="font-size:5.7px">while -&gt;L column is masked by line-initial W0 margin rules (p=0.23..0.44 NULL)!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:8.9px">C. Exp1051: Illustration Control &amp; Small-K Demeaning Audit</text>
+  <text x="486" y="116" class="val" style="font-size:6.2px;fill:#0f172a">Part A: Clean Unbroken vs Illustration-Interrupted Cross_L1:</text>
+  <text x="486" y="137" class="axis" style="font-size:5.7px">Stars Clean (n=267)</text>
+  <rect x="610" y="128" width="60" height="9" rx="2" fill="#2563eb"/>
+  <text x="676" y="137" class="val" style="font-size:5.3px;fill:#0f172a">XP1=+0.0239 (p=9.5e-05)</text>
+  <text x="486" y="161" class="axis" style="font-size:5.7px">Herbal-B Clean (n=23)</text>
+  <rect x="610" y="152" width="84" height="9" rx="2" fill="#16a34a"/>
+  <text x="700" y="161" class="val" style="font-size:5.3px;fill:#0f172a">XP1=+0.0927 (p=3.8e-05)</text>
+  <text x="486" y="185" class="axis" style="font-size:5.7px">Herbal-B S2 Clean (15)</text>
+  <rect x="610" y="176" width="95" height="9" rx="2" fill="#059669"/>
+  <text x="711" y="185" class="val" style="font-size:5.3px;fill:#0f172a">XP1=+0.1226 (p=1.5e-04)</text>
+  <text x="486" y="209" class="axis" style="font-size:5.7px">Herbal-B Inter (n=11)</text>
+  <rect x="610" y="200" width="13" height="9" rx="2" fill="#dc2626"/>
+  <text x="629" y="209" class="val" style="font-size:5.3px;fill:#0f172a">XP1=-0.1113 (p=7.7e-01)</text>
+  <text x="486" y="233" class="axis" style="font-size:5.7px">Herbal-A Clean (n=39)</text>
+  <rect x="610" y="224" width="6" height="9" rx="2" fill="#94a3b8"/>
+  <text x="622" y="233" class="val" style="font-size:5.3px;fill:#0f172a">XP1=-0.1351 (p=1.7e-01)</text>
+  <text x="486" y="257" class="axis" style="font-size:5.7px">Pharma Clean (n=9)</text>
+  <rect x="610" y="248" width="24" height="9" rx="2" fill="#94a3b8"/>
+  <text x="640" y="257" class="val" style="font-size:5.3px;fill:#0f172a">XP1=-0.0807 (p=7.6e-01)</text>
+  <line x1="482" y1="282" x2="882" y2="282" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="302" class="val" style="font-size:6.3px;fill:#dc2626">Part B: Honest Self-Correction — Small-K Demeaning Artifact!</text>
+  <text x="486" y="322" class="axis" style="font-size:5.7px;fill:#0f172a">• Herbal-A (16/18 folios K=3): permNull=-0.4815 -&gt; perm_p=0.076 NULL</text>
+  <text x="486" y="338" class="axis" style="font-size:5.7px;fill:#0f172a">  Section-demeaned: rho=-0.273 (p=0.24, perm_p=0.395 NULL)</text>
+  <text x="486" y="356" class="axis" style="font-size:5.7px;fill:#0f172a">• Balneo (4/15 K=3): permNull=-0.2589 -&gt; perm_p=0.119 (narrows Exp1041!)</text>
+  <text x="486" y="372" class="axis" style="font-size:5.7px;fill:#0f172a">  Section-demeaned: rho=-0.124 (p=0.37, perm_p=0.127)</text>
+  <text x="486" y="390" class="axis" style="font-size:5.7px;fill:#2563eb">• Stars (24/25 K4+): permNull=-0.0619, obs=-0.0154 (clean NULL)</text>
+  <text x="486" y="422" class="val" style="font-size:5.8px;fill:#16a34a">Currier B vs A flow is genuine; small-K folio-demeaned clock was artifact!</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,051 experiments).</text>
+  <text x="28" y="505" class="note">v15.216.0 (Exp1049-1051, Fig. 336): Cipher/Closed-Code Jump Showdown, 3x3 R0/R3 Matrix &amp; Currier A/B + Small-K Audit.</text>
+</svg>

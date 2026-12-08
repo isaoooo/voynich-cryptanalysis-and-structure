@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1048,
-  "n_edges": 1580,
+  "n_nodes": 1051,
+  "n_edges": 1583,
   "status_counts": {
     "refuted": 48,
-    "supported": 897,
+    "supported": 900,
     "null": 84,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1219,
+    "derived_from": 1221,
     "refutes": 22,
     "synthesizes": 281,
-    "narrows": 58
+    "narrows": 59
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -35765,7 +35765,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1049",
+          "exp_num": 1049,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1047",
@@ -35789,7 +35795,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1050",
+          "exp_num": 1050,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1048",
@@ -35811,6 +35823,81 @@
           "exp_id": "Exp1043",
           "exp_num": 1043,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1051",
+          "exp_num": 1051,
+          "relation": "narrows"
+        }
+      ]
+    },
+    {
+      "id": "Exp1049",
+      "exp_num": 1049,
+      "title": "External Cipher, Meaningful 40-Class Closed-Code Compression, Latin Verse & Timm-Schinner Self-Citation Jump Showdown",
+      "headline": "Exp1049 (Layer-4 Pivot — External Cipher, Meaningful 40-Class Closed-Code Compression, Latin Verse & Timm-Schinner Self-Citation Showdown on Exp1046 Discrete Topic-Jump Test)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 336",
+      "script": "src/exp1049_external_cipher_closed_code_verse_and_self_citation_jump_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp1046",
+          "exp_num": 1046,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1050",
+      "exp_num": 1050,
+      "title": "3x3 Horizontal Zone R0 vs R3 Ablation-Bias Diagnostic & Cross-Section Check (Stars, Balneo, Herbal-B)",
+      "headline": "Exp1050 (Layer-4 Pivot — 3x3 Horizontal Zone Transition Matrix under R0 vs R1 vs R2 vs R3 Testing Vertical-Echo Ablation Bias vs True Spatial Diagonal Shift Across Stars, Balneo & Herbal-B)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 336",
+      "script": "src/exp1050_stars_3x3_horizontal_zone_r0_vs_r3_ablation_bias_and_cross_section.py",
+      "parents": [
+        {
+          "exp_id": "Exp1047",
+          "exp_num": 1047,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1051",
+      "exp_num": 1051,
+      "title": "Currier A vs B Illustration-Break Control & Dissection of the Herbal-A Lag-2 Word-Count Clock Paradox",
+      "headline": "Exp1051 (Layer-4 Pivot — Currier A vs B Cross-Paragraph Flow: Illustration-Break Control & Dissection of the Herbal-A Lag-2 Word-Count Clock Paradox)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 336",
+      "script": "src/exp1051_currier_ab_illustration_break_control_and_herbalA_lag2_paradox.py",
+      "parents": [
+        {
+          "exp_id": "Exp1048",
+          "exp_num": 1048,
+          "relation": "narrows"
         }
       ],
       "children": []
@@ -50035,6 +50122,33 @@
       "target_num": 1046,
       "relation": "derived_from",
       "note": "[Stem Frequency-Band Jump Null] Across ALL 5 MS 408 stem bands (Top12, Top50, MidFreq 16-100, Rare 51-200, 33 Anchors) in BOTH Stars & Balneo, discrete topic jumps & time-irreversibility are 100% NULL, whereas authentic Latin Celsus & Apicius explode in Mid/Rare content bands (Skew3 z=+3.30..+6.90, StepCV +4.87)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1046",
+      "target": "Exp1049",
+      "source_num": 1046,
+      "target_num": 1049,
+      "relation": "derived_from",
+      "note": "[External Cipher/Closed-Code Jump Showdown] Timm-Schinner self-citation produces MASSIVE heavy-tailed jumps (Rare StepCV z=+4.70 p=3.3e-3, ExKurt +4.34), Macer verse & 3:1 Homophonic Celsus keep Skew3 (+2.97..+4.00), whereas 40-class many-to-one compression (RandHash Celsus/Apicius & Semantic Celsus) erases all jumps & asymmetry 100% identically to MS 408",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1047",
+      "target": "Exp1050",
+      "source_num": 1047,
+      "target_num": 1050,
+      "relation": "derived_from",
+      "note": "[3x3 Zone R0 vs R3 Diagnostic] NOT an ablation bias: in raw R0 (0% deletion) the ENTIRE right column ->R of line i+1 carries Left-18 inertia (L->R p=5.5e-3, M->R p=0.042, R->R p=0.012) while the left column ->L is masked by W0 margin rules (p=0.23..0.44 NULL), persisting cleanly in R3",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1048",
+      "target": "Exp1051",
+      "source_num": 1048,
+      "target_num": 1051,
+      "relation": "narrows",
+      "note": "[Illustration Control & Small-K Demeaning Self-Correction] Currier B Herbal-B clean unbroken boundaries flow strongly (p=3.8e-5; Scribe-2 p=1.5e-4) while illustration-interrupted reset (p=0.77), whereas Currier A clean boundaries are NULL (p=0.17..0.76); critically, 2000x order-permutation proves Herbal-A's rho=-0.687 (16/18 K=3, permNull=-0.482, perm_p=0.076) & Balneo's Exp1041 folio-demeaned rho=-0.415 (permNull=-0.259, perm_p=0.119) suffer small-K demeaning bias",
       "evidence_source": "curated"
     }
   ]

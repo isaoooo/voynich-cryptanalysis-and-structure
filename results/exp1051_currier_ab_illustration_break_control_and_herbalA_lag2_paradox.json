@@ -1,0 +1,179 @@
+{
+  "experiment": "Exp1051",
+  "title": "Currier A vs B Illustration-Break Control & Dissection of the Herbal-A Lag-2 Word-Count Clock Paradox",
+  "part_a_illustration_break_control": {
+    "Stars": {
+      "n_clean": 267,
+      "clean_mean": 0.0239,
+      "p_clean_vs_bg": 9.4552e-05,
+      "n_interrupted": 0,
+      "inter_mean": null,
+      "p_inter_vs_bg": 1.0,
+      "bg_mean": -0.0254
+    },
+    "Balneo_All": {
+      "n_clean": 60,
+      "clean_mean": 0.0087,
+      "p_clean_vs_bg": 0.20126,
+      "n_interrupted": 12,
+      "inter_mean": 0.1098,
+      "p_inter_vs_bg": 0.012303,
+      "bg_mean": -0.0375
+    },
+    "Herbal_B_All": {
+      "n_clean": 23,
+      "clean_mean": 0.0927,
+      "p_clean_vs_bg": 3.7909e-05,
+      "n_interrupted": 11,
+      "inter_mean": -0.1113,
+      "p_inter_vs_bg": 0.77103,
+      "bg_mean": -0.0996
+    },
+    "Herbal_B_Scribe2": {
+      "n_clean": 15,
+      "clean_mean": 0.1226,
+      "p_clean_vs_bg": 0.00014645,
+      "n_interrupted": 7,
+      "inter_mean": -0.1245,
+      "p_inter_vs_bg": 0.4439,
+      "bg_mean": -0.0801
+    },
+    "Herbal_A": {
+      "n_clean": 39,
+      "clean_mean": -0.1351,
+      "p_clean_vs_bg": 0.16703,
+      "n_interrupted": 45,
+      "inter_mean": -0.0659,
+      "p_inter_vs_bg": 0.66825,
+      "bg_mean": -0.0815
+    },
+    "Pharma": {
+      "n_clean": 9,
+      "clean_mean": -0.0807,
+      "p_clean_vs_bg": 0.75712,
+      "n_interrupted": 19,
+      "inter_mean": -0.1038,
+      "p_inter_vs_bg": 0.64772,
+      "bg_mean": -0.0913
+    }
+  },
+  "part_b_paradox_dissection": {
+    "Herbal_A": {
+      "n_folios_ge3": 18,
+      "n_folios_k3": 16,
+      "n_folios_k4plus": 2,
+      "per_folio_demean_all": {
+        "n": 20,
+        "rho": -0.6867,
+        "p": 0.0008249
+      },
+      "per_folio_demean_k3_only": {
+        "n": 16,
+        "rho": -0.6912,
+        "p": 0.0030247
+      },
+      "per_folio_demean_k4plus_only": {
+        "n": 4,
+        "rho": null,
+        "p": null
+      },
+      "section_demean_all": {
+        "n": 20,
+        "rho": -0.273,
+        "p": 0.24413
+      },
+      "section_demean_k3_only": {
+        "n": 16,
+        "rho": -0.1588,
+        "p": 0.55686
+      },
+      "section_demean_k4plus_only": {
+        "n": 4,
+        "rho": null,
+        "p": null
+      },
+      "order_perm_null_folio_demean_mean_rho": -0.4815,
+      "order_perm_p_folio_demean": 0.076462,
+      "order_perm_null_section_demean_mean_rho": -0.2222,
+      "order_perm_p_section_demean": 0.3948
+    },
+    "Balneo": {
+      "n_folios_ge3": 15,
+      "n_folios_k3": 4,
+      "n_folios_k4plus": 11,
+      "per_folio_demean_all": {
+        "n": 54,
+        "rho": -0.4149,
+        "p": 0.0018117
+      },
+      "per_folio_demean_k3_only": {
+        "n": 4,
+        "rho": null,
+        "p": null
+      },
+      "per_folio_demean_k4plus_only": {
+        "n": 50,
+        "rho": -0.3069,
+        "p": 0.030176
+      },
+      "section_demean_all": {
+        "n": 54,
+        "rho": -0.1238,
+        "p": 0.37258
+      },
+      "section_demean_k3_only": {
+        "n": 4,
+        "rho": null,
+        "p": null
+      },
+      "section_demean_k4plus_only": {
+        "n": 50,
+        "rho": -0.0475,
+        "p": 0.74329
+      },
+      "order_perm_null_folio_demean_mean_rho": -0.2589,
+      "order_perm_p_folio_demean": 0.11944,
+      "order_perm_null_section_demean_mean_rho": 0.0248,
+      "order_perm_p_section_demean": 0.12694
+    },
+    "Stars": {
+      "n_folios_ge3": 25,
+      "n_folios_k3": 1,
+      "n_folios_k4plus": 24,
+      "per_folio_demean_all": {
+        "n": 242,
+        "rho": -0.0154,
+        "p": 0.81109
+      },
+      "per_folio_demean_k3_only": {
+        "n": 1,
+        "rho": null,
+        "p": null
+      },
+      "per_folio_demean_k4plus_only": {
+        "n": 241,
+        "rho": -0.002,
+        "p": 0.97498
+      },
+      "section_demean_all": {
+        "n": 242,
+        "rho": 0.0348,
+        "p": 0.58973
+      },
+      "section_demean_k3_only": {
+        "n": 1,
+        "rho": null,
+        "p": null
+      },
+      "section_demean_k4plus_only": {
+        "n": 241,
+        "rho": 0.0243,
+        "p": 0.70778
+      },
+      "order_perm_null_folio_demean_mean_rho": -0.0619,
+      "order_perm_p_folio_demean": 0.76712,
+      "order_perm_null_section_demean_mean_rho": 0.064,
+      "order_perm_p_section_demean": 0.30085
+    }
+  }
+}
