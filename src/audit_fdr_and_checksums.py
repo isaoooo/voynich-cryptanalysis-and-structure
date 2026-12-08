@@ -958,6 +958,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1088 = load("exp1088_stars_q20_interior_shift_3dial_residual_3way_and_balneo_showdown.json")
     r1089 = load("exp1089_five_object_label_vocab_independence_and_body_slot_mapping.json")
     r1090 = load("exp1090_balneo_q13_and_astro_cosmo_rosettes_raw_image_pigment_audit.json")
+    r1091 = load("exp1091_lz_vs_ls_consonant_stem_dissection_and_currier_ab_control.json")
+    r1092 = load("exp1092_raw_image_right_margin_crowding_vs_wlast_and_pre_gap_barrier.json")
+    r1093 = load("exp1093_five_fingerprint_hard_scorecard_15c_encodings_and_models.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2833,6 +2836,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1089_lc_vs_lf_stem_within_curA_null", "null_control", float(r1089["part1_lexical_independence"]["Affix_Stripped_Stem"]["lc_vs_lf_within_curA_ctrl_length"]["p_perm"])),
         ("exp1090_balneo_q13_pool_green_vs_r18_null", "null_control", float(next(t["p_perm"] for t in r1090["part1_balneo_q13"]["tests"] if t["visual_feature"]=="pool_green_frac" and t["text_target"]=="r18_zodiac_score"))),
         ("exp1090_astro_cosmo_blue_vs_r18_null", "null_control", float(next(t["p_partial"] for t in r1090["part2_astro_cosmo"]["tests"] if t["visual_feature"]=="blue_frac" and t["text_target"]=="r18_zodiac_score"))),
+        ("exp1091_lz_vs_ls_no_ae_stem_ctrl_currier_ab", "positive_claim", float(r1091["repr_results"]["NoAE_Stripped_Stem"]["perm_jsd_ctrl_length_and_logOR_AB"]["p_perm"])),
+        ("exp1092_q20_wide_wlast_vs_interior_m_end", "positive_claim", float(r1092["part1_q20_raw_image_right_margin"]["wide_vs_interior_tests"]["p_fisher_m_end"])),
+        ("exp1092_q20_wide_vs_tight_m_end_null", "null_control", float(r1092["part1_q20_raw_image_right_margin"]["wide_vs_tight_tests"]["p_fisher_m_end"])),
+        ("exp1092_pre_gap_vs_normal_wlast_m_end", "positive_claim", float(r1092["part2_full_ivtff_pre_gap_barrier"]["gap_vs_normal_wlast_tests"]["p_fisher_m_end"])),
+        ("exp1092_pre_gap_vs_interior_word_len", "positive_claim", float(r1092["part2_full_ivtff_pre_gap_barrier"]["gap_vs_interior_tests"]["p_mw_len"])),
+        ("exp1093_ms408_fp4_interior_stem_resid_null", "null_control", float(r1093["scorecard"]["MS408_StarsQ20_Real"]["metrics"]["fp4_stem_resid_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

@@ -30533,6 +30533,100 @@ def build_fig349_exp1088_1090(r1088: dict, r1089: dict, r1090: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+
+
+def build_fig350_exp1091_1093(r1091: dict, r1092: dict, r1093: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 350 — Exp1091-Exp1093 (350-Figure Milestone): @Lz vs @Ls Currier Control, Raw-Image Wlast Margin Audit, and 5-Fingerprint Scorecard")
+    lines.append('  <text x="28" y="34" class="title">Fig. 350 — @Lz vs @Ls Currier Control (Exp1091), Wlast Margin Audit (Exp1092) &amp; 5-FP Scorecard (Exp1093)</text>')
+    lines.append('  <text x="28" y="53" class="note">350-Figure Milestone: @Lz vs @Ls survives Currier A/B control (z=+5.33); -m is a structural line-end slot (not crowding); only ManyTo1+ContAR1 scores 5/5.</text>')
+
+    # Panel A: Exp1091 @Lz vs @Ls before vs after Currier A/B stratification
+    lines.append('  <rect x="24" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="92" class="subtitle">A. @Lz vs @Ls Control (Exp1091)</text>')
+    lines.append('  <text x="38" y="110" class="note">100% Scribe 4: JSD z (Len+Currier A/B)</text>')
+    rr = r1091["repr_results"]
+    rows91 = [
+        ("Raw Word", rr["Raw_Word"]["perm_jsd_ctrl_length_and_logOR_AB"]["z_score"], rr["Raw_Word"]["nested_cv5_auroc"]["full_plus_char_bigrams"], "#0284c7"),
+        ("No-a/e Skel", rr["NoAE_Skeleton"]["perm_jsd_ctrl_length_and_logOR_AB"]["z_score"], rr["NoAE_Skeleton"]["nested_cv5_auroc"]["full_plus_char_bigrams"], "#0ea5e9"),
+        ("Affix Stem", rr["Affix_Stripped_Stem"]["perm_jsd_ctrl_length_and_logOR_AB"]["z_score"], rr["Affix_Stripped_Stem"]["nested_cv5_auroc"]["full_plus_char_bigrams"], "#059669"),
+        ("No-a/e Stem", rr["NoAE_Stripped_Stem"]["perm_jsd_ctrl_length_and_logOR_AB"]["z_score"], rr["NoAE_Stripped_Stem"]["nested_cv5_auroc"]["full_plus_char_bigrams"], "#10b981"),
+    ]
+    ax0 = 122.0
+    for idx, (lbl, zv, auc, col) in enumerate(rows91):
+        yc = 148 + idx * 46
+        bw = max(min(zv, 13.0) * 10.0, 4.0)
+        lines.append(f'  <text x="{ax0 - 6:.1f}" y="{yc}" text-anchor="end" class="axis" style="font-size:9.0px;font-weight:600">{escape(lbl)}</text>')
+        lines.append(f'  <text x="{ax0 - 6:.1f}" y="{yc + 12}" text-anchor="end" class="axis" style="font-size:8.0px">AUC={auc:.3f}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 8}" width="{bw:.1f}" height="14" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 4:.1f}" y="{yc + 3}" class="val" style="font-size:8.6px">z={zv:+.2f}</text>')
+    lines.append('  <rect x="38" y="346" width="258" height="122" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>')
+    lines.append('  <text x="48" y="366" class="badge" style="fill:#166534">GENUINE CATEGORY SEPARATION</text>')
+    lines.append('  <text x="48" y="384" class="note">• Both @Lz (333) &amp; @Ls (80) = 100% Scribe 4</text>')
+    lines.append('  <text x="48" y="400" class="note">• @Ls is CurA-shifted (+0.55 vs +0.15),</text>')
+    lines.append('  <text x="48" y="416" class="note">  yet NoAE_Stem survives CurA/B control:</text>')
+    lines.append('  <text x="48" y="432" class="note">  z=+5.33 (p=0.0002), AUROC 0.551-&gt;0.681</text>')
+    lines.append('  <text x="48" y="448" class="note">  (distributed bigrams, 0 single stem BH).</text>')
+
+    # Panel B: Exp1092 Raw-Image Right-Margin Wide vs Tight vs Pre-<-> Barrier (-m ending %)
+    lines.append('  <rect x="322" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="336" y="92" class="subtitle">B. Wlast Margin Audit (Exp1092)</text>')
+    lines.append('  <text x="336" y="110" class="note">21/23 Q20 pp (r=+0.71): -m Ending Rate %</text>')
+    p1 = r1092["part1_q20_raw_image_right_margin"]
+    p2 = r1092["part2_full_ivtff_pre_gap_barrier"]
+    rows92 = [
+        ("Q20 Tight Wlast", p1["tight_normal_wlast"]["m_end_pct"], "#2563eb"),
+        ("Q20 Wide Wlast", p1["wide_normal_wlast"]["m_end_pct"], "#3b82f6"),
+        ("Q20 PFinal", p1["pfinal_wlast"]["m_end_pct"], "#94a3b8"),
+        ("Q20 Interior", p1["q20_interior"]["m_end_pct"], "#cbd5e1"),
+        ("All Normal Wlast", p2["normal_wlast"]["m_end_pct"], "#0284c7"),
+        ("Pre-<-> Barrier", p2["pre_gap_barrier"]["m_end_pct"], "#dc2626"),
+    ]
+    bx0 = 434.0
+    for idx, (lbl, pct, col) in enumerate(rows92):
+        yc = 140 + idx * 35
+        bw = max(pct * 4.6, 4.0)
+        lines.append(f'  <text x="{bx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.5px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.4px">{pct:.2f}%</text>')
+    lines.append('  <rect x="336" y="366" width="258" height="102" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>')
+    lines.append('  <text x="346" y="386" class="badge" style="fill:#1e40af">-m = STRUCTURAL SLOT, NOT CROWDING</text>')
+    lines.append('  <text x="346" y="404" class="note">• Wide 24.7% == Tight 27.5% (p=0.529 NS);</text>')
+    lines.append('  <text x="346" y="420" class="note">  Wide vs Interior 0.56% (p=1.1e-63)!</text>')
+    lines.append('  <text x="346" y="438" class="note">• Pre-&lt;-&gt; barrier -m=2.42% (vs 15.6% Wlast)</text>')
+    lines.append('  <text x="346" y="454" class="note">  but shortens words (4.25c, p=6.4e-23).</text>')
+
+    # Panel C: Exp1093 5-Fingerprint Hard Scorecard
+    lines.append('  <rect x="620" y="68" width="276" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="634" y="92" class="subtitle">C. 5-FP Hard Scorecard (Exp1093)</text>')
+    lines.append('  <text x="634" y="110" class="note">Exact Q20 11-Leaf Template (Pass / 5)</text>')
+    sc = r1093["scorecard"]
+    rows93 = [
+        ("MS408 Q20 Real", sc["MS408_StarsQ20_Real"]["score_out_of_5"], "#059669"),
+        ("ManyTo1+ContAR1", sc["Model_ManyTo1_Stem50_ContAR1"]["score_out_of_5"], "#10b981"),
+        ("Old Italian", sc["Plain_OldItalian"]["score_out_of_5"], "#0ea5e9"),
+        ("Homophonic 3:1", sc["Enc1_Homophonic_3to1_Latin"]["score_out_of_5"], "#64748b"),
+        ("Syllabary Table", sc["Enc2_Syllabary_Table_Latin"]["score_out_of_5"], "#64748b"),
+        ("Cardan Grille", sc["Enc5_Cardan_Grille_Table"]["score_out_of_5"], "#64748b"),
+        ("Greshko Naibbe", sc["Ctrl_Greshko_Naibbe"]["score_out_of_5"], "#94a3b8"),
+        ("Abjad+VowelAf", sc["Enc3_Abjad_Plus_VowelAffix"]["score_out_of_5"], "#f59e0b"),
+        ("Shanghan Lun", sc["Plain_ShanghanLun"]["score_out_of_5"], "#f59e0b"),
+        ("Timm-Schinner", sc["Ctrl_TimmSchinner_SelfCit"]["score_out_of_5"], "#dc2626"),
+        ("Plain Latin", sc["Plain_Latin_Celsus"]["score_out_of_5"], "#dc2626"),
+    ]
+    cx0 = 750.0
+    for idx, (lbl, pts, col) in enumerate(rows93):
+        yc = 134 + idx * 30
+        bw = max(pts * 22.0, 4.0)
+        lines.append(f'  <text x="{cx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.2px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.2px">{pts}/5</text>')
+
+    lines.append('  <text x="28" y="505" class="note">v15.230.0 (350-Figure Milestone): Deep @Lz/@Ls separation confirmed; Wlast -m is structural; only Many-to-1 Stem-50 + Continuous AR(1) passes 5/5 hard fingerprints.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31612,6 +31706,9 @@ def generate_figures() -> list[Path]:
     r1088 = json.loads((RESULTS_DIR / "exp1088_stars_q20_interior_shift_3dial_residual_3way_and_balneo_showdown.json").read_text(encoding="utf-8"))
     r1089 = json.loads((RESULTS_DIR / "exp1089_five_object_label_vocab_independence_and_body_slot_mapping.json").read_text(encoding="utf-8"))
     r1090 = json.loads((RESULTS_DIR / "exp1090_balneo_q13_and_astro_cosmo_rosettes_raw_image_pigment_audit.json").read_text(encoding="utf-8"))
+    r1091 = json.loads((RESULTS_DIR / "exp1091_lz_vs_ls_consonant_stem_dissection_and_currier_ab_control.json").read_text(encoding="utf-8"))
+    r1092 = json.loads((RESULTS_DIR / "exp1092_raw_image_right_margin_crowding_vs_wlast_and_pre_gap_barrier.json").read_text(encoding="utf-8"))
+    r1093 = json.loads((RESULTS_DIR / "exp1093_five_fingerprint_hard_scorecard_15c_encodings_and_models.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -31963,6 +32060,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig347_exp1082_1084_curB_zodiac_raw_ink_and_herbalA_headword_showdown.svg", build_fig347_exp1082_1084(r1082, r1083, r1084)),
         (FIGURES_DIR / "fig348_exp1085_1087_q20_recipe_shift_pharma_ink_and_herbalA_freq_matched.svg", build_fig348_exp1085_1087(r1085, r1086, r1087)),
         (FIGURES_DIR / "fig349_exp1088_1090_q20_shift_dissection_5labels_and_balneo_astro_pigments.svg", build_fig349_exp1088_1090(r1088, r1089, r1090)),
+        (FIGURES_DIR / "fig350_exp1091_1093_lz_ls_currier_ctrl_wlast_margin_and_5fp_scorecard.svg", build_fig350_exp1091_1093(r1091, r1092, r1093)),
     ]
     written = []
     for path, content in outputs:

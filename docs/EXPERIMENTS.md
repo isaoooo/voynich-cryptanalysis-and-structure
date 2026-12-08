@@ -4135,3 +4135,12 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
 ### Exp1090 (`src/exp1090_balneo_q13_and_astro_cosmo_rosettes_raw_image_pigment_audit.py`)
 - **Final All-Section Raw-Image Pigment Audit: Balneo Q13 (20pp) & Astro/Cosmo (20 Panels + Rosettes) (`v15.229.0`, `Fig. 349C`)**: 100% OCR-verified (`0` mismatches) pigment & layout audit yields **`0/20` BH-FDR** on Balneo Q13 (`p136`–`p155`) and **`0/32` BH-FDR** on Astro/Cosmo (`f67`–`f70` + `f85`–`f86`, ctrl foldout), completing the all-7-section raw-image pigment audit as NULL across the entire manuscript.
 
+### Exp1091 (`src/exp1091_lz_vs_ls_consonant_stem_dissection_and_currier_ab_control.py`)
+- **@Lz vs @Ls Consonant-Stem Dissection & Currier A/B Control ([`Fig. 350`](../figures/fig350_exp1091_1093_lz_ls_currier_ctrl_wlast_margin_and_5fp_scorecard.svg) Panel A, `v15.230.0`)**: Both `@Lz` (`333`) and `@Ls` (`80`) are 100% Scribe 4; although `@Ls` is Currier-A-shifted (`NoAE_Stem logOR_AB +0.551 vs +0.151, p=0.0162`), stratifying strictly by `Length x Currier_logOR_AB` preserves strong separation across all 4 levels (`Raw z=+12.31`, `Affix_Stem z=+11.59`, `NoAE_Stripped_Stem z=+5.33, p=0.0002`, `AUROC 0.551->0.681`), driven by distributed consonant bigrams (`0` single-stem BH-FDR).
+
+### Exp1092 (`src/exp1092_raw_image_right_margin_crowding_vs_wlast_and_pre_gap_barrier.py`)
+- **Raw-Image Line-End Right-Margin Crowding vs Wlast & `<->` Barrier (`v15.230.0`, `Fig. 350B`)**: Aligning `21/23` OCR-verified Q20 pages (`0/23` OCR mismatches, `r=+0.7069`, `704` normal lines), Wide-margin `Wlast` (`-m=24.68%`) matches Tight-margin `Wlast` (`-m=27.54%, p=0.529 NS`, partial `r=-0.0266, p=0.479`) while beating Interior (`0.56%, p=1.12e-63`), and Pre-`<->` physical barriers (`n=743`) show only `-m=2.42%` vs Normal `Wlast 15.55%` (`p=8.74e-29`) while shortening words (`4.249c vs 4.891c, p=6.36e-23`).
+
+### Exp1093 (`src/exp1093_five_fingerprint_hard_scorecard_15c_encodings_and_models.py`)
+- **5-Fingerprint Hard Scorecard on Exact Q20 11-Leaf Template (`v15.230.0`, `Fig. 350C`, 350-Figure Milestone)**: Only `MS408_StarsQ20_Real` (`5/5`) and `Model_ManyTo1_Stem50_ContAR1` (`5/5`) pass all 5 hard fingerprints simultaneously; all plain languages (`0–4/5`), 15c encodings (`2–3/5`), Naibbe (`3/5`), and Timm-Schinner (`1/5`) fail.
+

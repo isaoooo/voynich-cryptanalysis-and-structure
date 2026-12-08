@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1090,
-  "n_edges": 1639,
+  "n_nodes": 1093,
+  "n_edges": 1645,
   "status_counts": {
     "refuted": 48,
-    "supported": 938,
+    "supported": 941,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1265,
+    "derived_from": 1267,
     "refutes": 24,
-    "synthesizes": 285,
+    "synthesizes": 289,
     "narrows": 65
   },
   "theme_labels_ja": {
@@ -35990,6 +35990,11 @@
           "exp_id": "Exp1057",
           "exp_num": 1057,
           "relation": "narrows"
+        },
+        {
+          "exp_id": "Exp1093",
+          "exp_num": 1093,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -36040,6 +36045,11 @@
           "exp_id": "Exp1056",
           "exp_num": 1056,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1093",
+          "exp_num": 1093,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -36790,7 +36800,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1093",
+          "exp_num": 1093,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp1077",
@@ -37158,6 +37174,11 @@
           "exp_id": "Exp1089",
           "exp_num": 1089,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1093",
+          "exp_num": 1093,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -37187,7 +37208,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1091",
+          "exp_num": 1091,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1092",
+          "exp_num": 1092,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1090",
@@ -37212,6 +37244,93 @@
         {
           "exp_id": "Exp1086",
           "exp_num": 1086,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1091",
+      "exp_num": 1091,
+      "title": "Dissecting @Lz (Zodiac) vs @Ls (Astro Stars) Consonant-Stem Separation with Strict Currier A/B Log-Odds-Ratio Control",
+      "headline": "Exp1091 (Layer-4 Direct Dissection — @Lz [Zodiac] vs @Ls [Astro Stars] Consonant-Stem Separation Folio/Scribe/Position Breakdown & Strict Currier A vs B Log-Odds-Ratio Control)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 350",
+      "script": "src/exp1091_lz_vs_ls_consonant_stem_dissection_and_currier_ab_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp1089",
+          "exp_num": 1089,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1092",
+      "exp_num": 1092,
+      "title": "Raw-Image Line-End Right-Margin Crowding vs Wlast Lexical Shift & Pre-Illustration-Gap <-> Physical Barrier Showdown",
+      "headline": "Exp1092 (Untapped Raw-Image Layout Audit — Line-End Right-Margin Crowding vs Wlast Lexical Shift & Pre-Illustration-Gap <-> Physical Barrier Showdown)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 350",
+      "script": "src/exp1092_raw_image_right_margin_crowding_vs_wlast_and_pre_gap_barrier.py",
+      "parents": [
+        {
+          "exp_id": "Exp1089",
+          "exp_num": 1089,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1093",
+      "exp_num": 1093,
+      "title": "5-Fingerprint Hard Scorecard: 15th-Century Encodings & Generative Models on Exact Stars Q20 11-Leaf / 277-Paragraph Template",
+      "headline": "Exp1093 (Layer-4 Decisive 5-Fingerprint Hard Scorecard — Historical 15th-Century Encodings & Generative Models on the Exact Stars Q20 11-Leaf / 277-Paragraph Template)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "C_Paragraph_Structure",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 350",
+      "script": "src/exp1093_five_fingerprint_hard_scorecard_15c_encodings_and_models.py",
+      "parents": [
+        {
+          "exp_id": "Exp1052",
+          "exp_num": 1052,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1053",
+          "exp_num": 1053,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1076",
+          "exp_num": 1076,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1088",
+          "exp_num": 1088,
           "relation": "synthesizes"
         }
       ],
@@ -51584,6 +51703,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1052",
+      "target": "Exp1093",
+      "source_num": 1052,
+      "target_num": 1093,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1093 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1053",
       "target": "Exp1055",
       "source_num": 1053,
@@ -51599,6 +51727,15 @@
       "target_num": 1056,
       "relation": "derived_from",
       "note": "Cited in Exp1056 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1053",
+      "target": "Exp1093",
+      "source_num": 1053,
+      "target_num": 1093,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1093 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -51854,6 +51991,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1076",
+      "target": "Exp1093",
+      "source_num": 1076,
+      "target_num": 1093,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1093 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1077",
       "target": "Exp1079",
       "source_num": 1077,
@@ -51969,6 +52115,33 @@
       "relation": "derived_from",
       "note": "Cited in Exp1089 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1088",
+      "target": "Exp1093",
+      "source_num": 1088,
+      "target_num": 1093,
+      "relation": "synthesizes",
+      "note": "[5-Fingerprint Hard Scorecard on Exact Q20 11-Leaf / 277-Para Template] Only MS408_StarsQ20_Real (5/5) and Model_ManyTo1_Stem50_ContAR1 (5/5) pass all 5 hard fingerprints simultaneously; all plain languages (Latin 0/5, Shanghan Lun 2/5, Old Italian 4/5 failing h2/len), 15c encodings (Homophonic 3/5, Syllabary 3/5, Abjad+Affix 2/5, Abbrev 3/5, Cardan 3/5), Naibbe (3/5), and Timm-Schinner (1/5) FAIL",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1089",
+      "target": "Exp1091",
+      "source_num": 1089,
+      "target_num": 1091,
+      "relation": "derived_from",
+      "note": "[@Lz vs @Ls Consonant-Stem Separation with Strict Currier A/B Control] Both @Lz (333) and @Ls (80) are 100% Scribe 4; although @Ls is Currier-A-shifted (+0.551 vs +0.151, p=0.016), stratifying strictly by Length x Currier_logOR_AB preserves strong separation across all 4 levels (Raw z=+12.31, Affix_Stem z=+11.59, NoAE_Stripped_Stem z=+5.33 p=0.0002, AUROC 0.551->0.681), driven by distributed consonant bigrams (0 individual stems BH-FDR)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1089",
+      "target": "Exp1092",
+      "source_num": 1089,
+      "target_num": 1092,
+      "relation": "derived_from",
+      "note": "[Raw-Image Right-Margin Crowding vs Wlast & <-> Physical Barrier] Across 21/23 OCR-verified Q20 pages (r=+0.7069 width vs chars, 704 normal lines), Wide-margin Wlast (-m=24.68%) == Tight-margin Wlast (-m=27.54%, p=0.529 NS; partial r=-0.027 p=0.479) while Wide vs Interior (0.56%) is p=1.12e-63, and Full-IVTFF Pre-<-> physical barriers show ONLY -m=2.42% vs Normal Wlast 15.55% (p=8.74e-29) while shortening words (4.25c vs 4.89c, p=6.36e-23) and enriching @Lf_raw (18.98%)",
+      "evidence_source": "curated"
     }
   ]
 }

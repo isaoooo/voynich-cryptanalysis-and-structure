@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 350 — Exp1091-Exp1093 (350-Figure Milestone): @Lz vs @Ls Currier Control, Raw-Image Wlast Margin Audit, and 5-Fingerprint Scorecard">
+  <title>Fig. 350 — Exp1091-Exp1093 (350-Figure Milestone): @Lz vs @Ls Currier Control, Raw-Image Wlast Margin Audit, and 5-Fingerprint Scorecard</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 350 — @Lz vs @Ls Currier Control (Exp1091), Wlast Margin Audit (Exp1092) &amp; 5-FP Scorecard (Exp1093)</text>
+  <text x="28" y="53" class="note">350-Figure Milestone: @Lz vs @Ls survives Currier A/B control (z=+5.33); -m is a structural line-end slot (not crowding); only ManyTo1+ContAR1 scores 5/5.</text>
+  <rect x="24" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="92" class="subtitle">A. @Lz vs @Ls Control (Exp1091)</text>
+  <text x="38" y="110" class="note">100% Scribe 4: JSD z (Len+Currier A/B)</text>
+  <text x="116.0" y="148" text-anchor="end" class="axis" style="font-size:9.0px;font-weight:600">Raw Word</text>
+  <text x="116.0" y="160" text-anchor="end" class="axis" style="font-size:8.0px">AUC=0.847</text>
+  <rect x="122.0" y="140" width="123.1" height="14" rx="2.5" fill="#0284c7"/>
+  <text x="249.1" y="151" class="val" style="font-size:8.6px">z=+12.31</text>
+  <text x="116.0" y="194" text-anchor="end" class="axis" style="font-size:9.0px;font-weight:600">No-a/e Skel</text>
+  <text x="116.0" y="206" text-anchor="end" class="axis" style="font-size:8.0px">AUC=0.718</text>
+  <rect x="122.0" y="186" width="72.7" height="14" rx="2.5" fill="#0ea5e9"/>
+  <text x="198.7" y="197" class="val" style="font-size:8.6px">z=+7.27</text>
+  <text x="116.0" y="240" text-anchor="end" class="axis" style="font-size:9.0px;font-weight:600">Affix Stem</text>
+  <text x="116.0" y="252" text-anchor="end" class="axis" style="font-size:8.0px">AUC=0.806</text>
+  <rect x="122.0" y="232" width="115.9" height="14" rx="2.5" fill="#059669"/>
+  <text x="241.9" y="243" class="val" style="font-size:8.6px">z=+11.59</text>
+  <text x="116.0" y="286" text-anchor="end" class="axis" style="font-size:9.0px;font-weight:600">No-a/e Stem</text>
+  <text x="116.0" y="298" text-anchor="end" class="axis" style="font-size:8.0px">AUC=0.681</text>
+  <rect x="122.0" y="278" width="53.3" height="14" rx="2.5" fill="#10b981"/>
+  <text x="179.3" y="289" class="val" style="font-size:8.6px">z=+5.33</text>
+  <rect x="38" y="346" width="258" height="122" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="48" y="366" class="badge" style="fill:#166534">GENUINE CATEGORY SEPARATION</text>
+  <text x="48" y="384" class="note">• Both @Lz (333) &amp; @Ls (80) = 100% Scribe 4</text>
+  <text x="48" y="400" class="note">• @Ls is CurA-shifted (+0.55 vs +0.15),</text>
+  <text x="48" y="416" class="note">  yet NoAE_Stem survives CurA/B control:</text>
+  <text x="48" y="432" class="note">  z=+5.33 (p=0.0002), AUROC 0.551-&gt;0.681</text>
+  <text x="48" y="448" class="note">  (distributed bigrams, 0 single stem BH).</text>
+  <rect x="322" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="336" y="92" class="subtitle">B. Wlast Margin Audit (Exp1092)</text>
+  <text x="336" y="110" class="note">21/23 Q20 pp (r=+0.71): -m Ending Rate %</text>
+  <text x="428.0" y="144" text-anchor="end" class="axis" style="font-size:8.5px">Q20 Tight Wlast</text>
+  <rect x="434.0" y="134" width="126.7" height="12" rx="2.5" fill="#2563eb"/>
+  <text x="564.7" y="144" class="val" style="font-size:8.4px">27.54%</text>
+  <text x="428.0" y="179" text-anchor="end" class="axis" style="font-size:8.5px">Q20 Wide Wlast</text>
+  <rect x="434.0" y="169" width="113.5" height="12" rx="2.5" fill="#3b82f6"/>
+  <text x="551.5" y="179" class="val" style="font-size:8.4px">24.68%</text>
+  <text x="428.0" y="214" text-anchor="end" class="axis" style="font-size:8.5px">Q20 PFinal</text>
+  <rect x="434.0" y="204" width="33.7" height="12" rx="2.5" fill="#94a3b8"/>
+  <text x="471.7" y="214" class="val" style="font-size:8.4px">7.32%</text>
+  <text x="428.0" y="249" text-anchor="end" class="axis" style="font-size:8.5px">Q20 Interior</text>
+  <rect x="434.0" y="239" width="4.0" height="12" rx="2.5" fill="#cbd5e1"/>
+  <text x="442.0" y="249" class="val" style="font-size:8.4px">0.56%</text>
+  <text x="428.0" y="284" text-anchor="end" class="axis" style="font-size:8.5px">All Normal Wlast</text>
+  <rect x="434.0" y="274" width="71.5" height="12" rx="2.5" fill="#0284c7"/>
+  <text x="509.5" y="284" class="val" style="font-size:8.4px">15.55%</text>
+  <text x="428.0" y="319" text-anchor="end" class="axis" style="font-size:8.5px">Pre-&lt;-&gt; Barrier</text>
+  <rect x="434.0" y="309" width="11.1" height="12" rx="2.5" fill="#dc2626"/>
+  <text x="449.1" y="319" class="val" style="font-size:8.4px">2.42%</text>
+  <rect x="336" y="366" width="258" height="102" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="346" y="386" class="badge" style="fill:#1e40af">-m = STRUCTURAL SLOT, NOT CROWDING</text>
+  <text x="346" y="404" class="note">• Wide 24.7% == Tight 27.5% (p=0.529 NS);</text>
+  <text x="346" y="420" class="note">  Wide vs Interior 0.56% (p=1.1e-63)!</text>
+  <text x="346" y="438" class="note">• Pre-&lt;-&gt; barrier -m=2.42% (vs 15.6% Wlast)</text>
+  <text x="346" y="454" class="note">  but shortens words (4.25c, p=6.4e-23).</text>
+  <rect x="620" y="68" width="276" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="634" y="92" class="subtitle">C. 5-FP Hard Scorecard (Exp1093)</text>
+  <text x="634" y="110" class="note">Exact Q20 11-Leaf Template (Pass / 5)</text>
+  <text x="744.0" y="138" text-anchor="end" class="axis" style="font-size:8.2px">MS408 Q20 Real</text>
+  <rect x="750.0" y="128" width="110.0" height="11" rx="2.5" fill="#059669"/>
+  <text x="864.0" y="138" class="val" style="font-size:8.2px">5/5</text>
+  <text x="744.0" y="168" text-anchor="end" class="axis" style="font-size:8.2px">ManyTo1+ContAR1</text>
+  <rect x="750.0" y="158" width="110.0" height="11" rx="2.5" fill="#10b981"/>
+  <text x="864.0" y="168" class="val" style="font-size:8.2px">5/5</text>
+  <text x="744.0" y="198" text-anchor="end" class="axis" style="font-size:8.2px">Old Italian</text>
+  <rect x="750.0" y="188" width="88.0" height="11" rx="2.5" fill="#0ea5e9"/>
+  <text x="842.0" y="198" class="val" style="font-size:8.2px">4/5</text>
+  <text x="744.0" y="228" text-anchor="end" class="axis" style="font-size:8.2px">Homophonic 3:1</text>
+  <rect x="750.0" y="218" width="66.0" height="11" rx="2.5" fill="#64748b"/>
+  <text x="820.0" y="228" class="val" style="font-size:8.2px">3/5</text>
+  <text x="744.0" y="258" text-anchor="end" class="axis" style="font-size:8.2px">Syllabary Table</text>
+  <rect x="750.0" y="248" width="66.0" height="11" rx="2.5" fill="#64748b"/>
+  <text x="820.0" y="258" class="val" style="font-size:8.2px">3/5</text>
+  <text x="744.0" y="288" text-anchor="end" class="axis" style="font-size:8.2px">Cardan Grille</text>
+  <rect x="750.0" y="278" width="66.0" height="11" rx="2.5" fill="#64748b"/>
+  <text x="820.0" y="288" class="val" style="font-size:8.2px">3/5</text>
+  <text x="744.0" y="318" text-anchor="end" class="axis" style="font-size:8.2px">Greshko Naibbe</text>
+  <rect x="750.0" y="308" width="66.0" height="11" rx="2.5" fill="#94a3b8"/>
+  <text x="820.0" y="318" class="val" style="font-size:8.2px">3/5</text>
+  <text x="744.0" y="348" text-anchor="end" class="axis" style="font-size:8.2px">Abjad+VowelAf</text>
+  <rect x="750.0" y="338" width="44.0" height="11" rx="2.5" fill="#f59e0b"/>
+  <text x="798.0" y="348" class="val" style="font-size:8.2px">2/5</text>
+  <text x="744.0" y="378" text-anchor="end" class="axis" style="font-size:8.2px">Shanghan Lun</text>
+  <rect x="750.0" y="368" width="44.0" height="11" rx="2.5" fill="#f59e0b"/>
+  <text x="798.0" y="378" class="val" style="font-size:8.2px">2/5</text>
+  <text x="744.0" y="408" text-anchor="end" class="axis" style="font-size:8.2px">Timm-Schinner</text>
+  <rect x="750.0" y="398" width="22.0" height="11" rx="2.5" fill="#dc2626"/>
+  <text x="776.0" y="408" class="val" style="font-size:8.2px">1/5</text>
+  <text x="744.0" y="438" text-anchor="end" class="axis" style="font-size:8.2px">Plain Latin</text>
+  <rect x="750.0" y="428" width="4.0" height="11" rx="2.5" fill="#dc2626"/>
+  <text x="758.0" y="438" class="val" style="font-size:8.2px">0/5</text>
+  <text x="28" y="505" class="note">v15.230.0 (350-Figure Milestone): Deep @Lz/@Ls separation confirmed; Wlast -m is structural; only Many-to-1 Stem-50 + Continuous AR(1) passes 5/5 hard fingerprints.</text>
+</svg>

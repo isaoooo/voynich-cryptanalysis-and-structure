@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1090,
+  "n_experiments_indexed": 1093,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -30541,6 +30541,96 @@
           "test_id": "exp1090_astro_cosmo_blue_vs_r18_null",
           "role": "null_control",
           "raw_p": 0.47331,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1091,
+      "exp_id": "Exp1091",
+      "script": "src/exp1091_lz_vs_ls_consonant_stem_dissection_and_currier_ab_control.py",
+      "result_json": "results/exp1091_lz_vs_ls_consonant_stem_dissection_and_currier_ab_control.json",
+      "figure": "Fig. 350",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Dissecting @Lz (Zodiac) vs @Ls (Astro Stars) Consonant-Stem Separation with Strict Currier A/B Log-Odds-Ratio Control",
+      "headline": "Exp1091 (Layer-4 Direct Dissection — @Lz [Zodiac] vs @Ls [Astro Stars] Consonant-Stem Separation Folio/Scribe/Position Breakdown & Strict Currier A vs B Log-Odds-Ratio Control)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1091_lz_vs_ls_no_ae_stem_ctrl_currier_ab",
+          "role": "positive_claim",
+          "raw_p": 0.00019996,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1092,
+      "exp_id": "Exp1092",
+      "script": "src/exp1092_raw_image_right_margin_crowding_vs_wlast_and_pre_gap_barrier.py",
+      "result_json": "results/exp1092_raw_image_right_margin_crowding_vs_wlast_and_pre_gap_barrier.json",
+      "figure": "Fig. 350",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Raw-Image Line-End Right-Margin Crowding vs Wlast Lexical Shift & Pre-Illustration-Gap <-> Physical Barrier Showdown",
+      "headline": "Exp1092 (Untapped Raw-Image Layout Audit — Line-End Right-Margin Crowding vs Wlast Lexical Shift & Pre-Illustration-Gap <-> Physical Barrier Showdown)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1092_q20_wide_wlast_vs_interior_m_end",
+          "role": "positive_claim",
+          "raw_p": 1.1235e-63,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1092_q20_wide_vs_tight_m_end_null",
+          "role": "null_control",
+          "raw_p": 0.52935,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1092_pre_gap_vs_normal_wlast_m_end",
+          "role": "positive_claim",
+          "raw_p": 8.7415e-29,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1092_pre_gap_vs_interior_word_len",
+          "role": "positive_claim",
+          "raw_p": 6.3619e-23,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1093,
+      "exp_id": "Exp1093",
+      "script": "src/exp1093_five_fingerprint_hard_scorecard_15c_encodings_and_models.py",
+      "result_json": "results/exp1093_five_fingerprint_hard_scorecard_15c_encodings_and_models.json",
+      "figure": "Fig. 350",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure",
+        "C_Paragraph_Structure",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "5-Fingerprint Hard Scorecard: 15th-Century Encodings & Generative Models on Exact Stars Q20 11-Leaf / 277-Paragraph Template",
+      "headline": "Exp1093 (Layer-4 Decisive 5-Fingerprint Hard Scorecard — Historical 15th-Century Encodings & Generative Models on the Exact Stars Q20 11-Leaf / 277-Paragraph Template)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1093_ms408_fp4_interior_stem_resid_null",
+          "role": "null_control",
+          "raw_p": 0.7176,
           "survives_fdr_005": false
         }
       ]
