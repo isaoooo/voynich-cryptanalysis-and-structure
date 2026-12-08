@@ -961,6 +961,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1091 = load("exp1091_lz_vs_ls_consonant_stem_dissection_and_currier_ab_control.json")
     r1092 = load("exp1092_raw_image_right_margin_crowding_vs_wlast_and_pre_gap_barrier.json")
     r1093 = load("exp1093_five_fingerprint_hard_scorecard_15c_encodings_and_models.json")
+    r1094 = load("exp1094_lz_vs_ls_tag_confound_folio_block_lofo_and_bigram_drivers.json")
+    r1095 = load("exp1095_seven_fingerprint_hard_scorecard_and_15c_human_encoders.json")
+    r1096 = load("exp1096_herbalA_pre_gap_truncation_vs_regular_short_words_and_contour_dist.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2842,6 +2845,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1092_pre_gap_vs_normal_wlast_m_end", "positive_claim", float(r1092["part2_full_ivtff_pre_gap_barrier"]["gap_vs_normal_wlast_tests"]["p_fisher_m_end"])),
         ("exp1092_pre_gap_vs_interior_word_len", "positive_claim", float(r1092["part2_full_ivtff_pre_gap_barrier"]["gap_vs_interior_tests"]["p_mw_len"])),
         ("exp1093_ms408_fp4_interior_stem_resid_null", "null_control", float(r1093["scorecard"]["MS408_StarsQ20_Real"]["metrics"]["fp4_stem_resid_p"])),
+        ("exp1094_lz_vs_ls_isolated_no_ae_stem_ctrl_curAB", "positive_claim", float(r1094["part1_tag_type_confound"]["NoAE_Stripped_Stem"]["isolated_atLz_vs_atLs_ctrl_len_and_curAB"]["p_perm"])),
+        ("exp1094_lz_vs_ls_folio_block_no_ae_stem", "positive_claim", float(r1094["part2_folio_block_and_lofo"]["NoAE_Stripped_Stem"]["folio_block_perm_all"]["p_perm"])),
+        ("exp1094_within_zodiac_at_vs_amp_no_ae_stem_null", "null_control", float(r1094["part1_tag_type_confound"]["NoAE_Stripped_Stem"]["within_zodiac_atLz_vs_ampLz_ctrl_len"]["p_perm"])),
+        ("exp1094_top_ch_bigram_ls_vs_lz", "positive_claim", float(r1094["part3_consonant_bigram_drivers"]["top_12_bigrams"][0]["p_fisher"])),
+        ("exp1096_herbalA_pre_gap_trunc_prefix_vs_lm_null", "null_control", float(r1096["part1_truncation_vs_regular_short_word"]["herbalA_scribe1"]["p_fisher_trunc_prefix_vs_lm"])),
+        ("exp1096_herbalA_left_span_px_vs_word_len", "positive_claim", float(r1096["part2_herbalA_raw_image_contour_distance"]["correlations"]["left_span_px_vs_word_len"]["p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

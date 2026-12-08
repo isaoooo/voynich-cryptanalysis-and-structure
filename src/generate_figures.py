@@ -30627,6 +30627,99 @@ def build_fig350_exp1091_1093(r1091: dict, r1092: dict, r1093: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+
+
+def build_fig351_exp1094_1096(r1094: dict, r1095: dict, r1096: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 351 — Exp1094-Exp1096: @Lz/@Ls Tag & LOFO Audit, 7-Fingerprint Hard Scorecard, and Pre-<-> Short-Word Selection")
+    lines.append('  <text x="28" y="34" class="title">Fig. 351 — @Lz vs @Ls Tag/LOFO Audit (Exp1094), 7-FP Scorecard (Exp1095) &amp; Pre-&lt;-&gt; Anatomy (Exp1096)</text>')
+    lines.append('  <text x="28" y="53" class="note">@Lz/@Ls survives tag &amp; folio-block controls (ch-stems 4.71x); no 15c human encoder hits 7/7 (best 5/7); Pre-&lt;-&gt; uses complete short words, not truncation.</text>')
+
+    # Panel A: Exp1094 @Lz vs @Ls Tag-Type & Folio-Block / LOFO Controls
+    lines.append('  <rect x="24" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="92" class="subtitle">A. @Lz vs @Ls Controls (Exp1094)</text>')
+    lines.append('  <text x="38" y="110" class="note">NoAE_Stripped_Stem &amp; Affix_Stem z</text>')
+    p1 = r1094["part1_tag_type_confound"]
+    p2 = r1094["part2_folio_block_and_lofo"]
+    rows94 = [
+        ("Iso @Lz/@Ls Raw", p1["Raw_Word"]["isolated_atLz_vs_atLs_ctrl_len_and_curAB"]["z_score"], "#0284c7"),
+        ("Iso @Lz/@Ls Stem", p1["Affix_Stripped_Stem"]["isolated_atLz_vs_atLs_ctrl_len_and_curAB"]["z_score"], "#059669"),
+        ("Iso NoAE_Stem", p1["NoAE_Stripped_Stem"]["isolated_atLz_vs_atLs_ctrl_len_and_curAB"]["z_score"], "#10b981"),
+        ("WithinZod @/&amp;", p1["NoAE_Stripped_Stem"]["within_zodiac_atLz_vs_ampLz_ctrl_len"]["z_score"], "#94a3b8"),
+        ("FolioBlk NoAE", p2["NoAE_Stripped_Stem"]["folio_block_perm_all"]["z_score"], "#0ea5e9"),
+    ]
+    ax0 = 136.0
+    for idx, (lbl, zv, col) in enumerate(rows94):
+        yc = 142 + idx * 38
+        bw = max(min(abs(zv), 6.0) * 24.0, 4.0)
+        lines.append(f'  <text x="{ax0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.4px">z={zv:+.2f}</text>')
+    lines.append('  <rect x="38" y="346" width="258" height="122" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>')
+    lines.append('  <text x="48" y="366" class="badge" style="fill:#166534">TAG &amp; FOLIO CONFOUNDS CLEARED</text>')
+    lines.append('  <text x="48" y="384" class="note">• WithinZod @ vs &amp; = NULL (z=+0.47)</text>')
+    lines.append('  <text x="48" y="400" class="note">• FolioBlock z=+4.37 (p=0.0008);</text>')
+    lines.append('  <text x="48" y="416" class="note">  LOFO AUROC 0.503-&gt;0.636 (Raw 0.754)</text>')
+    lines.append('  <text x="48" y="432" class="note">• 5/42 bigrams BH: ch 4.71x (q=0.0002),</text>')
+    lines.append('  <text x="48" y="448" class="note">  m$ 0% vs 2.7%; Zodiac decl rho=-0.71!</text>')
+
+    # Panel B: Exp1095 7-Fingerprint Hard Scorecard
+    lines.append('  <rect x="322" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="336" y="92" class="subtitle">B. 7-FP Hard Scorecard (Exp1095)</text>')
+    lines.append('  <text x="336" y="110" class="note">Strict h2&lt;=1.85 + FP6 Bif/RV + FP7 -m</text>')
+    sc = r1095["scorecard"]
+    rows95 = [
+        ("MS408 Q20 Real", sc["MS408_StarsQ20_Real"]["score_out_of_7"], "#059669"),
+        ("Enc5 Ital FullAR1", sc["HumanEnc5_Ital_FullSlotAR1"]["score_out_of_7"], "#10b981"),
+        ("Enc4 Lat FullAR1", sc["HumanEnc4_Latin_FullSlotAR1"]["score_out_of_7"], "#0ea5e9"),
+        ("Enc3 Lat NoSlot", sc["HumanEnc3_Latin_50Cls_NoSlot"]["score_out_of_7"], "#38bdf8"),
+        ("Plain OldItalian", sc["Plain_OldItalian"]["score_out_of_7"], "#64748b"),
+        ("Greshko Naibbe", sc["Ctrl_Greshko_Naibbe"]["score_out_of_7"], "#94a3b8"),
+        ("Enc1 Syllabary", sc["HumanEnc1_Latin_Syllabary"]["score_out_of_7"], "#f59e0b"),
+        ("Enc2 AbjadAffix", sc["HumanEnc2_Ital_AbjadAffix"]["score_out_of_7"], "#f59e0b"),
+        ("Plain Latin", sc["Plain_Latin_Celsus"]["score_out_of_7"], "#dc2626"),
+        ("Timm-Schinner", sc["Ctrl_TimmSchinner_SelfCit"]["score_out_of_7"], "#dc2626"),
+    ]
+    bx0 = 446.0
+    for idx, (lbl, pts, col) in enumerate(rows95):
+        yc = 134 + idx * 33
+        bw = max(pts * 19.0, 4.0)
+        lines.append(f'  <text x="{bx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.2px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="11" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.2px">{pts}/7</text>')
+
+    # Panel C: Exp1096 Pre-<-> Truncation vs Complete Regular Short-Word Selection
+    lines.append('  <rect x="620" y="68" width="276" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="634" y="92" class="subtitle">C. Pre-&lt;-&gt; Anatomy (Exp1096)</text>')
+    lines.append('  <text x="634" y="110" class="note">Herbal-A Scribe 1 (n=354) vs Len-Matched</text>')
+    ha = r1096["part1_truncation_vs_regular_short_word"]["herbalA_scribe1"]
+    rows96 = [
+        ("StdEnd Pre-&lt;-&gt;", ha["pre_gap"]["std_ending_pct"], "#059669"),
+        ("StdEnd LenMatch", ha["length_matched_interior"]["std_ending_pct"], "#94a3b8"),
+        ("RegAtt Pre-&lt;-&gt;", ha["pre_gap"]["attested_reg_ge1_pct"], "#0284c7"),
+        ("RegAtt LenMatch", ha["length_matched_interior"]["attested_reg_ge1_pct"], "#94a3b8"),
+        ("TruncPref Pre", ha["pre_gap"]["unattested_trunc_prefix_pct"], "#dc2626"),
+        ("TruncPref LM", ha["length_matched_interior"]["unattested_trunc_prefix_pct"], "#cbd5e1"),
+    ]
+    cx0 = 740.0
+    for idx, (lbl, pct, col) in enumerate(rows96):
+        yc = 140 + idx * 35
+        bw = max(pct * 1.15, 4.0)
+        lines.append(f'  <text x="{cx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.3px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.2px">{pct:.1f}%</text>')
+    lines.append('  <rect x="634" y="366" width="248" height="102" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>')
+    lines.append('  <text x="644" y="386" class="badge" style="fill:#1e40af">COMPLETE SHORT WORDS, NOT CHOPPING</text>')
+    lines.append('  <text x="644" y="404" class="note">• Std endings: 96.6% == 96.5% (p=1.00)</text>')
+    lines.append('  <text x="644" y="420" class="note">• TruncPref: 1.13% vs 0.62% (p=0.295 NS)</text>')
+    lines.append('  <text x="644" y="438" class="note">• 15 OCR pp (n=115): left_span_px x len</text>')
+    lines.append('  <text x="644" y="454" class="note">  r=+0.247 (p=0.0064): wrap or fit</text>')
+
+    lines.append('  <text x="28" y="505" class="note">v15.231.0 Summary: @Lz/@Ls survives tag &amp; folio controls; 7-FP scorecard exposes missing c=2 &amp; seam-MI in human encoders; Pre-&lt;-&gt; selects complete short words.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31709,6 +31802,9 @@ def generate_figures() -> list[Path]:
     r1091 = json.loads((RESULTS_DIR / "exp1091_lz_vs_ls_consonant_stem_dissection_and_currier_ab_control.json").read_text(encoding="utf-8"))
     r1092 = json.loads((RESULTS_DIR / "exp1092_raw_image_right_margin_crowding_vs_wlast_and_pre_gap_barrier.json").read_text(encoding="utf-8"))
     r1093 = json.loads((RESULTS_DIR / "exp1093_five_fingerprint_hard_scorecard_15c_encodings_and_models.json").read_text(encoding="utf-8"))
+    r1094 = json.loads((RESULTS_DIR / "exp1094_lz_vs_ls_tag_confound_folio_block_lofo_and_bigram_drivers.json").read_text(encoding="utf-8"))
+    r1095 = json.loads((RESULTS_DIR / "exp1095_seven_fingerprint_hard_scorecard_and_15c_human_encoders.json").read_text(encoding="utf-8"))
+    r1096 = json.loads((RESULTS_DIR / "exp1096_herbalA_pre_gap_truncation_vs_regular_short_words_and_contour_dist.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -32061,6 +32157,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig348_exp1085_1087_q20_recipe_shift_pharma_ink_and_herbalA_freq_matched.svg", build_fig348_exp1085_1087(r1085, r1086, r1087)),
         (FIGURES_DIR / "fig349_exp1088_1090_q20_shift_dissection_5labels_and_balneo_astro_pigments.svg", build_fig349_exp1088_1090(r1088, r1089, r1090)),
         (FIGURES_DIR / "fig350_exp1091_1093_lz_ls_currier_ctrl_wlast_margin_and_5fp_scorecard.svg", build_fig350_exp1091_1093(r1091, r1092, r1093)),
+        (FIGURES_DIR / "fig351_exp1094_1096_lz_ls_tag_lofo_7fp_scorecard_and_pre_gap_anatomy.svg", build_fig351_exp1094_1096(r1094, r1095, r1096)),
     ]
     written = []
     for path, content in outputs:

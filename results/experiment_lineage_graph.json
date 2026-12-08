@@ -1,18 +1,18 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1093,
-  "n_edges": 1645,
+  "n_nodes": 1096,
+  "n_edges": 1653,
   "status_counts": {
     "refuted": 48,
-    "supported": 941,
+    "supported": 944,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1267,
+    "derived_from": 1270,
     "refutes": 24,
-    "synthesizes": 289,
+    "synthesizes": 294,
     "narrows": 65
   },
   "theme_labels_ja": {
@@ -36050,6 +36050,11 @@
           "exp_id": "Exp1093",
           "exp_num": 1093,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1095",
+          "exp_num": 1095,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -36745,6 +36750,11 @@
           "exp_id": "Exp1077",
           "exp_num": 1077,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1095",
+          "exp_num": 1095,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -36804,6 +36814,11 @@
         {
           "exp_id": "Exp1093",
           "exp_num": 1093,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1095",
+          "exp_num": 1095,
           "relation": "synthesizes"
         }
       ]
@@ -37179,6 +37194,11 @@
           "exp_id": "Exp1093",
           "exp_num": 1093,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1095",
+          "exp_num": 1095,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -37271,7 +37291,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1094",
+          "exp_num": 1094,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1092",
@@ -37294,7 +37320,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1095",
+          "exp_num": 1095,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1096",
+          "exp_num": 1096,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1093",
@@ -37332,6 +37369,106 @@
           "exp_id": "Exp1088",
           "exp_num": 1088,
           "relation": "synthesizes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1095",
+          "exp_num": 1095,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1094",
+      "exp_num": 1094,
+      "title": "Dissecting @Lz vs @Ls: Tag-Type Confound (@ vs &), Folio-Block Permutation, LOFO AUROC & Consonant Bigram Drivers",
+      "headline": "Exp1094 (Layer-4 Direct Dissection — @Lz vs @Ls Tag-Type Confound [@ vs &], Folio-Block Permutation & Leave-One-Folio-Out CV AUROC, Discriminating Consonant Bigrams, and Zodiac Ring/Month Gradient)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 351",
+      "script": "src/exp1094_lz_vs_ls_tag_confound_folio_block_lofo_and_bigram_drivers.py",
+      "parents": [
+        {
+          "exp_id": "Exp1091",
+          "exp_num": 1091,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1095",
+      "exp_num": 1095,
+      "title": "7-Fingerprint Hard Scorecard (Strict h2<=1.85 + FP6 Bifolium/R-V + FP7 -m/Reset) & Concrete 15c Human-Executable Encoders",
+      "headline": "Exp1095 (Layer-4 Decisive 7-Fingerprint Hard Scorecard — Strict h2<=1.85 + FP6 Bifolium/R-V Continuity + FP7 Structural -m Line-End Slot & Line-Break Reset, Testing Concrete 15th-Century Human-Executable",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 351",
+      "script": "src/exp1095_seven_fingerprint_hard_scorecard_and_15c_human_encoders.py",
+      "parents": [
+        {
+          "exp_id": "Exp1053",
+          "exp_num": 1053,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1074",
+          "exp_num": 1074,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1076",
+          "exp_num": 1076,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1088",
+          "exp_num": 1088,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1092",
+          "exp_num": 1092,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1093",
+          "exp_num": 1093,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1096",
+      "exp_num": 1096,
+      "title": "Herbal-A Pre-<-> Word Shortening: Truncated Word Halves vs Complete Regular Short-Word Selection & Raw-Image Contour Distance",
+      "headline": "Exp1096 (Layer-4 Direct Decision — Herbal-A Pre-<-> Physical Barrier Word Shortening Truncated/Chopped Word Halves vs On-the-Fly Selection of Complete Regular Short Words +",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 351",
+      "script": "src/exp1096_herbalA_pre_gap_truncation_vs_regular_short_words_and_contour_dist.py",
+      "parents": [
+        {
+          "exp_id": "Exp1092",
+          "exp_num": 1092,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -51739,6 +51876,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1053",
+      "target": "Exp1095",
+      "source_num": 1053,
+      "target_num": 1095,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1095 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1055",
       "target": "Exp1056",
       "source_num": 1055,
@@ -51982,6 +52128,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1074",
+      "target": "Exp1095",
+      "source_num": 1074,
+      "target_num": 1095,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1095 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1075",
       "target": "Exp1076",
       "source_num": 1075,
@@ -51997,6 +52152,15 @@
       "target_num": 1093,
       "relation": "synthesizes",
       "note": "Cited in Exp1093 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1076",
+      "target": "Exp1095",
+      "source_num": 1076,
+      "target_num": 1095,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1095 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -52126,6 +52290,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1088",
+      "target": "Exp1095",
+      "source_num": 1088,
+      "target_num": 1095,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1095 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1089",
       "target": "Exp1091",
       "source_num": 1089,
@@ -52141,6 +52314,42 @@
       "target_num": 1092,
       "relation": "derived_from",
       "note": "[Raw-Image Right-Margin Crowding vs Wlast & <-> Physical Barrier] Across 21/23 OCR-verified Q20 pages (r=+0.7069 width vs chars, 704 normal lines), Wide-margin Wlast (-m=24.68%) == Tight-margin Wlast (-m=27.54%, p=0.529 NS; partial r=-0.027 p=0.479) while Wide vs Interior (0.56%) is p=1.12e-63, and Full-IVTFF Pre-<-> physical barriers show ONLY -m=2.42% vs Normal Wlast 15.55% (p=8.74e-29) while shortening words (4.25c vs 4.89c, p=6.36e-23) and enriching @Lf_raw (18.98%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1091",
+      "target": "Exp1094",
+      "source_num": 1091,
+      "target_num": 1094,
+      "relation": "derived_from",
+      "note": "[@Lz vs @Ls Tag-Type & Folio-Block/LOFO Audit] Isolated-only @Lz (34) vs @Ls (60) survives Length x Currier_logOR_AB (Affix_Stem z=+4.63 p=0.0002; NoAE_Stem z=+2.21 p=0.0244) while within-Zodiac @ vs & is NULL (z=+0.47); Folio-block perm passes (NoAE_Stem z=+4.37 p=0.0008), LOFO AUROC jumps 0.503->0.636 (Raw 0.754); 5/42 consonant bigrams pass BH-FDR (ch 4.71x q=0.0002, m$ 0% vs 2.72% q=0.0119), correlating with Zodiac solar decl (rho=-0.709 p=0.010)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1092",
+      "target": "Exp1095",
+      "source_num": 1092,
+      "target_num": 1095,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1095 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1092",
+      "target": "Exp1096",
+      "source_num": 1092,
+      "target_num": 1096,
+      "relation": "derived_from",
+      "note": "[Herbal-A Pre-<-> Truncation vs Complete Regular Short-Word Selection & Raw-Image Contour Distance] Pre-<-> words retain normal Voynich endings (Herbal-A 96.61% vs LenMatch 96.50% p=1.00; Full 97.40% vs 96.62% p=0.383) with zero excess truncation prefixes in Herbal-A (1.13% vs 0.62% p=0.295 NS) and 78.25% regular interior attestation; across 15 OCR-verified Herbal-A pages (n=115 <-> lines), physical left_span_px before plant contour positively correlates with Pre-<-> word length (r=+0.2474 p=0.0064), refuting mid-word chopping while remaining consistent with both simple word-wrap and on-the-fly short-word selection (disentangled in Exp1099)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1093",
+      "target": "Exp1095",
+      "source_num": 1093,
+      "target_num": 1095,
+      "relation": "derived_from",
+      "note": "[7-Fingerprint Hard Scorecard & 15c Human-Executable Encoders] Tightening FP5 to h2<=1.85 and adding FP6 (Bifolium/R-V) & FP7 (Wlast -m & Line-Break Reset): MS408_StarsQ20_Real scores 7/7 while NO tested 15c human-executable encoder hits 7/7 (best HumanEnc5_Ital_FullSlotAR1 = 5/7, failing FP3 c2=1.09x & FP7 seam MI strength; Plain OldItalian = 4/7 failing FP5/6/7; Plain Latin & Timm-Schinner = 1/7)",
       "evidence_source": "curated"
     }
   ]

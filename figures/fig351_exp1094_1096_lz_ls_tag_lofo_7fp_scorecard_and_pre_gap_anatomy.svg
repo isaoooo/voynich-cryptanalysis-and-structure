@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 351 — Exp1094-Exp1096: @Lz/@Ls Tag &amp; LOFO Audit, 7-Fingerprint Hard Scorecard, and Pre-&lt;-&gt; Short-Word Selection">
+  <title>Fig. 351 — Exp1094-Exp1096: @Lz/@Ls Tag &amp; LOFO Audit, 7-Fingerprint Hard Scorecard, and Pre-&lt;-&gt; Short-Word Selection</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 351 — @Lz vs @Ls Tag/LOFO Audit (Exp1094), 7-FP Scorecard (Exp1095) &amp; Pre-&lt;-&gt; Anatomy (Exp1096)</text>
+  <text x="28" y="53" class="note">@Lz/@Ls survives tag &amp; folio-block controls (ch-stems 4.71x); no 15c human encoder hits 7/7 (best 5/7); Pre-&lt;-&gt; uses complete short words, not truncation.</text>
+  <rect x="24" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="38" y="92" class="subtitle">A. @Lz vs @Ls Controls (Exp1094)</text>
+  <text x="38" y="110" class="note">NoAE_Stripped_Stem &amp; Affix_Stem z</text>
+  <text x="130.0" y="146" text-anchor="end" class="axis" style="font-size:8.4px">Iso @Lz/@Ls Raw</text>
+  <rect x="136.0" y="136" width="112.1" height="12" rx="2.5" fill="#0284c7"/>
+  <text x="252.1" y="146" class="val" style="font-size:8.4px">z=+4.67</text>
+  <text x="130.0" y="184" text-anchor="end" class="axis" style="font-size:8.4px">Iso @Lz/@Ls Stem</text>
+  <rect x="136.0" y="174" width="111.1" height="12" rx="2.5" fill="#059669"/>
+  <text x="251.1" y="184" class="val" style="font-size:8.4px">z=+4.63</text>
+  <text x="130.0" y="222" text-anchor="end" class="axis" style="font-size:8.4px">Iso NoAE_Stem</text>
+  <rect x="136.0" y="212" width="53.0" height="12" rx="2.5" fill="#10b981"/>
+  <text x="193.0" y="222" class="val" style="font-size:8.4px">z=+2.21</text>
+  <text x="130.0" y="260" text-anchor="end" class="axis" style="font-size:8.4px">WithinZod @/&amp;amp;</text>
+  <rect x="136.0" y="250" width="11.3" height="12" rx="2.5" fill="#94a3b8"/>
+  <text x="151.3" y="260" class="val" style="font-size:8.4px">z=+0.47</text>
+  <text x="130.0" y="298" text-anchor="end" class="axis" style="font-size:8.4px">FolioBlk NoAE</text>
+  <rect x="136.0" y="288" width="104.9" height="12" rx="2.5" fill="#0ea5e9"/>
+  <text x="244.9" y="298" class="val" style="font-size:8.4px">z=+4.37</text>
+  <rect x="38" y="346" width="258" height="122" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="48" y="366" class="badge" style="fill:#166534">TAG &amp; FOLIO CONFOUNDS CLEARED</text>
+  <text x="48" y="384" class="note">• WithinZod @ vs &amp; = NULL (z=+0.47)</text>
+  <text x="48" y="400" class="note">• FolioBlock z=+4.37 (p=0.0008);</text>
+  <text x="48" y="416" class="note">  LOFO AUROC 0.503-&gt;0.636 (Raw 0.754)</text>
+  <text x="48" y="432" class="note">• 5/42 bigrams BH: ch 4.71x (q=0.0002),</text>
+  <text x="48" y="448" class="note">  m$ 0% vs 2.7%; Zodiac decl rho=-0.71!</text>
+  <rect x="322" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="336" y="92" class="subtitle">B. 7-FP Hard Scorecard (Exp1095)</text>
+  <text x="336" y="110" class="note">Strict h2&lt;=1.85 + FP6 Bif/RV + FP7 -m</text>
+  <text x="440.0" y="138" text-anchor="end" class="axis" style="font-size:8.2px">MS408 Q20 Real</text>
+  <rect x="446.0" y="128" width="133.0" height="11" rx="2.5" fill="#059669"/>
+  <text x="583.0" y="138" class="val" style="font-size:8.2px">7/7</text>
+  <text x="440.0" y="171" text-anchor="end" class="axis" style="font-size:8.2px">Enc5 Ital FullAR1</text>
+  <rect x="446.0" y="161" width="95.0" height="11" rx="2.5" fill="#10b981"/>
+  <text x="545.0" y="171" class="val" style="font-size:8.2px">5/7</text>
+  <text x="440.0" y="204" text-anchor="end" class="axis" style="font-size:8.2px">Enc4 Lat FullAR1</text>
+  <rect x="446.0" y="194" width="76.0" height="11" rx="2.5" fill="#0ea5e9"/>
+  <text x="526.0" y="204" class="val" style="font-size:8.2px">4/7</text>
+  <text x="440.0" y="237" text-anchor="end" class="axis" style="font-size:8.2px">Enc3 Lat NoSlot</text>
+  <rect x="446.0" y="227" width="76.0" height="11" rx="2.5" fill="#38bdf8"/>
+  <text x="526.0" y="237" class="val" style="font-size:8.2px">4/7</text>
+  <text x="440.0" y="270" text-anchor="end" class="axis" style="font-size:8.2px">Plain OldItalian</text>
+  <rect x="446.0" y="260" width="76.0" height="11" rx="2.5" fill="#64748b"/>
+  <text x="526.0" y="270" class="val" style="font-size:8.2px">4/7</text>
+  <text x="440.0" y="303" text-anchor="end" class="axis" style="font-size:8.2px">Greshko Naibbe</text>
+  <rect x="446.0" y="293" width="76.0" height="11" rx="2.5" fill="#94a3b8"/>
+  <text x="526.0" y="303" class="val" style="font-size:8.2px">4/7</text>
+  <text x="440.0" y="336" text-anchor="end" class="axis" style="font-size:8.2px">Enc1 Syllabary</text>
+  <rect x="446.0" y="326" width="57.0" height="11" rx="2.5" fill="#f59e0b"/>
+  <text x="507.0" y="336" class="val" style="font-size:8.2px">3/7</text>
+  <text x="440.0" y="369" text-anchor="end" class="axis" style="font-size:8.2px">Enc2 AbjadAffix</text>
+  <rect x="446.0" y="359" width="38.0" height="11" rx="2.5" fill="#f59e0b"/>
+  <text x="488.0" y="369" class="val" style="font-size:8.2px">2/7</text>
+  <text x="440.0" y="402" text-anchor="end" class="axis" style="font-size:8.2px">Plain Latin</text>
+  <rect x="446.0" y="392" width="19.0" height="11" rx="2.5" fill="#dc2626"/>
+  <text x="469.0" y="402" class="val" style="font-size:8.2px">1/7</text>
+  <text x="440.0" y="435" text-anchor="end" class="axis" style="font-size:8.2px">Timm-Schinner</text>
+  <rect x="446.0" y="425" width="19.0" height="11" rx="2.5" fill="#dc2626"/>
+  <text x="469.0" y="435" class="val" style="font-size:8.2px">1/7</text>
+  <rect x="620" y="68" width="276" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="634" y="92" class="subtitle">C. Pre-&lt;-&gt; Anatomy (Exp1096)</text>
+  <text x="634" y="110" class="note">Herbal-A Scribe 1 (n=354) vs Len-Matched</text>
+  <text x="734.0" y="144" text-anchor="end" class="axis" style="font-size:8.3px">StdEnd Pre-&amp;lt;-&amp;gt;</text>
+  <rect x="740.0" y="134" width="111.1" height="12" rx="2.5" fill="#059669"/>
+  <text x="855.1" y="144" class="val" style="font-size:8.2px">96.6%</text>
+  <text x="734.0" y="179" text-anchor="end" class="axis" style="font-size:8.3px">StdEnd LenMatch</text>
+  <rect x="740.0" y="169" width="111.0" height="12" rx="2.5" fill="#94a3b8"/>
+  <text x="855.0" y="179" class="val" style="font-size:8.2px">96.5%</text>
+  <text x="734.0" y="214" text-anchor="end" class="axis" style="font-size:8.3px">RegAtt Pre-&amp;lt;-&amp;gt;</text>
+  <rect x="740.0" y="204" width="90.0" height="12" rx="2.5" fill="#0284c7"/>
+  <text x="834.0" y="214" class="val" style="font-size:8.2px">78.2%</text>
+  <text x="734.0" y="249" text-anchor="end" class="axis" style="font-size:8.3px">RegAtt LenMatch</text>
+  <rect x="740.0" y="239" width="98.6" height="12" rx="2.5" fill="#94a3b8"/>
+  <text x="842.6" y="249" class="val" style="font-size:8.2px">85.8%</text>
+  <text x="734.0" y="284" text-anchor="end" class="axis" style="font-size:8.3px">TruncPref Pre</text>
+  <rect x="740.0" y="274" width="4.0" height="12" rx="2.5" fill="#dc2626"/>
+  <text x="748.0" y="284" class="val" style="font-size:8.2px">1.1%</text>
+  <text x="734.0" y="319" text-anchor="end" class="axis" style="font-size:8.3px">TruncPref LM</text>
+  <rect x="740.0" y="309" width="4.0" height="12" rx="2.5" fill="#cbd5e1"/>
+  <text x="748.0" y="319" class="val" style="font-size:8.2px">0.6%</text>
+  <rect x="634" y="366" width="248" height="102" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="644" y="386" class="badge" style="fill:#1e40af">COMPLETE SHORT WORDS, NOT CHOPPING</text>
+  <text x="644" y="404" class="note">• Std endings: 96.6% == 96.5% (p=1.00)</text>
+  <text x="644" y="420" class="note">• TruncPref: 1.13% vs 0.62% (p=0.295 NS)</text>
+  <text x="644" y="438" class="note">• 15 OCR pp (n=115): left_span_px x len</text>
+  <text x="644" y="454" class="note">  r=+0.247 (p=0.0064): wrap or fit</text>
+  <text x="28" y="505" class="note">v15.231.0 Summary: @Lz/@Ls survives tag &amp; folio controls; 7-FP scorecard exposes missing c=2 &amp; seam-MI in human encoders; Pre-&lt;-&gt; selects complete short words.</text>
+</svg>

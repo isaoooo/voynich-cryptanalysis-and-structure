@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1093,
+  "n_experiments_indexed": 1096,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -30632,6 +30632,92 @@
           "role": "null_control",
           "raw_p": 0.7176,
           "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1094,
+      "exp_id": "Exp1094",
+      "script": "src/exp1094_lz_vs_ls_tag_confound_folio_block_lofo_and_bigram_drivers.py",
+      "result_json": "results/exp1094_lz_vs_ls_tag_confound_folio_block_lofo_and_bigram_drivers.json",
+      "figure": "Fig. 351",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Dissecting @Lz vs @Ls: Tag-Type Confound (@ vs &), Folio-Block Permutation, LOFO AUROC & Consonant Bigram Drivers",
+      "headline": "Exp1094 (Layer-4 Direct Dissection — @Lz vs @Ls Tag-Type Confound [@ vs &], Folio-Block Permutation & Leave-One-Folio-Out CV AUROC, Discriminating Consonant Bigrams, and Zodiac Ring/Month Gradient)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1094_lz_vs_ls_isolated_no_ae_stem_ctrl_curAB",
+          "role": "positive_claim",
+          "raw_p": 0.024395,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1094_lz_vs_ls_folio_block_no_ae_stem",
+          "role": "positive_claim",
+          "raw_p": 0.00079984,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1094_within_zodiac_at_vs_amp_no_ae_stem_null",
+          "role": "null_control",
+          "raw_p": 0.29214,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1094_top_ch_bigram_ls_vs_lz",
+          "role": "positive_claim",
+          "raw_p": 4.0623e-06,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1095,
+      "exp_id": "Exp1095",
+      "script": "src/exp1095_seven_fingerprint_hard_scorecard_and_15c_human_encoders.py",
+      "result_json": "results/exp1095_seven_fingerprint_hard_scorecard_and_15c_human_encoders.json",
+      "figure": "Fig. 351",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "7-Fingerprint Hard Scorecard (Strict h2<=1.85 + FP6 Bifolium/R-V + FP7 -m/Reset) & Concrete 15c Human-Executable Encoders",
+      "headline": "Exp1095 (Layer-4 Decisive 7-Fingerprint Hard Scorecard — Strict h2<=1.85 + FP6 Bifolium/R-V Continuity + FP7 Structural -m Line-End Slot & Line-Break Reset, Testing Concrete 15th-Century Human-Executable",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1096,
+      "exp_id": "Exp1096",
+      "script": "src/exp1096_herbalA_pre_gap_truncation_vs_regular_short_words_and_contour_dist.py",
+      "result_json": "results/exp1096_herbalA_pre_gap_truncation_vs_regular_short_words_and_contour_dist.json",
+      "figure": "Fig. 351",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Herbal-A Pre-<-> Word Shortening: Truncated Word Halves vs Complete Regular Short-Word Selection & Raw-Image Contour Distance",
+      "headline": "Exp1096 (Layer-4 Direct Decision — Herbal-A Pre-<-> Physical Barrier Word Shortening Truncated/Chopped Word Halves vs On-the-Fly Selection of Complete Regular Short Words +",
+      "fdr_tests": [
+        {
+          "test_id": "exp1096_herbalA_pre_gap_trunc_prefix_vs_lm_null",
+          "role": "null_control",
+          "raw_p": 0.29525,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1096_herbalA_left_span_px_vs_word_len",
+          "role": "positive_claim",
+          "raw_p": 0.0063987,
+          "survives_fdr_005": true
         }
       ]
     }

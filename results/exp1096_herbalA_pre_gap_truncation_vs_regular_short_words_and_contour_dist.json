@@ -1,0 +1,364 @@
+{
+  "experiment": "Exp1096",
+  "title": "Herbal-A Pre-<-> Word Shortening: Truncated Word Halves vs Complete Regular Short-Word Selection & Raw-Image Contour Distance",
+  "ocr_mismatches": 0,
+  "part1_truncation_vs_regular_short_word": {
+    "full_ivtff": {
+      "pre_gap": {
+        "n": 616,
+        "mean_len": 4.362,
+        "short_le4_pct": 54.06,
+        "attested_reg_ge1_hits": 480,
+        "attested_reg_ge1_pct": 77.92,
+        "attested_reg_ge5_hits": 377,
+        "attested_reg_ge5_pct": 61.2,
+        "unattested_trunc_prefix_hits": 10,
+        "unattested_trunc_prefix_pct": 1.62,
+        "std_ending_hits": 600,
+        "std_ending_pct": 97.4,
+        "y_end_pct": 45.62,
+        "rl_end_pct": 19.48,
+        "lf_raw_hits": 109,
+        "lf_raw_pct": 17.69
+      },
+      "length_matched_interior": {
+        "n": 3080,
+        "mean_len": 4.362,
+        "short_le4_pct": 54.06,
+        "attested_reg_ge1_hits": 2744,
+        "attested_reg_ge1_pct": 89.09,
+        "attested_reg_ge5_hits": 2418,
+        "attested_reg_ge5_pct": 78.51,
+        "unattested_trunc_prefix_hits": 19,
+        "unattested_trunc_prefix_pct": 0.62,
+        "std_ending_hits": 2976,
+        "std_ending_pct": 96.62,
+        "y_end_pct": 35.78,
+        "rl_end_pct": 37.21,
+        "lf_raw_hits": 421,
+        "lf_raw_pct": 13.67
+      },
+      "unmatched_interior": {
+        "n": 22917,
+        "mean_len": 4.949,
+        "short_le4_pct": 36.64,
+        "attested_reg_ge1_hits": 20138,
+        "attested_reg_ge1_pct": 87.87,
+        "attested_reg_ge5_hits": 17416,
+        "attested_reg_ge5_pct": 76.0,
+        "unattested_trunc_prefix_hits": 114,
+        "unattested_trunc_prefix_pct": 0.5,
+        "std_ending_hits": 22506,
+        "std_ending_pct": 98.21,
+        "y_end_pct": 42.5,
+        "rl_end_pct": 31.13,
+        "lf_raw_hits": 2681,
+        "lf_raw_pct": 11.7
+      },
+      "p_fisher_att_ge1_vs_lm": 1.1841e-12,
+      "p_fisher_trunc_prefix_vs_lm": 0.019967,
+      "p_fisher_std_ending_vs_lm": 0.38326,
+      "p_fisher_lf_raw_vs_lm": 0.01165,
+      "top_10_pre_gap_words": [
+        [
+          "dy",
+          33
+        ],
+        [
+          "s",
+          30
+        ],
+        [
+          "daiin",
+          21
+        ],
+        [
+          "dain",
+          10
+        ],
+        [
+          "sy",
+          9
+        ],
+        [
+          "oky",
+          9
+        ],
+        [
+          "dar",
+          8
+        ],
+        [
+          "chy",
+          8
+        ],
+        [
+          "ol",
+          7
+        ],
+        [
+          "qoky",
+          7
+        ]
+      ]
+    },
+    "herbalA_scribe1": {
+      "pre_gap": {
+        "n": 354,
+        "mean_len": 4.277,
+        "short_le4_pct": 55.08,
+        "attested_reg_ge1_hits": 277,
+        "attested_reg_ge1_pct": 78.25,
+        "attested_reg_ge5_hits": 213,
+        "attested_reg_ge5_pct": 60.17,
+        "unattested_trunc_prefix_hits": 4,
+        "unattested_trunc_prefix_pct": 1.13,
+        "std_ending_hits": 342,
+        "std_ending_pct": 96.61,
+        "y_end_pct": 42.37,
+        "rl_end_pct": 17.51,
+        "lf_raw_hits": 67,
+        "lf_raw_pct": 18.93
+      },
+      "length_matched_interior": {
+        "n": 1770,
+        "mean_len": 4.277,
+        "short_le4_pct": 55.08,
+        "attested_reg_ge1_hits": 1518,
+        "attested_reg_ge1_pct": 85.76,
+        "attested_reg_ge5_hits": 1295,
+        "attested_reg_ge5_pct": 73.16,
+        "unattested_trunc_prefix_hits": 11,
+        "unattested_trunc_prefix_pct": 0.62,
+        "std_ending_hits": 1708,
+        "std_ending_pct": 96.5,
+        "y_end_pct": 31.19,
+        "rl_end_pct": 34.46,
+        "lf_raw_hits": 363,
+        "lf_raw_pct": 20.51
+      },
+      "unmatched_interior": {
+        "n": 3013,
+        "mean_len": 4.562,
+        "short_le4_pct": 48.39,
+        "attested_reg_ge1_hits": 2562,
+        "attested_reg_ge1_pct": 85.03,
+        "attested_reg_ge5_hits": 2171,
+        "attested_reg_ge5_pct": 72.05,
+        "unattested_trunc_prefix_hits": 24,
+        "unattested_trunc_prefix_pct": 0.8,
+        "std_ending_hits": 2931,
+        "std_ending_pct": 97.28,
+        "y_end_pct": 32.76,
+        "rl_end_pct": 35.21,
+        "lf_raw_hits": 585,
+        "lf_raw_pct": 19.42
+      },
+      "p_fisher_att_ge1_vs_lm": 0.00068597,
+      "p_fisher_trunc_prefix_vs_lm": 0.29525,
+      "p_fisher_std_ending_vs_lm": 1.0,
+      "p_fisher_lf_raw_vs_lm": 0.56215,
+      "top_10_pre_gap_words": [
+        [
+          "dy",
+          23
+        ],
+        [
+          "daiin",
+          19
+        ],
+        [
+          "s",
+          14
+        ],
+        [
+          "dain",
+          10
+        ],
+        [
+          "sy",
+          7
+        ],
+        [
+          "dam",
+          5
+        ],
+        [
+          "dar",
+          5
+        ],
+        [
+          "qoty",
+          5
+        ],
+        [
+          "dal",
+          5
+        ],
+        [
+          "oky",
+          5
+        ]
+      ]
+    }
+  },
+  "part2_herbalA_raw_image_contour_distance": {
+    "n_ocr_pages_verified": 15,
+    "n_pages_with_measured_gaps": 15,
+    "n_measured_gap_lines": 115,
+    "correlations": {
+      "gap_to_plant_px_vs_word_len": {
+        "r": 0.0185,
+        "p": 0.84423
+      },
+      "gap_to_plant_px_vs_lf_raw": {
+        "r": 0.0196,
+        "p": 0.83403
+      },
+      "gap_to_plant_px_vs_reg_attested": {
+        "r": -0.0266,
+        "p": 0.78244
+      },
+      "left_span_px_vs_word_len": {
+        "r": 0.2474,
+        "p": 0.0063987
+      }
+    },
+    "spot_check_pages": [
+      {
+        "folio": "f2r",
+        "pdf_page": 6,
+        "n_measured_gaps": 7,
+        "mean_gap_px": 1.1,
+        "mean_left_span_px": 63.6,
+        "mean_pre_len": 5.14
+      },
+      {
+        "folio": "f7r",
+        "pdf_page": 16,
+        "n_measured_gaps": 5,
+        "mean_gap_px": 27.4,
+        "mean_left_span_px": 71.2,
+        "mean_pre_len": 4.6
+      },
+      {
+        "folio": "f8r",
+        "pdf_page": 18,
+        "n_measured_gaps": 16,
+        "mean_gap_px": 6.2,
+        "mean_left_span_px": 74.8,
+        "mean_pre_len": 4.25
+      },
+      {
+        "folio": "f8v",
+        "pdf_page": 19,
+        "n_measured_gaps": 6,
+        "mean_gap_px": 1.2,
+        "mean_left_span_px": 75.8,
+        "mean_pre_len": 4.67
+      },
+      {
+        "folio": "f15r",
+        "pdf_page": 30,
+        "n_measured_gaps": 8,
+        "mean_gap_px": 1.0,
+        "mean_left_span_px": 55.1,
+        "mean_pre_len": 3.62
+      },
+      {
+        "folio": "f23v",
+        "pdf_page": 47,
+        "n_measured_gaps": 4,
+        "mean_gap_px": 2.0,
+        "mean_left_span_px": 103.0,
+        "mean_pre_len": 3.75
+      }
+    ],
+    "spot_check_lines": [
+      {
+        "line_idx": 0,
+        "y_px": 23,
+        "pre_gap_word": "otchal",
+        "pre_gap_len": 6,
+        "gap_to_plant_px": 1,
+        "left_span_px": 88,
+        "left_span_frac": 0.1392,
+        "gap_to_plant_frac": 0.0016,
+        "folio": "f2r",
+        "pdf_page": 6,
+        "is_attested_reg": 1,
+        "is_lf_raw": 0
+      },
+      {
+        "line_idx": 1,
+        "y_px": 55,
+        "pre_gap_word": "dorchory",
+        "pre_gap_len": 8,
+        "gap_to_plant_px": 2,
+        "left_span_px": 55,
+        "left_span_frac": 0.087,
+        "gap_to_plant_frac": 0.0032,
+        "folio": "f2r",
+        "pdf_page": 6,
+        "is_attested_reg": 0,
+        "is_lf_raw": 0
+      },
+      {
+        "line_idx": 2,
+        "y_px": 125,
+        "pre_gap_word": "qotaiin",
+        "pre_gap_len": 7,
+        "gap_to_plant_px": 1,
+        "left_span_px": 129,
+        "left_span_frac": 0.2041,
+        "gap_to_plant_frac": 0.0016,
+        "folio": "f2r",
+        "pdf_page": 6,
+        "is_attested_reg": 1,
+        "is_lf_raw": 0
+      },
+      {
+        "line_idx": 3,
+        "y_px": 167,
+        "pre_gap_word": "aiidy",
+        "pre_gap_len": 5,
+        "gap_to_plant_px": 1,
+        "left_span_px": 10,
+        "left_span_frac": 0.0158,
+        "gap_to_plant_frac": 0.0016,
+        "folio": "f2r",
+        "pdf_page": 6,
+        "is_attested_reg": 1,
+        "is_lf_raw": 0
+      },
+      {
+        "line_idx": 8,
+        "y_px": 610,
+        "pre_gap_word": "so",
+        "pre_gap_len": 2,
+        "gap_to_plant_px": 1,
+        "left_span_px": 123,
+        "left_span_frac": 0.1946,
+        "gap_to_plant_frac": 0.0016,
+        "folio": "f2r",
+        "pdf_page": 6,
+        "is_attested_reg": 1,
+        "is_lf_raw": 0
+      },
+      {
+        "line_idx": 9,
+        "y_px": 681,
+        "pre_gap_word": "daiin",
+        "pre_gap_len": 5,
+        "gap_to_plant_px": 1,
+        "left_span_px": 25,
+        "left_span_frac": 0.0396,
+        "gap_to_plant_frac": 0.0016,
+        "folio": "f2r",
+        "pdf_page": 6,
+        "is_attested_reg": 1,
+        "is_lf_raw": 0
+      }
+    ]
+  }
+}
