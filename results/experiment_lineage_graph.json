@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1102,
-  "n_edges": 1661,
+  "n_nodes": 1105,
+  "n_edges": 1666,
   "status_counts": {
     "refuted": 48,
-    "supported": 950,
+    "supported": 953,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1277,
+    "derived_from": 1282,
     "refutes": 25,
     "synthesizes": 294,
     "narrows": 65
@@ -37335,6 +37335,11 @@
           "exp_id": "Exp1098",
           "exp_num": 1098,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1103",
+          "exp_num": 1103,
+          "relation": "derived_from"
         }
       ]
     },
@@ -37498,6 +37503,11 @@
           "exp_id": "Exp1099",
           "exp_num": 1099,
           "relation": "refutes"
+        },
+        {
+          "exp_id": "Exp1103",
+          "exp_num": 1103,
+          "relation": "derived_from"
         }
       ]
     },
@@ -37615,7 +37625,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1103",
+          "exp_num": 1103,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1101",
@@ -37639,7 +37655,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1104",
+          "exp_num": 1104,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1102",
@@ -37664,6 +37686,94 @@
         {
           "exp_id": "Exp1097",
           "exp_num": 1097,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1105",
+          "exp_num": 1105,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1103",
+      "exp_num": 1103,
+      "title": "Pure-Interior Word-Length Gradient vs Boundary Steps & Raw-Image Physical Line Width / Left-Margin Indent Audit",
+      "headline": "Exp1103 (Untapped Raw-Image Layout & Line-Interior Gradient Audit — Pure-Interior Word-Length Slope vs Two-Boundary Step Change + Raw-Image Line Width & Left-Margin Indent Correlation)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 354",
+      "script": "src/exp1103_raw_image_line_width_indent_and_interior_length_gradient.py",
+      "parents": [
+        {
+          "exp_id": "Exp1092",
+          "exp_num": 1092,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1096",
+          "exp_num": 1096,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1100",
+          "exp_num": 1100,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1104",
+      "exp_num": 1104,
+      "title": "Final Closure on @Lz vs @Ls Pure Consonant Skeleton: Bench-Gallows, `-m`, and `-l`/`-ol`/`-al` Suffix Leakage",
+      "headline": "Exp1104 (Layer-4 Final Closure on `@Lz` vs `@Ls` Pure Consonant Skeleton — Removing Bench-Gallows `cth/ckh/cph/cfh`, Unit-Final `-m`, and Auditing `-l`/`-ol`/`-al` Suffix Leakage)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 354",
+      "script": "src/exp1104_lz_vs_ls_bench_gallows_m_and_l_suffix_closure.py",
+      "parents": [
+        {
+          "exp_id": "Exp1101",
+          "exp_num": 1101,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1105",
+      "exp_num": 1105,
+      "title": "Zero-Loophole Proof: Optimal Reversible Codebooks Across 4 Languages vs 7 Hard Fingerprints & MS 408 Pure-Stem Shannon Capacity",
+      "headline": "Exp1105 (Layer-4 Zero-Loophole Proof — Optimal Reversible Codebooks Across 4 Languages vs 7 Hard Fingerprints & Shannon Capacity Ceiling of MS 408's Low-h2 Pure Stem Space)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 354",
+      "script": "src/exp1105_optimal_reversible_codebooks_4langs_vs_seven_fingerprints.py",
+      "parents": [
+        {
+          "exp_id": "Exp1102",
+          "exp_num": 1102,
           "relation": "derived_from"
         }
       ],
@@ -52549,6 +52659,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1092",
+      "target": "Exp1103",
+      "source_num": 1092,
+      "target_num": 1103,
+      "relation": "derived_from",
+      "note": "Cited in Exp1103 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1093",
       "target": "Exp1095",
       "source_num": 1093,
@@ -52594,6 +52713,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1096",
+      "target": "Exp1103",
+      "source_num": 1096,
+      "target_num": 1103,
+      "relation": "derived_from",
+      "note": "Cited in Exp1103 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1097",
       "target": "Exp1102",
       "source_num": 1097,
@@ -52618,6 +52746,33 @@
       "target_num": 1100,
       "relation": "derived_from",
       "note": "[Post-WordWrap 3-Hypothesis Showdown & Normal Wlast->NextW0 Audit] Refutes Hyp A (mid-word split: Post-<-> StdInit=99.84%, Left-18=95.11% vs Int 84.67% p=1.13e-15, Pre+Post in vocab 5.05% vs Adj 9.80% p=2.86e-5) and Hyp B (local swap: rho(Pre,Post)=+0.1243 positive, gap lines shorter overall 4.737 vs 5.039); on normal line breaks, ParaStart_W0 (no prior line!) is even longer (6.009c +1.061c p=2.65e-17) than NextW0 (5.383c) while Wlast shortens (-0.268c p=2.65e-21 vs SimWrap +0.058c NS), confirming line-initial rule + on-the-fly line-end shortening",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1100",
+      "target": "Exp1103",
+      "source_num": 1100,
+      "target_num": 1103,
+      "relation": "derived_from",
+      "note": "[Pure-Interior Word-Length Gradient vs Two-Boundary Steps & 39-Page Raw-Image Width/Indent Audit] Normal-line pure interior (W1..W-2) is flat in Herbal-A (n=813, rho=-0.010 p=0.490 NS, W1->W-2 d=-0.007c NS) and near-flat in Stars Q20 (n=798, W1->W-2 d=-0.013c p=0.587 NS, tiny rho=-0.046 vs massive boundary steps ParaStart_W0 +1.349c p=1.82e-34 and Wlast -0.508c p=2.68e-17); on 39 OCR-verified raw pages (0 mismatches: Q20 19/23 r=+0.7054, Herbal-A 13/16 r=+0.4367), physical left indent & line width show zero adaptation to W0 length/gallows or raw mean word length (Q20 Indent x W0_len r=-0.048 p=0.244 NS, Width x W0_len r=+0.025 p=0.528 NS, ParaStart vs NextLine Indent p=0.698 NS)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1101",
+      "target": "Exp1104",
+      "source_num": 1101,
+      "target_num": 1104,
+      "relation": "derived_from",
+      "note": "[@Lz vs @Ls Pure Consonant Skeleton Final Closure: Bench-Gallows, -m, and -l Suffix Leakage] Bench-gallows (cth/ckh/cph/cfh) are enriched in @Ls (15.38% vs 1.36%, p=4.74e-5) while raw final -l is NOT higher in @Lz (12.20% vs 15.38%, p=0.502 NS; internal l is higher 29.15% vs 15.38%, p=0.043). Removing ch/sh, bench-gallows, -m, and final -l (C4, Lz=291, Ls=44) completely collapses Zodiac 12-month solar declination to NULL (rho=-0.291 p=0.358 NS; C6 NoAllL rho=-0.179 p=0.578 NS) and isolated @-only tags (Iso z=+1.50 NS), leaving only a weak folio consonant tilt (@Ls d 37.9% vs @Lz 12.2% q=0.010; FBlk z=+4.13 p=0.0008, LOFO AUROC 0.454->0.586, 0 BH-FDR bigrams)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1102",
+      "target": "Exp1105",
+      "source_num": 1102,
+      "target_num": 1105,
+      "relation": "derived_from",
+      "note": "[Zero-Loophole Proof: Optimal Reversible Codebooks Across 4 Languages vs 7 Hard Fingerprints & Shannon Capacity] 0/12 optimal codebooks across Shanghan Lun ZH, Shennong Bencao ZH, Old Italian, and Latin Celsus clear 7/7: Opt1 (1-to-1 frequency-rank bijection onto attested MS408 vocab) forces FP5 pass (h2=1.54-1.83) yet ALWAYS breaks FP1 & FP7 (ret=100%, max 4/7); Opt2 (affix-separated optimal stem + AR1 + seam reset + -m) clears FP6/FP7 yet ALWAYS breaks FP5 (h2=2.37-2.56, max 5/7); even Opt2b (K=100 capacity-bounded, 41-60% collision loss) fails FP5 (h2=2.21-2.24). Dual wall: MS408 H(Stem)=6.579 bits < H(Plain) 8.48-10.17 bits, AND independent MS408 affix+stem yields h2=2.44-2.68 even at K=50",
       "evidence_source": "curated"
     }
   ]

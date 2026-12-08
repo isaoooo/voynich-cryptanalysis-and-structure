@@ -1,0 +1,411 @@
+{
+  "experiment": "Exp1103",
+  "title": "Pure-Interior Word-Length Gradient vs Boundary Steps & Raw-Image Physical Line Width / Left-Margin Indent Audit",
+  "ocr_mismatches": 0,
+  "ocr_mismatches_q20": 0,
+  "ocr_mismatches_herbalA": 0,
+  "part1_interior_gradient_vs_boundary_steps": {
+    "HerbalA": {
+      "n_normal_lines_ge5": 813,
+      "n_pure_interior_tokens": 4458,
+      "mean_len_ParaStart_W0": 5.941,
+      "n_ParaStart_W0": 153,
+      "mean_len_NextLine_W0": 5.095,
+      "n_NextLine_W0": 660,
+      "mean_len_W1": 4.645,
+      "mean_len_W_minus2": 4.637,
+      "mean_len_pure_interior_all": 4.57,
+      "mean_len_Wlast": 4.437,
+      "boundary_steps": {
+        "ParaStart_W0_minus_Int": 1.371,
+        "p_ParaStart_W0_vs_Int": 1.8037e-20,
+        "NextLine_W0_minus_Int": 0.525,
+        "p_NextLine_W0_vs_Int": 1.5959e-13,
+        "Wlast_minus_Int": -0.134,
+        "p_Wlast_vs_Int": 0.015882
+      },
+      "pure_interior_gradient": {
+        "W_minus2_minus_W1": -0.007,
+        "p_wilcoxon_W1_vs_Wm2": 0.67037,
+        "spearman_rho_norm_pos": -0.0103,
+        "p_spearman_norm_pos": 0.49046,
+        "spearman_rho_tok_idx": -0.0678,
+        "p_spearman_tok_idx": 5.8661e-06,
+        "ols_slope_chars_across_interior": -0.0498,
+        "ols_slope_chars_per_token": -0.0705,
+        "mean_within_line_slope": -0.0439,
+        "p_wilcoxon_within_line_slope": 0.32319
+      },
+      "slot_means_W1_to_W6": {
+        "W1": {
+          "n": 813,
+          "mean_len": 4.645
+        },
+        "W2": {
+          "n": 813,
+          "mean_len": 4.659
+        },
+        "W3": {
+          "n": 813,
+          "mean_len": 4.712
+        },
+        "W4": {
+          "n": 681,
+          "mean_len": 4.627
+        },
+        "W5": {
+          "n": 532,
+          "mean_len": 4.481
+        },
+        "W6": {
+          "n": 399,
+          "mean_len": 4.368
+        }
+      }
+    },
+    "StarsQ20": {
+      "n_normal_lines_ge5": 798,
+      "n_pure_interior_tokens": 7283,
+      "mean_len_ParaStart_W0": 6.589,
+      "n_ParaStart_W0": 285,
+      "mean_len_NextLine_W0": 5.314,
+      "n_NextLine_W0": 513,
+      "mean_len_W1": 5.201,
+      "mean_len_W_minus2": 5.188,
+      "mean_len_pure_interior_all": 5.241,
+      "mean_len_Wlast": 4.733,
+      "boundary_steps": {
+        "ParaStart_W0_minus_Int": 1.349,
+        "p_ParaStart_W0_vs_Int": 1.8175e-34,
+        "NextLine_W0_minus_Int": 0.073,
+        "p_NextLine_W0_vs_Int": 0.4959,
+        "Wlast_minus_Int": -0.508,
+        "p_Wlast_vs_Int": 2.6821e-17
+      },
+      "pure_interior_gradient": {
+        "W_minus2_minus_W1": -0.013,
+        "p_wilcoxon_W1_vs_Wm2": 0.5875,
+        "spearman_rho_norm_pos": -0.0455,
+        "p_spearman_norm_pos": 0.00010121,
+        "spearman_rho_tok_idx": -0.1089,
+        "p_spearman_tok_idx": 1.1737e-20,
+        "ols_slope_chars_across_interior": -0.2206,
+        "ols_slope_chars_per_token": -0.0728,
+        "mean_within_line_slope": -0.2022,
+        "p_wilcoxon_within_line_slope": 0.0017698
+      },
+      "slot_means_W1_to_W6": {
+        "W1": {
+          "n": 798,
+          "mean_len": 5.201
+        },
+        "W2": {
+          "n": 798,
+          "mean_len": 5.469
+        },
+        "W3": {
+          "n": 798,
+          "mean_len": 5.516
+        },
+        "W4": {
+          "n": 798,
+          "mean_len": 5.335
+        },
+        "W5": {
+          "n": 797,
+          "mean_len": 5.427
+        },
+        "W6": {
+          "n": 795,
+          "mean_len": 5.337
+        }
+      }
+    }
+  },
+  "part2_raw_image_width_and_indent": {
+    "StarsQ20": {
+      "n_pages_audited": 23,
+      "n_pages_aligned": 19,
+      "global_r_align": 0.7054,
+      "n_aligned_normal_lines": 620,
+      "correlations": {
+        "indent_vs_w0_len": {
+          "r": -0.0476,
+          "p": 0.24392
+        },
+        "indent_vs_w0_gallows": {
+          "r": -0.0421,
+          "p": 0.29523
+        },
+        "indent_vs_w0_pf_gallows": {
+          "r": -0.0329,
+          "p": 0.4142
+        },
+        "indent_vs_mean_word_len": {
+          "r": -0.0306,
+          "p": 0.46784
+        },
+        "indent_vs_mean_word_len_ctrl_nwords": {
+          "r": -0.3772,
+          "p": 0.00033322
+        },
+        "width_vs_w0_len": {
+          "r": 0.0246,
+          "p": 0.52816
+        },
+        "width_vs_w0_gallows": {
+          "r": 0.0223,
+          "p": 0.57214
+        },
+        "width_vs_mean_word_len": {
+          "r": 0.0358,
+          "p": 0.39653
+        },
+        "width_vs_mean_word_len_ctrl_nwords": {
+          "r": 0.4219,
+          "p": 0.00033322
+        },
+        "width_vs_mean_int_word_len_ctrl_nwords": {
+          "r": 0.3789,
+          "p": 0.00033322
+        }
+      },
+      "parastart_vs_nextline_physical": {
+        "n_parastart": 228,
+        "n_nextline": 392,
+        "parastart_mean_indent": 0.0097,
+        "nextline_mean_indent": 0.0118,
+        "p_mw_indent": 0.69795,
+        "parastart_mean_width": 0.9634,
+        "nextline_mean_width": 0.9605,
+        "p_mw_width": 0.78699
+      },
+      "spot_check_pages": [
+        {
+          "folio": "f103r",
+          "pdf_page": 184,
+          "n_iv": 54,
+          "n_det": 52,
+          "r_align": 0.7861,
+          "included": true
+        },
+        {
+          "folio": "f103v",
+          "pdf_page": 185,
+          "n_iv": 46,
+          "n_det": 47,
+          "r_align": 0.702,
+          "included": true
+        },
+        {
+          "folio": "f104r",
+          "pdf_page": 186,
+          "n_iv": 45,
+          "n_det": 43,
+          "r_align": 0.8445,
+          "included": true
+        },
+        {
+          "folio": "f104v",
+          "pdf_page": 187,
+          "n_iv": 44,
+          "n_det": 44,
+          "r_align": 0.7672,
+          "included": true
+        }
+      ],
+      "spot_check_lines": [
+        {
+          "folio": "f103r",
+          "pdf_page": 184,
+          "is_pstart": 1,
+          "w0": "pchedal",
+          "w0_len": 7,
+          "n_words": 11,
+          "left_indent_norm": 0.0,
+          "width_norm": 0.9869,
+          "x_start_px": 0,
+          "x_end_px": 670
+        },
+        {
+          "folio": "f103r",
+          "pdf_page": 184,
+          "is_pstart": 0,
+          "w0": "dain",
+          "w0_len": 4,
+          "n_words": 14,
+          "left_indent_norm": 0.0,
+          "width_norm": 1.0016,
+          "x_start_px": 0,
+          "x_end_px": 680
+        },
+        {
+          "folio": "f103r",
+          "pdf_page": 184,
+          "is_pstart": 0,
+          "w0": "yshdain",
+          "w0_len": 7,
+          "n_words": 14,
+          "left_indent_norm": 0.0,
+          "width_norm": 0.9913,
+          "x_start_px": 0,
+          "x_end_px": 673
+        },
+        {
+          "folio": "f103r",
+          "pdf_page": 184,
+          "is_pstart": 1,
+          "w0": "pocharal",
+          "w0_len": 8,
+          "n_words": 11,
+          "left_indent_norm": 0.0,
+          "width_norm": 1.0016,
+          "x_start_px": 0,
+          "x_end_px": 680
+        }
+      ]
+    },
+    "HerbalA": {
+      "n_pages_audited": 16,
+      "n_pages_aligned": 13,
+      "global_r_align": 0.4367,
+      "n_aligned_normal_lines": 157,
+      "correlations": {
+        "indent_vs_w0_len": {
+          "r": -0.0654,
+          "p": 0.41153
+        },
+        "indent_vs_w0_gallows": {
+          "r": -0.187,
+          "p": 0.017661
+        },
+        "indent_vs_w0_pf_gallows": {
+          "r": -0.024,
+          "p": 0.76841
+        },
+        "indent_vs_mean_word_len": {
+          "r": -0.0992,
+          "p": 0.22792
+        },
+        "indent_vs_mean_word_len_ctrl_nwords": {
+          "r": -0.1608,
+          "p": 0.041986
+        },
+        "width_vs_w0_len": {
+          "r": 0.1441,
+          "p": 0.073642
+        },
+        "width_vs_w0_gallows": {
+          "r": 0.1636,
+          "p": 0.036654
+        },
+        "width_vs_mean_word_len": {
+          "r": 0.079,
+          "p": 0.31223
+        },
+        "width_vs_mean_word_len_ctrl_nwords": {
+          "r": 0.1819,
+          "p": 0.024325
+        },
+        "width_vs_mean_int_word_len_ctrl_nwords": {
+          "r": 0.0436,
+          "p": 0.59447
+        }
+      },
+      "parastart_vs_nextline_physical": {
+        "n_parastart": 19,
+        "n_nextline": 138,
+        "parastart_mean_indent": 0.032,
+        "nextline_mean_indent": 0.0629,
+        "p_mw_indent": 0.16276,
+        "parastart_mean_width": 0.8741,
+        "nextline_mean_width": 0.8748,
+        "p_mw_width": 0.96566
+      },
+      "spot_check_pages": [
+        {
+          "folio": "f6v",
+          "pdf_page": 15,
+          "n_iv": 21,
+          "n_det": 22,
+          "r_align": 0.5974,
+          "included": true
+        },
+        {
+          "folio": "f8r",
+          "pdf_page": 18,
+          "n_iv": 21,
+          "n_det": 23,
+          "r_align": 0.9713,
+          "included": true
+        },
+        {
+          "folio": "f8v",
+          "pdf_page": 19,
+          "n_iv": 17,
+          "n_det": 18,
+          "r_align": 0.8662,
+          "included": true
+        },
+        {
+          "folio": "f17v",
+          "pdf_page": 35,
+          "n_iv": 23,
+          "n_det": 24,
+          "r_align": 0.6293,
+          "included": true
+        }
+      ],
+      "spot_check_lines": [
+        {
+          "folio": "f6v",
+          "pdf_page": 15,
+          "is_pstart": 1,
+          "w0": "tchody",
+          "w0_len": 6,
+          "n_words": 4,
+          "left_indent_norm": 0.038,
+          "width_norm": 0.8517,
+          "x_start_px": 30,
+          "x_end_px": 702
+        },
+        {
+          "folio": "f6v",
+          "pdf_page": 15,
+          "is_pstart": 0,
+          "w0": "ychos",
+          "w0_len": 5,
+          "n_words": 5,
+          "left_indent_norm": 0.0342,
+          "width_norm": 0.8492,
+          "x_start_px": 27,
+          "x_end_px": 697
+        },
+        {
+          "folio": "f6v",
+          "pdf_page": 15,
+          "is_pstart": 0,
+          "w0": "ychor",
+          "w0_len": 5,
+          "n_words": 4,
+          "left_indent_norm": 0.0279,
+          "width_norm": 0.8112,
+          "x_start_px": 22,
+          "x_end_px": 662
+        },
+        {
+          "folio": "f6v",
+          "pdf_page": 15,
+          "is_pstart": 0,
+          "w0": "lor",
+          "w0_len": 3,
+          "n_words": 6,
+          "left_indent_norm": 0.0253,
+          "width_norm": 0.8428,
+          "x_start_px": 20,
+          "x_end_px": 685
+        }
+      ]
+    }
+  }
+}

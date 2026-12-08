@@ -30820,6 +30820,10 @@ def build_fig353_exp1100_1102(r1100: dict, r1101: dict, r1102: dict) -> str:
     return (FIGURES_DIR / "fig353_exp1100_1102_gap_hypotheses_pure_consonant_and_reversible_encoder_wall.svg").read_text(encoding="utf-8")
 
 
+def build_fig354_exp1103_1105(r1103: dict, r1104: dict, r1105: dict) -> str:
+    return (FIGURES_DIR / "fig354_exp1103_1105_layout_gradient_lzls_closure_and_4lang_codebook_proof.svg").read_text(encoding="utf-8")
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31911,6 +31915,9 @@ def generate_figures() -> list[Path]:
     r1100 = json.loads((RESULTS_DIR / "exp1100_post_gap_split_vs_reorder_vs_on_the_fly_and_line_end_wordwrap.json").read_text(encoding="utf-8"))
     r1101 = json.loads((RESULTS_DIR / "exp1101_lz_vs_ls_pure_consonant_skeleton_and_unit_final_m_audit.json").read_text(encoding="utf-8"))
     r1102 = json.loads((RESULTS_DIR / "exp1102_reversible_high_fidelity_encoders_vs_seven_fingerprints.json").read_text(encoding="utf-8"))
+    r1103 = json.loads((RESULTS_DIR / "exp1103_raw_image_line_width_indent_and_interior_length_gradient.json").read_text(encoding="utf-8"))
+    r1104 = json.loads((RESULTS_DIR / "exp1104_lz_vs_ls_bench_gallows_m_and_l_suffix_closure.json").read_text(encoding="utf-8"))
+    r1105 = json.loads((RESULTS_DIR / "exp1105_optimal_reversible_codebooks_4langs_vs_seven_fingerprints.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -32266,6 +32273,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig351_exp1094_1096_lz_ls_tag_lofo_7fp_scorecard_and_pre_gap_anatomy.svg", build_fig351_exp1094_1096(r1094, r1095, r1096)),
         (FIGURES_DIR / "fig352_exp1097_1099_info_survival_frontier_chsh_exclusion_and_wordwrap_refutation.svg", build_fig352_exp1097_1099(r1097, r1098, r1099)),
         (FIGURES_DIR / "fig353_exp1100_1102_gap_hypotheses_pure_consonant_and_reversible_encoder_wall.svg", build_fig353_exp1100_1102(r1100, r1101, r1102)),
+        (FIGURES_DIR / "fig354_exp1103_1105_layout_gradient_lzls_closure_and_4lang_codebook_proof.svg", build_fig354_exp1103_1105(r1103, r1104, r1105)),
     ]
     written = []
     for path, content in outputs:

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1102,
+  "n_experiments_indexed": 1105,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -30911,6 +30911,113 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Reversible & Quasi-Reversible (80%-100%) Plaintext-Preserving Encoders vs 7 Hard Fingerprints",
       "headline": "Exp1102 (Layer-4 Decisive Structural Feasibility — Can ANY Reversible / Quasi-Reversible Plaintext-Preserving Encoder [Decoding Recovery >= 80%-100%] Clear the 7 Hard Fingerprints?)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1103,
+      "exp_id": "Exp1103",
+      "script": "src/exp1103_raw_image_line_width_indent_and_interior_length_gradient.py",
+      "result_json": "results/exp1103_raw_image_line_width_indent_and_interior_length_gradient.json",
+      "figure": "Fig. 354",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Pure-Interior Word-Length Gradient vs Boundary Steps & Raw-Image Physical Line Width / Left-Margin Indent Audit",
+      "headline": "Exp1103 (Untapped Raw-Image Layout & Line-Interior Gradient Audit — Pure-Interior Word-Length Slope vs Two-Boundary Step Change + Raw-Image Line Width & Left-Margin Indent Correlation)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1103_herbalA_pure_interior_gradient_null",
+          "role": "null_control",
+          "raw_p": 0.49046,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1103_q20_parastart_w0_boundary_step",
+          "role": "positive_claim",
+          "raw_p": 1.8175e-34,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1103_q20_wlast_boundary_step",
+          "role": "positive_claim",
+          "raw_p": 2.6821e-17,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1103_q20_raw_indent_vs_w0_len_null",
+          "role": "null_control",
+          "raw_p": 0.24392,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1103_q20_raw_width_vs_w0_len_null",
+          "role": "null_control",
+          "raw_p": 0.52816,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1104,
+      "exp_id": "Exp1104",
+      "script": "src/exp1104_lz_vs_ls_bench_gallows_m_and_l_suffix_closure.py",
+      "result_json": "results/exp1104_lz_vs_ls_bench_gallows_m_and_l_suffix_closure.json",
+      "figure": "Fig. 354",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Final Closure on @Lz vs @Ls Pure Consonant Skeleton: Bench-Gallows, `-m`, and `-l`/`-ol`/`-al` Suffix Leakage",
+      "headline": "Exp1104 (Layer-4 Final Closure on `@Lz` vs `@Ls` Pure Consonant Skeleton — Removing Bench-Gallows `cth/ckh/cph/cfh`, Unit-Final `-m`, and Auditing `-l`/`-ol`/`-al` Suffix Leakage)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1104_bench_gallows_ls_vs_lz",
+          "role": "positive_claim",
+          "raw_p": 4.7428e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1104_raw_final_l_lz_vs_ls_null",
+          "role": "null_control",
+          "raw_p": 0.50211,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1104_c4_no_bg_m_finall_folio_block",
+          "role": "positive_claim",
+          "raw_p": 0.00079984,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1104_c4_no_bg_m_finall_zodiac_decl_null",
+          "role": "null_control",
+          "raw_p": 0.3584,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1105,
+      "exp_id": "Exp1105",
+      "script": "src/exp1105_optimal_reversible_codebooks_4langs_vs_seven_fingerprints.py",
+      "result_json": "results/exp1105_optimal_reversible_codebooks_4langs_vs_seven_fingerprints.json",
+      "figure": "Fig. 354",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Zero-Loophole Proof: Optimal Reversible Codebooks Across 4 Languages vs 7 Hard Fingerprints & MS 408 Pure-Stem Shannon Capacity",
+      "headline": "Exp1105 (Layer-4 Zero-Loophole Proof — Optimal Reversible Codebooks Across 4 Languages vs 7 Hard Fingerprints & Shannon Capacity Ceiling of MS 408's Low-h2 Pure Stem Space)",
       "fdr_tests": []
     }
   ]

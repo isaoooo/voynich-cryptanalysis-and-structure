@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 520" width="1320" height="520" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect width="1320" height="520" fill="#f8fafc"/>
+  <rect x="14" y="14" width="1292" height="492" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="34" y="44" font-size="18" font-weight="700" fill="#0f172a">Fig. 354 (v15.234.0 / Exp1103–Exp1105): Boundary Steps vs Flat Interior, @Lz/@Ls Consonant Closure &amp; 4-Language Reversible Codebook Wall</text>
+  <text x="34" y="64" font-size="12" fill="#475569">Raw-image 39-page OCR audit (0 mismatches) · Bench-gallows/-m/-l ablation closure · Zero-loophole optimal reversible codebooks across 4 languages (0/12 pass 7/7)</text>
+
+  <!-- PANEL A: Exp1103 -->
+  <g transform="translate(30, 84)">
+    <rect width="405" height="404" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="14" y="24" font-size="13.5" font-weight="700" fill="#0f172a">A. Exp1103: Pure-Interior Flat vs Boundary Steps</text>
+    <text x="14" y="40" font-size="10.5" fill="#475569">Normal lines (excl. para-final) · Raw-image OCR 0/39 mismatch</text>
+
+    <!-- Chart Axes -->
+    <line x1="48" y1="66" x2="48" y2="230" stroke="#94a3b8" stroke-width="1"/>
+    <line x1="48" y1="230" x2="386" y2="230" stroke="#94a3b8" stroke-width="1"/>
+    <!-- Y grid (4.0 to 7.0 chars) -->
+    <line x1="48" y1="230" x2="386" y2="230" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+    <text x="42" y="234" font-size="9.5" text-anchor="end" fill="#64748b">4.0</text>
+    <line x1="48" y1="175" x2="386" y2="175" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+    <text x="42" y="179" font-size="9.5" text-anchor="end" fill="#64748b">5.0</text>
+    <line x1="48" y1="120" x2="386" y2="120" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+    <text x="42" y="124" font-size="9.5" text-anchor="end" fill="#64748b">6.0</text>
+    <line x1="48" y1="66" x2="386" y2="66" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+    <text x="42" y="70" font-size="9.5" text-anchor="end" fill="#64748b">7.0c</text>
+
+    <!-- Shaded pure interior zone -->
+    <rect x="172" y="68" width="144" height="161" fill="#e0f2fe" fill-opacity="0.45"/>
+    <text x="244" y="82" font-size="9.5" font-weight="600" text-anchor="middle" fill="#0369a1">Pure Interior (W1..W-2)</text>
+
+    <!-- X labels: PS_W0(76), Nx_W0(134), W1(192), Mid(244), Wm2(296), Wlast(354) -->
+    <text x="76" y="246" font-size="9.5" text-anchor="middle" fill="#334155">PS_W0</text>
+    <text x="134" y="246" font-size="9.5" text-anchor="middle" fill="#334155">Nx_W0</text>
+    <text x="192" y="246" font-size="9.5" text-anchor="middle" fill="#334155">W1</text>
+    <text x="244" y="246" font-size="9.5" text-anchor="middle" fill="#334155">Int</text>
+    <text x="296" y="246" font-size="9.5" text-anchor="middle" fill="#334155">W-2</text>
+    <text x="354" y="246" font-size="9.5" text-anchor="middle" fill="#334155">Wlast</text>
+
+    <!-- Stars Q20 line: PS_W0=6.589 (y=88), Nx_W0=5.314 (y=158), W1=5.201 (y=164), Int=5.241 (y=162), Wm2=5.188 (y=165), Wlast=4.733 (y=190) -->
+    <polyline points="76,88 134,158 192,164 244,162 296,165 354,190" fill="none" stroke="#1d4ed8" stroke-width="2.5"/>
+    <circle cx="76" cy="88" r="4" fill="#1d4ed8"/><text x="76" y="80" font-size="9" font-weight="700" text-anchor="middle" fill="#1d4ed8">6.59</text>
+    <circle cx="134" cy="158" r="3.5" fill="#1d4ed8"/>
+    <circle cx="192" cy="164" r="3.5" fill="#1d4ed8"/>
+    <circle cx="244" cy="162" r="3.5" fill="#1d4ed8"/><text x="244" y="154" font-size="9" text-anchor="middle" fill="#1d4ed8">5.24</text>
+    <circle cx="296" cy="165" r="3.5" fill="#1d4ed8"/>
+    <circle cx="354" cy="190" r="4" fill="#1d4ed8"/><text x="354" y="182" font-size="9" font-weight="700" text-anchor="middle" fill="#1d4ed8">4.73</text>
+
+    <!-- Herbal-A line: PS_W0=5.941 (y=123), Nx_W0=5.095 (y=170), W1=4.645 (y=195), Int=4.570 (y=199), Wm2=4.637 (y=195), Wlast=4.437 (y=206) -->
+    <polyline points="76,123 134,170 192,195 244,199 296,195 354,206" fill="none" stroke="#059669" stroke-width="2.5"/>
+    <circle cx="76" cy="123" r="4" fill="#059669"/><text x="76" y="138" font-size="9" font-weight="700" text-anchor="middle" fill="#059669">5.94</text>
+    <circle cx="134" cy="170" r="3.5" fill="#059669"/>
+    <circle cx="192" cy="195" r="3.5" fill="#059669"/>
+    <circle cx="244" cy="199" r="3.5" fill="#059669"/><text x="244" y="213" font-size="9" text-anchor="middle" fill="#059669">4.57</text>
+    <circle cx="296" cy="195" r="3.5" fill="#059669"/>
+    <circle cx="354" cy="206" r="4" fill="#059669"/><text x="354" y="220" font-size="9" font-weight="700" text-anchor="middle" fill="#059669">4.44</text>
+
+    <!-- Legend -->
+    <line x1="52" y1="264" x2="72" y2="264" stroke="#1d4ed8" stroke-width="2.5"/>
+    <text x="77" y="268" font-size="10" fill="#1e293b">Stars Q20 (n=798, W1→W-2 d=-0.013 NS)</text>
+    <line x1="52" y1="280" x2="72" y2="280" stroke="#059669" stroke-width="2.5"/>
+    <text x="77" y="284" font-size="10" fill="#1e293b">Herbal-A (n=813, rho=-0.010 p=0.490 NS)</text>
+
+    <!-- Raw image summary box -->
+    <rect x="14" y="296" width="377" height="96" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="24" y="314" font-size="10.5" font-weight="700" fill="#0f172a">Raw-Image Layout Audit (Q20 19/23 r=+0.71, HA 13/16)</text>
+    <text x="24" y="331" font-size="10" fill="#334155">• Q20 Indent × W0_len: r=-0.048 (p=0.244 NS) | × Gal: r=-0.042 NS</text>
+    <text x="24" y="347" font-size="10" fill="#334155">• Q20 Width × W0_len: r=+0.025 (p=0.528 NS) | × MeanWL: r=+0.036 NS</text>
+    <text x="24" y="363" font-size="10" fill="#334155">• Q20 ParaStart vs NextLine: Indent p=0.698 NS, Width p=0.787 NS</text>
+    <text x="24" y="379" font-size="10" font-weight="600" fill="#0369a1">→ Boundary steps are structural slots, not margin/width adaptation</text>
+  </g>
+
+  <!-- PANEL B: Exp1104 -->
+  <g transform="translate(452, 84)">
+    <rect width="415" height="404" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="14" y="24" font-size="13.5" font-weight="700" fill="#0f172a">B. Exp1104: @Lz vs @Ls Pure-Consonant Closure</text>
+    <text x="14" y="40" font-size="10.5" fill="#475569">Bench-gallows (p=4.74e-5) + -m + -l ablation · 3 decisive metrics</text>
+
+    <!-- Table header -->
+    <rect x="12" y="54" width="391" height="24" rx="4" fill="#1e293b"/>
+    <text x="20" y="70" font-size="9.5" font-weight="700" fill="#ffffff">Ablation Condition</text>
+    <text x="195" y="70" font-size="9.5" font-weight="700" text-anchor="middle" fill="#ffffff">FBlk z</text>
+    <text x="260" y="70" font-size="9.5" font-weight="700" text-anchor="middle" fill="#ffffff">LOFO AUROC</text>
+    <text x="348" y="70" font-size="9.5" font-weight="700" text-anchor="middle" fill="#ffffff">ZodDecl rho</text>
+
+    <!-- Rows -->
+    <g font-size="9.5">
+      <rect x="12" y="80" width="391" height="26" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="18" y="97" fill="#475569">Ref Exp1101 NoAEOYI</text>
+      <text x="195" y="97" text-anchor="middle" fill="#1d4ed8">+4.29***</text>
+      <text x="260" y="97" text-anchor="middle" fill="#334155">0.412→0.520</text>
+      <text x="348" y="97" text-anchor="middle" font-weight="700" fill="#dc2626">-0.744 (p=.006)</text>
+
+      <rect x="12" y="106" width="391" height="26" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="18" y="123" fill="#0f172a">C1 DropBG+NoM+NoAEOY</text>
+      <text x="195" y="123" text-anchor="middle" fill="#1d4ed8">+2.80**</text>
+      <text x="260" y="123" text-anchor="middle" fill="#334155">0.465→0.488</text>
+      <text x="348" y="123" text-anchor="middle" fill="#64748b">-0.246 (p=.442)</text>
+
+      <rect x="12" y="132" width="391" height="26" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="18" y="149" fill="#0f172a">C2 DropBG+NoM+NoAEOYI</text>
+      <text x="195" y="149" text-anchor="middle" fill="#1d4ed8">+2.98**</text>
+      <text x="260" y="149" text-anchor="middle" fill="#334155">0.463→0.485</text>
+      <text x="348" y="149" text-anchor="middle" fill="#64748b">-0.207 (p=.519)</text>
+
+      <rect x="12" y="158" width="391" height="26" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="18" y="175" fill="#0f172a">C3 +NoFinalL (NoAEOY)</text>
+      <text x="195" y="175" text-anchor="middle" fill="#1d4ed8">+3.49**</text>
+      <text x="260" y="175" text-anchor="middle" fill="#334155">0.459→0.529</text>
+      <text x="348" y="175" text-anchor="middle" fill="#64748b">-0.298 (p=.346)</text>
+
+      <rect x="12" y="184" width="391" height="26" fill="#eff6ff" stroke="#93c5fd"/>
+      <text x="18" y="201" font-weight="700" fill="#0f172a">C4 +NoFinalL (NoAEOYI)</text>
+      <text x="195" y="201" text-anchor="middle" font-weight="700" fill="#1d4ed8">+4.13***</text>
+      <text x="260" y="201" text-anchor="middle" font-weight="700" fill="#1d4ed8">0.454→0.586</text>
+      <text x="348" y="201" text-anchor="middle" font-weight="700" fill="#059669">-0.291 (NS)</text>
+
+      <rect x="12" y="210" width="391" height="26" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="18" y="227" fill="#0f172a">C6 +NoAllL (NoAEOYI)</text>
+      <text x="195" y="227" text-anchor="middle" fill="#1d4ed8">+3.67**</text>
+      <text x="260" y="227" text-anchor="middle" fill="#334155">0.447→0.575</text>
+      <text x="348" y="227" text-anchor="middle" fill="#059669">-0.179 (NS)</text>
+    </g>
+
+    <!-- Positional anatomy bar summary -->
+    <rect x="12" y="250" width="391" height="142" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="22" y="270" font-size="10.5" font-weight="700" fill="#0f172a">Split Closure: Seasonal Signal Collapsed, Weak Tilt Remains</text>
+    <text x="22" y="289" font-size="10" fill="#334155">1. Bench-gallows: @Ls 8/52 (15.4%) vs @Lz 4/295 (1.4%), p=4.74e-5</text>
+    <text x="22" y="306" font-size="10" fill="#334155">2. Raw final -l: @Lz 12.2% vs @Ls 15.4% (p=0.502 NS); internal l higher</text>
+    <text x="22" y="323" font-size="10" fill="#334155">   in @Lz (29.2% vs 15.4%, p=0.043) — NOT -ol/-al suffix leakage</text>
+    <text x="22" y="341" font-size="10" fill="#059669" font-weight="600">3. Solar declination collapses completely (p=0.35–0.58 NS) + Iso NS (z=1.50)</text>
+    <text x="22" y="358" font-size="10" fill="#1d4ed8" font-weight="600">4. Weak folio consonant tilt survives (d: @Ls 37.9% vs @Lz 12.2%, q=.010)</text>
+    <text x="22" y="375" font-size="10" fill="#475569">   with modest LOFO AUROC 0.586 &amp; 0 BH-FDR bigrams (no seasonal meaning)</text>
+  </g>
+
+  <!-- PANEL C: Exp1105 -->
+  <g transform="translate(884, 84)">
+    <rect width="406" height="404" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="14" y="24" font-size="13.5" font-weight="700" fill="#0f172a">C. Exp1105: 4-Lang Optimal Codebooks (0/12 Pass)</text>
+    <text x="14" y="40" font-size="10.5" fill="#475569">Shannon Capacity Deficit + Independent-Affix h2 Wall</text>
+
+    <!-- Entropy comparison bars -->
+    <text x="16" y="64" font-size="10.5" font-weight="700" fill="#0f172a">Word Entropy H(Plain) vs MS 408 Pure-Stem H(Stem)</text>
+    <!-- Scale: 0..12 bits -> 125..380 (255px -> 21.25 px/bit) -->
+    <g font-size="9.5">
+      <text x="16" y="84" font-weight="700" fill="#1d4ed8">MS408 Q20 Stem</text>
+      <rect x="125" y="73" width="140" height="14" rx="3" fill="#1d4ed8"/>
+      <text x="270" y="84" font-weight="700" fill="#1d4ed8">6.58 bits</text>
+
+      <text x="16" y="104" fill="#334155">ShanghanLun ZH</text>
+      <rect x="125" y="93" width="180" height="14" rx="3" fill="#f97316"/>
+      <text x="310" y="104" fill="#c2410c">8.48 (+1.90b)</text>
+
+      <text x="16" y="124" fill="#334155">Shennong ZH</text>
+      <rect x="125" y="113" width="188" height="14" rx="3" fill="#f97316"/>
+      <text x="318" y="124" fill="#c2410c">8.84 (+2.26b)</text>
+
+      <text x="16" y="144" fill="#334155">Old Italian</text>
+      <rect x="125" y="133" width="194" height="14" rx="3" fill="#dc2626"/>
+      <text x="324" y="144" fill="#991b1b">9.12 (+2.55b)</text>
+
+      <text x="16" y="164" fill="#334155">Latin Celsus</text>
+      <rect x="125" y="153" width="216" height="14" rx="3" fill="#dc2626"/>
+      <text x="346" y="164" fill="#991b1b">10.17 (+3.59b)</text>
+    </g>
+
+    <!-- 4x3 Scorecard Matrix -->
+    <text x="16" y="192" font-size="10.5" font-weight="700" fill="#0f172a">7-FP Scorecard Across 4 Languages (MS408 = 7/7)</text>
+    <rect x="14" y="200" width="378" height="22" rx="3" fill="#1e293b"/>
+    <text x="22" y="215" font-size="9" font-weight="700" fill="#ffffff">Language</text>
+    <text x="155" y="215" font-size="9" font-weight="700" text-anchor="middle" fill="#ffffff">Opt1 (FP5 Forced)</text>
+    <text x="260" y="215" font-size="9" font-weight="700" text-anchor="middle" fill="#ffffff">Opt2 (AffixSep)</text>
+    <text x="350" y="215" font-size="9" font-weight="700" text-anchor="middle" fill="#ffffff">Opt2b (K100)</text>
+
+    <g font-size="9">
+      <rect x="14" y="222" width="378" height="24" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="20" y="238" fill="#0f172a">Shanghan ZH</text>
+      <text x="155" y="238" text-anchor="middle" fill="#dc2626">4/7 (F:1,3,7)</text>
+      <text x="260" y="238" text-anchor="middle" fill="#dc2626">4/7 (h2=2.37)</text>
+      <text x="350" y="238" text-anchor="middle" fill="#b45309">5/7 (Dec 59%)</text>
+
+      <rect x="14" y="246" width="378" height="24" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="20" y="262" fill="#0f172a">Shennong ZH</text>
+      <text x="155" y="262" text-anchor="middle" fill="#dc2626">3/7 (F:1,3,6,7)</text>
+      <text x="260" y="262" text-anchor="middle" fill="#dc2626">5/7 (h2=2.38)</text>
+      <text x="350" y="262" text-anchor="middle" fill="#b45309">5/7 (Dec 53%)</text>
+
+      <rect x="14" y="270" width="378" height="24" fill="#ffffff" stroke="#e2e8f0"/>
+      <text x="20" y="286" fill="#0f172a">Old Italian</text>
+      <text x="155" y="286" text-anchor="middle" fill="#dc2626">4/7 (F:1,6,7)</text>
+      <text x="260" y="286" text-anchor="middle" fill="#dc2626">5/7 (h2=2.49)</text>
+      <text x="350" y="286" text-anchor="middle" fill="#b45309">4/7 (Dec 54%)</text>
+
+      <rect x="14" y="294" width="378" height="24" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="20" y="310" fill="#0f172a">Latin Celsus</text>
+      <text x="155" y="310" text-anchor="middle" fill="#dc2626">3/7 (F:1,3,6,7)</text>
+      <text x="260" y="310" text-anchor="middle" fill="#dc2626">5/7 (h2=2.56)</text>
+      <text x="350" y="310" text-anchor="middle" fill="#b45309">6/7 (Dec 40%)</text>
+    </g>
+
+    <!-- Bottom dual-wall takeaway -->
+    <rect x="14" y="328" width="378" height="64" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+    <text x="24" y="346" font-size="10" font-weight="700" fill="#991b1b">Dual Mathematical Wall (0/12 Pass 7/7):</text>
+    <text x="24" y="362" font-size="9.5" fill="#7f1d1d">• Opt1 forces FP5 (h2=1.54–1.83) → breaks FP1 &amp; FP7 (ret=100%)</text>
+    <text x="24" y="378" font-size="9.5" fill="#7f1d1d">• Independent MS408 affix+stem yields h2=2.44–2.68 even at K=50!</text>
+  </g>
+</svg>

@@ -970,6 +970,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1100 = load("exp1100_post_gap_split_vs_reorder_vs_on_the_fly_and_line_end_wordwrap.json")
     r1101 = load("exp1101_lz_vs_ls_pure_consonant_skeleton_and_unit_final_m_audit.json")
     r1102 = load("exp1102_reversible_high_fidelity_encoders_vs_seven_fingerprints.json")
+    r1103 = load("exp1103_raw_image_line_width_indent_and_interior_length_gradient.json")
+    r1104 = load("exp1104_lz_vs_ls_bench_gallows_m_and_l_suffix_closure.json")
+    r1105 = load("exp1105_optimal_reversible_codebooks_4langs_vs_seven_fingerprints.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2872,6 +2875,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1101_lz_vs_ls_no_aeoy_no_m_zodiac_decl_null", "null_control", float(r1101["part1b_pure_consonant_ablation"]["DropCHSH_NoAEOY_NoM_PureCons"]["zodiac_decl_p"])),
         ("exp1101_label_1word_m_vs_prose_interior", "positive_claim", float(r1101["part2_fisher_tests"]["p_Label1w_vs_ProseInterior"])),
         ("exp1101_label_multi_final_m_vs_nonfinal", "positive_claim", float(r1101["part2_fisher_tests"]["p_LabelMultiFinal_vs_NonFinal"])),
+        ("exp1103_herbalA_pure_interior_gradient_null", "null_control", float(r1103["part1_interior_gradient_vs_boundary_steps"]["HerbalA"]["pure_interior_gradient"]["p_spearman_norm_pos"])),
+        ("exp1103_q20_parastart_w0_boundary_step", "positive_claim", float(r1103["part1_interior_gradient_vs_boundary_steps"]["StarsQ20"]["boundary_steps"]["p_ParaStart_W0_vs_Int"])),
+        ("exp1103_q20_wlast_boundary_step", "positive_claim", float(r1103["part1_interior_gradient_vs_boundary_steps"]["StarsQ20"]["boundary_steps"]["p_Wlast_vs_Int"])),
+        ("exp1103_q20_raw_indent_vs_w0_len_null", "null_control", float(r1103["part2_raw_image_width_and_indent"]["StarsQ20"]["correlations"]["indent_vs_w0_len"]["p"])),
+        ("exp1103_q20_raw_width_vs_w0_len_null", "null_control", float(r1103["part2_raw_image_width_and_indent"]["StarsQ20"]["correlations"]["width_vs_w0_len"]["p"])),
+        ("exp1104_bench_gallows_ls_vs_lz", "positive_claim", float(r1104["part1_positional_anatomy"]["p_fisher_bench_gallows_ls_vs_lz"])),
+        ("exp1104_raw_final_l_lz_vs_ls_null", "null_control", float(r1104["part1_positional_anatomy"]["p_fisher_raw_final_l_lz_vs_ls"])),
+        ("exp1104_c4_no_bg_m_finall_folio_block", "positive_claim", float(r1104["part2_complete_ablation_ladder"]["C4_DropCHSHBG_NoM_NoFinalL_NoAEOYI"]["folio_block_perm"]["p_perm"])),
+        ("exp1104_c4_no_bg_m_finall_zodiac_decl_null", "null_control", float(r1104["part2_complete_ablation_ladder"]["C4_DropCHSHBG_NoM_NoFinalL_NoAEOYI"]["zodiac_decl_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:
