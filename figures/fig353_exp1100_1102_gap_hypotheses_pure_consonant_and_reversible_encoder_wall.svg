@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1200" height="440" fill="#fafbfc"/>
+  <text x="600" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1a202c">Fig. 353 (Exp1100-Exp1102 / v15.233.0): Gap Hypotheses Showdown, Pure Consonant Skeleton &amp; Reversible Encoder Wall</text>
+
+  <!-- Panel A: Exp1100 -->
+  <rect x="20" y="48" width="375" height="370" rx="8" fill="#ffffff" stroke="#cbd5e0" stroke-width="1.2"/>
+  <text x="207" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#2d3748">A. Exp1100: Gap Split/Swap Refuted &amp; W0 Rule</text>
+  <text x="35" y="96" font-size="11" font-weight="bold" fill="#c53030">Hyp A (Mid-Word Split): REFUTED</text>
+  <text x="42" y="113" font-size="10.5" fill="#4a5568">Post-&lt;-&gt; StdInit: 99.84% (Herbal-A 100.0%)</text>
+  <text x="42" y="128" font-size="10.5" fill="#4a5568">Post-&lt;-&gt; Left-18: 95.11% vs Int 84.67% (p=1.13e-15)</text>
+  <text x="42" y="143" font-size="10.5" fill="#4a5568">Pre+Post in vocab: 5.05% vs Adj 9.80% (p=2.86e-5)</text>
+
+  <text x="35" y="168" font-size="11" font-weight="bold" fill="#c53030">Hyp B (Local Swap): REFUTED</text>
+  <text x="42" y="185" font-size="10.5" fill="#4a5568">rho(Pre,Post)=+0.1243 (pos, like Adj +0.1984)</text>
+  <text x="42" y="200" font-size="10.5" fill="#4a5568">Gap lines shorter: 4.737 vs 5.039 (paired -0.123c)</text>
+
+  <text x="35" y="226" font-size="11" font-weight="bold" fill="#2b6cb0">Hyp C (Line-Autonomous Length Control):</text>
+  <!-- Bar chart: Wlast, Int, NextW0, ParaStartW0 -->
+  <text x="40" y="256" font-size="10" fill="#2d3748">Wlast (4.68c)</text>
+  <rect x="135" y="245" width="150" height="14" fill="#ed8936" rx="2"/>
+  <text x="291" y="256" font-size="10" fill="#c05621">-0.27c***</text>
+
+  <text x="40" y="280" font-size="10" fill="#2d3748">Interior (4.95c)</text>
+  <rect x="135" y="269" width="160" height="14" fill="#a0aec0" rx="2"/>
+  <text x="301" y="280" font-size="10" fill="#4a5568">Ref</text>
+
+  <text x="40" y="304" font-size="10" fill="#2d3748">NextW0 (5.38c)</text>
+  <rect x="135" y="293" width="174" height="14" fill="#4299e1" rx="2"/>
+  <text x="315" y="304" font-size="10" fill="#2b6cb0">+0.44c***</text>
+
+  <text x="40" y="328" font-size="10" fill="#2d3748">ParaW0 (6.01c)</text>
+  <rect x="135" y="317" width="194" height="14" fill="#2b6cb0" rx="2"/>
+  <text x="335" y="328" font-size="10" fill="#1a365d">+1.06c***</text>
+
+  <text x="35" y="356" font-size="10" fill="#4a5568">ParaStart_W0 (no prior line!) is EVEN LONGER</text>
+  <text x="35" y="371" font-size="10" fill="#4a5568">than NextW0 -&gt; long W0 is a line-initial rule,</text>
+  <text x="35" y="386" font-size="10" fill="#4a5568">while Wlast shortens (-0.27c vs SimWrap +0.06c).</text>
+
+  <!-- Panel B: Exp1101 -->
+  <rect x="412" y="48" width="375" height="370" rx="8" fill="#ffffff" stroke="#cbd5e0" stroke-width="1.2"/>
+  <text x="599" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#2d3748">B. Exp1101: Pure Consonant &amp; Unit-Final -m</text>
+  <text x="427" y="96" font-size="11" font-weight="bold" fill="#2f855a">@Lz vs @Ls Pure Consonant Ablation (FBlk z / Zod rho)</text>
+
+  <text x="430" y="120" font-size="10" fill="#2d3748">NoAE (DropCHSH)</text>
+  <rect x="555" y="109" width="130" height="13" fill="#38a169" rx="2"/>
+  <text x="691" y="120" font-size="10" fill="#22543d">z=+4.12 rho=-.765</text>
+
+  <text x="430" y="142" font-size="10" fill="#2d3748">NoAEOY (PureCons)</text>
+  <rect x="555" y="131" width="115" height="13" fill="#38a169" rx="2"/>
+  <text x="676" y="142" font-size="10" fill="#22543d">z=+3.64 rho=-.660</text>
+
+  <text x="430" y="164" font-size="10" fill="#2d3748">NoAEOYI (Strict)</text>
+  <rect x="555" y="153" width="136" height="13" fill="#2f855a" rx="2"/>
+  <text x="697" y="164" font-size="10" fill="#22543d">z=+4.29 rho=-.744</text>
+
+  <text x="430" y="186" font-size="10" fill="#2d3748">NoAEOY + No -m</text>
+  <rect x="555" y="175" width="103" height="13" fill="#d69e2e" rx="2"/>
+  <text x="664" y="186" font-size="10" fill="#975a16">z=+3.26 rho=-.46 NS</text>
+
+  <text x="427" y="218" font-size="11" font-weight="bold" fill="#2b6cb0">Cross-Sectional -m Ending Rate (%)</text>
+  <text x="430" y="242" font-size="10" fill="#2d3748">Q20 Wlast (23.2%)</text>
+  <rect x="555" y="231" width="185" height="13" fill="#3182ce" rx="2"/>
+
+  <text x="430" y="264" font-size="10" fill="#2d3748">Label MultiEnd (11.0%)</text>
+  <rect x="555" y="253" width="88" height="13" fill="#4299e1" rx="2"/>
+
+  <text x="430" y="286" font-size="10" fill="#2d3748">@Lz/&amp;Lz/@Lf 1w (~8.7%)</text>
+  <rect x="555" y="275" width="70" height="13" fill="#63b3ed" rx="2"/>
+
+  <text x="430" y="308" font-size="10" fill="#2d3748">Label ALL 1w (5.3%)</text>
+  <rect x="555" y="297" width="42" height="13" fill="#90cdf4" rx="2"/>
+
+  <text x="430" y="330" font-size="10" fill="#2d3748">Prose Interior (0.94%)</text>
+  <rect x="555" y="319" width="8" height="13" fill="#a0aec0" rx="2"/>
+
+  <text x="430" y="352" font-size="10" fill="#2d3748">@Ls 1-word (0.00%)</text>
+  <rect x="555" y="341" width="2" height="13" fill="#e53e3e" rx="2"/>
+
+  <text x="427" y="382" font-size="10" fill="#4a5568">BH chars: @Ls c,h vs @Lz l,m (o,y NS). -m marks</text>
+  <text x="427" y="397" font-size="10" fill="#4a5568">unit-final slots in Q20/Lz/Lf, absent in @Ls (0/67).</text>
+
+  <!-- Panel C: Exp1102 -->
+  <rect x="804" y="48" width="376" height="370" rx="8" fill="#ffffff" stroke="#cbd5e0" stroke-width="1.2"/>
+  <text x="992" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#2d3748">C. Exp1102: Reversible Encoders vs 7 FPs</text>
+  <text x="819" y="96" font-size="11" font-weight="bold" fill="#c53030">0/8 Reversible Encoders Clear 7/7 (ALL Fail FP5!)</text>
+
+  <!-- Horizontal h2 comparison bars (threshold h2 <= 1.85 dashed line) -->
+  <text x="822" y="122" font-size="10" font-weight="bold" fill="#2f855a">MS408 Real (7/7)</text>
+  <rect x="955" y="111" width="95" height="14" fill="#38a169" rx="2"/>
+  <text x="1056" y="122" font-size="10" fill="#22543d">h2=1.76</text>
+
+  <text x="822" y="152" font-size="10" fill="#2d3748">Ital Rev4 (6/7, 88%)</text>
+  <rect x="955" y="141" width="135" height="14" fill="#e53e3e" rx="2"/>
+  <text x="1096" y="152" font-size="10" fill="#9b2c2c">h2=2.50</text>
+
+  <text x="822" y="182" font-size="10" fill="#2d3748">Ital Rev3 (5/7, 93%)</text>
+  <rect x="955" y="171" width="135" height="14" fill="#e53e3e" rx="2"/>
+  <text x="1096" y="182" font-size="10" fill="#9b2c2c">h2=2.50</text>
+
+  <text x="822" y="212" font-size="10" fill="#2d3748">Lat Rev4 (4/7, 81%)</text>
+  <rect x="955" y="201" width="133" height="14" fill="#e53e3e" rx="2"/>
+  <text x="1094" y="212" font-size="10" fill="#9b2c2c">h2=2.47</text>
+
+  <text x="822" y="242" font-size="10" fill="#2d3748">Ital Rev1 (5/7, 100%)</text>
+  <rect x="955" y="231" width="146" height="14" fill="#c53030" rx="2"/>
+  <text x="1107" y="242" font-size="10" fill="#9b2c2c">h2=2.71</text>
+
+  <text x="822" y="272" font-size="10" fill="#2d3748">Lat Rev1 (5/7, 100%)</text>
+  <rect x="955" y="261" width="154" height="14" fill="#c53030" rx="2"/>
+  <text x="1115" y="272" font-size="10" fill="#9b2c2c">h2=2.85</text>
+
+  <text x="822" y="302" font-size="10" fill="#2d3748">Rev2 Volv (3/7, 100%)</text>
+  <rect x="955" y="291" width="179" height="14" fill="#9b2c2c" rx="2"/>
+  <text x="1140" y="302" font-size="10" fill="#742a2a">3.31</text>
+
+  <!-- Threshold line at h2=1.85 -> x = 955 + 1.85*54 = 1055 -->
+  <line x1="1055" y1="105" x2="1055" y2="318" stroke="#2f855a" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="1055" y="330" text-anchor="middle" font-size="9.5" fill="#2f855a">FP5 max h2=1.85</text>
+
+  <text x="819" y="356" font-size="10" fill="#4a5568">Preserving &gt;=80% plaintext lexicon inside short</text>
+  <text x="819" y="371" font-size="10" fill="#4a5568">5.3-char words forces h2 &gt;= 2.47 (vs MS408 1.76)</text>
+  <text x="819" y="386" font-size="10" fill="#4a5568">or bloats length to 7.3-9.0c (Rev1) -&gt; FP5 wall.</text>
+</svg>

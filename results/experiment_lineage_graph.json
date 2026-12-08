@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1099,
-  "n_edges": 1657,
+  "n_nodes": 1102,
+  "n_edges": 1661,
   "status_counts": {
     "refuted": 48,
-    "supported": 947,
+    "supported": 950,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1273,
+    "derived_from": 1277,
     "refutes": 25,
     "synthesizes": 294,
     "narrows": 65
@@ -37464,6 +37464,11 @@
           "exp_id": "Exp1097",
           "exp_num": 1097,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1102",
+          "exp_num": 1102,
+          "relation": "derived_from"
         }
       ]
     },
@@ -37517,7 +37522,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1102",
+          "exp_num": 1102,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1098",
@@ -37545,7 +37556,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1101",
+          "exp_num": 1101,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1099",
@@ -37567,6 +37584,87 @@
           "exp_id": "Exp1096",
           "exp_num": 1096,
           "relation": "refutes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1100",
+          "exp_num": 1100,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1100",
+      "exp_num": 1100,
+      "title": "Post-WordWrap Showdown: Hyp A (Split) vs Hyp B (Swap) vs Hyp C (On-the-Fly & Normal Wlast->NextW0 Audit)",
+      "headline": "Exp1100 (Layer-4 Direct Decision — Post-Refutation Showdown of the 3 Remaining Hypotheses for Pre-<-> Shortening + Normal Line-End Wlast -> NextW0 Word-Wrap Audit)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "figure": "Fig. 353",
+      "script": "src/exp1100_post_gap_split_vs_reorder_vs_on_the_fly_and_line_end_wordwrap.py",
+      "parents": [
+        {
+          "exp_id": "Exp1099",
+          "exp_num": 1099,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1101",
+      "exp_num": 1101,
+      "title": "Pure Consonant Skeleton (NoAEOY/NoAEOYI) Dissection of @Lz vs @Ls & Cross-Sectional `-m` Unit-Final Audit",
+      "headline": "Exp1101 (Layer-4 Deep Dissection — `@Lz` vs `@Ls` Pure Consonant Skeleton `NoAEOY` / `NoAEOYI` Driver Decomposition & Cross-Sectional `-m` Unit-Final vs Physical-Line-End Audit)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (4/4)",
+      "figure": "Fig. 353",
+      "script": "src/exp1101_lz_vs_ls_pure_consonant_skeleton_and_unit_final_m_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1098",
+          "exp_num": 1098,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1102",
+      "exp_num": 1102,
+      "title": "Reversible & Quasi-Reversible (80%-100%) Plaintext-Preserving Encoders vs 7 Hard Fingerprints",
+      "headline": "Exp1102 (Layer-4 Decisive Structural Feasibility — Can ANY Reversible / Quasi-Reversible Plaintext-Preserving Encoder [Decoding Recovery >= 80%-100%] Clear the 7 Hard Fingerprints?)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 353",
+      "script": "src/exp1102_reversible_high_fidelity_encoders_vs_seven_fingerprints.py",
+      "parents": [
+        {
+          "exp_id": "Exp1095",
+          "exp_num": 1095,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1097",
+          "exp_num": 1097,
+          "relation": "derived_from"
         }
       ],
       "children": []
@@ -52478,12 +52576,48 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1095",
+      "target": "Exp1102",
+      "source_num": 1095,
+      "target_num": 1102,
+      "relation": "derived_from",
+      "note": "Cited in Exp1102 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1096",
       "target": "Exp1099",
       "source_num": 1096,
       "target_num": 1099,
       "relation": "refutes",
       "note": "[Simple Greedy Word-Wrap Refutation at <-> Barriers] Pure greedy word-wrap on the exact Herbal-A gap template (MS408, Latin, Old Italian) predicts massive Post-<-> overflow lengthening (+0.532c to +1.043c, p<=5.88e-25), near-zero Pre-<-> shortening (-0.036c NS), zero cap-length correlation (r=-0.001), and zero RegAtt deficit (-0.68pp); Real MS408 shows the opposite on 4/4 predictions (Full Pre -0.583c p=3.46e-16, Post -0.087c p=0.111 NS; Herbal-A Pre -0.278c p=1.66e-3, Post +0.188c p=0.091 NS), refuting simple verbatim word-wrap",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1097",
+      "target": "Exp1102",
+      "source_num": 1097,
+      "target_num": 1102,
+      "relation": "derived_from",
+      "note": "[Reversible & Quasi-Reversible 80-100% Plaintext Encoders vs 7 Hard Fingerprints] 0/8 reversible/quasi-reversible encoders (SyllableSlot 100%, Polyalphabetic Volvelle 100%, Lexical 1-to-1 Homophonic Affix 85-93%, Quasi-Rev Top1500 81-88% on Old Italian & Latin) clear 7/7 (max 6/7 Ital_Rev4); ALL 8/8 structurally fail FP5 (h2<=1.85 & len 4.5-6.2 & std<=2.2) because preserving >=80% plaintext lexicon forces h2>=2.47 (vs MS408 1.76) or bloats word length to 7.35-9.03c",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1098",
+      "target": "Exp1101",
+      "source_num": 1098,
+      "target_num": 1101,
+      "relation": "derived_from",
+      "note": "[Pure Consonant Skeleton NoAEOY/NoAEOYI Dissection of @Lz vs @Ls & Cross-Sectional -m Unit-Final Audit] All 4 BH-FDR residual chars after Drop_CHSH_NoAE are pure consonants (@Ls c,h vs @Lz l,m; o,y NS). Stripping a/e/o/y (and i) preserves @Lz vs @Ls separation (NoAEOYI FBlk z=+4.29 p=0.0008, ZodDecl rho=-0.744 p=0.006), while removing -m collapses ZodDecl to NS (rho=-0.460 p=0.133) leaving pure consonant l/r vs c/h/t (FBlk z=+3.26). Cross-sectionally, -m marks unit-final slots in labels (1-word 5.31% vs interior 0.94% p=4.74e-17; multi-final 11.02% vs non-final 2.41% p=2.85e-3) with strong section dependence (Q20 23.18%, @Lz/@Lf ~8.7% vs @Ls 0/67=0.0%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1099",
+      "target": "Exp1100",
+      "source_num": 1099,
+      "target_num": 1100,
+      "relation": "derived_from",
+      "note": "[Post-WordWrap 3-Hypothesis Showdown & Normal Wlast->NextW0 Audit] Refutes Hyp A (mid-word split: Post-<-> StdInit=99.84%, Left-18=95.11% vs Int 84.67% p=1.13e-15, Pre+Post in vocab 5.05% vs Adj 9.80% p=2.86e-5) and Hyp B (local swap: rho(Pre,Post)=+0.1243 positive, gap lines shorter overall 4.737 vs 5.039); on normal line breaks, ParaStart_W0 (no prior line!) is even longer (6.009c +1.061c p=2.65e-17) than NextW0 (5.383c) while Wlast shortens (-0.268c p=2.65e-21 vs SimWrap +0.058c NS), confirming line-initial rule + on-the-fly line-end shortening",
       "evidence_source": "curated"
     }
   ]

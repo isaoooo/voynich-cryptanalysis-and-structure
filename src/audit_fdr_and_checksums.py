@@ -967,6 +967,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1097 = load("exp1097_seven_fp_minimal_sufficient_spec_and_plaintext_information_survival.json")
     r1098 = load("exp1098_lz_vs_ls_ch_sh_exclusion_and_amp_lz_m_end_position_audit.json")
     r1099 = load("exp1099_pre_and_post_gap_wordwrap_simulation_showdown.json")
+    r1100 = load("exp1100_post_gap_split_vs_reorder_vs_on_the_fly_and_line_end_wordwrap.json")
+    r1101 = load("exp1101_lz_vs_ls_pure_consonant_skeleton_and_unit_final_m_audit.json")
+    r1102 = load("exp1102_reversible_high_fidelity_encoders_vs_seven_fingerprints.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2860,6 +2863,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1099_real_full_pre_gap_shortening", "positive_claim", float(r1099["part1_real_ms408_positions"]["full_ivtff"]["p_mw_pre_vs_int"])),
         ("exp1099_real_full_post_gap_overflow_null", "null_control", float(r1099["part1_real_ms408_positions"]["full_ivtff"]["p_mw_post_vs_int"])),
         ("exp1099_sim_wordwrap_ms408_post_overflow", "positive_claim", float(r1099["part2_greedy_wordwrap_simulations"]["Sim_WordWrap_MS408_HerbalA"]["p_mw_post_vs_int"])),
+        ("exp1100_post_gap_left18_vs_int", "positive_claim", float(r1100["real_ms408"]["Full_IVTFF"]["hyp_a_split"]["p_left18_vs_int"])),
+        ("exp1100_concat_pre_post_vs_adj_refutes_split", "positive_claim", float(r1100["real_ms408"]["Full_IVTFF"]["hyp_a_split"]["p_concat_vs_adj_all"])),
+        ("exp1100_normal_wlast_shortening_vs_int", "positive_claim", float(r1100["real_ms408"]["Full_IVTFF"]["hyp_c_normal_line_end"]["p_mw_wlast_vs_int"])),
+        ("exp1100_para_start_w0_long_rule_vs_int", "positive_claim", float(r1100["real_ms408"]["Full_IVTFF"]["hyp_c_normal_line_end"]["p_mw_para_start_w0_vs_int"])),
+        ("exp1101_lz_vs_ls_no_aeoy_pure_cons_folio_block", "positive_claim", float(r1101["part1b_pure_consonant_ablation"]["DropCHSH_NoAEOY_PureCons"]["folio_block_perm"]["p_perm"])),
+        ("exp1101_lz_vs_ls_no_aeoyi_strict_cons_zodiac_decl", "positive_claim", float(r1101["part1b_pure_consonant_ablation"]["DropCHSH_NoAEOYI_StrictCons"]["zodiac_decl_p"])),
+        ("exp1101_lz_vs_ls_no_aeoy_no_m_zodiac_decl_null", "null_control", float(r1101["part1b_pure_consonant_ablation"]["DropCHSH_NoAEOY_NoM_PureCons"]["zodiac_decl_p"])),
+        ("exp1101_label_1word_m_vs_prose_interior", "positive_claim", float(r1101["part2_fisher_tests"]["p_Label1w_vs_ProseInterior"])),
+        ("exp1101_label_multi_final_m_vs_nonfinal", "positive_claim", float(r1101["part2_fisher_tests"]["p_LabelMultiFinal_vs_NonFinal"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

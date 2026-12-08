@@ -1,0 +1,336 @@
+{
+  "experiment": "Exp1102",
+  "title": "Reversible & Quasi-Reversible (80%-100%) Plaintext-Preserving Encoders vs 7 Hard Fingerprints",
+  "results": {
+    "MS408_StarsQ20_Real": {
+      "scorecard": {
+        "score_out_of_7": 7,
+        "flags": "PPPPPPP",
+        "metrics": {
+          "fp1_stZ": 0.46,
+          "fp1_afZ": 1.68,
+          "fp1_jmp": 1.1,
+          "fp2_rho": 0.015,
+          "fp2_p": 0.8071,
+          "fp3_c2": 1.79,
+          "fp4_resZ": -1.18,
+          "fp4_p": 0.907,
+          "fp5_h2": 1.765,
+          "fp5_len": 5.27,
+          "fp5_std": 1.8,
+          "fp6_rv_exc": 0.394,
+          "fp6_bif_exc": 0.294,
+          "fp7_wlast_m_pct": 27.48,
+          "fp7_int_m_pct": 0.6,
+          "fp7_mi_ret_pct": 0.0
+        }
+      },
+      "exact_decode_pct": null,
+      "info_survival": null
+    },
+    "Ital_Rev1_SyllableSlot_NullAffix": {
+      "scorecard": {
+        "score_out_of_7": 5,
+        "flags": "FPPPFPP",
+        "metrics": {
+          "fp1_stZ": -0.11,
+          "fp1_afZ": 2.45,
+          "fp1_jmp": 4.28,
+          "fp2_rho": 0.049,
+          "fp2_p": 0.435,
+          "fp3_c2": 1.47,
+          "fp4_resZ": -0.49,
+          "fp4_p": 0.6478,
+          "fp5_h2": 2.712,
+          "fp5_len": 7.35,
+          "fp5_std": 2.87,
+          "fp6_rv_exc": 0.141,
+          "fp6_bif_exc": 0.94,
+          "fp7_wlast_m_pct": 24.31,
+          "fp7_int_m_pct": 0.0,
+          "fp7_mi_ret_pct": 0.0
+        }
+      },
+      "exact_decode_pct": 100.0,
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 9.124,
+        "h_cipher_bits": 12.556,
+        "mi_raw_bits": 9.121,
+        "mi_excess_bits": 0.751,
+        "info_survival_raw_pct": 99.96,
+        "info_survival_excess_pct": 8.23,
+        "mean_collision_types_per_cipher": 1.0,
+        "tok_weighted_collision": 1.0,
+        "bayes_word_recovery_pct": 99.87,
+        "bayes_content_recovery_pct": 99.89
+      }
+    },
+    "Ital_Rev2_PolyalphabeticVolvelle": {
+      "scorecard": {
+        "score_out_of_7": 3,
+        "flags": "FPFPFPF",
+        "metrics": {
+          "fp1_stZ": 0.36,
+          "fp1_afZ": 0.5,
+          "fp1_jmp": 15.44,
+          "fp2_rho": 0.004,
+          "fp2_p": 0.9483,
+          "fp3_c2": 6.27,
+          "fp4_resZ": -0.45,
+          "fp4_p": 0.6611,
+          "fp5_h2": 3.313,
+          "fp5_len": 3.92,
+          "fp5_std": 2.24,
+          "fp6_rv_exc": 0.085,
+          "fp6_bif_exc": 1.073,
+          "fp7_wlast_m_pct": 24.7,
+          "fp7_int_m_pct": 0.0,
+          "fp7_mi_ret_pct": 44.5
+        }
+      },
+      "exact_decode_pct": 100.0,
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 9.124,
+        "h_cipher_bits": 10.759,
+        "mi_raw_bits": 8.954,
+        "mi_excess_bits": 2.271,
+        "info_survival_raw_pct": 98.14,
+        "info_survival_excess_pct": 24.89,
+        "mean_collision_types_per_cipher": 1.02,
+        "tok_weighted_collision": 1.4,
+        "bayes_word_recovery_pct": 95.33,
+        "bayes_content_recovery_pct": 97.38
+      }
+    },
+    "Ital_Rev3_Lexical1to1_HomophonicAffix": {
+      "scorecard": {
+        "score_out_of_7": 5,
+        "flags": "FPPPFPP",
+        "metrics": {
+          "fp1_stZ": 0.36,
+          "fp1_afZ": 2.53,
+          "fp1_jmp": 5.06,
+          "fp2_rho": -0.1,
+          "fp2_p": 0.1094,
+          "fp3_c2": 1.54,
+          "fp4_resZ": -1.03,
+          "fp4_p": 0.8605,
+          "fp5_h2": 2.504,
+          "fp5_len": 5.39,
+          "fp5_std": 2.23,
+          "fp6_rv_exc": 0.093,
+          "fp6_bif_exc": 0.799,
+          "fp7_wlast_m_pct": 27.21,
+          "fp7_int_m_pct": 0.0,
+          "fp7_mi_ret_pct": 1.8
+        }
+      },
+      "exact_decode_pct": 92.72,
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 9.124,
+        "h_cipher_bits": 12.14,
+        "mi_raw_bits": 8.701,
+        "mi_excess_bits": 0.729,
+        "info_survival_raw_pct": 95.37,
+        "info_survival_excess_pct": 7.99,
+        "mean_collision_types_per_cipher": 1.13,
+        "tok_weighted_collision": 3.89,
+        "bayes_word_recovery_pct": 90.79,
+        "bayes_content_recovery_pct": 87.51
+      }
+    },
+    "Ital_Rev4_QuasiRev_Top1500_Homophonic": {
+      "scorecard": {
+        "score_out_of_7": 6,
+        "flags": "PPPPFPP",
+        "metrics": {
+          "fp1_stZ": 0.47,
+          "fp1_afZ": 2.36,
+          "fp1_jmp": 2.08,
+          "fp2_rho": -0.084,
+          "fp2_p": 0.1796,
+          "fp3_c2": 1.44,
+          "fp4_resZ": -0.47,
+          "fp4_p": 0.6346,
+          "fp5_h2": 2.496,
+          "fp5_len": 5.61,
+          "fp5_std": 2.21,
+          "fp6_rv_exc": 0.149,
+          "fp6_bif_exc": 0.96,
+          "fp7_wlast_m_pct": 23.91,
+          "fp7_int_m_pct": 0.0,
+          "fp7_mi_ret_pct": 2.7
+        }
+      },
+      "exact_decode_pct": 88.07,
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 9.124,
+        "h_cipher_bits": 12.414,
+        "mi_raw_bits": 9.01,
+        "mi_excess_bits": 0.78,
+        "info_survival_raw_pct": 98.75,
+        "info_survival_excess_pct": 8.55,
+        "mean_collision_types_per_cipher": 1.06,
+        "tok_weighted_collision": 1.15,
+        "bayes_word_recovery_pct": 95.51,
+        "bayes_content_recovery_pct": 94.53
+      }
+    },
+    "Lat_Rev1_SyllableSlot_NullAffix": {
+      "scorecard": {
+        "score_out_of_7": 5,
+        "flags": "FPPPFPP",
+        "metrics": {
+          "fp1_stZ": 0.49,
+          "fp1_afZ": 2.27,
+          "fp1_jmp": 6.97,
+          "fp2_rho": 0.043,
+          "fp2_p": 0.4982,
+          "fp3_c2": 2.42,
+          "fp4_resZ": 0.58,
+          "fp4_p": 0.2658,
+          "fp5_h2": 2.855,
+          "fp5_len": 9.03,
+          "fp5_std": 3.22,
+          "fp6_rv_exc": 0.198,
+          "fp6_bif_exc": 0.864,
+          "fp7_wlast_m_pct": 27.34,
+          "fp7_int_m_pct": 0.0,
+          "fp7_mi_ret_pct": 2.9
+        }
+      },
+      "exact_decode_pct": 100.0,
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 10.165,
+        "h_cipher_bits": 12.911,
+        "mi_raw_bits": 10.164,
+        "mi_excess_bits": 0.413,
+        "info_survival_raw_pct": 99.99,
+        "info_survival_excess_pct": 4.06,
+        "mean_collision_types_per_cipher": 1.0,
+        "tok_weighted_collision": 1.0,
+        "bayes_word_recovery_pct": 99.96,
+        "bayes_content_recovery_pct": 99.97
+      }
+    },
+    "Lat_Rev2_PolyalphabeticVolvelle": {
+      "scorecard": {
+        "score_out_of_7": 3,
+        "flags": "FPFPFFP",
+        "metrics": {
+          "fp1_stZ": 0.41,
+          "fp1_afZ": 0.23,
+          "fp1_jmp": 18.43,
+          "fp2_rho": 0.087,
+          "fp2_p": 0.1653,
+          "fp3_c2": 7.84,
+          "fp4_resZ": -0.11,
+          "fp4_p": 0.5349,
+          "fp5_h2": 3.309,
+          "fp5_len": 5.69,
+          "fp5_std": 2.66,
+          "fp6_rv_exc": -0.008,
+          "fp6_bif_exc": 1.151,
+          "fp7_wlast_m_pct": 26.02,
+          "fp7_int_m_pct": 0.0,
+          "fp7_mi_ret_pct": 11.9
+        }
+      },
+      "exact_decode_pct": 100.0,
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 10.165,
+        "h_cipher_bits": 11.591,
+        "mi_raw_bits": 10.163,
+        "mi_excess_bits": 1.712,
+        "info_survival_raw_pct": 99.98,
+        "info_survival_excess_pct": 16.84,
+        "mean_collision_types_per_cipher": 1.0,
+        "tok_weighted_collision": 1.0,
+        "bayes_word_recovery_pct": 99.92,
+        "bayes_content_recovery_pct": 99.89
+      }
+    },
+    "Lat_Rev3_Lexical1to1_HomophonicAffix": {
+      "scorecard": {
+        "score_out_of_7": 4,
+        "flags": "FPPFFPP",
+        "metrics": {
+          "fp1_stZ": 0.4,
+          "fp1_afZ": 2.52,
+          "fp1_jmp": 5.6,
+          "fp2_rho": -0.011,
+          "fp2_p": 0.8587,
+          "fp3_c2": 2.34,
+          "fp4_resZ": 4.24,
+          "fp4_p": 0.0033,
+          "fp5_h2": 2.496,
+          "fp5_len": 5.57,
+          "fp5_std": 2.26,
+          "fp6_rv_exc": 0.105,
+          "fp6_bif_exc": 0.922,
+          "fp7_wlast_m_pct": 24.17,
+          "fp7_int_m_pct": 0.0,
+          "fp7_mi_ret_pct": 0.0
+        }
+      },
+      "exact_decode_pct": 85.16,
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 10.165,
+        "h_cipher_bits": 12.092,
+        "mi_raw_bits": 9.388,
+        "mi_excess_bits": 0.435,
+        "info_survival_raw_pct": 92.35,
+        "info_survival_excess_pct": 4.27,
+        "mean_collision_types_per_cipher": 1.22,
+        "tok_weighted_collision": 8.77,
+        "bayes_word_recovery_pct": 84.59,
+        "bayes_content_recovery_pct": 80.79
+      }
+    },
+    "Lat_Rev4_QuasiRev_Top1500_Homophonic": {
+      "scorecard": {
+        "score_out_of_7": 4,
+        "flags": "FPPFFPP",
+        "metrics": {
+          "fp1_stZ": 0.54,
+          "fp1_afZ": 2.59,
+          "fp1_jmp": 3.86,
+          "fp2_rho": -0.05,
+          "fp2_p": 0.4292,
+          "fp3_c2": 1.89,
+          "fp4_resZ": 3.63,
+          "fp4_p": 0.0033,
+          "fp5_h2": 2.472,
+          "fp5_len": 6.08,
+          "fp5_std": 2.18,
+          "fp6_rv_exc": 0.144,
+          "fp6_bif_exc": 0.639,
+          "fp7_wlast_m_pct": 23.78,
+          "fp7_int_m_pct": 0.0,
+          "fp7_mi_ret_pct": 0.0
+        }
+      },
+      "exact_decode_pct": 80.51,
+      "info_survival": {
+        "n_tokens": 10291,
+        "h_plain_bits": 10.165,
+        "h_cipher_bits": 12.718,
+        "mi_raw_bits": 9.996,
+        "mi_excess_bits": 0.437,
+        "info_survival_raw_pct": 98.33,
+        "info_survival_excess_pct": 4.29,
+        "mean_collision_types_per_cipher": 1.09,
+        "tok_weighted_collision": 1.23,
+        "bayes_word_recovery_pct": 93.15,
+        "bayes_content_recovery_pct": 91.83
+      }
+    }
+  }
+}
