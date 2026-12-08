@@ -943,6 +943,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1073 = load("exp1073_herbalA_left18_4p_bifolium_prefix_anatomy_pharma_transfer_and_visual16d.json")
     r1074 = load("exp1074_stars_q20_bifolium_4p_vs_same_leaf_2p_zodiac_vs_starsmode_vs_all86d.json")
     r1075 = load("exp1075_stars_post_36affix_residual_stems_localization_vs_celsus_and_rare_mi.json")
+    r1076 = load("exp1076_codex_wide_rare_c2_c35_single_leaf_burstiness_raw_vs_stem_and_controls.json")
+    r1077 = load("exp1077_stars_q20_b5_discordant_sheet_and_rv_boundary_ar1_vs_leaf_anchor.json")
+    r1078 = load("exp1078_herbalA_cho_null_vs_y_da_prefix_stem_binding_slot_and_interior_lock.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2781,6 +2784,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1075_stars_lt_celsus_matchedN_c2_single_leaf_excl_fisher", "positive_claim", float(r1075["part_b_rare_stem_leaf_mi_gap"]["fisher_p_stars_lt_celsus_matchedN_c2_excl"])),
         ("exp1075_stars_lt_celsus_full_c2_single_leaf_excl_fisher", "positive_claim", float(r1075["part_b_rare_stem_leaf_mi_gap"]["fisher_p_stars_lt_celsus_full_c2_excl"])),
         ("exp1075_celsus_top_post36affix_stem_perm", "positive_claim", float(r1075["part_a_per_stem_residual_localization"]["Latin_Celsus"]["top10_residual_stems"][0]["p_perm"])),
+        ("exp1076_raw_stars_lt_celsus_c2_fisher", "positive_claim", float(r1076["direct_fisher_tests"]["fisher_raw_stars_lt_celsus_c2"])),
+        ("exp1076_raw_stars_vs_italian_c2_null", "null_control", float(r1076["direct_fisher_tests"]["fisher_raw_stars_lt_italian_c2"])),
+        ("exp1077_q20_all86d_2p_boundary_gt_distant_signflip", "positive_claim", float(r1077["part_a_boundary_ar1_vs_leaf_anchor"]["All_86D"]["p_exact_signflip_2p_boundary_gt_distant"])),
+        ("exp1077_q20_left18_2p_boundary_gt_distant_signflip", "positive_claim", float(r1077["part_a_boundary_ar1_vs_leaf_anchor"]["Left_18"]["p_exact_signflip_2p_boundary_gt_distant"])),
+        ("exp1077_q20_all86d_distant_sameleaf_vs_bg_null", "null_control", float(r1077["part_a_boundary_ar1_vs_leaf_anchor"]["All_86D"]["p_exact_signflip_distant_gt_bg"])),
+        ("exp1078_herbalA_no_p0_w0_interior_pc1_bif_perm", "positive_claim", float(r1078["part_a_interior_lock_regimes"]["No_P0_No_W0_Interior"]["pc1_vd_post_5conf"]["within_quire_bifolium_perm_p"])),
+        ("exp1078_herbalA_strict_interior_cho_bif_perm", "positive_claim", float(r1078["part_a_interior_lock_regimes"]["Strict_Interior_No_Wlast"]["key_4_prefixes_post_5conf"]["cho"]["p_bif_in_q"])),
+        ("exp1078_herbalA_shared_stem_interior_ratio_bif_perm", "positive_claim", float(r1078["part_b_slot_and_allomorphy"]["shared_stem_interior_ratio_vd"]["within_quire_bifolium_perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

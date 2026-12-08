@@ -1,0 +1,1057 @@
+{
+  "experiment": "Exp1076",
+  "title": "Codex-Wide c=2 & c=3..5 Rare-Word Single-Leaf Burstiness (Raw vs Stem, Same-Para vs Cross-Para, 100x Matched-N CI & Controls)",
+  "stars_template": {
+    "n_leaves": 11,
+    "n_paras": 277,
+    "n_tokens": 10291,
+    "target_n_rare_raw": 6735,
+    "target_n_rare_stem": 2533,
+    "optional_local_corpora_used": [
+      "Ancient_Greek_UD",
+      "Classical_Chinese_UD"
+    ]
+  },
+  "ms408_sections": {
+    "Stars_Q20": {
+      "raw_word_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 6735,
+        "rare_token_share": 0.6545,
+        "c2_n_types": 357,
+        "c2_same_leaf_cnt": 59,
+        "c2_same_para_cnt": 5,
+        "c2_diff_para_same_leaf_cnt": 54,
+        "c2_same_leaf_rate": 0.1653,
+        "c2_null_same_leaf_rate": 0.0918,
+        "c2_same_leaf_enrichment": 1.799,
+        "c2_same_para_rate": 0.014,
+        "c2_same_para_enrichment": 2.436,
+        "c2_diff_para_same_leaf_rate": 0.1513,
+        "c2_diff_para_same_leaf_enrichment": 1.757,
+        "c35_n_types": 289,
+        "c35_single_leaf_cnt": 5,
+        "c35_single_leaf_rate": 0.0173,
+        "c35_null_single_leaf_rate": 0.0044,
+        "c35_single_leaf_enrichment": 3.955,
+        "c35_mean_distinct_leaves": 3.035,
+        "c35_null_mean_distinct_leaves": 3.23
+      },
+      "peeled_stem_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 2533,
+        "rare_token_share": 0.2461,
+        "c2_n_types": 143,
+        "c2_same_leaf_cnt": 11,
+        "c2_same_para_cnt": 0,
+        "c2_diff_para_same_leaf_cnt": 11,
+        "c2_same_leaf_rate": 0.0769,
+        "c2_null_same_leaf_rate": 0.0939,
+        "c2_same_leaf_enrichment": 0.819,
+        "c2_same_para_rate": 0.0,
+        "c2_same_para_enrichment": 0.0,
+        "c2_diff_para_same_leaf_rate": 0.0769,
+        "c2_diff_para_same_leaf_enrichment": 0.87,
+        "c35_n_types": 106,
+        "c35_single_leaf_cnt": 2,
+        "c35_single_leaf_rate": 0.0189,
+        "c35_null_single_leaf_rate": 0.0053,
+        "c35_single_leaf_enrichment": 3.588,
+        "c35_mean_distinct_leaves": 2.981,
+        "c35_null_mean_distinct_leaves": 3.217
+      },
+      "raw_word_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 6735,
+        "actual_n_rare": 6735,
+        "c2_same_leaf_rate_mean": 0.1653,
+        "c2_same_leaf_rate_ci95": [
+          0.1653,
+          0.1653
+        ],
+        "c2_enrichment_mean": 1.799,
+        "c2_enrichment_ci95": [
+          1.799,
+          1.799
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 1.757,
+        "c35_single_leaf_enrichment_mean": 3.955
+      },
+      "peeled_stem_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 2533,
+        "actual_n_rare": 2533,
+        "c2_same_leaf_rate_mean": 0.0769,
+        "c2_same_leaf_rate_ci95": [
+          0.0769,
+          0.0769
+        ],
+        "c2_enrichment_mean": 0.819,
+        "c2_enrichment_ci95": [
+          0.819,
+          0.819
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 0.87,
+        "c35_single_leaf_enrichment_mean": 3.588
+      }
+    },
+    "Herbal_A": {
+      "raw_word_full": {
+        "n_total_tokens": 7967,
+        "n_leaves": 47,
+        "n_paras": 179,
+        "n_rare_tokens": 4943,
+        "rare_token_share": 0.6204,
+        "c2_n_types": 313,
+        "c2_same_leaf_cnt": 19,
+        "c2_same_para_cnt": 6,
+        "c2_diff_para_same_leaf_cnt": 13,
+        "c2_same_leaf_rate": 0.0607,
+        "c2_null_same_leaf_rate": 0.0233,
+        "c2_same_leaf_enrichment": 2.6,
+        "c2_same_para_rate": 0.0192,
+        "c2_same_para_enrichment": 2.699,
+        "c2_diff_para_same_leaf_rate": 0.0415,
+        "c2_diff_para_same_leaf_enrichment": 2.556,
+        "c35_n_types": 211,
+        "c35_single_leaf_cnt": 0,
+        "c35_single_leaf_rate": 0.0,
+        "c35_null_single_leaf_rate": 0.0003,
+        "c35_single_leaf_enrichment": 0.0,
+        "c35_mean_distinct_leaves": 3.403,
+        "c35_null_mean_distinct_leaves": 3.54
+      },
+      "peeled_stem_full": {
+        "n_total_tokens": 7967,
+        "n_leaves": 47,
+        "n_paras": 179,
+        "n_rare_tokens": 1882,
+        "rare_token_share": 0.2362,
+        "c2_n_types": 100,
+        "c2_same_leaf_cnt": 4,
+        "c2_same_para_cnt": 1,
+        "c2_diff_para_same_leaf_cnt": 3,
+        "c2_same_leaf_rate": 0.04,
+        "c2_null_same_leaf_rate": 0.0259,
+        "c2_same_leaf_enrichment": 1.545,
+        "c2_same_para_rate": 0.01,
+        "c2_same_para_enrichment": 1.257,
+        "c2_diff_para_same_leaf_rate": 0.03,
+        "c2_diff_para_same_leaf_enrichment": 1.673,
+        "c35_n_types": 104,
+        "c35_single_leaf_cnt": 0,
+        "c35_single_leaf_rate": 0.0,
+        "c35_null_single_leaf_rate": 0.0004,
+        "c35_single_leaf_enrichment": 0.0,
+        "c35_mean_distinct_leaves": 3.452,
+        "c35_null_mean_distinct_leaves": 3.594
+      },
+      "raw_word_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 6735,
+        "actual_n_rare": 4943,
+        "c2_same_leaf_rate_mean": 0.0607,
+        "c2_same_leaf_rate_ci95": [
+          0.0607,
+          0.0607
+        ],
+        "c2_enrichment_mean": 2.6,
+        "c2_enrichment_ci95": [
+          2.6,
+          2.6
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 2.556,
+        "c35_single_leaf_enrichment_mean": 0.0
+      },
+      "peeled_stem_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 2533,
+        "actual_n_rare": 1882,
+        "c2_same_leaf_rate_mean": 0.04,
+        "c2_same_leaf_rate_ci95": [
+          0.04,
+          0.04
+        ],
+        "c2_enrichment_mean": 1.545,
+        "c2_enrichment_ci95": [
+          1.545,
+          1.545
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 1.673,
+        "c35_single_leaf_enrichment_mean": 0.0
+      }
+    },
+    "Herbal_B": {
+      "raw_word_full": {
+        "n_total_tokens": 3462,
+        "n_leaves": 16,
+        "n_paras": 66,
+        "n_rare_tokens": 2146,
+        "rare_token_share": 0.6199,
+        "c2_n_types": 147,
+        "c2_same_leaf_cnt": 16,
+        "c2_same_para_cnt": 5,
+        "c2_diff_para_same_leaf_cnt": 11,
+        "c2_same_leaf_rate": 0.1088,
+        "c2_null_same_leaf_rate": 0.0687,
+        "c2_same_leaf_enrichment": 1.585,
+        "c2_same_para_rate": 0.034,
+        "c2_same_para_enrichment": 1.935,
+        "c2_diff_para_same_leaf_rate": 0.0748,
+        "c2_diff_para_same_leaf_enrichment": 1.464,
+        "c35_n_types": 124,
+        "c35_single_leaf_cnt": 3,
+        "c35_single_leaf_rate": 0.0242,
+        "c35_null_single_leaf_rate": 0.0027,
+        "c35_single_leaf_enrichment": 8.861,
+        "c35_mean_distinct_leaves": 3.202,
+        "c35_null_mean_distinct_leaves": 3.355
+      },
+      "peeled_stem_full": {
+        "n_total_tokens": 3462,
+        "n_leaves": 16,
+        "n_paras": 66,
+        "n_rare_tokens": 777,
+        "rare_token_share": 0.2244,
+        "c2_n_types": 78,
+        "c2_same_leaf_cnt": 8,
+        "c2_same_para_cnt": 6,
+        "c2_diff_para_same_leaf_cnt": 2,
+        "c2_same_leaf_rate": 0.1026,
+        "c2_null_same_leaf_rate": 0.0672,
+        "c2_same_leaf_enrichment": 1.525,
+        "c2_same_para_rate": 0.0769,
+        "c2_same_para_enrichment": 4.265,
+        "c2_diff_para_same_leaf_rate": 0.0256,
+        "c2_diff_para_same_leaf_enrichment": 0.521,
+        "c35_n_types": 44,
+        "c35_single_leaf_cnt": 0,
+        "c35_single_leaf_rate": 0.0,
+        "c35_null_single_leaf_rate": 0.0022,
+        "c35_single_leaf_enrichment": 0.0,
+        "c35_mean_distinct_leaves": 3.273,
+        "c35_null_mean_distinct_leaves": 3.454
+      },
+      "raw_word_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 6735,
+        "actual_n_rare": 2146,
+        "c2_same_leaf_rate_mean": 0.1088,
+        "c2_same_leaf_rate_ci95": [
+          0.1088,
+          0.1088
+        ],
+        "c2_enrichment_mean": 1.585,
+        "c2_enrichment_ci95": [
+          1.585,
+          1.585
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 1.464,
+        "c35_single_leaf_enrichment_mean": 8.861
+      },
+      "peeled_stem_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 2533,
+        "actual_n_rare": 777,
+        "c2_same_leaf_rate_mean": 0.1026,
+        "c2_same_leaf_rate_ci95": [
+          0.1026,
+          0.1026
+        ],
+        "c2_enrichment_mean": 1.525,
+        "c2_enrichment_ci95": [
+          1.525,
+          1.525
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 0.521,
+        "c35_single_leaf_enrichment_mean": 0.0
+      }
+    },
+    "Balneo_Q13": {
+      "raw_word_full": {
+        "n_total_tokens": 6240,
+        "n_leaves": 10,
+        "n_paras": 94,
+        "n_rare_tokens": 3182,
+        "rare_token_share": 0.5099,
+        "c2_n_types": 146,
+        "c2_same_leaf_cnt": 19,
+        "c2_same_para_cnt": 2,
+        "c2_diff_para_same_leaf_cnt": 17,
+        "c2_same_leaf_rate": 0.1301,
+        "c2_null_same_leaf_rate": 0.1042,
+        "c2_same_leaf_enrichment": 1.249,
+        "c2_same_para_rate": 0.0137,
+        "c2_same_para_enrichment": 0.886,
+        "c2_diff_para_same_leaf_rate": 0.1164,
+        "c2_diff_para_same_leaf_enrichment": 1.312,
+        "c35_n_types": 150,
+        "c35_single_leaf_cnt": 4,
+        "c35_single_leaf_rate": 0.0267,
+        "c35_null_single_leaf_rate": 0.0064,
+        "c35_single_leaf_enrichment": 4.196,
+        "c35_mean_distinct_leaves": 2.92,
+        "c35_null_mean_distinct_leaves": 3.156
+      },
+      "peeled_stem_full": {
+        "n_total_tokens": 6240,
+        "n_leaves": 10,
+        "n_paras": 94,
+        "n_rare_tokens": 818,
+        "rare_token_share": 0.1311,
+        "c2_n_types": 67,
+        "c2_same_leaf_cnt": 11,
+        "c2_same_para_cnt": 1,
+        "c2_diff_para_same_leaf_cnt": 10,
+        "c2_same_leaf_rate": 0.1642,
+        "c2_null_same_leaf_rate": 0.1061,
+        "c2_same_leaf_enrichment": 1.548,
+        "c2_same_para_rate": 0.0149,
+        "c2_same_para_enrichment": 0.96,
+        "c2_diff_para_same_leaf_rate": 0.1493,
+        "c2_diff_para_same_leaf_enrichment": 1.649,
+        "c35_n_types": 46,
+        "c35_single_leaf_cnt": 0,
+        "c35_single_leaf_rate": 0.0,
+        "c35_null_single_leaf_rate": 0.0071,
+        "c35_single_leaf_enrichment": 0.0,
+        "c35_mean_distinct_leaves": 3.087,
+        "c35_null_mean_distinct_leaves": 3.13
+      },
+      "raw_word_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 6735,
+        "actual_n_rare": 3182,
+        "c2_same_leaf_rate_mean": 0.1301,
+        "c2_same_leaf_rate_ci95": [
+          0.1301,
+          0.1301
+        ],
+        "c2_enrichment_mean": 1.249,
+        "c2_enrichment_ci95": [
+          1.249,
+          1.249
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 1.312,
+        "c35_single_leaf_enrichment_mean": 4.196
+      },
+      "peeled_stem_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 2533,
+        "actual_n_rare": 818,
+        "c2_same_leaf_rate_mean": 0.1642,
+        "c2_same_leaf_rate_ci95": [
+          0.1642,
+          0.1642
+        ],
+        "c2_enrichment_mean": 1.548,
+        "c2_enrichment_ci95": [
+          1.548,
+          1.548
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 1.649,
+        "c35_single_leaf_enrichment_mean": 0.0
+      }
+    },
+    "Pharma_A": {
+      "raw_word_full": {
+        "n_total_tokens": 2306,
+        "n_leaves": 6,
+        "n_paras": 44,
+        "n_rare_tokens": 1344,
+        "rare_token_share": 0.5828,
+        "c2_n_types": 112,
+        "c2_same_leaf_cnt": 35,
+        "c2_same_para_cnt": 10,
+        "c2_diff_para_same_leaf_cnt": 25,
+        "c2_same_leaf_rate": 0.3125,
+        "c2_null_same_leaf_rate": 0.1911,
+        "c2_same_leaf_enrichment": 1.635,
+        "c2_same_para_rate": 0.0893,
+        "c2_same_para_enrichment": 3.605,
+        "c2_diff_para_same_leaf_rate": 0.2232,
+        "c2_diff_para_same_leaf_enrichment": 1.342,
+        "c35_n_types": 84,
+        "c35_single_leaf_cnt": 1,
+        "c35_single_leaf_rate": 0.0119,
+        "c35_null_single_leaf_rate": 0.0191,
+        "c35_single_leaf_enrichment": 0.623,
+        "c35_mean_distinct_leaves": 2.726,
+        "c35_null_mean_distinct_leaves": 2.933
+      },
+      "peeled_stem_full": {
+        "n_total_tokens": 2306,
+        "n_leaves": 6,
+        "n_paras": 44,
+        "n_rare_tokens": 501,
+        "rare_token_share": 0.2173,
+        "c2_n_types": 49,
+        "c2_same_leaf_cnt": 10,
+        "c2_same_para_cnt": 4,
+        "c2_diff_para_same_leaf_cnt": 6,
+        "c2_same_leaf_rate": 0.2041,
+        "c2_null_same_leaf_rate": 0.1898,
+        "c2_same_leaf_enrichment": 1.075,
+        "c2_same_para_rate": 0.0816,
+        "c2_same_para_enrichment": 3.206,
+        "c2_diff_para_same_leaf_rate": 0.1224,
+        "c2_diff_para_same_leaf_enrichment": 0.745,
+        "c35_n_types": 40,
+        "c35_single_leaf_cnt": 4,
+        "c35_single_leaf_rate": 0.1,
+        "c35_null_single_leaf_rate": 0.0241,
+        "c35_single_leaf_enrichment": 4.158,
+        "c35_mean_distinct_leaves": 2.65,
+        "c35_null_mean_distinct_leaves": 2.81
+      },
+      "raw_word_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 6735,
+        "actual_n_rare": 1344,
+        "c2_same_leaf_rate_mean": 0.3125,
+        "c2_same_leaf_rate_ci95": [
+          0.3125,
+          0.3125
+        ],
+        "c2_enrichment_mean": 1.635,
+        "c2_enrichment_ci95": [
+          1.635,
+          1.635
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 1.342,
+        "c35_single_leaf_enrichment_mean": 0.623
+      },
+      "peeled_stem_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 2533,
+        "actual_n_rare": 501,
+        "c2_same_leaf_rate_mean": 0.2041,
+        "c2_same_leaf_rate_ci95": [
+          0.2041,
+          0.2041
+        ],
+        "c2_enrichment_mean": 1.075,
+        "c2_enrichment_ci95": [
+          1.075,
+          1.075
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 0.745,
+        "c35_single_leaf_enrichment_mean": 4.158
+      }
+    }
+  },
+  "external_controls": {
+    "Latin_Celsus": {
+      "raw_word_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 7032,
+        "rare_token_share": 0.6833,
+        "c2_n_types": 526,
+        "c2_same_leaf_cnt": 160,
+        "c2_same_para_cnt": 29,
+        "c2_diff_para_same_leaf_cnt": 131,
+        "c2_same_leaf_rate": 0.3042,
+        "c2_null_same_leaf_rate": 0.0925,
+        "c2_same_leaf_enrichment": 3.288,
+        "c2_same_para_rate": 0.0551,
+        "c2_same_para_enrichment": 8.743,
+        "c2_diff_para_same_leaf_rate": 0.249,
+        "c2_diff_para_same_leaf_enrichment": 2.889,
+        "c35_n_types": 429,
+        "c35_single_leaf_cnt": 24,
+        "c35_single_leaf_rate": 0.0559,
+        "c35_null_single_leaf_rate": 0.005,
+        "c35_single_leaf_enrichment": 11.164,
+        "c35_mean_distinct_leaves": 2.69,
+        "c35_null_mean_distinct_leaves": 3.179
+      },
+      "peeled_stem_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 6350,
+        "rare_token_share": 0.617,
+        "c2_n_types": 312,
+        "c2_same_leaf_cnt": 89,
+        "c2_same_para_cnt": 16,
+        "c2_diff_para_same_leaf_cnt": 73,
+        "c2_same_leaf_rate": 0.2853,
+        "c2_null_same_leaf_rate": 0.0925,
+        "c2_same_leaf_enrichment": 3.083,
+        "c2_same_para_rate": 0.0513,
+        "c2_same_para_enrichment": 8.227,
+        "c2_diff_para_same_leaf_rate": 0.234,
+        "c2_diff_para_same_leaf_enrichment": 2.711,
+        "c35_n_types": 325,
+        "c35_single_leaf_cnt": 10,
+        "c35_single_leaf_rate": 0.0308,
+        "c35_null_single_leaf_rate": 0.0044,
+        "c35_single_leaf_enrichment": 6.945,
+        "c35_mean_distinct_leaves": 2.855,
+        "c35_null_mean_distinct_leaves": 3.268
+      },
+      "raw_word_matchedN_100x": {
+        "subsampled": true,
+        "n_iter": 100,
+        "target_n_rare": 6735,
+        "c2_same_leaf_rate_mean": 0.3013,
+        "c2_same_leaf_rate_ci95": [
+          0.2885,
+          0.3155
+        ],
+        "c2_enrichment_mean": 3.258,
+        "c2_enrichment_ci95": [
+          3.12,
+          3.409
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 2.866,
+        "c35_single_leaf_enrichment_mean": 10.998
+      },
+      "peeled_stem_matchedN_100x": {
+        "subsampled": true,
+        "n_iter": 100,
+        "target_n_rare": 2533,
+        "c2_same_leaf_rate_mean": 0.2128,
+        "c2_same_leaf_rate_ci95": [
+          0.1663,
+          0.2762
+        ],
+        "c2_enrichment_mean": 2.295,
+        "c2_enrichment_ci95": [
+          1.795,
+          2.974
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 2.119,
+        "c35_single_leaf_enrichment_mean": 5.076
+      }
+    },
+    "Old_Italian": {
+      "raw_word_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 5739,
+        "rare_token_share": 0.5577,
+        "c2_n_types": 398,
+        "c2_same_leaf_cnt": 52,
+        "c2_same_para_cnt": 13,
+        "c2_diff_para_same_leaf_cnt": 39,
+        "c2_same_leaf_rate": 0.1307,
+        "c2_null_same_leaf_rate": 0.0927,
+        "c2_same_leaf_enrichment": 1.41,
+        "c2_same_para_rate": 0.0327,
+        "c2_same_para_enrichment": 5.253,
+        "c2_diff_para_same_leaf_rate": 0.098,
+        "c2_diff_para_same_leaf_enrichment": 1.134,
+        "c35_n_types": 284,
+        "c35_single_leaf_cnt": 6,
+        "c35_single_leaf_rate": 0.0211,
+        "c35_null_single_leaf_rate": 0.0047,
+        "c35_single_leaf_enrichment": 4.463,
+        "c35_mean_distinct_leaves": 3.074,
+        "c35_null_mean_distinct_leaves": 3.212
+      },
+      "peeled_stem_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 5030,
+        "rare_token_share": 0.4888,
+        "c2_n_types": 179,
+        "c2_same_leaf_cnt": 30,
+        "c2_same_para_cnt": 6,
+        "c2_diff_para_same_leaf_cnt": 24,
+        "c2_same_leaf_rate": 0.1676,
+        "c2_null_same_leaf_rate": 0.0924,
+        "c2_same_leaf_enrichment": 1.814,
+        "c2_same_para_rate": 0.0335,
+        "c2_same_para_enrichment": 5.482,
+        "c2_diff_para_same_leaf_rate": 0.1341,
+        "c2_diff_para_same_leaf_enrichment": 1.554,
+        "c35_n_types": 177,
+        "c35_single_leaf_cnt": 4,
+        "c35_single_leaf_rate": 0.0226,
+        "c35_null_single_leaf_rate": 0.004,
+        "c35_single_leaf_enrichment": 5.623,
+        "c35_mean_distinct_leaves": 3.158,
+        "c35_null_mean_distinct_leaves": 3.327
+      },
+      "raw_word_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 6735,
+        "actual_n_rare": 5739,
+        "c2_same_leaf_rate_mean": 0.1307,
+        "c2_same_leaf_rate_ci95": [
+          0.1307,
+          0.1307
+        ],
+        "c2_enrichment_mean": 1.41,
+        "c2_enrichment_ci95": [
+          1.41,
+          1.41
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 1.134,
+        "c35_single_leaf_enrichment_mean": 4.463
+      },
+      "peeled_stem_matchedN_100x": {
+        "subsampled": true,
+        "n_iter": 100,
+        "target_n_rare": 2533,
+        "c2_same_leaf_rate_mean": 0.1476,
+        "c2_same_leaf_rate_ci95": [
+          0.0888,
+          0.1984
+        ],
+        "c2_enrichment_mean": 1.593,
+        "c2_enrichment_ci95": [
+          0.962,
+          2.146
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 1.395,
+        "c35_single_leaf_enrichment_mean": 2.694
+      }
+    },
+    "Greshko_Naibbe": {
+      "raw_word_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 6606,
+        "rare_token_share": 0.6419,
+        "c2_n_types": 624,
+        "c2_same_leaf_cnt": 52,
+        "c2_same_para_cnt": 5,
+        "c2_diff_para_same_leaf_cnt": 47,
+        "c2_same_leaf_rate": 0.0833,
+        "c2_null_same_leaf_rate": 0.0926,
+        "c2_same_leaf_enrichment": 0.9,
+        "c2_same_para_rate": 0.008,
+        "c2_same_para_enrichment": 1.246,
+        "c2_diff_para_same_leaf_rate": 0.0753,
+        "c2_diff_para_same_leaf_enrichment": 0.874,
+        "c35_n_types": 435,
+        "c35_single_leaf_cnt": 3,
+        "c35_single_leaf_rate": 0.0069,
+        "c35_null_single_leaf_rate": 0.0053,
+        "c35_single_leaf_enrichment": 1.302,
+        "c35_mean_distinct_leaves": 3.147,
+        "c35_null_mean_distinct_leaves": 3.13
+      },
+      "peeled_stem_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 3464,
+        "rare_token_share": 0.3366,
+        "c2_n_types": 181,
+        "c2_same_leaf_cnt": 15,
+        "c2_same_para_cnt": 1,
+        "c2_diff_para_same_leaf_cnt": 14,
+        "c2_same_leaf_rate": 0.0829,
+        "c2_null_same_leaf_rate": 0.0932,
+        "c2_same_leaf_enrichment": 0.889,
+        "c2_same_para_rate": 0.0055,
+        "c2_same_para_enrichment": 0.811,
+        "c2_diff_para_same_leaf_rate": 0.0773,
+        "c2_diff_para_same_leaf_enrichment": 0.895,
+        "c35_n_types": 204,
+        "c35_single_leaf_cnt": 1,
+        "c35_single_leaf_rate": 0.0049,
+        "c35_null_single_leaf_rate": 0.0046,
+        "c35_single_leaf_enrichment": 1.065,
+        "c35_mean_distinct_leaves": 3.255,
+        "c35_null_mean_distinct_leaves": 3.266
+      },
+      "raw_word_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 6735,
+        "actual_n_rare": 6606,
+        "c2_same_leaf_rate_mean": 0.0833,
+        "c2_same_leaf_rate_ci95": [
+          0.0833,
+          0.0833
+        ],
+        "c2_enrichment_mean": 0.9,
+        "c2_enrichment_ci95": [
+          0.9,
+          0.9
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 0.874,
+        "c35_single_leaf_enrichment_mean": 1.302
+      },
+      "peeled_stem_matchedN_100x": {
+        "subsampled": true,
+        "n_iter": 100,
+        "target_n_rare": 2533,
+        "c2_same_leaf_rate_mean": 0.0871,
+        "c2_same_leaf_rate_ci95": [
+          0.0428,
+          0.1294
+        ],
+        "c2_enrichment_mean": 0.933,
+        "c2_enrichment_ci95": [
+          0.46,
+          1.384
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 0.949,
+        "c35_single_leaf_enrichment_mean": 1.205
+      }
+    },
+    "Homophonic_Celsus": {
+      "raw_word_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 8261,
+        "rare_token_share": 0.8027,
+        "c2_n_types": 635,
+        "c2_same_leaf_cnt": 155,
+        "c2_same_para_cnt": 18,
+        "c2_diff_para_same_leaf_cnt": 137,
+        "c2_same_leaf_rate": 0.2441,
+        "c2_null_same_leaf_rate": 0.0925,
+        "c2_same_leaf_enrichment": 2.64,
+        "c2_same_para_rate": 0.0283,
+        "c2_same_para_enrichment": 4.52,
+        "c2_diff_para_same_leaf_rate": 0.2157,
+        "c2_diff_para_same_leaf_enrichment": 2.503,
+        "c35_n_types": 422,
+        "c35_single_leaf_cnt": 15,
+        "c35_single_leaf_rate": 0.0355,
+        "c35_null_single_leaf_rate": 0.0052,
+        "c35_single_leaf_enrichment": 6.786,
+        "c35_mean_distinct_leaves": 2.801,
+        "c35_null_mean_distinct_leaves": 3.163
+      },
+      "peeled_stem_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 6378,
+        "rare_token_share": 0.6198,
+        "c2_n_types": 421,
+        "c2_same_leaf_cnt": 108,
+        "c2_same_para_cnt": 24,
+        "c2_diff_para_same_leaf_cnt": 84,
+        "c2_same_leaf_rate": 0.2565,
+        "c2_null_same_leaf_rate": 0.0925,
+        "c2_same_leaf_enrichment": 2.773,
+        "c2_same_para_rate": 0.057,
+        "c2_same_para_enrichment": 9.243,
+        "c2_diff_para_same_leaf_rate": 0.1995,
+        "c2_diff_para_same_leaf_enrichment": 2.311,
+        "c35_n_types": 365,
+        "c35_single_leaf_cnt": 17,
+        "c35_single_leaf_rate": 0.0466,
+        "c35_null_single_leaf_rate": 0.0047,
+        "c35_single_leaf_enrichment": 9.981,
+        "c35_mean_distinct_leaves": 2.729,
+        "c35_null_mean_distinct_leaves": 3.227
+      },
+      "raw_word_matchedN_100x": {
+        "subsampled": true,
+        "n_iter": 100,
+        "target_n_rare": 6735,
+        "c2_same_leaf_rate_mean": 0.2331,
+        "c2_same_leaf_rate_ci95": [
+          0.213,
+          0.2556
+        ],
+        "c2_enrichment_mean": 2.52,
+        "c2_enrichment_ci95": [
+          2.303,
+          2.764
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 2.367,
+        "c35_single_leaf_enrichment_mean": 6.598
+      },
+      "peeled_stem_matchedN_100x": {
+        "subsampled": true,
+        "n_iter": 100,
+        "target_n_rare": 2533,
+        "c2_same_leaf_rate_mean": 0.2282,
+        "c2_same_leaf_rate_ci95": [
+          0.1805,
+          0.2843
+        ],
+        "c2_enrichment_mean": 2.462,
+        "c2_enrichment_ci95": [
+          1.956,
+          3.066
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 2.179,
+        "c35_single_leaf_enrichment_mean": 7.493
+      }
+    },
+    "TimmSchinner_SelfCit": {
+      "raw_word_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 5112,
+        "rare_token_share": 0.4967,
+        "c2_n_types": 401,
+        "c2_same_leaf_cnt": 246,
+        "c2_same_para_cnt": 195,
+        "c2_diff_para_same_leaf_cnt": 51,
+        "c2_same_leaf_rate": 0.6135,
+        "c2_null_same_leaf_rate": 0.0923,
+        "c2_same_leaf_enrichment": 6.647,
+        "c2_same_para_rate": 0.4863,
+        "c2_same_para_enrichment": 73.922,
+        "c2_diff_para_same_leaf_rate": 0.1272,
+        "c2_diff_para_same_leaf_enrichment": 1.484,
+        "c35_n_types": 371,
+        "c35_single_leaf_cnt": 120,
+        "c35_single_leaf_rate": 0.3235,
+        "c35_null_single_leaf_rate": 0.0044,
+        "c35_single_leaf_enrichment": 73.654,
+        "c35_mean_distinct_leaves": 2.127,
+        "c35_null_mean_distinct_leaves": 3.255
+      },
+      "peeled_stem_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 2953,
+        "rare_token_share": 0.2869,
+        "c2_n_types": 238,
+        "c2_same_leaf_cnt": 140,
+        "c2_same_para_cnt": 109,
+        "c2_diff_para_same_leaf_cnt": 31,
+        "c2_same_leaf_rate": 0.5882,
+        "c2_null_same_leaf_rate": 0.0924,
+        "c2_same_leaf_enrichment": 6.364,
+        "c2_same_para_rate": 0.458,
+        "c2_same_para_enrichment": 66.428,
+        "c2_diff_para_same_leaf_rate": 0.1303,
+        "c2_diff_para_same_leaf_enrichment": 1.523,
+        "c35_n_types": 224,
+        "c35_single_leaf_cnt": 66,
+        "c35_single_leaf_rate": 0.2946,
+        "c35_null_single_leaf_rate": 0.0046,
+        "c35_single_leaf_enrichment": 63.738,
+        "c35_mean_distinct_leaves": 2.196,
+        "c35_null_mean_distinct_leaves": 3.23
+      },
+      "raw_word_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 6735,
+        "actual_n_rare": 5112,
+        "c2_same_leaf_rate_mean": 0.6135,
+        "c2_same_leaf_rate_ci95": [
+          0.6135,
+          0.6135
+        ],
+        "c2_enrichment_mean": 6.647,
+        "c2_enrichment_ci95": [
+          6.647,
+          6.647
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 1.484,
+        "c35_single_leaf_enrichment_mean": 73.654
+      },
+      "peeled_stem_matchedN_100x": {
+        "subsampled": true,
+        "n_iter": 100,
+        "target_n_rare": 2533,
+        "c2_same_leaf_rate_mean": 0.579,
+        "c2_same_leaf_rate_ci95": [
+          0.5472,
+          0.6091
+        ],
+        "c2_enrichment_mean": 6.261,
+        "c2_enrichment_ci95": [
+          5.912,
+          6.582
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 1.584,
+        "c35_single_leaf_enrichment_mean": 54.314
+      }
+    },
+    "Ancient_Greek_UD": {
+      "raw_word_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 6519,
+        "rare_token_share": 0.6335,
+        "c2_n_types": 492,
+        "c2_same_leaf_cnt": 169,
+        "c2_same_para_cnt": 40,
+        "c2_diff_para_same_leaf_cnt": 129,
+        "c2_same_leaf_rate": 0.3435,
+        "c2_null_same_leaf_rate": 0.0922,
+        "c2_same_leaf_enrichment": 3.725,
+        "c2_same_para_rate": 0.0813,
+        "c2_same_para_enrichment": 12.863,
+        "c2_diff_para_same_leaf_rate": 0.2622,
+        "c2_diff_para_same_leaf_enrichment": 3.052,
+        "c35_n_types": 320,
+        "c35_single_leaf_cnt": 33,
+        "c35_single_leaf_rate": 0.1031,
+        "c35_null_single_leaf_rate": 0.0048,
+        "c35_single_leaf_enrichment": 21.566,
+        "c35_mean_distinct_leaves": 2.697,
+        "c35_null_mean_distinct_leaves": 3.215
+      },
+      "peeled_stem_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 6186,
+        "rare_token_share": 0.6011,
+        "c2_n_types": 395,
+        "c2_same_leaf_cnt": 127,
+        "c2_same_para_cnt": 29,
+        "c2_diff_para_same_leaf_cnt": 98,
+        "c2_same_leaf_rate": 0.3215,
+        "c2_null_same_leaf_rate": 0.0923,
+        "c2_same_leaf_enrichment": 3.482,
+        "c2_same_para_rate": 0.0734,
+        "c2_same_para_enrichment": 11.53,
+        "c2_diff_para_same_leaf_rate": 0.2481,
+        "c2_diff_para_same_leaf_enrichment": 2.886,
+        "c35_n_types": 315,
+        "c35_single_leaf_cnt": 34,
+        "c35_single_leaf_rate": 0.1079,
+        "c35_null_single_leaf_rate": 0.005,
+        "c35_single_leaf_enrichment": 21.44,
+        "c35_mean_distinct_leaves": 2.625,
+        "c35_null_mean_distinct_leaves": 3.179
+      },
+      "raw_word_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 6735,
+        "actual_n_rare": 6519,
+        "c2_same_leaf_rate_mean": 0.3435,
+        "c2_same_leaf_rate_ci95": [
+          0.3435,
+          0.3435
+        ],
+        "c2_enrichment_mean": 3.725,
+        "c2_enrichment_ci95": [
+          3.725,
+          3.725
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 3.052,
+        "c35_single_leaf_enrichment_mean": 21.566
+      },
+      "peeled_stem_matchedN_100x": {
+        "subsampled": true,
+        "n_iter": 100,
+        "target_n_rare": 2533,
+        "c2_same_leaf_rate_mean": 0.2689,
+        "c2_same_leaf_rate_ci95": [
+          0.2157,
+          0.326
+        ],
+        "c2_enrichment_mean": 2.906,
+        "c2_enrichment_ci95": [
+          2.334,
+          3.497
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 2.541,
+        "c35_single_leaf_enrichment_mean": 14.786
+      }
+    },
+    "Classical_Chinese_UD": {
+      "raw_word_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 4836,
+        "rare_token_share": 0.4699,
+        "c2_n_types": 225,
+        "c2_same_leaf_cnt": 86,
+        "c2_same_para_cnt": 44,
+        "c2_diff_para_same_leaf_cnt": 42,
+        "c2_same_leaf_rate": 0.3822,
+        "c2_null_same_leaf_rate": 0.0934,
+        "c2_same_leaf_enrichment": 4.092,
+        "c2_same_para_rate": 0.1956,
+        "c2_same_para_enrichment": 30.805,
+        "c2_diff_para_same_leaf_rate": 0.1867,
+        "c2_diff_para_same_leaf_enrichment": 2.144,
+        "c35_n_types": 237,
+        "c35_single_leaf_cnt": 18,
+        "c35_single_leaf_rate": 0.0759,
+        "c35_null_single_leaf_rate": 0.0041,
+        "c35_single_leaf_enrichment": 18.305,
+        "c35_mean_distinct_leaves": 2.793,
+        "c35_null_mean_distinct_leaves": 3.331
+      },
+      "peeled_stem_full": {
+        "n_total_tokens": 10291,
+        "n_leaves": 11,
+        "n_paras": 277,
+        "n_rare_tokens": 4836,
+        "rare_token_share": 0.4699,
+        "c2_n_types": 225,
+        "c2_same_leaf_cnt": 86,
+        "c2_same_para_cnt": 44,
+        "c2_diff_para_same_leaf_cnt": 42,
+        "c2_same_leaf_rate": 0.3822,
+        "c2_null_same_leaf_rate": 0.0934,
+        "c2_same_leaf_enrichment": 4.092,
+        "c2_same_para_rate": 0.1956,
+        "c2_same_para_enrichment": 30.805,
+        "c2_diff_para_same_leaf_rate": 0.1867,
+        "c2_diff_para_same_leaf_enrichment": 2.144,
+        "c35_n_types": 237,
+        "c35_single_leaf_cnt": 18,
+        "c35_single_leaf_rate": 0.0759,
+        "c35_null_single_leaf_rate": 0.0041,
+        "c35_single_leaf_enrichment": 18.305,
+        "c35_mean_distinct_leaves": 2.793,
+        "c35_null_mean_distinct_leaves": 3.331
+      },
+      "raw_word_matchedN_100x": {
+        "subsampled": false,
+        "target_n_rare": 6735,
+        "actual_n_rare": 4836,
+        "c2_same_leaf_rate_mean": 0.3822,
+        "c2_same_leaf_rate_ci95": [
+          0.3822,
+          0.3822
+        ],
+        "c2_enrichment_mean": 4.092,
+        "c2_enrichment_ci95": [
+          4.092,
+          4.092
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 2.144,
+        "c35_single_leaf_enrichment_mean": 18.305
+      },
+      "peeled_stem_matchedN_100x": {
+        "subsampled": true,
+        "n_iter": 100,
+        "target_n_rare": 2533,
+        "c2_same_leaf_rate_mean": 0.2907,
+        "c2_same_leaf_rate_ci95": [
+          0.2167,
+          0.3502
+        ],
+        "c2_enrichment_mean": 3.106,
+        "c2_enrichment_ci95": [
+          2.313,
+          3.733
+        ],
+        "c2_diff_para_same_leaf_enrichment_mean": 1.668,
+        "c35_single_leaf_enrichment_mean": 12.754
+      }
+    }
+  },
+  "direct_fisher_tests": {
+    "fisher_raw_stars_lt_celsus_c2": 1.3634e-06,
+    "fisher_raw_stars_lt_italian_c2": 0.92552,
+    "fisher_raw_stars_lt_naibbe_c2": 0.99996,
+    "fisher_stem_stars_lt_celsus_c2": 1.0509e-07
+  }
+}

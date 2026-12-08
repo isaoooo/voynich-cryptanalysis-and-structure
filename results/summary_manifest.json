@@ -1,5 +1,5 @@
 {
-  "version": "15.224.0",
+  "version": "15.225.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1263,6 +1263,9 @@
     "exp1071_herbalB_quire_perm_leaf_p": 0.0474,
     "exp1073_herbalA_l18_cho_bif_pct": 40.6,
     "exp1074_stars_q20_all86d_bif_pct": 83.5,
-    "exp1075_stars_c2_single_leaf_excl_pct": 7.69
+    "exp1075_stars_c2_single_leaf_excl_pct": 7.69,
+    "exp1076_stars_raw_c2_enrichment": 1.799,
+    "exp1077_q20_all86d_2p_bound_gt_dist_p": 0.001465,
+    "exp1078_herbalA_shared_stem_int_bif_pct": 44.33
   }
 }

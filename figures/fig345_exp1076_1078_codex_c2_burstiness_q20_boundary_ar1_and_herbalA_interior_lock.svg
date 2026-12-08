@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Fig. 345 — Exp1076–1078: Codex-Wide Raw vs Stem c=2 Burstiness, Q20 Boundary AR(1) vs Anchor &amp;amp; Herbal-A Pure Interior Shared-Stem Lock">
+  <title>Fig. 345 — Exp1076–1078: Codex-Wide Raw vs Stem c=2 Burstiness, Q20 Boundary AR(1) vs Anchor &amp;amp; Herbal-A Pure Interior Shared-Stem Lock</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title">Fig. 345 — Codex-Wide c=2 Burstiness (Exp1076), Q20 Boundary AR(1) vs Anchor (Exp1077) &amp; Herbal-A Interior Lock (Exp1078)</text>
+  <text x="28" y="53" class="note">Exp1076: Raw MS408 1.25-2.60x brackets Naibbe (0.90x) &lt; MS408 &lt; Celsus/Greek/Chinese (3.3-4.1x) &lt;&lt; SelfCit (6.65x) | Exp1077: Boundary AR(1) p=0.0015 | Exp1078: Interior 51.7%.</text>
+  <rect x="24" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="40" y="90" class="subtitle">A. Raw-Word c=2 Single-Leaf Enrichment vs Null (Exp1076)</text>
+  <text x="40" y="106" class="axis" style="font-size:7.3px">Zero-stripping raw surface words (100x matched-N CI; vertical dashed = 1.0x random null)</text>
+  <line x1="182.0" y1="114" x2="182.0" y2="392" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/>
+  <text x="152.0" y="128" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Greshko Naibbe (Cipher)</text>
+  <rect x="158.0" y="119" width="21.6" height="9" rx="2" fill="#94a3b8"/>
+  <text x="184.6" y="128" class="val" style="font-size:6.9px">0.90x (sameP 1.2x)</text>
+  <text x="152.0" y="151" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Balneo Q13</text>
+  <rect x="158.0" y="142" width="30.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="193.0" y="151" class="val" style="font-size:6.9px">1.25x (sameP 0.9x)</text>
+  <text x="152.0" y="174" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Old Italian (Control)</text>
+  <rect x="158.0" y="165" width="33.8" height="9" rx="2" fill="#0d9488"/>
+  <text x="196.8" y="174" class="val" style="font-size:6.9px">1.41x (sameP 5.3x)</text>
+  <text x="152.0" y="197" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Herbal-B</text>
+  <rect x="158.0" y="188" width="38.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="201.0" y="197" class="val" style="font-size:6.9px">1.58x (sameP 1.9x)</text>
+  <text x="152.0" y="220" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Pharma-A</text>
+  <rect x="158.0" y="211" width="39.2" height="9" rx="2" fill="#2563eb"/>
+  <text x="202.2" y="220" class="val" style="font-size:6.9px">1.64x (sameP 3.6x)</text>
+  <text x="152.0" y="243" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Stars Q20</text>
+  <rect x="158.0" y="234" width="43.2" height="9" rx="2" fill="#1d4ed8"/>
+  <text x="206.2" y="243" class="val" style="font-size:6.9px">1.80x (sameP 2.4x)</text>
+  <text x="152.0" y="266" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">MS408 Herbal-A</text>
+  <rect x="158.0" y="257" width="62.4" height="9" rx="2" fill="#1d4ed8"/>
+  <text x="225.4" y="266" class="val" style="font-size:6.9px">2.60x (sameP 2.7x)</text>
+  <text x="152.0" y="289" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Homophonic Celsus</text>
+  <rect x="158.0" y="280" width="63.4" height="9" rx="2" fill="#d97706"/>
+  <text x="226.4" y="289" class="val" style="font-size:6.9px">2.64x (sameP 4.5x)</text>
+  <text x="152.0" y="312" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Latin Celsus</text>
+  <rect x="158.0" y="303" width="78.9" height="9" rx="2" fill="#059669"/>
+  <text x="241.9" y="312" class="val" style="font-size:6.9px">3.29x (sameP 8.7x)</text>
+  <text x="152.0" y="335" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Ancient Greek (UD)</text>
+  <rect x="158.0" y="326" width="89.4" height="9" rx="2" fill="#059669"/>
+  <text x="252.4" y="335" class="val" style="font-size:6.9px">3.73x (sameP 12.9x)</text>
+  <text x="152.0" y="358" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Classical Chinese (UD)</text>
+  <rect x="158.0" y="349" width="98.2" height="9" rx="2" fill="#059669"/>
+  <text x="261.2" y="358" class="val" style="font-size:6.9px">4.09x (sameP 30.8x)</text>
+  <text x="152.0" y="381" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">Timm-Schinner SelfCit</text>
+  <rect x="158.0" y="372" width="159.5" height="9" rx="2" fill="#dc2626"/>
+  <text x="322.5" y="381" class="val" style="font-size:6.9px">6.65x (sameP 73.9x)</text>
+  <line x1="38" y1="402" x2="438" y2="402" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="40" y="420" class="val" style="font-size:7.2px;fill:#1d4ed8">• Refinement of Exp1075: Stars Raw c=2 is 1.80x (not 0.82x; peeled stem drops to 0.82x)</text>
+  <text x="40" y="438" class="axis" style="font-size:7.2px;fill:#1e293b">• Raw c=2 Fisher: Stars &lt; Celsus p=1.36e-06 | Stars vs Italian p=0.93 NS</text>
+  <text x="40" y="456" class="val" style="font-size:7.2px;fill:#059669">• MS 408 (1.25-2.60x) sits cleanly above Naibbe (0.90x) and far below Self-Cit (6.65x, sameP 73.9x).</text>
+  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="90" class="subtitle">B. Q20 2p R/V Mechanism: Boundary AR(1) vs Anchor (Exp1077)</text>
+  <text x="588.0" y="118" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">All-86D (2p block)</text>
+  <rect x="594.0" y="107" width="92.0" height="8" rx="2" fill="#059669"/>
+  <text x="691.0" y="114" class="val" style="font-size:6.9px;fill:#059669">Bound r_last&lt;-&gt;v_first +0.383 (p=0.0015)</text>
+  <rect x="594.0" y="117" width="4.0" height="7" rx="2" fill="#dc2626"/>
+  <text x="603.0" y="124" class="axis" style="font-size:6.8px">Dist r_first&lt;-&gt;v_last -0.014</text>
+  <text x="588.0" y="148" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Left-18 (2p block)</text>
+  <rect x="594.0" y="137" width="115.6" height="8" rx="2" fill="#059669"/>
+  <text x="714.6" y="144" class="val" style="font-size:6.9px;fill:#059669">Bound r_last&lt;-&gt;v_first +0.482 (p=0.0015)</text>
+  <rect x="594.0" y="147" width="12.8" height="7" rx="2" fill="#dc2626"/>
+  <text x="611.8" y="154" class="axis" style="font-size:6.8px">Dist r_first&lt;-&gt;v_last -0.053</text>
+  <text x="588.0" y="178" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">Right-18 (2p block)</text>
+  <rect x="594.0" y="167" width="67.7" height="8" rx="2" fill="#059669"/>
+  <text x="666.7" y="174" class="val" style="font-size:6.9px;fill:#059669">Bound r_last&lt;-&gt;v_first +0.282 (p=0.0156)</text>
+  <rect x="594.0" y="177" width="11.7" height="7" rx="2" fill="#94a3b8"/>
+  <text x="610.7" y="184" class="axis" style="font-size:6.8px">Dist r_first&lt;-&gt;v_last +0.049</text>
+  <line x1="480" y1="202" x2="882" y2="202" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="484" y="220" class="val" style="font-size:7.2px;fill:#059669">• Exact 2^11 sign-flip: Bound &gt; Dist in 3/3 spaces (All-86D 1p p=0.0020, 2p p=0.0015)</text>
+  <text x="484" y="237" class="axis" style="font-size:7.2px;fill:#1e293b">• Distant same-leaf vs Diff-Bif BG is NULL (All-86D p=0.085); vs Same-Bif p=0.991</text>
+  <text x="484" y="254" class="axis" style="font-size:7.1px;fill:#475569">• Sheet B5 (f107/f112): normal R/V (+0.562) &amp; boundary L2 (0.422); ONLY Conj drops (-0.110).</text>
+  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="298" class="subtitle">C. Herbal-A Pure Interior &amp; Shared-Stem 4p Lock (Exp1078)</text>
+  <text x="588.0" y="324" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">All Tokens (7,967)</text>
+  <rect x="594.0" y="315" width="120.0" height="9" rx="2" fill="#2563eb"/>
+  <text x="719.0" y="324" class="val" style="font-size:7.0px">Bif-in-Q=54.5% (p=0.0010)</text>
+  <text x="588.0" y="345" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">No P0/W0 Int (6,742)</text>
+  <rect x="594.0" y="336" width="113.8" height="9" rx="2" fill="#059669"/>
+  <text x="712.8" y="345" class="val" style="font-size:7.0px">Bif-in-Q=51.7% (p=0.0005)</text>
+  <text x="588.0" y="366" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">No P0/W0/Wl (5,522)</text>
+  <rect x="594.0" y="357" width="117.7" height="9" rx="2" fill="#0d9488"/>
+  <text x="716.7" y="366" class="val" style="font-size:7.0px">Bif-in-Q=53.5% (p=0.0005)</text>
+  <text x="588.0" y="387" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">73 Shared Stems Int</text>
+  <rect x="594.0" y="378" width="97.4" height="9" rx="2" fill="#7c3aed"/>
+  <text x="696.4" y="387" class="val" style="font-size:7.0px">Bif-in-Q=44.3% (p=0.0005)</text>
+  <line x1="480" y1="404" x2="882" y2="404" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="484" y="422" class="axis" style="font-size:7.2px;fill:#1e293b">• Slot Bias: cho- 80.3% Int | y- 35.5% W0 | da- 30.8% W_last | &lt;NULL&gt; 12.4% P0</text>
+  <text x="484" y="440" class="val" style="font-size:7.2px;fill:#7c3aed">• Yet on 73 identical shared interior stems (2,225 toks): Bif-in-Q=44.3% (p=0.0005, Conj_r=+0.678)</text>
+  <text x="484" y="466" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,078 experiments).</text>
+  <text x="28" y="505" class="note">v15.225.0 (Exp1076-1078, Fig. 345): Codex-Wide Raw vs Stem c=2 Burstiness, Q20 Boundary AR(1) Mechanism &amp; Herbal-A Interior Shared-Stem Lock.</text>
+</svg>

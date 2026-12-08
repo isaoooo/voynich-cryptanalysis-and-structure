@@ -30047,6 +30047,122 @@ def build_fig344_exp1073_1075(r1073: dict, r1074: dict, r1075: dict) -> str:
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
+def build_fig345_exp1076_1078(r1076: dict, r1077: dict, r1078: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w,
+        h,
+        "Fig. 345 — Exp1076–1078: Codex-Wide Raw vs Stem c=2 Burstiness, Q20 Boundary AR(1) vs Anchor &amp; Herbal-A Pure Interior Shared-Stem Lock",
+    )
+    lines.append(
+        '  <text x="28" y="34" class="title">Fig. 345 — Codex-Wide c=2 Burstiness (Exp1076), Q20 Boundary AR(1) vs Anchor (Exp1077) &amp; Herbal-A Interior Lock (Exp1078)</text>'
+    )
+    lines.append(
+        '  <text x="28" y="53" class="note">Exp1076: Raw MS408 1.25-2.60x brackets Naibbe (0.90x) &lt; MS408 &lt; Celsus/Greek/Chinese (3.3-4.1x) &lt;&lt; SelfCit (6.65x) | Exp1077: Boundary AR(1) p=0.0015 | Exp1078: Interior 51.7%.</text>'
+    )
+
+    # Panel A (Left, full height): Exp1076 Raw-Word c=2 Single-Leaf Enrichment Across MS408 & Controls
+    lines.append('  <rect x="24" y="68" width="430" height="410" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="40" y="90" class="subtitle">A. Raw-Word c=2 Single-Leaf Enrichment vs Null (Exp1076)</text>')
+    lines.append('  <text x="40" y="106" class="axis" style="font-size:7.3px">Zero-stripping raw surface words (100x matched-N CI; vertical dashed = 1.0x random null)</text>')
+    ms76 = r1076["ms408_sections"]
+    ct76 = r1076["external_controls"]
+    a_bars = [
+        ("Greshko Naibbe (Cipher)", ct76["Greshko_Naibbe"]["raw_word_full"]["c2_same_leaf_enrichment"], ct76["Greshko_Naibbe"]["raw_word_full"]["c2_same_para_enrichment"], "#94a3b8"),
+        ("MS408 Balneo Q13", ms76["Balneo_Q13"]["raw_word_full"]["c2_same_leaf_enrichment"], ms76["Balneo_Q13"]["raw_word_full"]["c2_same_para_enrichment"], "#2563eb"),
+        ("Old Italian (Control)", ct76["Old_Italian"]["raw_word_full"]["c2_same_leaf_enrichment"], ct76["Old_Italian"]["raw_word_full"]["c2_same_para_enrichment"], "#0d9488"),
+        ("MS408 Herbal-B", ms76["Herbal_B"]["raw_word_full"]["c2_same_leaf_enrichment"], ms76["Herbal_B"]["raw_word_full"]["c2_same_para_enrichment"], "#2563eb"),
+        ("MS408 Pharma-A", ms76["Pharma_A"]["raw_word_full"]["c2_same_leaf_enrichment"], ms76["Pharma_A"]["raw_word_full"]["c2_same_para_enrichment"], "#2563eb"),
+        ("MS408 Stars Q20", ms76["Stars_Q20"]["raw_word_full"]["c2_same_leaf_enrichment"], ms76["Stars_Q20"]["raw_word_full"]["c2_same_para_enrichment"], "#1d4ed8"),
+        ("MS408 Herbal-A", ms76["Herbal_A"]["raw_word_full"]["c2_same_leaf_enrichment"], ms76["Herbal_A"]["raw_word_full"]["c2_same_para_enrichment"], "#1d4ed8"),
+        ("Homophonic Celsus", ct76["Homophonic_Celsus"]["raw_word_full"]["c2_same_leaf_enrichment"], ct76["Homophonic_Celsus"]["raw_word_full"]["c2_same_para_enrichment"], "#d97706"),
+        ("Latin Celsus", ct76["Latin_Celsus"]["raw_word_full"]["c2_same_leaf_enrichment"], ct76["Latin_Celsus"]["raw_word_full"]["c2_same_para_enrichment"], "#059669"),
+        ("Ancient Greek (UD)", ct76["Ancient_Greek_UD"]["raw_word_full"]["c2_same_leaf_enrichment"], ct76["Ancient_Greek_UD"]["raw_word_full"]["c2_same_para_enrichment"], "#059669"),
+        ("Classical Chinese (UD)", ct76["Classical_Chinese_UD"]["raw_word_full"]["c2_same_leaf_enrichment"], ct76["Classical_Chinese_UD"]["raw_word_full"]["c2_same_para_enrichment"], "#059669"),
+        ("Timm-Schinner SelfCit", ct76["TimmSchinner_SelfCit"]["raw_word_full"]["c2_same_leaf_enrichment"], ct76["TimmSchinner_SelfCit"]["raw_word_full"]["c2_same_para_enrichment"], "#dc2626"),
+    ]
+    ax0 = 158.0
+    x1 = ax0 + 1.0 * 24.0
+    lines.append(f'  <line x1="{x1:.1f}" y1="114" x2="{x1:.1f}" y2="392" stroke="#64748b" stroke-width="1" stroke-dasharray="3,2"/>')
+    for idx, (lbl, enr, sp_enr, col) in enumerate(a_bars):
+        yc = 124 + idx * 23
+        bw = min(max(enr * 24.0, 4.0), 165.0)
+        lines.append(f'  <text x="{ax0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:6.9px">{enr:.2f}x (sameP {sp_enr:.1f}x)</text>')
+    lines.append('  <line x1="38" y1="402" x2="438" y2="402" stroke="#cbd5e1" stroke-width="1"/>')
+    dt76 = r1076["direct_fisher_tests"]
+    lines.append(
+        f'  <text x="40" y="420" class="val" style="font-size:7.2px;fill:#1d4ed8">• Refinement of Exp1075: Stars Raw c=2 is 1.80x (not 0.82x; peeled stem drops to 0.82x)</text>'
+    )
+    lines.append(
+        f'  <text x="40" y="438" class="axis" style="font-size:7.2px;fill:#1e293b">• Raw c=2 Fisher: Stars &lt; Celsus p={dt76["fisher_raw_stars_lt_celsus_c2"]:.2e} | Stars vs Italian p={dt76["fisher_raw_stars_lt_italian_c2"]:.2f} NS</text>'
+    )
+    lines.append(
+        '  <text x="40" y="456" class="val" style="font-size:7.2px;fill:#059669">• MS 408 (1.25-2.60x) sits cleanly above Naibbe (0.90x) and far below Self-Cit (6.65x, sameP 73.9x).</text>'
+    )
+
+    # Panel B (Top-Right): Exp1077 Stars Q20 Boundary-Adjacent AR(1) vs Whole-Leaf Static Anchor
+    lines.append('  <rect x="466" y="68" width="430" height="198" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="90" class="subtitle">B. Q20 2p R/V Mechanism: Boundary AR(1) vs Anchor (Exp1077)</text>')
+    pa77 = r1077["part_a_boundary_ar1_vs_leaf_anchor"]
+    b_rows = [
+        ("All-86D (2p block)", pa77["All_86D"]["boundary_2p_block_mean"], pa77["All_86D"]["distant_2p_block_mean"], pa77["All_86D"]["p_exact_signflip_2p_boundary_gt_distant"]),
+        ("Left-18 (2p block)", pa77["Left_18"]["boundary_2p_block_mean"], pa77["Left_18"]["distant_2p_block_mean"], pa77["Left_18"]["p_exact_signflip_2p_boundary_gt_distant"]),
+        ("Right-18 (2p block)", pa77["Right_18"]["boundary_2p_block_mean"], pa77["Right_18"]["distant_2p_block_mean"], pa77["Right_18"]["p_exact_signflip_2p_boundary_gt_distant"]),
+    ]
+    bx0 = 594.0
+    for idx, (lbl, bv, dv, pv) in enumerate(b_rows):
+        yc = 116 + idx * 30
+        bwb = min(max(bv * 240.0, 4.0), 125.0)
+        bwd = min(max(abs(dv) * 240.0, 4.0), 80.0)
+        lines.append(f'  <text x="{bx0 - 6:.1f}" y="{yc + 2}" text-anchor="end" class="axis" style="font-size:7.4px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 9}" width="{bwb:.1f}" height="8" rx="2" fill="#059669"/>')
+        lines.append(f'  <text x="{bx0 + bwb + 5:.1f}" y="{yc - 2}" class="val" style="font-size:6.9px;fill:#059669">Bound r_last&lt;-&gt;v_first {bv:+.3f} (p={pv:.4f})</text>')
+        col_d = "#94a3b8" if dv >= 0 else "#dc2626"
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc + 1}" width="{bwd:.1f}" height="7" rx="2" fill="{col_d}"/>')
+        lines.append(f'  <text x="{bx0 + bwd + 5:.1f}" y="{yc + 8}" class="axis" style="font-size:6.8px">Dist r_first&lt;-&gt;v_last {dv:+.3f}</text>')
+    lines.append('  <line x1="480" y1="202" x2="882" y2="202" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        f'  <text x="484" y="220" class="val" style="font-size:7.2px;fill:#059669">• Exact 2^11 sign-flip: Bound &gt; Dist in 3/3 spaces (All-86D 1p p=0.0020, 2p p=0.0015)</text>'
+    )
+    lines.append(
+        f'  <text x="484" y="237" class="axis" style="font-size:7.2px;fill:#1e293b">• Distant same-leaf vs Diff-Bif BG is NULL (All-86D p=0.085); vs Same-Bif p=0.991</text>'
+    )
+    lines.append(
+        '  <text x="484" y="254" class="axis" style="font-size:7.1px;fill:#475569">• Sheet B5 (f107/f112): normal R/V (+0.562) &amp; boundary L2 (0.422); ONLY Conj drops (-0.110).</text>'
+    )
+
+    # Panel C (Bottom-Right): Exp1078 Herbal-A cho-/<NULL> vs y-/da- Pure Interior & Shared-Stem Lock
+    lines.append('  <rect x="466" y="276" width="430" height="202" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="482" y="298" class="subtitle">C. Herbal-A Pure Interior &amp; Shared-Stem 4p Lock (Exp1078)</text>')
+    pa78 = r1078["part_a_interior_lock_regimes"]
+    pb78 = r1078["part_b_slot_and_allomorphy"]
+    c_rows = [
+        ("All Tokens (7,967)", pa78["All_Tokens"]["pc1_vd_post_5conf"]["pct_within_quire_between_bifolium"], pa78["All_Tokens"]["pc1_vd_post_5conf"]["within_quire_bifolium_perm_p"], "#2563eb"),
+        ("No P0/W0 Int (6,742)", pa78["No_P0_No_W0_Interior"]["pc1_vd_post_5conf"]["pct_within_quire_between_bifolium"], pa78["No_P0_No_W0_Interior"]["pc1_vd_post_5conf"]["within_quire_bifolium_perm_p"], "#059669"),
+        ("No P0/W0/Wl (5,522)", pa78["Strict_Interior_No_Wlast"]["pc1_vd_post_5conf"]["pct_within_quire_between_bifolium"], pa78["Strict_Interior_No_Wlast"]["pc1_vd_post_5conf"]["within_quire_bifolium_perm_p"], "#0d9488"),
+        ("73 Shared Stems Int", pb78["shared_stem_interior_ratio_vd"]["pct_within_quire_between_bifolium"], pb78["shared_stem_interior_ratio_vd"]["within_quire_bifolium_perm_p"], "#7c3aed"),
+    ]
+    cx0 = 594.0
+    for idx, (lbl, bpct, bp, col) in enumerate(c_rows):
+        yc = 320 + idx * 21
+        bw = min(max(bpct * 2.2, 4.0), 130.0)
+        lines.append(f'  <text x="{cx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:7.3px;fill:#1e293b">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 5}" width="{bw:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:7.0px">Bif-in-Q={bpct:.1f}% (p={bp:.4f})</text>')
+    lines.append('  <line x1="480" y1="404" x2="882" y2="404" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(
+        '  <text x="484" y="422" class="axis" style="font-size:7.2px;fill:#1e293b">• Slot Bias: cho- 80.3% Int | y- 35.5% W0 | da- 30.8% W_last | &lt;NULL&gt; 12.4% P0</text>'
+    )
+    lines.append(
+        f'  <text x="484" y="440" class="val" style="font-size:7.2px;fill:#7c3aed">• Yet on 73 identical shared interior stems (2,225 toks): Bif-in-Q=44.3% (p=0.0005, Conj_r=+0.678)</text>'
+    )
+    lines.append('  <text x="484" y="466" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,078 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.225.0 (Exp1076-1078, Fig. 345): Codex-Wide Raw vs Stem c=2 Burstiness, Q20 Boundary AR(1) Mechanism &amp; Herbal-A Interior Shared-Stem Lock.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31111,6 +31227,9 @@ def generate_figures() -> list[Path]:
     r1073 = json.loads((RESULTS_DIR / "exp1073_herbalA_left18_4p_bifolium_prefix_anatomy_pharma_transfer_and_visual16d.json").read_text(encoding="utf-8"))
     r1074 = json.loads((RESULTS_DIR / "exp1074_stars_q20_bifolium_4p_vs_same_leaf_2p_zodiac_vs_starsmode_vs_all86d.json").read_text(encoding="utf-8"))
     r1075 = json.loads((RESULTS_DIR / "exp1075_stars_post_36affix_residual_stems_localization_vs_celsus_and_rare_mi.json").read_text(encoding="utf-8"))
+    r1076 = json.loads((RESULTS_DIR / "exp1076_codex_wide_rare_c2_c35_single_leaf_burstiness_raw_vs_stem_and_controls.json").read_text(encoding="utf-8"))
+    r1077 = json.loads((RESULTS_DIR / "exp1077_stars_q20_b5_discordant_sheet_and_rv_boundary_ar1_vs_leaf_anchor.json").read_text(encoding="utf-8"))
+    r1078 = json.loads((RESULTS_DIR / "exp1078_herbalA_cho_null_vs_y_da_prefix_stem_binding_slot_and_interior_lock.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -31457,6 +31576,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig342_exp1067_1069_drop_e_residual_collapse_herbalA_confounds_and_hand2_quire_blocks.svg", build_fig342_exp1067_1069(r1067, r1068, r1069)),
         (FIGURES_DIR / "fig343_exp1070_1072_post_affix_stem_budget_curB_shared_quire_and_herbalA_4p_bifolium.svg", build_fig343_exp1070_1072(r1070, r1071, r1072)),
         (FIGURES_DIR / "fig344_exp1073_1075_herbalA_left18_anatomy_q20_2p_vs_4p_and_stars_rare_c2.svg", build_fig344_exp1073_1075(r1073, r1074, r1075)),
+        (FIGURES_DIR / "fig345_exp1076_1078_codex_c2_burstiness_q20_boundary_ar1_and_herbalA_interior_lock.svg", build_fig345_exp1076_1078(r1076, r1077, r1078)),
     ]
     written = []
     for path, content in outputs:

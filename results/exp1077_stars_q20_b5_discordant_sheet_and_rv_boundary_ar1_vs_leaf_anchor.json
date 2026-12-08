@@ -1,0 +1,158 @@
+{
+  "experiment": "Exp1077",
+  "title": "Stars Q20 B5 Discordant Sheet Audit & 2p R/V Lock Mechanism (Boundary AR(1) vs Whole-Leaf Static Anchor)",
+  "sample_counts": {
+    "n_q20_folios": 23,
+    "n_q20_paragraphs_ge10tok": 285,
+    "n_complete_rv_leaves": 11,
+    "complete_rv_leaves": [
+      "f103",
+      "f104",
+      "f105",
+      "f106",
+      "f107",
+      "f108",
+      "f111",
+      "f112",
+      "f113",
+      "f114",
+      "f115"
+    ]
+  },
+  "part_a_boundary_ar1_vs_leaf_anchor": {
+    "Right_18": {
+      "n_complete_leaves": 11,
+      "within_page_adj_mean": 0.221,
+      "boundary_1p_rlast_vfirst_mean": 0.275,
+      "distant_1p_rfirst_vlast_mean": 0.0639,
+      "delta_1p_boundary_minus_distant": 0.211,
+      "p_exact_signflip_1p_boundary_gt_distant": 0.061523,
+      "boundary_2p_block_mean": 0.2819,
+      "distant_2p_block_mean": 0.0488,
+      "delta_2p_boundary_minus_distant": 0.2331,
+      "p_exact_signflip_2p_boundary_gt_distant": 0.015625,
+      "cross_leaf_same_bif_2p_mean": 0.1664,
+      "cross_leaf_diff_bif_bg_2p_mean": -0.0482,
+      "delta_distant_same_leaf_minus_bg": 0.097,
+      "p_exact_signflip_distant_gt_bg": 0.14648,
+      "delta_distant_same_leaf_minus_same_bif": -0.1176,
+      "p_exact_signflip_distant_gt_same_bif": 0.89111
+    },
+    "Left_18": {
+      "n_complete_leaves": 11,
+      "within_page_adj_mean": 0.2483,
+      "boundary_1p_rlast_vfirst_mean": 0.336,
+      "distant_1p_rfirst_vlast_mean": 0.0831,
+      "delta_1p_boundary_minus_distant": 0.2529,
+      "p_exact_signflip_1p_boundary_gt_distant": 0.020508,
+      "boundary_2p_block_mean": 0.4817,
+      "distant_2p_block_mean": -0.0532,
+      "delta_2p_boundary_minus_distant": 0.5348,
+      "p_exact_signflip_2p_boundary_gt_distant": 0.0014648,
+      "cross_leaf_same_bif_2p_mean": 0.0759,
+      "cross_leaf_diff_bif_bg_2p_mean": -0.1176,
+      "delta_distant_same_leaf_minus_bg": 0.0645,
+      "p_exact_signflip_distant_gt_bg": 0.21533,
+      "delta_distant_same_leaf_minus_same_bif": -0.1291,
+      "p_exact_signflip_distant_gt_same_bif": 0.89014
+    },
+    "All_86D": {
+      "n_complete_leaves": 11,
+      "within_page_adj_mean": 0.2419,
+      "boundary_1p_rlast_vfirst_mean": 0.3242,
+      "distant_1p_rfirst_vlast_mean": 0.098,
+      "delta_1p_boundary_minus_distant": 0.2262,
+      "p_exact_signflip_1p_boundary_gt_distant": 0.0019531,
+      "boundary_2p_block_mean": 0.3834,
+      "distant_2p_block_mean": -0.0136,
+      "delta_2p_boundary_minus_distant": 0.397,
+      "p_exact_signflip_2p_boundary_gt_distant": 0.0014648,
+      "cross_leaf_same_bif_2p_mean": 0.1047,
+      "cross_leaf_diff_bif_bg_2p_mean": -0.084,
+      "delta_distant_same_leaf_minus_bg": 0.0704,
+      "p_exact_signflip_distant_gt_bg": 0.084961,
+      "delta_distant_same_leaf_minus_same_bif": -0.1182,
+      "p_exact_signflip_distant_gt_same_bif": 0.99121
+    }
+  },
+  "part_b_sheet_by_sheet_all86d": [
+    {
+      "bifolium_B": "1",
+      "leaves": [
+        "f103",
+        "f116"
+      ],
+      "n_folios": 3,
+      "n_paras": 39,
+      "mean_rv_cos_all86d": 0.6458,
+      "mean_conjoint_cos_all86d": 0.5025,
+      "mean_within_page_step_l2": 0.4195,
+      "mean_rv_boundary_step_l2": 0.4583
+    },
+    {
+      "bifolium_B": "2",
+      "leaves": [
+        "f104",
+        "f115"
+      ],
+      "n_folios": 4,
+      "n_paras": 52,
+      "mean_rv_cos_all86d": 0.244,
+      "mean_conjoint_cos_all86d": 0.1834,
+      "mean_within_page_step_l2": 0.4447,
+      "mean_rv_boundary_step_l2": 0.4222
+    },
+    {
+      "bifolium_B": "3",
+      "leaves": [
+        "f105",
+        "f114"
+      ],
+      "n_folios": 4,
+      "n_paras": 45,
+      "mean_rv_cos_all86d": 0.581,
+      "mean_conjoint_cos_all86d": 0.3441,
+      "mean_within_page_step_l2": 0.4072,
+      "mean_rv_boundary_step_l2": 0.3574
+    },
+    {
+      "bifolium_B": "4",
+      "leaves": [
+        "f106",
+        "f113"
+      ],
+      "n_folios": 4,
+      "n_paras": 61,
+      "mean_rv_cos_all86d": 0.2587,
+      "mean_conjoint_cos_all86d": 0.162,
+      "mean_within_page_step_l2": 0.4471,
+      "mean_rv_boundary_step_l2": 0.3627
+    },
+    {
+      "bifolium_B": "5",
+      "leaves": [
+        "f107",
+        "f112"
+      ],
+      "n_folios": 4,
+      "n_paras": 53,
+      "mean_rv_cos_all86d": 0.5619,
+      "mean_conjoint_cos_all86d": -0.1102,
+      "mean_within_page_step_l2": 0.4302,
+      "mean_rv_boundary_step_l2": 0.4217
+    },
+    {
+      "bifolium_B": "6",
+      "leaves": [
+        "f108",
+        "f111"
+      ],
+      "n_folios": 4,
+      "n_paras": 35,
+      "mean_rv_cos_all86d": 0.5631,
+      "mean_conjoint_cos_all86d": 0.1866,
+      "mean_within_page_step_l2": 0.4017,
+      "mean_rv_boundary_step_l2": 0.4011
+    }
+  ]
+}

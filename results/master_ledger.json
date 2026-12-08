@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1075,
+  "n_experiments_indexed": 1078,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -30052,6 +30052,107 @@
         },
         {
           "test_id": "exp1075_celsus_top_post36affix_stem_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1076,
+      "exp_id": "Exp1076",
+      "script": "src/exp1076_codex_wide_rare_c2_c35_single_leaf_burstiness_raw_vs_stem_and_controls.py",
+      "result_json": "results/exp1076_codex_wide_rare_c2_c35_single_leaf_burstiness_raw_vs_stem_and_controls.json",
+      "figure": "Fig. 345",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Codex-Wide c=2 & c=3..5 Rare-Word Single-Leaf Burstiness (Raw vs Stem, Same-Para vs Cross-Para, 100x Matched-N CI & Controls)",
+      "headline": "Exp1076 (Layer-4 Pivot — Codex-Wide c=2 & c=3..5 Rare-Word Single-Leaf Burstiness Raw-Word vs Peeled-Stem, Same-Para vs Cross-Para Decomposition, 100x Matched-N Subsampling",
+      "fdr_tests": [
+        {
+          "test_id": "exp1076_raw_stars_lt_celsus_c2_fisher",
+          "role": "positive_claim",
+          "raw_p": 1.3634e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1076_raw_stars_vs_italian_c2_null",
+          "role": "null_control",
+          "raw_p": 0.92552,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1077,
+      "exp_id": "Exp1077",
+      "script": "src/exp1077_stars_q20_b5_discordant_sheet_and_rv_boundary_ar1_vs_leaf_anchor.py",
+      "result_json": "results/exp1077_stars_q20_b5_discordant_sheet_and_rv_boundary_ar1_vs_leaf_anchor.json",
+      "figure": "Fig. 345",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Stars Q20 B5 Discordant Sheet Audit & 2p R/V Lock Mechanism (Boundary AR(1) vs Whole-Leaf Static Anchor)",
+      "headline": "Exp1077 (Layer-4 Pivot — Stars Q20 Discordant Sheet B5 [f107/f112] & Direct Mechanism Test of 2-Page R/V Lock: Boundary-Crossing AR(1) Memory [r_last <-> v_first] vs Whole-Leaf Static Anchor [r_first <-> v_last])",
+      "fdr_tests": [
+        {
+          "test_id": "exp1077_q20_all86d_2p_boundary_gt_distant_signflip",
+          "role": "positive_claim",
+          "raw_p": 0.0014648,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1077_q20_left18_2p_boundary_gt_distant_signflip",
+          "role": "positive_claim",
+          "raw_p": 0.0014648,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1077_q20_all86d_distant_sameleaf_vs_bg_null",
+          "role": "null_control",
+          "raw_p": 0.084961,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1078,
+      "exp_id": "Exp1078",
+      "script": "src/exp1078_herbalA_cho_null_vs_y_da_prefix_stem_binding_slot_and_interior_lock.py",
+      "result_json": "results/exp1078_herbalA_cho_null_vs_y_da_prefix_stem_binding_slot_and_interior_lock.json",
+      "figure": "Fig. 345",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Herbal-A cho-/<NULL> vs y-/da- Pure Interior 4p Bifolium Lock, Line-Slot Profile & Shared-Stem Allomorphy",
+      "headline": "Exp1078 (Layer-4 Pivot — Herbal-A cho-/<NULL> vs y-/da- Prefix Opposition Pure Interior-Token 4p Bifolium Lock [Excluding P0 & W0], Line-Slot Profile & Shared-Stem Allomorphy)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1078_herbalA_no_p0_w0_interior_pc1_bif_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1078_herbalA_strict_interior_cho_bif_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1078_herbalA_shared_stem_interior_ratio_bif_perm",
           "role": "positive_claim",
           "raw_p": 0.00049975,
           "survives_fdr_005": true

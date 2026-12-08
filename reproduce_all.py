@@ -1091,6 +1091,9 @@ from exp1072_herbalA_true_physical_unit_bifolium_4p_vs_same_leaf_2p_all_spaces i
 from exp1073_herbalA_left18_4p_bifolium_prefix_anatomy_pharma_transfer_and_visual16d import run_exp1073
 from exp1074_stars_q20_bifolium_4p_vs_same_leaf_2p_zodiac_vs_starsmode_vs_all86d import run_exp1074
 from exp1075_stars_post_36affix_residual_stems_localization_vs_celsus_and_rare_mi import run_exp1075
+from exp1076_codex_wide_rare_c2_c35_single_leaf_burstiness_raw_vs_stem_and_controls import run_exp1076
+from exp1077_stars_q20_b5_discordant_sheet_and_rv_boundary_ar1_vs_leaf_anchor import run_exp1077
+from exp1078_herbalA_cho_null_vs_y_da_prefix_stem_binding_slot_and_interior_lock import run_exp1078
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2193,6 +2196,9 @@ def main():
     r1073 = run_exp1073()
     r1074 = run_exp1074()
     r1075 = run_exp1075()
+    r1076 = run_exp1076()
+    r1077 = run_exp1077()
+    r1078 = run_exp1078()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3478,6 +3484,9 @@ def main():
             "exp1073_herbalA_l18_cho_bif_pct": r1073["part_a_prefix_anatomy"]["prefixes_sorted_by_abs_loading_post"][0]["pct_bif_in_q"],
             "exp1074_stars_q20_all86d_bif_pct": r1074["part_a_1d_axes"]["All86D_StarsPC1_1D"]["pct_within_quire_between_bifolium"],
             "exp1075_stars_c2_single_leaf_excl_pct": round(100.0 * r1075["part_b_rare_stem_leaf_mi_gap"]["MS408_Stars_Rare"]["single_leaf_excl_c2_types"], 2),
+            "exp1076_stars_raw_c2_enrichment": r1076["ms408_sections"]["Stars_Q20"]["raw_word_full"]["c2_same_leaf_enrichment"],
+            "exp1077_q20_all86d_2p_bound_gt_dist_p": r1077["part_a_boundary_ar1_vs_leaf_anchor"]["All_86D"]["p_exact_signflip_2p_boundary_gt_distant"],
+            "exp1078_herbalA_shared_stem_int_bif_pct": r1078["part_b_slot_and_allomorphy"]["shared_stem_interior_ratio_vd"]["pct_within_quire_between_bifolium"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
