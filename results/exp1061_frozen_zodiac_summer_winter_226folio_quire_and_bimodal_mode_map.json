@@ -1,0 +1,170 @@
+{
+  "experiment": "Exp1061",
+  "title": "Frozen Zodiac Summer/Winter Right-18 Axis: All 226 Folios, Quire 20/13 Geometry & Cross-Section Bimodal Mode Scope",
+  "part_a_sections": {
+    "Herbal_A": {
+      "n_folios": 95,
+      "mean": 0.0455,
+      "sd": 0.0253
+    },
+    "Pharma": {
+      "n_folios": 16,
+      "mean": 0.0051,
+      "sd": 0.0223
+    },
+    "Astro": {
+      "n_folios": 8,
+      "mean": -0.012,
+      "sd": 0.0445
+    },
+    "Zodiac": {
+      "n_folios": 12,
+      "mean": -0.0235,
+      "sd": 0.0386
+    },
+    "Cosmo": {
+      "n_folios": 10,
+      "mean": 0.0025,
+      "sd": 0.0311
+    },
+    "Herbal_B": {
+      "n_folios": 32,
+      "mean": -0.0409,
+      "sd": 0.0575
+    },
+    "Stars": {
+      "n_folios": 25,
+      "mean": -0.0267,
+      "sd": 0.0399
+    },
+    "Balneo": {
+      "n_folios": 19,
+      "mean": -0.1012,
+      "sd": 0.03
+    }
+  },
+  "part_a_labels": {
+    "Lf": {
+      "n_tokens": 205,
+      "score": -0.0338
+    },
+    "Lc": {
+      "n_tokens": 36,
+      "score": -0.0754
+    },
+    "Lt": {
+      "n_tokens": 56,
+      "score": -0.0684
+    },
+    "Ln": {
+      "n_tokens": 64,
+      "score": -0.1048
+    },
+    "Lz": {
+      "n_tokens": 344,
+      "score": -0.0532
+    },
+    "Ls": {
+      "n_tokens": 84,
+      "score": -0.014
+    }
+  },
+  "part_b_quire_geometry": {
+    "Quire20_Stars": {
+      "n_leaves": 12,
+      "linear_order_rho": 0.014,
+      "linear_order_p": 0.96559,
+      "nesting_outer_to_inner_rho": -0.0989,
+      "nesting_outer_to_inner_p": 0.75965,
+      "conjoint_mean_abs_diff": 0.0444,
+      "nonconjoint_mean_abs_diff": 0.0377,
+      "p_conjoint_closer": 0.78097,
+      "leaf_scores": {
+        "f103": -0.0684,
+        "f104": -0.007,
+        "f105": -0.0081,
+        "f106": -0.0164,
+        "f107": 0.0063,
+        "f108": -0.1061,
+        "f111": -0.0274,
+        "f112": -0.0615,
+        "f113": 0.0072,
+        "f114": -0.0134,
+        "f115": -0.0456,
+        "f116": -0.016
+      }
+    },
+    "Quire13_Balneo": {
+      "n_leaves": 10,
+      "linear_order_rho": -0.4788,
+      "linear_order_p": 0.16152,
+      "nesting_outer_to_inner_rho": 0.4924,
+      "nesting_outer_to_inner_p": 0.14827,
+      "conjoint_mean_abs_diff": 0.0249,
+      "nonconjoint_mean_abs_diff": 0.0287,
+      "p_conjoint_closer": 0.46515,
+      "leaf_scores": {
+        "f75": -0.0913,
+        "f76": -0.1002,
+        "f77": -0.1138,
+        "f78": -0.1126,
+        "f79": -0.083,
+        "f80": -0.0353,
+        "f81": -0.1051,
+        "f82": -0.1042,
+        "f83": -0.1202,
+        "f84": -0.1312
+      }
+    }
+  },
+  "part_c_bimodal_mode_scope": {
+    "Stars": {
+      "n_folios": 25,
+      "n_modeA": 15,
+      "n_modeB": 10,
+      "modeA_zodiac_mean": -0.008,
+      "modeB_zodiac_mean": -0.0548,
+      "cohen_d": 1.379,
+      "auroc": 0.8067,
+      "mw_p": 0.011607,
+      "pc1_vs_zodiac_abs_r": 0.7922,
+      "pc1_vs_zodiac_p": 2.3642e-06
+    },
+    "Herbal_A": {
+      "n_folios": 95,
+      "n_modeA": 52,
+      "n_modeB": 43,
+      "modeA_zodiac_mean": 0.0474,
+      "modeB_zodiac_mean": 0.0433,
+      "cohen_d": 0.16,
+      "auroc": 0.5407,
+      "mw_p": 0.49862,
+      "pc1_vs_zodiac_abs_r": 0.1209,
+      "pc1_vs_zodiac_p": 0.24307
+    },
+    "Herbal_B": {
+      "n_folios": 32,
+      "n_modeA": 16,
+      "n_modeB": 16,
+      "modeA_zodiac_mean": 0.0038,
+      "modeB_zodiac_mean": -0.0856,
+      "cohen_d": 2.464,
+      "auroc": 0.9688,
+      "mw_p": 6.6741e-06,
+      "pc1_vs_zodiac_abs_r": 0.8975,
+      "pc1_vs_zodiac_p": 3.4675e-12
+    },
+    "Cosmo": {
+      "n_folios": 10,
+      "n_modeA": 9,
+      "n_modeB": 1,
+      "modeA_zodiac_mean": -0.003,
+      "modeB_zodiac_mean": 0.0523,
+      "cohen_d": 2.817,
+      "auroc": 1.0,
+      "mw_p": 0.2,
+      "pc1_vs_zodiac_abs_r": 0.6339,
+      "pc1_vs_zodiac_p": 0.04905
+    }
+  }
+}

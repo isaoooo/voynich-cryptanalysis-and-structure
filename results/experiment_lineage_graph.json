@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1060,
-  "n_edges": 1600,
+  "n_nodes": 1063,
+  "n_edges": 1603,
   "status_counts": {
     "refuted": 48,
-    "supported": 909,
+    "supported": 912,
     "null": 84,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1233,
+    "derived_from": 1235,
     "refutes": 22,
     "synthesizes": 284,
-    "narrows": 61
+    "narrows": 62
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -35556,6 +35556,11 @@
           "exp_id": "Exp1043",
           "exp_num": 1043,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1062",
+          "exp_num": 1062,
+          "relation": "narrows"
         }
       ]
     },
@@ -36217,7 +36222,13 @@
           "relation": "narrows"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1063",
+          "exp_num": 1063,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1060",
@@ -36237,6 +36248,82 @@
         {
           "exp_id": "Exp1056",
           "exp_num": 1056,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1061",
+          "exp_num": 1061,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1061",
+      "exp_num": 1061,
+      "title": "Frozen Zodiac Summer/Winter Right-18 Axis: All 226 Folios, Quire 20/13 Geometry & Cross-Section Bimodal Mode Scope",
+      "headline": "Exp1061 (Layer-4 Pivot — Frozen Zodiac Summer/Winter Right-18 Axis Across All 226 Folios, Physical Quire 20/13 Bifolium Geometry & Cross-Section Bimodal Mode Scope)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 340",
+      "script": "src/exp1061_frozen_zodiac_summer_winter_226folio_quire_and_bimodal_mode_map.py",
+      "parents": [
+        {
+          "exp_id": "Exp1060",
+          "exp_num": 1060,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1062",
+      "exp_num": 1062,
+      "title": "Stars Top-50 Stem 3-Dial Internal Wiring: Same-Word vs Strict Cross-Word Other-Token Control",
+      "headline": "Exp1062 (Layer-4 Pivot — Stars Top-50 Stem 3-Dial Internal Wiring Diagram Same-Word Included vs Strict Cross-Word Other-Token Affix Control)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 340",
+      "script": "src/exp1062_stars_top50_stem_3dial_wiring_sameword_vs_crossword_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp1038",
+          "exp_num": 1038,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1063",
+      "exp_num": 1063,
+      "title": "Hurwicz Small-K Bias Calibration & 18-Suffix Decomposition of Balneo's Zodiac vs Stars-Mode Divergence",
+      "headline": "Exp1063 (Layer-4 Pivot — Hurwicz Small-K Bias Calibration & 18-Suffix Decomposition of Balneo's Zodiac-Axis vs Stars-Mode Divergence)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 340",
+      "script": "src/exp1063_balneo_zodiac_vs_stars_mode_suffix_decomposition_and_hurwicz_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1059",
+          "exp_num": 1059,
           "relation": "derived_from"
         }
       ],
@@ -50456,6 +50543,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1038",
+      "target": "Exp1062",
+      "source_num": 1038,
+      "target_num": 1062,
+      "relation": "narrows",
+      "note": "[Top-50 Stem Cross-Word Decoupling] Removing within-word orthographic co-occurrence collapses Stars Top-50 stem linkage to Right-18 ZodiacSummer from 13/50 -> 0/50 BH-FDR (stem 'e': r=-0.500 -> -0.149 q=0.154 NULL) and Left-18 from 6/50 -> 1/50 ('l' q=0.038), proving affix AR(1) walks run nearly independently of the Top-50 stem layer",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp1040",
       "target": "Exp1045",
       "source_num": 1040,
@@ -50642,6 +50738,24 @@
       "target_num": 1060,
       "relation": "derived_from",
       "note": "[Explicit Zodiac Polarity & 277-Para Overlap] Mode2(V:a) == Zodiac Summer (+23deg Gemini: -in/-r/-ar/-iin) & Mode1(V:e/-edy) == Zodiac Winter (-23deg Sagitt: -edy/-ey/-dy/-y) (signed cos=-0.575 p=0.0126); 277 paras separate cleanly (AUROC=0.876/0.763) with 41.3%-57.6% overlap & symmetric linear mean reversion around shifted leaf anchors (slope -0.92/-0.77, p<3e-12)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1059",
+      "target": "Exp1063",
+      "source_num": 1059,
+      "target_num": 1063,
+      "relation": "derived_from",
+      "note": "[Hurwicz Bias Calibration & Balneo 18-Suffix Split] Balneo's orth phi (-0.165) was 100% Hurwicz small-K bias (OrthExc=-0.005 NULL), while Balneo OnZodiac is genuine positive AR(1) (FolExc=+0.243 p=5.0e-3, SecExc=+0.206 p=4.5e-3) driven by -ar (+0.239 p=0.017), -al, -hy & -iin (heavy Zodiac weight vs weak StarsMode weight); Herbal-B OnMode FolExc=+0.262 (p=0.017), Currier A 100% zero",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1060",
+      "target": "Exp1061",
+      "source_num": 1060,
+      "target_num": 1061,
+      "relation": "derived_from",
+      "note": "[Frozen Zodiac Axis Currier-B Scope] Frozen @Lz Zodiac Summer/Winter axis cleanly separates Herbal-B K=2 modes (AUROC=0.969, d=2.46, p=6.7e-6; PC1 |r|=0.897 p=3.5e-12) & Stars (AUROC=0.807, p=0.012; PC1 |r|=0.792) while Herbal-A is 100% orthogonal NULL (AUROC=0.541 p=0.50); Q20/Q13 physical nesting order is NULL (p=0.15..0.97)",
       "evidence_source": "curated"
     }
   ]

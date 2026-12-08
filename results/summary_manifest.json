@@ -1,5 +1,5 @@
 {
-  "version": "15.219.0",
+  "version": "15.220.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1248,6 +1248,9 @@
     "exp1058_l18_multinom_z": 2.14,
     "exp1059_zscore_phi_on_mode": 0.2166,
     "exp1060_mode_zodiac_signed_cos": -0.5745,
-    "audit_positive_claims_surviving_bh_fdr_005": 1254
+    "exp1061_herbalB_zodiac_auroc": 0.9688,
+    "exp1062_r18_crossword_bh_fdr": 0,
+    "exp1063_balneo_hurwicz_zodiac_exc": 0.243,
+    "audit_positive_claims_surviving_bh_fdr_005": 1258
   }
 }

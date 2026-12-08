@@ -928,6 +928,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1058 = load("exp1058_stars_left18_independent_ar1_axis_anatomy_and_cross_section_map.json")
     r1059 = load("exp1059_right18_3scale_robustness_audit_loo_zscore_and_cross_section_projection.json")
     r1060 = load("exp1060_stars_right18_mode1_vs_mode2_axis_trajectories_overlap_and_zodiac_polarity.json")
+    r1061 = load("exp1061_frozen_zodiac_summer_winter_226folio_quire_and_bimodal_mode_map.json")
+    r1062 = load("exp1062_stars_top50_stem_3dial_wiring_sameword_vs_crossword_control.json")
+    r1063 = load("exp1063_balneo_zodiac_vs_stars_mode_suffix_decomposition_and_hurwicz_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2722,6 +2725,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1060_stars_mode12_zodiac_summer_polarity_r", "positive_claim", float(r1060["part_a_zodiac_polarity"]["signed_p"])),
         ("exp1060_stars_277paras_zodiac_summer_mw", "positive_claim", float(r1060["part_b_paragraph_separation_and_overlap"]["on_zodiac_summer_axis"]["mw_p"])),
         ("exp1060_stars_mode2_mean_reversion_r", "positive_claim", float(r1060["part_c_within_leaf_dynamics"]["Mode2_Va"]["p_reversion"])),
+        ("exp1061_herbalB_bimodal_on_zodiac_mw", "positive_claim", float(r1061["part_c_bimodal_mode_scope"]["Herbal_B"]["mw_p"])),
+        ("exp1061_herbalA_bimodal_on_zodiac_null", "null_control", float(r1061["part_c_bimodal_mode_scope"]["Herbal_A"]["mw_p"])),
+        ("exp1061_q20_nesting_order_null", "null_control", float(r1061["part_b_quire_geometry"]["Quire20_Stars"]["nesting_outer_to_inner_p"])),
+        ("exp1062_stars_stem_e_crossword_r18_null", "null_control", float(next(x["r18_cross_q"] for x in r1062["top50_wiring"] if x["stem"] == "e"))),
+        ("exp1063_balneo_hurwicz_zodiac_perm", "positive_claim", float(r1063["part_a_hurwicz_calibrated_axes"]["Balneo"]["on_zodiac"]["folio_demean_on"]["perm_p"])),
+        ("exp1063_balneo_section_demean_zodiac_perm", "positive_claim", float(r1063["part_a_hurwicz_calibrated_axes"]["Balneo"]["on_zodiac"]["section_demean_on"]["perm_p"])),
+        ("exp1063_balneo_hurwicz_orth_null", "null_control", float(r1063["part_a_hurwicz_calibrated_axes"]["Balneo"]["on_zodiac"]["folio_demean_orth"]["perm_p"])),
+        ("exp1063_herbalB_hurwicz_mode_perm", "positive_claim", float(r1063["part_a_hurwicz_calibrated_axes"]["Herbal_B"]["on_stars_mode"]["folio_demean_on"]["perm_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

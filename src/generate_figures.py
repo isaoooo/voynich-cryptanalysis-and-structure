@@ -29538,6 +29538,85 @@ def build_fig339_exp1058_1060(r1058: dict, r1059: dict, r1060: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig340_exp1061_1063(r1061: dict, r1062: dict, r1063: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 340: Frozen Zodiac Axis Scope Across Bimodal Sections (exp1061), Top-50 Cross-Word Decoupling (exp1062) & Hurwicz-Corrected Balneo AR(1) (exp1063)",
+    )
+    lines.append('  <text x="28" y="34" class="title" style="font-size:11.2px">Fig. 340 — Zodiac Axis Currier-B Scope (exp1061), Top-50 Cross-Word Decoupling (exp1062) &amp; Hurwicz Balneo AR(1) (exp1063)</text>')
+    lines.append('  <text x="28" y="53" class="note" style="font-size:6.3px">Frozen Zodiac axis separates Herbal-B (AUROC=0.969, p=6.7e-6) &amp; Stars (0.807) vs Herbal-A NULL (0.541); Cross-word control drops Top-50 to 0/50 R18; Hurwicz confirms Balneo (+0.243, p=5e-3)!</text>')
+
+    # Panel A (Top-Left): Exp1061 Bimodal Section Scope on Frozen Zodiac Axis
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:8.8px">A. Exp1061: Frozen Zodiac Summer/Winter Axis — Bimodal Scope</text>')
+    pc61 = r1061["part_c_bimodal_mode_scope"]
+    a_rows = [
+        ("Herbal-B (n=32, CurB)", pc61["Herbal_B"], "#16a34a"),
+        ("Stars    (n=25, CurB)", pc61["Stars"], "#2563eb"),
+        ("Cosmo    (n=10)", pc61["Cosmo"], "#0891b2"),
+        ("Herbal-A (n=95, CurA)", pc61["Herbal_A"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yb = 108 + idx * 28
+        r_v = d["pc1_vs_zodiac_abs_r"]
+        bw = max(6, min(115, int(r_v * 115)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+9}" class="val" style="font-size:5.2px;fill:#0f172a">PC1 |r|={r_v:.3f}, AUROC={d["auroc"]:.3f} (MW p={d["mw_p"]:.1e})</text>')
+    lines.append('  <text x="38" y="238" class="axis" style="font-size:5.5px;fill:#475569">Quire 20/13 Nesting &amp; Linear order: ALL NULL (p=0.15..0.97).</text>')
+    lines.append('  <text x="38" y="254" class="note" style="font-size:5.7px">Zodiac Summer/Winter axis governs ALL Currier B modes, orthogonal to Currier A!</text>')
+
+    # Panel B (Bottom-Left): Exp1062 Top-50 Stem SameWord vs CrossWord Control
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:8.8px">B. Exp1062: Top-50 Stems — Same-Word vs Cross-Word Control</text>')
+    s62 = r1062["summary"]
+    b_rows = [
+        ("R18 Same-Word (all)", s62["r18_same_bh_fdr"], f"{s62['r18_same_bh_fdr']}/50 BH-FDR (mean|r|={s62['r18_mean_abs_r_same']:.3f}; e=-0.500)", "#d97706"),
+        ("R18 Cross-Word (excl s)", s62["r18_cross_bh_fdr"], f"{s62['r18_cross_bh_fdr']}/50 BH-FDR (mean|r|={s62['r18_mean_abs_r_cross']:.3f}; e=-0.149 NULL!)", "#16a34a"),
+        ("L18 Same-Word (all)", s62["l18_same_bh_fdr"], f"{s62['l18_same_bh_fdr']}/50 BH-FDR (mean|r|={s62['l18_mean_abs_r_same']:.3f})", "#ea580c"),
+        ("L18 Cross-Word (excl s)", s62["l18_cross_bh_fdr"], f"{s62['l18_cross_bh_fdr']}/50 BH-FDR (only stem 'l' q=0.038)", "#2563eb"),
+    ]
+    for idx, (lbl, cnt, txt, col) in enumerate(b_rows):
+        yb = 324 + idx * 28
+        bw = max(6, min(105, int(cnt / 15.0 * 105)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="150" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156+bw}" y="{yb+9}" class="val" style="font-size:5.2px;fill:#0f172a">{txt}</text>')
+    lines.append('  <text x="38" y="454" class="note" style="font-size:5.6px">Removing within-word co-occurrence collapses R18 stem wiring 13/50 -&gt; 0/50:</text>')
+    lines.append('  <text x="38" y="470" class="note" style="font-size:5.6px">Affix AR(1) walks run nearly independently of the Top-50 stem layer!</text>')
+
+    # Panel C (Right): Exp1063 Hurwicz-Calibrated Balneo & 5-Section Right-18 AR(1)
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:8.9px">C. Exp1063: Hurwicz-Calibrated AR(1) &amp; Balneo 18-Suffix Split</text>')
+    pa63 = r1063["part_a_hurwicz_calibrated_axes"]
+    c_rows = [
+        ("Stars    (K=25.2) Zodiac", pa63["Stars"]["on_zodiac"]["folio_demean_on"], "#2563eb"),
+        ("Balneo   (K= 5.6) Zodiac", pa63["Balneo"]["on_zodiac"]["folio_demean_on"], "#16a34a"),
+        ("Balneo   (K= 5.6) Mode", pa63["Balneo"]["on_stars_mode"]["folio_demean_on"], "#94a3b8"),
+        ("Herbal-B (K= 3.4) Mode", pa63["Herbal_B"]["on_stars_mode"]["folio_demean_on"], "#059669"),
+        ("Herbal-A (K= 3.1) Zodiac", pa63["Herbal_A"]["on_zodiac"]["folio_demean_on"], "#94a3b8"),
+        ("Pharma   (K= 3.2) Zodiac", pa63["Pharma"]["on_zodiac"]["folio_demean_on"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(c_rows):
+        yc = 116 + idx * 34
+        ex = d["hurwicz_excess_phi"]
+        bw = max(6, min(105, int(max(0.0, ex) / 0.30 * 105)))
+        lines.append(f'  <text x="486" y="{yc}" class="val" style="font-size:5.8px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="486" y="{yc+4}" width="{bw}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{492+bw}" y="{yc+12}" class="axis" style="font-size:5.2px;fill:#0f172a">HurwExc={ex:+.3f} (obs={d["obs_phi"]:+.3f}, null={d["hurwicz_null_phi"]:+.3f}, p={d["perm_p"]:.1e})</text>')
+    lines.append('  <line x1="482" y1="328" x2="882" y2="328" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="348" class="val" style="font-size:6.3px;fill:#16a34a">Hurwicz Calibration Vindicates Balneo Zodiac AR(1):</text>')
+    lines.append('  <text x="486" y="368" class="axis" style="font-size:5.7px;fill:#0f172a">• Balneo orth (-0.165) was 100% Hurwicz small-K bias (OrthExc=-0.005 NULL)!</text>')
+    lines.append('  <text x="486" y="384" class="axis" style="font-size:5.7px;fill:#0f172a">• Balneo OnZodiac: FolExc=+0.243 (p=5.0e-3) &amp; SecExc=+0.206 (p=4.5e-3)!</text>')
+    lines.append('  <text x="486" y="402" class="axis" style="font-size:5.7px;fill:#0f172a">• Driven by -ar (+0.239 p=0.017), -al (+0.245), -hy (+0.203), -iin (+0.157),</text>')
+    lines.append('  <text x="486" y="418" class="axis" style="font-size:5.7px;fill:#0f172a">  which carry heavy Zodiac weight (+0.23..+0.26) vs weak StarsMode weight!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,063 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.220.0 (Exp1061-1063, Fig. 340): Zodiac Currier-B Scope, Top-50 Cross-Word Decoupling &amp; Hurwicz-Calibrated Balneo AR(1).</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -30587,6 +30666,9 @@ def generate_figures() -> list[Path]:
     r1058 = json.loads((RESULTS_DIR / "exp1058_stars_left18_independent_ar1_axis_anatomy_and_cross_section_map.json").read_text(encoding="utf-8"))
     r1059 = json.loads((RESULTS_DIR / "exp1059_right18_3scale_robustness_audit_loo_zscore_and_cross_section_projection.json").read_text(encoding="utf-8"))
     r1060 = json.loads((RESULTS_DIR / "exp1060_stars_right18_mode1_vs_mode2_axis_trajectories_overlap_and_zodiac_polarity.json").read_text(encoding="utf-8"))
+    r1061 = json.loads((RESULTS_DIR / "exp1061_frozen_zodiac_summer_winter_226folio_quire_and_bimodal_mode_map.json").read_text(encoding="utf-8"))
+    r1062 = json.loads((RESULTS_DIR / "exp1062_stars_top50_stem_3dial_wiring_sameword_vs_crossword_control.json").read_text(encoding="utf-8"))
+    r1063 = json.loads((RESULTS_DIR / "exp1063_balneo_zodiac_vs_stars_mode_suffix_decomposition_and_hurwicz_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -30928,6 +31010,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig337_exp1052_1054_bias_free_clock_state_affix_showdown_and_gap_anatomy.svg", build_fig337_exp1052_1054(r1052, r1053, r1054)),
         (FIGURES_DIR / "fig338_exp1055_1057_shared_subspace_r18_3way_unification_and_1line_ablation.svg", build_fig338_exp1055_1057(r1055, r1056, r1057)),
         (FIGURES_DIR / "fig339_exp1058_1060_left18_axis_right18_loo_zscore_audit_and_zodiac_polarity.svg", build_fig339_exp1058_1060(r1058, r1059, r1060)),
+        (FIGURES_DIR / "fig340_exp1061_1063_zodiac_currierB_scope_crossword_decoupling_and_hurwicz.svg", build_fig340_exp1061_1063(r1061, r1062, r1063)),
     ]
     written = []
     for path, content in outputs:

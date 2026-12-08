@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1060,
+  "n_experiments_indexed": 1063,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -5543,7 +5543,7 @@
           "test_id": "exp187_parchment_vs_lexical_jump_spearman_perm",
           "role": "exploratory",
           "raw_p": 0.03539,
-          "survives_fdr_005": true
+          "survives_fdr_005": false
         },
         {
           "test_id": "exp187_parchment_vs_bigram_jump_spearman_perm",
@@ -29527,6 +29527,106 @@
           "test_id": "exp1060_stars_mode2_mean_reversion_r",
           "role": "positive_claim",
           "raw_p": 3.4064e-20,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1061,
+      "exp_id": "Exp1061",
+      "script": "src/exp1061_frozen_zodiac_summer_winter_226folio_quire_and_bimodal_mode_map.py",
+      "result_json": "results/exp1061_frozen_zodiac_summer_winter_226folio_quire_and_bimodal_mode_map.json",
+      "figure": "Fig. 340",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Frozen Zodiac Summer/Winter Right-18 Axis: All 226 Folios, Quire 20/13 Geometry & Cross-Section Bimodal Mode Scope",
+      "headline": "Exp1061 (Layer-4 Pivot — Frozen Zodiac Summer/Winter Right-18 Axis Across All 226 Folios, Physical Quire 20/13 Bifolium Geometry & Cross-Section Bimodal Mode Scope)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1061_herbalB_bimodal_on_zodiac_mw",
+          "role": "positive_claim",
+          "raw_p": 6.6741e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1061_herbalA_bimodal_on_zodiac_null",
+          "role": "null_control",
+          "raw_p": 0.49862,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1061_q20_nesting_order_null",
+          "role": "null_control",
+          "raw_p": 0.75965,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1062,
+      "exp_id": "Exp1062",
+      "script": "src/exp1062_stars_top50_stem_3dial_wiring_sameword_vs_crossword_control.py",
+      "result_json": "results/exp1062_stars_top50_stem_3dial_wiring_sameword_vs_crossword_control.json",
+      "figure": "Fig. 340",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Stars Top-50 Stem 3-Dial Internal Wiring: Same-Word vs Strict Cross-Word Other-Token Control",
+      "headline": "Exp1062 (Layer-4 Pivot — Stars Top-50 Stem 3-Dial Internal Wiring Diagram Same-Word Included vs Strict Cross-Word Other-Token Affix Control)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1062_stars_stem_e_crossword_r18_null",
+          "role": "null_control",
+          "raw_p": 0.15415,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1063,
+      "exp_id": "Exp1063",
+      "script": "src/exp1063_balneo_zodiac_vs_stars_mode_suffix_decomposition_and_hurwicz_audit.py",
+      "result_json": "results/exp1063_balneo_zodiac_vs_stars_mode_suffix_decomposition_and_hurwicz_audit.json",
+      "figure": "Fig. 340",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Hurwicz Small-K Bias Calibration & 18-Suffix Decomposition of Balneo's Zodiac vs Stars-Mode Divergence",
+      "headline": "Exp1063 (Layer-4 Pivot — Hurwicz Small-K Bias Calibration & 18-Suffix Decomposition of Balneo's Zodiac-Axis vs Stars-Mode Divergence)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1063_balneo_hurwicz_zodiac_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1063_balneo_section_demean_zodiac_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0044978,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1063_balneo_hurwicz_orth_null",
+          "role": "null_control",
+          "raw_p": 0.55622,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1063_herbalB_hurwicz_mode_perm",
+          "role": "positive_claim",
+          "raw_p": 0.016992,
           "survives_fdr_005": true
         }
       ]

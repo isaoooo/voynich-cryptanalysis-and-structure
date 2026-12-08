@@ -1076,6 +1076,9 @@ from exp1057_stars_1line_word_clock_dial_and_slot_ablation import run_exp1057
 from exp1058_stars_left18_independent_ar1_axis_anatomy_and_cross_section_map import run_exp1058
 from exp1059_right18_3scale_robustness_audit_loo_zscore_and_cross_section_projection import run_exp1059
 from exp1060_stars_right18_mode1_vs_mode2_axis_trajectories_overlap_and_zodiac_polarity import run_exp1060
+from exp1061_frozen_zodiac_summer_winter_226folio_quire_and_bimodal_mode_map import run_exp1061
+from exp1062_stars_top50_stem_3dial_wiring_sameword_vs_crossword_control import run_exp1062
+from exp1063_balneo_zodiac_vs_stars_mode_suffix_decomposition_and_hurwicz_audit import run_exp1063
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2163,6 +2166,9 @@ def main():
     r1058 = run_exp1058()
     r1059 = run_exp1059()
     r1060 = run_exp1060()
+    r1061 = run_exp1061()
+    r1062 = run_exp1062()
+    r1063 = run_exp1063()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3433,6 +3439,9 @@ def main():
             "exp1058_l18_multinom_z": r1058["part_d_multinomial_subspace_control"]["raw_vs_multinom"]["z"],
             "exp1059_zscore_phi_on_mode": r1059["part_b_phi_checks"]["Stars_Z_on_ModeTstat"]["phi_on_axis"],
             "exp1060_mode_zodiac_signed_cos": r1060["part_a_zodiac_polarity"]["signed_cos_mode1_minus_mode2_vs_zodiac_summer"],
+            "exp1061_herbalB_zodiac_auroc": r1061["part_c_bimodal_mode_scope"]["Herbal_B"]["auroc"],
+            "exp1062_r18_crossword_bh_fdr": r1062["summary"]["r18_cross_bh_fdr"],
+            "exp1063_balneo_hurwicz_zodiac_exc": r1063["part_a_hurwicz_calibrated_axes"]["Balneo"]["on_zodiac"]["folio_demean_on"]["hurwicz_excess_phi"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

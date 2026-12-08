@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 340: Frozen Zodiac Axis Scope Across Bimodal Sections (exp1061), Top-50 Cross-Word Decoupling (exp1062) &amp; Hurwicz-Corrected Balneo AR(1) (exp1063)">
+  <title>Figure 340: Frozen Zodiac Axis Scope Across Bimodal Sections (exp1061), Top-50 Cross-Word Decoupling (exp1062) &amp; Hurwicz-Corrected Balneo AR(1) (exp1063)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:11.2px">Fig. 340 — Zodiac Axis Currier-B Scope (exp1061), Top-50 Cross-Word Decoupling (exp1062) &amp; Hurwicz Balneo AR(1) (exp1063)</text>
+  <text x="28" y="53" class="note" style="font-size:6.3px">Frozen Zodiac axis separates Herbal-B (AUROC=0.969, p=6.7e-6) &amp; Stars (0.807) vs Herbal-A NULL (0.541); Cross-word control drops Top-50 to 0/50 R18; Hurwicz confirms Balneo (+0.243, p=5e-3)!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:8.8px">A. Exp1061: Frozen Zodiac Summer/Winter Axis — Bimodal Scope</text>
+  <text x="38" y="117" class="axis" style="font-size:5.7px">Herbal-B (n=32, CurB)</text>
+  <rect x="148" y="108" width="103" height="10" rx="2" fill="#16a34a"/>
+  <text x="257" y="117" class="val" style="font-size:5.2px;fill:#0f172a">PC1 |r|=0.897, AUROC=0.969 (MW p=6.7e-06)</text>
+  <text x="38" y="145" class="axis" style="font-size:5.7px">Stars    (n=25, CurB)</text>
+  <rect x="148" y="136" width="91" height="10" rx="2" fill="#2563eb"/>
+  <text x="245" y="145" class="val" style="font-size:5.2px;fill:#0f172a">PC1 |r|=0.792, AUROC=0.807 (MW p=1.2e-02)</text>
+  <text x="38" y="173" class="axis" style="font-size:5.7px">Cosmo    (n=10)</text>
+  <rect x="148" y="164" width="72" height="10" rx="2" fill="#0891b2"/>
+  <text x="226" y="173" class="val" style="font-size:5.2px;fill:#0f172a">PC1 |r|=0.634, AUROC=1.000 (MW p=2.0e-01)</text>
+  <text x="38" y="201" class="axis" style="font-size:5.7px">Herbal-A (n=95, CurA)</text>
+  <rect x="148" y="192" width="13" height="10" rx="2" fill="#94a3b8"/>
+  <text x="167" y="201" class="val" style="font-size:5.2px;fill:#0f172a">PC1 |r|=0.121, AUROC=0.541 (MW p=5.0e-01)</text>
+  <text x="38" y="238" class="axis" style="font-size:5.5px;fill:#475569">Quire 20/13 Nesting &amp; Linear order: ALL NULL (p=0.15..0.97).</text>
+  <text x="38" y="254" class="note" style="font-size:5.7px">Zodiac Summer/Winter axis governs ALL Currier B modes, orthogonal to Currier A!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:8.8px">B. Exp1062: Top-50 Stems — Same-Word vs Cross-Word Control</text>
+  <text x="38" y="333" class="axis" style="font-size:5.7px">R18 Same-Word (all)</text>
+  <rect x="150" y="324" width="91" height="10" rx="2" fill="#d97706"/>
+  <text x="247" y="333" class="val" style="font-size:5.2px;fill:#0f172a">13/50 BH-FDR (mean|r|=0.101; e=-0.500)</text>
+  <text x="38" y="361" class="axis" style="font-size:5.7px">R18 Cross-Word (excl s)</text>
+  <rect x="150" y="352" width="6" height="10" rx="2" fill="#16a34a"/>
+  <text x="162" y="361" class="val" style="font-size:5.2px;fill:#0f172a">0/50 BH-FDR (mean|r|=0.063; e=-0.149 NULL!)</text>
+  <text x="38" y="389" class="axis" style="font-size:5.7px">L18 Same-Word (all)</text>
+  <rect x="150" y="380" width="42" height="10" rx="2" fill="#ea580c"/>
+  <text x="198" y="389" class="val" style="font-size:5.2px;fill:#0f172a">6/50 BH-FDR (mean|r|=0.083)</text>
+  <text x="38" y="417" class="axis" style="font-size:5.7px">L18 Cross-Word (excl s)</text>
+  <rect x="150" y="408" width="7" height="10" rx="2" fill="#2563eb"/>
+  <text x="163" y="417" class="val" style="font-size:5.2px;fill:#0f172a">1/50 BH-FDR (only stem 'l' q=0.038)</text>
+  <text x="38" y="454" class="note" style="font-size:5.6px">Removing within-word co-occurrence collapses R18 stem wiring 13/50 -&gt; 0/50:</text>
+  <text x="38" y="470" class="note" style="font-size:5.6px">Affix AR(1) walks run nearly independently of the Top-50 stem layer!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:8.9px">C. Exp1063: Hurwicz-Calibrated AR(1) &amp; Balneo 18-Suffix Split</text>
+  <text x="486" y="116" class="val" style="font-size:5.8px;fill:#2563eb">Stars    (K=25.2) Zodiac</text>
+  <rect x="486" y="120" width="75" height="9" rx="2" fill="#2563eb"/>
+  <text x="567" y="128" class="axis" style="font-size:5.2px;fill:#0f172a">HurwExc=+0.217 (obs=+0.177, null=-0.040, p=5.0e-04)</text>
+  <text x="486" y="150" class="val" style="font-size:5.8px;fill:#16a34a">Balneo   (K= 5.6) Zodiac</text>
+  <rect x="486" y="154" width="84" height="9" rx="2" fill="#16a34a"/>
+  <text x="576" y="162" class="axis" style="font-size:5.2px;fill:#0f172a">HurwExc=+0.243 (obs=+0.084, null=-0.159, p=5.0e-03)</text>
+  <text x="486" y="184" class="val" style="font-size:5.8px;fill:#94a3b8">Balneo   (K= 5.6) Mode</text>
+  <rect x="486" y="188" width="6" height="9" rx="2" fill="#94a3b8"/>
+  <text x="498" y="196" class="axis" style="font-size:5.2px;fill:#0f172a">HurwExc=-0.038 (obs=-0.217, null=-0.179, p=6.5e-01)</text>
+  <text x="486" y="218" class="val" style="font-size:5.8px;fill:#059669">Herbal-B (K= 3.4) Mode</text>
+  <rect x="486" y="222" width="91" height="9" rx="2" fill="#059669"/>
+  <text x="583" y="230" class="axis" style="font-size:5.2px;fill:#0f172a">HurwExc=+0.262 (obs=-0.020, null=-0.282, p=1.7e-02)</text>
+  <text x="486" y="252" class="val" style="font-size:5.8px;fill:#94a3b8">Herbal-A (K= 3.1) Zodiac</text>
+  <rect x="486" y="256" width="6" height="9" rx="2" fill="#94a3b8"/>
+  <text x="498" y="264" class="axis" style="font-size:5.2px;fill:#0f172a">HurwExc=+0.015 (obs=-0.299, null=-0.314, p=4.3e-01)</text>
+  <text x="486" y="286" class="val" style="font-size:5.8px;fill:#94a3b8">Pharma   (K= 3.2) Zodiac</text>
+  <rect x="486" y="290" width="6" height="9" rx="2" fill="#94a3b8"/>
+  <text x="498" y="298" class="axis" style="font-size:5.2px;fill:#0f172a">HurwExc=-0.012 (obs=-0.328, null=-0.316, p=5.7e-01)</text>
+  <line x1="482" y1="328" x2="882" y2="328" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="348" class="val" style="font-size:6.3px;fill:#16a34a">Hurwicz Calibration Vindicates Balneo Zodiac AR(1):</text>
+  <text x="486" y="368" class="axis" style="font-size:5.7px;fill:#0f172a">• Balneo orth (-0.165) was 100% Hurwicz small-K bias (OrthExc=-0.005 NULL)!</text>
+  <text x="486" y="384" class="axis" style="font-size:5.7px;fill:#0f172a">• Balneo OnZodiac: FolExc=+0.243 (p=5.0e-3) &amp; SecExc=+0.206 (p=4.5e-3)!</text>
+  <text x="486" y="402" class="axis" style="font-size:5.7px;fill:#0f172a">• Driven by -ar (+0.239 p=0.017), -al (+0.245), -hy (+0.203), -iin (+0.157),</text>
+  <text x="486" y="418" class="axis" style="font-size:5.7px;fill:#0f172a">  which carry heavy Zodiac weight (+0.23..+0.26) vs weak StarsMode weight!</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,063 experiments).</text>
+  <text x="28" y="505" class="note">v15.220.0 (Exp1061-1063, Fig. 340): Zodiac Currier-B Scope, Top-50 Cross-Word Decoupling &amp; Hurwicz-Calibrated Balneo AR(1).</text>
+</svg>

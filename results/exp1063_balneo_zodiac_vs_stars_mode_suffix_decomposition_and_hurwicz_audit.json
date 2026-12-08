@@ -1,0 +1,444 @@
+{
+  "experiment": "Exp1063",
+  "title": "Hurwicz Small-K Bias Calibration & 18-Suffix Decomposition of Balneo's Zodiac vs Stars-Mode Divergence",
+  "part_a_hurwicz_calibrated_axes": {
+    "Stars": {
+      "n_blocks": 11,
+      "mean_K": 25.18,
+      "on_zodiac": {
+        "folio_demean_on": {
+          "obs_phi": 0.1767,
+          "hurwicz_null_phi": -0.0402,
+          "hurwicz_excess_phi": 0.2169,
+          "perm_p": 0.00049975
+        },
+        "folio_demean_orth": {
+          "obs_phi": 0.0574,
+          "hurwicz_null_phi": -0.0393,
+          "hurwicz_excess_phi": 0.0968,
+          "perm_p": 0.00049975
+        },
+        "section_demean_on": {
+          "obs_phi": 0.4266,
+          "null_phi": 0.2663,
+          "excess_phi": 0.1603,
+          "perm_p": 0.00049975
+        }
+      },
+      "on_stars_mode": {
+        "folio_demean_on": {
+          "obs_phi": 0.1981,
+          "hurwicz_null_phi": -0.0398,
+          "hurwicz_excess_phi": 0.2379,
+          "perm_p": 0.00049975
+        },
+        "folio_demean_orth": {
+          "obs_phi": 0.0533,
+          "hurwicz_null_phi": -0.0394,
+          "hurwicz_excess_phi": 0.0926,
+          "perm_p": 0.00049975
+        },
+        "section_demean_on": {
+          "obs_phi": 0.5236,
+          "null_phi": 0.3722,
+          "excess_phi": 0.1514,
+          "perm_p": 0.00049975
+        }
+      }
+    },
+    "Balneo": {
+      "n_blocks": 15,
+      "mean_K": 5.6,
+      "on_zodiac": {
+        "folio_demean_on": {
+          "obs_phi": 0.0838,
+          "hurwicz_null_phi": -0.1588,
+          "hurwicz_excess_phi": 0.2426,
+          "perm_p": 0.0049975
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.1654,
+          "hurwicz_null_phi": -0.1603,
+          "hurwicz_excess_phi": -0.0051,
+          "perm_p": 0.55622
+        },
+        "section_demean_on": {
+          "obs_phi": 0.255,
+          "null_phi": 0.0486,
+          "excess_phi": 0.2064,
+          "perm_p": 0.0044978
+        }
+      },
+      "on_stars_mode": {
+        "folio_demean_on": {
+          "obs_phi": -0.2168,
+          "hurwicz_null_phi": -0.1791,
+          "hurwicz_excess_phi": -0.0377,
+          "perm_p": 0.64718
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.1181,
+          "hurwicz_null_phi": -0.1578,
+          "hurwicz_excess_phi": 0.0397,
+          "perm_p": 0.13993
+        },
+        "section_demean_on": {
+          "obs_phi": -0.0581,
+          "null_phi": -0.0401,
+          "excess_phi": -0.018,
+          "perm_p": 0.57971
+        }
+      }
+    },
+    "Herbal_B": {
+      "n_blocks": 8,
+      "mean_K": 3.38,
+      "on_zodiac": {
+        "folio_demean_on": {
+          "obs_phi": -0.1314,
+          "hurwicz_null_phi": -0.2837,
+          "hurwicz_excess_phi": 0.1523,
+          "perm_p": 0.13943
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.2898,
+          "hurwicz_null_phi": -0.2818,
+          "hurwicz_excess_phi": -0.008,
+          "perm_p": 0.55922
+        },
+        "section_demean_on": {
+          "obs_phi": 0.2044,
+          "null_phi": 0.0708,
+          "excess_phi": 0.1335,
+          "perm_p": 0.091454
+        }
+      },
+      "on_stars_mode": {
+        "folio_demean_on": {
+          "obs_phi": -0.0196,
+          "hurwicz_null_phi": -0.2817,
+          "hurwicz_excess_phi": 0.2621,
+          "perm_p": 0.016992
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.2887,
+          "hurwicz_null_phi": -0.2821,
+          "hurwicz_excess_phi": -0.0066,
+          "perm_p": 0.56072
+        },
+        "section_demean_on": {
+          "obs_phi": 0.2963,
+          "null_phi": 0.0942,
+          "excess_phi": 0.2021,
+          "perm_p": 0.0034983
+        }
+      }
+    },
+    "Herbal_A": {
+      "n_blocks": 18,
+      "mean_K": 3.11,
+      "on_zodiac": {
+        "folio_demean_on": {
+          "obs_phi": -0.2989,
+          "hurwicz_null_phi": -0.3135,
+          "hurwicz_excess_phi": 0.0146,
+          "perm_p": 0.43378
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.3463,
+          "hurwicz_null_phi": -0.3212,
+          "hurwicz_excess_phi": -0.0251,
+          "perm_p": 0.73213
+        },
+        "section_demean_on": {
+          "obs_phi": 0.074,
+          "null_phi": 0.0634,
+          "excess_phi": 0.0106,
+          "perm_p": 0.45827
+        }
+      },
+      "on_stars_mode": {
+        "folio_demean_on": {
+          "obs_phi": -0.4161,
+          "hurwicz_null_phi": -0.3216,
+          "hurwicz_excess_phi": -0.0945,
+          "perm_p": 0.86407
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.3395,
+          "hurwicz_null_phi": -0.3208,
+          "hurwicz_excess_phi": -0.0187,
+          "perm_p": 0.68616
+        },
+        "section_demean_on": {
+          "obs_phi": -0.0432,
+          "null_phi": 0.0684,
+          "excess_phi": -0.1116,
+          "perm_p": 0.97551
+        }
+      }
+    },
+    "Pharma": {
+      "n_blocks": 11,
+      "mean_K": 3.18,
+      "on_zodiac": {
+        "folio_demean_on": {
+          "obs_phi": -0.328,
+          "hurwicz_null_phi": -0.3164,
+          "hurwicz_excess_phi": -0.0117,
+          "perm_p": 0.57221
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.267,
+          "hurwicz_null_phi": -0.3071,
+          "hurwicz_excess_phi": 0.0402,
+          "perm_p": 0.22589
+        },
+        "section_demean_on": {
+          "obs_phi": 0.068,
+          "null_phi": 0.0319,
+          "excess_phi": 0.0361,
+          "perm_p": 0.35632
+        }
+      },
+      "on_stars_mode": {
+        "folio_demean_on": {
+          "obs_phi": -0.2868,
+          "hurwicz_null_phi": -0.3109,
+          "hurwicz_excess_phi": 0.0241,
+          "perm_p": 0.43128
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.2696,
+          "hurwicz_null_phi": -0.3075,
+          "hurwicz_excess_phi": 0.0379,
+          "perm_p": 0.22989
+        },
+        "section_demean_on": {
+          "obs_phi": 0.1499,
+          "null_phi": 0.1238,
+          "excess_phi": 0.0261,
+          "perm_p": 0.3918
+        }
+      }
+    }
+  },
+  "part_b_18suffix_balneo_vs_stars": [
+    {
+      "suffix": "al",
+      "u_zod": 0.12,
+      "u_mode": 0.01,
+      "balneo_obs_phi": 0.097,
+      "balneo_hurwicz_exc": 0.2448,
+      "balneo_p": 0.09491,
+      "stars_hurwicz_exc": -0.0061,
+      "stars_p": 0.5325,
+      "zod_weight_sq": 0.0143,
+      "mode_weight_sq": 0.0001
+    },
+    {
+      "suffix": "ar",
+      "u_zod": 0.26,
+      "u_mode": 0.096,
+      "balneo_obs_phi": 0.1008,
+      "balneo_hurwicz_exc": 0.2393,
+      "balneo_p": 0.01698,
+      "stars_hurwicz_exc": 0.013,
+      "stars_p": 0.3986,
+      "zod_weight_sq": 0.0676,
+      "mode_weight_sq": 0.0092
+    },
+    {
+      "suffix": "hy",
+      "u_zod": 0.123,
+      "u_mode": -0.102,
+      "balneo_obs_phi": 0.0487,
+      "balneo_hurwicz_exc": 0.2035,
+      "balneo_p": 0.05594,
+      "stars_hurwicz_exc": 0.0588,
+      "stars_p": 0.1688,
+      "zod_weight_sq": 0.0151,
+      "mode_weight_sq": 0.0104
+    },
+    {
+      "suffix": "iin",
+      "u_zod": 0.234,
+      "u_mode": 0.607,
+      "balneo_obs_phi": -0.0283,
+      "balneo_hurwicz_exc": 0.1569,
+      "balneo_p": 0.06893,
+      "stars_hurwicz_exc": 0.054,
+      "stars_p": 0.1958,
+      "zod_weight_sq": 0.0547,
+      "mode_weight_sq": 0.3682
+    },
+    {
+      "suffix": "y",
+      "u_zod": -0.22,
+      "u_mode": -0.156,
+      "balneo_obs_phi": -0.013,
+      "balneo_hurwicz_exc": 0.1504,
+      "balneo_p": 0.05495,
+      "stars_hurwicz_exc": 0.1004,
+      "stars_p": 0.05095,
+      "zod_weight_sq": 0.0483,
+      "mode_weight_sq": 0.0244
+    },
+    {
+      "suffix": "in",
+      "u_zod": 0.323,
+      "u_mode": -0.078,
+      "balneo_obs_phi": -0.0757,
+      "balneo_hurwicz_exc": 0.0717,
+      "balneo_p": 0.2348,
+      "stars_hurwicz_exc": 0.1473,
+      "stars_p": 0.004995,
+      "zod_weight_sq": 0.1046,
+      "mode_weight_sq": 0.006
+    },
+    {
+      "suffix": "ain",
+      "u_zod": 0.0,
+      "u_mode": -0.219,
+      "balneo_obs_phi": -0.0786,
+      "balneo_hurwicz_exc": 0.0663,
+      "balneo_p": 0.3067,
+      "stars_hurwicz_exc": 0.0497,
+      "stars_p": 0.1988,
+      "zod_weight_sq": 0.0,
+      "mode_weight_sq": 0.0478
+    },
+    {
+      "suffix": "l",
+      "u_zod": -0.211,
+      "u_mode": 0.088,
+      "balneo_obs_phi": -0.121,
+      "balneo_hurwicz_exc": 0.0356,
+      "balneo_p": 0.3676,
+      "stars_hurwicz_exc": 0.1192,
+      "stars_p": 0.03197,
+      "zod_weight_sq": 0.0447,
+      "mode_weight_sq": 0.0078
+    },
+    {
+      "suffix": "edy",
+      "u_zod": -0.514,
+      "u_mode": -0.39,
+      "balneo_obs_phi": -0.1256,
+      "balneo_hurwicz_exc": 0.0313,
+      "balneo_p": 0.3726,
+      "stars_hurwicz_exc": 0.1821,
+      "stars_p": 0.004995,
+      "zod_weight_sq": 0.2639,
+      "mode_weight_sq": 0.1523
+    },
+    {
+      "suffix": "dy",
+      "u_zod": -0.319,
+      "u_mode": 0.064,
+      "balneo_obs_phi": -0.1253,
+      "balneo_hurwicz_exc": 0.028,
+      "balneo_p": 0.3946,
+      "stars_hurwicz_exc": 0.1291,
+      "stars_p": 0.02298,
+      "zod_weight_sq": 0.1016,
+      "mode_weight_sq": 0.0041
+    },
+    {
+      "suffix": "n",
+      "u_zod": 0.078,
+      "u_mode": -0.141,
+      "balneo_obs_phi": -0.1397,
+      "balneo_hurwicz_exc": 0.0089,
+      "balneo_p": 0.4416,
+      "stars_hurwicz_exc": -0.0,
+      "stars_p": 0.4885,
+      "zod_weight_sq": 0.0061,
+      "mode_weight_sq": 0.0199
+    },
+    {
+      "suffix": "eey",
+      "u_zod": 0.172,
+      "u_mode": -0.099,
+      "balneo_obs_phi": -0.1646,
+      "balneo_hurwicz_exc": -0.0052,
+      "balneo_p": 0.5115,
+      "stars_hurwicz_exc": 0.1183,
+      "stars_p": 0.01898,
+      "zod_weight_sq": 0.0296,
+      "mode_weight_sq": 0.0097
+    },
+    {
+      "suffix": "ol",
+      "u_zod": 0.109,
+      "u_mode": 0.07,
+      "balneo_obs_phi": -0.2037,
+      "balneo_hurwicz_exc": -0.0563,
+      "balneo_p": 0.7083,
+      "stars_hurwicz_exc": 0.088,
+      "stars_p": 0.06893,
+      "zod_weight_sq": 0.0118,
+      "mode_weight_sq": 0.0049
+    },
+    {
+      "suffix": "or",
+      "u_zod": -0.062,
+      "u_mode": 0.019,
+      "balneo_obs_phi": -0.2255,
+      "balneo_hurwicz_exc": -0.0781,
+      "balneo_p": 0.8162,
+      "stars_hurwicz_exc": 0.0505,
+      "stars_p": 0.2108,
+      "zod_weight_sq": 0.0039,
+      "mode_weight_sq": 0.0004
+    },
+    {
+      "suffix": "hey",
+      "u_zod": -0.069,
+      "u_mode": -0.037,
+      "balneo_obs_phi": -0.2307,
+      "balneo_hurwicz_exc": -0.0782,
+      "balneo_p": 0.7962,
+      "stars_hurwicz_exc": 0.1089,
+      "stars_p": 0.03197,
+      "zod_weight_sq": 0.0048,
+      "mode_weight_sq": 0.0014
+    },
+    {
+      "suffix": "<NULL>",
+      "u_zod": 0.102,
+      "u_mode": 0.261,
+      "balneo_obs_phi": -0.2784,
+      "balneo_hurwicz_exc": -0.0952,
+      "balneo_p": 0.8711,
+      "stars_hurwicz_exc": 0.0864,
+      "stars_p": 0.06893,
+      "zod_weight_sq": 0.0104,
+      "mode_weight_sq": 0.068
+    },
+    {
+      "suffix": "r",
+      "u_zod": 0.32,
+      "u_mode": 0.368,
+      "balneo_obs_phi": -0.271,
+      "balneo_hurwicz_exc": -0.1292,
+      "balneo_p": 0.9051,
+      "stars_hurwicz_exc": 0.2186,
+      "stars_p": 0.000999,
+      "zod_weight_sq": 0.1023,
+      "mode_weight_sq": 0.1352
+    },
+    {
+      "suffix": "ey",
+      "u_zod": -0.341,
+      "u_mode": -0.361,
+      "balneo_obs_phi": -0.3162,
+      "balneo_hurwicz_exc": -0.1413,
+      "balneo_p": 0.9301,
+      "stars_hurwicz_exc": 0.2345,
+      "stars_p": 0.000999,
+      "zod_weight_sq": 0.1162,
+      "mode_weight_sq": 0.1304
+    }
+  ]
+}
