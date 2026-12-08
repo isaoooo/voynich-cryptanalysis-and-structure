@@ -1079,6 +1079,9 @@ from exp1060_stars_right18_mode1_vs_mode2_axis_trajectories_overlap_and_zodiac_p
 from exp1061_frozen_zodiac_summer_winter_226folio_quire_and_bimodal_mode_map import run_exp1061
 from exp1062_stars_top50_stem_3dial_wiring_sameword_vs_crossword_control import run_exp1062
 from exp1063_balneo_zodiac_vs_stars_mode_suffix_decomposition_and_hurwicz_audit import run_exp1063
+from exp1064_herbalB_zodiac_axis_scribe_control_visual_16d_and_single_scribe_ar1 import run_exp1064
+from exp1065_stars_rare_anchors_crossword_coupling_and_pure_stem49_ar1_audit import run_exp1065
+from exp1066_herbalA_bimodal_3dial_anatomy_pharma_transfer_and_visual_quire_audit import run_exp1066
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2169,6 +2172,9 @@ def main():
     r1061 = run_exp1061()
     r1062 = run_exp1062()
     r1063 = run_exp1063()
+    r1064 = run_exp1064()
+    r1065 = run_exp1065()
+    r1066 = run_exp1066()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3442,6 +3448,9 @@ def main():
             "exp1061_herbalB_zodiac_auroc": r1061["part_c_bimodal_mode_scope"]["Herbal_B"]["auroc"],
             "exp1062_r18_crossword_bh_fdr": r1062["summary"]["r18_cross_bh_fdr"],
             "exp1063_balneo_hurwicz_zodiac_exc": r1063["part_a_hurwicz_calibrated_axes"]["Balneo"]["on_zodiac"]["folio_demean_on"]["hurwicz_excess_phi"],
+            "exp1064_herbalB_hand2_zodiac_r": r1064["part_a_scribe_decomposition"]["by_scribe"]["Hand_2"]["within_scribe_pc1_vs_zodiac_r"],
+            "exp1065_drop_e_49stem_lag1_exc": r1065["part_b_pure_stem_ar1"]["Drop_e_49_Stems"]["lag1_cos_excess"],
+            "exp1066_herbalA_r18_k2_auroc": r1066["part_a_3dial_anatomy"]["dial_aurocs"]["Right_18"]["auroc"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

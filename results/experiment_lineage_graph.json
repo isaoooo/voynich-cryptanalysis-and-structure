@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1063,
-  "n_edges": 1603,
+  "n_nodes": 1066,
+  "n_edges": 1608,
   "status_counts": {
     "refuted": 48,
-    "supported": 912,
+    "supported": 915,
     "null": 84,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1235,
+    "derived_from": 1240,
     "refutes": 22,
     "synthesizes": 284,
     "narrows": 62
@@ -32865,6 +32865,11 @@
           "exp_id": "Exp1046",
           "exp_num": 1046,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1065",
+          "exp_num": 1065,
+          "relation": "derived_from"
         }
       ]
     },
@@ -36280,7 +36285,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1064",
+          "exp_num": 1064,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1066",
+          "exp_num": 1066,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1062",
@@ -36303,7 +36319,13 @@
           "relation": "narrows"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1065",
+          "exp_num": 1065,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1063",
@@ -36324,6 +36346,91 @@
         {
           "exp_id": "Exp1059",
           "exp_num": 1059,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1064",
+          "exp_num": 1064,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1064",
+      "exp_num": 1064,
+      "title": "Herbal-B Zodiac Summer/Winter Axis: Scribe-Controlled Decomposition, 16D Visual Audit & Single-Scribe Hurwicz AR(1)",
+      "headline": "Exp1064 (Layer-4 Pivot — Dissecting Herbal-B's AUROC=0.969 on Frozen Zodiac Summer/Winter Axis Scribe-Controlled Decomposition, Scribe-Controlled 16D Visual Audit & Single-Scribe Hurwicz AR(1))",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 341",
+      "script": "src/exp1064_herbalB_zodiac_axis_scribe_control_visual_16d_and_single_scribe_ar1.py",
+      "parents": [
+        {
+          "exp_id": "Exp1061",
+          "exp_num": 1061,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1063",
+          "exp_num": 1063,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1065",
+      "exp_num": 1065,
+      "title": "Stars Rare/33-Anchor Cross-Word Coupling & Pure Top-50 vs Drop-e 49-Stem Hurwicz-Calibrated AR(1)",
+      "headline": "Exp1065 (Layer-4 Pivot — Stars Rare Stems & 33 Physical Anchors Cross-Word Affix Coupling & Pure Top-50 vs Drop-e 49-Stem Hurwicz-Calibrated Within-Leaf AR(1) Audit)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 341",
+      "script": "src/exp1065_stars_rare_anchors_crossword_coupling_and_pure_stem49_ar1_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1062",
+          "exp_num": 1062,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1066",
+      "exp_num": 1066,
+      "title": "Herbal-A Currier-A Bifolium 2-Mode Anatomy: 3-Dial Breakdown, Pharma Transfer & 16D Visual/Quire Audit",
+      "headline": "Exp1066 (Layer-4 Pivot — Anatomy of Herbal-A's Currier-A Bifolium 2-Mode Axis 3-Dial Decomposition, Currier-B Axis Comparison, Pharma Transfer & 16D Visual/Quire Audit)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 341",
+      "script": "src/exp1066_herbalA_bimodal_3dial_anatomy_pharma_transfer_and_visual_quire_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1061",
+          "exp_num": 1061,
           "relation": "derived_from"
         }
       ],
@@ -49517,6 +49624,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp961",
+      "target": "Exp1065",
+      "source_num": 961,
+      "target_num": 1065,
+      "relation": "derived_from",
+      "note": "Cited in Exp1065 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp962",
       "target": "Exp965",
       "source_num": 962,
@@ -50757,6 +50873,42 @@
       "relation": "derived_from",
       "note": "[Frozen Zodiac Axis Currier-B Scope] Frozen @Lz Zodiac Summer/Winter axis cleanly separates Herbal-B K=2 modes (AUROC=0.969, d=2.46, p=6.7e-6; PC1 |r|=0.897 p=3.5e-12) & Stars (AUROC=0.807, p=0.012; PC1 |r|=0.792) while Herbal-A is 100% orthogonal NULL (AUROC=0.541 p=0.50); Q20/Q13 physical nesting order is NULL (p=0.15..0.97)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1061",
+      "target": "Exp1064",
+      "source_num": 1061,
+      "target_num": 1064,
+      "relation": "derived_from",
+      "note": "[Herbal-B Single-Scribe Zodiac Mode, 16D Visuals & AR(1)] Scribe explains R^2=0.320 (p=0.013), YET strictly inside Hand 2 alone (n=20, 10 Summer/10 Winter), within-scribe PC1 vs frozen ZodiacSummer hits r=+0.913 (p=1.9e-8; Hand 5 r=+0.833 p=0.039); 16D visuals 0/16 BH-FDR raw & scribe-controlled; single-scribe Hurwicz AR(1) survives (Scribe2 Mode FolExc=+0.377 p=0.032, Scribe3 Zodiac +0.329 p=0.025)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1061",
+      "target": "Exp1066",
+      "source_num": 1061,
+      "target_num": 1066,
+      "relation": "derived_from",
+      "note": "[Herbal-A Orthogonal Right-18 Mode, Pharma Transfer & Visual/Quire Audit] Scribe-1 Herbal-A (n=95) K=2 mode is 99.1% Right-18 (AUROC=0.991, |r|=0.962 p=2.3e-16: <NULL> vs -in/-iin/-hy/-y), EXACTLY ORTHOGONAL (83-88.5 deg, p=0.55..0.92) to all Currier B axes; Pharma transfer NULL (|r|=0.011, AR1 p=0.222); 16D botanical visuals 0/16 BH-FDR NULL (min q=0.136), while Quire structure is significant (KW p=9.4e-3)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1062",
+      "target": "Exp1065",
+      "source_num": 1062,
+      "target_num": 1065,
+      "relation": "derived_from",
+      "note": "[Rare/33-Anchor Cross-Word Decoupling & Pure Drop-e 49-Stem AR(1)] Strictly within leaves, Rare Rank51+ (cross r=-0.005 p=0.937) & 33 physical anchors (+0.021 p=0.722) are 100% decoupled from Right-18 & Left-18; meanwhile pure stem-space Hurwicz AR(1) (zero affixes) survives strongly even after dropping stem 'e' (Drop_e_49: Lag1Cos exc=+0.0688 z=+4.45 p=5.0e-4, LOLO PC1 phi=+0.115) & Top-5 stems (Drop_Top5_45: exc=+0.0411 z=+2.81 p=1.5e-3) — a genuine 3rd independent channel",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1063",
+      "target": "Exp1064",
+      "source_num": 1063,
+      "target_num": 1064,
+      "relation": "derived_from",
+      "note": "Cited in Exp1064 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

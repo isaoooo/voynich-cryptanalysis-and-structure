@@ -1,0 +1,321 @@
+{
+  "experiment": "Exp1064",
+  "title": "Herbal-B Zodiac Summer/Winter Axis: Scribe-Controlled Decomposition, 16D Visual Audit & Single-Scribe Hurwicz AR(1)",
+  "part_a_scribe_decomposition": {
+    "n_folios": 32,
+    "scribe_r2_on_zodiac": 0.3197,
+    "kruskal_across_scribes_p": 0.013409,
+    "by_scribe": {
+      "Hand_2": {
+        "n_folios": 20,
+        "n_summer_mode": 10,
+        "n_winter_mode": 10,
+        "zodiac_mean": 0.0107,
+        "zodiac_sd": 0.0529,
+        "within_scribe_pc1_vs_zodiac_r": 0.9133,
+        "within_scribe_pc1_vs_zodiac_p": 1.9178e-08
+      },
+      "Hand_3": {
+        "n_folios": 6,
+        "n_summer_mode": 6,
+        "n_winter_mode": 0,
+        "zodiac_mean": 0.0304,
+        "zodiac_sd": 0.0183,
+        "within_scribe_pc1_vs_zodiac_r": 0.4393,
+        "within_scribe_pc1_vs_zodiac_p": 0.38339
+      },
+      "Hand_5": {
+        "n_folios": 6,
+        "n_summer_mode": 0,
+        "n_winter_mode": 6,
+        "zodiac_mean": -0.0659,
+        "zodiac_sd": 0.0485,
+        "within_scribe_pc1_vs_zodiac_r": 0.8335,
+        "within_scribe_pc1_vs_zodiac_p": 0.039277
+      }
+    }
+  },
+  "part_b_visual_16d_scribe_controlled": {
+    "n_matched_folios": 24,
+    "n_raw_bh_fdr_005": 0,
+    "n_ctrl_bh_fdr_005": 0,
+    "min_ctrl_q": 0.99678,
+    "features": [
+      {
+        "feature": "root_branching_edge_ratio",
+        "raw_rho": 0.447,
+        "raw_p": 0.02855,
+        "ctrl_rho": 0.2939,
+        "ctrl_p": 0.1633,
+        "raw_q": 0.45674,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "pigment_hue_entropy_bits",
+        "raw_rho": 0.093,
+        "raw_p": 0.6654,
+        "ctrl_rho": 0.2165,
+        "ctrl_p": 0.3095,
+        "raw_q": 0.82991,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "horizontal_paint_std",
+        "raw_rho": 0.0035,
+        "raw_p": 0.9871,
+        "ctrl_rho": 0.1957,
+        "ctrl_p": 0.3595,
+        "raw_q": 0.98713,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "canopy_blossom_color_pct",
+        "raw_rho": 0.1139,
+        "raw_p": 0.5961,
+        "ctrl_rho": 0.1878,
+        "ctrl_p": 0.3795,
+        "raw_q": 0.82991,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "vertical_paint_centroid",
+        "raw_rho": 0.3922,
+        "raw_p": 0.05804,
+        "ctrl_rho": 0.1365,
+        "ctrl_p": 0.5247,
+        "raw_q": 0.46262,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "blue_pigment_pct",
+        "raw_rho": 0.0252,
+        "raw_p": 0.9069,
+        "ctrl_rho": 0.0939,
+        "ctrl_p": 0.6625,
+        "raw_q": 0.98713,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "red_crimson_pct",
+        "raw_rho": 0.3426,
+        "raw_p": 0.1012,
+        "ctrl_rho": 0.0557,
+        "ctrl_p": 0.7962,
+        "raw_q": 0.46262,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "bot_root_paint_pct",
+        "raw_rho": 0.307,
+        "raw_p": 0.1446,
+        "ctrl_rho": 0.0557,
+        "ctrl_p": 0.7962,
+        "raw_q": 0.46262,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "dark_root_umber_pct",
+        "raw_rho": -0.0061,
+        "raw_p": 0.9775,
+        "ctrl_rho": 0.0522,
+        "ctrl_p": 0.8087,
+        "raw_q": 0.98713,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "leaf_edge_serration_ratio",
+        "raw_rho": -0.1357,
+        "raw_p": 0.5274,
+        "ctrl_rho": 0.0296,
+        "ctrl_p": 0.8909,
+        "raw_q": 0.82991,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "green_foliage_pct",
+        "raw_rho": 0.1296,
+        "raw_p": 0.5462,
+        "ctrl_rho": 0.0278,
+        "ctrl_p": 0.8973,
+        "raw_q": 0.82991,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "mid_foliage_paint_pct",
+        "raw_rho": 0.0904,
+        "raw_p": 0.6743,
+        "ctrl_rho": 0.0261,
+        "ctrl_p": 0.9037,
+        "raw_q": 0.82991,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "top_canopy_paint_pct",
+        "raw_rho": -0.0965,
+        "raw_p": 0.6537,
+        "ctrl_rho": 0.0191,
+        "ctrl_p": 0.9293,
+        "raw_q": 0.82991,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "total_illustration_pct",
+        "raw_rho": 0.233,
+        "raw_p": 0.2731,
+        "ctrl_rho": 0.0148,
+        "ctrl_p": 0.9453,
+        "raw_q": 0.72832,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "horiz_paint_right_minus_left_pct",
+        "raw_rho": 0.1191,
+        "raw_p": 0.5793,
+        "ctrl_rho": 0.0017,
+        "ctrl_p": 0.9936,
+        "raw_q": 0.82991,
+        "ctrl_q": 0.99678
+      },
+      {
+        "feature": "root_to_canopy_ratio",
+        "raw_rho": 0.3217,
+        "raw_p": 0.1252,
+        "ctrl_rho": 0.0009,
+        "ctrl_p": 0.9968,
+        "raw_q": 0.46262,
+        "ctrl_q": 0.99678
+      }
+    ]
+  },
+  "part_c_single_scribe_ar1": {
+    "All_HerbalB": {
+      "n_blocks": 8,
+      "on_stars_mode": {
+        "folio_demean_on": {
+          "obs_phi": -0.0196,
+          "hurwicz_null_phi": -0.2817,
+          "hurwicz_excess_phi": 0.2621,
+          "perm_p": 0.016992
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.2887,
+          "hurwicz_null_phi": -0.2821,
+          "hurwicz_excess_phi": -0.0066,
+          "perm_p": 0.56072
+        },
+        "section_demean_on": {
+          "obs_phi": 0.2963,
+          "null_phi": 0.0942,
+          "excess_phi": 0.2021,
+          "perm_p": 0.0034983
+        }
+      },
+      "on_zodiac": {
+        "folio_demean_on": {
+          "obs_phi": -0.1314,
+          "hurwicz_null_phi": -0.2837,
+          "hurwicz_excess_phi": 0.1523,
+          "perm_p": 0.13943
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.2898,
+          "hurwicz_null_phi": -0.2818,
+          "hurwicz_excess_phi": -0.008,
+          "perm_p": 0.55922
+        },
+        "section_demean_on": {
+          "obs_phi": 0.2044,
+          "null_phi": 0.0708,
+          "excess_phi": 0.1335,
+          "perm_p": 0.091454
+        }
+      }
+    },
+    "Scribe2_Only": {
+      "n_blocks": 5,
+      "on_stars_mode": {
+        "folio_demean_on": {
+          "obs_phi": 0.1392,
+          "hurwicz_null_phi": -0.2375,
+          "hurwicz_excess_phi": 0.3767,
+          "perm_p": 0.031984
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.2542,
+          "hurwicz_null_phi": -0.2731,
+          "hurwicz_excess_phi": 0.0189,
+          "perm_p": 0.35482
+        },
+        "section_demean_on": {
+          "obs_phi": 0.4104,
+          "null_phi": 0.1454,
+          "excess_phi": 0.2651,
+          "perm_p": 0.007996
+        }
+      },
+      "on_zodiac": {
+        "folio_demean_on": {
+          "obs_phi": -0.0403,
+          "hurwicz_null_phi": -0.2545,
+          "hurwicz_excess_phi": 0.2142,
+          "perm_p": 0.21539
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.2548,
+          "hurwicz_null_phi": -0.273,
+          "hurwicz_excess_phi": 0.0182,
+          "perm_p": 0.37031
+        },
+        "section_demean_on": {
+          "obs_phi": 0.2056,
+          "null_phi": 0.0984,
+          "excess_phi": 0.1072,
+          "perm_p": 0.25287
+        }
+      }
+    },
+    "Scribe3_Only": {
+      "n_blocks": 2,
+      "on_stars_mode": {
+        "folio_demean_on": {
+          "obs_phi": -0.176,
+          "hurwicz_null_phi": -0.3241,
+          "hurwicz_excess_phi": 0.1481,
+          "perm_p": 0.33333
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.2578,
+          "hurwicz_null_phi": -0.2758,
+          "hurwicz_excess_phi": 0.0181,
+          "perm_p": 0.44928
+        },
+        "section_demean_on": {
+          "obs_phi": -0.0714,
+          "null_phi": -0.1526,
+          "excess_phi": 0.0812,
+          "perm_p": 0.17641
+        }
+      },
+      "on_zodiac": {
+        "folio_demean_on": {
+          "obs_phi": 0.0179,
+          "hurwicz_null_phi": -0.3111,
+          "hurwicz_excess_phi": 0.329,
+          "perm_p": 0.024488
+        },
+        "folio_demean_orth": {
+          "obs_phi": -0.2871,
+          "hurwicz_null_phi": -0.277,
+          "hurwicz_excess_phi": -0.0101,
+          "perm_p": 0.56822
+        },
+        "section_demean_on": {
+          "obs_phi": 0.06,
+          "null_phi": -0.2025,
+          "excess_phi": 0.2626,
+          "perm_p": 0.005997
+        }
+      }
+    }
+  }
+}

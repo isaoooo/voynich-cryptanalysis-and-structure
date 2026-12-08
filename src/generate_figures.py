@@ -29617,6 +29617,88 @@ def build_fig340_exp1061_1063(r1061: dict, r1062: dict, r1063: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig341_exp1064_1066(r1064: dict, r1065: dict, r1066: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 341: Herbal-B Single-Scribe Zodiac Mode (exp1064), Stars Pure Drop-e 49-Stem AR(1) (exp1065) & Herbal-A Orthogonal Right-18 Axis (exp1066)",
+    )
+    lines.append('  <text x="28" y="34" class="title" style="font-size:11.2px">Fig. 341 — Herbal-B Single-Scribe Mode (exp1064), Pure 49-Stem AR(1) (exp1065) &amp; Herbal-A Orthogonal Axis (exp1066)</text>')
+    lines.append('  <text x="28" y="53" class="note" style="font-size:6.3px">Herbal-B Hand-2 alone hits r=+0.913 (p=1.9e-8) on Zodiac axis; Stars pure Drop-e 49-stem AR(1) survives (z=+4.45); Herbal-A uses 88.5deg orthogonal Right-18 axis (&lt;NULL&gt; vs -in/-iin)!</text>')
+
+    # Panel A (Top-Left): Exp1064 Herbal-B Scribe-Controlled Zodiac Mode & AR(1)
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:8.8px">A. Exp1064: Herbal-B Single-Scribe Zodiac Mode &amp; AR(1)</text>')
+    bs64 = r1064["part_a_scribe_decomposition"]["by_scribe"]
+    pc64 = r1064["part_c_single_scribe_ar1"]
+    a_rows = [
+        ("Hand 2 (n=20, 10/10)", bs64["Hand_2"]["within_scribe_pc1_vs_zodiac_r"], f"Within-H2 PC1 vs Zod r=+{bs64['Hand_2']['within_scribe_pc1_vs_zodiac_r']:.3f} (p=1.9e-8!)", "#16a34a"),
+        ("Hand 5 (n=6, 0/6)", bs64["Hand_5"]["within_scribe_pc1_vs_zodiac_r"], f"Within-H5 PC1 vs Zod r=+{bs64['Hand_5']['within_scribe_pc1_vs_zodiac_r']:.3f} (p=0.039)", "#059669"),
+        ("Hand 3 (n=6, 6/0)", bs64["Hand_3"]["within_scribe_pc1_vs_zodiac_r"], f"Within-H3 PC1 vs Zod r=+{bs64['Hand_3']['within_scribe_pc1_vs_zodiac_r']:.3f} (p=0.38)", "#60a5fa"),
+        ("H2 Only Mode AR(1)", pc64["Scribe2_Only"]["on_stars_mode"]["folio_demean_on"]["hurwicz_excess_phi"], f"Scribe-2 FolExc=+{pc64['Scribe2_Only']['on_stars_mode']['folio_demean_on']['hurwicz_excess_phi']:.3f} (p=0.032!)", "#2563eb"),
+        ("H3 Only Zodiac AR(1)", pc64["Scribe3_Only"]["on_zodiac"]["folio_demean_on"]["hurwicz_excess_phi"], f"Scribe-3 FolExc=+{pc64['Scribe3_Only']['on_zodiac']['folio_demean_on']['hurwicz_excess_phi']:.3f} (p=0.025!)", "#7c3aed"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yb = 106 + idx * 25
+        bw = max(6, min(105, int(max(0.0, val) * 105)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+9}" class="val" style="font-size:5.2px;fill:#0f172a">{txt}</text>')
+    lines.append('  <text x="38" y="254" class="note" style="font-size:5.6px">NOT a scribe artifact: holds inside Hand-2 alone (p=1.9e-8); 16D visuals 0/16 BH-FDR NULL!</text>')
+
+    # Panel B (Bottom-Left): Exp1065 Pure Stem-Space AR(1) (Top-50 vs Drop-e 49 vs Drop-Top5 45)
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:8.8px">B. Exp1065: Pure Stem AR(1) (Drop-e) &amp; Rare Cross-Word Null</text>')
+    pb65 = r1065["part_b_pure_stem_ar1"]
+    b_rows = [
+        ("Pure Top-50 Stems", pb65["Pure_Top50_Stems"], "#2563eb"),
+        ("Drop 'e' (49 Stems)", pb65["Drop_e_49_Stems"], "#16a34a"),
+        ("Drop Top-5 (45 Stems)", pb65["Drop_Top5_45_Stems"], "#059669"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yb = 322 + idx * 30
+        zv = d["lag1_cos_z"]
+        bw = max(6, min(110, int(max(0.0, zv) / 6.0 * 110)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.8px">{lbl}</text>')
+        lines.append(f'  <rect x="150" y="{yb}" width="{bw}" height="11" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156+bw}" y="{yb+9}" class="val" style="font-size:5.2px;fill:#0f172a">exc={d["lag1_cos_excess"]:+.4f} (z={zv:+.2f}, p={d["lag1_cos_perm_p"]:.1e}) | LOLO phi={d["lolo_pc1_heldout_phi"]:+.3f}</text>')
+    lines.append('  <text x="38" y="434" class="axis" style="font-size:5.5px;fill:#0f172a">Within-leaf Cross-Word Rare/33-Anchors vs R18/L18: 100% NULL (p=0.45..0.94)!</text>')
+    lines.append('  <text x="38" y="454" class="note" style="font-size:5.6px">Genuine 3rd independent multi-stem AR(1) channel survives dropping e (z=+4.45) &amp; Top-5!</text>')
+
+    # Panel C (Right): Exp1066 Herbal-A Currier-A Orthogonal Right-18 Axis & Pharma/Visual/Quire
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:8.9px">C. Exp1066: Herbal-A Orthogonal Right-18 Axis (95 Scribe-1)</text>')
+    da66 = r1066["part_a_3dial_anatomy"]["dial_aurocs"]
+    al66 = r1066["part_a_3dial_anatomy"]["currierB_axis_alignments"]
+    pb66 = r1066["part_b_pharma_transfer"]
+    pc66 = r1066["part_c_visuals_and_quire"]
+    c_rows = [
+        ("Herbal-A Right-18", da66["Right_18"]["auroc"], f"AUROC={da66['Right_18']['auroc']:.3f} (|r|=0.962, p=2.3e-16!)", "#d97706"),
+        ("Herbal-A Top-50", da66["Top_50"]["auroc"], f"AUROC={da66['Top_50']['auroc']:.3f} (|r|=0.760, p=2.0e-10)", "#ea580c"),
+        ("Herbal-A Left-18", da66["Left_18"]["auroc"], f"AUROC={da66['Left_18']['auroc']:.3f} (|r|=0.686, p=6.3e-8)", "#f59e0b"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(c_rows):
+        yc = 116 + idx * 32
+        bw = max(6, min(115, int(val * 115)))
+        lines.append(f'  <text x="486" y="{yc}" class="val" style="font-size:5.9px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="486" y="{yc+4}" width="{bw}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{492+bw}" y="{yc+12}" class="axis" style="font-size:5.2px;fill:#0f172a">{txt}</text>')
+    lines.append('  <line x1="482" y1="224" x2="882" y2="224" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="244" class="val" style="font-size:6.2px;fill:#0f172a">Orthogonal to Currier B Axes (83deg-88.5deg):</text>')
+    lines.append(f'  <text x="486" y="264" class="axis" style="font-size:5.6px;fill:#0f172a">• HA Right-18 (&lt;NULL&gt; vs -in/-iin/-hy/-y) vs Zodiac: |cos|={al66["HA_Right18_vs_ZodiacSummer"]["abs_cos"]:.3f} (88.5deg, p=0.92)</text>')
+    lines.append(f'  <text x="486" y="280" class="axis" style="font-size:5.6px;fill:#0f172a">• HA Right-18 vs StarsMode: |cos|={al66["HA_Right18_vs_StarsMode"]["abs_cos"]:.3f} (82.9deg, p=0.55 NULL)</text>')
+    lines.append(f'  <text x="486" y="296" class="axis" style="font-size:5.6px;fill:#0f172a">• HA Left-18 (da- vs o-/ok-) vs Stars L18 AR1: |cos|={al66["HA_Left18_vs_StarsLeft18AR1"]["abs_cos"]:.3f} (87.0deg, p=0.84)</text>')
+    lines.append('  <line x1="482" y1="312" x2="882" y2="312" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="332" class="val" style="font-size:6.2px;fill:#0f172a">Pharma Transfer, 16D Visuals &amp; Quire Audit:</text>')
+    lines.append(f'  <text x="486" y="352" class="axis" style="font-size:5.6px;fill:#0f172a">• Pharma (n=16): PC1 vs HA |r|={pb66["pharma_pc1_vs_ha_proj_abs_r"]:.3f} (p=0.97 NULL), Para AR1 p=0.22 NULL</text>')
+    lines.append(f'  <text x="486" y="368" class="axis" style="font-size:5.6px;fill:#0f172a">• Herbal-A 16D Botanical Visuals (n=87): 0/16 BH-FDR (min q={pc66["min_visual_q"]:.3f} NULL)</text>')
+    lines.append(f'  <text x="486" y="384" class="val" style="font-size:5.7px;fill:#d97706">• Physical Quire Locking: Quire KW p={pc66["quire_kruskal_p"]:.2e} (Folio order p=0.050)!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,066 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.221.0 (Exp1064-1066, Fig. 341): Herbal-B Single-Scribe Mode, Pure Drop-e 49-Stem AR(1) &amp; Herbal-A Orthogonal Right-18 Axis.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -30669,6 +30751,9 @@ def generate_figures() -> list[Path]:
     r1061 = json.loads((RESULTS_DIR / "exp1061_frozen_zodiac_summer_winter_226folio_quire_and_bimodal_mode_map.json").read_text(encoding="utf-8"))
     r1062 = json.loads((RESULTS_DIR / "exp1062_stars_top50_stem_3dial_wiring_sameword_vs_crossword_control.json").read_text(encoding="utf-8"))
     r1063 = json.loads((RESULTS_DIR / "exp1063_balneo_zodiac_vs_stars_mode_suffix_decomposition_and_hurwicz_audit.json").read_text(encoding="utf-8"))
+    r1064 = json.loads((RESULTS_DIR / "exp1064_herbalB_zodiac_axis_scribe_control_visual_16d_and_single_scribe_ar1.json").read_text(encoding="utf-8"))
+    r1065 = json.loads((RESULTS_DIR / "exp1065_stars_rare_anchors_crossword_coupling_and_pure_stem49_ar1_audit.json").read_text(encoding="utf-8"))
+    r1066 = json.loads((RESULTS_DIR / "exp1066_herbalA_bimodal_3dial_anatomy_pharma_transfer_and_visual_quire_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -31011,6 +31096,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig338_exp1055_1057_shared_subspace_r18_3way_unification_and_1line_ablation.svg", build_fig338_exp1055_1057(r1055, r1056, r1057)),
         (FIGURES_DIR / "fig339_exp1058_1060_left18_axis_right18_loo_zscore_audit_and_zodiac_polarity.svg", build_fig339_exp1058_1060(r1058, r1059, r1060)),
         (FIGURES_DIR / "fig340_exp1061_1063_zodiac_currierB_scope_crossword_decoupling_and_hurwicz.svg", build_fig340_exp1061_1063(r1061, r1062, r1063)),
+        (FIGURES_DIR / "fig341_exp1064_1066_herbalB_single_scribe_pure49_ar1_and_herbalA_ortho_axis.svg", build_fig341_exp1064_1066(r1064, r1065, r1066)),
     ]
     written = []
     for path, content in outputs:

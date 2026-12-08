@@ -1,0 +1,176 @@
+{
+  "experiment": "Exp1066",
+  "title": "Herbal-A Currier-A Bifolium 2-Mode Anatomy: 3-Dial Breakdown, Pharma Transfer & 16D Visual/Quire Audit",
+  "part_a_3dial_anatomy": {
+    "dial_aurocs": {
+      "Left_18": {
+        "auroc": 0.8238,
+        "mw_p": 6.32e-08,
+        "r_with_86d_pc1": 0.6858
+      },
+      "Top_50": {
+        "auroc": 0.8806,
+        "mw_p": 2.03e-10,
+        "r_with_86d_pc1": 0.7599
+      },
+      "Right_18": {
+        "auroc": 0.9911,
+        "mw_p": 2.29e-16,
+        "r_with_86d_pc1": 0.9622
+      }
+    },
+    "top_left18": [
+      [
+        "da",
+        0.0381
+      ],
+      [
+        "o",
+        -0.0233
+      ],
+      [
+        "ok",
+        -0.0183
+      ],
+      [
+        "che",
+        -0.0178
+      ],
+      [
+        "ch",
+        0.0146
+      ]
+    ],
+    "top_right18": [
+      [
+        "<NULL>",
+        -0.1313
+      ],
+      [
+        "in",
+        0.0471
+      ],
+      [
+        "iin",
+        0.0388
+      ],
+      [
+        "hy",
+        0.0373
+      ],
+      [
+        "y",
+        0.026
+      ]
+    ],
+    "top_top50": [
+      [
+        "i",
+        0.0448
+      ],
+      [
+        "t",
+        0.0249
+      ],
+      [
+        "s",
+        -0.016
+      ],
+      [
+        "r",
+        -0.0102
+      ],
+      [
+        "th",
+        0.0097
+      ]
+    ],
+    "currierB_axis_alignments": {
+      "HA_Right18_vs_ZodiacSummer": {
+        "cos": 0.0264,
+        "abs_cos": 0.0264,
+        "angle_deg": 88.5,
+        "pearson_r": 0.0264,
+        "pearson_p": 0.9173,
+        "spearman_rho": 0.0526,
+        "spearman_p": 0.83569,
+        "perm_p_2s": 0.92141
+      },
+      "HA_Right18_vs_StarsMode": {
+        "cos": -0.1229,
+        "abs_cos": 0.1229,
+        "angle_deg": 82.9,
+        "pearson_r": -0.1229,
+        "pearson_p": 0.62704,
+        "spearman_rho": -0.1744,
+        "spearman_p": 0.48884,
+        "perm_p_2s": 0.55284
+      },
+      "HA_Left18_vs_StarsLeft18AR1": {
+        "cos": 0.0521,
+        "abs_cos": 0.0521,
+        "angle_deg": 87.0,
+        "pearson_r": 0.0521,
+        "pearson_p": 0.83739,
+        "spearman_rho": -0.1744,
+        "spearman_p": 0.48884,
+        "perm_p_2s": 0.83672
+      }
+    }
+  },
+  "part_b_pharma_transfer": {
+    "n_pharma_folios": 16,
+    "pharma_mean_on_ha_axis": -0.006,
+    "ha_mode_pos_mean": 0.0791,
+    "ha_mode_neg_mean": -0.0957,
+    "pharma_pc1_vs_ha_axis_abs_cos": 0.0066,
+    "pharma_pc1_vs_ha_proj_abs_r": 0.0107,
+    "pharma_pc1_vs_ha_proj_p": 0.96858,
+    "pharma_para_hurwicz_on_ha_axis": {
+      "obs_phi": -0.2449,
+      "hurwicz_null_phi": -0.3163,
+      "hurwicz_excess_phi": 0.0715,
+      "perm_p": 0.22189
+    }
+  },
+  "part_c_visuals_and_quire": {
+    "n_visual_folios": 87,
+    "n_visual_bh_fdr_005": 0,
+    "min_visual_q": 0.13603,
+    "top5_visuals": [
+      {
+        "feature": "leaf_edge_serration_ratio",
+        "spearman_rho": -0.2805,
+        "p": 0.008502,
+        "q_bh": 0.13603
+      },
+      {
+        "feature": "canopy_blossom_color_pct",
+        "spearman_rho": -0.1947,
+        "p": 0.07079,
+        "q_bh": 0.47563
+      },
+      {
+        "feature": "vertical_paint_centroid",
+        "spearman_rho": 0.1768,
+        "p": 0.1014,
+        "q_bh": 0.47563
+      },
+      {
+        "feature": "root_to_canopy_ratio",
+        "spearman_rho": 0.1684,
+        "p": 0.1189,
+        "q_bh": 0.47563
+      },
+      {
+        "feature": "mid_foliage_paint_pct",
+        "spearman_rho": 0.1429,
+        "p": 0.1869,
+        "q_bh": 0.58912
+      }
+    ],
+    "folio_order_rho": -0.2014,
+    "folio_order_p": 0.050386,
+    "quire_kruskal_p": 0.0094028
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1063,
+  "n_experiments_indexed": 1066,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -29627,6 +29627,111 @@
           "test_id": "exp1063_herbalB_hurwicz_mode_perm",
           "role": "positive_claim",
           "raw_p": 0.016992,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1064,
+      "exp_id": "Exp1064",
+      "script": "src/exp1064_herbalB_zodiac_axis_scribe_control_visual_16d_and_single_scribe_ar1.py",
+      "result_json": "results/exp1064_herbalB_zodiac_axis_scribe_control_visual_16d_and_single_scribe_ar1.json",
+      "figure": "Fig. 341",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Herbal-B Zodiac Summer/Winter Axis: Scribe-Controlled Decomposition, 16D Visual Audit & Single-Scribe Hurwicz AR(1)",
+      "headline": "Exp1064 (Layer-4 Pivot — Dissecting Herbal-B's AUROC=0.969 on Frozen Zodiac Summer/Winter Axis Scribe-Controlled Decomposition, Scribe-Controlled 16D Visual Audit & Single-Scribe Hurwicz AR(1))",
+      "fdr_tests": [
+        {
+          "test_id": "exp1064_herbalB_hand2_only_pc1_vs_zodiac_r",
+          "role": "positive_claim",
+          "raw_p": 1.9178e-08,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1064_herbalB_hand2_only_mode_ar1_perm",
+          "role": "positive_claim",
+          "raw_p": 0.031984,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1064_herbalB_visual16d_scribe_ctrl_null",
+          "role": "null_control",
+          "raw_p": 0.99678,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1065,
+      "exp_id": "Exp1065",
+      "script": "src/exp1065_stars_rare_anchors_crossword_coupling_and_pure_stem49_ar1_audit.py",
+      "result_json": "results/exp1065_stars_rare_anchors_crossword_coupling_and_pure_stem49_ar1_audit.json",
+      "figure": "Fig. 341",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Stars Rare/33-Anchor Cross-Word Coupling & Pure Top-50 vs Drop-e 49-Stem Hurwicz-Calibrated AR(1)",
+      "headline": "Exp1065 (Layer-4 Pivot — Stars Rare Stems & 33 Physical Anchors Cross-Word Affix Coupling & Pure Top-50 vs Drop-e 49-Stem Hurwicz-Calibrated Within-Leaf AR(1) Audit)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1065_stars_drop_e_49stem_ar1_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1065_stars_drop_top5_45stem_ar1_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0014993,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1065_stars_rare_within_leaf_crossword_null",
+          "role": "null_control",
+          "raw_p": 0.9368,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1066,
+      "exp_id": "Exp1066",
+      "script": "src/exp1066_herbalA_bimodal_3dial_anatomy_pharma_transfer_and_visual_quire_audit.py",
+      "result_json": "results/exp1066_herbalA_bimodal_3dial_anatomy_pharma_transfer_and_visual_quire_audit.json",
+      "figure": "Fig. 341",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Herbal-A Currier-A Bifolium 2-Mode Anatomy: 3-Dial Breakdown, Pharma Transfer & 16D Visual/Quire Audit",
+      "headline": "Exp1066 (Layer-4 Pivot — Anatomy of Herbal-A's Currier-A Bifolium 2-Mode Axis 3-Dial Decomposition, Currier-B Axis Comparison, Pharma Transfer & 16D Visual/Quire Audit)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1066_herbalA_right18_mode_mw",
+          "role": "positive_claim",
+          "raw_p": 2.29e-16,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1066_herbalA_vs_zodiac_88deg_null",
+          "role": "null_control",
+          "raw_p": 0.92141,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1066_herbalA_quire_kw",
+          "role": "positive_claim",
+          "raw_p": 0.0094028,
           "survives_fdr_005": true
         }
       ]

@@ -1,0 +1,86 @@
+{
+  "experiment": "Exp1065",
+  "title": "Stars Rare/33-Anchor Cross-Word Coupling & Pure Top-50 vs Drop-e 49-Stem Hurwicz-Calibrated AR(1)",
+  "part_a_rare_and_anchor_crossword": {
+    "Rare_Rank51plus": {
+      "total_crossword_r18_r": 0.1938,
+      "total_crossword_r18_p": 0.00119,
+      "within_leaf_r18_same_r": 0.0052,
+      "within_leaf_r18_same_p": 0.9311,
+      "within_leaf_r18_cross_r": -0.0048,
+      "within_leaf_r18_cross_p": 0.9368,
+      "within_leaf_l18_same_r": 0.202,
+      "within_leaf_l18_same_p": 0.0007217,
+      "within_leaf_l18_cross_r": 0.0316,
+      "within_leaf_l18_cross_p": 0.6007
+    },
+    "Anchors_33": {
+      "total_crossword_r18_r": 0.0829,
+      "total_crossword_r18_p": 0.1688,
+      "within_leaf_r18_same_r": 0.0236,
+      "within_leaf_r18_same_p": 0.696,
+      "within_leaf_r18_cross_r": 0.0215,
+      "within_leaf_r18_cross_p": 0.722,
+      "within_leaf_l18_same_r": -0.0905,
+      "within_leaf_l18_same_p": 0.1329,
+      "within_leaf_l18_cross_r": -0.1093,
+      "within_leaf_l18_cross_p": 0.06931
+    },
+    "Rare_NonAnchor": {
+      "total_crossword_r18_r": 0.1629,
+      "total_crossword_r18_p": 0.006591,
+      "within_leaf_r18_same_r": -0.0017,
+      "within_leaf_r18_same_p": 0.9773,
+      "within_leaf_r18_cross_r": -0.0331,
+      "within_leaf_r18_cross_p": 0.5837,
+      "within_leaf_l18_same_r": 0.2321,
+      "within_leaf_l18_same_p": 9.662e-05,
+      "within_leaf_l18_cross_r": 0.046,
+      "within_leaf_l18_cross_p": 0.4453
+    }
+  },
+  "part_b_pure_stem_ar1": {
+    "Pure_Top50_Stems": {
+      "dim": 50,
+      "lag1_cos_obs": 0.0507,
+      "lag1_cos_hurwicz_null": -0.039,
+      "lag1_cos_excess": 0.0897,
+      "lag1_cos_z": 5.35,
+      "lag1_cos_perm_p": 0.00049975,
+      "trace_phi_obs": 0.0538,
+      "trace_phi_hurwicz_null": -0.0388,
+      "trace_phi_excess": 0.0926,
+      "trace_phi_z": 5.22,
+      "trace_phi_perm_p": 0.00049975,
+      "lolo_pc1_heldout_phi": 0.2553
+    },
+    "Drop_e_49_Stems": {
+      "dim": 49,
+      "lag1_cos_obs": 0.03,
+      "lag1_cos_hurwicz_null": -0.0388,
+      "lag1_cos_excess": 0.0688,
+      "lag1_cos_z": 4.45,
+      "lag1_cos_perm_p": 0.00049975,
+      "trace_phi_obs": 0.0254,
+      "trace_phi_hurwicz_null": -0.039,
+      "trace_phi_excess": 0.0644,
+      "trace_phi_z": 4.02,
+      "trace_phi_perm_p": 0.0009995,
+      "lolo_pc1_heldout_phi": 0.1146
+    },
+    "Drop_Top5_45_Stems": {
+      "dim": 45,
+      "lag1_cos_obs": 0.0037,
+      "lag1_cos_hurwicz_null": -0.0373,
+      "lag1_cos_excess": 0.0411,
+      "lag1_cos_z": 2.81,
+      "lag1_cos_perm_p": 0.0014993,
+      "trace_phi_obs": 0.0036,
+      "trace_phi_hurwicz_null": -0.0388,
+      "trace_phi_excess": 0.0424,
+      "trace_phi_z": 2.82,
+      "trace_phi_perm_p": 0.0009995,
+      "lolo_pc1_heldout_phi": 0.0499
+    }
+  }
+}

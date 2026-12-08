@@ -931,6 +931,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1061 = load("exp1061_frozen_zodiac_summer_winter_226folio_quire_and_bimodal_mode_map.json")
     r1062 = load("exp1062_stars_top50_stem_3dial_wiring_sameword_vs_crossword_control.json")
     r1063 = load("exp1063_balneo_zodiac_vs_stars_mode_suffix_decomposition_and_hurwicz_audit.json")
+    r1064 = load("exp1064_herbalB_zodiac_axis_scribe_control_visual_16d_and_single_scribe_ar1.json")
+    r1065 = load("exp1065_stars_rare_anchors_crossword_coupling_and_pure_stem49_ar1_audit.json")
+    r1066 = load("exp1066_herbalA_bimodal_3dial_anatomy_pharma_transfer_and_visual_quire_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2733,6 +2736,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1063_balneo_section_demean_zodiac_perm", "positive_claim", float(r1063["part_a_hurwicz_calibrated_axes"]["Balneo"]["on_zodiac"]["section_demean_on"]["perm_p"])),
         ("exp1063_balneo_hurwicz_orth_null", "null_control", float(r1063["part_a_hurwicz_calibrated_axes"]["Balneo"]["on_zodiac"]["folio_demean_orth"]["perm_p"])),
         ("exp1063_herbalB_hurwicz_mode_perm", "positive_claim", float(r1063["part_a_hurwicz_calibrated_axes"]["Herbal_B"]["on_stars_mode"]["folio_demean_on"]["perm_p"])),
+        ("exp1064_herbalB_hand2_only_pc1_vs_zodiac_r", "positive_claim", float(r1064["part_a_scribe_decomposition"]["by_scribe"]["Hand_2"]["within_scribe_pc1_vs_zodiac_p"])),
+        ("exp1064_herbalB_hand2_only_mode_ar1_perm", "positive_claim", float(r1064["part_c_single_scribe_ar1"]["Scribe2_Only"]["on_stars_mode"]["folio_demean_on"]["perm_p"])),
+        ("exp1064_herbalB_visual16d_scribe_ctrl_null", "null_control", float(r1064["part_b_visual_16d_scribe_controlled"]["min_ctrl_q"])),
+        ("exp1065_stars_drop_e_49stem_ar1_perm", "positive_claim", float(r1065["part_b_pure_stem_ar1"]["Drop_e_49_Stems"]["lag1_cos_perm_p"])),
+        ("exp1065_stars_drop_top5_45stem_ar1_perm", "positive_claim", float(r1065["part_b_pure_stem_ar1"]["Drop_Top5_45_Stems"]["lag1_cos_perm_p"])),
+        ("exp1065_stars_rare_within_leaf_crossword_null", "null_control", float(r1065["part_a_rare_and_anchor_crossword"]["Rare_Rank51plus"]["within_leaf_r18_cross_p"])),
+        ("exp1066_herbalA_right18_mode_mw", "positive_claim", float(r1066["part_a_3dial_anatomy"]["dial_aurocs"]["Right_18"]["mw_p"])),
+        ("exp1066_herbalA_vs_zodiac_88deg_null", "null_control", float(r1066["part_a_3dial_anatomy"]["currierB_axis_alignments"]["HA_Right18_vs_ZodiacSummer"]["perm_p_2s"])),
+        ("exp1066_herbalA_quire_kw", "positive_claim", float(r1066["part_c_visuals_and_quire"]["quire_kruskal_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

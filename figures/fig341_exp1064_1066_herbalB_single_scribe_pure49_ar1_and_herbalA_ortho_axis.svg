@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 341: Herbal-B Single-Scribe Zodiac Mode (exp1064), Stars Pure Drop-e 49-Stem AR(1) (exp1065) &amp; Herbal-A Orthogonal Right-18 Axis (exp1066)">
+  <title>Figure 341: Herbal-B Single-Scribe Zodiac Mode (exp1064), Stars Pure Drop-e 49-Stem AR(1) (exp1065) &amp; Herbal-A Orthogonal Right-18 Axis (exp1066)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:11.2px">Fig. 341 — Herbal-B Single-Scribe Mode (exp1064), Pure 49-Stem AR(1) (exp1065) &amp; Herbal-A Orthogonal Axis (exp1066)</text>
+  <text x="28" y="53" class="note" style="font-size:6.3px">Herbal-B Hand-2 alone hits r=+0.913 (p=1.9e-8) on Zodiac axis; Stars pure Drop-e 49-stem AR(1) survives (z=+4.45); Herbal-A uses 88.5deg orthogonal Right-18 axis (&lt;NULL&gt; vs -in/-iin)!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:8.8px">A. Exp1064: Herbal-B Single-Scribe Zodiac Mode &amp; AR(1)</text>
+  <text x="38" y="115" class="axis" style="font-size:5.7px">Hand 2 (n=20, 10/10)</text>
+  <rect x="148" y="106" width="95" height="10" rx="2" fill="#16a34a"/>
+  <text x="249" y="115" class="val" style="font-size:5.2px;fill:#0f172a">Within-H2 PC1 vs Zod r=+0.913 (p=1.9e-8!)</text>
+  <text x="38" y="140" class="axis" style="font-size:5.7px">Hand 5 (n=6, 0/6)</text>
+  <rect x="148" y="131" width="87" height="10" rx="2" fill="#059669"/>
+  <text x="241" y="140" class="val" style="font-size:5.2px;fill:#0f172a">Within-H5 PC1 vs Zod r=+0.834 (p=0.039)</text>
+  <text x="38" y="165" class="axis" style="font-size:5.7px">Hand 3 (n=6, 6/0)</text>
+  <rect x="148" y="156" width="46" height="10" rx="2" fill="#60a5fa"/>
+  <text x="200" y="165" class="val" style="font-size:5.2px;fill:#0f172a">Within-H3 PC1 vs Zod r=+0.439 (p=0.38)</text>
+  <text x="38" y="190" class="axis" style="font-size:5.7px">H2 Only Mode AR(1)</text>
+  <rect x="148" y="181" width="39" height="10" rx="2" fill="#2563eb"/>
+  <text x="193" y="190" class="val" style="font-size:5.2px;fill:#0f172a">Scribe-2 FolExc=+0.377 (p=0.032!)</text>
+  <text x="38" y="215" class="axis" style="font-size:5.7px">H3 Only Zodiac AR(1)</text>
+  <rect x="148" y="206" width="34" height="10" rx="2" fill="#7c3aed"/>
+  <text x="188" y="215" class="val" style="font-size:5.2px;fill:#0f172a">Scribe-3 FolExc=+0.329 (p=0.025!)</text>
+  <text x="38" y="254" class="note" style="font-size:5.6px">NOT a scribe artifact: holds inside Hand-2 alone (p=1.9e-8); 16D visuals 0/16 BH-FDR NULL!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:8.8px">B. Exp1065: Pure Stem AR(1) (Drop-e) &amp; Rare Cross-Word Null</text>
+  <text x="38" y="331" class="axis" style="font-size:5.8px">Pure Top-50 Stems</text>
+  <rect x="150" y="322" width="98" height="11" rx="2" fill="#2563eb"/>
+  <text x="254" y="331" class="val" style="font-size:5.2px;fill:#0f172a">exc=+0.0897 (z=+5.35, p=5.0e-04) | LOLO phi=+0.255</text>
+  <text x="38" y="361" class="axis" style="font-size:5.8px">Drop 'e' (49 Stems)</text>
+  <rect x="150" y="352" width="81" height="11" rx="2" fill="#16a34a"/>
+  <text x="237" y="361" class="val" style="font-size:5.2px;fill:#0f172a">exc=+0.0688 (z=+4.45, p=5.0e-04) | LOLO phi=+0.115</text>
+  <text x="38" y="391" class="axis" style="font-size:5.8px">Drop Top-5 (45 Stems)</text>
+  <rect x="150" y="382" width="51" height="11" rx="2" fill="#059669"/>
+  <text x="207" y="391" class="val" style="font-size:5.2px;fill:#0f172a">exc=+0.0411 (z=+2.81, p=1.5e-03) | LOLO phi=+0.050</text>
+  <text x="38" y="434" class="axis" style="font-size:5.5px;fill:#0f172a">Within-leaf Cross-Word Rare/33-Anchors vs R18/L18: 100% NULL (p=0.45..0.94)!</text>
+  <text x="38" y="454" class="note" style="font-size:5.6px">Genuine 3rd independent multi-stem AR(1) channel survives dropping e (z=+4.45) &amp; Top-5!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:8.9px">C. Exp1066: Herbal-A Orthogonal Right-18 Axis (95 Scribe-1)</text>
+  <text x="486" y="116" class="val" style="font-size:5.9px;fill:#d97706">Herbal-A Right-18</text>
+  <rect x="486" y="120" width="113" height="9" rx="2" fill="#d97706"/>
+  <text x="605" y="128" class="axis" style="font-size:5.2px;fill:#0f172a">AUROC=0.991 (|r|=0.962, p=2.3e-16!)</text>
+  <text x="486" y="148" class="val" style="font-size:5.9px;fill:#ea580c">Herbal-A Top-50</text>
+  <rect x="486" y="152" width="101" height="9" rx="2" fill="#ea580c"/>
+  <text x="593" y="160" class="axis" style="font-size:5.2px;fill:#0f172a">AUROC=0.881 (|r|=0.760, p=2.0e-10)</text>
+  <text x="486" y="180" class="val" style="font-size:5.9px;fill:#f59e0b">Herbal-A Left-18</text>
+  <rect x="486" y="184" width="94" height="9" rx="2" fill="#f59e0b"/>
+  <text x="586" y="192" class="axis" style="font-size:5.2px;fill:#0f172a">AUROC=0.824 (|r|=0.686, p=6.3e-8)</text>
+  <line x1="482" y1="224" x2="882" y2="224" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="244" class="val" style="font-size:6.2px;fill:#0f172a">Orthogonal to Currier B Axes (83deg-88.5deg):</text>
+  <text x="486" y="264" class="axis" style="font-size:5.6px;fill:#0f172a">• HA Right-18 (&lt;NULL&gt; vs -in/-iin/-hy/-y) vs Zodiac: |cos|=0.026 (88.5deg, p=0.92)</text>
+  <text x="486" y="280" class="axis" style="font-size:5.6px;fill:#0f172a">• HA Right-18 vs StarsMode: |cos|=0.123 (82.9deg, p=0.55 NULL)</text>
+  <text x="486" y="296" class="axis" style="font-size:5.6px;fill:#0f172a">• HA Left-18 (da- vs o-/ok-) vs Stars L18 AR1: |cos|=0.052 (87.0deg, p=0.84)</text>
+  <line x1="482" y1="312" x2="882" y2="312" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="332" class="val" style="font-size:6.2px;fill:#0f172a">Pharma Transfer, 16D Visuals &amp; Quire Audit:</text>
+  <text x="486" y="352" class="axis" style="font-size:5.6px;fill:#0f172a">• Pharma (n=16): PC1 vs HA |r|=0.011 (p=0.97 NULL), Para AR1 p=0.22 NULL</text>
+  <text x="486" y="368" class="axis" style="font-size:5.6px;fill:#0f172a">• Herbal-A 16D Botanical Visuals (n=87): 0/16 BH-FDR (min q=0.136 NULL)</text>
+  <text x="486" y="384" class="val" style="font-size:5.7px;fill:#d97706">• Physical Quire Locking: Quire KW p=9.40e-03 (Folio order p=0.050)!</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,066 experiments).</text>
+  <text x="28" y="505" class="note">v15.221.0 (Exp1064-1066, Fig. 341): Herbal-B Single-Scribe Mode, Pure Drop-e 49-Stem AR(1) &amp; Herbal-A Orthogonal Right-18 Axis.</text>
+</svg>
