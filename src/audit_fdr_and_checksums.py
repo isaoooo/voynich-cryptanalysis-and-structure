@@ -913,6 +913,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1043 = load("exp1043_balneo_line_decay_boundary_and_latin_word_clock_control.json")
     r1044 = load("exp1044_stars_left18_within_para_line_decay_pos_and_echo_ablation.json")
     r1045 = load("exp1045_update_rule_showdown_stars_vs_balneo_celsus_and_apicius.json")
+    r1046 = load("exp1046_ms408_stem_frequency_band_update_rule_showdown_vs_latin.json")
+    r1047 = load("exp1047_stars_left18_r3_prefix_halfline_and_cross_para_reset_test.json")
+    r1048 = load("exp1048_five_section_line_and_paragraph_update_clock_map.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2666,6 +2669,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1044_stars_l18_joint_cross_boundary_null", "null_control", float(r1044["ablation_regimes"]["R3_Joint_Pos_and_NoEcho"]["p_wp1_vs_xp1"])),
         ("exp1045_celsus_content12_top10_jump_perm", "positive_claim", float(r1045["systems"]["Latin_Celsus_Content12"]["top10_jump_vs_ar1"]["p_2s"])),
         ("exp1045_apicius_content12_exkurt_jump_perm", "positive_claim", float(r1045["systems"]["Latin_Apicius_Content12"]["ex_kurt_vs_ar1"]["p_2s"])),
+        ("exp1046_stars_midfreq_16_100_stepcv_null", "null_control", float(r1046["systems"]["MS408_Stars_MidFreq_16_100"]["step_cv_vs_ar1"]["p_2s"])),
+        ("exp1046_stars_rare_51_200_stepcv_null", "null_control", float(r1046["systems"]["MS408_Stars_Rare_51_200"]["step_cv_vs_ar1"]["p_2s"])),
+        ("exp1046_celsus_rare_51_200_stepcv_jump_perm", "positive_claim", float(r1046["systems"]["Latin_Celsus_Rare_51_200"]["step_cv_vs_ar1"]["p_2s"])),
+        ("exp1046_apicius_rare_51_200_skew3_jump_perm", "positive_claim", float(r1046["systems"]["Latin_Apicius_Rare_51_200"]["skew3_vs_ar1"]["p_2s"])),
+        ("exp1047_stars_l18_r3_cross_para_gt_bg_mw", "positive_claim", float(r1047["part_a_cross_para_reset"]["R3_Joint_Pos_NoEcho"]["p_xp1_vs_bg"])),
+        ("exp1047_stars_l18_r3_diag_left_to_right_mw", "positive_claim", float(r1047["part_c_half_line_r3"]["Diag_Left_to_Right"]["p_mw"])),
+        ("exp1048_herbalB_r1_r18_line_decay_mw", "positive_claim", float(r1048["sections"]["Herbal_B"]["line_level"]["R1_LinePos_Resid"]["R18"]["p_wp1_vs_wp2p"])),
+        ("exp1048_herbalA_r1_cross_para_flow_null", "null_control", float(r1048["sections"]["Herbal_A"]["line_level"]["R1_LinePos_Resid"]["C86"]["p_xp1_vs_bg"])),
+        ("exp1048_pharma_r1_c86_line_decay_null", "null_control", float(r1048["sections"]["Pharma"]["line_level"]["R1_LinePos_Resid"]["C86"]["p_wp1_vs_wp2p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

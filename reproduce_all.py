@@ -1061,6 +1061,9 @@ from exp1042_cross_section_persistent_12affix_and_entry_clock_audit import run_e
 from exp1043_balneo_line_decay_boundary_and_latin_word_clock_control import run_exp1043
 from exp1044_stars_left18_within_para_line_decay_pos_and_echo_ablation import run_exp1044
 from exp1045_update_rule_showdown_stars_vs_balneo_celsus_and_apicius import run_exp1045
+from exp1046_ms408_stem_frequency_band_update_rule_showdown_vs_latin import run_exp1046
+from exp1047_stars_left18_r3_prefix_halfline_and_cross_para_reset_test import run_exp1047
+from exp1048_five_section_line_and_paragraph_update_clock_map import run_exp1048
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2133,6 +2136,9 @@ def main():
     r1043 = run_exp1043()
     r1044 = run_exp1044()
     r1045 = run_exp1045()
+    r1046 = run_exp1046()
+    r1047 = run_exp1047()
+    r1048 = run_exp1048()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3388,6 +3394,9 @@ def main():
             "exp1043_apicius_starslen_rho": r1043["latin_variable_length_clock_controls"]["Latin_Apicius_StarsLen"]["C86"]["partial_rho_tokens"],
             "exp1044_stars_l18_joint_p": r1044["ablation_regimes"]["R3_Joint_Pos_and_NoEcho"]["p_wp1_vs_wp2p"],
             "exp1045_celsus_content12_stepcv_z": r1045["systems"]["Latin_Celsus_Content12"]["step_cv_vs_ar1"]["z"],
+            "exp1046_celsus_rare_stepcv_z": r1046["systems"]["Latin_Celsus_Rare_51_200"]["step_cv_vs_ar1"]["z"],
+            "exp1047_l18_r3_xp1_vs_bg_p": r1047["part_a_cross_para_reset"]["R3_Joint_Pos_NoEcho"]["p_xp1_vs_bg"],
+            "exp1048_herbalB_r18_line_p": r1048["sections"]["Herbal_B"]["line_level"]["R1_LinePos_Resid"]["R18"]["p_wp1_vs_wp2p"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1045,
+  "n_experiments_indexed": 1048,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -29022,6 +29022,114 @@
           "role": "positive_claim",
           "raw_p": 0.0101,
           "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1046,
+      "exp_id": "Exp1046",
+      "script": "src/exp1046_ms408_stem_frequency_band_update_rule_showdown_vs_latin.py",
+      "result_json": "results/exp1046_ms408_stem_frequency_band_update_rule_showdown_vs_latin.json",
+      "figure": "Fig. 335",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "MS 408 Stem Frequency-Band Update-Rule Showdown (Top12, Top50, MidFreq 16-100, Rare 51-200, 33 Anchors) vs Authentic Latin",
+      "headline": "Exp1046 (Layer-4 Pivot — MS 408 Stem Frequency-Band Update-Rule Showdown vs Authentic Latin) In Exp1045, authentic Latin recipes (Celsus & Apicius) showed strong time-reversal asymmetry",
+      "fdr_tests": [
+        {
+          "test_id": "exp1046_stars_midfreq_16_100_stepcv_null",
+          "role": "null_control",
+          "raw_p": 0.8073,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1046_stars_rare_51_200_stepcv_null",
+          "role": "null_control",
+          "raw_p": 0.9568,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1046_celsus_rare_51_200_stepcv_jump_perm",
+          "role": "positive_claim",
+          "raw_p": 0.003322,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1046_apicius_rare_51_200_skew3_jump_perm",
+          "role": "positive_claim",
+          "raw_p": 0.003322,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1047,
+      "exp_id": "Exp1047",
+      "script": "src/exp1047_stars_left18_r3_prefix_halfline_and_cross_para_reset_test.py",
+      "result_json": "results/exp1047_stars_left18_r3_prefix_halfline_and_cross_para_reset_test.json",
+      "figure": "Fig. 335",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Stars Left-18 R3 Surviving 1-Line Inertia: Cross-Para Reset, Per-Prefix Decomposition & Half-Line Wrap",
+      "headline": "Exp1047 (Layer-4 Pivot — Anatomy of Surviving Stars Left-18 R3 1-Line Inertia Per-Prefix Decomposition, Left/Right Half-Line & Wrap-Around Flow, and Cross-Para Reset Test)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1047_stars_l18_r3_cross_para_gt_bg_mw",
+          "role": "positive_claim",
+          "raw_p": 2.4646e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1047_stars_l18_r3_diag_left_to_right_mw",
+          "role": "positive_claim",
+          "raw_p": 0.00097105,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1048,
+      "exp_id": "Exp1048",
+      "script": "src/exp1048_five_section_line_and_paragraph_update_clock_map.py",
+      "result_json": "results/exp1048_five_section_line_and_paragraph_update_clock_map.json",
+      "figure": "Fig. 335",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Five-Section Cross-Manuscript Line-Level & Paragraph-Level Update-Clock Map (Stars, Balneo, Herbal-A, Herbal-B, Pharma)",
+      "headline": "Exp1048 (Layer-4 Pivot — Five-Section Cross-Manuscript Line-Level & Paragraph-Level Update-Clock Map) After establishing a sharp double dissociation between Stars (discrete paragraph-entry clock",
+      "fdr_tests": [
+        {
+          "test_id": "exp1048_herbalB_r1_r18_line_decay_mw",
+          "role": "positive_claim",
+          "raw_p": 3.153e-06,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1048_herbalA_r1_cross_para_flow_null",
+          "role": "null_control",
+          "raw_p": 0.54076,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1048_pharma_r1_c86_line_decay_null",
+          "role": "null_control",
+          "raw_p": 0.97296,
+          "survives_fdr_005": false
         }
       ]
     }

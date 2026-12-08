@@ -1,5 +1,5 @@
 {
-  "version": "15.214.0",
+  "version": "15.215.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1233,6 +1233,9 @@
     "exp1043_apicius_starslen_rho": -0.352,
     "exp1044_stars_l18_joint_p": 0.0211,
     "exp1045_celsus_content12_stepcv_z": 3.1,
-    "audit_positive_claims_surviving_bh_fdr_005": 1226
+    "exp1046_celsus_rare_stepcv_z": 4.87,
+    "exp1047_l18_r3_xp1_vs_bg_p": 2.465e-06,
+    "exp1048_herbalB_r18_line_p": 3.15e-06,
+    "audit_positive_claims_surviving_bh_fdr_005": 1231
   }
 }

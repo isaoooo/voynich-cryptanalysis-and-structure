@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 335: MS 408 Stem Frequency-Band Update-Rule Showdown (exp1046), Stars Left-18 R3 Anatomy (exp1047) &amp; 5-Section Update-Clock Map (exp1048)">
+  <title>Figure 335: MS 408 Stem Frequency-Band Update-Rule Showdown (exp1046), Stars Left-18 R3 Anatomy (exp1047) &amp; 5-Section Update-Clock Map (exp1048)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:11.6px">Fig. 335 — Stem-Band Jump Null (exp1046), Stars Left-18 R3 Anatomy (exp1047) &amp; 5-Section Clock Map (exp1048)</text>
+  <text x="28" y="53" class="note" style="font-size:6.3px">MS 408 stems show ZERO topic jumps across ALL 5 bands (vs Latin Rare/Mid z=+3.30..+6.90); Left-18 R3 crosses para breaks (p=2.5e-6, qok/ot/qo); Currier B vs A clock split!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:8.9px">A. Exp1046: Stem-Band Jumps — MS 408 vs Latin (Skew3 z)</text>
+  <text x="38" y="115" class="axis" style="font-size:5.8px">Stars Top12/50/Mid</text>
+  <rect x="144" y="106" width="21" height="10" rx="2" fill="#2563eb"/>
+  <text x="171" y="115" class="val" style="font-size:5.3px;fill:#0f172a">Skew3=+1.40 | StepCV=+0.22 | Kurt=+0.36</text>
+  <text x="38" y="138" class="axis" style="font-size:5.8px">Stars Rare 51-200</text>
+  <rect x="144" y="129" width="7" height="10" rx="2" fill="#3b82f6"/>
+  <text x="157" y="138" class="val" style="font-size:5.3px;fill:#0f172a">Skew3=+0.50 | StepCV=+0.05 | Kurt=+0.52</text>
+  <text x="38" y="161" class="axis" style="font-size:5.8px">Stars 33 Anchors</text>
+  <rect x="144" y="152" width="6" height="10" rx="2" fill="#64748b"/>
+  <text x="156" y="161" class="val" style="font-size:5.3px;fill:#0f172a">Skew3=-0.58 | StepCV=-0.23 | Kurt=-1.34</text>
+  <text x="38" y="184" class="axis" style="font-size:5.8px">Balneo Mid/Rare</text>
+  <rect x="144" y="175" width="11" height="10" rx="2" fill="#60a5fa"/>
+  <text x="161" y="184" class="val" style="font-size:5.3px;fill:#0f172a">Skew3=+0.74 | StepCV=-0.18 | Kurt=+0.99</text>
+  <text x="38" y="207" class="axis" style="font-size:5.8px">Celsus Rare 51-200</text>
+  <rect x="144" y="198" width="50" height="10" rx="2" fill="#dc2626"/>
+  <text x="200" y="207" class="val" style="font-size:5.3px;fill:#0f172a">Skew3=+3.30 | StepCV=+4.87 | Kurt=+1.30</text>
+  <text x="38" y="230" class="axis" style="font-size:5.8px">Apicius Rare 51-200</text>
+  <rect x="144" y="221" width="105" height="10" rx="2" fill="#b91c1c"/>
+  <text x="255" y="230" class="val" style="font-size:5.3px;fill:#0f172a">Skew3=+6.90 | StepCV=+1.94 | Kurt=+3.71</text>
+  <text x="38" y="256" class="note" style="font-size:5.7px">ZERO topic jumps in ALL 9 MS 408 stem bands; Latin explodes in Mid/Rare (z=+3.3..+6.9)!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:8.9px">B. Exp1047: Stars Left-18 R3 — Cross-Para Flow &amp; Prefix Drivers</text>
+  <text x="38" y="331" class="axis" style="font-size:5.8px">R3 Cross_L1 vs BG</text>
+  <rect x="148" y="322" width="99" height="10" rx="2" fill="#16a34a"/>
+  <text x="253" y="331" class="val" style="font-size:5.3px;fill:#0f172a">diff=+0.0907 (p=2.5e-06 FLOWS!)</text>
+  <text x="38" y="358" class="axis" style="font-size:5.8px">R1 Cross_L1 vs BG</text>
+  <rect x="148" y="349" width="82" height="10" rx="2" fill="#2563eb"/>
+  <text x="236" y="358" class="val" style="font-size:5.3px;fill:#0f172a">diff=+0.0749 (p=2.0e-04)</text>
+  <text x="38" y="385" class="axis" style="font-size:5.8px">R3 Diag L(i)-&gt;R(i+1)</text>
+  <rect x="148" y="376" width="55" height="10" rx="2" fill="#7c3aed"/>
+  <text x="209" y="385" class="val" style="font-size:5.3px;fill:#0f172a">diff=+0.0505 (p=9.7e-04 SIG!)</text>
+  <text x="38" y="412" class="axis" style="font-size:5.8px">R3 Wrap R(i)-&gt;L(i+1)</text>
+  <rect x="148" y="403" width="14" height="10" rx="2" fill="#94a3b8"/>
+  <text x="168" y="412" class="val" style="font-size:5.3px;fill:#0f172a">diff=+0.0134 (p=0.45 NULL)</text>
+  <text x="38" y="446" class="val" style="font-size:5.8px;fill:#0f172a">BH-FDR R3 Prefix Drivers: qok (q=0.021, LOO p=0.46), ot (q=0.019), qo (q=0.042)</text>
+  <text x="38" y="464" class="note" style="font-size:5.7px">Left-18 R3 does NOT reset at para breaks (p=2.5e-6) and is driven by qok-/ot-/qo-!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:9.0px">C. Exp1048: 5-Section Line &amp; Paragraph Update-Clock Map</text>
+  <text x="486" y="116" class="val" style="font-size:6.1px;fill:#2563eb">Stars (CurB/S3) (F=25, WP1=855, XP1=267)</text>
+  <rect x="486" y="120" width="52" height="9" rx="2" fill="#2563eb"/>
+  <text x="544" y="128" class="axis" style="font-size:5.3px;fill:#0f172a">R1 C86 decay=+0.0275 (p=5.5e-04) | XP1&gt;BG p=9.5e-05</text>
+  <text x="492" y="140" class="axis" style="font-size:5.2px;fill:#475569">L18/R18 p=3.1e-03/1.6e-01 | ParaClock (N=242): rho=-0.015 (p=8.1e-01)</text>
+  <text x="486" y="162" class="val" style="font-size:6.1px;fill:#16a34a">Balneo (CurB/S2) (F=19, WP1=625, XP1=72)</text>
+  <rect x="486" y="166" width="72" height="9" rx="2" fill="#16a34a"/>
+  <text x="564" y="174" class="axis" style="font-size:5.3px;fill:#0f172a">R1 C86 decay=+0.0380 (p=6.8e-04) | XP1&gt;BG p=2.9e-02</text>
+  <text x="492" y="186" class="axis" style="font-size:5.2px;fill:#475569">L18/R18 p=1.7e-02/2.2e-02 | ParaClock (N=54): rho=-0.415 (p=1.8e-03)</text>
+  <text x="486" y="208" class="val" style="font-size:6.1px;fill:#059669">Herbal-B (CurB) (F=32, WP1=298, XP1=34)</text>
+  <rect x="486" y="212" width="105" height="9" rx="2" fill="#059669"/>
+  <text x="597" y="220" class="axis" style="font-size:5.3px;fill:#0f172a">R1 C86 decay=+0.0552 (p=2.3e-04) | XP1&gt;BG p=1.5e-03</text>
+  <text x="492" y="232" class="axis" style="font-size:5.2px;fill:#475569">L18/R18 p=1.8e-01/3.2e-06 | ParaClock (N=11): rho=-0.255 (p=4.5e-01)</text>
+  <text x="486" y="254" class="val" style="font-size:6.1px;fill:#d97706">Herbal-A (CurA/S1) (F=95, WP1=923, XP1=84)</text>
+  <rect x="486" y="258" width="39" height="9" rx="2" fill="#d97706"/>
+  <text x="531" y="266" class="axis" style="font-size:5.3px;fill:#0f172a">R1 C86 decay=+0.0208 (p=2.8e-02) | XP1&gt;BG p=5.4e-01</text>
+  <text x="492" y="278" class="axis" style="font-size:5.2px;fill:#475569">L18/R18 p=1.2e-02/1.7e-01 | ParaClock (N=20): rho=-0.687 (p=8.2e-04)</text>
+  <text x="486" y="300" class="val" style="font-size:6.1px;fill:#94a3b8">Pharma (CurA/B) (F=16, WP1=176, XP1=28)</text>
+  <rect x="486" y="304" width="6" height="9" rx="2" fill="#94a3b8"/>
+  <text x="498" y="312" class="axis" style="font-size:5.3px;fill:#0f172a">R1 C86 decay=+0.0018 (p=9.7e-01) | XP1&gt;BG p=8.4e-01</text>
+  <text x="492" y="324" class="axis" style="font-size:5.2px;fill:#475569">L18/R18 p=5.1e-01/2.3e-01 | ParaClock (N=13): rho=-0.192 (p=5.3e-01)</text>
+  <line x1="482" y1="354" x2="882" y2="354" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="374" class="val" style="font-size:6.5px;fill:#0f172a">Manuscript-Wide Clock &amp; Flow Architecture:</text>
+  <text x="486" y="394" class="axis" style="font-size:5.8px;fill:#16a34a">• Currier B (Stars/Balneo/Herbal-B): ALL flow across para breaks (XP1&gt;BG)!</text>
+  <text x="486" y="410" class="axis" style="font-size:5.8px;fill:#d97706">• Currier A (Herbal-A/Pharma): ZERO cross-para line flow (p=0.54..0.84)!</text>
+  <text x="486" y="426" class="axis" style="font-size:5.8px;fill:#2563eb">• ONLY Stars has N=242 zero word-count clock (rho=-0.015, p=0.81 NULL)!</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,048 experiments).</text>
+  <text x="28" y="505" class="note">v15.215.0 (Exp1046-1048, Fig. 335): Stem-Band Jump Null, Stars Left-18 R3 Anatomy &amp; 5-Section Update-Clock Map.</text>
+</svg>

@@ -29105,6 +29105,93 @@ def build_fig334_exp1043_1045(r1043: dict, r1044: dict, r1045: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig335_exp1046_1048(r1046: dict, r1047: dict, r1048: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 335: MS 408 Stem Frequency-Band Update-Rule Showdown (exp1046), Stars Left-18 R3 Anatomy (exp1047) & 5-Section Update-Clock Map (exp1048)",
+    )
+    lines.append('  <text x="28" y="34" class="title" style="font-size:11.6px">Fig. 335 — Stem-Band Jump Null (exp1046), Stars Left-18 R3 Anatomy (exp1047) &amp; 5-Section Clock Map (exp1048)</text>')
+    lines.append('  <text x="28" y="53" class="note" style="font-size:6.3px">MS 408 stems show ZERO topic jumps across ALL 5 bands (vs Latin Rare/Mid z=+3.30..+6.90); Left-18 R3 crosses para breaks (p=2.5e-6, qok/ot/qo); Currier B vs A clock split!</text>')
+
+    # Panel A (Top-Left): Exp1046 Stem Frequency-Band Update-Rule Showdown (Skew3 & StepCV z vs AR1)
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:8.9px">A. Exp1046: Stem-Band Jumps — MS 408 vs Latin (Skew3 z)</text>')
+    s46 = r1046["systems"]
+    a_rows = [
+        ("Stars Top12/50/Mid", s46["MS408_Stars_MidFreq_16_100"], "#2563eb"),
+        ("Stars Rare 51-200", s46["MS408_Stars_Rare_51_200"], "#3b82f6"),
+        ("Stars 33 Anchors", s46["MS408_Stars_Anchors_33"], "#64748b"),
+        ("Balneo Mid/Rare", s46["MS408_Balneo_MidFreq_16_100"], "#60a5fa"),
+        ("Celsus Rare 51-200", s46["Latin_Celsus_Rare_51_200"], "#dc2626"),
+        ("Apicius Rare 51-200", s46["Latin_Apicius_Rare_51_200"], "#b91c1c"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yb = 106 + idx * 23
+        sk = d["skew3_vs_ar1"]["z"]
+        cv = d["step_cv_vs_ar1"]["z"]
+        bw = max(6, min(110, int(max(0.0, sk) / 7.2 * 110)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.8px">{lbl}</text>')
+        lines.append(f'  <rect x="144" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{150+bw}" y="{yb+9}" class="val" style="font-size:5.3px;fill:#0f172a">Skew3={sk:+.2f} | StepCV={cv:+.2f} | Kurt={d["ex_kurt_vs_ar1"]["z"]:+.2f}</text>')
+    lines.append('  <text x="38" y="256" class="note" style="font-size:5.7px">ZERO topic jumps in ALL 9 MS 408 stem bands; Latin explodes in Mid/Rare (z=+3.3..+6.9)!</text>')
+
+    # Panel B (Bottom-Left): Exp1047 Stars Left-18 R3 Cross-Para Reset, Per-Prefix & Half-Line Wrap
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:8.9px">B. Exp1047: Stars Left-18 R3 — Cross-Para Flow &amp; Prefix Drivers</text>')
+    pa = r1047["part_a_cross_para_reset"]
+    pb = r1047["part_b_per_prefix_r3"]
+    pc = r1047["part_c_half_line_r3"]
+    b_rows = [
+        ("R3 Cross_L1 vs BG", pa["R3_Joint_Pos_NoEcho"]["xp1_minus_bg"], f"diff=+{pa['R3_Joint_Pos_NoEcho']['xp1_minus_bg']:.4f} (p={pa['R3_Joint_Pos_NoEcho']['p_xp1_vs_bg']:.1e} FLOWS!)", "#16a34a"),
+        ("R1 Cross_L1 vs BG", pa["R1_PosOnly"]["xp1_minus_bg"], f"diff=+{pa['R1_PosOnly']['xp1_minus_bg']:.4f} (p={pa['R1_PosOnly']['p_xp1_vs_bg']:.1e})", "#2563eb"),
+        ("R3 Diag L(i)-&gt;R(i+1)", pc["Diag_Left_to_Right"]["diff"], f"diff=+{pc['Diag_Left_to_Right']['diff']:.4f} (p={pc['Diag_Left_to_Right']['p_mw']:.1e} SIG!)", "#7c3aed"),
+        ("R3 Wrap R(i)-&gt;L(i+1)", pc["Wrap_Right_to_Left"]["diff"], f"diff=+{pc['Wrap_Right_to_Left']['diff']:.4f} (p={pc['Wrap_Right_to_Left']['p_mw']:.2f} NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, dv, txt, col) in enumerate(b_rows):
+        yb = 322 + idx * 27
+        bw = max(8, min(110, int(max(0.0, dv) / 0.10 * 110)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.8px">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+9}" class="val" style="font-size:5.3px;fill:#0f172a">{txt}</text>')
+    lines.append(f'  <text x="38" y="446" class="val" style="font-size:5.8px;fill:#0f172a">BH-FDR R3 Prefix Drivers: qok (q={pb[0]["q_bh"]:.3f}, LOO p=0.46), ot (q={pb[1]["q_bh"]:.3f}), qo (q=0.042)</text>')
+    lines.append('  <text x="38" y="464" class="note" style="font-size:5.7px">Left-18 R3 does NOT reset at para breaks (p=2.5e-6) and is driven by qok-/ot-/qo-!</text>')
+
+    # Panel C (Right): Exp1048 Five-Section Cross-Manuscript Line & Paragraph Update-Clock Map
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:9.0px">C. Exp1048: 5-Section Line &amp; Paragraph Update-Clock Map</text>')
+    s48 = r1048["sections"]
+    c_rows = [
+        ("Stars", "Stars (CurB/S3)", "#2563eb"),
+        ("Balneo", "Balneo (CurB/S2)", "#16a34a"),
+        ("Herbal_B", "Herbal-B (CurB)", "#059669"),
+        ("Herbal_A", "Herbal-A (CurA/S1)", "#d97706"),
+        ("Pharma", "Pharma (CurA/B)", "#94a3b8"),
+    ]
+    for idx, (sk, lbl, col) in enumerate(c_rows):
+        d = s48[sk]
+        r1c = d["line_level"]["R1_LinePos_Resid"]["C86"]
+        r1l = d["line_level"]["R1_LinePos_Resid"]["L18"]
+        r1r = d["line_level"]["R1_LinePos_Resid"]["R18"]
+        pc86 = d["para_word_clock"]["C86"]
+        yc = 116 + idx * 46
+        bw = max(6, min(115, int(max(0.0, r1c["wp_decay"]) / 0.06 * 115)))
+        lines.append(f'  <text x="486" y="{yc}" class="val" style="font-size:6.1px;fill:{col}">{lbl} (F={d["n_folios_lines"]}, WP1={r1c["n_wp1"]}, XP1={r1c["n_xp1"]})</text>')
+        lines.append(f'  <rect x="486" y="{yc+4}" width="{bw}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{492+bw}" y="{yc+12}" class="axis" style="font-size:5.3px;fill:#0f172a">R1 C86 decay={r1c["wp_decay"]:+.4f} (p={r1c["p_wp1_vs_wp2p"]:.1e}) | XP1&gt;BG p={r1c["p_xp1_vs_bg"]:.1e}</text>')
+        rho_s = f"{pc86['partial_rho']:+.3f} (p={pc86['partial_p']:.1e})" if pc86["partial_rho"] is not None else "n/a"
+        lines.append(f'  <text x="492" y="{yc+24}" class="axis" style="font-size:5.2px;fill:#475569">L18/R18 p={r1l["p_wp1_vs_wp2p"]:.1e}/{r1r["p_wp1_vs_wp2p"]:.1e} | ParaClock (N={pc86["n_lag2"]}): rho={rho_s}</text>')
+    lines.append('  <line x1="482" y1="354" x2="882" y2="354" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="374" class="val" style="font-size:6.5px;fill:#0f172a">Manuscript-Wide Clock &amp; Flow Architecture:</text>')
+    lines.append('  <text x="486" y="394" class="axis" style="font-size:5.8px;fill:#16a34a">• Currier B (Stars/Balneo/Herbal-B): ALL flow across para breaks (XP1&gt;BG)!</text>')
+    lines.append('  <text x="486" y="410" class="axis" style="font-size:5.8px;fill:#d97706">• Currier A (Herbal-A/Pharma): ZERO cross-para line flow (p=0.54..0.84)!</text>')
+    lines.append('  <text x="486" y="426" class="axis" style="font-size:5.8px;fill:#2563eb">• ONLY Stars has N=242 zero word-count clock (rho=-0.015, p=0.81 NULL)!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,048 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.215.0 (Exp1046-1048, Fig. 335): Stem-Band Jump Null, Stars Left-18 R3 Anatomy &amp; 5-Section Update-Clock Map.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -30139,6 +30226,9 @@ def generate_figures() -> list[Path]:
     r1043 = json.loads((RESULTS_DIR / "exp1043_balneo_line_decay_boundary_and_latin_word_clock_control.json").read_text(encoding="utf-8"))
     r1044 = json.loads((RESULTS_DIR / "exp1044_stars_left18_within_para_line_decay_pos_and_echo_ablation.json").read_text(encoding="utf-8"))
     r1045 = json.loads((RESULTS_DIR / "exp1045_update_rule_showdown_stars_vs_balneo_celsus_and_apicius.json").read_text(encoding="utf-8"))
+    r1046 = json.loads((RESULTS_DIR / "exp1046_ms408_stem_frequency_band_update_rule_showdown_vs_latin.json").read_text(encoding="utf-8"))
+    r1047 = json.loads((RESULTS_DIR / "exp1047_stars_left18_r3_prefix_halfline_and_cross_para_reset_test.json").read_text(encoding="utf-8"))
+    r1048 = json.loads((RESULTS_DIR / "exp1048_five_section_line_and_paragraph_update_clock_map.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -30475,6 +30565,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig332_exp1037_1039_affix_ar1_3way_coupling_entry_clock_and_m5b.svg", build_fig332_exp1037_1039(r1037, r1038, r1039)),
         (FIGURES_DIR / "fig333_exp1040_1042_12affix_update_stars_vs_balneo_clock_and_cross_section.svg", build_fig333_exp1040_1042(r1040, r1041, r1042)),
         (FIGURES_DIR / "fig334_exp1043_1045_balneo_latin_clock_l18_ablation_and_latin_jumps.svg", build_fig334_exp1043_1045(r1043, r1044, r1045)),
+        (FIGURES_DIR / "fig335_exp1046_1048_stem_band_jump_null_l18_r3_anatomy_and_5sec_clock.svg", build_fig335_exp1046_1048(r1046, r1047, r1048)),
     ]
     written = []
     for path, content in outputs:

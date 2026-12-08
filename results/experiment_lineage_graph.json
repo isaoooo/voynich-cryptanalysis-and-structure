@@ -1,16 +1,16 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1045,
-  "n_edges": 1576,
+  "n_nodes": 1048,
+  "n_edges": 1580,
   "status_counts": {
     "refuted": 48,
-    "supported": 894,
+    "supported": 897,
     "null": 84,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1215,
+    "derived_from": 1219,
     "refutes": 22,
     "synthesizes": 281,
     "narrows": 58
@@ -32855,6 +32855,11 @@
           "exp_id": "Exp1032",
           "exp_num": 1032,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1046",
+          "exp_num": 1046,
+          "relation": "derived_from"
         }
       ]
     },
@@ -35667,7 +35672,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1048",
+          "exp_num": 1048,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1044",
@@ -35690,7 +35701,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1047",
+          "exp_num": 1047,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1045",
@@ -35710,6 +35727,89 @@
         {
           "exp_id": "Exp1040",
           "exp_num": 1040,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1046",
+          "exp_num": 1046,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1046",
+      "exp_num": 1046,
+      "title": "MS 408 Stem Frequency-Band Update-Rule Showdown (Top12, Top50, MidFreq 16-100, Rare 51-200, 33 Anchors) vs Authentic Latin",
+      "headline": "Exp1046 (Layer-4 Pivot — MS 408 Stem Frequency-Band Update-Rule Showdown vs Authentic Latin) In Exp1045, authentic Latin recipes (Celsus & Apicius) showed strong time-reversal asymmetry",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 335",
+      "script": "src/exp1046_ms408_stem_frequency_band_update_rule_showdown_vs_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp961",
+          "exp_num": 961,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1045",
+          "exp_num": 1045,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1047",
+      "exp_num": 1047,
+      "title": "Stars Left-18 R3 Surviving 1-Line Inertia: Cross-Para Reset, Per-Prefix Decomposition & Half-Line Wrap",
+      "headline": "Exp1047 (Layer-4 Pivot — Anatomy of Surviving Stars Left-18 R3 1-Line Inertia Per-Prefix Decomposition, Left/Right Half-Line & Wrap-Around Flow, and Cross-Para Reset Test)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 335",
+      "script": "src/exp1047_stars_left18_r3_prefix_halfline_and_cross_para_reset_test.py",
+      "parents": [
+        {
+          "exp_id": "Exp1044",
+          "exp_num": 1044,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1048",
+      "exp_num": 1048,
+      "title": "Five-Section Cross-Manuscript Line-Level & Paragraph-Level Update-Clock Map (Stars, Balneo, Herbal-A, Herbal-B, Pharma)",
+      "headline": "Exp1048 (Layer-4 Pivot — Five-Section Cross-Manuscript Line-Level & Paragraph-Level Update-Clock Map) After establishing a sharp double dissociation between Stars (discrete paragraph-entry clock",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 335",
+      "script": "src/exp1048_five_section_line_and_paragraph_update_clock_map.py",
+      "parents": [
+        {
+          "exp_id": "Exp1043",
+          "exp_num": 1043,
           "relation": "derived_from"
         }
       ],
@@ -48885,6 +48985,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp961",
+      "target": "Exp1046",
+      "source_num": 961,
+      "target_num": 1046,
+      "relation": "derived_from",
+      "note": "Cited in Exp1046 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp962",
       "target": "Exp965",
       "source_num": 962,
@@ -49899,6 +50008,33 @@
       "target_num": 1044,
       "relation": "derived_from",
       "note": "[Left-18 Ablation] Genuine 1-line Left-18 inertia inside Stars paras survives BOTH line-position fixed-effect removal AND vertical Lev<=1 echo deletion (joint diff=+0.0359, p=0.021), while the Cross_L1 boundary drop vanishes (p=0.40 NULL)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1043",
+      "target": "Exp1048",
+      "source_num": 1043,
+      "target_num": 1048,
+      "relation": "derived_from",
+      "note": "[5-Section Clock Map] Currier B (Stars/Balneo/Herbal-B) ALL show cross-para line flow (R1 C86 XP1>BG p=9.5e-5..0.030) while Currier A (Herbal-A/Pharma) have ZERO cross-para flow (p=0.54..0.84); Balneo (rho=-0.415 p=0.0018) & Herbal-A (rho=-0.687 p=0.0008) run on word-count clocks, whereas ONLY Stars (N=242 rho=-0.015 p=0.81 NULL) runs on a discrete entry clock",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1044",
+      "target": "Exp1047",
+      "source_num": 1044,
+      "target_num": 1047,
+      "relation": "derived_from",
+      "note": "[Left-18 R3 Anatomy] Under joint line-pos & vertical-echo ablation (R3), Stars Left-18 Cross_L1 STILL exceeds diff-para background (diff=+0.0907, p=2.47e-6 — does NOT reset at para breaks), driven by qok-/ot-/qo- (q_BH=0.019..0.042; LOO qok collapses p=0.46) and Diag L(i)->R(i+1) (p=9.7e-4)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1045",
+      "target": "Exp1046",
+      "source_num": 1045,
+      "target_num": 1046,
+      "relation": "derived_from",
+      "note": "[Stem Frequency-Band Jump Null] Across ALL 5 MS 408 stem bands (Top12, Top50, MidFreq 16-100, Rare 51-200, 33 Anchors) in BOTH Stars & Balneo, discrete topic jumps & time-irreversibility are 100% NULL, whereas authentic Latin Celsus & Apicius explode in Mid/Rare content bands (Skew3 z=+3.30..+6.90, StepCV +4.87)",
       "evidence_source": "curated"
     }
   ]
