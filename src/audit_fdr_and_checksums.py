@@ -952,6 +952,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1082 = load("exp1082_currierB_3section_text_masked_raw_ink_vs_r18_l18_and_b5.json")
     r1083 = load("exp1083_zodiac_12folio_text_masked_ink_pigment_vs_solar_declination_and_page_order.json")
     r1084 = load("exp1084_herbalA_headword_plant_name_remention_and_recipe_citation_vs_real_herbals.json")
+    r1085 = load("exp1085_stars_q20_recipe_paragraph_remention_and_first_vs_second_half_shift_vs_real_recipes.json")
+    r1086 = load("exp1086_pharma_f88_f102_raw_image_jar_plant_ink_and_lc_lf_label_audit.json")
+    r1087 = load("exp1087_herbalA_freq_matched_non_hapax_remention_and_first_vs_second_half_shift_vs_controls.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2812,6 +2815,13 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1084_shennong_bencao_title_remention_pos_ctrl", "positive_claim", float(r1084["real_historical_herbals"]["Real_Shennong_Bencao_to_ShanghanLun"]["within_entry_second_half_remention"]["head_p0"]["p_fisher_gt_rand"])),
         ("exp1084_ms408_herbalA_gallows_stripped_p0_remention_null", "null_control", float(r1084["ms408_herbalA"]["MS408_HerbalA_RawWord_GallowsStrippedP0"]["within_entry_second_half_remention"]["head_p0"]["p_fisher_gt_rand"])),
         ("exp1084_ms408_herbalA_no_ae_p0_pharma_citation_null", "null_control", float(r1084["ms408_herbalA"]["MS408_HerbalA_NoAE_Skeleton"]["cross_section_citation"]["Pharma_Labels"]["head_p0"]["p_fisher_gt_rand"])),
+        ("exp1085_stars_q20_pure_interior_1st_to_2nd_shift_raw", "positive_claim", float(r1085["results"]["MS408_StarsQ20_RawWord"]["part_b_pure_interior_1st_vs_2nd_shift"]["jsd_swap_p"])),
+        ("exp1085_stars_q20_pure_interior_1st_to_2nd_shift_no_ae", "positive_claim", float(r1085["results"]["MS408_StarsQ20_NoAE_Skeleton"]["part_b_pure_interior_1st_vs_2nd_shift"]["jsd_swap_p"])),
+        ("exp1085_stars_q20_top3_nh_freq_matched_remention_null", "null_control", float(r1085["results"]["MS408_StarsQ20_RawWord"]["part_a_remention_and_sharing"]["top3_nonhapax_vs_freq_matched"]["p_gt"])),
+        ("exp1086_pharma_lc_vs_lf_rl_ending_contrast", "positive_claim", float(r1086["lc_vs_lf_lexical_summary"]["p_fisher_rl"])),
+        ("exp1086_pharma_ink_warmth_vs_ha_frozen_l18_null", "null_control", float(next(t["p_partial"] for t in r1086["visual_vs_text_tests"] if t["visual_feature"]=="ink_warmth_rb" and t["text_target"]=="ha_frozen_l18_score"))),
+        ("exp1087_herbalA_no_ae_top3_nh_freq_matched_null", "null_control", float(r1087["results"]["MS408_HerbalA_NoAE_Skeleton"]["part_a_remention_and_sharing"]["top3_nonhapax_vs_freq_matched"]["p_2sided"])),
+        ("exp1087_herbalA_pure_interior_1st_to_2nd_shift_null", "null_control", float(r1087["results"]["MS408_HerbalA_RawWord"]["part_b_pure_interior_1st_vs_2nd_shift"]["jsd_swap_p"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

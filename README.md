@@ -3,13 +3,13 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24582518.svg)](https://doi.org/10.5281/zenodo.24582518)
 [![CI](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml/badge.svg)](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Reproducible](https://img.shields.io/badge/Reproducible-1084%20Experiments%20%2B%20347%20Figures-brightgreen.svg)](reproduce_all.py)
+[![Reproducible](https://img.shields.io/badge/Reproducible-1087%20Experiments%20%2B%20348%20Figures-brightgreen.svg)](reproduce_all.py)
 
-> **Scope & Navigation (`v15.227.0` — 1,084 Experiments / 347 Figures / 22 CSVs / 1,858 Primary Tests)**: *"Partial Keyless Recovery of the Naibbe Cipher"* refers strictly to `exp1`'s keyless recovery on **Greshko's (2025, *Cryptologia*) unmodified official Pliny/Dante Naibbe reference ciphertexts** (used as positive controls), **not** to decipherment of Yale Beinecke MS 408. **Zero historical plaintext words are claimed for MS 408.** See **[RESEARCH_STATE.md](RESEARCH_STATE.md)** for our zero-inflation standing ledger of open holes.
+> **Scope & Navigation (`v15.228.0` — 1,087 Experiments / 348 Figures / 22 CSVs / 1,865 Primary Tests)**: *"Partial Keyless Recovery of the Naibbe Cipher"* refers strictly to `exp1`'s keyless recovery on **Greshko's (2025, *Cryptologia*) unmodified official Pliny/Dante Naibbe reference ciphertexts** (used as positive controls), **not** to decipherment of Yale Beinecke MS 408. **Zero historical plaintext words are claimed for MS 408.** See **[RESEARCH_STATE.md](RESEARCH_STATE.md)** for our zero-inflation standing ledger of open holes.
 >
 > - **[docs/index.html](docs/index.html)**, **[docs/experiment_lineage.html](docs/experiment_lineage.html)**, **[paper/main.tex](paper/main.tex)** & **[docs/PLAIN_GUIDE_JA.md](docs/PLAIN_GUIDE_JA.md)** — Interactive browser explorer, lineage DAG viewer, auto-synced LaTeX report (`paper/references.bib`) & plain-Japanese guide (Ch. 23–342)
-> - **[SUMMARY.md](SUMMARY.md)** & **[EXTERNAL_ARENA.md](EXTERNAL_ARENA.md)** — Bilingual 5-minute executive roadmap (`v15.227.0`) & Standing External Research Arena (`7` models, `exp185`/`exp189B`)
-> - **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)** — Complete 342-section technical catalog (`exp1`–`exp1084`, `Fig. 1`–`Fig. 347`)
+> - **[SUMMARY.md](SUMMARY.md)** & **[EXTERNAL_ARENA.md](EXTERNAL_ARENA.md)** — Bilingual 5-minute executive roadmap (`v15.228.0`) & Standing External Research Arena (`7` models, `exp185`/`exp189B`)
+> - **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)** — Complete 342-section technical catalog (`exp1`–`exp1087`, `Fig. 1`–`Fig. 348`)
 > - **[BENCHMARK.md](BENCHMARK.md)** — Primary Holdout `19`-Gate + `DOF` + Perplexity + `Mahalanobis-14D` (`voynich_bench.py`) & Automated Crib-Screening CLI (`voynich_crib_test.py`)
 > - **[PRIOR_ART_AND_NOVELTY.md](PRIOR_ART_AND_NOVELTY.md)** — Explicit attribution table separating prior Voynich scholarship from original findings
 > - **[data/ms408_stem_role_lexicon.csv](data/ms408_stem_role_lexicon.csv)** & **[data/ms408_stem_hypothesis_ledger.csv](data/ms408_stem_hypothesis_ledger.csv)** — Open `569`-stem role lexicon (`20` cols; `LOQO` out-of-sample coverage `80.0%`) & `6`-state falsifiable hypothesis ledger (`13` cols, hard cap `<= 85/100` absent cribs)
@@ -24,7 +24,7 @@ All four foundational regularities can be verified without importing any project
    - Within-line cross-word `Ending -> Onset` mutual information (`+0.1857` bits) **resets completely at mid-paragraph right-margin line wraps** (`-0.0001` bits, `-0.1%` retention, $p = 0.489$; clean-room raw `2.04%`), **and is reproduced directly from strictly binarized, height-normalized Yale Beinecke PDF ink pixels under 100% strictly inductive Odd-only frozen `DINOv2` centroids (`K = 25, 40, 60`: blind Even `InLine MI = +0.070..+0.175b, p = 0.0025` vs `Wrap null p = 0.25..0.60`; blind visual word slot `r = +0.066..+0.074, p = 0.0038..0.0096`, `exp129`, `exp135`, `exp139`)**! Single-model **RoPE inference-window scaling (`exp137`)** isolates **67% of predictive gain inside `W = 16 -> 64` (`1.948 -> 1.895 b/ch`)** and 33% in `W = 64 -> 512` (`1.869 b/ch`, matching `exp126`'s `13.2`-line half-life), while a **non-circular zero-Viterbi audit (`exp121B`)** falsifies interior post-`-m/-g` slot reset (`p = 0.957` null).
 2. **Pure Slot-Free Topic Axes (A & B), Unified `128/240` Real Notation Map, Quire 20 MSA & Domino Scaling (`exp146`–`exp165`)**:
    - Strictly Odd-only, Gram-Schmidt slot-orthogonalized (`|slot_r| <= 0.048`) pure topic axes replicate blind in **both Currier B (`z = +37.44, 1:1 |r| = 0.704`; Axis 2 Herbal-B vs Recipes `p = 2.98e-4`, `exp146`) and Currier A (`z = +50.00, 1:1 |r| = 0.655`, `exp150B`)**. Under **100% unified training (`seq_len = 128, steps = 240`, `exp147`, `exp162`)**, 100% real non-linguistic corpora **`#1 Real_Nottingham_ABC_Music` (`2.299`)** and **`#2 Real_SMILES_Chemical` (`2.350`)**—plus synthetic **`Deterministic_Alfonsine_Style_Ephemeris_Probe` (`1.758, Fill = 0.281`)**—beat EVERY real natural language (`Esperanto 3.465`, `Macer 3.812`)!
-   - **Currier B & Zodiac Text-Masked Raw Ink, Q20 B5 Jump & Herbal-A Headword Showdown (`exp1082`–`exp1084`, `Fig. 347`)**: **`Exp1082`** masks text lines across 68 Currier B scans (`Q20=23, Q13=19, Herbal-B=26`), proving `Right-18` Summer–Winter `a`/`e` mode is ink-independent (`0/36` BH-FDR; pooled `r=+0.158, p=0.188`), while Q20 shows strong R/V ink continuity (`r=+0.693..+0.713, p<=0.018`) and discordant sheet `B5 (f107/f112)` has the largest conjoint ink jump (`14.28` vs `6.35`). **`Exp1083`** masks Zodiac central medallions (`n=12`), showing raw ink warmth (`r=-0.738`) is a foldout-scale/order confound (`0/8` BH-FDR; partial `r=-0.149, p=0.642`; full-res 6 `r=+0.026`). **`Exp1084`** falsifies 1-page=1-plant headword re-mention & Pharma/Stars citation in Herbal-A (`P0/Top3 < Rand` across raw/gallows-stripped/no-`a/e`, vs real *Shennong Bencao* `58.8% [11.3x]` & *Bencao Gangmu* `58.4% [5.4x]`, `1.36x` *Shanghan Lun* citation).
+   - **Stars Q20 Recipe Shift, Pharma Raw Image Null & Herbal-A Freq-Matched Audit (`exp1085`–`exp1087`, `Fig. 348`)**: **`Exp1085`** controls corpus frequency & removes hapaxes on Q20 (`n=285`), finding zero topical re-mention (`Top3_NH 0.87x Raw / 0.56x No-a/e`, vs *Shanghan Lun* `1.55x` & *Celsus VI* `1.36x`) yet a real pure-interior 1st->2nd half directional shift (`Raw JSD z=+3.37, p=0.0030, CV5=57.9%`; `No-a/e z=+2.56, p=0.0130`). **`Exp1086`** audits all 16 OCR-verified Pharma panels (`8` single + `8` foldout), finding `0/28` BH-FDR between jar/plant pigments or text-masked ink and `@Lc`/`@Lf` or Herbal-A frozen `Left-18`. **`Exp1087`** resolves `Exp1084`'s `<1x` deficit as a frequency/hapax trap (`0.30x->1.53x Raw p=0.169`; `0.12x->1.02x No-a/e p=0.890`) while confirming Herbal-A lacks both real herbal re-mention (`5–6%` vs `26–39%`) and pure-interior 1st->2nd shift (`z=+1.43/+0.34 NS` vs *Shennong* `+70.8` / *Bencao* `+5.2`).
 3. **Zero-Text `DINOv2` Ink Audits, Singulion Codicology & Hapax Graduation Re-Exam (`exp14`, `exp77`, `exp124`, `exp129B`, `exp143`–`exp145`)**:
    - Full-folio zero-text `DINOv2` ink patches (`exp124`) classify `5` scribes blind (`46.0%, p = 0.00033`), **whereas paint-free text-bands (`exp129B`) drop to `30.2%` (`p = 0.351` null)** — exposing layout confounds. Reproduces Layfield & Davis's (2026) exact **`50 / 52` single-scribe** and **`48 / 48` single-dialect** singulions (`LOBO mean r = +0.460`, $p = 0.00020$).
    - **Hapax Taxonomy & Graduation Re-Exam (`exp143`–`exp145`)**: `36.7%` of Blind Even folio hapax types are OOV morphological innovations (`section partial r = +0.225, p = 0.042` beyond length+dialect), yet inside-CV linear (`0.801`) and GPU 1D-CNN (`0.973–0.998`) critics still distinguish synthetic generators (`exp144`), and a **LOCO semantic-vs-meaningless benchmark (`AUROC = 0.464`, `exp145`)** proves surface distributional stats alone cannot establish semantic content.
@@ -62,7 +62,7 @@ Synthetic `"workshop"` and `"ledger"` generators are evaluated strictly as **cen
 ![Figure 42 — Minimal Discrete PFST Discovery & Rosettes 9-Disc Topological Archaeology](figures/fig42_exp169_170_minimal_pfst_and_rosettes_topology.svg)
 ![Figure 43 — 2D Torus Grid, Non-Equilibrium Probability Current & Modulation Spectrum / Hurst](figures/fig43_exp171_173_torus_grid_noneq_current_and_modulation.svg)
 ![Figure 44 — Rosettes 6-Panel Fold-State Archaeology & Phylogenetic Splits Network Delta-Score](figures/fig44_exp174_175_fold_state_and_phylogenetic_splits.svg)
-![Figure 101 — Zodiac 140-Root Audit, 330-Pair Herbal-A Visual Scan & Balneo Autonomous Folios](figures/fig101_exp347_347_zodiac_140roots_herbal330_and_balneo_autonomous.svg)
+![Figure 101 — Zodiac 140-Root Audit, 330-Pair Herbal-A Visual Scan & Balneo Autonomous Folios](figures/fig101_exp348_348_zodiac_140roots_herbal330_and_balneo_autonomous.svg)
 
 *(All 101 publication vector figures `Fig. 1`–`Fig. 101` and experiment-by-experiment derivations are documented in **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)**.)*
 
@@ -85,10 +85,10 @@ python3 -m unittest discover -s tests -v
 python3 voynich_bench.py --demo
 python3 voynich_crib_test.py --demo
 
-# 4. Fast CI subset (~2–3 min: runs exp119–exp347 + cached core JSONs, FDR/SHA-256 audit, 101 SVGs & sync)
+# 4. Fast CI subset (~2–3 min: runs exp119–exp348 + cached core JSONs, FDR/SHA-256 audit, 101 SVGs & sync)
 python3 reproduce_all.py --ci-fast
 
-# 5. Full 347-experiment reproduction from scratch (recomputes all CPU experiments with no cached JSONs)
+# 5. Full 348-experiment reproduction from scratch (recomputes all CPU experiments with no cached JSONs)
 python3 reproduce_all.py
 ```
 
@@ -97,7 +97,7 @@ python3 reproduce_all.py
 ## Epistemic Status & Methodological Limitations
 
 > [!IMPORTANT]
-> - **Pre-peer-review archive & formal undecidability (`exp76B`, `exp134`, `exp142`–`exp145`, `exp151`–`exp347`)**: Zenodo DOI `10.5281/zenodo.24582518` archives deterministic code and data; it is not journal peer review, and **zero historical plaintext words are claimed**. Under unified `128/240` conditions, 100% real non-linguistic notation corpora (`Real ABC Music`, `Real SMILES`, plus synthetic `Alfonsine Probe`, `exp162`) beat all 9 natural languages, whereas blind Latin cipher search (`exp152`, `exp160`), Scribe-1 controlled CLIP (`exp159`), and LOCO semantic testing (`exp145`) confirm lexical decipherment remains **formally underdetermined without external bilingual cribs**.
+> - **Pre-peer-review archive & formal undecidability (`exp76B`, `exp134`, `exp142`–`exp145`, `exp151`–`exp348`)**: Zenodo DOI `10.5281/zenodo.24582518` archives deterministic code and data; it is not journal peer review, and **zero historical plaintext words are claimed**. Under unified `128/240` conditions, 100% real non-linguistic notation corpora (`Real ABC Music`, `Real SMILES`, plus synthetic `Alfonsine Probe`, `exp162`) beat all 9 natural languages, whereas blind Latin cipher search (`exp152`, `exp160`), Scribe-1 controlled CLIP (`exp159`), and LOCO semantic testing (`exp145`) confirm lexical decipherment remains **formally underdetermined without external bilingual cribs**.
 > - **Century-agnostic gates, hierarchical FDR & Frozen Core (`exp91B`, `exp95B`, `exp98A`)**: Legacy identifier strings (`15c_Workshop`) refer only to MS 408's radiocarbon period (`1404–1438 CE`), not century-dating tests. Because `exp1`–`exp178` evolved sequentially, global BH-FDR (`166 / 172`) is supplemented by **hierarchical claim-family BH-FDR (`166 / 172`)**, a **Frozen 20-Claim Core Registry (`20 / 20` BH-FDR & Holm < 0.05)**, **strictly Odd->Even holdout MDL**, and **zero-pair-independence clustered tests penalizing `M = 1,000` RDOF (`6 / 8` surviving `< 5e-5`, `exp98A`)**.
 
 ---
@@ -123,7 +123,7 @@ python3 reproduce_all.py
   title        = {{Partial Keyless Recovery of the Naibbe Cipher and Within-Folio Structural Regularities in the Voynich Manuscript (MS 408)}},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {15.227.0},
+  version      = {15.228.0},
   doi          = {10.5281/zenodo.24582518},
   url          = {https://doi.org/10.5281/zenodo.24582518}
 }

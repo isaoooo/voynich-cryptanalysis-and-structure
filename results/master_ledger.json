@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1084,
+  "n_experiments_indexed": 1087,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -30346,6 +30346,100 @@
           "test_id": "exp1084_ms408_herbalA_no_ae_p0_pharma_citation_null",
           "role": "null_control",
           "raw_p": 0.41915,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1085,
+      "exp_id": "Exp1085",
+      "script": "src/exp1085_stars_q20_recipe_paragraph_remention_and_first_vs_second_half_shift_vs_real_recipes.py",
+      "result_json": "results/exp1085_stars_q20_recipe_paragraph_remention_and_first_vs_second_half_shift_vs_real_recipes.json",
+      "figure": "Fig. 348",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Stars Q20 1-Paragraph=1-Recipe Audit: Frequency-Matched Non-Hapax Re-Mention & Pure-Interior 1st->2nd Half Shift vs Real Recipes",
+      "headline": "Exp1085 (Layer-4 Direct Showdown — Stars Q20 \"1-Paragraph = 1-Recipe\" Re-Mention, Frequency-Matched Non-Hapax Baseline, and Pure-Interior 1st-Half [Ingredients] vs 2nd-Half [Dosage/Usage] Shift vs Real Recipes)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1085_stars_q20_pure_interior_1st_to_2nd_shift_raw",
+          "role": "positive_claim",
+          "raw_p": 0.002997,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1085_stars_q20_pure_interior_1st_to_2nd_shift_no_ae",
+          "role": "positive_claim",
+          "raw_p": 0.012987,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1085_stars_q20_top3_nh_freq_matched_remention_null",
+          "role": "null_control",
+          "raw_p": 0.79586,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1086,
+      "exp_id": "Exp1086",
+      "script": "src/exp1086_pharma_f88_f102_raw_image_jar_plant_ink_and_lc_lf_label_audit.py",
+      "result_json": "results/exp1086_pharma_f88_f102_raw_image_jar_plant_ink_and_lc_lf_label_audit.json",
+      "figure": "Fig. 348",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Pharma f88-f102 Raw Image Audit (Jar/Plant Pigments & Text-Masked Ink) vs @Lc/@Lf Labels & Herbal-A Frozen Left-18",
+      "headline": "Exp1086 (Layer-4 Raw Image x Pharma f88-f102) Extracts jar-band pigment features (left 22% jar column), plant/root-band pigment features (right",
+      "fdr_tests": [
+        {
+          "test_id": "exp1086_pharma_lc_vs_lf_rl_ending_contrast",
+          "role": "positive_claim",
+          "raw_p": 0.0042293,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1086_pharma_ink_warmth_vs_ha_frozen_l18_null",
+          "role": "null_control",
+          "raw_p": 0.68286,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1087,
+      "exp_id": "Exp1087",
+      "script": "src/exp1087_herbalA_freq_matched_non_hapax_remention_and_first_vs_second_half_shift_vs_controls.py",
+      "result_json": "results/exp1087_herbalA_freq_matched_non_hapax_remention_and_first_vs_second_half_shift_vs_controls.json",
+      "figure": "Fig. 348",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Herbal-A Frequency-Matched Non-Hapax Re-Mention Audit & Pure-Interior 1st->2nd Half Shift vs Real Herbals, Naibbe & Self-Citation",
+      "headline": "Exp1087 (Layer-4 Direct Diagnostic — Herbal-A Frequency/Hapax Asymmetry Trap Audit & Pure-Interior 1st-Half [Morphology] -> 2nd-Half [Uses] Shift vs Real Herbals, Naibbe & Self-Citation)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1087_herbalA_no_ae_top3_nh_freq_matched_null",
+          "role": "null_control",
+          "raw_p": 0.89043,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1087_herbalA_pure_interior_1st_to_2nd_shift_null",
+          "role": "null_control",
+          "raw_p": 0.088911,
           "survives_fdr_005": false
         }
       ]

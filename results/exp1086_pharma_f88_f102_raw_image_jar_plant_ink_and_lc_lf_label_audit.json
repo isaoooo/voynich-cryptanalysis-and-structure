@@ -1,0 +1,356 @@
+{
+  "experiment": "Exp1086",
+  "title": "Pharma f88-f102 Raw Image Audit (Jar/Plant Pigments & Text-Masked Ink) vs @Lc/@Lf Labels & Herbal-A Frozen Left-18",
+  "n_folios": 16,
+  "n_single_page": 8,
+  "n_foldout": 8,
+  "n_bh_fdr_005": 0,
+  "visual_vs_text_tests": [
+    {
+      "visual_feature": "ink_luminance_drop",
+      "text_target": "ha_frozen_l18_score",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.1966,
+      "p_partial": 0.43431,
+      "r_fullres8": 0.1751,
+      "p_fullres8": 0.67838,
+      "q_bh": 0.7181
+    },
+    {
+      "visual_feature": "ink_luminance_drop",
+      "text_target": "pharma_own_l18_pc1",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.1404,
+      "p_partial": 0.59228,
+      "r_fullres8": 0.3199,
+      "p_fullres8": 0.43982,
+      "q_bh": 0.763
+    },
+    {
+      "visual_feature": "ink_luminance_drop",
+      "text_target": "lc_label_share",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.3246,
+      "p_partial": 0.20816,
+      "r_fullres8": 0.4015,
+      "p_fullres8": 0.32424,
+      "q_bh": 0.5058
+    },
+    {
+      "visual_feature": "ink_luminance_drop",
+      "text_target": "lbl_rl_end_rate",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.4005,
+      "p_partial": 0.10438,
+      "r_fullres8": -0.1632,
+      "p_fullres8": 0.69934,
+      "q_bh": 0.4871
+    },
+    {
+      "visual_feature": "ink_warmth_rb",
+      "text_target": "ha_frozen_l18_score",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.105,
+      "p_partial": 0.68286,
+      "r_fullres8": 0.2875,
+      "p_fullres8": 0.48988,
+      "q_bh": 0.763
+    },
+    {
+      "visual_feature": "ink_warmth_rb",
+      "text_target": "pharma_own_l18_pc1",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.1418,
+      "p_partial": 0.60668,
+      "r_fullres8": 0.4716,
+      "p_fullres8": 0.23811,
+      "q_bh": 0.763
+    },
+    {
+      "visual_feature": "ink_warmth_rb",
+      "text_target": "lc_label_share",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.0091,
+      "p_partial": 0.97061,
+      "r_fullres8": 0.6384,
+      "p_fullres8": 0.088447,
+      "q_bh": 0.9706
+    },
+    {
+      "visual_feature": "ink_warmth_rb",
+      "text_target": "lbl_rl_end_rate",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.3316,
+      "p_partial": 0.21676,
+      "r_fullres8": -0.3115,
+      "p_fullres8": 0.45268,
+      "q_bh": 0.5058
+    },
+    {
+      "visual_feature": "ink_hue_rg",
+      "text_target": "ha_frozen_l18_score",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.1892,
+      "p_partial": 0.4779,
+      "r_fullres8": 0.3494,
+      "p_fullres8": 0.39625,
+      "q_bh": 0.7181
+    },
+    {
+      "visual_feature": "ink_hue_rg",
+      "text_target": "pharma_own_l18_pc1",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.1166,
+      "p_partial": 0.66127,
+      "r_fullres8": 0.5119,
+      "p_fullres8": 0.1947,
+      "q_bh": 0.763
+    },
+    {
+      "visual_feature": "ink_hue_rg",
+      "text_target": "lc_label_share",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.2013,
+      "p_partial": 0.44431,
+      "r_fullres8": 0.4036,
+      "p_fullres8": 0.3214,
+      "q_bh": 0.7181
+    },
+    {
+      "visual_feature": "ink_hue_rg",
+      "text_target": "lbl_rl_end_rate",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.306,
+      "p_partial": 0.24435,
+      "r_fullres8": -0.2003,
+      "p_fullres8": 0.63443,
+      "q_bh": 0.5231
+    },
+    {
+      "visual_feature": "ink_warmth_ratio",
+      "text_target": "ha_frozen_l18_score",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.1825,
+      "p_partial": 0.4877,
+      "r_fullres8": 0.2235,
+      "p_fullres8": 0.59474,
+      "q_bh": 0.7181
+    },
+    {
+      "visual_feature": "ink_warmth_ratio",
+      "text_target": "pharma_own_l18_pc1",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.1171,
+      "p_partial": 0.67007,
+      "r_fullres8": 0.3078,
+      "p_fullres8": 0.45836,
+      "q_bh": 0.763
+    },
+    {
+      "visual_feature": "ink_warmth_ratio",
+      "text_target": "lc_label_share",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.5558,
+      "p_partial": 0.040392,
+      "r_fullres8": 0.5846,
+      "p_fullres8": 0.12799,
+      "q_bh": 0.4065
+    },
+    {
+      "visual_feature": "ink_warmth_ratio",
+      "text_target": "lbl_rl_end_rate",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.0994,
+      "p_partial": 0.70846,
+      "r_fullres8": -0.3133,
+      "p_fullres8": 0.44986,
+      "q_bh": 0.763
+    },
+    {
+      "visual_feature": "jar_red_frac",
+      "text_target": "ha_frozen_l18_score",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.3036,
+      "p_partial": 0.26155,
+      "r_fullres8": -0.0565,
+      "p_fullres8": 0.89436,
+      "q_bh": 0.5231
+    },
+    {
+      "visual_feature": "jar_red_frac",
+      "text_target": "pharma_own_l18_pc1",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.1817,
+      "p_partial": 0.5129,
+      "r_fullres8": 0.1577,
+      "p_fullres8": 0.70911,
+      "q_bh": 0.7181
+    },
+    {
+      "visual_feature": "jar_red_frac",
+      "text_target": "lc_label_share",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.4181,
+      "p_partial": 0.12178,
+      "r_fullres8": 0.5009,
+      "p_fullres8": 0.2061,
+      "q_bh": 0.4871
+    },
+    {
+      "visual_feature": "jar_red_frac",
+      "text_target": "lbl_rl_end_rate",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.4399,
+      "p_partial": 0.072585,
+      "r_fullres8": -0.2972,
+      "p_fullres8": 0.47465,
+      "q_bh": 0.4065
+    },
+    {
+      "visual_feature": "plant_green_frac",
+      "text_target": "ha_frozen_l18_score",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.5208,
+      "p_partial": 0.040592,
+      "r_fullres8": 0.3842,
+      "p_fullres8": 0.34732,
+      "q_bh": 0.4065
+    },
+    {
+      "visual_feature": "plant_green_frac",
+      "text_target": "pharma_own_l18_pc1",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.0451,
+      "p_partial": 0.86703,
+      "r_fullres8": 0.0713,
+      "p_fullres8": 0.86672,
+      "q_bh": 0.8991
+    },
+    {
+      "visual_feature": "plant_green_frac",
+      "text_target": "lc_label_share",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.3339,
+      "p_partial": 0.21336,
+      "r_fullres8": -0.7554,
+      "p_fullres8": 0.030203,
+      "q_bh": 0.5058
+    },
+    {
+      "visual_feature": "plant_green_frac",
+      "text_target": "lbl_rl_end_rate",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.4708,
+      "p_partial": 0.071786,
+      "r_fullres8": 0.546,
+      "p_fullres8": 0.16156,
+      "q_bh": 0.4065
+    },
+    {
+      "visual_feature": "plant_brown_frac",
+      "text_target": "ha_frozen_l18_score",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.3443,
+      "p_partial": 0.18896,
+      "r_fullres8": -0.3772,
+      "p_fullres8": 0.35702,
+      "q_bh": 0.5058
+    },
+    {
+      "visual_feature": "plant_brown_frac",
+      "text_target": "pharma_own_l18_pc1",
+      "n": 16,
+      "r_partial_ctrl_foldout": -0.3445,
+      "p_partial": 0.18816,
+      "r_fullres8": -0.3795,
+      "p_fullres8": 0.35381,
+      "q_bh": 0.5058
+    },
+    {
+      "visual_feature": "plant_brown_frac",
+      "text_target": "lc_label_share",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.515,
+      "p_partial": 0.046791,
+      "r_fullres8": -0.2311,
+      "p_fullres8": 0.58191,
+      "q_bh": 0.4065
+    },
+    {
+      "visual_feature": "plant_brown_frac",
+      "text_target": "lbl_rl_end_rate",
+      "n": 16,
+      "r_partial_ctrl_foldout": 0.2064,
+      "p_partial": 0.45231,
+      "r_fullres8": 0.342,
+      "p_fullres8": 0.40693,
+      "q_bh": 0.7181
+    }
+  ],
+  "lc_vs_lf_lexical_summary": {
+    "n_lc": 36,
+    "n_lf": 205,
+    "lc_rl_end_pct": 8.33,
+    "lf_rl_end_pct": 30.73,
+    "p_fisher_rl": 0.0042293,
+    "lc_mean_len": 6.944,
+    "lf_mean_len": 5.668,
+    "p_mw_len": 1.29e-05
+  },
+  "spot_check_samples": {
+    "f88r": {
+      "pdf_page": 162,
+      "is_foldout": 0,
+      "ink_luminance_drop": 36.918,
+      "ink_warmth_rb": 11.0,
+      "jar_red_frac": 0.10549,
+      "plant_green_frac": 0.09023,
+      "n_text_ink_px": 2303
+    },
+    "f88v": {
+      "pdf_page": 163,
+      "is_foldout": 1,
+      "ink_luminance_drop": 23.043,
+      "ink_warmth_rb": -1.0,
+      "jar_red_frac": 0.0363,
+      "plant_green_frac": 0.15289,
+      "n_text_ink_px": 740
+    },
+    "f99r": {
+      "pdf_page": 176,
+      "is_foldout": 0,
+      "ink_luminance_drop": 46.634,
+      "ink_warmth_rb": 6.0,
+      "jar_red_frac": 0.15904,
+      "plant_green_frac": 0.04503,
+      "n_text_ink_px": 8843
+    },
+    "f100r": {
+      "pdf_page": 178,
+      "is_foldout": 0,
+      "ink_luminance_drop": 45.929,
+      "ink_warmth_rb": 6.0,
+      "jar_red_frac": 0.07911,
+      "plant_green_frac": 0.20833,
+      "n_text_ink_px": 1800
+    },
+    "f101r": {
+      "pdf_page": 179,
+      "is_foldout": 1,
+      "ink_luminance_drop": 21.798,
+      "ink_warmth_rb": 2.0,
+      "jar_red_frac": 0.02505,
+      "plant_green_frac": 0.22747,
+      "n_text_ink_px": 1890
+    },
+    "f102v1": {
+      "pdf_page": 183,
+      "is_foldout": 0,
+      "ink_luminance_drop": 37.634,
+      "ink_warmth_rb": 8.0,
+      "jar_red_frac": 0.18187,
+      "plant_green_frac": 0.09211,
+      "n_text_ink_px": 6705
+    }
+  }
+}

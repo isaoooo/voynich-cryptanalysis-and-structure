@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1084,
-  "n_edges": 1631,
+  "n_nodes": 1087,
+  "n_edges": 1634,
   "status_counts": {
     "refuted": 48,
-    "supported": 932,
+    "supported": 935,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1260,
+    "derived_from": 1262,
     "refutes": 24,
     "synthesizes": 284,
-    "narrows": 63
+    "narrows": 64
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -36948,6 +36948,11 @@
           "exp_id": "Exp1082",
           "exp_num": 1082,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1086",
+          "exp_num": 1086,
+          "relation": "derived_from"
         }
       ]
     },
@@ -37017,6 +37022,87 @@
           "exp_id": "Exp1080",
           "exp_num": 1080,
           "relation": "refutes"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1085",
+          "exp_num": 1085,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1087",
+          "exp_num": 1087,
+          "relation": "narrows"
+        }
+      ]
+    },
+    {
+      "id": "Exp1085",
+      "exp_num": 1085,
+      "title": "Stars Q20 1-Paragraph=1-Recipe Audit: Frequency-Matched Non-Hapax Re-Mention & Pure-Interior 1st->2nd Half Shift vs Real Recipes",
+      "headline": "Exp1085 (Layer-4 Direct Showdown — Stars Q20 \"1-Paragraph = 1-Recipe\" Re-Mention, Frequency-Matched Non-Hapax Baseline, and Pure-Interior 1st-Half [Ingredients] vs 2nd-Half [Dosage/Usage] Shift vs Real Recipes)",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 348",
+      "script": "src/exp1085_stars_q20_recipe_paragraph_remention_and_first_vs_second_half_shift_vs_real_recipes.py",
+      "parents": [
+        {
+          "exp_id": "Exp1084",
+          "exp_num": 1084,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1086",
+      "exp_num": 1086,
+      "title": "Pharma f88-f102 Raw Image Audit (Jar/Plant Pigments & Text-Masked Ink) vs @Lc/@Lf Labels & Herbal-A Frozen Left-18",
+      "headline": "Exp1086 (Layer-4 Raw Image x Pharma f88-f102) Extracts jar-band pigment features (left 22% jar column), plant/root-band pigment features (right",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 348",
+      "script": "src/exp1086_pharma_f88_f102_raw_image_jar_plant_ink_and_lc_lf_label_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1081",
+          "exp_num": 1081,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1087",
+      "exp_num": 1087,
+      "title": "Herbal-A Frequency-Matched Non-Hapax Re-Mention Audit & Pure-Interior 1st->2nd Half Shift vs Real Herbals, Naibbe & Self-Citation",
+      "headline": "Exp1087 (Layer-4 Direct Diagnostic — Herbal-A Frequency/Hapax Asymmetry Trap Audit & Pure-Interior 1st-Half [Morphology] -> 2nd-Half [Uses] Shift vs Real Herbals, Naibbe & Self-Citation)",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 348",
+      "script": "src/exp1087_herbalA_freq_matched_non_hapax_remention_and_first_vs_second_half_shift_vs_controls.py",
+      "parents": [
+        {
+          "exp_id": "Exp1084",
+          "exp_num": 1084,
+          "relation": "narrows"
         }
       ],
       "children": []
@@ -51700,6 +51786,33 @@
       "target_num": 1082,
       "relation": "derived_from",
       "note": "[Currier B 3-Section Text-Masked Raw Ink Audit] Across 68 OCR-verified Currier B folios (Q20=23, Q13=19, Herbal-B=26) using strict text-line masking (14px paint exclusion + horizontal stroke-crossing rows), 0/36 Ink x {R18 Summer-Winter, L18} tests survive BH-FDR<0.05 (Pooled R18 x ink r=+0.158 p=0.188 NS), proving Currier B Summer-Winter a/e mode is NOT an ink-batch artifact; Q20 11-leaf R/V ink continuity is strong across all 3 channels (r=+0.693..+0.713, p<=0.018) and discordant sheet B5 (f107/f112) shows the largest conjoint ink L2 jump of all 6 sheets (14.28 vs mean 6.35)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1081",
+      "target": "Exp1086",
+      "source_num": 1081,
+      "target_num": 1086,
+      "relation": "derived_from",
+      "note": "[Pharma f88-f102 Raw Image Audit (16 Folios, 8 Single + 8 Foldout)] Controlling foldout scale across all 16 OCR-verified Pharma panels yields 0/28 BH-FDR<0.05 between jar/plant pigments or text-masked ink and @Lc/@Lf or Herbal-A frozen Left-18 (full-res 8: 0/28 p>=0.128), while replicating the strong @Lc vs @Lf lexical contrast (-r/-l 8.33% vs 30.73%, p=4.23e-3; len 6.94 vs 5.67, p=1.29e-5)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1084",
+      "target": "Exp1085",
+      "source_num": 1084,
+      "target_num": 1085,
+      "relation": "derived_from",
+      "note": "[Stars Q20 1-Para=1-Recipe Audit: Freq-Matched Re-Mention & Pure-Interior 1st->2nd Shift] With corpus-frequency-matched non-hapax baselines, Stars Q20 (n=285) shows ZERO topical re-mention (Raw Top3_NH 3.5% vs 4.1% [0.87x p=0.796]; No-a/e 2.2% vs 4.0% [0.56x p=0.989]) vs Shanghan Lun (1.55x) & Celsus VI (1.36x); however, strictly excluding Line-1 & Final-Line, Q20 exhibits a REAL pure-interior 1st-half->2nd-half directional shift (Raw JSD z=+3.37 p=0.0030 CV5=57.9%; No-a/e z=+2.56 p=0.0130 CV5=55.0%, intermediate between Shanghan Lun z=+11.35 and Celsus VI z=+0.01)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1084",
+      "target": "Exp1087",
+      "source_num": 1084,
+      "target_num": 1087,
+      "relation": "narrows",
+      "note": "[Herbal-A Frequency-Matched Non-Hapax Audit & Pure-Interior 1st->2nd Shift] Controlling corpus frequency & removing hapaxes resolves Exp1084's <1x deficit completely: Herbal-A Top3_NH snaps from 0.30x->1.53x Raw (5.3% vs 3.4%, p2s=0.169 NS) and 0.12x->1.02x No-a/e (6.0% vs 5.9%, p2s=0.890 NS), ruling out anti-repetition while confirming Herbal-A lacks real herbal re-mention (Shennong 27.7% [2.65x], Bencao 39.3% [1.96x]) and lacks pure-interior 1st->2nd shift (Raw z=+1.43 p=0.089 NS, No-a/e z=+0.34 p=0.336 NS vs Shennong z=+70.75, Bencao z=+5.18)",
       "evidence_source": "curated"
     }
   ]

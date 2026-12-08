@@ -1100,6 +1100,9 @@ from exp1081_herbalA_scribe1_raw_image_ink_pigment_layout_4p_lock_and_prefix_aud
 from exp1082_currierB_3section_text_masked_raw_ink_vs_r18_l18_and_b5 import run_exp1082
 from exp1083_zodiac_12folio_text_masked_ink_pigment_vs_solar_declination_and_page_order import run_exp1083
 from exp1084_herbalA_headword_plant_name_remention_and_recipe_citation_vs_real_herbals import run_exp1084
+from exp1085_stars_q20_recipe_paragraph_remention_and_first_vs_second_half_shift_vs_real_recipes import run_exp1085
+from exp1086_pharma_f88_f102_raw_image_jar_plant_ink_and_lc_lf_label_audit import run_exp1086
+from exp1087_herbalA_freq_matched_non_hapax_remention_and_first_vs_second_half_shift_vs_controls import run_exp1087
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2211,6 +2214,9 @@ def main():
     r1082 = run_exp1082()
     r1083 = run_exp1083()
     r1084 = run_exp1084()
+    r1085 = run_exp1085()
+    r1086 = run_exp1086()
+    r1087 = run_exp1087()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3505,6 +3511,9 @@ def main():
             "exp1082_q20_b5_ink_l2_gap": next((x["ink_l2_gap"] for x in r1082.get("q20_sheet_ink_gaps", []) if x["bifolium"] == 5), None),
             "exp1083_zodiac12_ink_warmth_part_r": next((x["r_partial_dec_ctrl_order_fold"] for x in r1083.get("feature_tests", []) if x["feature"] == "ink_warmth_rb"), None),
             "exp1084_herbalA_galstrip_p0_remention_ratio": r1084["ms408_herbalA"]["MS408_HerbalA_RawWord_GallowsStrippedP0"]["within_entry_second_half_remention"]["head_p0"]["ratio_vs_rand"],
+            "exp1085_q20_interior_1st_2nd_jsd_z": r1085["results"]["MS408_StarsQ20_RawWord"]["part_b_pure_interior_1st_vs_2nd_shift"]["jsd_swap_z"],
+            "exp1086_pharma_visual_text_bh_fdr": r1086.get("n_bh_fdr_005"),
+            "exp1087_herbalA_no_ae_top3_nh_fm_ratio": r1087["results"]["MS408_HerbalA_NoAE_Skeleton"]["part_a_remention_and_sharing"]["top3_nonhapax_vs_freq_matched"]["ratio_vs_base"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

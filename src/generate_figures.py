@@ -30340,6 +30340,100 @@ def build_fig347_exp1082_1084(r1082: dict, r1083: dict, r1084: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+
+
+def build_fig348_exp1085_1087(r1085: dict, r1086: dict, r1087: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 348 — Exp1085-Exp1087: Stars Q20 Recipe Audit, Pharma Raw Image Null, and Herbal-A Freq-Matched Re-Mention & 1st->2nd Shift")
+    lines.append('  <text x="28" y="34" class="title">Fig. 348 — Stars Q20 Recipe Shift (Exp1085), Pharma Image Audit (Exp1086) &amp; Herbal-A Freq-Matched Audit (Exp1087)</text>')
+    lines.append('  <text x="28" y="53" class="note">Freq-matched non-hapax baselines resolve the Exp1084 trap; Q20 shows modest 1st-&gt;2nd interior shift (z=+3.37) while Herbal-A &amp; Pharma images test NULL.</text>')
+
+    # Panel A: Exp1085 Stars Q20 vs Real Recipes (Top3_NH Freq-Matched Ratio & Interior 1st->2nd JSD z)
+    lines.append('  <rect x="24" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="92" class="subtitle">A. Q20 vs Real Recipes (Exp1085)</text>')
+    lines.append('  <text x="38" y="110" class="note">Top3 Non-Hapax Re-Mention (Freq-Matched x)</text>')
+    d85 = r1085["results"]
+    rows85 = [
+        ("Shanghan Lun", d85["Real_ShanghanLun_Formulas"], "#059669"),
+        ("Celsus VI", d85["Real_Celsus_BookVI_Remedies"], "#0ea5e9"),
+        ("Q20 Raw Word", d85["MS408_StarsQ20_RawWord"], "#dc2626"),
+        ("Q20 No-a/e", d85["MS408_StarsQ20_NoAE_Skeleton"], "#ef4444"),
+    ]
+    ax0 = 128.0
+    for idx, (lbl, rec, col) in enumerate(rows85):
+        yc = 148 + idx * 44
+        rat = rec["part_a_remention_and_sharing"]["top3_nonhapax_vs_freq_matched"]["ratio_vs_base"]
+        jz = rec["part_b_pure_interior_1st_vs_2nd_shift"]["jsd_swap_z"]
+        bw = max(rat * 68.0, 4.0)
+        lines.append(f'  <text x="{ax0 - 6:.1f}" y="{yc}" text-anchor="end" class="axis" style="font-size:9.0px;font-weight:600">{escape(lbl)}</text>')
+        lines.append(f'  <text x="{ax0 - 6:.1f}" y="{yc + 12}" text-anchor="end" class="axis" style="font-size:8.2px">1-&gt;2 z={jz:+.1f}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 8}" width="{bw:.1f}" height="14" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{ax0 + bw + 4:.1f}" y="{yc + 3}" class="val" style="font-size:8.8px">{rat:.2f}x</text>')
+    lines.append('  <rect x="38" y="346" width="258" height="122" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>')
+    lines.append('  <text x="48" y="366" class="badge" style="fill:#1e40af">MIXED SIGNATURE IN STARS Q20</text>')
+    lines.append('  <text x="48" y="384" class="note">• Re-mention: 0.87x Raw / 0.56x No-a/e</text>')
+    lines.append('  <text x="48" y="400" class="note">  (NULL vs Shanghan 1.55x, Celsus 1.36x)</text>')
+    lines.append('  <text x="48" y="418" class="note">• Pure-interior 1st-&gt;2nd shift: REAL!</text>')
+    lines.append('  <text x="48" y="434" class="note">  Raw z=+3.37 (p=0.003), CV5=57.9%;</text>')
+    lines.append('  <text x="48" y="450" class="note">  No-a/e z=+2.56 (p=0.013), CV5=55.0%</text>')
+
+    # Panel B: Exp1086 Pharma 16 Folios Visual x Text Partial |r| (0/28 BH-FDR)
+    lines.append('  <rect x="322" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="336" y="92" class="subtitle">B. Pharma 16-Folio Image (Exp1086)</text>')
+    lines.append('  <text x="336" y="110" class="note">8 single + 8 foldout (ctrl foldout): 0/28 BH-FDR</text>')
+    top86 = sorted(r1086["visual_vs_text_tests"], key=lambda z: z["p_partial"])[:6]
+    bx0 = 468.0
+    for idx, t in enumerate(top86):
+        yc = 148 + idx * 34
+        lbl = f"{t['visual_feature'][:10]} x {t['text_target'][:9]}"
+        rv = abs(t["r_partial_ctrl_foldout"])
+        bw = max(rv * 130.0, 4.0)
+        lines.append(f'  <text x="{bx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:8.4px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{bx0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.3px">{t["r_partial_ctrl_foldout"]:+.2f} (q={t["q_bh"]:.2f})</text>')
+    lc = r1086["lc_vs_lf_lexical_summary"]
+    lines.append('  <rect x="336" y="366" width="258" height="102" rx="6" fill="#fef2f2" stroke="#fecaca"/>')
+    lines.append('  <text x="346" y="386" class="badge" style="fill:#991b1b">PHARMA INK/PIGMENT = 0/28 NULL</text>')
+    lines.append('  <text x="346" y="404" class="note">Herbal-A frozen L18 does not track ink</text>')
+    lines.append('  <text x="346" y="420" class="note">in Pharma (full-res 8: 0/28 p&gt;=0.128).</text>')
+    lines.append(f'  <text x="346" y="438" class="note">@Lc vs @Lf lexical split holds strongly:</text>')
+    lines.append(f'  <text x="346" y="454" class="note">-r/-l {lc["lc_rl_end_pct"]}% vs {lc["lf_rl_end_pct"]}% (p=4.2e-3).</text>')
+
+    # Panel C: Exp1087 Herbal-A Freq-Matched Re-Mention Fix & Pure-Interior 1st->2nd Shift
+    lines.append('  <rect x="620" y="68" width="276" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="634" y="92" class="subtitle">C. Herbal-A Freq-Matched (Exp1087)</text>')
+    lines.append('  <text x="634" y="110" class="note">Top3_NH Freq-Matched (blue) &amp; 1-&gt;2 Shift</text>')
+    d87 = r1087["results"]
+    rows87 = [
+        ("Shennong Bencao", d87["Real_Shennong_Bencao"], "#059669"),
+        ("Bencao Gangmu", d87["Real_Bencao_Gangmu"], "#10b981"),
+        ("Celsus Book V", d87["Real_Celsus_BookV_Materia"], "#0ea5e9"),
+        ("Herbal-A Raw", d87["MS408_HerbalA_RawWord"], "#dc2626"),
+        ("Herbal-A No-a/e", d87["MS408_HerbalA_NoAE_Skeleton"], "#ef4444"),
+        ("Timm-Schinner", d87["Ctrl_TimmSchinner_SelfCit"], "#64748b"),
+    ]
+    cx0 = 724.0
+    for idx, (lbl, rec, col) in enumerate(rows87):
+        yc = 144 + idx * 36
+        rat = rec["part_a_remention_and_sharing"]["top3_nonhapax_vs_freq_matched"]["ratio_vs_base"]
+        jz = rec["part_b_pure_interior_1st_vs_2nd_shift"]["jsd_swap_z"]
+        bw = max(min(rat, 3.0) * 44.0, 4.0)
+        lines.append(f'  <text x="{cx0 - 6:.1f}" y="{yc}" text-anchor="end" class="axis" style="font-size:8.6px">{escape(lbl)}</text>')
+        lines.append(f'  <text x="{cx0 - 6:.1f}" y="{yc + 11}" text-anchor="end" class="axis" style="font-size:8.0px">z={jz:+.1f}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 7}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        lines.append(f'  <text x="{cx0 + bw + 4:.1f}" y="{yc + 3}" class="val" style="font-size:8.3px">{rat:.2f}x</text>')
+    lines.append('  <rect x="634" y="366" width="248" height="102" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>')
+    lines.append('  <text x="644" y="386" class="badge" style="fill:#166534">FREQ TRAP SOLVED (NO ANTI-REP)</text>')
+    lines.append('  <text x="644" y="404" class="note">0.30x-&gt;1.53x Raw / 0.12x-&gt;1.02x No-a/e</text>')
+    lines.append('  <text x="644" y="420" class="note">(both NS; 5-6% vs 26-39% real herbals).</text>')
+    lines.append('  <text x="644" y="438" class="note">Herbal-A 1-&gt;2 shift NULL (z=+1.43/+0.34)</text>')
+    lines.append('  <text x="644" y="454" class="note">vs Shennong +70.8 / Bencao +5.2.</text>')
+
+    lines.append('  <text x="28" y="505" class="note">v15.228.0 Summary: Freq-matched baselines eliminate &lt;1x artifacts; Stars Q20 retains interior 1-&gt;2 shift (z=+3.37) while Herbal-A &amp; Pharma images test NULL.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31413,6 +31507,9 @@ def generate_figures() -> list[Path]:
     r1082 = json.loads((RESULTS_DIR / "exp1082_currierB_3section_text_masked_raw_ink_vs_r18_l18_and_b5.json").read_text(encoding="utf-8"))
     r1083 = json.loads((RESULTS_DIR / "exp1083_zodiac_12folio_text_masked_ink_pigment_vs_solar_declination_and_page_order.json").read_text(encoding="utf-8"))
     r1084 = json.loads((RESULTS_DIR / "exp1084_herbalA_headword_plant_name_remention_and_recipe_citation_vs_real_herbals.json").read_text(encoding="utf-8"))
+    r1085 = json.loads((RESULTS_DIR / "exp1085_stars_q20_recipe_paragraph_remention_and_first_vs_second_half_shift_vs_real_recipes.json").read_text(encoding="utf-8"))
+    r1086 = json.loads((RESULTS_DIR / "exp1086_pharma_f88_f102_raw_image_jar_plant_ink_and_lc_lf_label_audit.json").read_text(encoding="utf-8"))
+    r1087 = json.loads((RESULTS_DIR / "exp1087_herbalA_freq_matched_non_hapax_remention_and_first_vs_second_half_shift_vs_controls.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -31762,6 +31859,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig345_exp1076_1078_codex_c2_burstiness_q20_boundary_ar1_and_herbalA_interior_lock.svg", build_fig345_exp1076_1078(r1076, r1077, r1078)),
         (FIGURES_DIR / "fig346_exp1079_1081_q20_stars_zodiac_no_ae_and_herbalA_ink_lock.svg", build_fig346_exp1079_1081(r1079, r1080, r1081)),
         (FIGURES_DIR / "fig347_exp1082_1084_curB_zodiac_raw_ink_and_herbalA_headword_showdown.svg", build_fig347_exp1082_1084(r1082, r1083, r1084)),
+        (FIGURES_DIR / "fig348_exp1085_1087_q20_recipe_shift_pharma_ink_and_herbalA_freq_matched.svg", build_fig348_exp1085_1087(r1085, r1086, r1087)),
     ]
     written = []
     for path, content in outputs:
