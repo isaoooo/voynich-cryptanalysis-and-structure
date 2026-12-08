@@ -29363,6 +29363,88 @@ def build_fig337_exp1052_1054(r1052: dict, r1053: dict, r1054: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig338_exp1055_1057(r1055: dict, r1056: dict, r1057: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 338: Stars Within-Leaf FFT & Cross-Leaf Shared Subspace (exp1055), Right-18 3-Way Axis Unification vs Left-18 Orthogonality (exp1056) & 1-Line Clock Ablation (exp1057)",
+    )
+    lines.append('  <text x="28" y="34" class="title" style="font-size:11.2px">Fig. 338 — Shared Subspace (exp1055), Right-18 3-Way Axis Unification (exp1056) &amp; 1-Line Clock Ablation (exp1057)</text>')
+    lines.append('  <text x="28" y="53" class="note" style="font-size:6.3px">All 11 Stars leaves share the SAME 2D affix subspace (z=+22.4); Right-18 AR(1) unifies Bifolium Mode (|cos|=0.693) &amp; Zodiac Solar Decl (0.660), while Left-18 is orthogonal!</text>')
+
+    # Panel A (Top-Left): Exp1055 Pooled FFT vs AR(1) & Cross-Leaf Subspace Alignment
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:8.8px">A. Exp1055: Pooled FFT (Aperiodic) &amp; Shared Leaf Subspace</text>')
+    pb55 = r1055["part_b_cross_leaf_subspace_alignment"]
+    pa55 = r1055["part_a_pooled_fft_and_turns"]["pc1_fft_vs_ar1"]
+    a_rows = [
+        ("36-Affix 2D Subspace", pb55["All_36_Affixes"]["pairwise_2d_subspace_overlap"], "#2563eb"),
+        ("36-Affix PC1 |cos|", pb55["All_36_Affixes"]["pairwise_pc1_abs_cos"], "#3b82f6"),
+        ("36-Affix AR1-Axis", pb55["All_36_Affixes"]["pairwise_lag1_ar1_axis_abs_cos"], "#16a34a"),
+        ("Pers-13 2D Subspace", pb55["Persistent_13_Affixes"]["pairwise_2d_subspace_overlap"], "#059669"),
+        ("Pers-13 AR1-Axis", pb55["Persistent_13_Affixes"]["pairwise_lag1_ar1_axis_abs_cos"], "#7c3aed"),
+    ]
+    for idx, (lbl, d, col) in enumerate(a_rows):
+        yb = 106 + idx * 25
+        bw = max(6, min(110, int(d["obs"] / 0.60 * 110)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+9}" class="val" style="font-size:5.2px;fill:#0f172a">obs={d["obs"]:.3f} vs null {d["null"]:.3f} (z={d["z"]:+.1f}, p={d["p_ge"]:.1e})</text>')
+    lines.append(f'  <text x="38" y="242" class="axis" style="font-size:5.6px;fill:#475569">Pooled FFT vs AR(1): MaxPeak z={pa55["max_peak_share"]["z"]:+.2f} (p=0.50), Turns z={pa55["turning_point_rate"]["z"]:+.2f} (p=0.17) -&gt; Aperiodic!</text>')
+    lines.append('  <text x="38" y="258" class="note" style="font-size:5.7px">All 11 leaves move aperiodically along the SAME shared 1-2D affix subspace (LOLO phi=+0.222)!</text>')
+
+    # Panel B (Bottom-Left): Exp1057 Stars 1-Line Word-Count Clock Ablation
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:8.8px">B. Exp1057: Stars 1-Line Clock — L0 / L_last Ablation</text>')
+    g57 = r1057["grid"]
+    b_rows = [
+        ("All Folio C86 (1097)", g57["All_Folio"]["C86"], "#d97706"),
+        ("WithinPara C86 (565)", g57["WithinPara_All"]["C86"], "#ea580c"),
+        ("No L_last C86 (341)", g57["WithinPara_No_Llast"]["C86"], "#94a3b8"),
+        ("PureBody C86 (216)", g57["WithinPara_PureBody"]["C86"], "#64748b"),
+        ("PureBody T50 (216)", g57["WithinPara_PureBody"]["T50"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(b_rows):
+        yb = 322 + idx * 24
+        ex = d["excess_rho"]
+        bw = max(6, min(110, int(abs(min(0.0, ex)) / 0.10 * 110)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="148" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{154+bw}" y="{yb+9}" class="val" style="font-size:5.2px;fill:#0f172a">exc={ex:+.4f} (perm_p={d["perm_p_less"]:.2e})</text>')
+    lines.append('  <text x="38" y="458" class="note" style="font-size:5.7px">Dropping L_last &amp; L0 collapses ALL 4 dials to NULL (p=0.14..0.75): ZERO word-count clock!</text>')
+
+    # Panel C (Right): Exp1056 Right-18 3-Way Axis Unification vs Left-18 Orthogonality
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:8.9px">C. Exp1056: Right-18 3-Way Unification vs Left-18 Split</text>')
+    sp56 = r1056["spaces"]
+    r18 = sp56["Right_18"]
+    l18 = sp56["Left_18"]
+    c_rows = [
+        ("Right-18: AR1 vs BifolMode", r18["ar1_pc1_vs_bifolium_mode"], "#16a34a"),
+        ("Right-18: AR1 vs ZodiacDecl", r18["ar1_pc1_vs_zodiac_decl"], "#2563eb"),
+        ("Right-18: BifolMode vs Zodiac", r18["bifolium_mode_vs_zodiac_decl"], "#059669"),
+        ("Left-18:  AR1 vs BifolMode", l18["ar1_pc1_vs_bifolium_mode"], "#94a3b8"),
+        ("Left-18:  AR1 vs ZodiacDecl", l18["ar1_pc1_vs_zodiac_decl"], "#94a3b8"),
+    ]
+    for idx, (lbl, d, col) in enumerate(c_rows):
+        yc = 116 + idx * 38
+        ac = d["abs_cos"]
+        bw = max(6, min(115, int(ac / 0.80 * 115)))
+        lines.append(f'  <text x="486" y="{yc}" class="val" style="font-size:5.9px;fill:{col}">{lbl}</text>')
+        lines.append(f'  <rect x="486" y="{yc+4}" width="{bw}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{492+bw}" y="{yc+12}" class="axis" style="font-size:5.2px;fill:#0f172a">|cos|={ac:.3f} (angle={d["angle_deg"]}deg, perm_p={d["perm_p_2s"]:.2e})</text>')
+    lines.append('  <line x1="482" y1="316" x2="882" y2="316" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="336" class="val" style="font-size:6.3px;fill:#16a34a">3-Scale Right-18 Suffix Axis Unification:</text>')
+    lines.append('  <text x="486" y="356" class="axis" style="font-size:5.7px;fill:#0f172a">• Right-18 Within-Leaf AR(1) phi(OnMode)=+0.160 = 2.9x phi(Orth)=+0.056!</text>')
+    lines.append('  <text x="486" y="374" class="axis" style="font-size:5.7px;fill:#0f172a">• ONE continuous Right-18 axis unites: (1) Zodiac 12-Month Solar Declination,</text>')
+    lines.append('  <text x="486" y="390" class="axis" style="font-size:5.7px;fill:#0f172a">  (2) Stars Bifolium Mode 1&lt;-&gt;2, AND (3) Stars Within-Leaf AR(1) Walk!</text>')
+    lines.append('  <text x="486" y="412" class="val" style="font-size:5.7px;fill:#7c3aed">• Left-18 Prefixes walk on an ORTHOGONAL independent axis (p=0.19/0.83)!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,057 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.218.0 (Exp1055-1057, Fig. 338): Cross-Leaf Shared Subspace, Right-18 3-Scale Axis Unification &amp; 1-Line Clock Ablation.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -30406,6 +30488,9 @@ def generate_figures() -> list[Path]:
     r1052 = json.loads((RESULTS_DIR / "exp1052_bias_free_line_and_calibrated_para_word_clock_showdown.json").read_text(encoding="utf-8"))
     r1053 = json.loads((RESULTS_DIR / "exp1053_closed_code_40class_and_state_affix_triple_signature_showdown.json").read_text(encoding="utf-8"))
     r1054 = json.loads((RESULTS_DIR / "exp1054_currierB_herbalB_vs_balneo_interruption_and_gap_anatomy.json").read_text(encoding="utf-8"))
+    r1055 = json.loads((RESULTS_DIR / "exp1055_stars_within_leaf_affix_trajectory_fft_and_subspace_alignment.json").read_text(encoding="utf-8"))
+    r1056 = json.loads((RESULTS_DIR / "exp1056_stars_within_leaf_ar1_vs_bifolium_mode_and_zodiac_axis_alignment.json").read_text(encoding="utf-8"))
+    r1057 = json.loads((RESULTS_DIR / "exp1057_stars_1line_word_clock_dial_and_slot_ablation.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -30745,6 +30830,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig335_exp1046_1048_stem_band_jump_null_l18_r3_anatomy_and_5sec_clock.svg", build_fig335_exp1046_1048(r1046, r1047, r1048)),
         (FIGURES_DIR / "fig336_exp1049_1051_cipher_closed_code_jumps_3x3_r0_r3_and_smallk_audit.svg", build_fig336_exp1049_1051(r1049, r1050, r1051)),
         (FIGURES_DIR / "fig337_exp1052_1054_bias_free_clock_state_affix_showdown_and_gap_anatomy.svg", build_fig337_exp1052_1054(r1052, r1053, r1054)),
+        (FIGURES_DIR / "fig338_exp1055_1057_shared_subspace_r18_3way_unification_and_1line_ablation.svg", build_fig338_exp1055_1057(r1055, r1056, r1057)),
     ]
     written = []
     for path, content in outputs:

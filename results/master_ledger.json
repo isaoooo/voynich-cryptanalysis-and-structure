@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1054,
+  "n_experiments_indexed": 1057,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -5543,7 +5543,7 @@
           "test_id": "exp187_parchment_vs_lexical_jump_spearman_perm",
           "role": "exploratory",
           "raw_p": 0.03539,
-          "survives_fdr_005": true
+          "survives_fdr_005": false
         },
         {
           "test_id": "exp187_parchment_vs_bigram_jump_spearman_perm",
@@ -29334,6 +29334,94 @@
           "test_id": "exp1054_balneo_inline_gap_null",
           "role": "null_control",
           "raw_p": 0.76402,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1055,
+      "exp_id": "Exp1055",
+      "script": "src/exp1055_stars_within_leaf_affix_trajectory_fft_and_subspace_alignment.py",
+      "result_json": "results/exp1055_stars_within_leaf_affix_trajectory_fft_and_subspace_alignment.json",
+      "figure": "Fig. 338",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Stars Within-Leaf Affix Trajectory Pooled FFT Periodicity & Cross-Leaf Shared-Subspace Alignment",
+      "headline": "Exp1055 (Layer-4 Pivot — Stars Within-Leaf Persistent-Affix Trajectory Waveform Pooled FFT Periodicity vs AR(1) & Cross-Leaf Shared-Subspace Alignment)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1055_stars_36affix_cross_leaf_subspace_perm",
+          "role": "positive_claim",
+          "raw_p": 0.000999,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1055_stars_pc1_fft_peak_vs_ar1_null",
+          "role": "null_control",
+          "raw_p": 0.49501,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1056,
+      "exp_id": "Exp1056",
+      "script": "src/exp1056_stars_within_leaf_ar1_vs_bifolium_mode_and_zodiac_axis_alignment.py",
+      "result_json": "results/exp1056_stars_within_leaf_ar1_vs_bifolium_mode_and_zodiac_axis_alignment.json",
+      "figure": "Fig. 338",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Direct Axis Alignment: Stars Within-Leaf AR(1) Axis vs Stars Bifolium Mode 1<->2 vs Zodiac 12-Month Solar Declination",
+      "headline": "Exp1056 (Layer-4 Pivot — Direct Axis Alignment: Stars Within-Leaf AR(1) Affix Axis vs Stars Bifolium Mode 1<->2 Axis vs Zodiac 12-Month Solar Declination Axis)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1056_r18_ar1_vs_bifolium_mode_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0017998,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1056_r18_ar1_vs_zodiac_decl_perm",
+          "role": "positive_claim",
+          "raw_p": 0.0019998,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1056_l18_ar1_vs_zodiac_decl_null",
+          "role": "null_control",
+          "raw_p": 0.83122,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1057,
+      "exp_id": "Exp1057",
+      "script": "src/exp1057_stars_1line_word_clock_dial_and_slot_ablation.py",
+      "result_json": "results/exp1057_stars_1line_word_clock_dial_and_slot_ablation.json",
+      "figure": "Fig. 338",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Stars 1-Line-Level Word-Count Clock Dissection: Dial-by-Dial & L0/L_last Ablation",
+      "headline": "Exp1057 (Layer-4 Pivot — Dissecting Stars' 1-Line-Level Word-Count Clock Dial-by-Dial Decomposition & L0 / L_last Structural Line-Slot Ablation)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1057_stars_pure_body_1line_clock_null",
+          "role": "null_control",
+          "raw_p": 0.26274,
           "survives_fdr_005": false
         }
       ]

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 338: Stars Within-Leaf FFT &amp; Cross-Leaf Shared Subspace (exp1055), Right-18 3-Way Axis Unification vs Left-18 Orthogonality (exp1056) &amp; 1-Line Clock Ablation (exp1057)">
+  <title>Figure 338: Stars Within-Leaf FFT &amp; Cross-Leaf Shared Subspace (exp1055), Right-18 3-Way Axis Unification vs Left-18 Orthogonality (exp1056) &amp; 1-Line Clock Ablation (exp1057)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:11.2px">Fig. 338 — Shared Subspace (exp1055), Right-18 3-Way Axis Unification (exp1056) &amp; 1-Line Clock Ablation (exp1057)</text>
+  <text x="28" y="53" class="note" style="font-size:6.3px">All 11 Stars leaves share the SAME 2D affix subspace (z=+22.4); Right-18 AR(1) unifies Bifolium Mode (|cos|=0.693) &amp; Zodiac Solar Decl (0.660), while Left-18 is orthogonal!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:8.8px">A. Exp1055: Pooled FFT (Aperiodic) &amp; Shared Leaf Subspace</text>
+  <text x="38" y="115" class="axis" style="font-size:5.7px">36-Affix 2D Subspace</text>
+  <rect x="148" y="106" width="93" height="10" rx="2" fill="#2563eb"/>
+  <text x="247" y="115" class="val" style="font-size:5.2px;fill:#0f172a">obs=0.508 vs null 0.219 (z=+22.4, p=1.0e-03)</text>
+  <text x="38" y="140" class="axis" style="font-size:5.7px">36-Affix PC1 |cos|</text>
+  <rect x="148" y="131" width="70" height="10" rx="2" fill="#3b82f6"/>
+  <text x="224" y="140" class="val" style="font-size:5.2px;fill:#0f172a">obs=0.384 vs null 0.130 (z=+17.8, p=1.0e-03)</text>
+  <text x="38" y="165" class="axis" style="font-size:5.7px">36-Affix AR1-Axis</text>
+  <rect x="148" y="156" width="39" height="10" rx="2" fill="#16a34a"/>
+  <text x="193" y="165" class="val" style="font-size:5.2px;fill:#0f172a">obs=0.218 vs null 0.134 (z=+5.9, p=1.0e-03)</text>
+  <text x="38" y="190" class="axis" style="font-size:5.7px">Pers-13 2D Subspace</text>
+  <rect x="148" y="181" width="101" height="10" rx="2" fill="#059669"/>
+  <text x="255" y="190" class="val" style="font-size:5.2px;fill:#0f172a">obs=0.553 vs null 0.375 (z=+9.3, p=1.0e-03)</text>
+  <text x="38" y="215" class="axis" style="font-size:5.7px">Pers-13 AR1-Axis</text>
+  <rect x="148" y="206" width="55" height="10" rx="2" fill="#7c3aed"/>
+  <text x="209" y="215" class="val" style="font-size:5.2px;fill:#0f172a">obs=0.305 vs null 0.228 (z=+3.4, p=3.0e-03)</text>
+  <text x="38" y="242" class="axis" style="font-size:5.6px;fill:#475569">Pooled FFT vs AR(1): MaxPeak z=+0.67 (p=0.50), Turns z=-1.41 (p=0.17) -&gt; Aperiodic!</text>
+  <text x="38" y="258" class="note" style="font-size:5.7px">All 11 leaves move aperiodically along the SAME shared 1-2D affix subspace (LOLO phi=+0.222)!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:8.8px">B. Exp1057: Stars 1-Line Clock — L0 / L_last Ablation</text>
+  <text x="38" y="331" class="axis" style="font-size:5.7px">All Folio C86 (1097)</text>
+  <rect x="148" y="322" width="77" height="10" rx="2" fill="#d97706"/>
+  <text x="231" y="331" class="val" style="font-size:5.2px;fill:#0f172a">exc=-0.0706 (perm_p=6.99e-03)</text>
+  <text x="38" y="355" class="axis" style="font-size:5.7px">WithinPara C86 (565)</text>
+  <rect x="148" y="346" width="87" height="10" rx="2" fill="#ea580c"/>
+  <text x="241" y="355" class="val" style="font-size:5.2px;fill:#0f172a">exc=-0.0800 (perm_p=1.60e-02)</text>
+  <text x="38" y="379" class="axis" style="font-size:5.7px">No L_last C86 (341)</text>
+  <rect x="148" y="370" width="68" height="10" rx="2" fill="#94a3b8"/>
+  <text x="222" y="379" class="val" style="font-size:5.2px;fill:#0f172a">exc=-0.0621 (perm_p=1.10e-01)</text>
+  <text x="38" y="403" class="axis" style="font-size:5.7px">PureBody C86 (216)</text>
+  <rect x="148" y="394" width="45" height="10" rx="2" fill="#64748b"/>
+  <text x="199" y="403" class="val" style="font-size:5.2px;fill:#0f172a">exc=-0.0417 (perm_p=2.63e-01)</text>
+  <text x="38" y="427" class="axis" style="font-size:5.7px">PureBody T50 (216)</text>
+  <rect x="148" y="418" width="6" height="10" rx="2" fill="#94a3b8"/>
+  <text x="160" y="427" class="val" style="font-size:5.2px;fill:#0f172a">exc=+0.0424 (perm_p=7.49e-01)</text>
+  <text x="38" y="458" class="note" style="font-size:5.7px">Dropping L_last &amp; L0 collapses ALL 4 dials to NULL (p=0.14..0.75): ZERO word-count clock!</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:8.9px">C. Exp1056: Right-18 3-Way Unification vs Left-18 Split</text>
+  <text x="486" y="116" class="val" style="font-size:5.9px;fill:#16a34a">Right-18: AR1 vs BifolMode</text>
+  <rect x="486" y="120" width="99" height="9" rx="2" fill="#16a34a"/>
+  <text x="591" y="128" class="axis" style="font-size:5.2px;fill:#0f172a">|cos|=0.693 (angle=46.1deg, perm_p=1.80e-03)</text>
+  <text x="486" y="154" class="val" style="font-size:5.9px;fill:#2563eb">Right-18: AR1 vs ZodiacDecl</text>
+  <rect x="486" y="158" width="94" height="9" rx="2" fill="#2563eb"/>
+  <text x="586" y="166" class="axis" style="font-size:5.2px;fill:#0f172a">|cos|=0.660 (angle=48.7deg, perm_p=2.00e-03)</text>
+  <text x="486" y="192" class="val" style="font-size:5.9px;fill:#059669">Right-18: BifolMode vs Zodiac</text>
+  <rect x="486" y="196" width="78" height="9" rx="2" fill="#059669"/>
+  <text x="570" y="204" class="axis" style="font-size:5.2px;fill:#0f172a">|cos|=0.547 (angle=56.8deg, perm_p=1.95e-02)</text>
+  <text x="486" y="230" class="val" style="font-size:5.9px;fill:#94a3b8">Left-18:  AR1 vs BifolMode</text>
+  <rect x="486" y="234" width="46" height="9" rx="2" fill="#94a3b8"/>
+  <text x="538" y="242" class="axis" style="font-size:5.2px;fill:#0f172a">|cos|=0.326 (angle=71.0deg, perm_p=1.89e-01)</text>
+  <text x="486" y="268" class="val" style="font-size:5.9px;fill:#94a3b8">Left-18:  AR1 vs ZodiacDecl</text>
+  <rect x="486" y="272" width="7" height="9" rx="2" fill="#94a3b8"/>
+  <text x="499" y="280" class="axis" style="font-size:5.2px;fill:#0f172a">|cos|=0.053 (angle=87.0deg, perm_p=8.31e-01)</text>
+  <line x1="482" y1="316" x2="882" y2="316" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="336" class="val" style="font-size:6.3px;fill:#16a34a">3-Scale Right-18 Suffix Axis Unification:</text>
+  <text x="486" y="356" class="axis" style="font-size:5.7px;fill:#0f172a">• Right-18 Within-Leaf AR(1) phi(OnMode)=+0.160 = 2.9x phi(Orth)=+0.056!</text>
+  <text x="486" y="374" class="axis" style="font-size:5.7px;fill:#0f172a">• ONE continuous Right-18 axis unites: (1) Zodiac 12-Month Solar Declination,</text>
+  <text x="486" y="390" class="axis" style="font-size:5.7px;fill:#0f172a">  (2) Stars Bifolium Mode 1&lt;-&gt;2, AND (3) Stars Within-Leaf AR(1) Walk!</text>
+  <text x="486" y="412" class="val" style="font-size:5.7px;fill:#7c3aed">• Left-18 Prefixes walk on an ORTHOGONAL independent axis (p=0.19/0.83)!</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,057 experiments).</text>
+  <text x="28" y="505" class="note">v15.218.0 (Exp1055-1057, Fig. 338): Cross-Leaf Shared Subspace, Right-18 3-Scale Axis Unification &amp; 1-Line Clock Ablation.</text>
+</svg>

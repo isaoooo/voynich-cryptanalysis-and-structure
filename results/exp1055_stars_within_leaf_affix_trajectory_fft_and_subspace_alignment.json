@@ -1,0 +1,138 @@
+{
+  "experiment": "Exp1055",
+  "title": "Stars Within-Leaf Affix Trajectory Pooled FFT Periodicity & Cross-Leaf Shared-Subspace Alignment",
+  "part_a_pooled_fft_and_turns": {
+    "n_leaves": 11,
+    "pc1_empirical_phi": 0.2953,
+    "pc1_top5_loadings": [
+      {
+        "feature": "P:NULL",
+        "loading": -0.694
+      },
+      {
+        "feature": "P:qok",
+        "loading": 0.363
+      },
+      {
+        "feature": "S:dy",
+        "loading": 0.269
+      },
+      {
+        "feature": "S:NULL",
+        "loading": -0.219
+      },
+      {
+        "feature": "P:qo",
+        "loading": 0.196
+      },
+      {
+        "feature": "P:a",
+        "loading": -0.184
+      },
+      {
+        "feature": "S:in",
+        "loading": -0.183
+      },
+      {
+        "feature": "S:edy",
+        "loading": 0.177
+      }
+    ],
+    "pc1_fft_vs_ar1": {
+      "max_peak_share": {
+        "obs": 0.2046,
+        "ar1_null": 0.1868,
+        "z": 0.67,
+        "p_2s": 0.49501
+      },
+      "low_freq_share": {
+        "obs": 0.5002,
+        "ar1_null": 0.4555,
+        "z": 1.0,
+        "p_2s": 0.32934
+      },
+      "mid_freq_share": {
+        "obs": 0.3694,
+        "ar1_null": 0.355,
+        "z": 0.36,
+        "p_2s": 0.72655
+      },
+      "high_freq_share": {
+        "obs": 0.1304,
+        "ar1_null": 0.1895,
+        "z": -1.84,
+        "p_2s": 0.077844
+      },
+      "turning_point_rate": {
+        "obs": 0.5747,
+        "ar1_null": 0.614,
+        "z": -1.41,
+        "p_2s": 0.16567
+      }
+    },
+    "pc1_peak_freq_cpp": 0.05,
+    "pc1_spectrum_10bin": [
+      0.2046,
+      0.1265,
+      0.169,
+      0.1106,
+      0.0849,
+      0.1183,
+      0.0556,
+      0.0569,
+      0.0424,
+      0.0312
+    ],
+    "pc2_turning_point_rate": 0.6015
+  },
+  "part_b_cross_leaf_subspace_alignment": {
+    "All_36_Affixes": {
+      "dim": 36,
+      "pairwise_pc1_abs_cos": {
+        "obs": 0.3842,
+        "null": 0.1304,
+        "z": 17.83,
+        "p_ge": 0.000999
+      },
+      "pairwise_2d_subspace_overlap": {
+        "obs": 0.5082,
+        "null": 0.219,
+        "z": 22.39,
+        "p_ge": 0.000999
+      },
+      "pairwise_lag1_ar1_axis_abs_cos": {
+        "obs": 0.2178,
+        "null": 0.1339,
+        "z": 5.9,
+        "p_ge": 0.000999
+      },
+      "lolo_pc1_var_explained": 0.132,
+      "lolo_pc12_var_explained": 0.2045,
+      "lolo_ar1_axis_heldout_phi": 0.1175
+    },
+    "Persistent_13_Affixes": {
+      "dim": 13,
+      "pairwise_pc1_abs_cos": {
+        "obs": 0.4101,
+        "null": 0.2128,
+        "z": 7.63,
+        "p_ge": 0.000999
+      },
+      "pairwise_2d_subspace_overlap": {
+        "obs": 0.5527,
+        "null": 0.375,
+        "z": 9.28,
+        "p_ge": 0.000999
+      },
+      "pairwise_lag1_ar1_axis_abs_cos": {
+        "obs": 0.3051,
+        "null": 0.2277,
+        "z": 3.39,
+        "p_ge": 0.002997
+      },
+      "lolo_pc1_var_explained": 0.1996,
+      "lolo_pc12_var_explained": 0.3355,
+      "lolo_ar1_axis_heldout_phi": 0.2221
+    }
+  }
+}

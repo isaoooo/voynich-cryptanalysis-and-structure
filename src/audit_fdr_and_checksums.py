@@ -922,6 +922,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1052 = load("exp1052_bias_free_line_and_calibrated_para_word_clock_showdown.json")
     r1053 = load("exp1053_closed_code_40class_and_state_affix_triple_signature_showdown.json")
     r1054 = load("exp1054_currierB_herbalB_vs_balneo_interruption_and_gap_anatomy.json")
+    r1055 = load("exp1055_stars_within_leaf_affix_trajectory_fft_and_subspace_alignment.json")
+    r1056 = load("exp1056_stars_within_leaf_ar1_vs_bifolium_mode_and_zodiac_axis_alignment.json")
+    r1057 = load("exp1057_stars_1line_word_clock_dial_and_slot_ablation.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2701,6 +2704,12 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1054_balneo_illus_gap_cross_para_flow_mw", "positive_claim", float(r1054["part_a_boundary_subtypes"]["Balneo"]["C86"]["IllusGap_Present"]["p_vs_bg"])),
         ("exp1054_herbalA_inline_gap_drop_mw", "positive_claim", float(r1054["part_b_within_line_gap_continuity"]["Herbal_A"]["p_mw"])),
         ("exp1054_balneo_inline_gap_null", "null_control", float(r1054["part_b_within_line_gap_continuity"]["Balneo"]["p_mw"])),
+        ("exp1055_stars_36affix_cross_leaf_subspace_perm", "positive_claim", float(r1055["part_b_cross_leaf_subspace_alignment"]["All_36_Affixes"]["pairwise_2d_subspace_overlap"]["p_ge"])),
+        ("exp1055_stars_pc1_fft_peak_vs_ar1_null", "null_control", float(r1055["part_a_pooled_fft_and_turns"]["pc1_fft_vs_ar1"]["max_peak_share"]["p_2s"])),
+        ("exp1056_r18_ar1_vs_bifolium_mode_perm", "positive_claim", float(r1056["spaces"]["Right_18"]["ar1_pc1_vs_bifolium_mode"]["perm_p_2s"])),
+        ("exp1056_r18_ar1_vs_zodiac_decl_perm", "positive_claim", float(r1056["spaces"]["Right_18"]["ar1_pc1_vs_zodiac_decl"]["perm_p_2s"])),
+        ("exp1056_l18_ar1_vs_zodiac_decl_null", "null_control", float(r1056["spaces"]["Left_18"]["ar1_pc1_vs_zodiac_decl"]["perm_p_2s"])),
+        ("exp1057_stars_pure_body_1line_clock_null", "null_control", float(r1057["grid"]["WithinPara_PureBody"]["C86"]["perm_p_less"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

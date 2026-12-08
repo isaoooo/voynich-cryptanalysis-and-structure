@@ -1,0 +1,201 @@
+{
+  "experiment": "Exp1056",
+  "title": "Direct Axis Alignment: Stars Within-Leaf AR(1) Axis vs Stars Bifolium Mode 1<->2 vs Zodiac 12-Month Solar Declination",
+  "spaces": {
+    "Combined_36": {
+      "ar1_pc1_vs_bifolium_mode": {
+        "cos": -0.1095,
+        "abs_cos": 0.1095,
+        "angle_deg": 83.7,
+        "pearson_r": -0.1095,
+        "pearson_p": 0.52488,
+        "spearman_rho": -0.1246,
+        "spearman_p": 0.4691,
+        "perm_p_2s": 0.51745
+      },
+      "ar1_pc2_vs_bifolium_mode": {
+        "cos": -0.4684,
+        "abs_cos": 0.4684,
+        "angle_deg": 62.1,
+        "pearson_r": -0.4684,
+        "pearson_p": 0.0039612,
+        "spearman_rho": -0.4095,
+        "spearman_p": 0.013128,
+        "perm_p_2s": 0.0030997
+      },
+      "within_pca1_vs_bifolium_mode": {
+        "cos": -0.0846,
+        "abs_cos": 0.0846,
+        "angle_deg": 85.1,
+        "pearson_r": -0.0846,
+        "pearson_p": 0.62379,
+        "spearman_rho": 0.0561,
+        "spearman_p": 0.74514,
+        "perm_p_2s": 0.62004
+      },
+      "ar1_pc1_vs_zodiac_decl": {
+        "cos": -0.2259,
+        "abs_cos": 0.2259,
+        "angle_deg": 76.9,
+        "pearson_r": -0.2259,
+        "pearson_p": 0.18521,
+        "spearman_rho": -0.3115,
+        "spearman_p": 0.064376,
+        "perm_p_2s": 0.19398
+      },
+      "ar1_pc2_vs_zodiac_decl": {
+        "cos": 0.4926,
+        "abs_cos": 0.4926,
+        "angle_deg": 60.5,
+        "pearson_r": 0.4927,
+        "pearson_p": 0.0022684,
+        "spearman_rho": 0.5229,
+        "spearman_p": 0.0010676,
+        "perm_p_2s": 0.0028997
+      },
+      "bifolium_mode_vs_zodiac_decl": {
+        "cos": -0.4643,
+        "abs_cos": 0.4643,
+        "angle_deg": 62.3,
+        "pearson_r": -0.4643,
+        "pearson_p": 0.0043381,
+        "spearman_rho": -0.3594,
+        "spearman_p": 0.031322,
+        "perm_p_2s": 0.0043996
+      },
+      "within_leaf_phi_on_mode_axis": 0.1572,
+      "within_leaf_phi_orthogonal_to_mode": 0.0841,
+      "within_leaf_var_share_on_mode_axis": 0.0592
+    },
+    "Left_18": {
+      "ar1_pc1_vs_bifolium_mode": {
+        "cos": -0.3259,
+        "abs_cos": 0.3259,
+        "angle_deg": 71.0,
+        "pearson_r": -0.3259,
+        "pearson_p": 0.18686,
+        "spearman_rho": -0.29,
+        "spearman_p": 0.24309,
+        "perm_p_2s": 0.18928
+      },
+      "ar1_pc2_vs_bifolium_mode": {
+        "cos": -0.1855,
+        "abs_cos": 0.1855,
+        "angle_deg": 79.3,
+        "pearson_r": -0.1855,
+        "pearson_p": 0.46124,
+        "spearman_rho": -0.1765,
+        "spearman_p": 0.48363,
+        "perm_p_2s": 0.45565
+      },
+      "within_pca1_vs_bifolium_mode": {
+        "cos": -0.4873,
+        "abs_cos": 0.4873,
+        "angle_deg": 60.8,
+        "pearson_r": -0.4873,
+        "pearson_p": 0.040268,
+        "spearman_rho": -0.3209,
+        "spearman_p": 0.19408,
+        "perm_p_2s": 0.031197
+      },
+      "ar1_pc1_vs_zodiac_decl": {
+        "cos": -0.0528,
+        "abs_cos": 0.0528,
+        "angle_deg": 87.0,
+        "pearson_r": -0.0529,
+        "pearson_p": 0.83495,
+        "spearman_rho": -0.2024,
+        "spearman_p": 0.42062,
+        "perm_p_2s": 0.83122
+      },
+      "ar1_pc2_vs_zodiac_decl": {
+        "cos": 0.1778,
+        "abs_cos": 0.1778,
+        "angle_deg": 79.8,
+        "pearson_r": 0.178,
+        "pearson_p": 0.47978,
+        "spearman_rho": 0.2303,
+        "spearman_p": 0.358,
+        "perm_p_2s": 0.47815
+      },
+      "bifolium_mode_vs_zodiac_decl": {
+        "cos": -0.3914,
+        "abs_cos": 0.3914,
+        "angle_deg": 67.0,
+        "pearson_r": -0.3918,
+        "pearson_p": 0.10783,
+        "spearman_rho": -0.2974,
+        "spearman_p": 0.23076,
+        "perm_p_2s": 0.10769
+      },
+      "within_leaf_phi_on_mode_axis": 0.0564,
+      "within_leaf_phi_orthogonal_to_mode": 0.1146,
+      "within_leaf_var_share_on_mode_axis": 0.1093
+    },
+    "Right_18": {
+      "ar1_pc1_vs_bifolium_mode": {
+        "cos": -0.6932,
+        "abs_cos": 0.6932,
+        "angle_deg": 46.1,
+        "pearson_r": -0.6932,
+        "pearson_p": 0.0014233,
+        "spearman_rho": -0.5624,
+        "spearman_p": 0.015111,
+        "perm_p_2s": 0.0017998
+      },
+      "ar1_pc2_vs_bifolium_mode": {
+        "cos": 0.1107,
+        "abs_cos": 0.1107,
+        "angle_deg": 83.6,
+        "pearson_r": 0.1107,
+        "pearson_p": 0.66196,
+        "spearman_rho": 0.3787,
+        "spearman_p": 0.12116,
+        "perm_p_2s": 0.65733
+      },
+      "within_pca1_vs_bifolium_mode": {
+        "cos": 0.4006,
+        "abs_cos": 0.4006,
+        "angle_deg": 66.4,
+        "pearson_r": 0.4006,
+        "pearson_p": 0.099454,
+        "spearman_rho": -0.0795,
+        "spearman_p": 0.75396,
+        "perm_p_2s": 0.14539
+      },
+      "ar1_pc1_vs_zodiac_decl": {
+        "cos": 0.6603,
+        "abs_cos": 0.6603,
+        "angle_deg": 48.7,
+        "pearson_r": 0.6605,
+        "pearson_p": 0.0028506,
+        "spearman_rho": 0.5108,
+        "spearman_p": 0.03028,
+        "perm_p_2s": 0.0019998
+      },
+      "ar1_pc2_vs_zodiac_decl": {
+        "cos": -0.1221,
+        "abs_cos": 0.1221,
+        "angle_deg": 83.0,
+        "pearson_r": -0.1222,
+        "pearson_p": 0.62913,
+        "spearman_rho": -0.1373,
+        "spearman_p": 0.58706,
+        "perm_p_2s": 0.62304
+      },
+      "bifolium_mode_vs_zodiac_decl": {
+        "cos": -0.547,
+        "abs_cos": 0.547,
+        "angle_deg": 56.8,
+        "pearson_r": -0.5471,
+        "pearson_p": 0.018776,
+        "spearman_rho": -0.387,
+        "spearman_p": 0.11261,
+        "perm_p_2s": 0.019498
+      },
+      "within_leaf_phi_on_mode_axis": 0.1596,
+      "within_leaf_phi_orthogonal_to_mode": 0.0563,
+      "within_leaf_var_share_on_mode_axis": 0.1091
+    }
+  }
+}

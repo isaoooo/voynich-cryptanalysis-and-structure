@@ -1070,6 +1070,9 @@ from exp1051_currier_ab_illustration_break_control_and_herbalA_lag2_paradox impo
 from exp1052_bias_free_line_and_calibrated_para_word_clock_showdown import run_exp1052
 from exp1053_closed_code_40class_and_state_affix_triple_signature_showdown import run_exp1053
 from exp1054_currierB_herbalB_vs_balneo_interruption_and_gap_anatomy import run_exp1054
+from exp1055_stars_within_leaf_affix_trajectory_fft_and_subspace_alignment import run_exp1055
+from exp1056_stars_within_leaf_ar1_vs_bifolium_mode_and_zodiac_axis_alignment import run_exp1056
+from exp1057_stars_1line_word_clock_dial_and_slot_ablation import run_exp1057
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2151,6 +2154,9 @@ def main():
     r1052 = run_exp1052()
     r1053 = run_exp1053()
     r1054 = run_exp1054()
+    r1055 = run_exp1055()
+    r1056 = run_exp1056()
+    r1057 = run_exp1057()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3415,6 +3421,9 @@ def main():
             "exp1052_celsus_calibrated_sec_p": r1052["part_a_para_clock_calibrated"]["Latin_Celsus_StarsLen"]["section_demean"]["perm_p_less"],
             "exp1053_celsus_state_affix_cv_z": r1053["systems"]["Celsus_M3_RandHash40_StateAffix"]["affix_jump_test"]["step_cv_z"],
             "exp1054_balneo_gap_para_p": r1054["part_a_boundary_subtypes"]["Balneo"]["C86"]["IllusGap_Present"]["p_vs_bg"],
+            "exp1055_36affix_2d_subspace_z": r1055["part_b_cross_leaf_subspace_alignment"]["All_36_Affixes"]["pairwise_2d_subspace_overlap"]["z"],
+            "exp1056_r18_ar1_vs_zodiac_cos": r1056["spaces"]["Right_18"]["ar1_pc1_vs_zodiac_decl"]["abs_cos"],
+            "exp1057_pure_body_c86_p": r1057["grid"]["WithinPara_PureBody"]["C86"]["perm_p_less"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
