@@ -1,0 +1,529 @@
+{
+  "experiment": "Exp1080",
+  "title": "Zodiac Summer/Winter Label Vocabulary Transfer to Currier B Body Text & Pharma Labels (Exact Raw Word vs Peeled Stem vs Content Stem)",
+  "zodiac_label_counts": {
+    "summer_tokens": 191,
+    "winter_tokens": 153,
+    "summer_raw_types": 164,
+    "winter_raw_types": 133,
+    "summer_stem_types": 118,
+    "winter_stem_types": 89,
+    "pharma_label_tokens": 241
+  },
+  "part_a_zodiac_to_currierB": {
+    "raw_word": {
+      "Stars_Q20": {
+        "n_folios": 23,
+        "n_sum_folios": 12,
+        "n_win_folios": 11,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            329,
+            273
+          ],
+          [
+            256,
+            295
+          ]
+        ],
+        "odds_ratio": 1.389,
+        "p_fisher_gt": 0.0032557,
+        "folio_excl_bias_r": 0.5994,
+        "p_folio_perm_excl_bias": 0.0027994,
+        "folio_mean_zlodds_r": 0.5944,
+        "p_folio_perm_zlodds": 0.0025995,
+        "n_shared_types_ge3": 66,
+        "type_lodds_spearman_rho": 0.1585,
+        "type_lodds_spearman_p": 0.20359
+      },
+      "Herbal_B": {
+        "n_folios": 32,
+        "n_sum_folios": 16,
+        "n_win_folios": 16,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            132,
+            112
+          ],
+          [
+            124,
+            157
+          ]
+        ],
+        "odds_ratio": 1.492,
+        "p_fisher_gt": 0.01415,
+        "folio_excl_bias_r": 0.3127,
+        "p_folio_perm_excl_bias": 0.039192,
+        "folio_mean_zlodds_r": 0.2661,
+        "p_folio_perm_zlodds": 0.070386,
+        "n_shared_types_ge3": 46,
+        "type_lodds_spearman_rho": 0.2625,
+        "type_lodds_spearman_p": 0.077996
+      },
+      "Balneo_Q13": {
+        "n_folios": 19,
+        "n_sum_folios": 10,
+        "n_win_folios": 9,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            164,
+            124
+          ],
+          [
+            152,
+            155
+          ]
+        ],
+        "odds_ratio": 1.349,
+        "p_fisher_gt": 0.041449,
+        "folio_excl_bias_r": 0.2926,
+        "p_folio_perm_excl_bias": 0.11118,
+        "folio_mean_zlodds_r": 0.2217,
+        "p_folio_perm_zlodds": 0.17576,
+        "n_shared_types_ge3": 45,
+        "type_lodds_spearman_rho": 0.0659,
+        "type_lodds_spearman_p": 0.66717
+      },
+      "CurrierB_Pooled": {
+        "n_folios": 74,
+        "n_sum_folios": 37,
+        "n_win_folios": 37,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            617,
+            517
+          ],
+          [
+            506,
+            633
+          ]
+        ],
+        "odds_ratio": 1.493,
+        "p_fisher_gt": 1.1669e-06,
+        "folio_excl_bias_r": 0.2939,
+        "p_folio_perm_excl_bias": 0.0059988,
+        "folio_mean_zlodds_r": 0.2479,
+        "p_folio_perm_zlodds": 0.018196,
+        "n_shared_types_ge3": 79,
+        "type_lodds_spearman_rho": 0.0492,
+        "type_lodds_spearman_p": 0.66664
+      }
+    },
+    "peeled_stem": {
+      "Stars_Q20": {
+        "n_folios": 23,
+        "n_sum_folios": 12,
+        "n_win_folios": 11,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            560,
+            418
+          ],
+          [
+            824,
+            900
+          ]
+        ],
+        "odds_ratio": 1.463,
+        "p_fisher_gt": 1.3295e-06,
+        "folio_excl_bias_r": 0.6954,
+        "p_folio_perm_excl_bias": 0.00019996,
+        "folio_mean_zlodds_r": 0.8773,
+        "p_folio_perm_zlodds": 0.00019996,
+        "n_shared_types_ge3": 70,
+        "type_lodds_spearman_rho": 0.311,
+        "type_lodds_spearman_p": 0.0087826
+      },
+      "Herbal_B": {
+        "n_folios": 32,
+        "n_sum_folios": 16,
+        "n_win_folios": 16,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            148,
+            218
+          ],
+          [
+            324,
+            396
+          ]
+        ],
+        "odds_ratio": 0.83,
+        "p_fisher_gt": 0.93319,
+        "folio_excl_bias_r": -0.0559,
+        "p_folio_perm_excl_bias": 0.61768,
+        "folio_mean_zlodds_r": 0.4671,
+        "p_folio_perm_zlodds": 0.0069986,
+        "n_shared_types_ge3": 49,
+        "type_lodds_spearman_rho": 0.034,
+        "type_lodds_spearman_p": 0.81683
+      },
+      "Balneo_Q13": {
+        "n_folios": 19,
+        "n_sum_folios": 10,
+        "n_win_folios": 9,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            290,
+            240
+          ],
+          [
+            572,
+            542
+          ]
+        ],
+        "odds_ratio": 1.145,
+        "p_fisher_gt": 0.11003,
+        "folio_excl_bias_r": 0.4068,
+        "p_folio_perm_excl_bias": 0.039592,
+        "folio_mean_zlodds_r": 0.7129,
+        "p_folio_perm_zlodds": 0.00019996,
+        "n_shared_types_ge3": 37,
+        "type_lodds_spearman_rho": 0.1706,
+        "type_lodds_spearman_p": 0.31273
+      },
+      "CurrierB_Pooled": {
+        "n_folios": 74,
+        "n_sum_folios": 37,
+        "n_win_folios": 37,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            998,
+            876
+          ],
+          [
+            1649,
+            1909
+          ]
+        ],
+        "odds_ratio": 1.319,
+        "p_fisher_gt": 7.3692e-07,
+        "folio_excl_bias_r": 0.256,
+        "p_folio_perm_excl_bias": 0.016197,
+        "folio_mean_zlodds_r": 0.4581,
+        "p_folio_perm_zlodds": 0.00039992,
+        "n_shared_types_ge3": 84,
+        "type_lodds_spearman_rho": 0.0719,
+        "type_lodds_spearman_p": 0.51554
+      }
+    },
+    "peeled_stem_content_no_top20": {
+      "Stars_Q20": {
+        "n_folios": 23,
+        "n_sum_folios": 12,
+        "n_win_folios": 11,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            218,
+            135
+          ],
+          [
+            229,
+            287
+          ]
+        ],
+        "odds_ratio": 2.024,
+        "p_fisher_gt": 3.1691e-07,
+        "folio_excl_bias_r": 0.6593,
+        "p_folio_perm_excl_bias": 0.00039992,
+        "folio_mean_zlodds_r": 0.4428,
+        "p_folio_perm_zlodds": 0.015797,
+        "n_shared_types_ge3": 54,
+        "type_lodds_spearman_rho": 0.2995,
+        "type_lodds_spearman_p": 0.027799
+      },
+      "Herbal_B": {
+        "n_folios": 32,
+        "n_sum_folios": 16,
+        "n_win_folios": 16,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            53,
+            51
+          ],
+          [
+            59,
+            102
+          ]
+        ],
+        "odds_ratio": 1.797,
+        "p_fisher_gt": 0.014844,
+        "folio_excl_bias_r": 0.6586,
+        "p_folio_perm_excl_bias": 0.00019996,
+        "folio_mean_zlodds_r": 0.5674,
+        "p_folio_perm_zlodds": 0.00059988,
+        "n_shared_types_ge3": 33,
+        "type_lodds_spearman_rho": 0.005,
+        "type_lodds_spearman_p": 0.9781
+      },
+      "Balneo_Q13": {
+        "n_folios": 19,
+        "n_sum_folios": 10,
+        "n_win_folios": 9,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            59,
+            49
+          ],
+          [
+            81,
+            102
+          ]
+        ],
+        "odds_ratio": 1.516,
+        "p_fisher_gt": 0.056046,
+        "folio_excl_bias_r": 0.4971,
+        "p_folio_perm_excl_bias": 0.014597,
+        "folio_mean_zlodds_r": 0.5397,
+        "p_folio_perm_zlodds": 0.0057988,
+        "n_shared_types_ge3": 21,
+        "type_lodds_spearman_rho": 0.2458,
+        "type_lodds_spearman_p": 0.28276
+      },
+      "CurrierB_Pooled": {
+        "n_folios": 74,
+        "n_sum_folios": 37,
+        "n_win_folios": 37,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            358,
+            207
+          ],
+          [
+            408,
+            452
+          ]
+        ],
+        "odds_ratio": 1.916,
+        "p_fisher_gt": 2.2376e-09,
+        "folio_excl_bias_r": 0.5916,
+        "p_folio_perm_excl_bias": 0.00019996,
+        "folio_mean_zlodds_r": 0.4736,
+        "p_folio_perm_zlodds": 0.00019996,
+        "n_shared_types_ge3": 68,
+        "type_lodds_spearman_rho": 0.04,
+        "type_lodds_spearman_p": 0.74597
+      }
+    },
+    "consonant_skeleton_no_ae": {
+      "Stars_Q20": {
+        "n_folios": 23,
+        "n_sum_folios": 12,
+        "n_win_folios": 11,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            182,
+            120
+          ],
+          [
+            152,
+            124
+          ]
+        ],
+        "odds_ratio": 1.237,
+        "p_fisher_gt": 0.11936,
+        "folio_excl_bias_r": 0.2048,
+        "p_folio_perm_excl_bias": 0.17157,
+        "folio_mean_zlodds_r": 0.1237,
+        "p_folio_perm_zlodds": 0.28174,
+        "n_shared_types_ge3": 49,
+        "type_lodds_spearman_rho": 0.2381,
+        "type_lodds_spearman_p": 0.099442
+      },
+      "Herbal_B": {
+        "n_folios": 32,
+        "n_sum_folios": 16,
+        "n_win_folios": 16,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            22,
+            34
+          ],
+          [
+            53,
+            73
+          ]
+        ],
+        "odds_ratio": 0.891,
+        "p_fisher_gt": 0.69548,
+        "folio_excl_bias_r": 0.1566,
+        "p_folio_perm_excl_bias": 0.19876,
+        "folio_mean_zlodds_r": -0.051,
+        "p_folio_perm_zlodds": 0.61448,
+        "n_shared_types_ge3": 28,
+        "type_lodds_spearman_rho": -0.0632,
+        "type_lodds_spearman_p": 0.74922
+      },
+      "Balneo_Q13": {
+        "n_folios": 19,
+        "n_sum_folios": 10,
+        "n_win_folios": 9,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            98,
+            69
+          ],
+          [
+            86,
+            74
+          ]
+        ],
+        "odds_ratio": 1.222,
+        "p_fisher_gt": 0.21555,
+        "folio_excl_bias_r": 0.1405,
+        "p_folio_perm_excl_bias": 0.27854,
+        "folio_mean_zlodds_r": 0.1984,
+        "p_folio_perm_zlodds": 0.22036,
+        "n_shared_types_ge3": 24,
+        "type_lodds_spearman_rho": 0.2721,
+        "type_lodds_spearman_p": 0.19831
+      },
+      "CurrierB_Pooled": {
+        "n_folios": 74,
+        "n_sum_folios": 37,
+        "n_win_folios": 37,
+        "table_2x2_S_in_Sum_Win_vs_W_in_Sum_Win": [
+          [
+            285,
+            240
+          ],
+          [
+            283,
+            279
+          ]
+        ],
+        "odds_ratio": 1.171,
+        "p_fisher_gt": 0.10832,
+        "folio_excl_bias_r": 0.019,
+        "p_folio_perm_excl_bias": 0.44191,
+        "folio_mean_zlodds_r": -0.1485,
+        "p_folio_perm_zlodds": 0.90042,
+        "n_shared_types_ge3": 61,
+        "type_lodds_spearman_rho": 0.0258,
+        "type_lodds_spearman_p": 0.84367
+      }
+    }
+  },
+  "part_b_pharma_labels": {
+    "raw_word": {
+      "n_pharma_label_tokens": 241,
+      "n_pharma_label_types": 226,
+      "overlap_zod_summer_excl": "11/146",
+      "overlap_zod_winter_excl": "10/115",
+      "odds_ratio_summer_vs_winter": 0.856,
+      "p_fisher_2sided": 0.82005,
+      "currierB_folio_rate_vs_zodiac_axis": {
+        "Stars_Q20": {
+          "r": 0.5656,
+          "p_perm_2sided": 0.004799,
+          "mean_rate": 0.0962
+        },
+        "Herbal_B": {
+          "r": 0.6456,
+          "p_perm_2sided": 0.00039992,
+          "mean_rate": 0.1407
+        },
+        "Balneo_Q13": {
+          "r": 0.3059,
+          "p_perm_2sided": 0.19956,
+          "mean_rate": 0.0862
+        },
+        "CurrierB_Pooled": {
+          "r": 0.5703,
+          "p_perm_2sided": 0.00019996,
+          "mean_rate": 0.1129
+        }
+      }
+    },
+    "peeled_stem": {
+      "n_pharma_label_tokens": 241,
+      "n_pharma_label_types": 165,
+      "overlap_zod_summer_excl": "15/96",
+      "overlap_zod_winter_excl": "10/67",
+      "odds_ratio_summer_vs_winter": 1.056,
+      "p_fisher_2sided": 1.0,
+      "currierB_folio_rate_vs_zodiac_axis": {
+        "Stars_Q20": {
+          "r": -0.335,
+          "p_perm_2sided": 0.11398,
+          "mean_rate": 0.6663
+        },
+        "Herbal_B": {
+          "r": 0.4764,
+          "p_perm_2sided": 0.0059988,
+          "mean_rate": 0.6982
+        },
+        "Balneo_Q13": {
+          "r": 0.1317,
+          "p_perm_2sided": 0.60028,
+          "mean_rate": 0.7547
+        },
+        "CurrierB_Pooled": {
+          "r": -0.0959,
+          "p_perm_2sided": 0.41752,
+          "mean_rate": 0.7028
+        }
+      }
+    },
+    "peeled_stem_content_no_top20": {
+      "n_pharma_label_tokens": 182,
+      "n_pharma_label_types": 150,
+      "overlap_zod_summer_excl": "12/92",
+      "overlap_zod_winter_excl": "7/62",
+      "odds_ratio_summer_vs_winter": 1.179,
+      "p_fisher_2sided": 0.80749,
+      "currierB_folio_rate_vs_zodiac_axis": {
+        "Stars_Q20": {
+          "r": -0.1125,
+          "p_perm_2sided": 0.61888,
+          "mean_rate": 0.2131
+        },
+        "Herbal_B": {
+          "r": 0.2525,
+          "p_perm_2sided": 0.15797,
+          "mean_rate": 0.2574
+        },
+        "Balneo_Q13": {
+          "r": 0.4574,
+          "p_perm_2sided": 0.05019,
+          "mean_rate": 0.1923
+        },
+        "CurrierB_Pooled": {
+          "r": 0.2985,
+          "p_perm_2sided": 0.012198,
+          "mean_rate": 0.2269
+        }
+      }
+    },
+    "consonant_skeleton_no_ae": {
+      "n_pharma_label_tokens": 162,
+      "n_pharma_label_types": 125,
+      "overlap_zod_summer_excl": "9/70",
+      "overlap_zod_winter_excl": "5/36",
+      "odds_ratio_summer_vs_winter": 0.915,
+      "p_fisher_2sided": 1.0,
+      "currierB_folio_rate_vs_zodiac_axis": {
+        "Stars_Q20": {
+          "r": -0.3368,
+          "p_perm_2sided": 0.11598,
+          "mean_rate": 0.2774
+        },
+        "Herbal_B": {
+          "r": 0.0451,
+          "p_perm_2sided": 0.81344,
+          "mean_rate": 0.284
+        },
+        "Balneo_Q13": {
+          "r": -0.0344,
+          "p_perm_2sided": 0.89602,
+          "mean_rate": 0.2319
+        },
+        "CurrierB_Pooled": {
+          "r": 0.1369,
+          "p_perm_2sided": 0.25015,
+          "mean_rate": 0.2686
+        }
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1078,
+  "n_experiments_indexed": 1081,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -30153,6 +30153,109 @@
         },
         {
           "test_id": "exp1078_herbalA_shared_stem_interior_ratio_bif_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1079,
+      "exp_id": "Exp1079",
+      "script": "src/exp1079_stars_q20_marginal_star_image_detection_and_text_mode_audit.py",
+      "result_json": "results/exp1079_stars_q20_marginal_star_image_detection_and_text_mode_audit.json",
+      "figure": "Fig. 346",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Stars Q20 Marginal Star Image Detection (Red/Yellow/Unfilled, Size, Tail) & Text-Mode Alignment Audit",
+      "headline": "Exp1079 (Layer-4 Direct Image-to-Text Audit — Stars Q20 Marginal Star Detection & Mode Alignment) Uses local_data/pages_150dpi/ (p184.jpg..p206.jpg = f103r..f116r, 23 Q20 folios, verified by Beinecke",
+      "fdr_tests": [
+        {
+          "test_id": "exp1079_q20_marginal_star_3class_r18_sw_kruskal_null",
+          "role": "null_control",
+          "raw_p": 0.41725,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1079_q20_marginal_star_b5_red_rate_null",
+          "role": "null_control",
+          "raw_p": 0.25063,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1080,
+      "exp_id": "Exp1080",
+      "script": "src/exp1080_zodiac_summer_winter_stem_and_raw_vocab_transfer_to_currierB_and_pharma.py",
+      "result_json": "results/exp1080_zodiac_summer_winter_stem_and_raw_vocab_transfer_to_currierB_and_pharma.json",
+      "figure": "Fig. 346",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Zodiac Summer/Winter Label Vocabulary Transfer to Currier B Body Text & Pharma Labels (Exact Raw Word vs Peeled Stem vs Content Stem)",
+      "headline": "Exp1080 (Layer-4 Direct Content Test — Zodiac Summer/Winter Label Vocabulary Transfer to Currier B Body Text [Stars Q20, Herbal-B, Balneo Q13] & Pharma Labels at Both Exact Raw-Word and Peeled-Stem Levels)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1080_zodiac_to_currierB_content_stem_fisher",
+          "role": "positive_claim",
+          "raw_p": 2.2376e-09,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1080_zodiac_to_currierB_content_stem_folio_perm",
+          "role": "positive_claim",
+          "raw_p": 0.00019996,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1080_zodiac_to_currierB_no_ae_skeleton_null",
+          "role": "null_control",
+          "raw_p": 0.44191,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1081,
+      "exp_id": "Exp1081",
+      "script": "src/exp1081_herbalA_scribe1_raw_image_ink_pigment_layout_4p_lock_and_prefix_audit.py",
+      "result_json": "results/exp1081_herbalA_scribe1_raw_image_ink_pigment_layout_4p_lock_and_prefix_audit.json",
+      "figure": "Fig. 346",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Herbal-A Scribe-1 Raw Image Physical Production Features (Ink/Pigment/Layout/Parchment): 4-Page Bifolium Lock & Independence from Left-18 Prefix Lock",
+      "headline": "Exp1081 (Layer-4 Direct Raw Image x Physical Production Unit Audit — Herbal-A Scribe-1 95 Folios) Extracts 12 physical production features directly from local_data/pages_150dpi/ raw 150dpi RGB",
+      "fdr_tests": [
+        {
+          "test_id": "exp1081_herbalA_raw_ink_luminance_4p_bif_lock",
+          "role": "positive_claim",
+          "raw_p": 0.0014993,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1081_herbalA_ink_warmth_vs_left18_within_quire",
+          "role": "positive_claim",
+          "raw_p": 2.9483e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1081_herbalA_post_ink3d_resid_left18_4p_lock",
           "role": "positive_claim",
           "raw_p": 0.00049975,
           "survives_fdr_005": true

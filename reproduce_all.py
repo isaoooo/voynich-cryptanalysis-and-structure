@@ -1094,6 +1094,9 @@ from exp1075_stars_post_36affix_residual_stems_localization_vs_celsus_and_rare_m
 from exp1076_codex_wide_rare_c2_c35_single_leaf_burstiness_raw_vs_stem_and_controls import run_exp1076
 from exp1077_stars_q20_b5_discordant_sheet_and_rv_boundary_ar1_vs_leaf_anchor import run_exp1077
 from exp1078_herbalA_cho_null_vs_y_da_prefix_stem_binding_slot_and_interior_lock import run_exp1078
+from exp1079_stars_q20_marginal_star_image_detection_and_text_mode_audit import run_exp1079
+from exp1080_zodiac_summer_winter_stem_and_raw_vocab_transfer_to_currierB_and_pharma import run_exp1080
+from exp1081_herbalA_scribe1_raw_image_ink_pigment_layout_4p_lock_and_prefix_audit import run_exp1081
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2199,6 +2202,9 @@ def main():
     r1076 = run_exp1076()
     r1077 = run_exp1077()
     r1078 = run_exp1078()
+    r1079 = run_exp1079()
+    r1080 = run_exp1080()
+    r1081 = run_exp1081()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3487,6 +3493,9 @@ def main():
             "exp1076_stars_raw_c2_enrichment": r1076["ms408_sections"]["Stars_Q20"]["raw_word_full"]["c2_same_leaf_enrichment"],
             "exp1077_q20_all86d_2p_bound_gt_dist_p": r1077["part_a_boundary_ar1_vs_leaf_anchor"]["All_86D"]["p_exact_signflip_2p_boundary_gt_distant"],
             "exp1078_herbalA_shared_stem_int_bif_pct": r1078["part_b_slot_and_allomorphy"]["shared_stem_interior_ratio_vd"]["pct_within_quire_between_bifolium"],
+            "exp1079_q20_stars_matched_pct": r1079.get("detection_summary", {}).get("match_rate"),
+            "exp1080_zod_curB_no_ae_or": r1080["part_a_zodiac_to_currierB"]["consonant_skeleton_no_ae"]["CurrierB_Pooled"]["odds_ratio"],
+            "exp1081_herbalA_ink_darkness_bif_pct": r1081.get("part_a_physical_feature_4p_locks", {}).get("ink_luminance_drop", {}).get("bif_in_q_pct"),
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

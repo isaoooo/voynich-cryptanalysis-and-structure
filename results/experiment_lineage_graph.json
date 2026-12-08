@@ -1,19 +1,19 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1078,
-  "n_edges": 1623,
+  "n_nodes": 1081,
+  "n_edges": 1628,
   "status_counts": {
     "refuted": 48,
-    "supported": 926,
+    "supported": 929,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1254,
+    "derived_from": 1258,
     "refutes": 23,
     "synthesizes": 284,
-    "narrows": 62
+    "narrows": 63
   },
   "theme_labels_ja": {
     "A_Cipher_and_Language": "テーマA：暗号・言語の正体",
@@ -36272,6 +36272,11 @@
           "exp_id": "Exp1061",
           "exp_num": 1061,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1080",
+          "exp_num": 1080,
+          "relation": "derived_from"
         }
       ]
     },
@@ -36306,6 +36311,11 @@
           "exp_id": "Exp1066",
           "exp_num": 1066,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1080",
+          "exp_num": 1080,
+          "relation": "narrows"
         }
       ]
     },
@@ -36689,6 +36699,11 @@
           "exp_id": "Exp1078",
           "exp_num": 1078,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1081",
+          "exp_num": 1081,
+          "relation": "derived_from"
         }
       ]
     },
@@ -36798,7 +36813,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1079",
+          "exp_num": 1079,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1078",
@@ -36819,6 +36840,95 @@
         {
           "exp_id": "Exp1073",
           "exp_num": 1073,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1081",
+          "exp_num": 1081,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1079",
+      "exp_num": 1079,
+      "title": "Stars Q20 Marginal Star Image Detection (Red/Yellow/Unfilled, Size, Tail) & Text-Mode Alignment Audit",
+      "headline": "Exp1079 (Layer-4 Direct Image-to-Text Audit — Stars Q20 Marginal Star Detection & Mode Alignment) Uses local_data/pages_150dpi/ (p184.jpg..p206.jpg = f103r..f116r, 23 Q20 folios, verified by Beinecke",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 346",
+      "script": "src/exp1079_stars_q20_marginal_star_image_detection_and_text_mode_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1077",
+          "exp_num": 1077,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1080",
+      "exp_num": 1080,
+      "title": "Zodiac Summer/Winter Label Vocabulary Transfer to Currier B Body Text & Pharma Labels (Exact Raw Word vs Peeled Stem vs Content Stem)",
+      "headline": "Exp1080 (Layer-4 Direct Content Test — Zodiac Summer/Winter Label Vocabulary Transfer to Currier B Body Text [Stars Q20, Herbal-B, Balneo Q13] & Pharma Labels at Both Exact Raw-Word and Peeled-Stem Levels)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 346",
+      "script": "src/exp1080_zodiac_summer_winter_stem_and_raw_vocab_transfer_to_currierB_and_pharma.py",
+      "parents": [
+        {
+          "exp_id": "Exp1060",
+          "exp_num": 1060,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1061",
+          "exp_num": 1061,
+          "relation": "narrows"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1081",
+      "exp_num": 1081,
+      "title": "Herbal-A Scribe-1 Raw Image Physical Production Features (Ink/Pigment/Layout/Parchment): 4-Page Bifolium Lock & Independence from Left-18 Prefix Lock",
+      "headline": "Exp1081 (Layer-4 Direct Raw Image x Physical Production Unit Audit — Herbal-A Scribe-1 95 Folios) Extracts 12 physical production features directly from local_data/pages_150dpi/ raw 150dpi RGB",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 346",
+      "script": "src/exp1081_herbalA_scribe1_raw_image_ink_pigment_layout_4p_lock_and_prefix_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1073",
+          "exp_num": 1073,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1078",
+          "exp_num": 1078,
           "relation": "derived_from"
         }
       ],
@@ -51281,6 +51391,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1060",
+      "target": "Exp1080",
+      "source_num": 1060,
+      "target_num": 1080,
+      "relation": "derived_from",
+      "note": "Cited in Exp1080 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1061",
       "target": "Exp1064",
       "source_num": 1061,
@@ -51296,6 +51415,15 @@
       "target_num": 1066,
       "relation": "derived_from",
       "note": "[Herbal-A Orthogonal Right-18 Mode, Pharma Transfer & Visual/Quire Audit] Scribe-1 Herbal-A (n=95) K=2 mode is 99.1% Right-18 (AUROC=0.991, |r|=0.962 p=2.3e-16: <NULL> vs -in/-iin/-hy/-y), EXACTLY ORTHOGONAL (83-88.5 deg, p=0.55..0.92) to all Currier B axes; Pharma transfer NULL (|r|=0.011, AR1 p=0.222); 16D botanical visuals 0/16 BH-FDR NULL (min q=0.136), while Quire structure is significant (KW p=9.4e-3)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1061",
+      "target": "Exp1080",
+      "source_num": 1061,
+      "target_num": 1080,
+      "relation": "narrows",
+      "note": "[Zodiac Summer/Winter Stem & Raw Vocab Transfer to Currier B & Pharma] Zodiac Summer vs Winter @L labels transfer strongly into Currier B Summer vs Winter body prose at Raw Word (OR=1.49 p=1.17e-6) and Content Stem (-Top20: OR=1.92 p=2.24e-9, folio perm r=+0.592 p=0.0002; Stars OR=2.02), yet COLLAPSE COMPLETELY TO NULL once stem-internal a/e vowels are stripped (No-a/e Consonant Skeleton: Pooled OR=1.17 p=0.108 NS, r=+0.019 p=0.442 NS; Stars/Herbal-B/Balneo all NS), proving the Zodiac<->Currier B link is 100% word-wide a/e+suffix mode, not shared seasonal roots",
       "evidence_source": "curated"
     },
     {
@@ -51416,6 +51544,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1073",
+      "target": "Exp1081",
+      "source_num": 1073,
+      "target_num": 1081,
+      "relation": "derived_from",
+      "note": "Cited in Exp1081 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1074",
       "target": "Exp1077",
       "source_num": 1074,
@@ -51431,6 +51568,24 @@
       "target_num": 1076,
       "relation": "derived_from",
       "note": "[Codex-Wide Raw vs Stem c=2 & c=3..5 Rare Burstiness (100x CI & Controls)] Refines Exp1075: on zero-stripping Raw surface words, MS 408 Stars c=2 single-leaf exclusivity is 16.5% (1.80x null; sameP=2.44x, diffP=1.76x), NOT 0.82x (which was specific to peeled stems); all 5 MS 408 sections sit in a moderate 1.25x-2.60x band (Balneo 1.25x, Herbal-B 1.58x, Pharma-A 1.64x, Stars 1.80x, Herbal-A 2.60x), cleanly above Greshko Naibbe (0.90x), matching Old Italian (1.41x, Fisher p=0.926), and far below Celsus (3.29x, 100x match 3.26x [3.12,3.41], Fisher p=1.36e-6), Ancient Greek (3.73x), Classical Chinese (4.09x) & Timm-Schinner Self-Citation (6.65x, sameP 73.92x)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1077",
+      "target": "Exp1079",
+      "source_num": 1077,
+      "target_num": 1079,
+      "relation": "derived_from",
+      "note": "[Stars Q20 Marginal Star Raw-Image Detection & Text-Mode Audit] 1D vertical peak detection on 23 Q20 150dpi scans (p184..p206) matches 273/285 (95.8%) IVTFF paragraphs (RED=57, YELLOW=57, UNFILLED=159); 0/22 star-feature x text-mode pairs survive within-leaf 5,000x permutation BH-FDR<0.05 (R18 Summer-Winter KW H=1.75 p=0.417 NS; B5 sheet RED 27.5% vs 19.4% p=0.251 NS)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1078",
+      "target": "Exp1081",
+      "source_num": 1078,
+      "target_num": 1081,
+      "relation": "derived_from",
+      "note": "[Herbal-A Scribe-1 Raw-Image Physical Production Audit] Extracting 12 ink/pigment/layout/parchment features from 87/95 Scribe-1 Herbal-A 150dpi scans proves iron-gall writing ink darkness itself locks at 4p bifolium level (Bif-in-Q=84.8%, Conj_r=+0.679, p=0.0015, q_BH=0.018), and ALL 3 ink features correlate within-quire with Left-18 PC1 (warmth r_wq=+0.432 q=0.0004, hue r_wq=+0.359 q=0.0038, darkness r_wq=-0.320 q=0.0101) while 0/9 pigment/layout/parchment features survive; Ink_3D explains R^2=20.1% of L18 PC1, and post-Ink3D residual still locks at 81.6% (p=0.0005)",
       "evidence_source": "curated"
     }
   ]

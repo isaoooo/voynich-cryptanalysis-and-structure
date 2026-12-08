@@ -946,6 +946,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1076 = load("exp1076_codex_wide_rare_c2_c35_single_leaf_burstiness_raw_vs_stem_and_controls.json")
     r1077 = load("exp1077_stars_q20_b5_discordant_sheet_and_rv_boundary_ar1_vs_leaf_anchor.json")
     r1078 = load("exp1078_herbalA_cho_null_vs_y_da_prefix_stem_binding_slot_and_interior_lock.json")
+    r1079 = load("exp1079_stars_q20_marginal_star_image_detection_and_text_mode_audit.json")
+    r1080 = load("exp1080_zodiac_summer_winter_stem_and_raw_vocab_transfer_to_currierB_and_pharma.json")
+    r1081 = load("exp1081_herbalA_scribe1_raw_image_ink_pigment_layout_4p_lock_and_prefix_audit.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2792,6 +2795,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1078_herbalA_no_p0_w0_interior_pc1_bif_perm", "positive_claim", float(r1078["part_a_interior_lock_regimes"]["No_P0_No_W0_Interior"]["pc1_vd_post_5conf"]["within_quire_bifolium_perm_p"])),
         ("exp1078_herbalA_strict_interior_cho_bif_perm", "positive_claim", float(r1078["part_a_interior_lock_regimes"]["Strict_Interior_No_Wlast"]["key_4_prefixes_post_5conf"]["cho"]["p_bif_in_q"])),
         ("exp1078_herbalA_shared_stem_interior_ratio_bif_perm", "positive_claim", float(r1078["part_b_slot_and_allomorphy"]["shared_stem_interior_ratio_vd"]["within_quire_bifolium_perm_p"])),
+        ("exp1079_q20_marginal_star_3class_r18_sw_kruskal_null", "null_control", float(r1079["kruskal_3class"]["r18_sw"]["p"])),
+        ("exp1079_q20_marginal_star_b5_red_rate_null", "null_control", float(r1079["b5_sheet_audit"]["p_fisher_red"])),
+        ("exp1080_zodiac_to_currierB_content_stem_fisher", "positive_claim", float(r1080["part_a_zodiac_to_currierB"]["peeled_stem_content_no_top20"]["CurrierB_Pooled"]["p_fisher_gt"])),
+        ("exp1080_zodiac_to_currierB_content_stem_folio_perm", "positive_claim", float(r1080["part_a_zodiac_to_currierB"]["peeled_stem_content_no_top20"]["CurrierB_Pooled"]["p_folio_perm_excl_bias"])),
+        ("exp1080_zodiac_to_currierB_no_ae_skeleton_null", "null_control", float(r1080["part_a_zodiac_to_currierB"]["consonant_skeleton_no_ae"]["CurrierB_Pooled"]["p_folio_perm_excl_bias"])),
+        ("exp1081_herbalA_raw_ink_luminance_4p_bif_lock", "positive_claim", float(r1081["part_a_physical_feature_4p_locks"]["ink_luminance_drop"]["p_perm"])),
+        ("exp1081_herbalA_ink_warmth_vs_left18_within_quire", "positive_claim", float(next(c["p_within_quire"] for c in r1081["part_b_left18_vs_physical_corrs"] if c["feature"] == "ink_warmth_rb"))),
+        ("exp1081_herbalA_post_ink3d_resid_left18_4p_lock", "positive_claim", float(r1081["part_c_post_physical_residual_4p_lock"]["Ink_3D"]["post_resid_p_perm"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

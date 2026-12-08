@@ -30163,6 +30163,97 @@ def build_fig345_exp1076_1078(r1076: dict, r1077: dict, r1078: dict) -> str:
     lines.append("</svg>")
     return "\n".join(lines) + "\n"
 
+
+
+def build_fig346_exp1079_1081(r1079: dict, r1080: dict, r1081: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(w, h, "Fig. 346 — Exp1079-Exp1081: Q20 Marginal Stars Null, Zodiac No-a/e Collapse, and Herbal-A 4p Ink-Batch Lock")
+    lines.append('  <text x="28" y="34" class="title">Fig. 346 — Q20 Marginal Stars Null (Exp1079), Zodiac No-a/e Collapse (Exp1080) &amp; Herbal-A 4p Ink Lock (Exp1081)</text>')
+    lines.append('  <text x="28" y="53" class="note">Direct raw-image &amp; Layer-4 content audits: 273/285 Q20 stars, Zodiac-&gt;Currier B vowel/skeleton split, and 87 Herbal-A Scribe-1 RGB scans.</text>')
+
+    # Panel A: Exp1079 Q20 Marginal Star Detection & 0/22 BH-FDR Null
+    lines.append('  <rect x="24" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="38" y="92" class="subtitle">A. Q20 Marginal Stars (Exp1079)</text>')
+    ds = r1079["detection_summary"]
+    lines.append(f'  <text x="38" y="112" class="note">Matched: {ds["n_matched_paras"]}/{ds["n_ivtff_paras_total"]} ({ds["match_rate"]*100:.1f}%) across 23 folios</text>')
+    lines.append(f'  <text x="38" y="128" class="note">Classes: RED={ds["matched_class_counts"].get("RED",0)}, YEL={ds["matched_class_counts"].get("YELLOW",0)}, UNF={ds["matched_class_counts"].get("UNFILLED",0)}</text>')
+    # Top 6 within-leaf |r| bars (all BH-FDR NS)
+    tests = sorted(r1079["within_leaf_perm_tests"], key=lambda z: z["p_within_leaf_perm"])[:6]
+    ax0 = 158.0
+    for idx, t in enumerate(tests):
+        yc = 165 + idx * 38
+        lbl = f"{t['star_feature'][:10]} x {t['text_target'][:7]}"
+        rv = abs(t["r_within_leaf"])
+        bw = max(rv * 280.0, 4.0)
+        lines.append(f'  <text x="{ax0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.5px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 7}" width="{bw:.1f}" height="14" rx="2.5" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{ax0 + bw + 5:.1f}" y="{yc + 4}" class="val" style="font-size:9.3px">{t["r_within_leaf"]:+.3f} (q={t["q_bh_within_leaf"]:.2f})</text>')
+    lines.append('  <rect x="38" y="400" width="258" height="68" rx="6" fill="#fef2f2" stroke="#fecaca"/>')
+    lines.append('  <text x="48" y="420" class="badge" style="fill:#991b1b">Within-Leaf BH-FDR &lt; 0.05: 0 / 22</text>')
+    lines.append('  <text x="48" y="438" class="note">R18 Summer-Winter KW p=0.417 (NULL)</text>')
+    lines.append('  <text x="48" y="454" class="note">B5 sheet RED rate: 27.5% vs 19.4% (p=0.25)</text>')
+
+    # Panel B: Exp1080 Zodiac Summer/Winter -> Currier B Pooled OR & Folio r across 4 levels
+    lines.append('  <rect x="322" y="68" width="286" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="336" y="92" class="subtitle">B. Zodiac -&gt; Currier B Vocab (Exp1080)</text>')
+    lines.append('  <text x="336" y="112" class="note">Summer vs Winter @L labels -&gt; Currier B pooled</text>')
+    pa = r1080["part_a_zodiac_to_currierB"]
+    lvls = [
+        ("Raw Surface Word", pa["raw_word"]["CurrierB_Pooled"], "#2563eb"),
+        ("Peeled Stem (All)", pa["peeled_stem"]["CurrierB_Pooled"], "#0ea5e9"),
+        ("Content Stem (-T20)", pa["peeled_stem_content_no_top20"]["CurrierB_Pooled"], "#059669"),
+        ("No-a/e Skeleton", pa["consonant_skeleton_no_ae"]["CurrierB_Pooled"], "#dc2626"),
+    ]
+    bx0 = 442.0
+    for idx, (lbl, rec, col) in enumerate(lvls):
+        yc = 158 + idx * 54
+        orv = rec["odds_ratio"] or 1.0
+        bw = max((orv - 0.8) * 105.0, 6.0)
+        lines.append(f'  <text x="{bx0 - 6:.1f}" y="{yc}" text-anchor="end" class="axis" style="font-size:9.8px;font-weight:600">{escape(lbl)}</text>')
+        lines.append(f'  <text x="{bx0 - 6:.1f}" y="{yc + 13}" text-anchor="end" class="axis" style="font-size:8.8px">fol r={rec["folio_excl_bias_r"]:+.3f}</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 9}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        p_s = f"p={rec['p_fisher_gt']:.1e}" if rec['p_fisher_gt'] < 0.01 else f"p={rec['p_fisher_gt']:.2f} NS"
+        lines.append(f'  <text x="{bx0 + bw + 5:.1f}" y="{yc + 3}" class="val" style="font-size:9.3px">OR={orv:.2f} ({p_s})</text>')
+    lines.append('  <rect x="336" y="388" width="258" height="80" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>')
+    lines.append('  <text x="346" y="408" class="badge" style="fill:#1e40af">DECISIVE COLLAPSE WITHOUT a/e</text>')
+    lines.append('  <text x="346" y="426" class="note">Content stems OR=1.92 (p=2.2e-9) drop to</text>')
+    lines.append('  <text x="346" y="442" class="note">OR=1.17 (p=0.11 NS), r=+0.019 once a/e removed.</text>')
+    lines.append('  <text x="346" y="458" class="note">Pharma @L -&gt; Zod S/W: NULL at all 4 levels.</text>')
+
+    # Panel C: Exp1081 Herbal-A Scribe-1 Raw Image 4p Lock & Ink vs Prefix Correlation
+    lines.append('  <rect x="620" y="68" width="276" height="416" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="634" y="92" class="subtitle">C. Herbal-A Raw Ink Lock (Exp1081)</text>')
+    lines.append('  <text x="634" y="112" class="note">Scribe-1 n=87 RGB scans: 4p Bif-in-Q &amp; r_wq</text>')
+    p_locks = r1081["part_a_physical_feature_4p_locks"]
+    p_corrs = {c["feature"]: c for c in r1081["part_b_left18_vs_physical_corrs"]}
+    feats_c = [
+        ("Left-18 PC1", r1081["baseline_left18_pc1_lock"]["bif_in_q_pct"], None, "#1d4ed8"),
+        ("Ink Darkness", p_locks["ink_luminance_drop"]["bif_in_q_pct"], p_corrs["ink_luminance_drop"]["r_within_quire"], "#dc2626"),
+        ("Ink Warmth", p_locks["ink_warmth_rb"]["bif_in_q_pct"], p_corrs["ink_warmth_rb"]["r_within_quire"], "#ea580c"),
+        ("Ink Hue R-G", p_locks["ink_hue_rg"]["bif_in_q_pct"], p_corrs["ink_hue_rg"]["r_within_quire"], "#f59e0b"),
+        ("Parchment L", p_locks["parchment_L"]["bif_in_q_pct"], p_corrs["parchment_L"]["r_within_quire"], "#64748b"),
+        ("Green Paint", p_locks["pigment_green_frac"]["bif_in_q_pct"], p_corrs["pigment_green_frac"]["r_within_quire"], "#94a3b8"),
+        ("Line Density", p_locks["line_density"]["bif_in_q_pct"], p_corrs["line_density"]["r_within_quire"], "#cbd5e1"),
+    ]
+    cx0 = 720.0
+    for idx, (lbl, bif, rwq, col) in enumerate(feats_c):
+        yc = 148 + idx * 33
+        bw = max(bif * 1.15, 4.0)
+        lines.append(f'  <text x="{cx0 - 6:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.3px">{escape(lbl)}</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 6}" width="{bw:.1f}" height="12" rx="2.5" fill="{col}"/>')
+        r_txt = f" r={rwq:+.2f}" if rwq is not None else ""
+        lines.append(f'  <text x="{cx0 + bw + 4:.1f}" y="{yc + 4}" class="val" style="font-size:8.8px">{bif:.0f}%{r_txt}</text>')
+    lines.append('  <rect x="634" y="388" width="248" height="80" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>')
+    lines.append('  <text x="644" y="408" class="badge" style="fill:#166534">INK BATCH LOCKS 4p &amp; TRACKS L18</text>')
+    lines.append('  <text x="644" y="426" class="note">3/3 Ink feats correlate w/ L18 (q&lt;=0.01);</text>')
+    lines.append('  <text x="644" y="442" class="note">0/9 Pigment/Layout/Parchment survive.</text>')
+    lines.append('  <text x="644" y="458" class="note">Post-Ink3D L18 4p lock still 81.6% (p=5e-4).</text>')
+
+    lines.append('  <text x="28" y="505" class="note">v15.226.0 Summary: Q20 stars are text-mode null; Zodiac-&gt;B transfer is 100% a/e+suffix mode; Herbal-A 4p lock tracks physical iron-gall ink sessions.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31230,6 +31321,9 @@ def generate_figures() -> list[Path]:
     r1076 = json.loads((RESULTS_DIR / "exp1076_codex_wide_rare_c2_c35_single_leaf_burstiness_raw_vs_stem_and_controls.json").read_text(encoding="utf-8"))
     r1077 = json.loads((RESULTS_DIR / "exp1077_stars_q20_b5_discordant_sheet_and_rv_boundary_ar1_vs_leaf_anchor.json").read_text(encoding="utf-8"))
     r1078 = json.loads((RESULTS_DIR / "exp1078_herbalA_cho_null_vs_y_da_prefix_stem_binding_slot_and_interior_lock.json").read_text(encoding="utf-8"))
+    r1079 = json.loads((RESULTS_DIR / "exp1079_stars_q20_marginal_star_image_detection_and_text_mode_audit.json").read_text(encoding="utf-8"))
+    r1080 = json.loads((RESULTS_DIR / "exp1080_zodiac_summer_winter_stem_and_raw_vocab_transfer_to_currierB_and_pharma.json").read_text(encoding="utf-8"))
+    r1081 = json.loads((RESULTS_DIR / "exp1081_herbalA_scribe1_raw_image_ink_pigment_layout_4p_lock_and_prefix_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -31577,6 +31671,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig343_exp1070_1072_post_affix_stem_budget_curB_shared_quire_and_herbalA_4p_bifolium.svg", build_fig343_exp1070_1072(r1070, r1071, r1072)),
         (FIGURES_DIR / "fig344_exp1073_1075_herbalA_left18_anatomy_q20_2p_vs_4p_and_stars_rare_c2.svg", build_fig344_exp1073_1075(r1073, r1074, r1075)),
         (FIGURES_DIR / "fig345_exp1076_1078_codex_c2_burstiness_q20_boundary_ar1_and_herbalA_interior_lock.svg", build_fig345_exp1076_1078(r1076, r1077, r1078)),
+        (FIGURES_DIR / "fig346_exp1079_1081_q20_stars_zodiac_no_ae_and_herbalA_ink_lock.svg", build_fig346_exp1079_1081(r1079, r1080, r1081)),
     ]
     written = []
     for path, content in outputs:

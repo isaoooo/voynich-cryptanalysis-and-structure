@@ -1,0 +1,316 @@
+{
+  "experiment": "Exp1081",
+  "title": "Herbal-A Scribe-1 Raw Image Physical Production Features (Ink/Pigment/Layout/Parchment): 4-Page Bifolium Lock & Independence from Left-18 Prefix Lock",
+  "coverage": {
+    "n_scribe1_herbalA_total": 95,
+    "n_images_extracted": 87,
+    "missing_folios": [
+      "f90r1",
+      "f90r2",
+      "f90v2",
+      "f90v1",
+      "f93r",
+      "f93v",
+      "f96r",
+      "f96v"
+    ],
+    "mean_ink_pixels_per_page": 8210.1
+  },
+  "baseline_left18_pc1_lock": {
+    "n_leaves": 44,
+    "bif_in_q_pct": 90.38,
+    "conj_r": 0.8064,
+    "p_perm": 0.0009995
+  },
+  "part_a_physical_feature_4p_locks": {
+    "ink_luminance_drop": {
+      "n_leaves": 44,
+      "bif_in_q_pct": 84.84,
+      "conj_r": 0.6792,
+      "p_perm": 0.0014993,
+      "q_bh": 0.018
+    },
+    "ink_warmth_rb": {
+      "n_leaves": 44,
+      "bif_in_q_pct": 66.62,
+      "conj_r": 0.3273,
+      "p_perm": 0.04048,
+      "q_bh": 0.1619
+    },
+    "ink_hue_rg": {
+      "n_leaves": 44,
+      "bif_in_q_pct": 62.74,
+      "conj_r": 0.252,
+      "p_perm": 0.01949,
+      "q_bh": 0.1169
+    },
+    "pigment_green_frac": {
+      "n_leaves": 44,
+      "bif_in_q_pct": 38.56,
+      "conj_r": -0.2289,
+      "p_perm": 0.54523,
+      "q_bh": 0.9122
+    },
+    "pigment_blue_frac": {
+      "n_leaves": 44,
+      "bif_in_q_pct": 13.22,
+      "conj_r": -0.7358,
+      "p_perm": 0.93303,
+      "q_bh": 0.954
+    },
+    "pigment_red_frac": {
+      "n_leaves": 44,
+      "bif_in_q_pct": 41.51,
+      "conj_r": -0.2158,
+      "p_perm": 0.49675,
+      "q_bh": 0.9122
+    },
+    "pigment_brown_frac": {
+      "n_leaves": 44,
+      "bif_in_q_pct": 36.23,
+      "conj_r": -0.2883,
+      "p_perm": 0.61769,
+      "q_bh": 0.9122
+    },
+    "total_paint_area_frac": {
+      "n_leaves": 44,
+      "bif_in_q_pct": 35.98,
+      "conj_r": -0.2947,
+      "p_perm": 0.68416,
+      "q_bh": 0.9122
+    },
+    "text_area_frac": {
+      "n_leaves": 44,
+      "bif_in_q_pct": 18.37,
+      "conj_r": -0.6346,
+      "p_perm": 0.95402,
+      "q_bh": 0.954
+    },
+    "line_density": {
+      "n_leaves": 44,
+      "bif_in_q_pct": 19.91,
+      "conj_r": -0.6082,
+      "p_perm": 0.95102,
+      "q_bh": 0.954
+    },
+    "parchment_L": {
+      "n_leaves": 44,
+      "bif_in_q_pct": 52.99,
+      "conj_r": 0.0576,
+      "p_perm": 0.1949,
+      "q_bh": 0.5847
+    },
+    "parchment_yellow": {
+      "n_leaves": 44,
+      "bif_in_q_pct": 41.21,
+      "conj_r": -0.1957,
+      "p_perm": 0.49375,
+      "q_bh": 0.9122
+    }
+  },
+  "n_physical_4p_locks_bh_fdr": 1,
+  "part_b_left18_vs_physical_corrs": [
+    {
+      "feature": "ink_luminance_drop",
+      "r_pooled": -0.3783,
+      "p_pooled": 0.00030342,
+      "r_within_quire": -0.32,
+      "p_within_quire": 0.0025172,
+      "q_bh_pooled": 0.003,
+      "q_bh_within_quire": 0.0101
+    },
+    {
+      "feature": "ink_warmth_rb",
+      "r_pooled": 0.3658,
+      "p_pooled": 0.00049417,
+      "r_within_quire": 0.4319,
+      "p_within_quire": 2.9483e-05,
+      "q_bh_pooled": 0.003,
+      "q_bh_within_quire": 0.0004
+    },
+    {
+      "feature": "ink_hue_rg",
+      "r_pooled": 0.2784,
+      "p_pooled": 0.0090229,
+      "r_within_quire": 0.3589,
+      "p_within_quire": 0.00064129,
+      "q_bh_pooled": 0.0361,
+      "q_bh_within_quire": 0.0038
+    },
+    {
+      "feature": "pigment_green_frac",
+      "r_pooled": 0.1292,
+      "p_pooled": 0.233,
+      "r_within_quire": 0.0795,
+      "p_within_quire": 0.46417,
+      "q_bh_pooled": 0.3994,
+      "q_bh_within_quire": 0.6963
+    },
+    {
+      "feature": "pigment_blue_frac",
+      "r_pooled": 0.1081,
+      "p_pooled": 0.31884,
+      "r_within_quire": 0.0152,
+      "p_within_quire": 0.88897,
+      "q_bh_pooled": 0.4783,
+      "q_bh_within_quire": 0.9335
+    },
+    {
+      "feature": "pigment_red_frac",
+      "r_pooled": -0.204,
+      "p_pooled": 0.058026,
+      "r_within_quire": -0.0941,
+      "p_within_quire": 0.38603,
+      "q_bh_pooled": 0.1741,
+      "q_bh_within_quire": 0.6963
+    },
+    {
+      "feature": "pigment_brown_frac",
+      "r_pooled": -0.0539,
+      "p_pooled": 0.61997,
+      "r_within_quire": -0.1049,
+      "p_within_quire": 0.33347,
+      "q_bh_pooled": 0.709,
+      "q_bh_within_quire": 0.6963
+    },
+    {
+      "feature": "total_paint_area_frac",
+      "r_pooled": 0.008,
+      "p_pooled": 0.94127,
+      "r_within_quire": -0.0188,
+      "p_within_quire": 0.86264,
+      "q_bh_pooled": 0.9413,
+      "q_bh_within_quire": 0.9335
+    },
+    {
+      "feature": "text_area_frac",
+      "r_pooled": -0.0493,
+      "p_pooled": 0.64994,
+      "r_within_quire": -0.0091,
+      "p_within_quire": 0.9335,
+      "q_bh_pooled": 0.709,
+      "q_bh_within_quire": 0.9335
+    },
+    {
+      "feature": "line_density",
+      "r_pooled": -0.0598,
+      "p_pooled": 0.58202,
+      "r_within_quire": -0.037,
+      "p_within_quire": 0.73348,
+      "q_bh_pooled": 0.709,
+      "q_bh_within_quire": 0.9335
+    },
+    {
+      "feature": "parchment_L",
+      "r_pooled": -0.1382,
+      "p_pooled": 0.20173,
+      "r_within_quire": -0.0856,
+      "p_within_quire": 0.4306,
+      "q_bh_pooled": 0.3994,
+      "q_bh_within_quire": 0.6963
+    },
+    {
+      "feature": "parchment_yellow",
+      "r_pooled": 0.1671,
+      "p_pooled": 0.12194,
+      "r_within_quire": 0.1189,
+      "p_within_quire": 0.27258,
+      "q_bh_pooled": 0.2927,
+      "q_bh_within_quire": 0.6963
+    }
+  ],
+  "n_corr_bh_fdr_pooled": 3,
+  "n_corr_bh_fdr_within_quire": 3,
+  "part_c_post_physical_residual_4p_lock": {
+    "Ink_3D": {
+      "n_predictors": 3,
+      "r2_explained_of_l18_pc1": 0.2015,
+      "post_resid_bif_in_q_pct": 81.61,
+      "post_resid_conj_r": 0.6249,
+      "post_resid_p_perm": 0.00049975
+    },
+    "Pigment_5D": {
+      "n_predictors": 5,
+      "r2_explained_of_l18_pc1": 0.0722,
+      "post_resid_bif_in_q_pct": 90.66,
+      "post_resid_conj_r": 0.8119,
+      "post_resid_p_perm": 0.00049975
+    },
+    "Parchment_2D": {
+      "n_predictors": 2,
+      "r2_explained_of_l18_pc1": 0.0298,
+      "post_resid_bif_in_q_pct": 89.82,
+      "post_resid_conj_r": 0.7953,
+      "post_resid_p_perm": 0.0014993
+    },
+    "All_12D_Physical": {
+      "n_predictors": 12,
+      "r2_explained_of_l18_pc1": 0.3384,
+      "post_resid_bif_in_q_pct": 68.51,
+      "post_resid_conj_r": 0.3658,
+      "post_resid_p_perm": 0.005997
+    }
+  },
+  "spot_check_pages": {
+    "f2r": {
+      "ink_luminance_drop": 40.482,
+      "ink_warmth_rb": 4.0,
+      "ink_hue_rg": 2.0,
+      "pigment_green_frac": 0.16387,
+      "pigment_blue_frac": 0.00161,
+      "pigment_red_frac": 0.01351,
+      "pigment_brown_frac": 0.118,
+      "total_paint_area_frac": 0.29699,
+      "text_area_frac": 0.03385,
+      "line_density": 0.3561,
+      "parchment_L": 182.44,
+      "parchment_yellow": 40.0,
+      "n_ink_pixels": 9644
+    },
+    "f9r": {
+      "ink_luminance_drop": 36.596,
+      "ink_warmth_rb": 8.0,
+      "ink_hue_rg": 4.0,
+      "pigment_green_frac": 0.15987,
+      "pigment_blue_frac": 0.00097,
+      "pigment_red_frac": 0.05947,
+      "pigment_brown_frac": 0.09276,
+      "total_paint_area_frac": 0.31307,
+      "text_area_frac": 0.0264,
+      "line_density": 0.247,
+      "parchment_L": 184.79,
+      "parchment_yellow": 39.0,
+      "n_ink_pixels": 7716
+    },
+    "f25r": {
+      "ink_luminance_drop": 37.015,
+      "ink_warmth_rb": 13.0,
+      "ink_hue_rg": 5.0,
+      "pigment_green_frac": 0.19213,
+      "pigment_blue_frac": 0.00019,
+      "pigment_red_frac": 0.02473,
+      "pigment_brown_frac": 0.04216,
+      "total_paint_area_frac": 0.25921,
+      "text_area_frac": 0.0135,
+      "line_density": 0.1258,
+      "parchment_L": 196.97,
+      "parchment_yellow": 32.0,
+      "n_ink_pixels": 3916
+    },
+    "f45r": {
+      "ink_luminance_drop": 48.181,
+      "ink_warmth_rb": 1.0,
+      "ink_hue_rg": 0.0,
+      "pigment_green_frac": 0.09357,
+      "pigment_blue_frac": 0.00359,
+      "pigment_red_frac": 0.038,
+      "pigment_brown_frac": 0.10208,
+      "total_paint_area_frac": 0.23725,
+      "text_area_frac": 0.0315,
+      "line_density": 0.3152,
+      "parchment_L": 187.15,
+      "parchment_yellow": 37.0,
+      "n_ink_pixels": 9169
+    }
+  }
+}
