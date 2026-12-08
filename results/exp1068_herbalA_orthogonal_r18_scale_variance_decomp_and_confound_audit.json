@@ -1,0 +1,192 @@
+{
+  "experiment": "Exp1068",
+  "title": "Herbal-A Orthogonal Right-18 Axis \u2014 AR(1), Quire vs Bifolium Variance & Confound Audit",
+  "part_a_within_folio_ar1": {
+    "k_ge_3": {
+      "n_blocks": 18,
+      "n_paras": 56,
+      "folio_demean": {
+        "obs_phi": -0.3778,
+        "hurwicz_null_phi": -0.3142,
+        "hurwicz_excess_phi": -0.0636,
+        "perm_p": 0.72764
+      },
+      "section_demean": {
+        "obs_phi": 0.2175,
+        "null_phi": 0.2714,
+        "excess_phi": -0.0539,
+        "perm_p": 0.8081
+      }
+    },
+    "k_ge_4": {
+      "n_blocks": 2,
+      "n_paras": 8,
+      "folio_demean": {
+        "obs_phi": -0.5756,
+        "hurwicz_null_phi": -0.252,
+        "hurwicz_excess_phi": -0.3236,
+        "perm_p": 0.71814
+      }
+    }
+  },
+  "part_b_variance_decomposition_raw": {
+    "n_folios": 95,
+    "n_quires": 9,
+    "n_bifolia": 24,
+    "n_leaves": 47,
+    "pct_between_quire": 11.72,
+    "pct_within_quire_between_bifolium": 29.96,
+    "pct_within_bifolium_between_leaf": 27.36,
+    "pct_within_leaf_rv": 30.96,
+    "within_quire_bifolium_share_of_leaf_var_obs": 0.5227,
+    "within_quire_bifolium_share_null": 0.412,
+    "within_quire_bifolium_perm_p": 0.16142,
+    "n_conjoint_leaf_pairs": 23,
+    "conjoint_raw_r": 0.2298,
+    "conjoint_raw_p": 0.29143,
+    "conjoint_quire_demeaned_r": 0.078,
+    "conjoint_quire_demeaned_p": 0.72359,
+    "n_same_leaf_rv_pairs": 45,
+    "same_leaf_rv_r": 0.4039,
+    "same_leaf_rv_p": 0.0059368
+  },
+  "part_b_bimodality_raw": {
+    "n": 95,
+    "ashman_d": 1.431,
+    "dbic_1_minus_2": -12.47,
+    "mu1": -0.0632,
+    "mu2": 0.0498,
+    "sd1": 0.085,
+    "sd2": 0.0725
+  },
+  "part_b_per_quire": {
+    "A": {
+      "n_folios": 15,
+      "mean": -0.0119,
+      "sd": 0.102,
+      "n_pos": 7,
+      "n_neg": 8
+    },
+    "B": {
+      "n_folios": 14,
+      "mean": 0.0566,
+      "sd": 0.0638,
+      "n_pos": 12,
+      "n_neg": 2
+    },
+    "C": {
+      "n_folios": 16,
+      "mean": -0.0089,
+      "sd": 0.0981,
+      "n_pos": 8,
+      "n_neg": 8
+    },
+    "D": {
+      "n_folios": 12,
+      "mean": -0.0063,
+      "sd": 0.1257,
+      "n_pos": 7,
+      "n_neg": 5
+    },
+    "E": {
+      "n_folios": 8,
+      "mean": 0.0452,
+      "sd": 0.0741,
+      "n_pos": 5,
+      "n_neg": 3
+    },
+    "F": {
+      "n_folios": 8,
+      "mean": 0.0048,
+      "sd": 0.0679,
+      "n_pos": 5,
+      "n_neg": 3
+    },
+    "G": {
+      "n_folios": 12,
+      "mean": -0.0356,
+      "sd": 0.0978,
+      "n_pos": 4,
+      "n_neg": 8
+    },
+    "O": {
+      "n_folios": 6,
+      "mean": -0.0615,
+      "sd": 0.0503,
+      "n_pos": 1,
+      "n_neg": 5
+    },
+    "Q": {
+      "n_folios": 4,
+      "mean": 0.0004,
+      "sd": 0.0499,
+      "n_pos": 3,
+      "n_neg": 1
+    }
+  },
+  "part_c_confound_audit": {
+    "individual_confounds": {
+      "mean_word_len": {
+        "pearson_r": 0.393,
+        "pearson_p": 8.176e-05,
+        "spearman_rho": 0.3615,
+        "spearman_p": 0.00031864
+      },
+      "n_tokens": {
+        "pearson_r": -0.1701,
+        "pearson_p": 0.099395,
+        "spearman_rho": -0.1516,
+        "spearman_p": 0.14254
+      },
+      "words_per_line": {
+        "pearson_r": -0.1125,
+        "pearson_p": 0.27779,
+        "spearman_rho": -0.0859,
+        "spearman_p": 0.4079
+      },
+      "rare_stem_rate": {
+        "pearson_r": -0.2361,
+        "pearson_p": 0.021268,
+        "spearman_rho": -0.2274,
+        "spearman_p": 0.026703
+      },
+      "folio_hapax_rate": {
+        "pearson_r": -0.3265,
+        "pearson_p": 0.0012433,
+        "spearman_rho": -0.3553,
+        "spearman_p": 0.0004106
+      }
+    },
+    "joint_5confound_r2": 0.4738,
+    "post_confound_bimodality": {
+      "n": 95,
+      "ashman_d": 0.99,
+      "dbic_1_minus_2": -12.1,
+      "mu1": -0.036,
+      "mu2": 0.027,
+      "sd1": 0.071,
+      "sd2": 0.0553
+    },
+    "post_confound_variance_decomp": {
+      "n_folios": 95,
+      "n_quires": 9,
+      "n_bifolia": 24,
+      "n_leaves": 47,
+      "pct_between_quire": 23.65,
+      "pct_within_quire_between_bifolium": 20.31,
+      "pct_within_bifolium_between_leaf": 17.32,
+      "pct_within_leaf_rv": 38.72,
+      "within_quire_bifolium_share_of_leaf_var_obs": 0.5396,
+      "within_quire_bifolium_share_null": 0.3864,
+      "within_quire_bifolium_perm_p": 0.036482,
+      "n_conjoint_leaf_pairs": 23,
+      "conjoint_raw_r": 0.4963,
+      "conjoint_raw_p": 0.015997,
+      "conjoint_quire_demeaned_r": 0.183,
+      "conjoint_quire_demeaned_p": 0.40326,
+      "n_same_leaf_rv_pairs": 45,
+      "same_leaf_rv_r": 0.2108,
+      "same_leaf_rv_p": 0.16461
+    }
+  }
+}

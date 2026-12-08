@@ -1,5 +1,5 @@
 {
-  "version": "15.221.0",
+  "version": "15.222.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1254,6 +1254,9 @@
     "exp1064_herbalB_hand2_zodiac_r": 0.9133,
     "exp1065_drop_e_49stem_lag1_exc": 0.0688,
     "exp1066_herbalA_r18_k2_auroc": 0.9911,
-    "audit_positive_claims_surviving_bh_fdr_005": 1264
+    "exp1067_drop_e_resid_49d_lag1_z": -0.23,
+    "exp1068_herbalA_5confound_r2": 0.4738,
+    "exp1069_hand2_between_quire_pct": 63.89,
+    "audit_positive_claims_surviving_bh_fdr_005": 1268
   }
 }

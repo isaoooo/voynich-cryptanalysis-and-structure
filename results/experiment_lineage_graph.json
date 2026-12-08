@@ -1,17 +1,17 @@
 {
   "version": "15.68.0",
   "is_dag_verified": true,
-  "n_nodes": 1066,
-  "n_edges": 1608,
+  "n_nodes": 1069,
+  "n_edges": 1612,
   "status_counts": {
     "refuted": 48,
-    "supported": 915,
+    "supported": 918,
     "null": 84,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1240,
-    "refutes": 22,
+    "derived_from": 1243,
+    "refutes": 23,
     "synthesizes": 284,
     "narrows": 62
   },
@@ -36383,7 +36383,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1069",
+          "exp_num": 1069,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1065",
@@ -36411,7 +36417,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1067",
+          "exp_num": 1067,
+          "relation": "refutes"
+        }
+      ]
     },
     {
       "id": "Exp1066",
@@ -36431,6 +36443,94 @@
         {
           "exp_id": "Exp1061",
           "exp_num": 1061,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1068",
+          "exp_num": 1068,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1067",
+      "exp_num": 1067,
+      "title": "Pure Drop-'e' 49-Stem AR(1) — Drivers, Affix-Residual Control, Jumps & Cross-Section Transfer",
+      "headline": "Exp1067 (Layer-4 Pivot — Anatomy of the 3rd Independent Channel: Pure Drop-'e' 49-Stem AR(1)) In Exp1065, pure stem-space within-leaf AR(1) (zero affixes) survived strongly even after",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 342",
+      "script": "src/exp1067_stars_drop_e_49stem_ar1_anatomy_jumps_transfer_and_affix_residual.py",
+      "parents": [
+        {
+          "exp_id": "Exp1065",
+          "exp_num": 1065,
+          "relation": "refutes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1068",
+      "exp_num": 1068,
+      "title": "Herbal-A Orthogonal Right-18 Axis — AR(1), Quire vs Bifolium Variance & Confound Audit",
+      "headline": "Exp1068 (Layer-4 Pivot — Herbal-A Orthogonal Right-18 Axis (<NULL> vs -in/-iin/-hy/-y) Within-Folio AR(1) vs Static Bifolium/Quire Variance Decomposition & Length/Density Confound Audit)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/2)",
+      "figure": "Fig. 342",
+      "script": "src/exp1068_herbalA_orthogonal_r18_scale_variance_decomp_and_confound_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1066",
+          "exp_num": 1066,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1069",
+          "exp_num": 1069,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1069",
+      "exp_num": 1069,
+      "title": "Herbal-B Hand-2 Bimodality vs Gradient, Quire vs Bifolium Variance & 3-Scribe Quire Map",
+      "headline": "Exp1069 (Layer-4 Pivot — Herbal-B Single-Scribe Hand 2 (10 Summer / 10 Winter) Bimodality vs Continuous Gradient, Quire vs Within-Quire Bifolium Variance Decomposition & 3-Scribe Quire Map)",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "F_Illustrations_and_Anchors",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "figure": "Fig. 342",
+      "script": "src/exp1069_herbalB_hand2_bimodality_conjoint_bifolium_and_3scribe_quire_map.py",
+      "parents": [
+        {
+          "exp_id": "Exp1064",
+          "exp_num": 1064,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1068",
+          "exp_num": 1068,
           "relation": "derived_from"
         }
       ],
@@ -50908,6 +51008,42 @@
       "target_num": 1064,
       "relation": "derived_from",
       "note": "Cited in Exp1064 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1064",
+      "target": "Exp1069",
+      "source_num": 1064,
+      "target_num": 1069,
+      "relation": "derived_from",
+      "note": "[Herbal-B Hand-2 Bimodality, Quire vs Bifolium Variance & 3-Scribe Map] Hand-2 (n=20) 1D bimodality Ashman D=3.27 / dBIC=-3.68 is NS under 1000x Gaussian bootstrap (p=0.245/0.270); nested SS decomposition reveals Quire=63.9% vs Bifolium-in-Quire=2.4% (perm p=0.272 NULL), Leaf-in-Bif=23.4%, R/V=10.3% (conjoint raw r=+0.855 collapses to q-dm -0.545; same-leaf R/V r=+0.804 p=5.1e-3); 3-scribe map shows Hand-2 Summer/Winter split is Quire-block driven (Quires E/G Summer vs D/F Winter)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1065",
+      "target": "Exp1067",
+      "source_num": 1065,
+      "target_num": 1067,
+      "relation": "refutes",
+      "note": "[Drop-e 49-Stem Affix-Residual Collapse, Jumps & Transfer] Drop_e_49 LOLO PC1 correlates strongly within leaves with R18_Mode (r=+0.497 p=1.1e-18), R18_Zodiac (+0.376 p=1.0e-10) & L18_AR1 (-0.133, Joint R^2=0.274); after linear within-leaf residualization against R18/L18, BOTH 1D LOLO PC1 (exc=-0.045 z=-0.76 p=0.781) AND full 49D Drop_e AR(1) (Lag1Cos exc=-0.0036 z=-0.23 p=0.599) COLLAPSE TO NULL — honest self-correction that Drop_e_49 AR(1) is a projection of affix dynamics rather than an independent 3rd stem channel; raw 1D steps show symmetric heavy tails (ExKurt z=+5.52, TimeRev z=-0.01), cross-section transfer 0/4 NULL",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1066",
+      "target": "Exp1068",
+      "source_num": 1066,
+      "target_num": 1068,
+      "relation": "derived_from",
+      "note": "[Herbal-A Orthogonal R18 Scale, Variance Decomposition & Confound Audit] Herbal-A own Right-18 axis has ZERO within-folio AR(1) (K>=3 FolExc=-0.064 p=0.728, SecExc=-0.054 p=0.808); nested SS decomposition: Quire 11.7%, Bifolium-in-Quire 30.0% (perm p=0.161), Leaf-in-Bif 27.4%, R/V 31.0% (same-leaf R/V r=+0.404); 5 surface confounds explain R^2=47.4% (mean_word_len r=+0.393 p=8.2e-5, folio_hapax -0.327 p=1.2e-3, rare_stem -0.236 p=0.021), reducing Ashman D 1.431->0.990 (post-confound Bifolium-in-Quire 20.3%, perm p=0.0365)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1068",
+      "target": "Exp1069",
+      "source_num": 1068,
+      "target_num": 1069,
+      "relation": "derived_from",
+      "note": "Cited in Exp1069 docstring",
       "evidence_source": "docstring"
     }
   ]

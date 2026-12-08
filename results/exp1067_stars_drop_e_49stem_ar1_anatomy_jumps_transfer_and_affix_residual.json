@@ -1,0 +1,391 @@
+{
+  "experiment": "Exp1067",
+  "title": "Pure Drop-'e' 49-Stem AR(1) \u2014 Drivers, Affix-Residual Control, Jumps & Cross-Section Transfer",
+  "part_a_drivers_and_per_stem": {
+    "n_leaves": 11,
+    "n_paras": 277,
+    "lolo_pc1_hurwicz": {
+      "phi_obs": 0.0874,
+      "hurwicz_null": -0.0374,
+      "excess_phi": 0.1248,
+      "z": 2.19,
+      "perm_p": 0.01999
+    },
+    "n_stems_bh_fdr_005": 0,
+    "top_pos_loadings": [
+      {
+        "stem": "a",
+        "loading": 0.814,
+        "phi_obs": 0.1053,
+        "excess_phi": 0.1456,
+        "z": 2.33,
+        "perm_p": 0.009995,
+        "bh_q": 0.12244
+      },
+      {
+        "stem": "l",
+        "loading": 0.2148,
+        "phi_obs": 0.0432,
+        "excess_phi": 0.0805,
+        "z": 1.42,
+        "perm_p": 0.077961,
+        "bh_q": 0.25467
+      },
+      {
+        "stem": "lk",
+        "loading": 0.1518,
+        "phi_obs": 0.0178,
+        "excess_phi": 0.0557,
+        "z": 0.85,
+        "perm_p": 0.1934,
+        "bh_q": 0.55745
+      },
+      {
+        "stem": "lka",
+        "loading": 0.1186,
+        "phi_obs": -0.1679,
+        "excess_phi": -0.1312,
+        "z": -1.77,
+        "perm_p": 0.97251,
+        "bh_q": 0.9925
+      },
+      {
+        "stem": "t",
+        "loading": 0.1182,
+        "phi_obs": 0.082,
+        "excess_phi": 0.1199,
+        "z": 1.91,
+        "perm_p": 0.027486,
+        "bh_q": 0.16835
+      },
+      {
+        "stem": "ct",
+        "loading": 0.0956,
+        "phi_obs": -0.0211,
+        "excess_phi": 0.0172,
+        "z": 0.28,
+        "perm_p": 0.38081,
+        "bh_q": 0.77675
+      },
+      {
+        "stem": "al",
+        "loading": 0.0843,
+        "phi_obs": -0.1547,
+        "excess_phi": -0.1183,
+        "z": -1.65,
+        "perm_p": 0.9925,
+        "bh_q": 0.9925
+      },
+      {
+        "stem": "te",
+        "loading": 0.0828,
+        "phi_obs": -0.0943,
+        "excess_phi": -0.0569,
+        "z": -0.99,
+        "perm_p": 0.83458,
+        "bh_q": 0.95103
+      }
+    ],
+    "top_neg_loadings": [
+      {
+        "stem": "d",
+        "loading": -0.3897,
+        "phi_obs": 0.0538,
+        "excess_phi": 0.0938,
+        "z": 1.57,
+        "perm_p": 0.055972,
+        "bh_q": 0.25467
+      },
+      {
+        "stem": "tch",
+        "loading": -0.0992,
+        "phi_obs": 0.0769,
+        "excess_phi": 0.1173,
+        "z": 1.73,
+        "perm_p": 0.049475,
+        "bh_q": 0.25467
+      },
+      {
+        "stem": "ed",
+        "loading": -0.086,
+        "phi_obs": 0.1165,
+        "excess_phi": 0.1553,
+        "z": 2.06,
+        "perm_p": 0.023988,
+        "bh_q": 0.16792
+      },
+      {
+        "stem": "m",
+        "loading": -0.0846,
+        "phi_obs": 0.0515,
+        "excess_phi": 0.091,
+        "z": 1.68,
+        "perm_p": 0.058471,
+        "bh_q": 0.25467
+      },
+      {
+        "stem": "ch",
+        "loading": -0.0673,
+        "phi_obs": 0.142,
+        "excess_phi": 0.1807,
+        "z": 2.86,
+        "perm_p": 0.0029985,
+        "bh_q": 0.073463
+      },
+      {
+        "stem": "i",
+        "loading": -0.0645,
+        "phi_obs": 0.1177,
+        "excess_phi": 0.1548,
+        "z": 2.55,
+        "perm_p": 0.0069965,
+        "bh_q": 0.11428
+      },
+      {
+        "stem": "o",
+        "loading": -0.0559,
+        "phi_obs": -0.0743,
+        "excess_phi": -0.0369,
+        "z": -0.58,
+        "perm_p": 0.70065,
+        "bh_q": 0.93981
+      },
+      {
+        "stem": "s",
+        "loading": -0.0446,
+        "phi_obs": -0.0372,
+        "excess_phi": 0.0015,
+        "z": 0.02,
+        "perm_p": 0.46877,
+        "bh_q": 0.79206
+      }
+    ],
+    "top_10_by_z": [
+      {
+        "stem": "lch",
+        "loading": 0.0542,
+        "phi_obs": 0.1329,
+        "excess_phi": 0.1712,
+        "z": 3.1,
+        "perm_p": 0.0024988,
+        "bh_q": 0.073463
+      },
+      {
+        "stem": "ch",
+        "loading": -0.0673,
+        "phi_obs": 0.142,
+        "excess_phi": 0.1807,
+        "z": 2.86,
+        "perm_p": 0.0029985,
+        "bh_q": 0.073463
+      },
+      {
+        "stem": "i",
+        "loading": -0.0645,
+        "phi_obs": 0.1177,
+        "excess_phi": 0.1548,
+        "z": 2.55,
+        "perm_p": 0.0069965,
+        "bh_q": 0.11428
+      },
+      {
+        "stem": "a",
+        "loading": 0.814,
+        "phi_obs": 0.1053,
+        "excess_phi": 0.1456,
+        "z": 2.33,
+        "perm_p": 0.009995,
+        "bh_q": 0.12244
+      },
+      {
+        "stem": "sh",
+        "loading": -0.0158,
+        "phi_obs": 0.1197,
+        "excess_phi": 0.1542,
+        "z": 2.23,
+        "perm_p": 0.022489,
+        "bh_q": 0.16792
+      },
+      {
+        "stem": "ai",
+        "loading": 0.077,
+        "phi_obs": 0.1131,
+        "excess_phi": 0.153,
+        "z": 2.17,
+        "perm_p": 0.02099,
+        "bh_q": 0.16792
+      },
+      {
+        "stem": "ed",
+        "loading": -0.086,
+        "phi_obs": 0.1165,
+        "excess_phi": 0.1553,
+        "z": 2.06,
+        "perm_p": 0.023988,
+        "bh_q": 0.16792
+      },
+      {
+        "stem": "t",
+        "loading": 0.1182,
+        "phi_obs": 0.082,
+        "excess_phi": 0.1199,
+        "z": 1.91,
+        "perm_p": 0.027486,
+        "bh_q": 0.16835
+      },
+      {
+        "stem": "tch",
+        "loading": -0.0992,
+        "phi_obs": 0.0769,
+        "excess_phi": 0.1173,
+        "z": 1.73,
+        "perm_p": 0.049475,
+        "bh_q": 0.25467
+      },
+      {
+        "stem": "m",
+        "loading": -0.0846,
+        "phi_obs": 0.0515,
+        "excess_phi": 0.091,
+        "z": 1.68,
+        "perm_p": 0.058471,
+        "bh_q": 0.25467
+      }
+    ]
+  },
+  "part_b_affix_independence_and_residual": {
+    "within_leaf_corr_r18_zodiac": {
+      "r": 0.3756,
+      "p": 1.0375e-10
+    },
+    "within_leaf_corr_r18_starsmode": {
+      "r": 0.4972,
+      "p": 1.0641e-18
+    },
+    "within_leaf_corr_l18_ar1": {
+      "r": -0.1334,
+      "p": 0.026389
+    },
+    "joint_affix_r2_on_stem49_lolo": 0.2744,
+    "residualized_1d_lolo_ar1": {
+      "phi_obs": -0.0851,
+      "hurwicz_null": -0.0401,
+      "excess_phi": -0.0451,
+      "z": -0.76,
+      "perm_p": 0.78061
+    },
+    "residualized_49d_ar1": {
+      "dim": 49,
+      "lag1_cos_obs": -0.043,
+      "lag1_cos_hurwicz_null": -0.0394,
+      "lag1_cos_excess": -0.0036,
+      "lag1_cos_z": -0.23,
+      "lag1_cos_perm_p": 0.5987,
+      "trace_phi_obs": -0.0453,
+      "trace_phi_hurwicz_null": -0.0386,
+      "trace_phi_excess": -0.0067,
+      "trace_phi_z": -0.42,
+      "trace_phi_perm_p": 0.66767,
+      "lolo_pc1_heldout_phi": -0.1488
+    }
+  },
+  "part_c_jumps_and_time_reversal": {
+    "step_1d_excess_kurtosis": {
+      "obs": 1.5995,
+      "ar1_null": -0.0355,
+      "z": 5.52,
+      "p_two": 0.00049975
+    },
+    "step_1d_abs_cv": {
+      "obs": 0.8577,
+      "ar1_null": 0.7521,
+      "z": 3.11,
+      "p_two": 0.0024988
+    },
+    "step_1d_top10_energy": {
+      "obs": 0.5211,
+      "ar1_null": 0.4293,
+      "z": 3.54,
+      "p_two": 0.0014993
+    },
+    "step_1d_skewness": {
+      "obs": -0.3813,
+      "ar1_null": 0.0017,
+      "z": -2.86,
+      "p_two": 0.005997
+    },
+    "time_reversal_asym": {
+      "obs": -0.0,
+      "ar1_null": 0.0014,
+      "z": -0.01,
+      "p_two": 0.98851
+    },
+    "step_49d_l2_cv": 0.2318
+  },
+  "part_d_cross_section_transfer": {
+    "Balneo": {
+      "n_blocks": 15,
+      "n_paras": 84,
+      "folio_demean": {
+        "obs_phi": -0.13,
+        "hurwicz_null_phi": -0.1613,
+        "hurwicz_excess_phi": 0.0314,
+        "perm_p": 0.37231
+      },
+      "section_demean": {
+        "obs_phi": 0.343,
+        "null_phi": 0.3009,
+        "excess_phi": 0.042,
+        "perm_p": 0.21289
+      }
+    },
+    "Herbal_B": {
+      "n_blocks": 8,
+      "n_paras": 27,
+      "folio_demean": {
+        "obs_phi": -0.1243,
+        "hurwicz_null_phi": -0.2336,
+        "hurwicz_excess_phi": 0.1094,
+        "perm_p": 0.21039
+      },
+      "section_demean": {
+        "obs_phi": 0.0723,
+        "null_phi": 0.0397,
+        "excess_phi": 0.0326,
+        "perm_p": 0.41279
+      }
+    },
+    "Herbal_A": {
+      "n_blocks": 18,
+      "n_paras": 56,
+      "folio_demean": {
+        "obs_phi": -0.2546,
+        "hurwicz_null_phi": -0.3349,
+        "hurwicz_excess_phi": 0.0803,
+        "perm_p": 0.14043
+      },
+      "section_demean": {
+        "obs_phi": -0.017,
+        "null_phi": -0.0276,
+        "excess_phi": 0.0106,
+        "perm_p": 0.44228
+      }
+    },
+    "Pharma": {
+      "n_blocks": 11,
+      "n_paras": 35,
+      "folio_demean": {
+        "obs_phi": -0.3005,
+        "hurwicz_null_phi": -0.3222,
+        "hurwicz_excess_phi": 0.0217,
+        "perm_p": 0.41479
+      },
+      "section_demean": {
+        "obs_phi": 0.0621,
+        "null_phi": 0.1126,
+        "excess_phi": -0.0505,
+        "perm_p": 0.75062
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1066,
+  "n_experiments_indexed": 1069,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -29733,6 +29733,113 @@
           "role": "positive_claim",
           "raw_p": 0.0094028,
           "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1067,
+      "exp_id": "Exp1067",
+      "script": "src/exp1067_stars_drop_e_49stem_ar1_anatomy_jumps_transfer_and_affix_residual.py",
+      "result_json": "results/exp1067_stars_drop_e_49stem_ar1_anatomy_jumps_transfer_and_affix_residual.json",
+      "figure": "Fig. 342",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Pure Drop-'e' 49-Stem AR(1) — Drivers, Affix-Residual Control, Jumps & Cross-Section Transfer",
+      "headline": "Exp1067 (Layer-4 Pivot — Anatomy of the 3rd Independent Channel: Pure Drop-'e' 49-Stem AR(1)) In Exp1065, pure stem-space within-leaf AR(1) (zero affixes) survived strongly even after",
+      "fdr_tests": [
+        {
+          "test_id": "exp1067_drop_e_49stem_corr_r18_starsmode",
+          "role": "positive_claim",
+          "raw_p": 1.0641e-18,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1067_drop_e_49stem_residualized_49d_null",
+          "role": "null_control",
+          "raw_p": 0.5987,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1067_drop_e_49stem_1d_exkurt_jump",
+          "role": "positive_claim",
+          "raw_p": 0.00049975,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1068,
+      "exp_id": "Exp1068",
+      "script": "src/exp1068_herbalA_orthogonal_r18_scale_variance_decomp_and_confound_audit.py",
+      "result_json": "results/exp1068_herbalA_orthogonal_r18_scale_variance_decomp_and_confound_audit.json",
+      "figure": "Fig. 342",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/2)",
+      "title": "Herbal-A Orthogonal Right-18 Axis — AR(1), Quire vs Bifolium Variance & Confound Audit",
+      "headline": "Exp1068 (Layer-4 Pivot — Herbal-A Orthogonal Right-18 Axis (<NULL> vs -in/-iin/-hy/-y) Within-Folio AR(1) vs Static Bifolium/Quire Variance Decomposition & Length/Density Confound Audit)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1068_herbalA_r18_mean_word_len_confound",
+          "role": "positive_claim",
+          "raw_p": 8.176e-05,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1068_herbalA_r18_within_folio_ar1_null",
+          "role": "null_control",
+          "raw_p": 0.72764,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1068_herbalA_post_confound_bifolium_in_quire_perm",
+          "role": "positive_claim",
+          "raw_p": 0.036482,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1069,
+      "exp_id": "Exp1069",
+      "script": "src/exp1069_herbalB_hand2_bimodality_conjoint_bifolium_and_3scribe_quire_map.py",
+      "result_json": "results/exp1069_herbalB_hand2_bimodality_conjoint_bifolium_and_3scribe_quire_map.json",
+      "figure": "Fig. 342",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "F_Illustrations_and_Anchors",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Herbal-B Hand-2 Bimodality vs Gradient, Quire vs Bifolium Variance & 3-Scribe Quire Map",
+      "headline": "Exp1069 (Layer-4 Pivot — Herbal-B Single-Scribe Hand 2 (10 Summer / 10 Winter) Bimodality vs Continuous Gradient, Quire vs Within-Quire Bifolium Variance Decomposition & 3-Scribe Quire Map)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1069_herbalB_hand2_same_leaf_rv_r",
+          "role": "positive_claim",
+          "raw_p": 0.0050983,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1069_herbalB_hand2_bifolium_in_quire_null",
+          "role": "null_control",
+          "raw_p": 0.27236,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1069_herbalB_hand2_1d_bimodality_boot_null",
+          "role": "null_control",
+          "raw_p": 0.26973,
+          "survives_fdr_005": false
         }
       ]
     }

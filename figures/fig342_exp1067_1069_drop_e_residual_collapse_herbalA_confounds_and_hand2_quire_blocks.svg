@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="Figure 342: Drop-e 49-Stem Affix-Residual Collapse (exp1067), Herbal-A Confound &amp; Variance Audit (exp1068) &amp; Herbal-B Hand-2 Quire Blocks (exp1069)">
+  <title>Figure 342: Drop-e 49-Stem Affix-Residual Collapse (exp1067), Herbal-A Confound &amp; Variance Audit (exp1068) &amp; Herbal-B Hand-2 Quire Blocks (exp1069)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="918" height="518" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="28" y="34" class="title" style="font-size:11.0px">Fig. 342 — Drop-e Residual Collapse (exp1067), Herbal-A Confound/Variance (exp1068) &amp; Hand-2 Quire Blocks (exp1069)</text>
+  <text x="28" y="53" class="note" style="font-size:6.3px">Removing R18/L18 collapses Drop-e 49-stem AR(1) to NULL (z=-0.23); Herbal-A R18 is 47.4% surface-confounded &amp; AR(1) NULL; Hand-2 is 63.9% Quire-level!</text>
+  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="92" class="subtitle" style="font-size:8.8px">A. Exp1067: Drop-e 49-Stem AR(1) Collapse After Affix Control</text>
+  <text x="38" y="115" class="axis" style="font-size:5.7px">Raw 1D LOLO PC1</text>
+  <rect x="150" y="106" width="22" height="10" rx="2" fill="#2563eb"/>
+  <text x="178" y="115" class="val" style="font-size:5.1px;fill:#0f172a">exc=+0.125 (z=+2.19, p=0.020)</text>
+  <text x="38" y="140" class="axis" style="font-size:5.7px">Corr w/ R18 Mode</text>
+  <rect x="150" y="131" width="89" height="10" rx="2" fill="#d97706"/>
+  <text x="245" y="140" class="val" style="font-size:5.1px;fill:#0f172a">Within-leaf r=+0.497 (p=1.1e-18!)</text>
+  <text x="38" y="165" class="axis" style="font-size:5.7px">Corr w/ R18 Zodiac</text>
+  <rect x="150" y="156" width="67" height="10" rx="2" fill="#ea580c"/>
+  <text x="223" y="165" class="val" style="font-size:5.1px;fill:#0f172a">Within-leaf r=+0.376 (p=1.0e-10!)</text>
+  <text x="38" y="190" class="axis" style="font-size:5.7px">Resid 1D AR(1) NULL</text>
+  <rect x="150" y="181" width="6" height="10" rx="2" fill="#94a3b8"/>
+  <text x="162" y="190" class="val" style="font-size:5.1px;fill:#0f172a">exc=-0.0451 (z=-0.76, p=0.78 NULL)</text>
+  <text x="38" y="215" class="axis" style="font-size:5.7px">Resid 49D AR(1) NULL</text>
+  <rect x="150" y="206" width="6" height="10" rx="2" fill="#94a3b8"/>
+  <text x="162" y="215" class="val" style="font-size:5.1px;fill:#0f172a">Lag1Cos=-0.0036 (z=-0.23, p=0.60 NULL)</text>
+  <text x="38" y="254" class="note" style="font-size:5.5px">Joint Affix R2=0.274; ExKurt z=+5.52 (TimeRev NULL); Transfer 0/4 NULL!</text>
+  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="38" y="306" class="subtitle" style="font-size:8.8px">B. Exp1068: Herbal-A R18 Confounds (R2=47.4%) &amp; AR(1) NULL</text>
+  <text x="38" y="331" class="axis" style="font-size:5.7px">Mean Word Length</text>
+  <rect x="150" y="322" width="82" height="10" rx="2" fill="#dc2626"/>
+  <text x="238" y="331" class="val" style="font-size:5.1px;fill:#0f172a">r=+0.393 (p=8.2e-5!)</text>
+  <text x="38" y="357" class="axis" style="font-size:5.7px">Folio Hapax Rate</text>
+  <rect x="150" y="348" width="68" height="10" rx="2" fill="#ea580c"/>
+  <text x="224" y="357" class="val" style="font-size:5.1px;fill:#0f172a">r=-0.327 (p=1.2e-3!)</text>
+  <text x="38" y="383" class="axis" style="font-size:5.7px">Rare Stem Rate</text>
+  <rect x="150" y="374" width="49" height="10" rx="2" fill="#d97706"/>
+  <text x="205" y="383" class="val" style="font-size:5.1px;fill:#0f172a">r=-0.236 (p=0.021)</text>
+  <text x="38" y="409" class="axis" style="font-size:5.7px">Joint 5-Confound R2</text>
+  <rect x="150" y="400" width="99" height="10" rx="2" fill="#7c3aed"/>
+  <text x="255" y="409" class="val" style="font-size:5.1px;fill:#0f172a">R2=0.474 (Ashman D: 1.43 -&gt; 0.99)</text>
+  <text x="38" y="440" class="axis" style="font-size:5.5px;fill:#0f172a">Within-Folio AR(1) K&gt;=3: FolExc=-0.0636 (p=0.73 NULL) | Post-Confound Bif-in-Q p=0.036</text>
+  <text x="38" y="460" class="note" style="font-size:5.5px">Herbal-A &lt;NULL&gt; vs -in/-iin axis is static (zero AR(1)) &amp; heavily tied to word length/hapax rate.</text>
+  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="482" y="94" class="subtitle" style="font-size:8.8px">C. Exp1068 vs Exp1069: Quire vs Bifolium Variance &amp; Hand-2 Map</text>
+  <text x="486" y="118" class="val" style="font-size:6.0px;fill:#0f172a">Herbal-A (n=95): Quire 11.7% | Bif-in-Q 30.0% | Leaf 27.4% | R/V 31.0%</text>
+  <rect x="486.0" y="124" width="42.2" height="14" fill="#2563eb"/>
+  <rect x="528.2" y="124" width="107.9" height="14" fill="#16a34a"/>
+  <rect x="636.0" y="124" width="98.5" height="14" fill="#f59e0b"/>
+  <rect x="734.5" y="124" width="111.5" height="14" fill="#94a3b8"/>
+  <text x="486" y="162" class="val" style="font-size:6.0px;fill:#0f172a">Hand-2 HB (n=20): Quire 63.9% | Bif-in-Q 2.4% | Leaf 23.4% | R/V 10.3%</text>
+  <rect x="486.0" y="168" width="230.0" height="14" fill="#2563eb"/>
+  <rect x="716.0" y="168" width="8.7" height="14" fill="#16a34a"/>
+  <rect x="724.7" y="168" width="84.1" height="14" fill="#f59e0b"/>
+  <rect x="808.8" y="168" width="37.2" height="14" fill="#94a3b8"/>
+  <text x="486" y="206" class="axis" style="font-size:5.4px;fill:#334155">Blue=Quire | Green=Bifolium-in-Quire | Amber=Leaf-in-Bif | Gray=Same-Leaf R/V</text>
+  <line x1="482" y1="218" x2="882" y2="218" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="482" y="236" class="val" style="font-size:6.1px;fill:#0f172a">Exp1069 Herbal-B 3-Scribe Quire Map (ZodiacSummer Mean):</text>
+  <text x="486" y="256" class="axis" style="font-size:5.6px;fill:#0f172a">Quire D [H2(4)]</text>
+  <rect x="667" y="248" width="43" height="9" rx="2" fill="#2563eb"/>
+  <text x="826" y="256" class="val" style="font-size:5.4px;fill:#2563eb">-0.0309</text>
+  <text x="486" y="277" class="axis" style="font-size:5.6px;fill:#0f172a">Quire E [H2(8)]</text>
+  <rect x="710" y="269" width="51" height="9" rx="2" fill="#dc2626"/>
+  <text x="826" y="277" class="val" style="font-size:5.4px;fill:#dc2626">+0.0371</text>
+  <text x="486" y="298" class="axis" style="font-size:5.6px;fill:#0f172a">Quire F [H2(4)/H5(4)]</text>
+  <rect x="618" y="290" width="92" height="9" rx="2" fill="#2563eb"/>
+  <text x="826" y="298" class="val" style="font-size:5.4px;fill:#2563eb">-0.0658</text>
+  <text x="486" y="319" class="axis" style="font-size:5.6px;fill:#0f172a">Quire G [H2(4)]</text>
+  <rect x="710" y="311" width="82" height="9" rx="2" fill="#dc2626"/>
+  <text x="826" y="319" class="val" style="font-size:5.4px;fill:#dc2626">+0.0587</text>
+  <text x="486" y="340" class="axis" style="font-size:5.6px;fill:#0f172a">Quire H [H5(2)]</text>
+  <rect x="666" y="332" width="44" height="9" rx="2" fill="#2563eb"/>
+  <text x="826" y="340" class="val" style="font-size:5.4px;fill:#2563eb">-0.0316</text>
+  <text x="486" y="361" class="axis" style="font-size:5.6px;fill:#0f172a">Quire Q [H3(6)]</text>
+  <rect x="710" y="353" width="42" height="9" rx="2" fill="#dc2626"/>
+  <text x="826" y="361" class="val" style="font-size:5.4px;fill:#dc2626">+0.0304</text>
+  <line x1="482" y1="382" x2="882" y2="382" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="486" y="400" class="axis" style="font-size:5.5px;fill:#0f172a">• Hand-2 1D Bimodality (n=20): Ashman D=3.27, dBIC=-3.68 (boot p=0.27 NS)</text>
+  <text x="486" y="418" class="axis" style="font-size:5.5px;fill:#0f172a">• Hand-2 Conjoint r: raw=+0.855 -&gt; Quire-demeaned=-0.544 (Same-Leaf R/V r=+0.804, p=5.1e-3)</text>
+  <text x="486" y="436" class="val" style="font-size:5.6px;fill:#2563eb">• Hand-2 Summer/Winter split is Quire-block driven (E/G Summer vs D/F Winter: 63.9%), not within-quire!</text>
+  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,069 experiments).</text>
+  <text x="28" y="505" class="note">v15.222.0 (Exp1067-1069, Fig. 342): Drop-e Affix-Residual Collapse, Herbal-A Confound/Variance Audit &amp; Herbal-B Hand-2 Quire Blocks.</text>
+</svg>

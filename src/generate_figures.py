@@ -29699,6 +29699,101 @@ def build_fig341_exp1064_1066(r1064: dict, r1065: dict, r1066: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def build_fig342_exp1067_1069(r1067: dict, r1068: dict, r1069: dict) -> str:
+    w, h = 920, 520
+    lines = _svg_header(
+        w, h,
+        "Figure 342: Drop-e 49-Stem Affix-Residual Collapse (exp1067), Herbal-A Confound & Variance Audit (exp1068) & Herbal-B Hand-2 Quire Blocks (exp1069)",
+    )
+    lines.append('  <text x="28" y="34" class="title" style="font-size:11.0px">Fig. 342 — Drop-e Residual Collapse (exp1067), Herbal-A Confound/Variance (exp1068) &amp; Hand-2 Quire Blocks (exp1069)</text>')
+    lines.append('  <text x="28" y="53" class="note" style="font-size:6.3px">Removing R18/L18 collapses Drop-e 49-stem AR(1) to NULL (z=-0.23); Herbal-A R18 is 47.4% surface-confounded &amp; AR(1) NULL; Hand-2 is 63.9% Quire-level!</text>')
+
+    # Panel A (Top-Left): Exp1067 Drop-e 49-Stem Affix-Residual Collapse
+    lines.append('  <rect x="24" y="70" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="92" class="subtitle" style="font-size:8.8px">A. Exp1067: Drop-e 49-Stem AR(1) Collapse After Affix Control</text>')
+    pa67 = r1067["part_a_drivers_and_per_stem"]
+    pb67 = r1067["part_b_affix_independence_and_residual"]
+    pc67 = r1067["part_c_jumps_and_time_reversal"]
+    a_rows = [
+        ("Raw 1D LOLO PC1", pa67["lolo_pc1_hurwicz"]["excess_phi"], f"exc=+{pa67['lolo_pc1_hurwicz']['excess_phi']:.3f} (z={pa67['lolo_pc1_hurwicz']['z']:+.2f}, p=0.020)", "#2563eb"),
+        ("Corr w/ R18 Mode", pb67["within_leaf_corr_r18_starsmode"]["r"], f"Within-leaf r=+{pb67['within_leaf_corr_r18_starsmode']['r']:.3f} (p=1.1e-18!)", "#d97706"),
+        ("Corr w/ R18 Zodiac", pb67["within_leaf_corr_r18_zodiac"]["r"], f"Within-leaf r=+{pb67['within_leaf_corr_r18_zodiac']['r']:.3f} (p=1.0e-10!)", "#ea580c"),
+        ("Resid 1D AR(1) NULL", max(0.0, pb67["residualized_1d_lolo_ar1"]["excess_phi"]), f"exc={pb67['residualized_1d_lolo_ar1']['excess_phi']:+.4f} (z={pb67['residualized_1d_lolo_ar1']['z']:+.2f}, p=0.78 NULL)", "#94a3b8"),
+        ("Resid 49D AR(1) NULL", max(0.0, pb67["residualized_49d_ar1"]["lag1_cos_excess"]), f"Lag1Cos={pb67['residualized_49d_ar1']['lag1_cos_excess']:+.4f} (z={pb67['residualized_49d_ar1']['lag1_cos_z']:+.2f}, p=0.60 NULL)", "#94a3b8"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(a_rows):
+        yb = 106 + idx * 25
+        bw = max(6, min(105, int(max(0.0, val) * 180))) if val > 0 else 6
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="150" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156+bw}" y="{yb+9}" class="val" style="font-size:5.1px;fill:#0f172a">{txt}</text>')
+    lines.append(f'  <text x="38" y="254" class="note" style="font-size:5.5px">Joint Affix R2={pb67["joint_affix_r2_on_stem49_lolo"]:.3f}; ExKurt z={pc67["step_1d_excess_kurtosis"]["z"]:+.2f} (TimeRev NULL); Transfer 0/4 NULL!</text>')
+
+    # Panel B (Bottom-Left): Exp1068 Herbal-A Orthogonal Right-18 Confounds & AR(1) NULL
+    lines.append('  <rect x="24" y="284" width="430" height="202" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="38" y="306" class="subtitle" style="font-size:8.8px">B. Exp1068: Herbal-A R18 Confounds (R2=47.4%) &amp; AR(1) NULL</text>')
+    cf68 = r1068["part_c_confound_audit"]
+    ic68 = cf68["individual_confounds"]
+    ar68 = r1068["part_a_within_folio_ar1"]["k_ge_3"]
+    b_rows = [
+        ("Mean Word Length", abs(ic68["mean_word_len"]["pearson_r"]), f"r={ic68['mean_word_len']['pearson_r']:+.3f} (p=8.2e-5!)", "#dc2626"),
+        ("Folio Hapax Rate", abs(ic68["folio_hapax_rate"]["pearson_r"]), f"r={ic68['folio_hapax_rate']['pearson_r']:+.3f} (p=1.2e-3!)", "#ea580c"),
+        ("Rare Stem Rate", abs(ic68["rare_stem_rate"]["pearson_r"]), f"r={ic68['rare_stem_rate']['pearson_r']:+.3f} (p=0.021)", "#d97706"),
+        ("Joint 5-Confound R2", cf68["joint_5confound_r2"], f"R2={cf68['joint_5confound_r2']:.3f} (Ashman D: 1.43 -&gt; {cf68['post_confound_bimodality']['ashman_d']:.2f})", "#7c3aed"),
+    ]
+    for idx, (lbl, val, txt, col) in enumerate(b_rows):
+        yb = 322 + idx * 26
+        bw = max(6, min(110, int(val * 210)))
+        lines.append(f'  <text x="38" y="{yb+9}" class="axis" style="font-size:5.7px">{lbl}</text>')
+        lines.append(f'  <rect x="150" y="{yb}" width="{bw}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{156+bw}" y="{yb+9}" class="val" style="font-size:5.1px;fill:#0f172a">{txt}</text>')
+    lines.append(f'  <text x="38" y="440" class="axis" style="font-size:5.5px;fill:#0f172a">Within-Folio AR(1) K&gt;=3: FolExc={ar68["folio_demean"]["hurwicz_excess_phi"]:+.4f} (p=0.73 NULL) | Post-Confound Bif-in-Q p=0.036</text>')
+    lines.append('  <text x="38" y="460" class="note" style="font-size:5.5px">Herbal-A &lt;NULL&gt; vs -in/-iin axis is static (zero AR(1)) &amp; heavily tied to word length/hapax rate.</text>')
+
+    # Panel C (Right): Exp1068 vs Exp1069 Hierarchical Variance Decomposition & Hand-2 Quire Map
+    lines.append('  <rect x="468" y="70" width="428" height="416" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append('  <text x="482" y="94" class="subtitle" style="font-size:8.8px">C. Exp1068 vs Exp1069: Quire vs Bifolium Variance &amp; Hand-2 Map</text>')
+    vd68 = r1068["part_b_variance_decomposition_raw"]
+    vd69 = r1069["part_b_variance_decomposition"]["hand2_only_20"]
+    bm69 = r1069["part_a_bimodality"]["hand2_zodiac_summer"]
+    qm69 = r1069["part_c_3scribe_quire_map_and_confounds"]["quire_map"]
+    c_rows = [
+        ("Herbal-A (n=95)", vd68["pct_between_quire"], vd68["pct_within_quire_between_bifolium"], vd68["pct_within_bifolium_between_leaf"], vd68["pct_within_leaf_rv"]),
+        ("Hand-2 HB (n=20)", vd69["pct_between_quire"], vd69["pct_within_quire_between_bifolium"], vd69["pct_within_bifolium_between_leaf"], vd69["pct_within_leaf_rv"]),
+    ]
+    for idx, (lbl, pq, pb, pl, prv) in enumerate(c_rows):
+        yc = 118 + idx * 44
+        lines.append(f'  <text x="486" y="{yc}" class="val" style="font-size:6.0px;fill:#0f172a">{lbl}: Quire {pq:.1f}% | Bif-in-Q {pb:.1f}% | Leaf {pl:.1f}% | R/V {prv:.1f}%</text>')
+        scale = 3.6
+        x0 = 486.0
+        for seg, col in [(pq, "#2563eb"), (pb, "#16a34a"), (pl, "#f59e0b"), (prv, "#94a3b8")]:
+            sw = max(2.0, seg * scale)
+            lines.append(f'  <rect x="{x0:.1f}" y="{yc+6}" width="{sw:.1f}" height="14" fill="{col}"/>')
+            x0 += sw
+    lines.append('  <text x="486" y="206" class="axis" style="font-size:5.4px;fill:#334155">Blue=Quire | Green=Bifolium-in-Quire | Amber=Leaf-in-Bif | Gray=Same-Leaf R/V</text>')
+    lines.append('  <line x1="482" y1="218" x2="882" y2="218" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append('  <text x="482" y="236" class="val" style="font-size:6.1px;fill:#0f172a">Exp1069 Herbal-B 3-Scribe Quire Map (ZodiacSummer Mean):</text>')
+    for idx, qk in enumerate(["D", "E", "F", "G", "H", "Q"]):
+        qd = qm69[qk]
+        yq = 256 + idx * 21
+        zm = qd["zodiac_mean"]
+        hstr = "/".join(f"H{k}({v})" for k, v in sorted(qd["hands"].items()))
+        col = "#dc2626" if zm > 0 else "#2563eb"
+        lines.append(f'  <text x="486" y="{yq}" class="axis" style="font-size:5.6px;fill:#0f172a">Quire {qk} [{hstr}]</text>')
+        bw = max(6, min(110, int(abs(zm) * 1400)))
+        bx = 710 if zm >= 0 else 710 - bw
+        lines.append(f'  <rect x="{bx}" y="{yq-8}" width="{bw}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="826" y="{yq}" class="val" style="font-size:5.4px;fill:{col}">{zm:+.4f}</text>')
+    lines.append('  <line x1="482" y1="382" x2="882" y2="382" stroke="#cbd5e1" stroke-width="1"/>')
+    lines.append(f'  <text x="486" y="400" class="axis" style="font-size:5.5px;fill:#0f172a">• Hand-2 1D Bimodality (n=20): Ashman D={bm69["ashman_d"]:.2f}, dBIC={bm69["dbic_1_minus_2"]:+.2f} (boot p={bm69["boot_p_dbic"]:.2f} NS)</text>')
+    lines.append(f'  <text x="486" y="418" class="axis" style="font-size:5.5px;fill:#0f172a">• Hand-2 Conjoint r: raw=+{vd69["conjoint_raw_r"]:.3f} -&gt; Quire-demeaned={vd69["conjoint_quire_demeaned_r"]:+.3f} (Same-Leaf R/V r=+{vd69["same_leaf_rv_r"]:.3f}, p=5.1e-3)</text>')
+    lines.append('  <text x="486" y="436" class="val" style="font-size:5.6px;fill:#2563eb">• Hand-2 Summer/Winter split is Quire-block driven (E/G Summer vs D/F Winter: 63.9%), not within-quire!</text>')
+    lines.append('  <text x="486" y="468" class="val" style="font-size:6.5px;fill:#dc2626">Historical Plaintext Words Claimed: 0 (across 1,069 experiments).</text>')
+    lines.append('  <text x="28" y="505" class="note">v15.222.0 (Exp1067-1069, Fig. 342): Drop-e Affix-Residual Collapse, Herbal-A Confound/Variance Audit &amp; Herbal-B Hand-2 Quire Blocks.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -30754,6 +30849,9 @@ def generate_figures() -> list[Path]:
     r1064 = json.loads((RESULTS_DIR / "exp1064_herbalB_zodiac_axis_scribe_control_visual_16d_and_single_scribe_ar1.json").read_text(encoding="utf-8"))
     r1065 = json.loads((RESULTS_DIR / "exp1065_stars_rare_anchors_crossword_coupling_and_pure_stem49_ar1_audit.json").read_text(encoding="utf-8"))
     r1066 = json.loads((RESULTS_DIR / "exp1066_herbalA_bimodal_3dial_anatomy_pharma_transfer_and_visual_quire_audit.json").read_text(encoding="utf-8"))
+    r1067 = json.loads((RESULTS_DIR / "exp1067_stars_drop_e_49stem_ar1_anatomy_jumps_transfer_and_affix_residual.json").read_text(encoding="utf-8"))
+    r1068 = json.loads((RESULTS_DIR / "exp1068_herbalA_orthogonal_r18_scale_variance_decomp_and_confound_audit.json").read_text(encoding="utf-8"))
+    r1069 = json.loads((RESULTS_DIR / "exp1069_herbalB_hand2_bimodality_conjoint_bifolium_and_3scribe_quire_map.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -31097,6 +31195,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig339_exp1058_1060_left18_axis_right18_loo_zscore_audit_and_zodiac_polarity.svg", build_fig339_exp1058_1060(r1058, r1059, r1060)),
         (FIGURES_DIR / "fig340_exp1061_1063_zodiac_currierB_scope_crossword_decoupling_and_hurwicz.svg", build_fig340_exp1061_1063(r1061, r1062, r1063)),
         (FIGURES_DIR / "fig341_exp1064_1066_herbalB_single_scribe_pure49_ar1_and_herbalA_ortho_axis.svg", build_fig341_exp1064_1066(r1064, r1065, r1066)),
+        (FIGURES_DIR / "fig342_exp1067_1069_drop_e_residual_collapse_herbalA_confounds_and_hand2_quire_blocks.svg", build_fig342_exp1067_1069(r1067, r1068, r1069)),
     ]
     written = []
     for path, content in outputs:

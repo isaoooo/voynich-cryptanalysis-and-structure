@@ -934,6 +934,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1064 = load("exp1064_herbalB_zodiac_axis_scribe_control_visual_16d_and_single_scribe_ar1.json")
     r1065 = load("exp1065_stars_rare_anchors_crossword_coupling_and_pure_stem49_ar1_audit.json")
     r1066 = load("exp1066_herbalA_bimodal_3dial_anatomy_pharma_transfer_and_visual_quire_audit.json")
+    r1067 = load("exp1067_stars_drop_e_49stem_ar1_anatomy_jumps_transfer_and_affix_residual.json")
+    r1068 = load("exp1068_herbalA_orthogonal_r18_scale_variance_decomp_and_confound_audit.json")
+    r1069 = load("exp1069_herbalB_hand2_bimodality_conjoint_bifolium_and_3scribe_quire_map.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2745,6 +2748,15 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1066_herbalA_right18_mode_mw", "positive_claim", float(r1066["part_a_3dial_anatomy"]["dial_aurocs"]["Right_18"]["mw_p"])),
         ("exp1066_herbalA_vs_zodiac_88deg_null", "null_control", float(r1066["part_a_3dial_anatomy"]["currierB_axis_alignments"]["HA_Right18_vs_ZodiacSummer"]["perm_p_2s"])),
         ("exp1066_herbalA_quire_kw", "positive_claim", float(r1066["part_c_visuals_and_quire"]["quire_kruskal_p"])),
+        ("exp1067_drop_e_49stem_corr_r18_starsmode", "positive_claim", float(r1067["part_b_affix_independence_and_residual"]["within_leaf_corr_r18_starsmode"]["p"])),
+        ("exp1067_drop_e_49stem_residualized_49d_null", "null_control", float(r1067["part_b_affix_independence_and_residual"]["residualized_49d_ar1"]["lag1_cos_perm_p"])),
+        ("exp1067_drop_e_49stem_1d_exkurt_jump", "positive_claim", float(r1067["part_c_jumps_and_time_reversal"]["step_1d_excess_kurtosis"]["p_two"])),
+        ("exp1068_herbalA_r18_mean_word_len_confound", "positive_claim", float(r1068["part_c_confound_audit"]["individual_confounds"]["mean_word_len"]["pearson_p"])),
+        ("exp1068_herbalA_r18_within_folio_ar1_null", "null_control", float(r1068["part_a_within_folio_ar1"]["k_ge_3"]["folio_demean"]["perm_p"])),
+        ("exp1068_herbalA_post_confound_bifolium_in_quire_perm", "positive_claim", float(r1068["part_c_confound_audit"]["post_confound_variance_decomp"]["within_quire_bifolium_perm_p"])),
+        ("exp1069_herbalB_hand2_same_leaf_rv_r", "positive_claim", float(r1069["part_b_variance_decomposition"]["hand2_only_20"]["same_leaf_rv_p"])),
+        ("exp1069_herbalB_hand2_bifolium_in_quire_null", "null_control", float(r1069["part_b_variance_decomposition"]["hand2_only_20"]["within_quire_bifolium_perm_p"])),
+        ("exp1069_herbalB_hand2_1d_bimodality_boot_null", "null_control", float(r1069["part_a_bimodality"]["hand2_zodiac_summer"]["boot_p_dbic"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

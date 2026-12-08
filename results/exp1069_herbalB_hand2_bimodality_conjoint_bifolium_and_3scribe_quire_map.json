@@ -1,0 +1,361 @@
+{
+  "experiment": "Exp1069",
+  "title": "Herbal-B Hand-2 Bimodality vs Gradient, Quire vs Bifolium Variance & 3-Scribe Quire Map",
+  "part_a_bimodality": {
+    "hand2_zodiac_summer": {
+      "n": 20,
+      "ashman_d": 3.267,
+      "dbic_1_minus_2": -3.68,
+      "mu1": -0.0434,
+      "mu2": 0.0485,
+      "sd1": 0.032,
+      "sd2": 0.0237,
+      "boot_p_dbic": 0.26973,
+      "boot_p_ashman": 0.24476
+    },
+    "hand2_own_r18_pc1": {
+      "n": 20,
+      "ashman_d": 3.506,
+      "dbic_1_minus_2": -6.21,
+      "mu1": -0.0266,
+      "mu2": 0.1177,
+      "sd1": 0.0534,
+      "sd2": 0.023,
+      "boot_p_dbic": 0.52148,
+      "boot_p_ashman": 0.17982
+    },
+    "herbalB_all_32_zodiac": {
+      "n": 32,
+      "ashman_d": 2.005,
+      "dbic_1_minus_2": -4.8,
+      "mu1": -0.034,
+      "mu2": 0.046,
+      "sd1": 0.0516,
+      "sd2": 0.0226,
+      "boot_p_dbic": 0.23676,
+      "boot_p_ashman": 0.53247
+    },
+    "stars_ref_25_zodiac": {
+      "n": 25,
+      "ashman_d": 2.471,
+      "dbic_1_minus_2": -5.16,
+      "mu1": -0.0312,
+      "mu2": 0.0308,
+      "sd1": 0.031,
+      "sd2": 0.0173,
+      "boot_p_dbic": 0.33067,
+      "boot_p_ashman": 0.47353
+    }
+  },
+  "part_b_variance_decomposition": {
+    "hand2_only_20": {
+      "n_folios": 20,
+      "n_quires": 4,
+      "n_bifolia": 5,
+      "n_leaves": 10,
+      "pct_between_quire": 63.89,
+      "pct_within_quire_between_bifolium": 2.41,
+      "pct_within_bifolium_between_leaf": 23.36,
+      "pct_within_leaf_rv": 10.33,
+      "within_quire_bifolium_share_of_leaf_var_obs": 0.0936,
+      "within_quire_bifolium_share_null": 0.0878,
+      "within_quire_bifolium_perm_p": 0.27236,
+      "n_conjoint_leaf_pairs": 5,
+      "conjoint_raw_r": 0.8551,
+      "conjoint_raw_p": 0.064736,
+      "conjoint_quire_demeaned_r": -0.5445,
+      "conjoint_quire_demeaned_p": 0.34266,
+      "n_same_leaf_rv_pairs": 10,
+      "same_leaf_rv_r": 0.8036,
+      "same_leaf_rv_p": 0.0050983
+    },
+    "herbalB_all_32": {
+      "n_folios": 32,
+      "n_quires": 6,
+      "n_bifolia": 8,
+      "n_leaves": 16,
+      "pct_between_quire": 66.82,
+      "pct_within_quire_between_bifolium": 3.52,
+      "pct_within_bifolium_between_leaf": 18.43,
+      "pct_within_leaf_rv": 11.23,
+      "within_quire_bifolium_share_of_leaf_var_obs": 0.1604,
+      "within_quire_bifolium_share_null": 0.1965,
+      "within_quire_bifolium_perm_p": 0.43528,
+      "n_conjoint_leaf_pairs": 8,
+      "conjoint_raw_r": 0.8764,
+      "conjoint_raw_p": 0.0042898,
+      "conjoint_quire_demeaned_r": -0.357,
+      "conjoint_quire_demeaned_p": 0.38533,
+      "n_same_leaf_rv_pairs": 13,
+      "same_leaf_rv_r": 0.8187,
+      "same_leaf_rv_p": 0.00061996
+    }
+  },
+  "part_c_3scribe_quire_map_and_confounds": {
+    "quire_map": {
+      "D": {
+        "n_folios": 4,
+        "hands": {
+          "2": 4
+        },
+        "zodiac_mean": -0.0309,
+        "zodiac_sd": 0.049,
+        "bifolia": {
+          "2": [
+            {
+              "folio": "f26r",
+              "hand": "2",
+              "zodiac": -0.0837
+            },
+            {
+              "folio": "f26v",
+              "hand": "2",
+              "zodiac": -0.0658
+            },
+            {
+              "folio": "f31r",
+              "hand": "2",
+              "zodiac": -0.0168
+            },
+            {
+              "folio": "f31v",
+              "hand": "2",
+              "zodiac": 0.0426
+            }
+          ]
+        }
+      },
+      "E": {
+        "n_folios": 8,
+        "hands": {
+          "2": 8
+        },
+        "zodiac_mean": 0.0371,
+        "zodiac_sd": 0.028,
+        "bifolia": {
+          "1": [
+            {
+              "folio": "f33r",
+              "hand": "2",
+              "zodiac": 0.0558
+            },
+            {
+              "folio": "f33v",
+              "hand": "2",
+              "zodiac": 0.0428
+            },
+            {
+              "folio": "f40r",
+              "hand": "2",
+              "zodiac": 0.0801
+            },
+            {
+              "folio": "f40v",
+              "hand": "2",
+              "zodiac": 0.0214
+            }
+          ],
+          "2": [
+            {
+              "folio": "f34r",
+              "hand": "2",
+              "zodiac": -0.0111
+            },
+            {
+              "folio": "f34v",
+              "hand": "2",
+              "zodiac": 0.0099
+            },
+            {
+              "folio": "f39r",
+              "hand": "2",
+              "zodiac": 0.0335
+            },
+            {
+              "folio": "f39v",
+              "hand": "2",
+              "zodiac": 0.064
+            }
+          ]
+        }
+      },
+      "F": {
+        "n_folios": 8,
+        "hands": {
+          "5": 4,
+          "2": 4
+        },
+        "zodiac_mean": -0.0658,
+        "zodiac_sd": 0.0436,
+        "bifolia": {
+          "1": [
+            {
+              "folio": "f41r",
+              "hand": "5",
+              "zodiac": -0.1636
+            },
+            {
+              "folio": "f41v",
+              "hand": "5",
+              "zodiac": -0.0811
+            },
+            {
+              "folio": "f48r",
+              "hand": "5",
+              "zodiac": -0.0251
+            },
+            {
+              "folio": "f48v",
+              "hand": "5",
+              "zodiac": -0.0625
+            }
+          ],
+          "3": [
+            {
+              "folio": "f43r",
+              "hand": "2",
+              "zodiac": -0.0787
+            },
+            {
+              "folio": "f43v",
+              "hand": "2",
+              "zodiac": -0.0549
+            },
+            {
+              "folio": "f46r",
+              "hand": "2",
+              "zodiac": -0.0089
+            },
+            {
+              "folio": "f46v",
+              "hand": "2",
+              "zodiac": -0.0519
+            }
+          ]
+        }
+      },
+      "G": {
+        "n_folios": 4,
+        "hands": {
+          "2": 4
+        },
+        "zodiac_mean": 0.0587,
+        "zodiac_sd": 0.0212,
+        "bifolia": {
+          "2": [
+            {
+              "folio": "f50r",
+              "hand": "2",
+              "zodiac": 0.0467
+            },
+            {
+              "folio": "f50v",
+              "hand": "2",
+              "zodiac": 0.0303
+            },
+            {
+              "folio": "f55r",
+              "hand": "2",
+              "zodiac": 0.0827
+            },
+            {
+              "folio": "f55v",
+              "hand": "2",
+              "zodiac": 0.075
+            }
+          ]
+        }
+      },
+      "H": {
+        "n_folios": 2,
+        "hands": {
+          "5": 2
+        },
+        "zodiac_mean": -0.0316,
+        "zodiac_sd": 0.0117,
+        "bifolia": {
+          "1": [
+            {
+              "folio": "f57r",
+              "hand": "5",
+              "zodiac": -0.0433
+            },
+            {
+              "folio": "f66v",
+              "hand": "5",
+              "zodiac": -0.0198
+            }
+          ]
+        }
+      },
+      "Q": {
+        "n_folios": 6,
+        "hands": {
+          "3": 6
+        },
+        "zodiac_mean": 0.0304,
+        "zodiac_sd": 0.0183,
+        "bifolia": {
+          "2": [
+            {
+              "folio": "f94r",
+              "hand": "3",
+              "zodiac": 0.0471
+            },
+            {
+              "folio": "f94v",
+              "hand": "3",
+              "zodiac": 0.0114
+            },
+            {
+              "folio": "f95r1",
+              "hand": "3",
+              "zodiac": 0.0221
+            },
+            {
+              "folio": "f95r2",
+              "hand": "3",
+              "zodiac": 0.0082
+            },
+            {
+              "folio": "f95v1",
+              "hand": "3",
+              "zodiac": 0.035
+            },
+            {
+              "folio": "f95v2",
+              "hand": "3",
+              "zodiac": 0.0586
+            }
+          ]
+        }
+      }
+    },
+    "hand2_confounds": {
+      "mean_word_len": {
+        "pearson_r": -0.5179,
+        "pearson_p": 0.019335,
+        "spearman_rho": -0.4767,
+        "spearman_p": 0.033584
+      },
+      "n_tokens": {
+        "pearson_r": -0.1572,
+        "pearson_p": 0.50791,
+        "spearman_rho": -0.0707,
+        "spearman_p": 0.76707
+      },
+      "words_per_line": {
+        "pearson_r": 0.0053,
+        "pearson_p": 0.98219,
+        "spearman_rho": -0.0256,
+        "spearman_p": 0.9148
+      },
+      "rare_stem_rate": {
+        "pearson_r": -0.6182,
+        "pearson_p": 0.0036714,
+        "spearman_rho": -0.5158,
+        "spearman_p": 0.01992
+      }
+    }
+  }
+}

@@ -1082,6 +1082,9 @@ from exp1063_balneo_zodiac_vs_stars_mode_suffix_decomposition_and_hurwicz_audit 
 from exp1064_herbalB_zodiac_axis_scribe_control_visual_16d_and_single_scribe_ar1 import run_exp1064
 from exp1065_stars_rare_anchors_crossword_coupling_and_pure_stem49_ar1_audit import run_exp1065
 from exp1066_herbalA_bimodal_3dial_anatomy_pharma_transfer_and_visual_quire_audit import run_exp1066
+from exp1067_stars_drop_e_49stem_ar1_anatomy_jumps_transfer_and_affix_residual import run_exp1067
+from exp1068_herbalA_orthogonal_r18_scale_variance_decomp_and_confound_audit import run_exp1068
+from exp1069_herbalB_hand2_bimodality_conjoint_bifolium_and_3scribe_quire_map import run_exp1069
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2175,6 +2178,9 @@ def main():
     r1064 = run_exp1064()
     r1065 = run_exp1065()
     r1066 = run_exp1066()
+    r1067 = run_exp1067()
+    r1068 = run_exp1068()
+    r1069 = run_exp1069()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3451,6 +3457,9 @@ def main():
             "exp1064_herbalB_hand2_zodiac_r": r1064["part_a_scribe_decomposition"]["by_scribe"]["Hand_2"]["within_scribe_pc1_vs_zodiac_r"],
             "exp1065_drop_e_49stem_lag1_exc": r1065["part_b_pure_stem_ar1"]["Drop_e_49_Stems"]["lag1_cos_excess"],
             "exp1066_herbalA_r18_k2_auroc": r1066["part_a_3dial_anatomy"]["dial_aurocs"]["Right_18"]["auroc"],
+            "exp1067_drop_e_resid_49d_lag1_z": r1067["part_b_affix_independence_and_residual"]["residualized_49d_ar1"]["lag1_cos_z"],
+            "exp1068_herbalA_5confound_r2": r1068["part_c_confound_audit"]["joint_5confound_r2"],
+            "exp1069_hand2_between_quire_pct": r1069["part_b_variance_decomposition"]["hand2_only_20"]["pct_between_quire"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
