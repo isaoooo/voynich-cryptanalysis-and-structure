@@ -33644,6 +33644,117 @@ def build_fig387_exp1202_1204(r1202: dict, r1203: dict, r1204: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+
+def build_fig388_exp1205_1207(r1205: dict, r1206: dict, r1207: dict) -> str:
+    w, h = 1040, 440
+    lines = _svg_header(
+        w,
+        h,
+        "Fig. 388 — folio_y Sawtooth Independence (Exp1205), A-A vs A-B-A Showdown (Exp1206) & k<->t Series Close (Exp1207)",
+    )
+    lines.append('  <text x="24" y="32" class="title">Fig. 388 — folio_y Sawtooth Independence (Exp1205), A-A vs A-B-A Showdown (Exp1206) &amp; k&lt;-&gt;t Close (Exp1207)</text>')
+    lines.append('  <text x="24" y="50" class="note">Zero synthetic expansion: Q20 qot/ot survives sawtooth ctrl; A-A vs A-B-A share frame but split vocab; k-&gt;t survives strict interior (CLOSED).</text>')
+
+    # Panel A: Exp1205 Raw vs Sawtooth-Controlled Partial folio_y r
+    lines.append('  <rect x="20" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="34" y="86" class="subtitle">A. Exp1205: folio_y vs Sawtooth Ctrl</text>')
+    lines.append('  <text x="34" y="102" class="axis" style="font-size:9.1px">Raw (gray) vs Partial ctrl llen/wlen/edy/ey (color)</text>')
+
+    p2 = r1205["part2_sawtooth_independence_partial_controls"]
+    rows_a = [
+        ("Q20 qot+ot", p2["Stars_Q20"]["qot_ot_raw_r_p"][0], p2["Stars_Q20"]["qot_ot_partial_ctrl_llen_wlen_edy_ey_r_p"][0], "p=0.034*", "#dc2626"),
+        ("Q13 qot+ot", p2["Balneo_Q13"]["qot_ot_raw_r_p"][0], p2["Balneo_Q13"]["qot_ot_partial_ctrl_llen_wlen_edy_ey_r_p"][0], "NS", "#94a3b8"),
+        ("HA qot+ot", p2["Herbal_A"]["qot_ot_raw_r_p"][0], p2["Herbal_A"]["qot_ot_partial_ctrl_llen_wlen_edy_ey_r_p"][0], "NS", "#94a3b8"),
+        ("Q13 qok+ok", p2["Balneo_Q13"]["qok_ok_raw_r_p"][0], p2["Balneo_Q13"]["qok_ok_partial_ctrl_llen_wlen_edy_ey_r_p"][0], "p=0.003*", "#2563eb"),
+        ("Q20 qok+ok", p2["Stars_Q20"]["qok_ok_raw_r_p"][0], p2["Stars_Q20"]["qok_ok_partial_ctrl_llen_wlen_edy_ey_r_p"][0], "NS", "#64748b"),
+    ]
+    zx = 198.0
+    sc = 420.0
+    lines.append(f'  <line x1="{zx:.1f}" y1="112" x2="{zx:.1f}" y2="262" stroke="#94a3b8" stroke-dasharray="2,2"/>')
+    y0 = 116
+    for lbl, rv, pv, tag, col in rows_a:
+        br = max(2.0, abs(rv) * sc)
+        bp = max(2.0, abs(pv) * sc)
+        xr = zx - br if rv < 0 else zx
+        xp = zx - bp if pv < 0 else zx
+        lines.append(f'  <text x="34" y="{y0+13}" class="axis" style="font-size:8.7px">{lbl}</text>')
+        lines.append(f'  <rect x="{xr:.1f}" y="{y0}" width="{br:.1f}" height="7" rx="2" fill="#cbd5e1"/>')
+        lines.append(f'  <rect x="{xp:.1f}" y="{y0+9}" width="{bp:.1f}" height="9" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{zx+6:.1f}" y="{y0+16}" class="axis" style="font-size:8.3px">{pv:+.3f} ({tag})</text>')
+        y0 += 29
+
+    lines.append('  <line x1="34" y1="274" x2="328" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="34" y="292" class="axis" style="font-size:9.0px;font-weight:700">Layout &amp; 19-R1 Drift Alignment:</text>')
+    lines.append('  <text x="34" y="310" class="axis" style="font-size:8.6px">line_len drop: Q13 -0.320, HA -0.230 (wrap!)</text>')
+    lines.append('  <text x="34" y="327" class="axis" style="font-size:8.6px;fill:#0f766e">Full-width only: Q20 -0.092* vs Q13/HA NS</text>')
+    lines.append('  <text x="34" y="344" class="axis" style="font-size:8.6px">19-R1 vector r: Q13-HA +0.588 vs Q20 +0.27</text>')
+    lines.append('  <text x="34" y="361" class="axis" style="font-size:8.6px">All-3 neg R1: qok, she, cho, qo, ot, c, d</text>')
+    lines.append('  <text x="34" y="382" class="axis" style="font-size:8.6px;font-weight:700">2 mechanisms: wrap shortening vs Q20 qot.</text>')
+
+    # Panel B: Exp1206 A-A vs A-B-A Head-to-Head
+    lines.append('  <rect x="358" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="372" y="86" class="subtitle">B. Exp1206: A-A vs A-B-A Showdown</text>')
+    lines.append('  <text x="372" y="102" class="axis" style="font-size:9.1px">R1 share of repeating word A: A-A (blue) vs A-B-A (red)</text>')
+
+    contrasts = r1206["part1_lexical_overlap_and_morphology"]["top_r1_contrasts_aa_vs_aba"][:5]
+    y0 = 116
+    for row in contrasts:
+        lbl = row["r1"]
+        paa = row["aa_pct"]
+        paba = row["aba_pct"]
+        ba = max(3.0, (paa / 25.0) * 145.0)
+        bb = max(3.0, (paba / 25.0) * 145.0)
+        lines.append(f'  <text x="372" y="{y0+13}" class="axis" style="font-size:8.7px">{lbl}</text>')
+        lines.append(f'  <rect x="418" y="{y0}" width="{ba:.1f}" height="8" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <rect x="418" y="{y0+10}" width="{bb:.1f}" height="8" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{424+max(ba,bb):.1f}" y="{y0+13}" class="axis" style="font-size:8.2px">{paa:.1f}% vs {paba:.1f}%</text>')
+        y0 += 29
+
+    lines.append('  <line x1="372" y1="274" x2="666" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="372" y="292" class="axis" style="font-size:9.0px;font-weight:700">Shared Frame, Divergent Vocabulary:</text>')
+    lines.append('  <text x="372" y="310" class="axis" style="font-size:8.6px;fill:#0f766e">Same para OR=3.19 (3e-5); X/Y R1 r=0.83/0.79</text>')
+    lines.append('  <text x="372" y="327" class="axis" style="font-size:8.6px;fill:#b91c1c">Freq-ctrl O/E r=+0.138 (p=0.17 NS!)</text>')
+    lines.append('  <text x="372" y="344" class="axis" style="font-size:8.6px">Word len A: A-A 4.77 vs A-B-A 4.35 (p=0.006)</text>')
+    lines.append('  <text x="372" y="361" class="axis" style="font-size:8.6px">A-A: chol/qokeedy; A-B-A: daiin/shedy/chey</text>')
+    lines.append('  <text x="372" y="382" class="axis" style="font-size:8.6px;font-weight:700">Same burst loci, distinct lexical targets.</text>')
+
+    # Panel C: Exp1207 Closing k<->t Series
+    lines.append('  <rect x="696" y="64" width="324" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="710" y="86" class="subtitle">C. Exp1207: Closing k&lt;-&gt;t (Currier B)</text>')
+    lines.append('  <text x="710" y="102" class="axis" style="font-size:9.1px">Para_RelPos3Bin residual k-&gt;t (+pp &amp; z-score)</text>')
+
+    p1 = r1207["part1_same_vs_diff_r2_stem_control"]["Currier_B"]
+    p2c = r1207["part2_strict_interior_vs_boundary_simpson_control"]["Currier_B"]["strict_interior_shuffles"]["Para_RelPos3Bin"]
+    p2z = r1207["part2_strict_interior_vs_boundary_simpson_control"]["ZL_IT_Unanimous"]["strict_interior_shuffles"]["Para_RelPos3Bin"]
+    rows_c = [
+        ("Same-R2", p1["same_R2"]["residual_pp"], "z=+0.14 NS", "#94a3b8"),
+        ("Diff-R2", p1["diff_R2"]["residual_pp"], "z=+0.95 NS", "#64748b"),
+        ("Int All", p2c["all_lags"]["residual_pp"], "z=+3.51*", "#0d9488"),
+        ("Int lag1", p2c["lag1"]["residual_pp"], "z=+3.02*", "#2563eb"),
+        ("Int lag2+", p2c["lag2plus"]["residual_pp"], "z=+2.40*", "#7c3aed"),
+        ("ZL==IT Int", p2z["all_lags"]["residual_pp"], "z=+3.35*", "#0f766e"),
+    ]
+    y0 = 115
+    for lbl, rpp, tag, col in rows_c:
+        bw = max(3.0, (rpp / 3.2) * 125.0)
+        lines.append(f'  <text x="710" y="{y0+11}" class="axis" style="font-size:8.6px">{lbl}</text>')
+        lines.append(f'  <rect x="776" y="{y0}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{782+bw:.1f}" y="{y0+10}" class="axis" style="font-size:8.2px">+{rpp:.2f}pp ({tag})</text>')
+        y0 += 25
+
+    lines.append('  <line x1="710" y1="274" x2="1006" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="710" y="292" class="axis" style="font-size:9.0px;font-weight:700">Final Resolution (k&lt;-&gt;t CLOSED):</text>')
+    lines.append('  <text x="710" y="310" class="axis" style="font-size:8.6px">Boundary W0/Wlast pairs invert: 46.07%!</text>')
+    lines.append('  <text x="710" y="327" class="axis" style="font-size:8.6px;fill:#0f766e">Strict interior only: +1.78pp (mob 99.98%)</text>')
+    lines.append('  <text x="710" y="344" class="axis" style="font-size:8.6px">Same-R2 60.8% = marginal null (60.5%, NS)</text>')
+    lines.append('  <text x="710" y="361" class="axis" style="font-size:8.6px">lag1 vs lag2+ R1 drivers: r=+0.21 (p=0.20)</text>')
+    lines.append('  <text x="710" y="382" class="axis" style="font-size:8.6px;font-weight:700">Pure interior B coupling; k&lt;-&gt;t line CLOSED.</text>')
+
+    lines.append('  <text x="24" y="428" class="note">Sources: results/exp1205_*.json, exp1206_*.json, exp1207_*.json (v15.268.0). Zero historical plaintext words claimed.</text>')
+    lines.append('</svg>')
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -34837,6 +34948,9 @@ def generate_figures() -> list[Path]:
     r1202 = json.loads((RESULTS_DIR / "exp1202_stars_q20_h3_folio_y_qot_ot_drop_recto_verso_and_cross_section.json").read_text(encoding="utf-8"))
     r1203 = json.loads((RESULTS_DIR / "exp1203_ms408_lag1_immediate_repeat_aa_catalog_position_comma_it2an_vs_latin.json").read_text(encoding="utf-8"))
     r1204 = json.loads((RESULTS_DIR / "exp1204_kt_residual_coupling_simpson_stratified_shuffle_and_r1_pair_decomposition.json").read_text(encoding="utf-8"))
+    r1205 = json.loads((RESULTS_DIR / "exp1205_cross_codex_folio_y_all18_r1_r3_map_and_illustration_layout_control.json").read_text(encoding="utf-8"))
+    r1206 = json.loads((RESULTS_DIR / "exp1206_immediate_aa_vs_aba_palindrome_lexical_overlap_context_and_cooccurrence.json").read_text(encoding="utf-8"))
+    r1207 = json.loads((RESULTS_DIR / "exp1207_currierB_kt_coupling_r2_stem_control_strict_interior_and_lag_decomposition.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -35226,6 +35340,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig385_exp1196_1198_kt_order_aba_latin_and_long_para_stationarity.svg", build_fig385_exp1196_1198(r1196, r1197, r1198)),
         (FIGURES_DIR / "fig386_exp1199_1201_kt_marginal_xink_lagcurve_and_q20_folioy.svg", build_fig386_exp1199_1201(r1199, r1200, r1201)),
         (FIGURES_DIR / "fig387_exp1202_1204_folioy_qot_aa_catalog_and_kt_simpson.svg", build_fig387_exp1202_1204(r1202, r1203, r1204)),
+        (FIGURES_DIR / "fig388_exp1205_1207_folioy_sawtooth_aa_vs_aba_and_kt_close.svg", build_fig388_exp1205_1207(r1205, r1206, r1207)),
     ]
     written = []
     for path, content in outputs:

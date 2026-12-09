@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1204,
+  "n_experiments_indexed": 1207,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32724,6 +32724,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Source of Residual Same-Line k->t Coupling: Folio/Paragraph Stratified Shuffles (Simpson Control) & R1 Pair Decomposition",
       "headline": "Exp1204 — Pinpointing the Source of the Residual Same-Line k->t Coupling (+1.64 pp, z=+4.11) Folio/Paragraph-Stratified Slot Shuffles (Simpson's Paradox Control) & R1 Prefix-Pair Decomposition.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1205,
+      "exp_id": "Exp1205",
+      "script": "src/exp1205_cross_codex_folio_y_all18_r1_r3_map_and_illustration_layout_control.py",
+      "result_json": "results/exp1205_cross_codex_folio_y_all18_r1_r3_map_and_illustration_layout_control.json",
+      "figure": "Fig. 388",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Cross-Codex folio_y Vertical Drift Across All-18 R1 & Major R3 Affixes, Exp582/597 Sawtooth Independence & Illustration-Layout Control",
+      "headline": "Exp1205 — Cross-Codex folio_y Physical Vertical Drift Across All-18 R1 Prefixes & Major R3 Suffixes, Partial Control for Exp582/597 Sawtooth (line_len, -edy/-ey), & Illustration-Layout Audit.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1206,
+      "exp_id": "Exp1206",
+      "script": "src/exp1206_immediate_aa_vs_aba_palindrome_lexical_overlap_context_and_cooccurrence.py",
+      "result_json": "results/exp1206_immediate_aa_vs_aba_palindrome_lexical_overlap_context_and_cooccurrence.json",
+      "figure": "Fig. 388",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Head-to-Head Comparison of Immediate Repeats (A-A, n=293) vs 3-Word Palindromes (A-B-A, n=293): Lexical Overlap, Co-occurrence & Flanking Context",
+      "headline": "Exp1206 — Direct Head-to-Head Dissection of Immediate Repeats (A-A, n=293) vs 3-Word Palindromes (A-B-A, n=293) Vocabulary Overlap (Frequency-Controlled), Same-Paragraph/Folio Co-occurrence & Flanking Context Comparison.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1207,
+      "exp_id": "Exp1207",
+      "script": "src/exp1207_currierB_kt_coupling_r2_stem_control_strict_interior_and_lag_decomposition.py",
+      "result_json": "results/exp1207_currierB_kt_coupling_r2_stem_control_strict_interior_and_lag_decomposition.json",
+      "figure": "Fig. 388",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Closing the k<->t Series: Same-R2-Stem Control, Strict Line-Interior Simpson Shuffle & lag=1 vs lag>=2 Driver Separation in Currier B",
+      "headline": "Exp1207 — Closing the k<->t Series: Same-R2-Stem Control, Strict Line-Interior (Excl. W0/Wlast) Simpson-Controlled Shuffle & lag=1 vs lag>=2 Driver Decomposition in Currier B.",
       "fdr_tests": []
     }
   ]

@@ -1,0 +1,329 @@
+{
+  "experiment": "Exp1206",
+  "title": "Head-to-Head Comparison of Immediate Repeats (A-A, n=293) vs 3-Word Palindromes (A-B-A, n=293): Lexical Overlap, Co-occurrence & Flanking Context",
+  "delta_vs_prior_exp1156_1158_1197_1200_1203": "Exp1156/1158/1197/1200/1203 analyzed lag-1 A-A and lag-2 A-B-A separately; Exp1206 directly tests whether A-A and A-B-A share the same frequency-controlled repeating vocabulary, co-occur in the same paragraphs/folios, and sit inside identical flanking X [...] Y slot frames.",
+  "part1_lexical_overlap_and_morphology": {
+    "n_aa": 293,
+    "n_aba": 293,
+    "unique_aa_types": 110,
+    "unique_aba_types": 100,
+    "shared_types": 56,
+    "type_jaccard": 0.3636,
+    "aa_tokens_in_shared_types_pct": 77.82,
+    "aba_tokens_in_shared_types_pct": 79.52,
+    "top100_raw_count_spearman_r_p": [
+      0.5204,
+      2.857595840943511e-08
+    ],
+    "top100_freq_controlled_oe_spearman_r_p": [
+      0.1377,
+      0.17200789965275962
+    ],
+    "mean_len_A_aa_vs_aba": [
+      4.768,
+      4.348
+    ],
+    "len_A_mw_p": 0.006037714365050395,
+    "aa_favored_words": [
+      {
+        "word": "chol",
+        "len": 4,
+        "corpus_freq": 378,
+        "aa_n": 25,
+        "aba_n": 10,
+        "diff_aa_minus_aba": 15
+      },
+      {
+        "word": "qokeedy",
+        "len": 7,
+        "corpus_freq": 306,
+        "aa_n": 18,
+        "aba_n": 6,
+        "diff_aa_minus_aba": 12
+      },
+      {
+        "word": "qokedy",
+        "len": 6,
+        "corpus_freq": 275,
+        "aa_n": 17,
+        "aba_n": 8,
+        "diff_aa_minus_aba": 9
+      },
+      {
+        "word": "chor",
+        "len": 4,
+        "corpus_freq": 209,
+        "aa_n": 7,
+        "aba_n": 1,
+        "diff_aa_minus_aba": 6
+      },
+      {
+        "word": "dy",
+        "len": 2,
+        "corpus_freq": 247,
+        "aa_n": 8,
+        "aba_n": 4,
+        "diff_aa_minus_aba": 4
+      },
+      {
+        "word": "okaiin",
+        "len": 6,
+        "corpus_freq": 204,
+        "aa_n": 6,
+        "aba_n": 3,
+        "diff_aa_minus_aba": 3
+      },
+      {
+        "word": "okeey",
+        "len": 5,
+        "corpus_freq": 157,
+        "aa_n": 5,
+        "aba_n": 2,
+        "diff_aa_minus_aba": 3
+      },
+      {
+        "word": "chdy",
+        "len": 4,
+        "corpus_freq": 140,
+        "aa_n": 4,
+        "aba_n": 1,
+        "diff_aa_minus_aba": 3
+      }
+    ],
+    "aba_favored_words": [
+      {
+        "word": "daiin",
+        "len": 5,
+        "corpus_freq": 816,
+        "aa_n": 11,
+        "aba_n": 23,
+        "diff_aa_minus_aba": -12
+      },
+      {
+        "word": "shedy",
+        "len": 5,
+        "corpus_freq": 424,
+        "aa_n": 9,
+        "aba_n": 17,
+        "diff_aa_minus_aba": -8
+      },
+      {
+        "word": "chey",
+        "len": 4,
+        "corpus_freq": 337,
+        "aa_n": 2,
+        "aba_n": 10,
+        "diff_aa_minus_aba": -8
+      },
+      {
+        "word": "shey",
+        "len": 4,
+        "corpus_freq": 268,
+        "aa_n": 1,
+        "aba_n": 9,
+        "diff_aa_minus_aba": -8
+      },
+      {
+        "word": "chedy",
+        "len": 5,
+        "corpus_freq": 492,
+        "aa_n": 9,
+        "aba_n": 16,
+        "diff_aa_minus_aba": -7
+      },
+      {
+        "word": "qokain",
+        "len": 6,
+        "corpus_freq": 277,
+        "aa_n": 3,
+        "aba_n": 10,
+        "diff_aa_minus_aba": -7
+      },
+      {
+        "word": "aiin",
+        "len": 4,
+        "corpus_freq": 465,
+        "aa_n": 1,
+        "aba_n": 7,
+        "diff_aa_minus_aba": -6
+      },
+      {
+        "word": "s",
+        "len": 1,
+        "corpus_freq": 308,
+        "aa_n": 1,
+        "aba_n": 7,
+        "diff_aa_minus_aba": -6
+      }
+    ],
+    "top_r1_contrasts_aa_vs_aba": [
+      {
+        "r1": "cho",
+        "aa_pct": 11.26,
+        "aba_pct": 4.1,
+        "diff_pp": 7.17,
+        "fisher_p": 0.0016410950465163417
+      },
+      {
+        "r1": "NONE",
+        "aa_pct": 4.1,
+        "aba_pct": 10.24,
+        "diff_pp": -6.14,
+        "fisher_p": 0.005883203752640204
+      },
+      {
+        "r1": "che",
+        "aa_pct": 5.46,
+        "aba_pct": 11.26,
+        "diff_pp": -5.8,
+        "fisher_p": 0.0162017663643676
+      },
+      {
+        "r1": "qok",
+        "aa_pct": 21.84,
+        "aba_pct": 16.04,
+        "diff_pp": 5.8,
+        "fisher_p": 0.09134566292534359
+      },
+      {
+        "r1": "she",
+        "aa_pct": 4.78,
+        "aba_pct": 10.58,
+        "diff_pp": -5.8,
+        "fisher_p": 0.012297709304309483
+      },
+      {
+        "r1": "da",
+        "aa_pct": 6.14,
+        "aba_pct": 9.9,
+        "diff_pp": -3.75,
+        "fisher_p": 0.1275346051001333
+      },
+      {
+        "r1": "ok",
+        "aa_pct": 8.19,
+        "aba_pct": 5.12,
+        "diff_pp": 3.07,
+        "fisher_p": 0.18427163961412654
+      },
+      {
+        "r1": "ot",
+        "aa_pct": 6.48,
+        "aba_pct": 3.41,
+        "diff_pp": 3.07,
+        "fisher_p": 0.1262799572047613
+      }
+    ]
+  },
+  "part2_cooccurrence_and_sections": {
+    "paragraphs_ge25w_n": 232,
+    "para_2x2_both_aaOnly_abaOnly_none": [
+      87,
+      47,
+      36,
+      62
+    ],
+    "para_cooccurrence_or_p": [
+      3.188,
+      3.258537570590934e-05
+    ],
+    "para_rate_spearman_r_p": [
+      0.1829,
+      0.0051965970417696015
+    ],
+    "folios_ge50w_n": 193,
+    "folio_rate_spearman_r_p": [
+      0.1654,
+      0.021533940643427705
+    ],
+    "section_rates_per_1k_words": {
+      "Herbal_A": {
+        "n_words": 7797,
+        "aa_per_1k_w": 9.23,
+        "aba_per_1k_w": 7.7
+      },
+      "Herbal_B": {
+        "n_words": 3360,
+        "aa_per_1k_w": 7.14,
+        "aba_per_1k_w": 5.06
+      },
+      "Text_Pharma_B": {
+        "n_words": 2051,
+        "aa_per_1k_w": 7.31,
+        "aba_per_1k_w": 9.75
+      },
+      "Balneo_Q13": {
+        "n_words": 6184,
+        "aa_per_1k_w": 10.67,
+        "aba_per_1k_w": 13.75
+      },
+      "Pharma_A": {
+        "n_words": 2291,
+        "aa_per_1k_w": 7.86,
+        "aba_per_1k_w": 10.48
+      },
+      "Stars_Q20": {
+        "n_words": 10713,
+        "aa_per_1k_w": 7.75,
+        "aba_per_1k_w": 7.28
+      }
+    }
+  },
+  "part3_flanking_context": {
+    "mean_len_X_aa_vs_aba_p": [
+      5.051,
+      4.9,
+      0.3072478913571026
+    ],
+    "mean_len_Y_aa_vs_aba_p": [
+      4.786,
+      4.708,
+      0.6198711420196046
+    ],
+    "mean_rel_pos_aa_vs_aba_p": [
+      0.5101,
+      0.4964,
+      0.5153575331825344
+    ],
+    "left_X_r1_profile_spearman_r_p": [
+      0.8311,
+      1.046268345823088e-05
+    ],
+    "right_Y_r1_profile_spearman_r_p": [
+      0.7872,
+      6.353022852176711e-05
+    ],
+    "extended_burst_counts": {
+      "aa_X_eq_A_triple": 11,
+      "aba_X_eq_B": 5,
+      "aba_Y_eq_B": 5
+    }
+  },
+  "summary": {
+    "type_jaccard_and_token_overlap_pct": [
+      0.3636,
+      77.82,
+      79.52
+    ],
+    "top100_raw_vs_freq_ctrl_oe_r": [
+      0.5204,
+      0.1377
+    ],
+    "len_A_aa_vs_aba_mw_p": [
+      4.768,
+      4.348,
+      0.006037714365050395
+    ],
+    "para_rate_r_p_and_folio_rate_r_p": [
+      0.1829,
+      0.0051965970417696015,
+      0.1654,
+      0.021533940643427705
+    ],
+    "flanking_X_Y_r1_profile_r": [
+      0.8311,
+      0.7872
+    ]
+  },
+  "historical_plaintext_words_claimed": 0
+}

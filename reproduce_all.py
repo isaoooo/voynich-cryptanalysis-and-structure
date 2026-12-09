@@ -1220,6 +1220,9 @@ from exp1201_stars_q20_h3_vertical_kt_drift_and_all18_r1_progression import run_
 from exp1202_stars_q20_h3_folio_y_qot_ot_drop_recto_verso_and_cross_section import run_exp1202
 from exp1203_ms408_lag1_immediate_repeat_aa_catalog_position_comma_it2an_vs_latin import run_exp1203
 from exp1204_kt_residual_coupling_simpson_stratified_shuffle_and_r1_pair_decomposition import run_exp1204
+from exp1205_cross_codex_folio_y_all18_r1_r3_map_and_illustration_layout_control import run_exp1205
+from exp1206_immediate_aa_vs_aba_palindrome_lexical_overlap_context_and_cooccurrence import run_exp1206
+from exp1207_currierB_kt_coupling_r2_stem_control_strict_interior_and_lag_decomposition import run_exp1207
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2451,6 +2454,9 @@ def main():
     r1202 = run_exp1202()
     r1203 = run_exp1203()
     r1204 = run_exp1204()
+    r1205 = run_exp1205()
+    r1206 = run_exp1206()
+    r1207 = run_exp1207()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3913,6 +3919,12 @@ def main():
             "exp1203_aa_it2an_agree_pct": r1203["part2_artifact_controls"]["it2an_agreement_audit"]["aa_it_exact_pair_match_pct"],
             "exp1204_para_relpos3_res_z": r1204["part1_hierarchical_simpson_control"]["Full_Prose"]["Para_RelPos3Bin"]["all_lags"]["residual_z"],
             "exp1204_loo_drop_top3_folio5_pp": r1204["part2_r1_pair_decomposition"]["leave_one_out_sensitivity"]["drop_top3_r1_pairs"]["res_vs_folio5_pp"],
+            "exp1205_q20_qot_ot_partial_r": r1205["part2_sawtooth_independence_partial_controls"]["Stars_Q20"]["qot_ot_partial_ctrl_llen_wlen_edy_ey_r_p"][0],
+            "exp1205_q13_qok_ok_partial_r": r1205["part2_sawtooth_independence_partial_controls"]["Balneo_Q13"]["qok_ok_partial_ctrl_llen_wlen_edy_ey_r_p"][0],
+            "exp1206_aa_aba_para_or": r1206["part2_cooccurrence_and_sections"]["para_cooccurrence_or_p"][0],
+            "exp1206_aa_aba_oe_r": r1206["part1_lexical_overlap_and_morphology"]["top100_freq_controlled_oe_spearman_r_p"][0],
+            "exp1207_curB_strict_interior_para3_z": r1207["part2_strict_interior_vs_boundary_simpson_control"]["Currier_B"]["strict_interior_shuffles"]["Para_RelPos3Bin"]["all_lags"]["residual_z"],
+            "exp1207_curB_same_r2_res_z": r1207["part1_same_vs_diff_r2_stem_control"]["Currier_B"]["same_R2"]["residual_z"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

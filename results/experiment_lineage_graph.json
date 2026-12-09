@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1204,
-  "n_edges": 1821,
+  "n_nodes": 1207,
+  "n_edges": 1828,
   "status_counts": {
     "refuted": 48,
-    "supported": 1052,
+    "supported": 1055,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1431,
+    "derived_from": 1438,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -15142,6 +15142,11 @@
           "exp_id": "Exp457",
           "exp_num": 457,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1207",
+          "exp_num": 1207,
+          "relation": "derived_from"
         }
       ]
     },
@@ -19524,6 +19529,11 @@
           "exp_id": "Exp578",
           "exp_num": 578,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1205",
+          "exp_num": 1205,
+          "relation": "derived_from"
         }
       ]
     },
@@ -19742,6 +19752,11 @@
         {
           "exp_id": "Exp585",
           "exp_num": 585,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1205",
+          "exp_num": 1205,
           "relation": "derived_from"
         }
       ]
@@ -39612,6 +39627,11 @@
           "exp_id": "Exp1158",
           "exp_num": 1158,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1206",
+          "exp_num": 1206,
+          "relation": "derived_from"
         }
       ]
     },
@@ -40868,6 +40888,11 @@
           "exp_id": "Exp1196",
           "exp_num": 1196,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1207",
+          "exp_num": 1207,
+          "relation": "derived_from"
         }
       ]
     },
@@ -41001,6 +41026,11 @@
         {
           "exp_id": "Exp1200",
           "exp_num": 1200,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1206",
+          "exp_num": 1206,
           "relation": "derived_from"
         }
       ]
@@ -41197,7 +41227,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1206",
+          "exp_num": 1206,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1204",
@@ -41217,6 +41253,96 @@
         {
           "exp_id": "Exp1199",
           "exp_num": 1199,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1205",
+      "exp_num": 1205,
+      "title": "Cross-Codex folio_y Vertical Drift Across All-18 R1 & Major R3 Affixes, Exp582/597 Sawtooth Independence & Illustration-Layout Control",
+      "headline": "Exp1205 — Cross-Codex folio_y Physical Vertical Drift Across All-18 R1 Prefixes & Major R3 Suffixes, Partial Control for Exp582/597 Sawtooth (line_len, -edy/-ey), & Illustration-Layout Audit.",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 388",
+      "script": "src/exp1205_cross_codex_folio_y_all18_r1_r3_map_and_illustration_layout_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp575",
+          "exp_num": 575,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp582",
+          "exp_num": 582,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1206",
+      "exp_num": 1206,
+      "title": "Head-to-Head Comparison of Immediate Repeats (A-A, n=293) vs 3-Word Palindromes (A-B-A, n=293): Lexical Overlap, Co-occurrence & Flanking Context",
+      "headline": "Exp1206 — Direct Head-to-Head Dissection of Immediate Repeats (A-A, n=293) vs 3-Word Palindromes (A-B-A, n=293) Vocabulary Overlap (Frequency-Controlled), Same-Paragraph/Folio Co-occurrence & Flanking Context Comparison.",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 388",
+      "script": "src/exp1206_immediate_aa_vs_aba_palindrome_lexical_overlap_context_and_cooccurrence.py",
+      "parents": [
+        {
+          "exp_id": "Exp1156",
+          "exp_num": 1156,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1197",
+          "exp_num": 1197,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1203",
+          "exp_num": 1203,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1207",
+      "exp_num": 1207,
+      "title": "Closing the k<->t Series: Same-R2-Stem Control, Strict Line-Interior Simpson Shuffle & lag=1 vs lag>=2 Driver Separation in Currier B",
+      "headline": "Exp1207 — Closing the k<->t Series: Same-R2-Stem Control, Strict Line-Interior (Excl. W0/Wlast) Simpson-Controlled Shuffle & lag=1 vs lag>=2 Driver Decomposition in Currier B.",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 388",
+      "script": "src/exp1207_currierB_kt_coupling_r2_stem_control_strict_interior_and_lag_decomposition.py",
+      "parents": [
+        {
+          "exp_id": "Exp453",
+          "exp_num": 453,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1193",
+          "exp_num": 1193,
           "relation": "derived_from"
         }
       ],
@@ -47363,6 +47489,15 @@
       "evidence_source": "theme_chain"
     },
     {
+      "source": "Exp453",
+      "target": "Exp1207",
+      "source_num": 453,
+      "target_num": 1207,
+      "relation": "derived_from",
+      "note": "Cited in Exp1207 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp455",
       "target": "Exp456",
       "source_num": 455,
@@ -49109,6 +49244,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp575",
+      "target": "Exp1205",
+      "source_num": 575,
+      "target_num": 1205,
+      "relation": "derived_from",
+      "note": "Cited in Exp1205 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp576",
       "target": "Exp579",
       "source_num": 576,
@@ -49188,6 +49332,15 @@
       "relation": "derived_from",
       "note": "Verso sawtooth survives 7/7 controls including strictly interior paragraphs (r=-0.274, p=0.0054)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp582",
+      "target": "Exp1205",
+      "source_num": 582,
+      "target_num": 1205,
+      "relation": "derived_from",
+      "note": "Cited in Exp1205 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp583",
@@ -57056,6 +57209,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1156",
+      "target": "Exp1206",
+      "source_num": 1156,
+      "target_num": 1206,
+      "relation": "derived_from",
+      "note": "Cited in Exp1206 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1157",
       "target": "Exp1162",
       "source_num": 1157,
@@ -57542,6 +57704,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1193",
+      "target": "Exp1207",
+      "source_num": 1193,
+      "target_num": 1207,
+      "relation": "derived_from",
+      "note": "Cited in Exp1207 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1194",
       "target": "Exp1197",
       "source_num": 1194,
@@ -57578,6 +57749,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1197",
+      "target": "Exp1206",
+      "source_num": 1197,
+      "target_num": 1206,
+      "relation": "derived_from",
+      "note": "Cited in Exp1206 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1198",
       "target": "Exp1201",
       "source_num": 1198,
@@ -57611,6 +57791,15 @@
       "target_num": 1202,
       "relation": "derived_from",
       "note": "Cited in Exp1202 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1203",
+      "target": "Exp1206",
+      "source_num": 1203,
+      "target_num": 1206,
+      "relation": "derived_from",
+      "note": "Cited in Exp1206 docstring",
       "evidence_source": "docstring"
     }
   ]
