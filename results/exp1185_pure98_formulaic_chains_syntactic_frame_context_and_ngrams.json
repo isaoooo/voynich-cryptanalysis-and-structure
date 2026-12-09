@@ -1,0 +1,390 @@
+{
+  "experiment": "Exp1185",
+  "title": "Syntactic Frame, Boundary Context & 3-/4-Word Chain Expansion Audit of the 98 Pure Gate-C13 Formulaic Chains",
+  "data_provenance": {
+    "source_files": [
+      "data/ZL3b-n.txt",
+      "data/transcriptions/IT2a-n.txt",
+      "results/exp1181_*.json",
+      "results/exp1182_*.json"
+    ],
+    "n_pure_chains": 98,
+    "pure_chain_total_occurrences": 767,
+    "counts_by_dialect": {
+      "Currier_B": 66,
+      "Currier_A": 20,
+      "Shared_AB": 12
+    }
+  },
+  "part1_morphological_frames_and_1d_alignment": {
+    "top15_r1_r3_frames": [
+      [
+        "she+y -> qok+dy",
+        21
+      ],
+      [
+        "che+y -> qok+ey",
+        19
+      ],
+      [
+        "da+in -> da+<NULL>",
+        19
+      ],
+      [
+        "che+y -> qok+in",
+        18
+      ],
+      [
+        "she+y -> qok+iin",
+        17
+      ],
+      [
+        "she+<NULL> -> qok+in",
+        17
+      ],
+      [
+        "she+y -> qok+edy",
+        15
+      ],
+      [
+        "qok+dy -> qok+edy",
+        14
+      ],
+      [
+        "she+y -> qok+ey",
+        13
+      ],
+      [
+        "che+y -> qo+<NULL>",
+        13
+      ],
+      [
+        "qok+in -> che+y",
+        13
+      ],
+      [
+        "qok+edy -> qok+dy",
+        12
+      ],
+      [
+        "qok+in -> o+<NULL>",
+        12
+      ],
+      [
+        "ot+l -> che+y",
+        11
+      ],
+      [
+        "qok+r -> she+y",
+        11
+      ]
+    ],
+    "currier_B_sh_ch_edy_to_qo_ok_share_pct": 57.94,
+    "currier_B_superframe_tokens": [
+      310,
+      535
+    ],
+    "currier_A_ch_sh_d_frame_share_pct": 69.29,
+    "currier_A_superframe_tokens": [
+      97,
+      140
+    ],
+    "exp1181_1d_r1_gradient_alignment": {
+      "fwd_occ": 438,
+      "rev_occ": 239,
+      "same_r1_occ": 90,
+      "fwd_share_among_diff_r1_pct": 64.7
+    },
+    "mean_rel_pos_by_dialect": {
+      "Currier_A": 0.5048,
+      "Shared_AB": 0.5917,
+      "Currier_B": 0.512
+    }
+  },
+  "part2_flanking_context_and_boundaries": {
+    "left_entropy_pure_vs_bg_bits": [
+      7.657,
+      9.143
+    ],
+    "right_entropy_pure_vs_bg_bits": [
+      7.482,
+      9.121
+    ],
+    "line_start_attach_pct_pure_vs_bg": [
+      6.65,
+      13.76
+    ],
+    "line_start_OR_and_p": [
+      0.446,
+      8.81e-10
+    ],
+    "line_end_attach_pct_pure_vs_bg": [
+      10.95,
+      13.65
+    ],
+    "line_end_OR_and_p": [
+      0.778,
+      0.03255
+    ],
+    "top10_left_words": [
+      [
+        "<LINE_START>",
+        51
+      ],
+      [
+        "ol",
+        25
+      ],
+      [
+        "shedy",
+        17
+      ],
+      [
+        "chedy",
+        14
+      ],
+      [
+        "chol",
+        10
+      ],
+      [
+        "qokeedy",
+        10
+      ],
+      [
+        "qokedy",
+        10
+      ],
+      [
+        "qokeey",
+        10
+      ],
+      [
+        "daiin",
+        9
+      ],
+      [
+        "ar",
+        9
+      ]
+    ],
+    "top10_right_words": [
+      [
+        "<LINE_END>",
+        84
+      ],
+      [
+        "chedy",
+        25
+      ],
+      [
+        "daiin",
+        16
+      ],
+      [
+        "ol",
+        16
+      ],
+      [
+        "qokeedy",
+        15
+      ],
+      [
+        "shedy",
+        15
+      ],
+      [
+        "qokain",
+        13
+      ],
+      [
+        "qokeey",
+        12
+      ],
+      [
+        "qokedy",
+        10
+      ],
+      [
+        "chol",
+        8
+      ]
+    ]
+  },
+  "part3_3word_and_4word_expansion": {
+    "n_trigrams_ge3": 12,
+    "pure_occ_extending_to_trigram_ge3_pct": 6.52,
+    "top15_trigrams": [
+      {
+        "trigram": "shey qokain chedy",
+        "obs": 6,
+        "unan_obs": 4,
+        "exp_markov1": 0.828,
+        "oe_markov1": 7.25
+      },
+      {
+        "trigram": "shedy qokedy qokeedy",
+        "obs": 6,
+        "unan_obs": 2,
+        "exp_markov1": 1.114,
+        "oe_markov1": 5.39
+      },
+      {
+        "trigram": "sheedy qokedy chedy",
+        "obs": 6,
+        "unan_obs": 2,
+        "exp_markov1": 0.189,
+        "oe_markov1": 31.68
+      },
+      {
+        "trigram": "ol shedy qokedy",
+        "obs": 5,
+        "unan_obs": 2,
+        "exp_markov1": 1.254,
+        "oe_markov1": 3.99
+      },
+      {
+        "trigram": "chedy qokain chckhy",
+        "obs": 4,
+        "unan_obs": 2,
+        "exp_markov1": 0.674,
+        "oe_markov1": 5.93
+      },
+      {
+        "trigram": "qokedy qokeedy qokedy",
+        "obs": 4,
+        "unan_obs": 2,
+        "exp_markov1": 0.56,
+        "oe_markov1": 7.14
+      },
+      {
+        "trigram": "shedy qokeedy qotedy",
+        "obs": 4,
+        "unan_obs": 4,
+        "exp_markov1": 0.3,
+        "oe_markov1": 13.33
+      },
+      {
+        "trigram": "shedy qokeedy qokedy",
+        "obs": 4,
+        "unan_obs": 2,
+        "exp_markov1": 0.6,
+        "oe_markov1": 6.67
+      },
+      {
+        "trigram": "chey qol chedy",
+        "obs": 4,
+        "unan_obs": 1,
+        "exp_markov1": 0.789,
+        "oe_markov1": 5.07
+      },
+      {
+        "trigram": "shedy qokedy shedy",
+        "obs": 4,
+        "unan_obs": 4,
+        "exp_markov1": 0.716,
+        "oe_markov1": 5.59
+      },
+      {
+        "trigram": "ol chedy qol",
+        "obs": 3,
+        "unan_obs": 1,
+        "exp_markov1": 0.63,
+        "oe_markov1": 4.76
+      },
+      {
+        "trigram": "chedy qokeey qokeey",
+        "obs": 3,
+        "unan_obs": 1,
+        "exp_markov1": 0.784,
+        "oe_markov1": 3.83
+      }
+    ],
+    "n_tetragrams_ge2": 15,
+    "top15_tetragrams": [
+      {
+        "tetragram": "cthy daiin cthy dy",
+        "obs": 2
+      },
+      {
+        "tetragram": "chor chol chy choiin",
+        "obs": 2
+      },
+      {
+        "tetragram": "okedy qokedy qokeedy dar",
+        "obs": 2
+      },
+      {
+        "tetragram": "chor daiin cthy okchol",
+        "obs": 2
+      },
+      {
+        "tetragram": "dor chol chy chaiin",
+        "obs": 2
+      },
+      {
+        "tetragram": "chckhy qokal dal qocthy",
+        "obs": 2
+      },
+      {
+        "tetragram": "shey qokain chckhy dy",
+        "obs": 2
+      },
+      {
+        "tetragram": "shey qokain chedy or",
+        "obs": 2
+      },
+      {
+        "tetragram": "okedy qokedy otedy okoldy",
+        "obs": 2
+      },
+      {
+        "tetragram": "shedy qokedy qokeedy qotar",
+        "obs": 2
+      },
+      {
+        "tetragram": "ol shedy qokedy qokeedy",
+        "obs": 2
+      },
+      {
+        "tetragram": "chedy qokar shedy shedy",
+        "obs": 2
+      },
+      {
+        "tetragram": "sheedy qokedy chedy chedy",
+        "obs": 2
+      },
+      {
+        "tetragram": "chedy qokain chckhy olchy",
+        "obs": 2
+      },
+      {
+        "tetragram": "qokedy qokeedy qokedy lkedy",
+        "obs": 2
+      }
+    ]
+  },
+  "summary": {
+    "n_pure_chains_and_occ": [
+      98,
+      767
+    ],
+    "currierB_edy_to_qo_superframe_pct": 57.94,
+    "exp1181_1d_r1_fwd_share_pct": 64.7,
+    "left_right_entropy_drop_bits": [
+      1.486,
+      1.638
+    ],
+    "line_start_and_end_OR": [
+      0.446,
+      0.778
+    ],
+    "n_trigrams_ge3_and_expansion_pct": [
+      12,
+      6.52
+    ],
+    "n_tetragrams_ge2": 15,
+    "verdict": "INTERIOR_BOUND_2WORD_FORMULAS_WITH_SHALLOW_3WORD_EXPANSION_AND_HIGH_1D_GRADIENT_CONFORMITY"
+  },
+  "historical_plaintext_words_claimed": 0
+}

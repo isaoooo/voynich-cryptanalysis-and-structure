@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 410" width="980" height="410">
+<rect width="100%" height="100%" fill="#fafbfc"/>
+<text x="490" y="28" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14.5" font-weight="bold" fill="#111827">Fig. 381 (v15.261.0): R1 vs R3 Orthogonality, Pure-98 Frames &amp; Balneo Q13 P0 Pitch Audit</text>
+<text x="490" y="46" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.0" fill="#4b5563">Exp1184: R1 4.6x R3 &amp; matched R2 +0.20 shift | Exp1185: 57.9% edy-&gt;qo, 6.5% 3-word | Exp1186: Balneo OR=8.78, H2 pitch 76px</text>
+<rect x="20" y="62" width="304" height="326" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<text x="32" y="84" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#1e3a8a">A. Exp1184: R1 vs R3 &amp; R2 Shift</text>
+<text x="32" y="99" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Unique R2% &amp; matched-stem sh/she -&gt; ot/da/d</text>
+<text x="120" y="130" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Unique R1|R3</text>
+<rect x="126" y="118" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="118" width="112.0" height="15" rx="3" fill="#dc2626"/>
+<text x="263" y="130" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">1.89%</text>
+<text x="120" y="163" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Unique R3|R1</text>
+<rect x="126" y="151" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="151" width="24.5" height="15" rx="3" fill="#2563eb"/>
+<text x="263" y="163" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">0.41%</text>
+<text x="120" y="196" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Early Shared R2</text>
+<rect x="126" y="184" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="184" width="115.4" height="15" rx="3" fill="#059669"/>
+<text x="263" y="196" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">87.5%</text>
+<text x="120" y="229" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Late Shared R2</text>
+<rect x="126" y="217" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="217" width="86.7" height="15" rx="3" fill="#10b981"/>
+<text x="263" y="229" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">65.7%</text>
+<text x="120" y="262" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Stem Pos% (Full)</text>
+<rect x="126" y="250" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="250" width="121.0" height="15" rx="3" fill="#7c3aed"/>
+<text x="263" y="262" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">91.7%</text>
+<text x="120" y="295" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Stem Pos% (Unan)</text>
+<rect x="126" y="283" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="283" width="132.0" height="15" rx="3" fill="#a855f7"/>
+<text x="263" y="295" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">100.0%</text>
+<text x="120" y="328" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">R3-Fixed R1 Sig</text>
+<rect x="126" y="316" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="316" width="80.7" height="15" rx="3" fill="#ea580c"/>
+<text x="263" y="328" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">11/18</text>
+<text x="32" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">Matched 12 R2 stems: +0.199 shift (p=7.3e-4)</text>
+<text x="32" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#1e40af">Collinear shared R2 = -0.03% (strictly orthogonal)</text>
+<rect x="338" y="62" width="304" height="326" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<text x="350" y="84" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#065f46">B. Exp1185: Pure-98 Syntactic Frame</text>
+<text x="350" y="99" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Super-frame share, 1D conformity &amp; 3-word cap</text>
+<text x="438" y="130" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">1D R1 Fwd%</text>
+<rect x="444" y="118" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="444" y="118" width="85.4" height="15" rx="3" fill="#2563eb"/>
+<text x="581" y="130" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">64.7%</text>
+<text x="438" y="163" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">CurB edy-&gt;qo%</text>
+<rect x="444" y="151" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="444" y="151" width="76.5" height="15" rx="3" fill="#059669"/>
+<text x="581" y="163" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">57.9%</text>
+<text x="438" y="196" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Left H Drop</text>
+<rect x="444" y="184" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="444" y="184" width="78.5" height="15" rx="3" fill="#7c3aed"/>
+<text x="581" y="196" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">-1.49b</text>
+<text x="438" y="229" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Right H Drop</text>
+<rect x="444" y="217" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="444" y="217" width="86.5" height="15" rx="3" fill="#a855f7"/>
+<text x="581" y="229" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">-1.64b</text>
+<text x="438" y="262" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Line-Start OR</text>
+<rect x="444" y="250" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="444" y="250" width="29.4" height="15" rx="3" fill="#ea580c"/>
+<text x="581" y="262" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">0.45</text>
+<text x="438" y="295" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Line-End OR</text>
+<rect x="444" y="283" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="444" y="283" width="51.3" height="15" rx="3" fill="#f97316"/>
+<text x="581" y="295" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">0.78</text>
+<text x="438" y="328" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">3-Word Exp%</text>
+<rect x="444" y="316" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="444" y="316" width="8.6" height="15" rx="3" fill="#dc2626"/>
+<text x="581" y="328" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">6.5%</text>
+<text x="350" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">Only 12 trigrams (&gt;=3) &amp; 15 tetragrams (=2 max)</text>
+<text x="350" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#b91c1c">Formulas cap at 2-word interior slot-pairs</text>
+<rect x="656" y="62" width="304" height="326" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<text x="668" y="84" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#7c2d12">C. Exp1186: Balneo Q13 &amp; Line Pitch</text>
+<text x="668" y="99" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Section Top vs Mid P0 p/f (%) &amp; 150-dpi pitch</text>
+<text x="756" y="130" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Balneo Top p/f</text>
+<rect x="762" y="118" width="130" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="118" width="87.6" height="15" rx="3" fill="#dc2626"/>
+<text x="897" y="130" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">26.9%</text>
+<text x="756" y="163" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Balneo Mid p/f</text>
+<rect x="762" y="151" width="130" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="151" width="13.1" height="15" rx="3" fill="#f97316"/>
+<text x="897" y="163" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">4.0%</text>
+<text x="756" y="196" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">HerbalA Top p/f</text>
+<rect x="762" y="184" width="130" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="184" width="75.5" height="15" rx="3" fill="#2563eb"/>
+<text x="897" y="196" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">23.2%</text>
+<text x="756" y="229" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">HerbalA Mid p/f</text>
+<rect x="762" y="217" width="130" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="217" width="49.2" height="15" rx="3" fill="#60a5fa"/>
+<text x="897" y="229" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">15.2%</text>
+<text x="756" y="262" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">Stars Top/Mid</text>
+<rect x="762" y="250" width="130" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="250" width="68.6" height="15" rx="3" fill="#7c3aed"/>
+<text x="897" y="262" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">21/14%</text>
+<text x="756" y="295" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">H1 Pitch (px)</text>
+<rect x="762" y="283" width="130" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="283" width="64.0" height="15" rx="3" fill="#059669"/>
+<text x="897" y="295" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">118.2px</text>
+<text x="756" y="328" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">H2 Pitch (px)</text>
+<rect x="762" y="316" width="130" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="316" width="41.3" height="15" rx="3" fill="#b91c1c"/>
+<text x="897" y="328" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">76.2px</text>
+<text x="668" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#b91c1c">Balneo Q13 OR=8.78; H2 pitch 35.5% tighter (7e-6)</text>
+<text x="668" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#1e40af">Pitch vs Mid p/f r=+0.448; Open vs Tight OR=2.55</text>
+</svg>

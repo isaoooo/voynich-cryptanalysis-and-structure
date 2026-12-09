@@ -1,0 +1,377 @@
+{
+  "experiment": "Exp1186",
+  "title": "Section-by-Section, Inter-Paragraph Boundary & 150-dpi Line-Pitch Audit of Currier B / H2 Page-Top P0 p/f Concentration",
+  "data_provenance": {
+    "source_files": [
+      "data/ZL3b-n.txt",
+      "local_data/folio_pdf_map.json + verified 150-dpi JPEGs only"
+    ],
+    "total_p0_paragraphs": 285
+  },
+  "part1_section_breakdown": {
+    "Herbal_A": {
+      "page_top": {
+        "n_p0": 95,
+        "W0_pf_pct": 53.68,
+        "W1_END_pf_pct": 23.24,
+        "W1_END_pf_n_and_tot": [
+          149,
+          641
+        ]
+      },
+      "mid_page": {
+        "n_p0": 4,
+        "W0_pf_pct": 50.0,
+        "W1_END_pf_pct": 15.15,
+        "W1_END_pf_n_and_tot": [
+          5,
+          33
+        ]
+      },
+      "W1_END_top_vs_mid_OR": 1.696,
+      "W1_END_top_vs_mid_p": 0.3946
+    },
+    "Herbal_B": {
+      "page_top": {
+        "n_p0": 32,
+        "W0_pf_pct": 56.25,
+        "W1_END_pf_pct": 30.86,
+        "W1_END_pf_n_and_tot": [
+          79,
+          256
+        ]
+      },
+      "mid_page": {
+        "n_p0": 0,
+        "W0_pf_pct": 0.0,
+        "W1_END_pf_pct": 0.0,
+        "W1_END_pf_n_and_tot": [
+          0,
+          0
+        ]
+      },
+      "W1_END_top_vs_mid_OR": 1.0,
+      "W1_END_top_vs_mid_p": 1.0
+    },
+    "Balneo_Q13": {
+      "page_top": {
+        "n_p0": 19,
+        "W0_pf_pct": 47.37,
+        "W1_END_pf_pct": 26.95,
+        "W1_END_pf_n_and_tot": [
+          38,
+          141
+        ]
+      },
+      "mid_page": {
+        "n_p0": 19,
+        "W0_pf_pct": 10.53,
+        "W1_END_pf_pct": 4.03,
+        "W1_END_pf_n_and_tot": [
+          5,
+          124
+        ]
+      },
+      "W1_END_top_vs_mid_OR": 8.781,
+      "W1_END_top_vs_mid_p": 1.957e-07
+    },
+    "Pharma": {
+      "page_top": {
+        "n_p0": 16,
+        "W0_pf_pct": 37.5,
+        "W1_END_pf_pct": 18.99,
+        "W1_END_pf_n_and_tot": [
+          30,
+          158
+        ]
+      },
+      "mid_page": {
+        "n_p0": 20,
+        "W0_pf_pct": 25.0,
+        "W1_END_pf_pct": 20.27,
+        "W1_END_pf_n_and_tot": [
+          30,
+          148
+        ]
+      },
+      "W1_END_top_vs_mid_OR": 0.922,
+      "W1_END_top_vs_mid_p": 0.8856
+    },
+    "Stars_Q20": {
+      "page_top": {
+        "n_p0": 25,
+        "W0_pf_pct": 60.0,
+        "W1_END_pf_pct": 21.12,
+        "W1_END_pf_n_and_tot": [
+          49,
+          232
+        ]
+      },
+      "mid_page": {
+        "n_p0": 3,
+        "W0_pf_pct": 100.0,
+        "W1_END_pf_pct": 14.29,
+        "W1_END_pf_n_and_tot": [
+          4,
+          28
+        ]
+      },
+      "W1_END_top_vs_mid_OR": 1.607,
+      "W1_END_top_vs_mid_p": 0.4678
+    }
+  },
+  "part2_mid_page_physical_regimes": {
+    "All_MS408": {
+      "regimes": {
+        "PAGE_TOP": {
+          "n_p0": 207,
+          "W0_pf_pct": 52.17,
+          "W1_END_pf_pct": 24.21,
+          "W1_END_pf_n_and_tot": [
+            383,
+            1582
+          ]
+        },
+        "MID_AFTER_ILLUST_OR_LABEL": {
+          "n_p0": 39,
+          "W0_pf_pct": 17.95,
+          "W1_END_pf_pct": 13.13,
+          "W1_END_pf_n_and_tot": [
+            34,
+            259
+          ]
+        },
+        "MID_AFTER_SHORT_LINE": {
+          "n_p0": 28,
+          "W0_pf_pct": 32.14,
+          "W1_END_pf_pct": 20.44,
+          "W1_END_pf_n_and_tot": [
+            28,
+            137
+          ]
+        },
+        "MID_TIGHT_CONSECUTIVE": {
+          "n_p0": 11,
+          "W0_pf_pct": 27.27,
+          "W1_END_pf_pct": 6.78,
+          "W1_END_pf_n_and_tot": [
+            4,
+            59
+          ]
+        }
+      },
+      "mid_short_vs_tight_OR_p": [
+        3.532,
+        0.01974
+      ],
+      "mid_open_vs_tight_OR_p": [
+        2.552,
+        0.07599
+      ]
+    },
+    "Currier_A": {
+      "regimes": {
+        "PAGE_TOP": {
+          "n_p0": 114,
+          "W0_pf_pct": 50.88,
+          "W1_END_pf_pct": 22.96,
+          "W1_END_pf_n_and_tot": [
+            189,
+            823
+          ]
+        },
+        "MID_AFTER_ILLUST_OR_LABEL": {
+          "n_p0": 20,
+          "W0_pf_pct": 25.0,
+          "W1_END_pf_pct": 20.27,
+          "W1_END_pf_n_and_tot": [
+            30,
+            148
+          ]
+        },
+        "MID_AFTER_SHORT_LINE": {
+          "n_p0": 8,
+          "W0_pf_pct": 50.0,
+          "W1_END_pf_pct": 19.05,
+          "W1_END_pf_n_and_tot": [
+            12,
+            63
+          ]
+        },
+        "MID_TIGHT_CONSECUTIVE": {
+          "n_p0": 0,
+          "W0_pf_pct": 0.0,
+          "W1_END_pf_pct": 0.0,
+          "W1_END_pf_n_and_tot": [
+            0,
+            0
+          ]
+        }
+      },
+      "mid_short_vs_tight_OR_p": [
+        1.0,
+        1.0
+      ],
+      "mid_open_vs_tight_OR_p": [
+        1.0,
+        1.0
+      ]
+    },
+    "Currier_B": {
+      "regimes": {
+        "PAGE_TOP": {
+          "n_p0": 82,
+          "W0_pf_pct": 58.54,
+          "W1_END_pf_pct": 26.47,
+          "W1_END_pf_n_and_tot": [
+            180,
+            680
+          ]
+        },
+        "MID_AFTER_ILLUST_OR_LABEL": {
+          "n_p0": 10,
+          "W0_pf_pct": 10.0,
+          "W1_END_pf_pct": 2.33,
+          "W1_END_pf_n_and_tot": [
+            2,
+            86
+          ]
+        },
+        "MID_AFTER_SHORT_LINE": {
+          "n_p0": 9,
+          "W0_pf_pct": 22.22,
+          "W1_END_pf_pct": 25.49,
+          "W1_END_pf_n_and_tot": [
+            13,
+            51
+          ]
+        },
+        "MID_TIGHT_CONSECUTIVE": {
+          "n_p0": 10,
+          "W0_pf_pct": 30.0,
+          "W1_END_pf_pct": 6.9,
+          "W1_END_pf_n_and_tot": [
+            4,
+            58
+          ]
+        }
+      },
+      "mid_short_vs_tight_OR_p": [
+        4.618,
+        0.008882
+      ],
+      "mid_open_vs_tight_OR_p": [
+        1.66,
+        0.4423
+      ]
+    },
+    "Scribe_H2": {
+      "regimes": {
+        "PAGE_TOP": {
+          "n_p0": 46,
+          "W0_pf_pct": 56.52,
+          "W1_END_pf_pct": 28.37,
+          "W1_END_pf_n_and_tot": [
+            103,
+            363
+          ]
+        },
+        "MID_AFTER_ILLUST_OR_LABEL": {
+          "n_p0": 10,
+          "W0_pf_pct": 10.0,
+          "W1_END_pf_pct": 2.33,
+          "W1_END_pf_n_and_tot": [
+            2,
+            86
+          ]
+        },
+        "MID_AFTER_SHORT_LINE": {
+          "n_p0": 8,
+          "W0_pf_pct": 12.5,
+          "W1_END_pf_pct": 25.0,
+          "W1_END_pf_n_and_tot": [
+            10,
+            40
+          ]
+        },
+        "MID_TIGHT_CONSECUTIVE": {
+          "n_p0": 9,
+          "W0_pf_pct": 22.22,
+          "W1_END_pf_pct": 8.33,
+          "W1_END_pf_n_and_tot": [
+            4,
+            48
+          ]
+        }
+      },
+      "mid_short_vs_tight_OR_p": [
+        3.667,
+        0.04266
+      ],
+      "mid_open_vs_tight_OR_p": [
+        1.158,
+        1.0
+      ]
+    }
+  },
+  "part3_150dpi_line_pitch_audit": {
+    "local_150dpi_available": true,
+    "verified_mapped_folios_n": 136,
+    "excluded_unmapped_folios_n": 71,
+    "mean_line_pitch_px_H1_H2_H3": [
+      118.15,
+      76.22,
+      229.0
+    ],
+    "H1_vs_H2_pitch_mannwhitney_p": 7.209e-06,
+    "pitch_vs_mid_p0_pf_spearman": {
+      "n_folios_with_mid_p0": 15,
+      "spearman_r": 0.4475,
+      "p_val": 0.09437
+    }
+  },
+  "summary": {
+    "section_top_vs_mid_W1_pf_pct_HA_HB_Balneo_Stars": [
+      [
+        23.24,
+        15.15,
+        1.696
+      ],
+      [
+        30.86,
+        0.0,
+        1.0
+      ],
+      [
+        26.95,
+        4.03,
+        8.781
+      ],
+      [
+        21.12,
+        14.29,
+        1.607
+      ]
+    ],
+    "currierB_mid_open_vs_tight_OR_p": [
+      1.66,
+      0.4423
+    ],
+    "all_mid_open_vs_tight_OR_p": [
+      2.552,
+      0.07599
+    ],
+    "h1_h2_h3_line_pitch_px": [
+      118.15,
+      76.22,
+      229.0
+    ],
+    "h1_vs_h2_pitch_p": 7.209e-06,
+    "pitch_vs_mid_pf_r_p": [
+      0.4475,
+      0.09437
+    ],
+    "verdict": "SCRIBAL_AND_SECTION_LAYOUT_CONVENTION_DRIVES_CURRIER_B_H2_PAGE_TOP_PF_SPIKE"
+  },
+  "historical_plaintext_words_claimed": 0
+}

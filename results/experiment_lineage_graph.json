@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1183,
-  "n_edges": 1787,
+  "n_nodes": 1186,
+  "n_edges": 1792,
   "status_counts": {
     "refuted": 48,
-    "supported": 1031,
+    "supported": 1034,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1397,
+    "derived_from": 1402,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -40331,6 +40331,11 @@
           "exp_id": "Exp1181",
           "exp_num": 1181,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1184",
+          "exp_num": 1184,
+          "relation": "derived_from"
         }
       ]
     },
@@ -40419,7 +40424,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1184",
+          "exp_num": 1184,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1185",
+          "exp_num": 1185,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1182",
@@ -40442,7 +40458,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1185",
+          "exp_num": 1185,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1183",
@@ -40473,6 +40495,91 @@
         {
           "exp_id": "Exp1180",
           "exp_num": 1180,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1186",
+          "exp_num": 1186,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1184",
+      "exp_num": 1184,
+      "title": "Orthogonal Decomposition of R1 Prefix vs R3 Suffix Strict-Interior Gradients & Matched-Stem R2 Sharing (sh/she vs ot/da/d)",
+      "headline": "Exp1184 (v15.261.0): Orthogonal / Conditional Decomposition of R1 Prefix vs R3 Suffix Strict-Interior Positional Gradients & R2 Stem Sharing Between Early-Locked (sh/she) and",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 381",
+      "script": "src/exp1184_r1_vs_r3_orthogonal_interior_gradient_and_r2_stem_sharing.py",
+      "parents": [
+        {
+          "exp_id": "Exp1178",
+          "exp_num": 1178,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1181",
+          "exp_num": 1181,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1185",
+      "exp_num": 1185,
+      "title": "Syntactic Frame, Boundary Context & 3-/4-Word Chain Expansion Audit of the 98 Pure Gate-C13 Formulaic Chains",
+      "headline": "Exp1185 (v15.261.0): Syntactic Frame, Boundary Context & 3-/4-Word Chain Expansion Audit of the 98 Pure Gate-C13 Formulaic 2-Word Chains (Currier A 20, Currier B 66, Shared 12).",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 381",
+      "script": "src/exp1185_pure98_formulaic_chains_syntactic_frame_context_and_ngrams.py",
+      "parents": [
+        {
+          "exp_id": "Exp1181",
+          "exp_num": 1181,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1182",
+          "exp_num": 1182,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1186",
+      "exp_num": 1186,
+      "title": "Section-by-Section, Inter-Paragraph Boundary & 150-dpi Line-Pitch Audit of Currier B / H2 Page-Top P0 p/f Concentration",
+      "headline": "Exp1186 (v15.261.0): Section-by-Section & Inter-Paragraph Physical-Gap Decomposition of Currier B / H2 Page-Top P0 p/f 3.3-3.9x Concentration vs Currier A / H1 Flatness.",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 381",
+      "script": "src/exp1186_currierB_h2_p0_page_top_pf_section_and_blank_gap_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1183",
+          "exp_num": 1183,
           "relation": "derived_from"
         }
       ],
@@ -56546,6 +56653,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1178",
+      "target": "Exp1184",
+      "source_num": 1178,
+      "target_num": 1184,
+      "relation": "derived_from",
+      "note": "Cited in Exp1184 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1179",
       "target": "Exp1182",
       "source_num": 1179,
@@ -56561,6 +56677,42 @@
       "target_num": 1183,
       "relation": "derived_from",
       "note": "Cited in Exp1183 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1181",
+      "target": "Exp1184",
+      "source_num": 1181,
+      "target_num": 1184,
+      "relation": "derived_from",
+      "note": "Cited in Exp1184 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1181",
+      "target": "Exp1185",
+      "source_num": 1181,
+      "target_num": 1185,
+      "relation": "derived_from",
+      "note": "Cited in Exp1185 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1182",
+      "target": "Exp1185",
+      "source_num": 1182,
+      "target_num": 1185,
+      "relation": "derived_from",
+      "note": "Cited in Exp1185 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1183",
+      "target": "Exp1186",
+      "source_num": 1183,
+      "target_num": 1186,
+      "relation": "derived_from",
+      "note": "Cited in Exp1186 docstring",
       "evidence_source": "docstring"
     }
   ]

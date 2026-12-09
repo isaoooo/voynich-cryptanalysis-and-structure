@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1183,
+  "n_experiments_indexed": 1186,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32382,6 +32382,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Spatial Page-Top vs Mid-Page P0 p/f Diffusion, p<->k vs f<->t Substitution Specificity & 150-dpi Top-Margin Ascender Audit",
       "headline": "Exp1183 (v15.260.0): Spatial, Morphological & 150-dpi Top-Margin Physical Audit of P0 p/f Gallows 6.7x Diffusion — Page-Top P0 vs Mid-Page P0, p<->k vs f<->t Substitution",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1184,
+      "exp_id": "Exp1184",
+      "script": "src/exp1184_r1_vs_r3_orthogonal_interior_gradient_and_r2_stem_sharing.py",
+      "result_json": "results/exp1184_r1_vs_r3_orthogonal_interior_gradient_and_r2_stem_sharing.json",
+      "figure": "Fig. 381",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Orthogonal Decomposition of R1 Prefix vs R3 Suffix Strict-Interior Gradients & Matched-Stem R2 Sharing (sh/she vs ot/da/d)",
+      "headline": "Exp1184 (v15.261.0): Orthogonal / Conditional Decomposition of R1 Prefix vs R3 Suffix Strict-Interior Positional Gradients & R2 Stem Sharing Between Early-Locked (sh/she) and",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1185,
+      "exp_id": "Exp1185",
+      "script": "src/exp1185_pure98_formulaic_chains_syntactic_frame_context_and_ngrams.py",
+      "result_json": "results/exp1185_pure98_formulaic_chains_syntactic_frame_context_and_ngrams.json",
+      "figure": "Fig. 381",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Syntactic Frame, Boundary Context & 3-/4-Word Chain Expansion Audit of the 98 Pure Gate-C13 Formulaic Chains",
+      "headline": "Exp1185 (v15.261.0): Syntactic Frame, Boundary Context & 3-/4-Word Chain Expansion Audit of the 98 Pure Gate-C13 Formulaic 2-Word Chains (Currier A 20, Currier B 66, Shared 12).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1186,
+      "exp_id": "Exp1186",
+      "script": "src/exp1186_currierB_h2_p0_page_top_pf_section_and_blank_gap_audit.py",
+      "result_json": "results/exp1186_currierB_h2_p0_page_top_pf_section_and_blank_gap_audit.json",
+      "figure": "Fig. 381",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Section-by-Section, Inter-Paragraph Boundary & 150-dpi Line-Pitch Audit of Currier B / H2 Page-Top P0 p/f Concentration",
+      "headline": "Exp1186 (v15.261.0): Section-by-Section & Inter-Paragraph Physical-Gap Decomposition of Currier B / H2 Page-Top P0 p/f 3.3-3.9x Concentration vs Currier A / H1 Flatness.",
       "fdr_tests": []
     }
   ]

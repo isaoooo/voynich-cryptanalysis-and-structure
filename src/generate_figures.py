@@ -32870,6 +32870,108 @@ def build_fig380_exp1181_1183(r1181: dict, r1182: dict, r1183: dict) -> str:
     return "\n".join(svg) + "\n"
 
 
+
+def build_fig381_exp1184_1186(r1184: dict, r1185: dict, r1186: dict) -> str:
+    """Fig. 381 (v15.261.0): 3-panel synthesis of Exp1184-Exp1186."""
+    W, H = 980, 410
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+        '<rect width="100%" height="100%" fill="#fafbfc"/>',
+        '<text x="490" y="28" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14.5" font-weight="bold" fill="#111827">Fig. 381 (v15.261.0): R1 vs R3 Orthogonality, Pure-98 Frames &amp; Balneo Q13 P0 Pitch Audit</text>',
+        '<text x="490" y="46" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.0" fill="#4b5563">Exp1184: R1 4.6x R3 &amp; matched R2 +0.20 shift | Exp1185: 57.9% edy-&gt;qo, 6.5% 3-word | Exp1186: Balneo OR=8.78, H2 pitch 76px</text>',
+    ]
+
+    # Panel A: Exp1184
+    ax, ay, aw, ah = 20, 62, 304, 326
+    svg.append(f'<rect x="{ax}" y="{ay}" width="{aw}" height="{ah}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{ax+12}" y="{ay+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#1e3a8a">A. Exp1184: R1 vs R3 &amp; R2 Shift</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Unique R2% &amp; matched-stem sh/she -&gt; ot/da/d</text>')
+
+    vd = r1184["full_prose_r1_vs_r3"]["variance_decomposition_pct"]
+    sf = r1184["r2_stem_sharing_full"]
+    metrics_a = [
+        ("Unique R1|R3", vd["Unique_R1_given_R3_pct"] * 45.0, f"{vd['Unique_R1_given_R3_pct']:.2f}%", "#dc2626"),
+        ("Unique R3|R1", vd["Unique_R3_given_R1_pct"] * 45.0, f"{vd['Unique_R3_given_R1_pct']:.2f}%", "#2563eb"),
+        ("Early Shared R2", sf["early_tokens_on_shared_r2_pct"], f"{sf['early_tokens_on_shared_r2_pct']:.1f}%", "#059669"),
+        ("Late Shared R2", sf["late_tokens_on_shared_r2_pct"], f"{sf['late_tokens_on_shared_r2_pct']:.1f}%", "#10b981"),
+        ("Stem Pos% (Full)", sf["matched_stem_late_gt_early_pct"], f"{sf['matched_stem_late_gt_early_pct']:.1f}%", "#7c3aed"),
+        ("Stem Pos% (Unan)", r1184["r2_stem_sharing_unanimous"]["matched_stem_late_gt_early_pct"], "100.0%", "#a855f7"),
+        ("R3-Fixed R1 Sig", 100.0 * 11.0 / 18.0, "11/18", "#ea580c"),
+    ]
+    bar_x = ax + 106
+    bar_max_w = 132
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_a):
+        y = ay + 56 + i * 33
+        bw = max(2.0, bar_max_w * min(val / 100.0, 1.0))
+        svg.append(f'<text x="{bar_x-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bar_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bar_x+bar_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">Matched 12 R2 stems: +0.199 shift (p=7.3e-4)</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#1e40af">Collinear shared R2 = -0.03% (strictly orthogonal)</text>')
+
+    # Panel B: Exp1185
+    bx, by, bw_box, bh = 338, 62, 304, 326
+    svg.append(f'<rect x="{bx}" y="{by}" width="{bw_box}" height="{bh}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{bx+12}" y="{by+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#065f46">B. Exp1185: Pure-98 Syntactic Frame</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Super-frame share, 1D conformity &amp; 3-word cap</text>')
+
+    s85 = r1185["summary"]
+    p2 = r1185["part2_flanking_context_and_boundaries"]
+    metrics_b = [
+        ("1D R1 Fwd%", s85["exp1181_1d_r1_fwd_share_pct"], f"{s85['exp1181_1d_r1_fwd_share_pct']:.1f}%", "#2563eb"),
+        ("CurB edy-&gt;qo%", s85["currierB_edy_to_qo_superframe_pct"], f"{s85['currierB_edy_to_qo_superframe_pct']:.1f}%", "#059669"),
+        ("Left H Drop", s85["left_right_entropy_drop_bits"][0] * 40.0, f"-{s85['left_right_entropy_drop_bits'][0]:.2f}b", "#7c3aed"),
+        ("Right H Drop", s85["left_right_entropy_drop_bits"][1] * 40.0, f"-{s85['left_right_entropy_drop_bits'][1]:.2f}b", "#a855f7"),
+        ("Line-Start OR", s85["line_start_and_end_OR"][0] * 50.0, f"{s85['line_start_and_end_OR'][0]:.2f}", "#ea580c"),
+        ("Line-End OR", s85["line_start_and_end_OR"][1] * 50.0, f"{s85['line_start_and_end_OR'][1]:.2f}", "#f97316"),
+        ("3-Word Exp%", s85["n_trigrams_ge3_and_expansion_pct"][1], f"{s85['n_trigrams_ge3_and_expansion_pct'][1]:.1f}%", "#dc2626"),
+    ]
+    bx_bar = bx + 106
+    b_max_w = 132
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_b):
+        y = by + 56 + i * 33
+        bw = max(2.0, b_max_w * min(val / 100.0, 1.0))
+        svg.append(f'<text x="{bx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{b_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bx_bar+b_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">Only 12 trigrams (&gt;=3) &amp; 15 tetragrams (=2 max)</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#b91c1c">Formulas cap at 2-word interior slot-pairs</text>')
+
+    # Panel C: Exp1186
+    cx, cy, cw, ch = 656, 62, 304, 326
+    svg.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{cx+12}" y="{cy+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#7c2d12">C. Exp1186: Balneo Q13 &amp; Line Pitch</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Section Top vs Mid P0 p/f (%) &amp; 150-dpi pitch</text>')
+
+    sb = r1186["part1_section_breakdown"]
+    pt = r1186["part3_150dpi_line_pitch_audit"]["mean_line_pitch_px_H1_H2_H3"]
+    metrics_c = [
+        ("Balneo Top p/f", sb["Balneo_Q13"]["page_top"]["W1_END_pf_pct"] * 2.5, f"{sb['Balneo_Q13']['page_top']['W1_END_pf_pct']:.1f}%", "#dc2626"),
+        ("Balneo Mid p/f", sb["Balneo_Q13"]["mid_page"]["W1_END_pf_pct"] * 2.5, f"{sb['Balneo_Q13']['mid_page']['W1_END_pf_pct']:.1f}%", "#f97316"),
+        ("HerbalA Top p/f", sb["Herbal_A"]["page_top"]["W1_END_pf_pct"] * 2.5, f"{sb['Herbal_A']['page_top']['W1_END_pf_pct']:.1f}%", "#2563eb"),
+        ("HerbalA Mid p/f", sb["Herbal_A"]["mid_page"]["W1_END_pf_pct"] * 2.5, f"{sb['Herbal_A']['mid_page']['W1_END_pf_pct']:.1f}%", "#60a5fa"),
+        ("Stars Top/Mid", sb["Stars_Q20"]["page_top"]["W1_END_pf_pct"] * 2.5, f"{sb['Stars_Q20']['page_top']['W1_END_pf_pct']:.0f}/{sb['Stars_Q20']['mid_page']['W1_END_pf_pct']:.0f}%", "#7c3aed"),
+        ("H1 Pitch (px)", pt[0] / 2.4, f"{pt[0]:.1f}px", "#059669"),
+        ("H2 Pitch (px)", pt[1] / 2.4, f"{pt[1]:.1f}px", "#b91c1c"),
+    ]
+    cx_bar = cx + 106
+    c_max_w = 130
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_c):
+        y = cy + 56 + i * 33
+        bw = max(2.0, c_max_w * min(val / 100.0, 1.0))
+        svg.append(f'<text x="{cx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{c_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{cx_bar+c_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#b91c1c">Balneo Q13 OR=8.78; H2 pitch 35.5% tighter (7e-6)</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#1e40af">Pitch vs Mid p/f r=+0.448; Open vs Tight OR=2.55</text>')
+
+    svg.append('</svg>')
+    return "\n".join(svg) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -34042,6 +34144,9 @@ def generate_figures() -> list[Path]:
     r1181 = json.loads((RESULTS_DIR / "exp1181_r1_18prefix_relative_position_gradient_chains_and_invariance.json").read_text(encoding="utf-8"))
     r1182 = json.loads((RESULTS_DIR / "exp1182_c13_158idioms_word_splitting_artifact_vs_true_formulaic_chains.json").read_text(encoding="utf-8"))
     r1183 = json.loads((RESULTS_DIR / "exp1183_p0_pf_gallows_spatial_kt_mapping_and_150dpi_top_margin_audit.json").read_text(encoding="utf-8"))
+    r1184 = json.loads((RESULTS_DIR / "exp1184_r1_vs_r3_orthogonal_interior_gradient_and_r2_stem_sharing.json").read_text(encoding="utf-8"))
+    r1185 = json.loads((RESULTS_DIR / "exp1185_pure98_formulaic_chains_syntactic_frame_context_and_ngrams.json").read_text(encoding="utf-8"))
+    r1186 = json.loads((RESULTS_DIR / "exp1186_currierB_h2_p0_page_top_pf_section_and_blank_gap_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -34424,6 +34529,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig378_exp1175_1177_h2_outlier_d_drop_context_and_19gate_fp8_holdout.svg", build_fig378_exp1175_1177(r1175, r1176, r1177)),
         (FIGURES_DIR / "fig379_exp1178_1180_c12_interior_c13_idioms_and_p0_function.svg", build_fig379_exp1178_1180(r1178, r1179, r1180)),
         (FIGURES_DIR / "fig380_exp1181_1183_r1_gradient_c13_bipolar_and_p0_spatial_ink.svg", build_fig380_exp1181_1183(r1181, r1182, r1183)),
+        (FIGURES_DIR / "fig381_exp1184_1186_r1_r3_orthog_pure98_frames_and_balneo_pitch.svg", build_fig381_exp1184_1186(r1184, r1185, r1186)),
     ]
     written = []
     for path, content in outputs:

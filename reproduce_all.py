@@ -1199,6 +1199,9 @@ from exp1180_p0_paragraph_first_line_c8_hapax_gallows_and_function_audit import 
 from exp1181_r1_18prefix_relative_position_gradient_chains_and_invariance import run_exp1181
 from exp1182_c13_158idioms_word_splitting_artifact_vs_true_formulaic_chains import run_exp1182
 from exp1183_p0_pf_gallows_spatial_kt_mapping_and_150dpi_top_margin_audit import run_exp1183
+from exp1184_r1_vs_r3_orthogonal_interior_gradient_and_r2_stem_sharing import run_exp1184
+from exp1185_pure98_formulaic_chains_syntactic_frame_context_and_ngrams import run_exp1185
+from exp1186_currierB_h2_p0_page_top_pf_section_and_blank_gap_audit import run_exp1186
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2409,6 +2412,9 @@ def main():
     r1181 = run_exp1181()
     r1182 = run_exp1182()
     r1183 = run_exp1183()
+    r1184 = run_exp1184()
+    r1185 = run_exp1185()
+    r1186 = run_exp1186()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3829,6 +3835,12 @@ def main():
             "exp1182_split_artifact_types": r1182["summary"]["artifact_types_and_token_share_pct"][0],
             "exp1183_top_vs_mid_w1_or": r1183["summary"]["page_top_vs_mid_W1_END_pf_pct_and_OR_p"][2],
             "exp1183_kt_exclusive_p": r1183["summary"]["kt_exclusive_OR_and_p"][1],
+            "exp1184_unique_r1_to_r3_ratio": r1184["summary"]["unique_R1_to_R3_ratio_full_and_unan"][0],
+            "exp1184_matched_stem_shift_p": r1184["summary"]["matched_stem_shift_n_pos_delta_p"][3],
+            "exp1185_currierB_superframe_pct": r1185["summary"]["currierB_edy_to_qo_superframe_pct"],
+            "exp1185_trigrams_ge3_n": r1185["summary"]["n_trigrams_ge3_and_expansion_pct"][0],
+            "exp1186_balneo_top_vs_mid_or": r1186["summary"]["section_top_vs_mid_W1_pf_pct_HA_HB_Balneo_Stars"][2][2],
+            "exp1186_h1_vs_h2_pitch_p": r1186["summary"]["h1_vs_h2_pitch_p"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
