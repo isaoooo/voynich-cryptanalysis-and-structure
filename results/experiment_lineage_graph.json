@@ -1,18 +1,18 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1162,
-  "n_edges": 1755,
+  "n_nodes": 1165,
+  "n_edges": 1760,
   "status_counts": {
     "refuted": 48,
-    "supported": 1010,
+    "supported": 1013,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1368,
+    "derived_from": 1370,
     "refutes": 25,
-    "synthesizes": 297,
+    "synthesizes": 300,
     "narrows": 65
   },
   "theme_labels_ja": {
@@ -38800,7 +38800,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1164",
+          "exp_num": 1164,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp1134",
@@ -39644,6 +39650,11 @@
           "exp_id": "Exp1160",
           "exp_num": 1160,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1164",
+          "exp_num": 1164,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -39698,7 +39709,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1163",
+          "exp_num": 1163,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1164",
+          "exp_num": 1164,
+          "relation": "synthesizes"
+        }
+      ]
     },
     {
       "id": "Exp1161",
@@ -39722,7 +39744,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1165",
+          "exp_num": 1165,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1162",
@@ -39747,6 +39775,86 @@
         {
           "exp_id": "Exp1157",
           "exp_num": 1157,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1163",
+      "exp_num": 1163,
+      "title": "Directional Asymmetry of Within-Line Lag=1 Lev=1 Edits & Comma Boundary R2 Initial Substitution 72.0% Spike Anatomy",
+      "headline": "Exp1163 (v15.254.0): Directional Asymmetry of Within-Line Lag=1 Lev=1 Edits & Forensic Anatomy of the Comma (',') Boundary R2 Initial Substitution 72.0% Spike.",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 374",
+      "script": "src/exp1163_lev1_directional_asymmetry_and_comma_r2_spike_anatomy.py",
+      "parents": [
+        {
+          "exp_id": "Exp1160",
+          "exp_num": 1160,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1164",
+      "exp_num": 1164,
+      "title": "Direct Mechanistic Lag=1 Showdown: Timm-Schinner Local Self-Citation vs K*=108 Single-Ring Step (+ Line-Wrap Reset)",
+      "headline": "Exp1164 (v15.254.0): Direct Mechanistic Lag=1 Generative Showdown Timm-Schinner Local Self-Citation vs K*=108 Single-Ring Step (+ Line-Wrap Reset).",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 374",
+      "script": "src/exp1164_timm_schinner_self_citation_vs_k108_single_ring_lag1_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp1133",
+          "exp_num": 1133,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1158",
+          "exp_num": 1158,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1160",
+          "exp_num": 1160,
+          "relation": "synthesizes"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1165",
+      "exp_num": 1165,
+      "title": "Full-Codex ZL == IT Unanimous Consensus Vocabulary Size, Hapax Legomena, Zipf Tail & Lev=1 Density Re-Audit",
+      "headline": "Exp1165 (v15.254.0): Full-Codex Denoised Consensus (ZL == IT Unanimous Prose + Labels Corpus) — True Vocabulary Size, Hapax Legomena Rate, Zipf Tail & Lev=1",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 374",
+      "script": "src/exp1165_full_codex_zl_it_consensus_vocab_hapax_zipf_and_lev1_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1161",
+          "exp_num": 1161,
           "relation": "derived_from"
         }
       ],
@@ -55217,6 +55325,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1133",
+      "target": "Exp1164",
+      "source_num": 1133,
+      "target_num": 1164,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1164 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1135",
       "target": "Exp1136",
       "source_num": 1135,
@@ -55541,12 +55658,48 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1158",
+      "target": "Exp1164",
+      "source_num": 1158,
+      "target_num": 1164,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1164 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1159",
       "target": "Exp1161",
       "source_num": 1159,
       "target_num": 1161,
       "relation": "derived_from",
       "note": "Cited in Exp1161 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1160",
+      "target": "Exp1163",
+      "source_num": 1160,
+      "target_num": 1163,
+      "relation": "derived_from",
+      "note": "Cited in Exp1163 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1160",
+      "target": "Exp1164",
+      "source_num": 1160,
+      "target_num": 1164,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1164 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1161",
+      "target": "Exp1165",
+      "source_num": 1161,
+      "target_num": 1165,
+      "relation": "derived_from",
+      "note": "Cited in Exp1165 docstring",
       "evidence_source": "docstring"
     }
   ]

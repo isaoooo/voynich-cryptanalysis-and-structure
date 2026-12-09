@@ -1,0 +1,278 @@
+{
+  "experiment": "Exp1164",
+  "title": "Direct Mechanistic Lag=1 Showdown: Timm-Schinner Local Self-Citation vs K*=108 Single-Ring Step (+ Line-Wrap Reset)",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt"
+    ],
+    "n_paragraphs": 262,
+    "n_tokens": 34054,
+    "n_seeds_per_model": 5
+  },
+  "ms408_empirical_target_7d": {
+    "all_exact_ratio": 1.141,
+    "mid_exact_ratio": 2.329,
+    "all_lev1_ratio": 1.308,
+    "mid_lev1_ratio": 1.497,
+    "within_line_vs_wrap_exact_or": 5.423,
+    "within_line_vs_wrap_lev1_or": 2.002,
+    "delta_ring_1_share_of_excess_pct": 70.34,
+    "delta_ring_1_raw_share_pct": 59.7,
+    "all_exact_n": 277,
+    "all_lev1_n": 1129,
+    "wrap_exact_n": 6,
+    "wrap_lev1_n": 69
+  },
+  "models_5seed_summary": {
+    "M0_Unigram_Null": {
+      "all_exact_ratio": {
+        "mean": 1.033,
+        "sd": 0.052
+      },
+      "mid_exact_ratio": {
+        "mean": 0.773,
+        "sd": 0.517
+      },
+      "all_lev1_ratio": {
+        "mean": 0.983,
+        "sd": 0.041
+      },
+      "mid_lev1_ratio": {
+        "mean": 0.948,
+        "sd": 0.088
+      },
+      "within_line_vs_wrap_exact_or": {
+        "mean": 1.175,
+        "sd": 0.334
+      },
+      "within_line_vs_wrap_lev1_or": {
+        "mean": 0.937,
+        "sd": 0.064
+      },
+      "delta_ring_1_share_of_excess_pct": {
+        "mean": 77.878,
+        "sd": 40.966
+      },
+      "delta_ring_1_raw_share_pct": {
+        "mean": 57.528,
+        "sd": 1.746
+      },
+      "lag1_7d_distance_to_ms408": {
+        "mean": 2.921,
+        "sd": 0.692
+      }
+    },
+    "M1_TimmSchinner_CrossWrap": {
+      "all_exact_ratio": {
+        "mean": 1.466,
+        "sd": 0.104
+      },
+      "mid_exact_ratio": {
+        "mean": 3.055,
+        "sd": 0.458
+      },
+      "all_lev1_ratio": {
+        "mean": 1.336,
+        "sd": 0.059
+      },
+      "mid_lev1_ratio": {
+        "mean": 1.523,
+        "sd": 0.143
+      },
+      "within_line_vs_wrap_exact_or": {
+        "mean": 1.061,
+        "sd": 0.115
+      },
+      "within_line_vs_wrap_lev1_or": {
+        "mean": 1.007,
+        "sd": 0.048
+      },
+      "delta_ring_1_share_of_excess_pct": {
+        "mean": 55.732,
+        "sd": 8.329
+      },
+      "delta_ring_1_raw_share_pct": {
+        "mean": 56.87,
+        "sd": 2.121
+      },
+      "lag1_7d_distance_to_ms408": {
+        "mean": 1.985,
+        "sd": 0.189
+      }
+    },
+    "M1b_TimmSchinner_LineReset": {
+      "all_exact_ratio": {
+        "mean": 1.62,
+        "sd": 0.192
+      },
+      "mid_exact_ratio": {
+        "mean": 3.755,
+        "sd": 0.298
+      },
+      "all_lev1_ratio": {
+        "mean": 1.532,
+        "sd": 0.029
+      },
+      "mid_lev1_ratio": {
+        "mean": 1.827,
+        "sd": 0.13
+      },
+      "within_line_vs_wrap_exact_or": {
+        "mean": 1.645,
+        "sd": 0.712
+      },
+      "within_line_vs_wrap_lev1_or": {
+        "mean": 1.775,
+        "sd": 0.2
+      },
+      "delta_ring_1_share_of_excess_pct": {
+        "mean": 57.772,
+        "sd": 6.413
+      },
+      "delta_ring_1_raw_share_pct": {
+        "mean": 57.346,
+        "sd": 1.961
+      },
+      "lag1_7d_distance_to_ms408": {
+        "mean": 2.131,
+        "sd": 0.141
+      }
+    },
+    "M2_K108_SingleRing_LineReset": {
+      "all_exact_ratio": {
+        "mean": 1.718,
+        "sd": 0.098
+      },
+      "mid_exact_ratio": {
+        "mean": 5.044,
+        "sd": 1.215
+      },
+      "all_lev1_ratio": {
+        "mean": 1.736,
+        "sd": 0.038
+      },
+      "mid_lev1_ratio": {
+        "mean": 2.022,
+        "sd": 0.224
+      },
+      "within_line_vs_wrap_exact_or": {
+        "mean": 1.899,
+        "sd": 0.533
+      },
+      "within_line_vs_wrap_lev1_or": {
+        "mean": 2.004,
+        "sd": 0.369
+      },
+      "delta_ring_1_share_of_excess_pct": {
+        "mean": 100.766,
+        "sd": 2.067
+      },
+      "delta_ring_1_raw_share_pct": {
+        "mean": 76.236,
+        "sd": 0.63
+      },
+      "lag1_7d_distance_to_ms408": {
+        "mean": 3.512,
+        "sd": 0.771
+      }
+    },
+    "M3_Hybrid_SelfCopy_Plus_SingleRing_Reset": {
+      "all_exact_ratio": {
+        "mean": 1.841,
+        "sd": 0.112
+      },
+      "mid_exact_ratio": {
+        "mean": 5.167,
+        "sd": 1.225
+      },
+      "all_lev1_ratio": {
+        "mean": 1.659,
+        "sd": 0.075
+      },
+      "mid_lev1_ratio": {
+        "mean": 2.085,
+        "sd": 0.145
+      },
+      "within_line_vs_wrap_exact_or": {
+        "mean": 1.901,
+        "sd": 0.479
+      },
+      "within_line_vs_wrap_lev1_or": {
+        "mean": 1.726,
+        "sd": 0.234
+      },
+      "delta_ring_1_share_of_excess_pct": {
+        "mean": 83.932,
+        "sd": 3.66
+      },
+      "delta_ring_1_raw_share_pct": {
+        "mean": 68.002,
+        "sd": 1.436
+      },
+      "lag1_7d_distance_to_ms408": {
+        "mean": 3.451,
+        "sd": 0.906
+      }
+    }
+  },
+  "ranking_by_7d_lag1_distance": [
+    {
+      "rank": 1,
+      "model": "M1_TimmSchinner_CrossWrap",
+      "mean_7d_dist": 1.985
+    },
+    {
+      "rank": 2,
+      "model": "M1b_TimmSchinner_LineReset",
+      "mean_7d_dist": 2.131
+    },
+    {
+      "rank": 3,
+      "model": "M0_Unigram_Null",
+      "mean_7d_dist": 2.921
+    },
+    {
+      "rank": 4,
+      "model": "M3_Hybrid_SelfCopy_Plus_SingleRing_Reset",
+      "mean_7d_dist": 3.451
+    },
+    {
+      "rank": 5,
+      "model": "M2_K108_SingleRing_LineReset",
+      "mean_7d_dist": 3.512
+    }
+  ],
+  "summary": {
+    "ms408_target_key_values": {
+      "mid_exact_ratio": 2.329,
+      "within_line_vs_wrap_exact_or": 5.423,
+      "within_line_vs_wrap_lev1_or": 2.002,
+      "delta_ring_1_share_of_excess_pct": 70.34
+    },
+    "ranking_7d_dist": [
+      [
+        "M1_TimmSchinner_CrossWrap",
+        1.985
+      ],
+      [
+        "M1b_TimmSchinner_LineReset",
+        2.131
+      ],
+      [
+        "M0_Unigram_Null",
+        2.921
+      ],
+      [
+        "M3_Hybrid_SelfCopy_Plus_SingleRing_Reset",
+        3.451
+      ],
+      [
+        "M2_K108_SingleRing_LineReset",
+        3.512
+      ]
+    ],
+    "winner": "M1_TimmSchinner_CrossWrap",
+    "verdict": "LAG1_MECHANISTIC_WINNER_M1_TimmSchinner_CrossWrap"
+  },
+  "historical_plaintext_words_claimed": 0
+}

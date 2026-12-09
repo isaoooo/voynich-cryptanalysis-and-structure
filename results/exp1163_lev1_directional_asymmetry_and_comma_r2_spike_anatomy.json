@@ -1,0 +1,742 @@
+{
+  "experiment": "Exp1163",
+  "title": "Directional Asymmetry of Within-Line Lag=1 Lev=1 Edits & Comma Boundary R2 Initial Substitution 72.0% Spike Anatomy",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt",
+      "[REPO-LOCAL] data/transcriptions/IT2a-n.txt"
+    ],
+    "n_within_line_lev1": 1060,
+    "n_dot_lev1": 935,
+    "n_comma_lev1": 125,
+    "n_interior_lev1": 717,
+    "n_permutations": 500
+  },
+  "part1_directional_asymmetry": {
+    "top5_edit_pairs": {
+      "d_indel": {
+        "fwd_edit": "-d",
+        "rev_edit": "+d",
+        "within_line_fwd_n": 55,
+        "within_line_rev_n": 31,
+        "fwd_pct": 63.95,
+        "net_diff": 24,
+        "binom_p_two_sided": 0.012673,
+        "shuffle_null_diff_z": 2.539,
+        "interior_fwd_n": 40,
+        "interior_rev_n": 22,
+        "interior_binom_p": 0.030016,
+        "by_line_tercile": {
+          "early_0_33": {
+            "fwd": 17,
+            "rev": 11,
+            "net_fwd_minus_rev": 6
+          },
+          "mid_33_67": {
+            "fwd": 25,
+            "rev": 14,
+            "net_fwd_minus_rev": 11
+          },
+          "late_67_100": {
+            "fwd": 13,
+            "rev": 6,
+            "net_fwd_minus_rev": 7
+          }
+        },
+        "bh_fdr_q": 0.063363
+      },
+      "e_indel": {
+        "fwd_edit": "+e",
+        "rev_edit": "-e",
+        "within_line_fwd_n": 51,
+        "within_line_rev_n": 52,
+        "fwd_pct": 49.51,
+        "net_diff": -1,
+        "binom_p_two_sided": 1.0,
+        "shuffle_null_diff_z": -0.195,
+        "interior_fwd_n": 41,
+        "interior_rev_n": 35,
+        "interior_binom_p": 0.566573,
+        "by_line_tercile": {
+          "early_0_33": {
+            "fwd": 21,
+            "rev": 23,
+            "net_fwd_minus_rev": -2
+          },
+          "mid_33_67": {
+            "fwd": 22,
+            "rev": 17,
+            "net_fwd_minus_rev": 5
+          },
+          "late_67_100": {
+            "fwd": 8,
+            "rev": 12,
+            "net_fwd_minus_rev": -4
+          }
+        },
+        "bh_fdr_q": 1.0
+      },
+      "r_l_sub": {
+        "fwd_edit": "r->l",
+        "rev_edit": "l->r",
+        "within_line_fwd_n": 50,
+        "within_line_rev_n": 41,
+        "fwd_pct": 54.95,
+        "net_diff": 9,
+        "binom_p_two_sided": 0.401813,
+        "shuffle_null_diff_z": 1.113,
+        "interior_fwd_n": 34,
+        "interior_rev_n": 30,
+        "interior_binom_p": 0.707981,
+        "by_line_tercile": {
+          "early_0_33": {
+            "fwd": 19,
+            "rev": 8,
+            "net_fwd_minus_rev": 11
+          },
+          "mid_33_67": {
+            "fwd": 21,
+            "rev": 20,
+            "net_fwd_minus_rev": 1
+          },
+          "late_67_100": {
+            "fwd": 10,
+            "rev": 13,
+            "net_fwd_minus_rev": -3
+          }
+        },
+        "bh_fdr_q": 1.0
+      },
+      "q_indel": {
+        "fwd_edit": "+q",
+        "rev_edit": "-q",
+        "within_line_fwd_n": 44,
+        "within_line_rev_n": 46,
+        "fwd_pct": 48.89,
+        "net_diff": -2,
+        "binom_p_two_sided": 0.916129,
+        "shuffle_null_diff_z": -0.254,
+        "interior_fwd_n": 35,
+        "interior_rev_n": 36,
+        "interior_binom_p": 1.0,
+        "by_line_tercile": {
+          "early_0_33": {
+            "fwd": 14,
+            "rev": 18,
+            "net_fwd_minus_rev": -4
+          },
+          "mid_33_67": {
+            "fwd": 23,
+            "rev": 18,
+            "net_fwd_minus_rev": 5
+          },
+          "late_67_100": {
+            "fwd": 7,
+            "rev": 10,
+            "net_fwd_minus_rev": -3
+          }
+        },
+        "bh_fdr_q": 1.0
+      },
+      "k_t_sub": {
+        "fwd_edit": "k->t",
+        "rev_edit": "t->k",
+        "within_line_fwd_n": 36,
+        "within_line_rev_n": 33,
+        "fwd_pct": 52.17,
+        "net_diff": 3,
+        "binom_p_two_sided": 0.809949,
+        "shuffle_null_diff_z": 0.426,
+        "interior_fwd_n": 24,
+        "interior_rev_n": 21,
+        "interior_binom_p": 0.765992,
+        "by_line_tercile": {
+          "early_0_33": {
+            "fwd": 10,
+            "rev": 12,
+            "net_fwd_minus_rev": -2
+          },
+          "mid_33_67": {
+            "fwd": 17,
+            "rev": 13,
+            "net_fwd_minus_rev": 4
+          },
+          "late_67_100": {
+            "fwd": 9,
+            "rev": 8,
+            "net_fwd_minus_rev": 1
+          }
+        },
+        "bh_fdr_q": 1.0
+      }
+    },
+    "overall_ins_vs_del": {
+      "within_line_INS_n": 283,
+      "within_line_DEL_n": 300,
+      "INS_pct": 48.54,
+      "binom_p_two_sided": 0.507587,
+      "shuffle_null_diff_z": -0.897,
+      "interior_INS_n": 198,
+      "interior_DEL_n": 199,
+      "interior_binom_p": 1.0
+    },
+    "all_symmetric_pairs_ge15_top10_by_p": [
+      {
+        "fwd": "l->o",
+        "rev": "o->l",
+        "n_fwd": 3,
+        "n_rev": 26,
+        "n_tot": 29,
+        "binom_p": 1.5e-05,
+        "bh_fdr_q": 0.00024
+      },
+      {
+        "fwd": "+d",
+        "rev": "-d",
+        "n_fwd": 31,
+        "n_rev": 55,
+        "n_tot": 86,
+        "binom_p": 0.012673,
+        "bh_fdr_q": 0.101384
+      },
+      {
+        "fwd": "+l",
+        "rev": "-l",
+        "n_fwd": 29,
+        "n_rev": 15,
+        "n_tot": 44,
+        "binom_p": 0.048767,
+        "bh_fdr_q": 0.260091
+      },
+      {
+        "fwd": "+k",
+        "rev": "-k",
+        "n_fwd": 25,
+        "n_rev": 17,
+        "n_tot": 42,
+        "binom_p": 0.279956,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "fwd": "l->r",
+        "rev": "r->l",
+        "n_fwd": 41,
+        "n_rev": 50,
+        "n_tot": 91,
+        "binom_p": 0.401813,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "fwd": "+o",
+        "rev": "-o",
+        "n_fwd": 26,
+        "n_rev": 31,
+        "n_tot": 57,
+        "binom_p": 0.596642,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "fwd": "d->e",
+        "rev": "e->d",
+        "n_fwd": 7,
+        "n_rev": 10,
+        "n_tot": 17,
+        "binom_p": 0.629059,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "fwd": "k->t",
+        "rev": "t->k",
+        "n_fwd": 36,
+        "n_rev": 33,
+        "n_tot": 69,
+        "binom_p": 0.809949,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "fwd": "a->o",
+        "rev": "o->a",
+        "n_fwd": 15,
+        "n_rev": 17,
+        "n_tot": 32,
+        "binom_p": 0.86005,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "fwd": "+i",
+        "rev": "-i",
+        "n_fwd": 19,
+        "n_rev": 17,
+        "n_tot": 36,
+        "binom_p": 0.867939,
+        "bh_fdr_q": 1.0
+      }
+    ],
+    "n_top5_surviving_bh_fdr_005": 0,
+    "n_all_ge15_surviving_bh_fdr_005": 1
+  },
+  "part2_comma_r2_initial_sub_spike": {
+    "comma_vs_dot_word_length": {
+      "comma_mean_word_len": 2.112,
+      "dot_mean_word_len": 4.559,
+      "comma_both_len_le3_n": 99,
+      "comma_both_len_le3_pct": 79.2,
+      "dot_both_len_le3_pct": 21.5,
+      "short_le3_fisher_p": 0.0
+    },
+    "prose_fusion_check": {
+      "comma_w1w2_in_prose_n": 85,
+      "comma_w1w2_in_prose_pct": 68.0,
+      "dot_w1w2_in_prose_pct": 17.22,
+      "fisher_p": 0.0
+    },
+    "pen_drag_carryover_w1last_eq_w2first": {
+      "comma_carry_pct": 2.4,
+      "dot_carry_pct": 1.39,
+      "fisher_p": 0.422118
+    },
+    "it2a_cross_transcriber_fusion_audit": {
+      "it_comma_checked_n": 126,
+      "it_comma_fused_n": 41,
+      "it_comma_fused_pct": 32.54,
+      "it_comma_both_split_pct": 38.89,
+      "it_comma_diff_reading_pct": 28.57,
+      "it_dot_checked_n": 988,
+      "it_dot_fused_pct": 1.32,
+      "it_fusion_fisher_p": 0.0
+    },
+    "comma_r2_init_sub_profile": {
+      "n_comma_r2_init_sub": 53,
+      "pct_of_all_comma_lev1": 42.4,
+      "both_len_le3_pct": 94.34,
+      "common_ending_share_pct": 15.09
+    },
+    "top15_comma_edits": [
+      [
+        "o->l",
+        14
+      ],
+      [
+        "l->r",
+        6
+      ],
+      [
+        "+k",
+        5
+      ],
+      [
+        "l->s",
+        4
+      ],
+      [
+        "o->r",
+        4
+      ],
+      [
+        "r->l",
+        4
+      ],
+      [
+        "o->y",
+        3
+      ],
+      [
+        "s->y",
+        3
+      ],
+      [
+        "+a",
+        3
+      ],
+      [
+        "-t",
+        3
+      ],
+      [
+        "+r",
+        3
+      ],
+      [
+        "o->a",
+        3
+      ],
+      [
+        "y->r",
+        3
+      ],
+      [
+        "+e",
+        3
+      ],
+      [
+        "+t",
+        2
+      ]
+    ],
+    "top15_comma_init_sub_edits": [
+      [
+        "o->l",
+        14
+      ],
+      [
+        "l->s",
+        4
+      ],
+      [
+        "o->r",
+        4
+      ],
+      [
+        "s->y",
+        3
+      ],
+      [
+        "y->r",
+        3
+      ],
+      [
+        "d->y",
+        2
+      ],
+      [
+        "t->d",
+        2
+      ],
+      [
+        "t->k",
+        2
+      ],
+      [
+        "k->t",
+        2
+      ],
+      [
+        "o->a",
+        2
+      ],
+      [
+        "o->s",
+        2
+      ],
+      [
+        "s->o",
+        2
+      ],
+      [
+        "a->o",
+        2
+      ],
+      [
+        "l->y",
+        2
+      ],
+      [
+        "a->r",
+        2
+      ]
+    ],
+    "top10_dot_init_sub_edits": [
+      [
+        "s->c",
+        18
+      ],
+      [
+        "c->s",
+        17
+      ],
+      [
+        "o->l",
+        12
+      ],
+      [
+        "y->o",
+        9
+      ],
+      [
+        "o->a",
+        9
+      ],
+      [
+        "a->o",
+        8
+      ],
+      [
+        "o->y",
+        7
+      ],
+      [
+        "k->t",
+        5
+      ],
+      [
+        "l->s",
+        4
+      ],
+      [
+        "l->r",
+        4
+      ]
+    ],
+    "top15_comma_word_pairs": [
+      [
+        "o,l",
+        14
+      ],
+      [
+        "l,s",
+        4
+      ],
+      [
+        "o,r",
+        4
+      ],
+      [
+        "ol,or",
+        4
+      ],
+      [
+        "ar,al",
+        4
+      ],
+      [
+        "s,y",
+        3
+      ],
+      [
+        "r,ar",
+        3
+      ],
+      [
+        "d,y",
+        2
+      ],
+      [
+        "ty,dy",
+        2
+      ],
+      [
+        "chy,kchy",
+        2
+      ],
+      [
+        "y,ky",
+        2
+      ],
+      [
+        "o,s",
+        2
+      ],
+      [
+        "ar,air",
+        2
+      ],
+      [
+        "s,o",
+        2
+      ],
+      [
+        "ar,or",
+        2
+      ]
+    ],
+    "top15_comma_init_sub_word_pairs": [
+      [
+        "o,l",
+        14
+      ],
+      [
+        "l,s",
+        4
+      ],
+      [
+        "o,r",
+        4
+      ],
+      [
+        "s,y",
+        3
+      ],
+      [
+        "d,y",
+        2
+      ],
+      [
+        "ty,dy",
+        2
+      ],
+      [
+        "o,s",
+        2
+      ],
+      [
+        "s,o",
+        2
+      ],
+      [
+        "ar,or",
+        2
+      ],
+      [
+        "y,r",
+        2
+      ],
+      [
+        "l,y",
+        2
+      ],
+      [
+        "a,r",
+        2
+      ],
+      [
+        "shar,char",
+        1
+      ],
+      [
+        "k,o",
+        1
+      ],
+      [
+        "paiin,daiin",
+        1
+      ]
+    ],
+    "top15_comma_r2_word_pairs": [
+      [
+        "o,l",
+        14
+      ],
+      [
+        "l,s",
+        4
+      ],
+      [
+        "o,r",
+        4
+      ],
+      [
+        "ol,or",
+        4
+      ],
+      [
+        "ar,al",
+        4
+      ],
+      [
+        "s,y",
+        3
+      ],
+      [
+        "d,y",
+        2
+      ],
+      [
+        "o,s",
+        2
+      ],
+      [
+        "s,o",
+        2
+      ],
+      [
+        "y,r",
+        2
+      ],
+      [
+        "l,y",
+        2
+      ],
+      [
+        "a,r",
+        2
+      ],
+      [
+        "k,o",
+        1
+      ],
+      [
+        "d,s",
+        1
+      ],
+      [
+        "ty,ky",
+        1
+      ]
+    ],
+    "by_davis_scribe": {
+      "H1": {
+        "n_comma_lev1": 54,
+        "n_dot_lev1": 286,
+        "comma_share_of_lev1_pct": 15.88,
+        "comma_INITIAL_pct": 79.63,
+        "comma_R2_pct": 57.41,
+        "comma_SUB_pct": 70.37
+      },
+      "H2": {
+        "n_comma_lev1": 31,
+        "n_dot_lev1": 296,
+        "comma_share_of_lev1_pct": 9.48,
+        "comma_INITIAL_pct": 64.52,
+        "comma_R2_pct": 45.16,
+        "comma_SUB_pct": 67.74
+      },
+      "H3": {
+        "n_comma_lev1": 35,
+        "n_dot_lev1": 306,
+        "comma_share_of_lev1_pct": 10.26,
+        "comma_INITIAL_pct": 62.86,
+        "comma_R2_pct": 62.86,
+        "comma_SUB_pct": 62.86
+      },
+      "H4": {
+        "n_comma_lev1": 1,
+        "n_dot_lev1": 15,
+        "comma_share_of_lev1_pct": 6.25,
+        "comma_INITIAL_pct": 100.0,
+        "comma_R2_pct": 100.0,
+        "comma_SUB_pct": 100.0
+      },
+      "H5": {
+        "n_comma_lev1": 1,
+        "n_dot_lev1": 19,
+        "comma_share_of_lev1_pct": 5.0,
+        "comma_INITIAL_pct": 100.0,
+        "comma_R2_pct": 0.0,
+        "comma_SUB_pct": 0.0
+      }
+    },
+    "scribe_comma_share_chi2_p": 0.053232
+  },
+  "summary": {
+    "top5_sig_bh_fdr_n": 0,
+    "all_ge15_sig_bh_fdr_n": 1,
+    "overall_ins_vs_del_pct_and_p": [
+      48.54,
+      0.507587,
+      -0.897
+    ],
+    "d_indel_fwd_rev_p": [
+      55,
+      31,
+      0.012673
+    ],
+    "comma_vs_dot_len_and_short_le3_pct": [
+      2.112,
+      4.559,
+      79.2,
+      21.5
+    ],
+    "comma_it_fused_vs_dot_it_fused_pct": [
+      32.54,
+      1.32,
+      0.0
+    ],
+    "comma_carry_vs_dot_carry_pct_p": [
+      2.4,
+      1.39,
+      0.422118
+    ],
+    "verdict": "DIRECTIONALLY_SYMMETRIC_LEV1_WITH_SHARP_COMMA_SHORT_STEM_INITIAL_SUB_SPIKE"
+  },
+  "historical_plaintext_words_claimed": 0
+}

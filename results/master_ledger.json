@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1162,
+  "n_experiments_indexed": 1165,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32039,6 +32039,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Clean-31 Residual-21 3-Part & Lev=1 2-Part Volvelle Reachability + Unanimous Pharma @Lc-4 Folio Context Audit",
       "headline": "Exp1162 (v15.253.0): Complete Forensic Closure of Clean-31 — 3-Part & Lev=1 2-Part K*=108 Volvelle Reachability of the 21 Residual Words + Folio-Internal",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1163,
+      "exp_id": "Exp1163",
+      "script": "src/exp1163_lev1_directional_asymmetry_and_comma_r2_spike_anatomy.py",
+      "result_json": "results/exp1163_lev1_directional_asymmetry_and_comma_r2_spike_anatomy.json",
+      "figure": "Fig. 374",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Directional Asymmetry of Within-Line Lag=1 Lev=1 Edits & Comma Boundary R2 Initial Substitution 72.0% Spike Anatomy",
+      "headline": "Exp1163 (v15.254.0): Directional Asymmetry of Within-Line Lag=1 Lev=1 Edits & Forensic Anatomy of the Comma (',') Boundary R2 Initial Substitution 72.0% Spike.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1164,
+      "exp_id": "Exp1164",
+      "script": "src/exp1164_timm_schinner_self_citation_vs_k108_single_ring_lag1_showdown.py",
+      "result_json": "results/exp1164_timm_schinner_self_citation_vs_k108_single_ring_lag1_showdown.json",
+      "figure": "Fig. 374",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Direct Mechanistic Lag=1 Showdown: Timm-Schinner Local Self-Citation vs K*=108 Single-Ring Step (+ Line-Wrap Reset)",
+      "headline": "Exp1164 (v15.254.0): Direct Mechanistic Lag=1 Generative Showdown Timm-Schinner Local Self-Citation vs K*=108 Single-Ring Step (+ Line-Wrap Reset).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1165,
+      "exp_id": "Exp1165",
+      "script": "src/exp1165_full_codex_zl_it_consensus_vocab_hapax_zipf_and_lev1_audit.py",
+      "result_json": "results/exp1165_full_codex_zl_it_consensus_vocab_hapax_zipf_and_lev1_audit.json",
+      "figure": "Fig. 374",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Full-Codex ZL == IT Unanimous Consensus Vocabulary Size, Hapax Legomena, Zipf Tail & Lev=1 Density Re-Audit",
+      "headline": "Exp1165 (v15.254.0): Full-Codex Denoised Consensus (ZL == IT Unanimous Prose + Labels Corpus) — True Vocabulary Size, Hapax Legomena Rate, Zipf Tail & Lev=1",
       "fdr_tests": []
     }
   ]

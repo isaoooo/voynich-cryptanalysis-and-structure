@@ -1,0 +1,282 @@
+{
+  "experiment": "Exp1165",
+  "title": "Full-Codex ZL == IT Unanimous Consensus Vocabulary Size, Hapax Legomena, Zipf Tail & Lev=1 Density Re-Audit",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt",
+      "[REPO-LOCAL] data/transcriptions/IT2a-n.txt"
+    ],
+    "n_zl_prose_loci": 4128,
+    "n_it_aligned_prose_loci": 4116,
+    "n_eqlen_prose_loci": 2603,
+    "n_unanimous_prose_lines": 1614,
+    "n_eqlen_prose_toks": 20927,
+    "n_unanimous_prose_toks": 19113,
+    "prose_token_agreement_pct": 91.33,
+    "prose_line_unanimous_pct": 62.01
+  },
+  "hapax_vs_nonhapax_disagreement_rate": {
+    "hapax_aligned_n": 3122,
+    "hapax_disagree_pct": 15.25,
+    "nonhapax_aligned_n": 17805,
+    "nonhapax_disagree_pct": 7.51,
+    "disagreement_ratio_hapax_over_nonhapax": 2.03
+  },
+  "cohorts": {
+    "raw_zl_prose_full": {
+      "n_tokens": 34328,
+      "n_types": 6632,
+      "ttr_pct": 19.32,
+      "hapax_types_n": 4434,
+      "hapax_pct_of_types": 66.86,
+      "hapax_pct_of_tokens": 12.92,
+      "mean_word_len_tokens": 4.959,
+      "mean_word_len_types": 6.347,
+      "long_ge8_types_pct": 24.52,
+      "long_ge8_tokens_pct": 6.76,
+      "zipf_alpha_all": 0.9537,
+      "zipf_alpha_10_1000": 1.101,
+      "all_types_eva_lev1_pct": 90.02,
+      "all_types_paleo_lev1_pct": 91.74,
+      "hapax_len_ge7_eva_lev1_pct": 70.85,
+      "hapax_len_ge7_paleo_lev1_pct": 74.04
+    },
+    "consensus_prose_token_unanimous": {
+      "n_tokens": 19113,
+      "n_types": 4221,
+      "ttr_pct": 22.08,
+      "hapax_types_n": 2740,
+      "hapax_pct_of_types": 64.91,
+      "hapax_pct_of_tokens": 14.34,
+      "mean_word_len_tokens": 5.093,
+      "mean_word_len_types": 6.216,
+      "long_ge8_types_pct": 21.09,
+      "long_ge8_tokens_pct": 6.59,
+      "zipf_alpha_all": 0.9363,
+      "zipf_alpha_10_1000": 1.0839,
+      "all_types_eva_lev1_pct": 91.09,
+      "all_types_paleo_lev1_pct": 92.89,
+      "hapax_len_ge7_eva_lev1_pct": 70.03,
+      "hapax_len_ge7_paleo_lev1_pct": 73.67
+    },
+    "consensus_prose_line_unanimous": {
+      "n_tokens": 12229,
+      "n_types": 3103,
+      "ttr_pct": 25.37,
+      "hapax_types_n": 2056,
+      "hapax_pct_of_types": 66.26,
+      "hapax_pct_of_tokens": 16.81,
+      "mean_word_len_tokens": 5.123,
+      "mean_word_len_types": 6.127,
+      "long_ge8_types_pct": 19.5,
+      "long_ge8_tokens_pct": 6.77,
+      "zipf_alpha_all": 0.8999,
+      "zipf_alpha_10_1000": 1.0518,
+      "all_types_eva_lev1_pct": 90.53,
+      "all_types_paleo_lev1_pct": 92.49,
+      "hapax_len_ge7_eva_lev1_pct": 68.96,
+      "hapax_len_ge7_paleo_lev1_pct": 72.82
+    },
+    "raw_zl_codex_full": {
+      "n_tokens": 38049,
+      "n_types": 7572,
+      "ttr_pct": 19.9,
+      "hapax_types_n": 5135,
+      "hapax_pct_of_types": 67.82,
+      "hapax_pct_of_tokens": 13.5,
+      "mean_word_len_tokens": 4.954,
+      "mean_word_len_types": 6.394,
+      "long_ge8_types_pct": 25.33,
+      "long_ge8_tokens_pct": 7.12,
+      "zipf_alpha_all": 0.9363,
+      "zipf_alpha_10_1000": 1.0766,
+      "all_types_eva_lev1_pct": 89.47,
+      "all_types_paleo_lev1_pct": 91.14,
+      "hapax_len_ge7_eva_lev1_pct": 70.18,
+      "hapax_len_ge7_paleo_lev1_pct": 72.89
+    },
+    "consensus_codex_token_unanimous": {
+      "n_tokens": 20191,
+      "n_types": 4568,
+      "ttr_pct": 22.62,
+      "hapax_types_n": 2991,
+      "hapax_pct_of_types": 65.48,
+      "hapax_pct_of_tokens": 14.81,
+      "mean_word_len_tokens": 5.086,
+      "mean_word_len_types": 6.245,
+      "long_ge8_types_pct": 21.63,
+      "long_ge8_tokens_pct": 6.78,
+      "zipf_alpha_all": 0.9237,
+      "zipf_alpha_10_1000": 1.0595,
+      "all_types_eva_lev1_pct": 90.46,
+      "all_types_paleo_lev1_pct": 92.25,
+      "hapax_len_ge7_eva_lev1_pct": 68.84,
+      "hapax_len_ge7_paleo_lev1_pct": 72.26
+    }
+  },
+  "size_matched_raw_vs_consensus_prose": {
+    "n_types": {
+      "raw_n_matched_mean": 4468.433,
+      "raw_n_matched_sd": 35.717,
+      "consensus_obs": 4221,
+      "delta_cons_minus_raw": -247.433,
+      "z_score": -6.93
+    },
+    "ttr_pct": {
+      "raw_n_matched_mean": 23.379,
+      "raw_n_matched_sd": 0.187,
+      "consensus_obs": 22.08,
+      "delta_cons_minus_raw": -1.299,
+      "z_score": -6.93
+    },
+    "hapax_pct_of_types": {
+      "raw_n_matched_mean": 67.527,
+      "raw_n_matched_sd": 0.45,
+      "consensus_obs": 64.91,
+      "delta_cons_minus_raw": -2.617,
+      "z_score": -5.81
+    },
+    "hapax_pct_of_tokens": {
+      "raw_n_matched_mean": 15.787,
+      "raw_n_matched_sd": 0.202,
+      "consensus_obs": 14.34,
+      "delta_cons_minus_raw": -1.447,
+      "z_score": -7.18
+    },
+    "long_ge8_types_pct": {
+      "raw_n_matched_mean": 21.798,
+      "raw_n_matched_sd": 0.388,
+      "consensus_obs": 21.09,
+      "delta_cons_minus_raw": -0.708,
+      "z_score": -1.82
+    },
+    "long_ge8_tokens_pct": {
+      "raw_n_matched_mean": 6.73,
+      "raw_n_matched_sd": 0.133,
+      "consensus_obs": 6.59,
+      "delta_cons_minus_raw": -0.14,
+      "z_score": -1.05
+    },
+    "zipf_alpha_all": {
+      "raw_n_matched_mean": 0.909,
+      "raw_n_matched_sd": 0.005,
+      "consensus_obs": 0.9363,
+      "delta_cons_minus_raw": 0.028,
+      "z_score": 6.08
+    },
+    "zipf_alpha_10_1000": {
+      "raw_n_matched_mean": 1.086,
+      "raw_n_matched_sd": 0.007,
+      "consensus_obs": 1.0839,
+      "delta_cons_minus_raw": -0.002,
+      "z_score": -0.23
+    },
+    "all_types_eva_lev1_pct": {
+      "raw_n_matched_mean": 89.4,
+      "raw_n_matched_sd": 0.31,
+      "consensus_obs": 91.09,
+      "delta_cons_minus_raw": 1.69,
+      "z_score": 5.46
+    },
+    "all_types_paleo_lev1_pct": {
+      "raw_n_matched_mean": 91.279,
+      "raw_n_matched_sd": 0.258,
+      "consensus_obs": 92.89,
+      "delta_cons_minus_raw": 1.611,
+      "z_score": 6.26
+    }
+  },
+  "by_currier": {
+    "Currier_A": {
+      "n_eqlen_toks": 6521,
+      "token_agreement_pct": 90.52,
+      "consensus_ttr_pct": 32.36,
+      "raw_matched_ttr_pct": 33.53,
+      "consensus_hapax_tok_pct": 22.11,
+      "raw_matched_hapax_tok_pct": 23.17
+    },
+    "Currier_B": {
+      "n_eqlen_toks": 14087,
+      "token_agreement_pct": 91.88,
+      "consensus_ttr_pct": 22.69,
+      "raw_matched_ttr_pct": 23.75,
+      "consensus_hapax_tok_pct": 14.64,
+      "raw_matched_hapax_tok_pct": 15.7
+    }
+  },
+  "by_davis_scribe": {
+    "H1": {
+      "n_eqlen_toks": 6141,
+      "token_agreement_pct": 90.39,
+      "consensus_ttr_pct": 31.99,
+      "raw_matched_ttr_pct": 33.26,
+      "consensus_hapax_tok_pct": 21.76,
+      "raw_matched_hapax_tok_pct": 22.96
+    },
+    "H2": {
+      "n_eqlen_toks": 6875,
+      "token_agreement_pct": 92.41,
+      "consensus_ttr_pct": 24.56,
+      "raw_matched_ttr_pct": 25.68,
+      "consensus_hapax_tok_pct": 16.21,
+      "raw_matched_hapax_tok_pct": 17.17
+    },
+    "H3": {
+      "n_eqlen_toks": 6834,
+      "token_agreement_pct": 91.47,
+      "consensus_ttr_pct": 32.7,
+      "raw_matched_ttr_pct": 33.65,
+      "consensus_hapax_tok_pct": 22.01,
+      "raw_matched_hapax_tok_pct": 23.0
+    },
+    "H4": {
+      "n_eqlen_toks": 296,
+      "token_agreement_pct": 83.11,
+      "consensus_ttr_pct": 79.27,
+      "raw_matched_ttr_pct": 81.59,
+      "consensus_hapax_tok_pct": 69.11,
+      "raw_matched_hapax_tok_pct": 71.62
+    },
+    "H5": {
+      "n_eqlen_toks": 516,
+      "token_agreement_pct": 91.28,
+      "consensus_ttr_pct": 68.37,
+      "raw_matched_ttr_pct": 70.19,
+      "consensus_hapax_tok_pct": 51.8,
+      "raw_matched_hapax_tok_pct": 54.93
+    }
+  },
+  "summary": {
+    "prose_token_agreement_pct": 91.33,
+    "hapax_vs_nonhapax_disagree_pct": [
+      15.25,
+      7.51
+    ],
+    "size_matched_vocab_raw_vs_cons": [
+      4468.433,
+      4221,
+      -6.93
+    ],
+    "size_matched_hapax_tok_pct_raw_vs_cons": [
+      15.787,
+      14.34,
+      -7.18
+    ],
+    "size_matched_long_ge8_types_pct_raw_vs_cons": [
+      21.798,
+      21.09,
+      -1.82
+    ],
+    "size_matched_paleo_lev1_pct_raw_vs_cons": [
+      91.279,
+      92.89,
+      6.26
+    ],
+    "size_matched_zipf_alpha_10_1000_raw_vs_cons": [
+      1.086,
+      1.0839
+    ],
+    "verdict": "CONSENSUS_DENOISING_SHARPLY_CUTS_HAPAX_AND_LONG_TAIL_INFLATION_WHILE_BOOSTING_LEV1_DENSITY"
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,5 +1,5 @@
 {
-  "version": "15.253.0",
+  "version": "15.254.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1356,6 +1356,12 @@
     "exp1161_denoised_excl_paleo_lev1_vs_alphita_z": 8.671,
     "exp1161_denoised_excl_types_pct": 47.13,
     "exp1162_clean31_total_explained_n": 31,
-    "exp1162_truly_unreachable_n": 0
+    "exp1162_truly_unreachable_n": 0,
+    "exp1163_top5_sig_bh_fdr_n": 0,
+    "exp1163_comma_it_fused_pct": 32.54,
+    "exp1164_winner_7d_dist": 1.985,
+    "exp1164_ts_crosswrap_lev1_wrap_or": 1.007,
+    "exp1165_prose_token_agreement_pct": 91.33,
+    "exp1165_size_matched_paleo_lev1_z": 6.26
   }
 }

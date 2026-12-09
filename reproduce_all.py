@@ -1178,6 +1178,9 @@ from exp1159_all522_loci_zl_it_disagreement_map_and_cropped_label_ink_audit impo
 from exp1160_lag1_lev1_edit_operations_and_single_ring_volvelle_step import run_exp1160
 from exp1161_consensus_zl_it_571_labels_denoised_lexicon_and_alphita_audit import run_exp1161
 from exp1162_clean31_residual21_3part_lev1_volvelle_and_pharma_lc4_context import run_exp1162
+from exp1163_lev1_directional_asymmetry_and_comma_r2_spike_anatomy import run_exp1163
+from exp1164_timm_schinner_self_citation_vs_k108_single_ring_lag1_showdown import run_exp1164
+from exp1165_full_codex_zl_it_consensus_vocab_hapax_zipf_and_lev1_audit import run_exp1165
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2367,6 +2370,9 @@ def main():
     r1160 = run_exp1160()
     r1161 = run_exp1161()
     r1162 = run_exp1162()
+    r1163 = run_exp1163()
+    r1164 = run_exp1164()
+    r1165 = run_exp1165()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3745,6 +3751,12 @@ def main():
             "exp1161_denoised_excl_types_pct": r1161["cohorts_before_vs_after_denoising"]["unanimous_zl_eq_it_571_loci"]["excl_types_pct"],
             "exp1162_clean31_total_explained_n": r1162["part1_residual_21_cascade"]["clean31_total_explained_n"],
             "exp1162_truly_unreachable_n": len(r1162["summary"]["truly_unreachable_words"]),
+            "exp1163_top5_sig_bh_fdr_n": r1163["part1_directional_asymmetry"]["n_top5_surviving_bh_fdr_005"],
+            "exp1163_comma_it_fused_pct": r1163["part2_comma_r2_initial_sub_spike"]["it2a_cross_transcriber_fusion_audit"]["it_comma_fused_pct"],
+            "exp1164_winner_7d_dist": r1164["ranking_by_7d_lag1_distance"][0]["dist_7d_mean"],
+            "exp1164_ts_crosswrap_lev1_wrap_or": r1164["models_5seed_summary"]["M1_TimmSchinner_CrossWrap"]["within_line_vs_wrap_lev1_or"]["mean"],
+            "exp1165_prose_token_agreement_pct": r1165["data_provenance"]["prose_token_agreement_pct"],
+            "exp1165_size_matched_paleo_lev1_z": r1165["size_matched_raw_vs_consensus_prose"]["all_types_paleo_lev1_pct"]["z_score"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

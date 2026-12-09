@@ -32154,6 +32154,108 @@ def build_fig373_exp1160_1162(r1160: dict, r1161: dict, r1162: dict) -> str:
     return "\n".join(svg) + "\n"
 
 
+def build_fig374_exp1163_1165(r1163: dict, r1164: dict, r1165: dict) -> str:
+    """Fig. 374 (v15.254.0): 3-panel synthesis of Exp1163-Exp1165."""
+    W, H = 980, 410
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+        '<rect width="100%" height="100%" fill="#fafbfc"/>',
+        '<text x="490" y="28" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14.5" font-weight="bold" fill="#111827">Fig. 374 (v15.254.0): Lev=1 Asymmetry &amp; Comma Split, Lag=1 Mechanism Showdown &amp; Full-Codex Consensus</text>',
+        '<text x="490" y="46" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.0" fill="#4b5563">Exp1163: 0/5 top Lev=1 asymmetric; COMMA 32.5% fused in IT (24.7x) | Exp1164: TS wins 7D (1.99) but fails wrap reset | Exp1165: Hapax 2.03x noisier, Paleo Lev=1 92.9%</text>',
+    ]
+
+    # Panel A: Exp1163
+    ax, ay, aw, ah = 20, 62, 304, 326
+    svg.append(f'<rect x="{ax}" y="{ay}" width="{aw}" height="{ah}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{ax+12}" y="{ay+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#1e3a8a">A. Exp1163: Lev=1 Symmetry &amp; Comma</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">n=1,060 within-line (935 DOT, 125 COMMA)</text>')
+
+    p1 = r1163["part1_directional_asymmetry"]
+    p2 = r1163["part2_comma_r2_initial_sub_spike"]
+    metrics_a = [
+        ("INS / (INS+DEL)", p1["overall_ins_vs_del"]["INS_pct"], f"{p1['overall_ins_vs_del']['INS_pct']:.1f}%", "#64748b"),
+        ("-d / (-d,+d)", p1["top5_edit_pairs"]["d_indel"]["fwd_pct"], f"{p1['top5_edit_pairs']['d_indel']['fwd_pct']:.1f}%", "#2563eb"),
+        ("COMMA len&lt;=3", p2["comma_vs_dot_word_length"]["comma_both_len_le3_pct"], f"{p2['comma_vs_dot_word_length']['comma_both_len_le3_pct']:.1f}%", "#ea580c"),
+        ("DOT len&lt;=3", p2["comma_vs_dot_word_length"]["dot_both_len_le3_pct"], f"{p2['comma_vs_dot_word_length']['dot_both_len_le3_pct']:.1f}%", "#94a3b8"),
+        ("COMMA w1+w2 @P", p2["prose_fusion_check"]["comma_w1w2_in_prose_pct"], f"{p2['prose_fusion_check']['comma_w1w2_in_prose_pct']:.1f}%", "#d97706"),
+        ("COMMA IT Fused", p2["it2a_cross_transcriber_fusion_audit"]["it_comma_fused_pct"], f"{p2['it2a_cross_transcriber_fusion_audit']['it_comma_fused_pct']:.1f}%", "#dc2626"),
+        ("DOT IT Fused", p2["it2a_cross_transcriber_fusion_audit"]["it_dot_fused_pct"], f"{p2['it2a_cross_transcriber_fusion_audit']['it_dot_fused_pct']:.1f}%", "#059669"),
+    ]
+    bar_x = ax + 116
+    bar_max_w = 126
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_a):
+        y = ay + 56 + i * 33
+        bw = max(2.0, bar_max_w * (val / 100.0))
+        svg.append(f'<text x="{bar_x-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bar_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bar_x+bar_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#1e40af">0/5 top pairs BH-FDR sig; o-&gt;l (26:3) = split o,l</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#b91c1c">Pen-drag carryover NULL (2.4% vs 1.4%, p=0.42)</text>')
+
+    # Panel B: Exp1164
+    bx, by, bw_box, bh = 338, 62, 304, 326
+    svg.append(f'<rect x="{bx}" y="{by}" width="{bw_box}" height="{bh}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{bx+12}" y="{by+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#065f46">B. Exp1164: Lag=1 7D Showdown</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">7D dist (lower=better) &amp; wrap-reset OR (5 seeds)</text>')
+
+    models = r1164["models_5seed_summary"]
+    metrics_b = [
+        ("TS CrossWrap", models["M1_TimmSchinner_CrossWrap"]["lag1_7d_distance_to_ms408"]["mean"], f"{models['M1_TimmSchinner_CrossWrap']['lag1_7d_distance_to_ms408']['mean']:.2f}", "#059669"),
+        ("TS LineReset", models["M1b_TimmSchinner_LineReset"]["lag1_7d_distance_to_ms408"]["mean"], f"{models['M1b_TimmSchinner_LineReset']['lag1_7d_distance_to_ms408']['mean']:.2f}", "#10b981"),
+        ("Unigram Null", models["M0_Unigram_Null"]["lag1_7d_distance_to_ms408"]["mean"], f"{models['M0_Unigram_Null']['lag1_7d_distance_to_ms408']['mean']:.2f}", "#94a3b8"),
+        ("Hybrid Reset", models["M3_Hybrid_SelfCopy_Plus_SingleRing_Reset"]["lag1_7d_distance_to_ms408"]["mean"], f"{models['M3_Hybrid_SelfCopy_Plus_SingleRing_Reset']['lag1_7d_distance_to_ms408']['mean']:.2f}", "#2563eb"),
+        ("K108 RingReset", models["M2_K108_SingleRing_LineReset"]["lag1_7d_distance_to_ms408"]["mean"], f"{models['M2_K108_SingleRing_LineReset']['lag1_7d_distance_to_ms408']['mean']:.2f}", "#ea580c"),
+    ]
+    bx_bar = bx + 114
+    b_max_w = 132
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_b):
+        y = by + 56 + i * 33
+        bw = max(2.0, b_max_w * min(val / 4.2, 1.0))
+        svg.append(f'<text x="{bx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{b_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bx_bar+b_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<line x1="{bx+12}" y1="{by+224}" x2="{bx+bw_box-12}" y2="{by+224}" stroke="#e5e7eb"/>')
+    svg.append(f'<text x="{bx+12}" y="{by+244}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">MS 408 Target: Lev1 OR=2.00 | dRing=1=70.3%</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+262}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">TS CrossWrap: Lev1 OR=1.01 (FAIL) | dRing=55.7%</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+280}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#ea580c">K108 RingReset: Lev1 OR=2.00 (HIT) | dRing=100.8%</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+298}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#2563eb">Hybrid Reset: Lev1 OR=1.94 | dRing=83.9%</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">No pure model hits all 7D; hybrid needed</text>')
+
+    # Panel C: Exp1165
+    cx, cy, cw, ch = 656, 62, 304, 326
+    svg.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{cx+12}" y="{cy+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#7c2d12">C. Exp1165: Full-Codex Consensus</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">ZL==IT prose 91.33% (19,113 tok, N-matched)</text>')
+
+    sm = r1165["size_matched_raw_vs_consensus_prose"]
+    hd = r1165["hapax_vs_nonhapax_disagreement_rate"]
+    metrics_c = [
+        ("Hapax Disagr %", hd["hapax_disagree_pct"], f"{hd['hapax_disagree_pct']:.1f}%", "#dc2626"),
+        ("Non-Hapax Dis %", hd["nonhapax_disagree_pct"], f"{hd['nonhapax_disagree_pct']:.1f}%", "#64748b"),
+        ("Raw Hapax Tok%", sm["hapax_pct_of_tokens"]["raw_n_matched_mean"], f"{sm['hapax_pct_of_tokens']['raw_n_matched_mean']:.2f}%", "#94a3b8"),
+        ("Cons Hapax Tok%", sm["hapax_pct_of_tokens"]["consensus_obs"], f"{sm['hapax_pct_of_tokens']['consensus_obs']:.2f}%", "#059669"),
+        ("Raw Paleo Lev1", sm["all_types_paleo_lev1_pct"]["raw_n_matched_mean"], f"{sm['all_types_paleo_lev1_pct']['raw_n_matched_mean']:.1f}%", "#94a3b8"),
+        ("Cons Paleo Lev1", sm["all_types_paleo_lev1_pct"]["consensus_obs"], f"{sm['all_types_paleo_lev1_pct']['consensus_obs']:.1f}%", "#1d4ed8"),
+        ("Prose Agree %", r1165["data_provenance"]["prose_token_agreement_pct"], f"{r1165['data_provenance']['prose_token_agreement_pct']:.1f}%", "#0284c7"),
+    ]
+    cx_bar = cx + 116
+    c_max_w = 124
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_c):
+        y = cy + 56 + i * 33
+        bw = max(2.0, c_max_w * (val / 100.0))
+        svg.append(f'<text x="{cx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{c_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{cx_bar+c_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#7c2d12">N-matched V: 4,468 -&gt; 4,221 (-247, z=-6.93)</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#1e40af">Paleo Lev1 +1.61pp (z=+6.26); Zipf 1.084 inv.</text>')
+
+    svg.append('</svg>')
+    return "\n".join(svg) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -33305,6 +33407,9 @@ def generate_figures() -> list[Path]:
     r1160 = json.loads((RESULTS_DIR / "exp1160_lag1_lev1_edit_operations_and_single_ring_volvelle_step.json").read_text(encoding="utf-8"))
     r1161 = json.loads((RESULTS_DIR / "exp1161_consensus_zl_it_571_labels_denoised_lexicon_and_alphita_audit.json").read_text(encoding="utf-8"))
     r1162 = json.loads((RESULTS_DIR / "exp1162_clean31_residual21_3part_lev1_volvelle_and_pharma_lc4_context.json").read_text(encoding="utf-8"))
+    r1163 = json.loads((RESULTS_DIR / "exp1163_lev1_directional_asymmetry_and_comma_r2_spike_anatomy.json").read_text(encoding="utf-8"))
+    r1164 = json.loads((RESULTS_DIR / "exp1164_timm_schinner_self_citation_vs_k108_single_ring_lag1_showdown.json").read_text(encoding="utf-8"))
+    r1165 = json.loads((RESULTS_DIR / "exp1165_full_codex_zl_it_consensus_vocab_hapax_zipf_and_lev1_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -33680,6 +33785,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig371_exp1154_1156_deep82_lc_lf_decomp_and_lag_burst.svg", build_fig371_exp1154_1156(r1154, r1155, r1156)),
         (FIGURES_DIR / "fig372_exp1157_1159_clean31_lag1_boundaries_and_cropped_ink.svg", build_fig372_exp1157_1159(r1157, r1158, r1159)),
         (FIGURES_DIR / "fig373_exp1160_1162_lev1_ring_step_denoised571_and_clean31_closure.svg", build_fig373_exp1160_1162(r1160, r1161, r1162)),
+        (FIGURES_DIR / "fig374_exp1163_1165_lev1_asymmetry_lag1_showdown_and_codex_consensus.svg", build_fig374_exp1163_1165(r1163, r1164, r1165)),
     ]
     written = []
     for path, content in outputs:
