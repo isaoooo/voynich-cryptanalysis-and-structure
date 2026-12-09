@@ -1175,6 +1175,9 @@ from exp1156_within_paragraph_burst_lag_and_15c_cremma_alphita import run_exp115
 from exp1157_clean31_prose_independent_labels_volvelle_dfa_and_reuse_audit import run_exp1157
 from exp1158_lag1_adjacent_repeat_scribes_line_position_and_comma_audit import run_exp1158
 from exp1159_all522_loci_zl_it_disagreement_map_and_cropped_label_ink_audit import run_exp1159
+from exp1160_lag1_lev1_edit_operations_and_single_ring_volvelle_step import run_exp1160
+from exp1161_consensus_zl_it_571_labels_denoised_lexicon_and_alphita_audit import run_exp1161
+from exp1162_clean31_residual21_3part_lev1_volvelle_and_pharma_lc4_context import run_exp1162
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2361,6 +2364,9 @@ def main():
     r1157 = run_exp1157()
     r1158 = run_exp1158()
     r1159 = run_exp1159()
+    r1160 = run_exp1160()
+    r1161 = run_exp1161()
+    r1162 = run_exp1162()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3733,6 +3739,12 @@ def main():
             "exp1158_all_within_line_vs_wrap_exact_or": r1158["boundary_and_position_anatomy"]["all_prose_words"]["within_line_vs_wrap_exact_or_p"][0],
             "exp1159_zl_excl_disagree_it_collapse_pct": r1159["part1_all522_zl_it_disagreement"]["symmetric_prose_collapse"]["zl_excl_disagree_it_collapses_pct"],
             "exp1159_within_folio_label_vs_prose_contrast_p": r1159["summary"]["within_folio_label_vs_prose_contrast_p"],
+            "exp1160_delta_ring_1_share_of_excess_pct": r1160["excess_attribution"]["delta_ring_1_share_of_excess_pct"],
+            "exp1160_delta_ring_1_count_z": r1160["delta_ring_1_combined"]["count_z"],
+            "exp1161_denoised_excl_paleo_lev1_vs_alphita_z": r1161["alphita_15c_benchmark"]["paleo_vs_alphita_z"],
+            "exp1161_denoised_excl_types_pct": r1161["cohorts_before_vs_after_denoising"]["unanimous_zl_eq_it_571_loci"]["excl_types_pct"],
+            "exp1162_clean31_total_explained_n": r1162["part1_residual_21_cascade"]["clean31_total_explained_n"],
+            "exp1162_truly_unreachable_n": len(r1162["summary"]["truly_unreachable_words"]),
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

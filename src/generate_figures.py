@@ -32049,6 +32049,111 @@ def build_fig372_exp1157_1159(r1157: dict, r1158: dict, r1159: dict) -> str:
     return "\n".join(svg)
 
 
+
+
+def build_fig373_exp1160_1162(r1160: dict, r1161: dict, r1162: dict) -> str:
+    """Fig. 373 (v15.253.0): 3-panel synthesis of Exp1160-Exp1162."""
+    W, H = 980, 410
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+        '<rect width="100%" height="100%" fill="#fafbfc"/>',
+        '<text x="490" y="28" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14.5" font-weight="bold" fill="#111827">Fig. 373 (v15.253.0): Lag=1 Lev=1 Single-Ring Step, Denoised 571 @L Lexicon &amp; Clean-31 Complete Closure</text>',
+        '<text x="490" y="46" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.2" fill="#4b5563">Exp1160: delta_ring=1 explains 69.9% of Lev=1 excess (z=+8.78) | Exp1161: Denoised @L-excl is 4.07x denser than Alphita (z=+8.67) | Exp1162: Clean-31 31/31 (100%) absorbed</text>',
+    ]
+
+    # Panel A: Exp1160
+    ax, ay, aw, ah = 20, 62, 304, 326
+    svg.append(f'<rect x="{ax}" y="{ay}" width="{aw}" height="{ah}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{ax+12}" y="{ay+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#1e3a8a">A. Exp1160: Lev=1 Excess &amp; Ring Steps</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">1,129 obs vs 865.0 null (+264.0 excess, 500x)</text>')
+
+    ex = r1160["excess_attribution"]
+    by_r = r1160["by_k108_ring_delta"]
+    sep = r1160["by_separator"]
+    metrics_a = [
+        ("delta_ring=1 Excess %", ex["delta_ring_1_share_of_excess_pct"], f"{ex['delta_ring_1_share_of_excess_pct']:.1f}%", "#1d4ed8"),
+        ("R2 Stem-Only %", ex["R2_STEM_ONLY_share_of_excess_pct"], f"z=+{by_r['R2_STEM_ONLY']['count_z']:.2f}", "#2563eb"),
+        ("R3 Suffix-Only %", ex["R3_SUFFIX_ONLY_share_of_excess_pct"], f"z=+{by_r['R3_SUFFIX_ONLY']['count_z']:.2f}", "#3b82f6"),
+        ("R1 Prefix-Only %", ex["R1_PREFIX_ONLY_share_of_excess_pct"], f"z=+{by_r['R1_PREFIX_ONLY']['count_z']:.2f}", "#60a5fa"),
+        ("COMMA delta_ring=1", sep["COMMA"]["delta_ring_1_pct"], f"{sep['COMMA']['delta_ring_1_pct']:.1f}%", "#ea580c"),
+        ("DOT delta_ring=1", sep["DOT"]["delta_ring_1_pct"], f"{sep['DOT']['delta_ring_1_pct']:.1f}%", "#059669"),
+        ("WRAP delta_ring=1", sep["WRAP"]["delta_ring_1_pct"], f"{sep['WRAP']['delta_ring_1_pct']:.1f}%", "#64748b"),
+    ]
+    bar_x = ax + 124
+    bar_max_w = 114
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_a):
+        y = ay + 56 + i * 33
+        bw = max(2.0, bar_max_w * (val / 100.0))
+        svg.append(f'<text x="{bar_x-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bar_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bar_x+bar_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#1e40af">Zone excess: INIT 48.1% (z=+6.68), INT 31.7%, FIN 20.2%</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#1e40af">COMMA spike: 72.0% INIT, 66.4% SUB, 55.2% R2</text>')
+
+    # Panel B: Exp1161
+    bx, by, bw_box, bh = 338, 62, 304, 326
+    svg.append(f'<rect x="{bx}" y="{by}" width="{bw_box}" height="{bh}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{bx+12}" y="{by+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#065f46">B. Exp1161: Denoised 571 @L Lexicon</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">ZL == IT unanimous (571 loci, 488 types)</text>')
+
+    raw_c = r1161["cohorts_before_vs_after_denoising"]["raw_zl_980_loci"]
+    uni_c = r1161["cohorts_before_vs_after_denoising"]["unanimous_zl_eq_it_571_loci"]
+    alp = r1161["alphita_15c_benchmark"]
+    metrics_b = [
+        ("Raw 980 @L-Excl %", raw_c["excl_types_pct"], f"{raw_c['excl_types_pct']:.1f}%", "#94a3b8"),
+        ("Denoised 571 Excl %", uni_c["excl_types_pct"], f"{uni_c['excl_types_pct']:.1f}%", "#059669"),
+        ("Excl -&gt; Prose Recov %", uni_c["excl_recovered_pct"], f"{uni_c['excl_recovered_pct']:.1f}%", "#10b981"),
+        ("Shared Cross-Folio %", uni_c["cross_folio_reused_shared_pct"], f"{uni_c['cross_folio_reused_shared_pct']:.1f}%", "#0284c7"),
+        ("Excl Cross-Folio %", uni_c["cross_folio_reused_excl_pct"], f"{uni_c['cross_folio_reused_excl_pct']:.1f}%", "#f59e0b"),
+        ("Denoised Paleo Lev1", alp["denoised_uni_excl_paleo_lev1_pct"], f"{alp['denoised_uni_excl_paleo_lev1_pct']:.1f}%", "#dc2626"),
+        ("15c Alphita Lev1", alp["alphita_len_matched_lev1_mean_pct"], f"{alp['alphita_len_matched_lev1_mean_pct']:.1f}%", "#64748b"),
+    ]
+    bx_bar = bx + 128
+    b_max_w = 114
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_b):
+        y = by + 56 + i * 33
+        bw = max(2.0, b_max_w * (val / 100.0))
+        svg.append(f'<text x="{bx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{b_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bx_bar+b_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#065f46">Excl drop p=0.045; 199/230 recover -&gt; 31 irred.</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#b91c1c">Paleo Lev=1 4.07x denser than Alphita (z=+8.67!)</text>')
+
+    # Panel C: Exp1162
+    cx, cy, cw, ch = 656, 62, 304, 326
+    svg.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{cx+12}" y="{cy+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#7c2d12">C. Exp1162: Clean-31 Total Closure</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Residual-21 absorption &amp; Pharma @Lc-4 context</text>')
+
+    p1 = r1162["part1_residual_21_cascade"]
+    p2 = r1162["part2_pharma_lc4_folio_context"]
+    metrics_c = [
+        ("Clean-31 Explained", 100.0, "31/31", "#059669"),
+        ("Exact 2-Part V108", 100.0 * p1["n_exact_2part_v108_exp1157"] / 31.0, f"{p1['n_exact_2part_v108_exp1157']}/31", "#2563eb"),
+        ("Res21 Lev=1 2-Part", 100.0 * p1["res21_lev1_2part_v108_n"] / 21.0, f"{p1['res21_lev1_2part_v108_n']}/21", "#ea580c"),
+        ("Res21 Exact 3-Part", 100.0 * p1["res21_exact_3part_v108_n"] / 21.0, f"{p1['res21_exact_3part_v108_n']}/21", "#d97706"),
+        ("Unreachable Words", 0.0, "0/31", "#dc2626"),
+        ("Lc-4 Own @P 2g Cov", p2["mean_own_folio_prose_bigram_cov_pct"], f"{p2['mean_own_folio_prose_bigram_cov_pct']:.1f}%", "#0284c7"),
+        ("Lc-4 Closer Own @Lf", 0.0, "0/4", "#64748b"),
+    ]
+    cx_bar = cx + 124
+    c_max_w = 114
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_c):
+        y = cy + 56 + i * 33
+        bw = max(2.0, c_max_w * (val / 100.0)) if val > 0 else 2.0
+        svg.append(f'<text x="{cx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{c_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{cx_bar+c_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#7c2d12">0/31 unreachable: 21/21 residual absorbed (100%)</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#7c2d12">Lc-4: own @Lf dist 0.601 vs other 0.391 (0/4 closer)</text>')
+
+    svg.append('</svg>')
+    return "\n".join(svg) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -33197,6 +33302,9 @@ def generate_figures() -> list[Path]:
     r1157 = json.loads((RESULTS_DIR / "exp1157_clean31_prose_independent_labels_volvelle_dfa_and_reuse_audit.json").read_text(encoding="utf-8"))
     r1158 = json.loads((RESULTS_DIR / "exp1158_lag1_adjacent_repeat_scribes_line_position_and_comma_audit.json").read_text(encoding="utf-8"))
     r1159 = json.loads((RESULTS_DIR / "exp1159_all522_loci_zl_it_disagreement_map_and_cropped_label_ink_audit.json").read_text(encoding="utf-8"))
+    r1160 = json.loads((RESULTS_DIR / "exp1160_lag1_lev1_edit_operations_and_single_ring_volvelle_step.json").read_text(encoding="utf-8"))
+    r1161 = json.loads((RESULTS_DIR / "exp1161_consensus_zl_it_571_labels_denoised_lexicon_and_alphita_audit.json").read_text(encoding="utf-8"))
+    r1162 = json.loads((RESULTS_DIR / "exp1162_clean31_residual21_3part_lev1_volvelle_and_pharma_lc4_context.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -33571,6 +33679,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig370_exp1151_1153_label_compounds_pharma_lc_and_balneo_burst.svg", build_fig370_exp1151_1153(r1151, r1152, r1153)),
         (FIGURES_DIR / "fig371_exp1154_1156_deep82_lc_lf_decomp_and_lag_burst.svg", build_fig371_exp1154_1156(r1154, r1155, r1156)),
         (FIGURES_DIR / "fig372_exp1157_1159_clean31_lag1_boundaries_and_cropped_ink.svg", build_fig372_exp1157_1159(r1157, r1158, r1159)),
+        (FIGURES_DIR / "fig373_exp1160_1162_lev1_ring_step_denoised571_and_clean31_closure.svg", build_fig373_exp1160_1162(r1160, r1161, r1162)),
     ]
     written = []
     for path, content in outputs:

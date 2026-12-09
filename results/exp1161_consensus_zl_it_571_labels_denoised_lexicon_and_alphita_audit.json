@@ -1,0 +1,336 @@
+{
+  "experiment": "Exp1161",
+  "title": "Denoised Consensus (ZL == IT Unanimous 571 L-Loci) @L Lexicon Re-Audit & 15th-Century Alphita Lev=1 Comparison",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt",
+      "[REPO-LOCAL] data/transcriptions/IT2a-n.txt",
+      "[LOCAL-EXTERNAL-15C] Alphita 15c Latin medical glossary (if present)"
+    ]
+  },
+  "cohorts_before_vs_after_denoising": {
+    "raw_zl_980_loci": {
+      "n_loci": 980,
+      "n_tokens": 1112,
+      "n_types": 817,
+      "excl_tokens_n": 451,
+      "excl_tokens_pct": 40.56,
+      "excl_types_n": 433,
+      "excl_types_pct": 53.0,
+      "mean_eva_len_excl": 6.684,
+      "mean_eva_len_shared": 4.893,
+      "excl_decomp_modes": {
+        "1char_plus_prose": 24,
+        "2word_prose_f1": 277,
+        "lev1_prose_f1": 58
+      },
+      "excl_recovered_n": 359,
+      "excl_recovered_pct": 82.91,
+      "excl_irreducible_n": 74,
+      "excl_irreducible_pct_of_excl": 17.09,
+      "excl_irreducible_pct_of_all_types": 9.06,
+      "cross_folio_reused_all_pct": 15.06,
+      "cross_folio_reused_shared_pct": 27.86,
+      "cross_folio_reused_excl_n": 16,
+      "cross_folio_reused_excl_pct": 3.7,
+      "excl_internal_eva_lev1_pct": 24.48,
+      "excl_internal_paleo_lev1_pct": 29.1
+    },
+    "it_aligned_835_loci": {
+      "n_loci": 835,
+      "n_tokens": 953,
+      "n_types": 711,
+      "excl_tokens_n": 384,
+      "excl_tokens_pct": 40.29,
+      "excl_types_n": 369,
+      "excl_types_pct": 51.9,
+      "mean_eva_len_excl": 6.762,
+      "mean_eva_len_shared": 4.851,
+      "excl_decomp_modes": {
+        "2word_prose_f1": 245,
+        "lev1_prose_f1": 50,
+        "1char_plus_prose": 14
+      },
+      "excl_recovered_n": 309,
+      "excl_recovered_pct": 83.74,
+      "excl_irreducible_n": 60,
+      "excl_irreducible_pct_of_excl": 16.26,
+      "excl_irreducible_pct_of_all_types": 8.44,
+      "cross_folio_reused_all_pct": 15.19,
+      "cross_folio_reused_shared_pct": 27.78,
+      "cross_folio_reused_excl_n": 13,
+      "cross_folio_reused_excl_pct": 3.52,
+      "excl_internal_eva_lev1_pct": 24.66,
+      "excl_internal_paleo_lev1_pct": 27.91
+    },
+    "unanimous_zl_eq_it_571_loci": {
+      "n_loci": 571,
+      "n_tokens": 622,
+      "n_types": 488,
+      "excl_tokens_n": 238,
+      "excl_tokens_pct": 38.26,
+      "excl_types_n": 230,
+      "excl_types_pct": 47.13,
+      "mean_eva_len_excl": 6.826,
+      "mean_eva_len_shared": 4.907,
+      "excl_decomp_modes": {
+        "2word_prose_f1": 161,
+        "lev1_prose_f1": 30,
+        "1char_plus_prose": 8
+      },
+      "excl_recovered_n": 199,
+      "excl_recovered_pct": 86.52,
+      "excl_irreducible_n": 31,
+      "excl_irreducible_pct_of_excl": 13.48,
+      "excl_irreducible_pct_of_all_types": 6.35,
+      "cross_folio_reused_all_pct": 13.11,
+      "cross_folio_reused_shared_pct": 22.48,
+      "cross_folio_reused_excl_n": 6,
+      "cross_folio_reused_excl_pct": 2.61,
+      "excl_internal_eva_lev1_pct": 18.26,
+      "excl_internal_paleo_lev1_pct": 20.43
+    }
+  },
+  "denoising_shift_tests": {
+    "excl_type_rate_raw_vs_unanimous_pct": [
+      53.0,
+      47.13
+    ],
+    "excl_type_drop_fisher_p": 0.045168,
+    "irred_of_all_types_raw_vs_unanimous_pct": [
+      9.06,
+      6.35
+    ],
+    "irred_drop_fisher_p": 0.092371
+  },
+  "unanimous_571_by_subtype": {
+    "Zodiac_Lz": {
+      "n_loci": 188,
+      "n_tokens": 206,
+      "n_types": 176,
+      "excl_tokens_n": 76,
+      "excl_tokens_pct": 36.89,
+      "excl_types_n": 74,
+      "excl_types_pct": 42.05,
+      "mean_eva_len_excl": 6.757,
+      "mean_eva_len_shared": 5.147,
+      "excl_decomp_modes": {
+        "2word_prose_f1": 50,
+        "lev1_prose_f1": 12,
+        "1char_plus_prose": 3
+      },
+      "excl_recovered_n": 65,
+      "excl_recovered_pct": 87.84,
+      "excl_irreducible_n": 9,
+      "excl_irreducible_pct_of_excl": 12.16,
+      "excl_irreducible_pct_of_all_types": 5.11,
+      "cross_folio_reused_all_pct": 11.36,
+      "cross_folio_reused_shared_pct": 17.65,
+      "cross_folio_reused_excl_n": 2,
+      "cross_folio_reused_excl_pct": 2.7,
+      "excl_internal_eva_lev1_pct": 18.92,
+      "excl_internal_paleo_lev1_pct": 18.92
+    },
+    "Pharma_Lf_Plant": {
+      "n_loci": 146,
+      "n_tokens": 154,
+      "n_types": 146,
+      "excl_tokens_n": 65,
+      "excl_tokens_pct": 42.21,
+      "excl_types_n": 64,
+      "excl_types_pct": 43.84,
+      "mean_eva_len_excl": 6.969,
+      "mean_eva_len_shared": 4.878,
+      "excl_decomp_modes": {
+        "2word_prose_f1": 46,
+        "lev1_prose_f1": 8,
+        "1char_plus_prose": 2
+      },
+      "excl_recovered_n": 56,
+      "excl_recovered_pct": 87.5,
+      "excl_irreducible_n": 8,
+      "excl_irreducible_pct_of_excl": 12.5,
+      "excl_irreducible_pct_of_all_types": 5.48,
+      "cross_folio_reused_all_pct": 3.42,
+      "cross_folio_reused_shared_pct": 4.88,
+      "cross_folio_reused_excl_n": 1,
+      "cross_folio_reused_excl_pct": 1.56,
+      "excl_internal_eva_lev1_pct": 3.12,
+      "excl_internal_paleo_lev1_pct": 3.12
+    },
+    "Astro_Cosmo_L": {
+      "n_loci": 90,
+      "n_tokens": 112,
+      "n_types": 106,
+      "excl_tokens_n": 50,
+      "excl_tokens_pct": 44.64,
+      "excl_types_n": 50,
+      "excl_types_pct": 47.17,
+      "mean_eva_len_excl": 7.02,
+      "mean_eva_len_shared": 4.393,
+      "excl_decomp_modes": {
+        "2word_prose_f1": 35,
+        "lev1_prose_f1": 6
+      },
+      "excl_recovered_n": 41,
+      "excl_recovered_pct": 82.0,
+      "excl_irreducible_n": 9,
+      "excl_irreducible_pct_of_excl": 18.0,
+      "excl_irreducible_pct_of_all_types": 8.49,
+      "cross_folio_reused_all_pct": 4.72,
+      "cross_folio_reused_shared_pct": 8.93,
+      "cross_folio_reused_excl_n": 0,
+      "cross_folio_reused_excl_pct": 0.0,
+      "excl_internal_eva_lev1_pct": 12.0,
+      "excl_internal_paleo_lev1_pct": 20.0
+    },
+    "Balneo_L": {
+      "n_loci": 80,
+      "n_tokens": 85,
+      "n_types": 75,
+      "excl_tokens_n": 18,
+      "excl_tokens_pct": 21.18,
+      "excl_types_n": 18,
+      "excl_types_pct": 24.0,
+      "mean_eva_len_excl": 6.833,
+      "mean_eva_len_shared": 4.754,
+      "excl_decomp_modes": {
+        "2word_prose_f1": 15,
+        "1char_plus_prose": 2
+      },
+      "excl_recovered_n": 17,
+      "excl_recovered_pct": 94.44,
+      "excl_irreducible_n": 1,
+      "excl_irreducible_pct_of_excl": 5.56,
+      "excl_irreducible_pct_of_all_types": 1.33,
+      "cross_folio_reused_all_pct": 6.67,
+      "cross_folio_reused_shared_pct": 8.77,
+      "cross_folio_reused_excl_n": 0,
+      "cross_folio_reused_excl_pct": 0.0,
+      "excl_internal_eva_lev1_pct": 0.0,
+      "excl_internal_paleo_lev1_pct": 0.0
+    },
+    "Other_L": {
+      "n_loci": 44,
+      "n_tokens": 44,
+      "n_types": 26,
+      "excl_tokens_n": 10,
+      "excl_tokens_pct": 22.73,
+      "excl_types_n": 8,
+      "excl_types_pct": 30.77,
+      "mean_eva_len_excl": 3.75,
+      "mean_eva_len_shared": 2.389,
+      "excl_decomp_modes": {
+        "lev1_prose_f1": 4,
+        "1char_plus_prose": 1,
+        "2word_prose_f1": 3
+      },
+      "excl_recovered_n": 8,
+      "excl_recovered_pct": 100.0,
+      "excl_irreducible_n": 0,
+      "excl_irreducible_pct_of_excl": 0.0,
+      "excl_irreducible_pct_of_all_types": 0.0,
+      "cross_folio_reused_all_pct": 3.85,
+      "cross_folio_reused_shared_pct": 5.56,
+      "cross_folio_reused_excl_n": 0,
+      "cross_folio_reused_excl_pct": 0.0,
+      "excl_internal_eva_lev1_pct": 25.0,
+      "excl_internal_paleo_lev1_pct": 25.0
+    },
+    "Pharma_Lc_Jar": {
+      "n_loci": 23,
+      "n_tokens": 21,
+      "n_types": 21,
+      "excl_tokens_n": 19,
+      "excl_tokens_pct": 90.48,
+      "excl_types_n": 19,
+      "excl_types_pct": 90.48,
+      "mean_eva_len_excl": 7.263,
+      "mean_eva_len_shared": 5.5,
+      "excl_decomp_modes": {
+        "2word_prose_f1": 15
+      },
+      "excl_recovered_n": 15,
+      "excl_recovered_pct": 78.95,
+      "excl_irreducible_n": 4,
+      "excl_irreducible_pct_of_excl": 21.05,
+      "excl_irreducible_pct_of_all_types": 19.05,
+      "cross_folio_reused_all_pct": 0.0,
+      "cross_folio_reused_shared_pct": 0.0,
+      "cross_folio_reused_excl_n": 0,
+      "cross_folio_reused_excl_pct": 0.0,
+      "excl_internal_eva_lev1_pct": 0.0,
+      "excl_internal_paleo_lev1_pct": 0.0
+    }
+  },
+  "alphita_15c_benchmark": {
+    "alphita_available": true,
+    "alphita_vocab_n": 2470,
+    "matched_sample_n": 230,
+    "alphita_len_matched_lev1_mean_pct": 5.02,
+    "alphita_len_matched_lev1_sd_pct": 1.78,
+    "denoised_uni_excl_paleo_lev1_pct": 20.43,
+    "denoised_uni_excl_eva_lev1_pct": 18.26,
+    "paleo_vs_alphita_z": 8.671,
+    "eva_vs_alphita_z": 7.45
+  },
+  "unanimous_irreducible_words_n": 31,
+  "unanimous_irreducible_words_sample": [
+    "dakocth",
+    "damamm",
+    "doaro",
+    "kochardy",
+    "koeeorain",
+    "koleearol",
+    "ochodare",
+    "ockhosam",
+    "oeedaly",
+    "ofchdysd",
+    "ofcheesy",
+    "ofsholdy",
+    "ofyskydal",
+    "okchdldlo",
+    "oklairdy",
+    "olfsheoral",
+    "opaloiiry",
+    "oparairdly",
+    "opchosam",
+    "opocphor",
+    "otdordy",
+    "oteeary",
+    "otodeeodor",
+    "otoloaram",
+    "otykchs",
+    "porshols",
+    "sochorcfhy",
+    "sydarary",
+    "yfary",
+    "ytarem",
+    "ytcheodytor"
+  ],
+  "summary": {
+    "unanimous_loci_and_types": [
+      571,
+      488
+    ],
+    "excl_type_pct_raw_vs_unanimous_p": [
+      53.0,
+      47.13,
+      0.045168
+    ],
+    "unanimous_excl_recovered_pct_and_irred_n": [
+      86.52,
+      31
+    ],
+    "unanimous_cross_folio_reuse_shared_vs_excl_pct": [
+      22.48,
+      2.61
+    ],
+    "unanimous_excl_paleo_lev1_vs_alphita_pct": [
+      20.43,
+      5.02
+    ],
+    "verdict": "DENOISED_UNANIMOUS_LABELS_SHARPLY_REDUCE_EXCLUSIVES_AND_PRESERVE_SPARSE_NON_REUSED_TAIL"
+  },
+  "historical_plaintext_words_claimed": 0
+}

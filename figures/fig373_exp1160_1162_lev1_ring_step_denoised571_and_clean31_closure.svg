@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 410" width="980" height="410">
+<rect width="100%" height="100%" fill="#fafbfc"/>
+<text x="490" y="28" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14.5" font-weight="bold" fill="#111827">Fig. 373 (v15.253.0): Lag=1 Lev=1 Single-Ring Step, Denoised 571 @L Lexicon &amp; Clean-31 Complete Closure</text>
+<text x="490" y="46" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.2" fill="#4b5563">Exp1160: delta_ring=1 explains 69.9% of Lev=1 excess (z=+8.78) | Exp1161: Denoised @L-excl is 4.07x denser than Alphita (z=+8.67) | Exp1162: Clean-31 31/31 (100%) absorbed</text>
+<rect x="20" y="62" width="304" height="326" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<text x="32" y="84" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#1e3a8a">A. Exp1160: Lev=1 Excess &amp; Ring Steps</text>
+<text x="32" y="99" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">1,129 obs vs 865.0 null (+264.0 excess, 500x)</text>
+<text x="138" y="130" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">delta_ring=1 Excess %</text>
+<rect x="144" y="118" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="144" y="118" width="79.7" height="15" rx="3" fill="#1d4ed8"/>
+<text x="263" y="130" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">69.9%</text>
+<text x="138" y="163" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">R2 Stem-Only %</text>
+<rect x="144" y="151" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="144" y="151" width="38.3" height="15" rx="3" fill="#2563eb"/>
+<text x="263" y="163" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">z=+6.98</text>
+<text x="138" y="196" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">R3 Suffix-Only %</text>
+<rect x="144" y="184" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="144" y="184" width="25.9" height="15" rx="3" fill="#3b82f6"/>
+<text x="263" y="196" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">z=+5.49</text>
+<text x="138" y="229" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">R1 Prefix-Only %</text>
+<rect x="144" y="217" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="144" y="217" width="15.4" height="15" rx="3" fill="#60a5fa"/>
+<text x="263" y="229" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">z=+2.58</text>
+<text x="138" y="262" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">COMMA delta_ring=1</text>
+<rect x="144" y="250" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="144" y="250" width="83.0" height="15" rx="3" fill="#ea580c"/>
+<text x="263" y="262" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">72.8%</text>
+<text x="138" y="295" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">DOT delta_ring=1</text>
+<rect x="144" y="283" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="144" y="283" width="67.2" height="15" rx="3" fill="#059669"/>
+<text x="263" y="295" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">58.9%</text>
+<text x="138" y="328" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">WRAP delta_ring=1</text>
+<rect x="144" y="316" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="144" y="316" width="52.9" height="15" rx="3" fill="#64748b"/>
+<text x="263" y="328" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">46.4%</text>
+<text x="32" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#1e40af">Zone excess: INIT 48.1% (z=+6.68), INT 31.7%, FIN 20.2%</text>
+<text x="32" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#1e40af">COMMA spike: 72.0% INIT, 66.4% SUB, 55.2% R2</text>
+<rect x="338" y="62" width="304" height="326" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<text x="350" y="84" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#065f46">B. Exp1161: Denoised 571 @L Lexicon</text>
+<text x="350" y="99" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">ZL == IT unanimous (571 loci, 488 types)</text>
+<text x="460" y="130" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Raw 980 @L-Excl %</text>
+<rect x="466" y="118" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="466" y="118" width="60.4" height="15" rx="3" fill="#94a3b8"/>
+<text x="585" y="130" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">53.0%</text>
+<text x="460" y="163" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Denoised 571 Excl %</text>
+<rect x="466" y="151" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="466" y="151" width="53.7" height="15" rx="3" fill="#059669"/>
+<text x="585" y="163" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">47.1%</text>
+<text x="460" y="196" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Excl -&gt; Prose Recov %</text>
+<rect x="466" y="184" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="466" y="184" width="98.6" height="15" rx="3" fill="#10b981"/>
+<text x="585" y="196" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">86.5%</text>
+<text x="460" y="229" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Shared Cross-Folio %</text>
+<rect x="466" y="217" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="466" y="217" width="25.6" height="15" rx="3" fill="#0284c7"/>
+<text x="585" y="229" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">22.5%</text>
+<text x="460" y="262" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Excl Cross-Folio %</text>
+<rect x="466" y="250" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="466" y="250" width="3.0" height="15" rx="3" fill="#f59e0b"/>
+<text x="585" y="262" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">2.6%</text>
+<text x="460" y="295" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Denoised Paleo Lev1</text>
+<rect x="466" y="283" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="466" y="283" width="23.3" height="15" rx="3" fill="#dc2626"/>
+<text x="585" y="295" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">20.4%</text>
+<text x="460" y="328" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">15c Alphita Lev1</text>
+<rect x="466" y="316" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="466" y="316" width="5.7" height="15" rx="3" fill="#64748b"/>
+<text x="585" y="328" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">5.0%</text>
+<text x="350" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#065f46">Excl drop p=0.045; 199/230 recover -&gt; 31 irred.</text>
+<text x="350" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#b91c1c">Paleo Lev=1 4.07x denser than Alphita (z=+8.67!)</text>
+<rect x="656" y="62" width="304" height="326" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<text x="668" y="84" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#7c2d12">C. Exp1162: Clean-31 Total Closure</text>
+<text x="668" y="99" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Residual-21 absorption &amp; Pharma @Lc-4 context</text>
+<text x="774" y="130" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Clean-31 Explained</text>
+<rect x="780" y="118" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="780" y="118" width="114.0" height="15" rx="3" fill="#059669"/>
+<text x="899" y="130" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">31/31</text>
+<text x="774" y="163" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Exact 2-Part V108</text>
+<rect x="780" y="151" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="780" y="151" width="36.8" height="15" rx="3" fill="#2563eb"/>
+<text x="899" y="163" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">10/31</text>
+<text x="774" y="196" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Res21 Lev=1 2-Part</text>
+<rect x="780" y="184" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="780" y="184" width="92.3" height="15" rx="3" fill="#ea580c"/>
+<text x="899" y="196" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">17/21</text>
+<text x="774" y="229" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Res21 Exact 3-Part</text>
+<rect x="780" y="217" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="780" y="217" width="70.6" height="15" rx="3" fill="#d97706"/>
+<text x="899" y="229" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">13/21</text>
+<text x="774" y="262" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Unreachable Words</text>
+<rect x="780" y="250" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="780" y="250" width="2.0" height="15" rx="3" fill="#dc2626"/>
+<text x="899" y="262" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">0/31</text>
+<text x="774" y="295" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Lc-4 Own @P 2g Cov</text>
+<rect x="780" y="283" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="780" y="283" width="92.1" height="15" rx="3" fill="#0284c7"/>
+<text x="899" y="295" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">80.8%</text>
+<text x="774" y="328" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Lc-4 Closer Own @Lf</text>
+<rect x="780" y="316" width="114" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="780" y="316" width="2.0" height="15" rx="3" fill="#64748b"/>
+<text x="899" y="328" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">0/4</text>
+<text x="668" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#7c2d12">0/31 unreachable: 21/21 residual absorbed (100%)</text>
+<text x="668" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#7c2d12">Lc-4: own @Lf dist 0.601 vs other 0.391 (0/4 closer)</text>
+</svg>

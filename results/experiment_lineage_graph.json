@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1159,
-  "n_edges": 1751,
+  "n_nodes": 1162,
+  "n_edges": 1755,
   "status_counts": {
     "refuted": 48,
-    "supported": 1007,
+    "supported": 1010,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1364,
+    "derived_from": 1368,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -39518,6 +39518,11 @@
           "exp_id": "Exp1159",
           "exp_num": 1159,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1162",
+          "exp_num": 1162,
+          "relation": "derived_from"
         }
       ]
     },
@@ -39604,7 +39609,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1162",
+          "exp_num": 1162,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1158",
@@ -39628,7 +39639,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1160",
+          "exp_num": 1160,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1159",
@@ -39649,6 +39666,87 @@
         {
           "exp_id": "Exp1154",
           "exp_num": 1154,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1161",
+          "exp_num": 1161,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1160",
+      "exp_num": 1160,
+      "title": "Edit-Operation Anatomy of Lag=1 Lev=1 Adjacent Repeats (1,129 Pairs) & K*=108 Single-Ring Step (delta_ring=1) Test",
+      "headline": "Exp1160 (v15.253.0): Forensic Edit-Operation Anatomy of Within-Line Lag=1 Lev=1 Adjacent Repeats (1,129 Pairs) & K*=108 Single-Ring Step (delta_ring=1) Test.",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 373",
+      "script": "src/exp1160_lag1_lev1_edit_operations_and_single_ring_volvelle_step.py",
+      "parents": [
+        {
+          "exp_id": "Exp1158",
+          "exp_num": 1158,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1161",
+      "exp_num": 1161,
+      "title": "Denoised Consensus (ZL == IT Unanimous 571 L-Loci) @L Lexicon Re-Audit & 15th-Century Alphita Lev=1 Comparison",
+      "headline": "Exp1161 (v15.253.0): Consensus-Cleaned (ZL == IT Unanimous 571 L-Loci) Denoised @L Label Lexicon Re-Audit — True @L-Exclusive Rate, 2-Word Prose",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 373",
+      "script": "src/exp1161_consensus_zl_it_571_labels_denoised_lexicon_and_alphita_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1159",
+          "exp_num": 1159,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1162",
+      "exp_num": 1162,
+      "title": "Clean-31 Residual-21 3-Part & Lev=1 2-Part Volvelle Reachability + Unanimous Pharma @Lc-4 Folio Context Audit",
+      "headline": "Exp1162 (v15.253.0): Complete Forensic Closure of Clean-31 — 3-Part & Lev=1 2-Part K*=108 Volvelle Reachability of the 21 Residual Words + Folio-Internal",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 373",
+      "script": "src/exp1162_clean31_residual21_3part_lev1_volvelle_and_pharma_lc4_context.py",
+      "parents": [
+        {
+          "exp_id": "Exp1154",
+          "exp_num": 1154,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1157",
+          "exp_num": 1157,
           "relation": "derived_from"
         }
       ],
@@ -55407,12 +55505,48 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1154",
+      "target": "Exp1162",
+      "source_num": 1154,
+      "target_num": 1162,
+      "relation": "derived_from",
+      "note": "Cited in Exp1162 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1156",
       "target": "Exp1158",
       "source_num": 1156,
       "target_num": 1158,
       "relation": "derived_from",
       "note": "Cited in Exp1158 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1157",
+      "target": "Exp1162",
+      "source_num": 1157,
+      "target_num": 1162,
+      "relation": "derived_from",
+      "note": "Cited in Exp1162 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1158",
+      "target": "Exp1160",
+      "source_num": 1158,
+      "target_num": 1160,
+      "relation": "derived_from",
+      "note": "Cited in Exp1160 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1159",
+      "target": "Exp1161",
+      "source_num": 1159,
+      "target_num": 1161,
+      "relation": "derived_from",
+      "note": "Cited in Exp1161 docstring",
       "evidence_source": "docstring"
     }
   ]

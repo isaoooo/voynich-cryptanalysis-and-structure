@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1159,
+  "n_experiments_indexed": 1162,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31990,6 +31990,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Full-Codex All-522 @L Loci ZL vs IT Disagreement Map (Prose-Collapse Audit) & Cropped Label-Zone 150-dpi Raw Ink Legibility Audit",
       "headline": "Exp1159 (v15.252.0): Full-Codex ZL vs IT Cross-Transcriber Disagreement Map Across All 522 @L Loci (Prose-Collapse Audit) & Cropped Label-Zone 150-dpi Raw",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1160,
+      "exp_id": "Exp1160",
+      "script": "src/exp1160_lag1_lev1_edit_operations_and_single_ring_volvelle_step.py",
+      "result_json": "results/exp1160_lag1_lev1_edit_operations_and_single_ring_volvelle_step.json",
+      "figure": "Fig. 373",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Edit-Operation Anatomy of Lag=1 Lev=1 Adjacent Repeats (1,129 Pairs) & K*=108 Single-Ring Step (delta_ring=1) Test",
+      "headline": "Exp1160 (v15.253.0): Forensic Edit-Operation Anatomy of Within-Line Lag=1 Lev=1 Adjacent Repeats (1,129 Pairs) & K*=108 Single-Ring Step (delta_ring=1) Test.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1161,
+      "exp_id": "Exp1161",
+      "script": "src/exp1161_consensus_zl_it_571_labels_denoised_lexicon_and_alphita_audit.py",
+      "result_json": "results/exp1161_consensus_zl_it_571_labels_denoised_lexicon_and_alphita_audit.json",
+      "figure": "Fig. 373",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Denoised Consensus (ZL == IT Unanimous 571 L-Loci) @L Lexicon Re-Audit & 15th-Century Alphita Lev=1 Comparison",
+      "headline": "Exp1161 (v15.253.0): Consensus-Cleaned (ZL == IT Unanimous 571 L-Loci) Denoised @L Label Lexicon Re-Audit — True @L-Exclusive Rate, 2-Word Prose",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1162,
+      "exp_id": "Exp1162",
+      "script": "src/exp1162_clean31_residual21_3part_lev1_volvelle_and_pharma_lc4_context.py",
+      "result_json": "results/exp1162_clean31_residual21_3part_lev1_volvelle_and_pharma_lc4_context.json",
+      "figure": "Fig. 373",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Clean-31 Residual-21 3-Part & Lev=1 2-Part Volvelle Reachability + Unanimous Pharma @Lc-4 Folio Context Audit",
+      "headline": "Exp1162 (v15.253.0): Complete Forensic Closure of Clean-31 — 3-Part & Lev=1 2-Part K*=108 Volvelle Reachability of the 21 Residual Words + Folio-Internal",
       "fdr_tests": []
     }
   ]
