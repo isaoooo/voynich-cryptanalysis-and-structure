@@ -1,6 +1,6 @@
 {
-  "version": "15.241.0",
-  "n_experiments_indexed": 1126,
+  "version": "15.242.0",
+  "n_experiments_indexed": 1129,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31453,6 +31453,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Direct 15c Unexpanded Abbreviation (CREMMA) Positional/Bigram QAP & Alphita/CREMMA Two-Layer Boundary Hybrid Showdown",
       "headline": "Exp1126 (v15.241.0, Phase 4 External 15th-Century Primary Sources) Part 1: Direct Positional & Intra-Word Bigram Transition QAP/Hungarian Alignment",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1127,
+      "exp_id": "Exp1127",
+      "script": "src/exp1127_cremma_single_ms_and_external_ciphers_tironian_smiles_alfonsine.py",
+      "result_json": "results/exp1127_cremma_single_ms_and_external_ciphers_tironian_smiles_alfonsine.json",
+      "figure": "Fig. 362",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "CREMMA Single-Manuscript Control & External 15c Ciphers / Isidore Glosses / Real SMILES / Alfonsine Table DFA & FP8",
+      "headline": "Exp1127 (v15.242.0, Phase 4 Batch 2 — Track A External Primary Sources Capstone) 1) CREMMA-Medieval-LAT single-manuscript / single-scribe control (top 3 largest single manuscripts",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1128,
+      "exp_id": "Exp1128",
+      "script": "src/exp1128_trithemius_one_word_per_char_steganography_attack.py",
+      "result_json": "results/exp1128_trithemius_one_word_per_char_steganography_attack.json",
+      "figure": "Fig. 362",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Direct Cryptanalysis Attack on 15c Trithemius '1 Word = 1 Plaintext Char' Steganographic Cipher Hypothesis",
+      "headline": "Exp1128 (v15.242.0, Phase 4 Batch 2 — Track B Breakthrough 1) Direct Cryptanalysis Attack on the \"1 Word = 1 Plaintext Character\" Trithemius Polygraphia /",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1129,
+      "exp_id": "Exp1129",
+      "script": "src/exp1129_euro_syllable_split_and_dfa104_decompiled_blueprint.py",
+      "result_json": "results/exp1129_dfa104_decompiled_blueprint.json",
+      "figure": "Fig. 362",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Decompiled Minimal DFA (|Q|=104) Blueprint of MS 408 Q20 Paleo 1-Glyph Core & Cross-Section Skeleton",
+      "headline": "Exp1129 (v15.242.0, Phase 4 Batch 2 — Track B Breakthroughs 2 & 3) Part 1 (Breakthrough 2 — \"Space = Syllable Boundary\" European Language Syllabification Showdown)",
       "fdr_tests": []
     }
   ]

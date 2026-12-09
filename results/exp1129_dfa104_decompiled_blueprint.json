@@ -1,0 +1,1079 @@
+{
+  "experiment": "Exp1129",
+  "title": "Decompiled Minimal DFA (|Q|=104) Blueprint of MS 408 Q20 Paleo 1-Glyph Core & Cross-Section Skeleton",
+  "q20_blueprint": {
+    "label": "MS408_Q20_Paleo1Glyph_Core",
+    "n_core_types": 332,
+    "n_states": 104,
+    "n_edges": 329,
+    "alphabet_size": 22,
+    "alphabet": [
+      "C",
+      "E",
+      "I",
+      "K",
+      "S",
+      "T",
+      "a",
+      "d",
+      "e",
+      "f",
+      "i",
+      "k",
+      "l",
+      "m",
+      "n",
+      "o",
+      "p",
+      "q",
+      "r",
+      "s",
+      "t",
+      "y"
+    ],
+    "allowed_glyph_bigrams": 102,
+    "total_possible_glyph_bigrams": 484,
+    "forbidden_glyph_bigram_pct": 78.93,
+    "top5_bottlenecks": [
+      {
+        "rank": 1,
+        "state_id": 1,
+        "bfs_depth": 2,
+        "is_accepting": false,
+        "n_core_words_passing": 76,
+        "pct_of_core_words": 22.89,
+        "in_degree": 40,
+        "out_degree": 1,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "d",
+            55
+          ],
+          [
+            "e",
+            9
+          ],
+          [
+            "k",
+            4
+          ],
+          [
+            "T",
+            3
+          ],
+          [
+            "K",
+            3
+          ],
+          [
+            "C",
+            2
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "y",
+            76
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "y"
+        ],
+        "sample_core_words_paleo": [
+          "CEdy",
+          "CEey",
+          "CEky",
+          "CEody",
+          "CKey",
+          "CTy",
+          "CeKey",
+          "CeTy"
+        ]
+      },
+      {
+        "rank": 2,
+        "state_id": 76,
+        "bfs_depth": 1,
+        "is_accepting": true,
+        "n_core_words_passing": 73,
+        "pct_of_core_words": 21.99,
+        "in_degree": 1,
+        "out_degree": 9,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "o",
+            73
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "t",
+            26
+          ],
+          [
+            "k",
+            21
+          ],
+          [
+            "l",
+            9
+          ],
+          [
+            "d",
+            4
+          ],
+          [
+            "p",
+            4
+          ],
+          [
+            "r",
+            3
+          ],
+          [
+            "I",
+            2
+          ],
+          [
+            "a",
+            2
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "I",
+          "a",
+          "d",
+          "k",
+          "l",
+          "m",
+          "p",
+          "r",
+          "t"
+        ],
+        "sample_core_words_paleo": [
+          "o",
+          "oIin",
+          "oIn",
+          "oaIn",
+          "oain",
+          "odaIn",
+          "odain",
+          "odar"
+        ]
+      },
+      {
+        "rank": 3,
+        "state_id": 90,
+        "bfs_depth": 2,
+        "is_accepting": true,
+        "n_core_words_passing": 58,
+        "pct_of_core_words": 17.47,
+        "in_degree": 1,
+        "out_degree": 8,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "o",
+            58
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "k",
+            27
+          ],
+          [
+            "t",
+            18
+          ],
+          [
+            "p",
+            4
+          ],
+          [
+            "d",
+            3
+          ],
+          [
+            "E",
+            2
+          ],
+          [
+            "a",
+            1
+          ],
+          [
+            "f",
+            1
+          ],
+          [
+            "l",
+            1
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "E",
+          "a",
+          "d",
+          "f",
+          "k",
+          "l",
+          "p",
+          "t"
+        ],
+        "sample_core_words_paleo": [
+          "qo",
+          "qoEdy",
+          "qoEy",
+          "qoaIn",
+          "qodaIn",
+          "qodain",
+          "qody",
+          "qofCedy"
+        ]
+      },
+      {
+        "rank": 4,
+        "state_id": 91,
+        "bfs_depth": 1,
+        "is_accepting": false,
+        "n_core_words_passing": 58,
+        "pct_of_core_words": 17.47,
+        "in_degree": 1,
+        "out_degree": 1,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "q",
+            58
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "o",
+            58
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "o"
+        ],
+        "sample_core_words_paleo": [
+          "qo",
+          "qoEdy",
+          "qoEy",
+          "qoaIn",
+          "qodaIn",
+          "qodain",
+          "qody",
+          "qofCedy"
+        ]
+      },
+      {
+        "rank": 5,
+        "state_id": 24,
+        "bfs_depth": 1,
+        "is_accepting": false,
+        "n_core_words_passing": 57,
+        "pct_of_core_words": 17.17,
+        "in_degree": 1,
+        "out_degree": 10,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "C",
+            57
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "e",
+            22
+          ],
+          [
+            "o",
+            11
+          ],
+          [
+            "E",
+            7
+          ],
+          [
+            "d",
+            5
+          ],
+          [
+            "a",
+            4
+          ],
+          [
+            "k",
+            3
+          ],
+          [
+            "K",
+            2
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "E",
+          "K",
+          "T",
+          "a",
+          "d",
+          "e",
+          "k",
+          "l",
+          "o",
+          "y"
+        ],
+        "sample_core_words_paleo": [
+          "CEdy",
+          "CEey",
+          "CEky",
+          "CEo",
+          "CEody",
+          "CEs",
+          "CEy",
+          "CKey"
+        ]
+      }
+    ],
+    "layer_profile": [
+      {
+        "depth": 0,
+        "n_states": 1,
+        "n_accepting": 0,
+        "n_distinct_outgoing_glyphs": 13,
+        "outgoing_glyphs": [
+          "C",
+          "S",
+          "a",
+          "d",
+          "k",
+          "l",
+          "o",
+          "p",
+          "q",
+          "r",
+          "s",
+          "t",
+          "y"
+        ]
+      },
+      {
+        "depth": 1,
+        "n_states": 13,
+        "n_accepting": 5,
+        "n_distinct_outgoing_glyphs": 18,
+        "outgoing_glyphs": [
+          "C",
+          "E",
+          "I",
+          "K",
+          "S",
+          "T",
+          "a",
+          "d",
+          "e",
+          "i",
+          "k",
+          "l",
+          "m",
+          "o",
+          "p",
+          "r",
+          "t",
+          "y"
+        ]
+      },
+      {
+        "depth": 2,
+        "n_states": 47,
+        "n_accepting": 10,
+        "n_distinct_outgoing_glyphs": 21,
+        "outgoing_glyphs": [
+          "C",
+          "E",
+          "I",
+          "K",
+          "S",
+          "T",
+          "a",
+          "d",
+          "e",
+          "f",
+          "i",
+          "k",
+          "l",
+          "m",
+          "n",
+          "o",
+          "p",
+          "r",
+          "s",
+          "t",
+          "y"
+        ]
+      },
+      {
+        "depth": 3,
+        "n_states": 33,
+        "n_accepting": 8,
+        "n_distinct_outgoing_glyphs": 14,
+        "outgoing_glyphs": [
+          "C",
+          "E",
+          "I",
+          "a",
+          "d",
+          "e",
+          "i",
+          "l",
+          "m",
+          "n",
+          "o",
+          "r",
+          "s",
+          "y"
+        ]
+      },
+      {
+        "depth": 4,
+        "n_states": 8,
+        "n_accepting": 2,
+        "n_distinct_outgoing_glyphs": 7,
+        "outgoing_glyphs": [
+          "C",
+          "d",
+          "e",
+          "i",
+          "l",
+          "o",
+          "y"
+        ]
+      },
+      {
+        "depth": 5,
+        "n_states": 2,
+        "n_accepting": 1,
+        "n_distinct_outgoing_glyphs": 3,
+        "outgoing_glyphs": [
+          "d",
+          "r",
+          "y"
+        ]
+      }
+    ]
+  },
+  "herbalA_blueprint_summary": {
+    "label": "MS408_HerbalA_Paleo1Glyph_Core",
+    "n_core_types": 337,
+    "n_states": 99,
+    "n_edges": 348,
+    "forbidden_glyph_bigram_pct": 82.88,
+    "top5_bottlenecks": [
+      {
+        "rank": 1,
+        "state_id": 1,
+        "bfs_depth": 1,
+        "is_accepting": false,
+        "n_core_words_passing": 71,
+        "pct_of_core_words": 21.07,
+        "in_degree": 50,
+        "out_degree": 1,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "d",
+            36
+          ],
+          [
+            "e",
+            11
+          ],
+          [
+            "C",
+            5
+          ],
+          [
+            "E",
+            5
+          ],
+          [
+            "T",
+            4
+          ],
+          [
+            "K",
+            4
+          ],
+          [
+            "k",
+            2
+          ],
+          [
+            "t",
+            2
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "y",
+            71
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "y"
+        ],
+        "sample_core_words_paleo": [
+          "CEky",
+          "CKey",
+          "CTy",
+          "CeKy",
+          "Cedy",
+          "Cekedy",
+          "Ceody",
+          "Cety"
+        ]
+      },
+      {
+        "rank": 2,
+        "state_id": 71,
+        "bfs_depth": 1,
+        "is_accepting": true,
+        "n_core_words_passing": 62,
+        "pct_of_core_words": 18.4,
+        "in_degree": 1,
+        "out_degree": 10,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "o",
+            62
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "k",
+            22
+          ],
+          [
+            "t",
+            19
+          ],
+          [
+            "l",
+            6
+          ],
+          [
+            "d",
+            5
+          ],
+          [
+            "p",
+            3
+          ],
+          [
+            "r",
+            2
+          ],
+          [
+            "I",
+            1
+          ],
+          [
+            "a",
+            1
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "I",
+          "a",
+          "d",
+          "k",
+          "l",
+          "m",
+          "p",
+          "r",
+          "s",
+          "t"
+        ],
+        "sample_core_words_paleo": [
+          "o",
+          "oIn",
+          "oaIn",
+          "od",
+          "odaIn",
+          "odain",
+          "odal",
+          "ody"
+        ]
+      },
+      {
+        "rank": 3,
+        "state_id": 22,
+        "bfs_depth": 1,
+        "is_accepting": false,
+        "n_core_words_passing": 58,
+        "pct_of_core_words": 17.21,
+        "in_degree": 1,
+        "out_degree": 11,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "C",
+            58
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "o",
+            23
+          ],
+          [
+            "e",
+            13
+          ],
+          [
+            "a",
+            6
+          ],
+          [
+            "k",
+            4
+          ],
+          [
+            "E",
+            3
+          ],
+          [
+            "d",
+            3
+          ],
+          [
+            "K",
+            2
+          ],
+          [
+            "T",
+            1
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "E",
+          "K",
+          "T",
+          "a",
+          "d",
+          "e",
+          "k",
+          "l",
+          "o",
+          "t",
+          "y"
+        ],
+        "sample_core_words_paleo": [
+          "CEky",
+          "CEs",
+          "CEy",
+          "CKey",
+          "CKy",
+          "CTy",
+          "CaIn",
+          "Cain"
+        ]
+      },
+      {
+        "rank": 4,
+        "state_id": 80,
+        "bfs_depth": 2,
+        "is_accepting": true,
+        "n_core_words_passing": 44,
+        "pct_of_core_words": 13.06,
+        "in_degree": 1,
+        "out_degree": 8,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "o",
+            44
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "k",
+            20
+          ],
+          [
+            "t",
+            14
+          ],
+          [
+            "d",
+            4
+          ],
+          [
+            "K",
+            1
+          ],
+          [
+            "a",
+            1
+          ],
+          [
+            "p",
+            1
+          ],
+          [
+            "r",
+            1
+          ],
+          [
+            "y",
+            1
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "K",
+          "a",
+          "d",
+          "k",
+          "p",
+          "r",
+          "t",
+          "y"
+        ],
+        "sample_core_words_paleo": [
+          "qo",
+          "qoKy",
+          "qoaIn",
+          "qod",
+          "qodaIn",
+          "qodal",
+          "qody",
+          "qokCdy"
+        ]
+      },
+      {
+        "rank": 5,
+        "state_id": 81,
+        "bfs_depth": 1,
+        "is_accepting": false,
+        "n_core_words_passing": 44,
+        "pct_of_core_words": 13.06,
+        "in_degree": 1,
+        "out_degree": 1,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "q",
+            44
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "o",
+            44
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "o"
+        ],
+        "sample_core_words_paleo": [
+          "qo",
+          "qoKy",
+          "qoaIn",
+          "qod",
+          "qodaIn",
+          "qodal",
+          "qody",
+          "qokCdy"
+        ]
+      }
+    ]
+  },
+  "balneoQ13_blueprint_summary": {
+    "label": "MS408_BalneoQ13_Paleo1Glyph_Core",
+    "n_core_types": 211,
+    "n_states": 61,
+    "n_edges": 209,
+    "forbidden_glyph_bigram_pct": 79.59,
+    "top5_bottlenecks": [
+      {
+        "rank": 1,
+        "state_id": 1,
+        "bfs_depth": 2,
+        "is_accepting": false,
+        "n_core_words_passing": 62,
+        "pct_of_core_words": 29.38,
+        "in_degree": 24,
+        "out_degree": 1,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "d",
+            50
+          ],
+          [
+            "k",
+            4
+          ],
+          [
+            "T",
+            4
+          ],
+          [
+            "K",
+            2
+          ],
+          [
+            "t",
+            1
+          ],
+          [
+            "E",
+            1
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "y",
+            62
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "y"
+        ],
+        "sample_core_words_paleo": [
+          "CEdy",
+          "CEky",
+          "CKdy",
+          "CKedy",
+          "CTy",
+          "Cdy",
+          "CeKy",
+          "CeTy"
+        ]
+      },
+      {
+        "rank": 2,
+        "state_id": 40,
+        "bfs_depth": 1,
+        "is_accepting": true,
+        "n_core_words_passing": 48,
+        "pct_of_core_words": 22.75,
+        "in_degree": 1,
+        "out_degree": 6,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "o",
+            48
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "l",
+            20
+          ],
+          [
+            "k",
+            11
+          ],
+          [
+            "t",
+            11
+          ],
+          [
+            "r",
+            3
+          ],
+          [
+            "I",
+            1
+          ],
+          [
+            "p",
+            1
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "I",
+          "k",
+          "l",
+          "p",
+          "r",
+          "t"
+        ],
+        "sample_core_words_paleo": [
+          "o",
+          "oIn",
+          "okCdy",
+          "okEdy",
+          "okEy",
+          "okaIn",
+          "okain",
+          "okal"
+        ]
+      },
+      {
+        "rank": 3,
+        "state_id": 49,
+        "bfs_depth": 2,
+        "is_accepting": true,
+        "n_core_words_passing": 37,
+        "pct_of_core_words": 17.54,
+        "in_degree": 1,
+        "out_degree": 6,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "o",
+            37
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "k",
+            18
+          ],
+          [
+            "t",
+            10
+          ],
+          [
+            "l",
+            5
+          ],
+          [
+            "E",
+            1
+          ],
+          [
+            "p",
+            1
+          ],
+          [
+            "r",
+            1
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "E",
+          "k",
+          "l",
+          "p",
+          "r",
+          "t"
+        ],
+        "sample_core_words_paleo": [
+          "qo",
+          "qoEdy",
+          "qokCdy",
+          "qokCedy",
+          "qokCy",
+          "qokEd",
+          "qokEdy",
+          "qokEy"
+        ]
+      },
+      {
+        "rank": 4,
+        "state_id": 50,
+        "bfs_depth": 1,
+        "is_accepting": false,
+        "n_core_words_passing": 37,
+        "pct_of_core_words": 17.54,
+        "in_degree": 1,
+        "out_degree": 1,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "q",
+            37
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "o",
+            37
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "o"
+        ],
+        "sample_core_words_paleo": [
+          "qo",
+          "qoEdy",
+          "qokCdy",
+          "qokCedy",
+          "qokCy",
+          "qokEd",
+          "qokEdy",
+          "qokEy"
+        ]
+      },
+      {
+        "rank": 5,
+        "state_id": 3,
+        "bfs_depth": 3,
+        "is_accepting": false,
+        "n_core_words_passing": 32,
+        "pct_of_core_words": 15.17,
+        "in_degree": 12,
+        "out_degree": 2,
+        "top_incoming_glyphs_by_traffic": [
+          [
+            "e",
+            22
+          ],
+          [
+            "E",
+            10
+          ]
+        ],
+        "top_outgoing_glyphs_by_traffic": [
+          [
+            "d",
+            16
+          ],
+          [
+            "y",
+            16
+          ]
+        ],
+        "all_outgoing_glyphs": [
+          "d",
+          "y"
+        ],
+        "sample_core_words_paleo": [
+          "CKedy",
+          "CKey",
+          "SKedy",
+          "SKey",
+          "lCedy",
+          "lCey",
+          "lSedy",
+          "lSey"
+        ]
+      }
+    ]
+  },
+  "cross_section_skeleton_overlap": {
+    "Q20_vs_HerbalA": {
+      "q20_allowed_bigrams": 102,
+      "herbalA_allowed_bigrams": 107,
+      "shared_bigrams": 84,
+      "jaccard_pct": 67.2,
+      "herbalA_covered_by_q20_pct": 78.5,
+      "q20_states": 104,
+      "herbalA_states": 99
+    },
+    "Q20_vs_BalneoQ13": {
+      "q20_allowed_bigrams": 102,
+      "balneoQ13_allowed_bigrams": 90,
+      "shared_bigrams": 82,
+      "jaccard_pct": 74.55,
+      "balneoQ13_covered_by_q20_pct": 91.11,
+      "q20_states": 104,
+      "balneoQ13_states": 61
+    },
+    "All3_Common_Skeleton": {
+      "shared_across_all3_bigrams": 74,
+      "pct_of_q20_bigrams": 72.55
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

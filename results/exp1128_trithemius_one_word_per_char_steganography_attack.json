@@ -1,0 +1,1199 @@
+{
+  "experiment": "Exp1128",
+  "title": "Direct Cryptanalysis Attack on 15c Trithemius '1 Word = 1 Plaintext Char' Steganographic Cipher Hypothesis",
+  "part1_positive_control_calibration": {
+    "Latin_Celsus": {
+      "trithemius_cipher_blind_recovery": {
+        "n_even_tokens": 4996,
+        "blind_even_bg_r": 0.541,
+        "blind_even_bg_z_vs_perm": 5.64,
+        "blind_even_3gram_ll_bpc": -3.804,
+        "blind_even_dict46_hit_pct": 2.284,
+        "sample_dict_hits": [
+          "sese",
+          "sene",
+          "esse",
+          "suus",
+          "aere",
+          "seni"
+        ],
+        "exact_char_accuracy_pct": 40.39
+      },
+      "word_shuffled_null": {
+        "n_even_tokens": 4996,
+        "blind_even_bg_r": 0.2579,
+        "blind_even_bg_z_vs_perm": 3.95,
+        "blind_even_3gram_ll_bpc": -5.942,
+        "blind_even_dict46_hit_pct": 0.848,
+        "sample_dict_hits": [
+          "suis",
+          "vasa",
+          "iiii",
+          "isti",
+          "etsi",
+          "iste"
+        ]
+      },
+      "delta_dict46_hit_pp": 1.436,
+      "delta_3gram_ll_bpc": 2.138
+    },
+    "Old_Italian": {
+      "trithemius_cipher_blind_recovery": {
+        "n_even_tokens": 4996,
+        "blind_even_bg_r": 0.5184,
+        "blind_even_bg_z_vs_perm": 4.49,
+        "blind_even_3gram_ll_bpc": -4.183,
+        "blind_even_dict46_hit_pct": 1.222,
+        "sample_dict_hits": [
+          "erra",
+          "anno",
+          "raro",
+          "onor",
+          "vere",
+          "aver"
+        ],
+        "exact_char_accuracy_pct": 31.55
+      },
+      "word_shuffled_null": {
+        "n_even_tokens": 4996,
+        "blind_even_bg_r": 0.1679,
+        "blind_even_bg_z_vs_perm": 3.03,
+        "blind_even_3gram_ll_bpc": -5.722,
+        "blind_even_dict46_hit_pct": 0.828,
+        "sample_dict_hits": [
+          "esse",
+          "esso",
+          "mise",
+          "essi",
+          "essa",
+          "ossa"
+        ]
+      },
+      "delta_dict46_hit_pp": 0.394,
+      "delta_3gram_ll_bpc": 1.539
+    }
+  },
+  "part2_ms408_direct_attack": {
+    "MS408_Stars_Q20": {
+      "UnsupContext_K20": {
+        "Latin_Celsus": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3111,
+            "blind_even_bg_z_vs_perm": 3.34,
+            "blind_even_3gram_ll_bpc": -5.747,
+            "blind_even_dict46_hit_pct": 0.552,
+            "sample_dict_hits": [
+              "aues",
+              "aere",
+              "risu",
+              "uias",
+              "niti",
+              "eius"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.2429,
+            "blind_even_bg_z_vs_perm": 3.26,
+            "blind_even_3gram_ll_bpc": -5.212,
+            "blind_even_dict46_hit_pct": 0.474,
+            "sample_dict_hits": [
+              "sede",
+              "spes",
+              "sese",
+              "esse",
+              "aluo",
+              "seta"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0682,
+          "delta_3gram_ll_vs_shuf": -0.535,
+          "delta_dict46_pp_vs_shuf": 0.078
+        },
+        "Old_Italian": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3652,
+            "blind_even_bg_z_vs_perm": 3.53,
+            "blind_even_3gram_ll_bpc": -5.125,
+            "blind_even_dict46_hit_pct": 0.442,
+            "sample_dict_hits": [
+              "cola",
+              "rana",
+              "alte",
+              "pelo",
+              "erta",
+              "lama"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.2143,
+            "blind_even_bg_z_vs_perm": 2.59,
+            "blind_even_3gram_ll_bpc": -5.831,
+            "blind_even_dict46_hit_pct": 0.149,
+            "sample_dict_hits": [
+              "miri",
+              "miei",
+              "vidi",
+              "liti",
+              "rime",
+              "lici"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.1509,
+          "delta_3gram_ll_vs_shuf": 0.706,
+          "delta_dict46_pp_vs_shuf": 0.293
+        },
+        "German": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.2167,
+            "blind_even_bg_z_vs_perm": 2.59,
+            "blind_even_3gram_ll_bpc": -5.191,
+            "blind_even_dict46_hit_pct": 0.182,
+            "sample_dict_hits": [
+              "arts",
+              "saal",
+              "name",
+              "dann",
+              "sinn",
+              "rosa"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3049,
+            "blind_even_bg_z_vs_perm": 4.08,
+            "blind_even_3gram_ll_bpc": -4.957,
+            "blind_even_dict46_hit_pct": 0.221,
+            "sample_dict_hits": [
+              "idee",
+              "eine",
+              "ehre",
+              "erbe",
+              "tier",
+              "saal"
+            ]
+          },
+          "delta_bg_r_vs_shuf": -0.0882,
+          "delta_3gram_ll_vs_shuf": -0.234,
+          "delta_dict46_pp_vs_shuf": -0.039
+        }
+      },
+      "UnsupContext_K24": {
+        "Latin_Celsus": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3584,
+            "blind_even_bg_z_vs_perm": 4.39,
+            "blind_even_3gram_ll_bpc": -6.286,
+            "blind_even_dict46_hit_pct": 0.338,
+            "sample_dict_hits": [
+              "uere",
+              "meum",
+              "aues",
+              "sima",
+              "umer",
+              "uuae"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.2208,
+            "blind_even_bg_z_vs_perm": 3.28,
+            "blind_even_3gram_ll_bpc": -5.563,
+            "blind_even_dict46_hit_pct": 1.338,
+            "sample_dict_hits": [
+              "vini",
+              "iiii",
+              "erit",
+              "sibi",
+              "alii",
+              "fici"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.1376,
+          "delta_3gram_ll_vs_shuf": -0.723,
+          "delta_dict46_pp_vs_shuf": -1.0
+        },
+        "Old_Italian": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3565,
+            "blind_even_bg_z_vs_perm": 4.11,
+            "blind_even_3gram_ll_bpc": -6.034,
+            "blind_even_dict46_hit_pct": 0.273,
+            "sample_dict_hits": [
+              "essi",
+              "elli",
+              "rete",
+              "anni",
+              "soli",
+              "nomi"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.2424,
+            "blind_even_bg_z_vs_perm": 3.17,
+            "blind_even_3gram_ll_bpc": -5.946,
+            "blind_even_dict46_hit_pct": 0.188,
+            "sample_dict_hits": [
+              "rivi",
+              "fior",
+              "tali",
+              "miri",
+              "cura",
+              "abbi"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.1141,
+          "delta_3gram_ll_vs_shuf": -0.088,
+          "delta_dict46_pp_vs_shuf": 0.085
+        },
+        "German": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.283,
+            "blind_even_bg_z_vs_perm": 3.9,
+            "blind_even_3gram_ll_bpc": -6.308,
+            "blind_even_dict46_hit_pct": 0.084,
+            "sample_dict_hits": [
+              "idee",
+              "dass",
+              "dean",
+              "rede",
+              "tode",
+              "mode"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3133,
+            "blind_even_bg_z_vs_perm": 5.11,
+            "blind_even_3gram_ll_bpc": -5.337,
+            "blind_even_dict46_hit_pct": 0.149,
+            "sample_dict_hits": [
+              "eine",
+              "rede",
+              "eher",
+              "theo",
+              "wege",
+              "sees"
+            ]
+          },
+          "delta_bg_r_vs_shuf": -0.0303,
+          "delta_3gram_ll_vs_shuf": -0.971,
+          "delta_dict46_pp_vs_shuf": -0.065
+        }
+      },
+      "TopStems_K20": {
+        "Latin_Celsus": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3273,
+            "blind_even_bg_z_vs_perm": 3.71,
+            "blind_even_3gram_ll_bpc": -6.455,
+            "blind_even_dict46_hit_pct": 0.611,
+            "sample_dict_hits": [
+              "arma",
+              "esse",
+              "nona",
+              "male",
+              "osse",
+              "leue"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.2356,
+            "blind_even_bg_z_vs_perm": 2.55,
+            "blind_even_3gram_ll_bpc": -5.576,
+            "blind_even_dict46_hit_pct": 0.487,
+            "sample_dict_hits": [
+              "rasa",
+              "acer",
+              "vana",
+              "auem",
+              "caua",
+              "ruri"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0917,
+          "delta_3gram_ll_vs_shuf": -0.879,
+          "delta_dict46_pp_vs_shuf": 0.124
+        },
+        "Old_Italian": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3077,
+            "blind_even_bg_z_vs_perm": 3.29,
+            "blind_even_3gram_ll_bpc": -5.078,
+            "blind_even_dict46_hit_pct": 0.396,
+            "sample_dict_hits": [
+              "sera",
+              "pesa",
+              "essi",
+              "omai",
+              "sete",
+              "aita"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3022,
+            "blind_even_bg_z_vs_perm": 3.08,
+            "blind_even_3gram_ll_bpc": -5.092,
+            "blind_even_dict46_hit_pct": 0.247,
+            "sample_dict_hits": [
+              "casa",
+              "alma",
+              "amai",
+              "avea",
+              "vaga",
+              "issa"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0055,
+          "delta_3gram_ll_vs_shuf": 0.014,
+          "delta_dict46_pp_vs_shuf": 0.149
+        },
+        "German": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3463,
+            "blind_even_bg_z_vs_perm": 4.04,
+            "blind_even_3gram_ll_bpc": -5.2,
+            "blind_even_dict46_hit_pct": 0.286,
+            "sample_dict_hits": [
+              "rein",
+              "eine",
+              "sehr",
+              "east",
+              "erbe",
+              "leer"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3353,
+            "blind_even_bg_z_vs_perm": 3.7,
+            "blind_even_3gram_ll_bpc": -5.269,
+            "blind_even_dict46_hit_pct": 0.221,
+            "sample_dict_hits": [
+              "rief",
+              "leer",
+              "eine",
+              "eier",
+              "erst",
+              "oder"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.011,
+          "delta_3gram_ll_vs_shuf": 0.069,
+          "delta_dict46_pp_vs_shuf": 0.065
+        }
+      },
+      "TopStems_K24": {
+        "Latin_Celsus": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.312,
+            "blind_even_bg_z_vs_perm": 4.38,
+            "blind_even_3gram_ll_bpc": -6.805,
+            "blind_even_dict46_hit_pct": 0.299,
+            "sample_dict_hits": [
+              "itur",
+              "tuta",
+              "arte",
+              "sunt",
+              "sale",
+              "amat"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.2578,
+            "blind_even_bg_z_vs_perm": 3.39,
+            "blind_even_3gram_ll_bpc": -6.003,
+            "blind_even_dict46_hit_pct": 0.396,
+            "sample_dict_hits": [
+              "alae",
+              "arma",
+              "mera",
+              "medi",
+              "auis",
+              "viae"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0542,
+          "delta_3gram_ll_vs_shuf": -0.802,
+          "delta_dict46_pp_vs_shuf": -0.097
+        },
+        "Old_Italian": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3426,
+            "blind_even_bg_z_vs_perm": 4.46,
+            "blind_even_3gram_ll_bpc": -5.381,
+            "blind_even_dict46_hit_pct": 0.331,
+            "sample_dict_hits": [
+              "sani",
+              "nona",
+              "arte",
+              "posa",
+              "raro",
+              "lato"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3204,
+            "blind_even_bg_z_vs_perm": 3.96,
+            "blind_even_3gram_ll_bpc": -5.405,
+            "blind_even_dict46_hit_pct": 0.234,
+            "sample_dict_hits": [
+              "nati",
+              "alma",
+              "amai",
+              "fare",
+              "rana",
+              "gira"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0222,
+          "delta_3gram_ll_vs_shuf": 0.024,
+          "delta_dict46_pp_vs_shuf": 0.097
+        },
+        "German": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3381,
+            "blind_even_bg_z_vs_perm": 5.38,
+            "blind_even_3gram_ll_bpc": -5.667,
+            "blind_even_dict46_hit_pct": 0.156,
+            "sample_dict_hits": [
+              "herr",
+              "erbe",
+              "ende",
+              "lebt",
+              "turm",
+              "leer"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3189,
+            "blind_even_bg_z_vs_perm": 4.7,
+            "blind_even_3gram_ll_bpc": -5.733,
+            "blind_even_dict46_hit_pct": 0.136,
+            "sample_dict_hits": [
+              "leer",
+              "eier",
+              "erst",
+              "herr",
+              "drei",
+              "meer"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0192,
+          "delta_3gram_ll_vs_shuf": 0.066,
+          "delta_dict46_pp_vs_shuf": 0.02
+        }
+      },
+      "AffixCorePos_K20": {
+        "Latin_Celsus": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.3613,
+            "blind_even_bg_z_vs_perm": 3.73,
+            "blind_even_3gram_ll_bpc": -5.154,
+            "blind_even_dict46_hit_pct": 1.13,
+            "sample_dict_hits": [
+              "sese",
+              "usui",
+              "visa",
+              "neve",
+              "oris",
+              "risu"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.19,
+            "blind_even_bg_z_vs_perm": 1.81,
+            "blind_even_3gram_ll_bpc": -6.108,
+            "blind_even_dict46_hit_pct": 0.474,
+            "sample_dict_hits": [
+              "toti",
+              "erit",
+              "otio",
+              "oris",
+              "risu",
+              "ossi"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.1713,
+          "delta_3gram_ll_vs_shuf": 0.954,
+          "delta_dict46_pp_vs_shuf": 0.656
+        },
+        "Old_Italian": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.2949,
+            "blind_even_bg_z_vs_perm": 2.89,
+            "blind_even_3gram_ll_bpc": -5.681,
+            "blind_even_dict46_hit_pct": 0.292,
+            "sample_dict_hits": [
+              "paia",
+              "elle",
+              "aita",
+              "liti",
+              "ella",
+              "amai"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.1505,
+            "blind_even_bg_z_vs_perm": 1.33,
+            "blind_even_3gram_ll_bpc": -6.125,
+            "blind_even_dict46_hit_pct": 0.169,
+            "sample_dict_hits": [
+              "anca",
+              "reni",
+              "aita",
+              "ella",
+              "crin",
+              "lumi"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.1444,
+          "delta_3gram_ll_vs_shuf": 0.444,
+          "delta_dict46_pp_vs_shuf": 0.123
+        },
+        "German": {
+          "ms408_real": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.2577,
+            "blind_even_bg_z_vs_perm": 2.75,
+            "blind_even_3gram_ll_bpc": -5.034,
+            "blind_even_dict46_hit_pct": 0.182,
+            "sample_dict_hits": [
+              "sees",
+              "tore",
+              "ehre",
+              "euro",
+              "trat",
+              "nein"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5135,
+            "blind_even_bg_r": 0.165,
+            "blind_even_bg_z_vs_perm": 1.6,
+            "blind_even_3gram_ll_bpc": -5.675,
+            "blind_even_dict46_hit_pct": 0.065,
+            "sample_dict_hits": [
+              "eine",
+              "gute",
+              "euro",
+              "etwa",
+              "sees",
+              "muss"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0927,
+          "delta_3gram_ll_vs_shuf": 0.641,
+          "delta_dict46_pp_vs_shuf": 0.117
+        }
+      }
+    },
+    "MS408_Herbal_A": {
+      "UnsupContext_K20": {
+        "Latin_Celsus": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.1768,
+            "blind_even_bg_z_vs_perm": 2.83,
+            "blind_even_3gram_ll_bpc": -5.311,
+            "blind_even_dict46_hit_pct": 0.362,
+            "sample_dict_hits": [
+              "pede",
+              "sede",
+              "uere",
+              "mera",
+              "arte",
+              "leue"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.3395,
+            "blind_even_bg_z_vs_perm": 3.22,
+            "blind_even_3gram_ll_bpc": -5.437,
+            "blind_even_dict46_hit_pct": 0.585,
+            "sample_dict_hits": [
+              "uiui",
+              "ante",
+              "tenu",
+              "uera",
+              "naui",
+              "unus"
+            ]
+          },
+          "delta_bg_r_vs_shuf": -0.1627,
+          "delta_3gram_ll_vs_shuf": 0.126,
+          "delta_dict46_pp_vs_shuf": -0.223
+        },
+        "Old_Italian": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.1667,
+            "blind_even_bg_z_vs_perm": 2.37,
+            "blind_even_3gram_ll_bpc": -6.119,
+            "blind_even_dict46_hit_pct": 0.197,
+            "sample_dict_hits": [
+              "sali",
+              "tuoi",
+              "aita",
+              "issa",
+              "giri",
+              "siam"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.1665,
+            "blind_even_bg_z_vs_perm": 1.46,
+            "blind_even_3gram_ll_bpc": -6.039,
+            "blind_even_dict46_hit_pct": 0.177,
+            "sample_dict_hits": [
+              "aura",
+              "rete",
+              "more",
+              "inno",
+              "arme",
+              "fori"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0002,
+          "delta_3gram_ll_vs_shuf": -0.08,
+          "delta_dict46_pp_vs_shuf": 0.02
+        },
+        "German": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.2505,
+            "blind_even_bg_z_vs_perm": 4.07,
+            "blind_even_3gram_ll_bpc": -5.013,
+            "blind_even_dict46_hit_pct": 0.217,
+            "sample_dict_hits": [
+              "hebt",
+              "ende",
+              "eier",
+              "erbe",
+              "east",
+              "ufer"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.2138,
+            "blind_even_bg_z_vs_perm": 2.21,
+            "blind_even_3gram_ll_bpc": -5.047,
+            "blind_even_dict46_hit_pct": 0.145,
+            "sample_dict_hits": [
+              "trat",
+              "nett",
+              "liga",
+              "etwa",
+              "ehre",
+              "dran"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0367,
+          "delta_3gram_ll_vs_shuf": 0.034,
+          "delta_dict46_pp_vs_shuf": 0.072
+        }
+      },
+      "UnsupContext_K24": {
+        "Latin_Celsus": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.3281,
+            "blind_even_bg_z_vs_perm": 4.2,
+            "blind_even_3gram_ll_bpc": -6.596,
+            "blind_even_dict46_hit_pct": 0.27,
+            "sample_dict_hits": [
+              "debe",
+              "ante",
+              "esse",
+              "late",
+              "neve",
+              "leue"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.1868,
+            "blind_even_bg_z_vs_perm": 2.03,
+            "blind_even_3gram_ll_bpc": -6.922,
+            "blind_even_dict46_hit_pct": 0.256,
+            "sample_dict_hits": [
+              "sole",
+              "olei",
+              "eius",
+              "spes",
+              "capi",
+              "hipp"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.1413,
+          "delta_3gram_ll_vs_shuf": 0.326,
+          "delta_dict46_pp_vs_shuf": 0.014
+        },
+        "Old_Italian": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.1752,
+            "blind_even_bg_z_vs_perm": 2.0,
+            "blind_even_3gram_ll_bpc": -6.363,
+            "blind_even_dict46_hit_pct": 0.21,
+            "sample_dict_hits": [
+              "dici",
+              "misi",
+              "nomi",
+              "giro",
+              "limo",
+              "miei"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.2626,
+            "blind_even_bg_z_vs_perm": 2.69,
+            "blind_even_3gram_ll_bpc": -5.863,
+            "blind_even_dict46_hit_pct": 0.243,
+            "sample_dict_hits": [
+              "pomo",
+              "pian",
+              "tira",
+              "semo",
+              "meno",
+              "amai"
+            ]
+          },
+          "delta_bg_r_vs_shuf": -0.0874,
+          "delta_3gram_ll_vs_shuf": -0.5,
+          "delta_dict46_pp_vs_shuf": -0.033
+        },
+        "German": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.1749,
+            "blind_even_bg_z_vs_perm": 2.13,
+            "blind_even_3gram_ll_bpc": -6.04,
+            "blind_even_dict46_hit_pct": 0.092,
+            "sample_dict_hits": [
+              "hood",
+              "theo",
+              "idee",
+              "oder",
+              "erst",
+              "toll"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.1865,
+            "blind_even_bg_z_vs_perm": 2.26,
+            "blind_even_3gram_ll_bpc": -6.244,
+            "blind_even_dict46_hit_pct": 0.039,
+            "sample_dict_hits": [
+              "eine",
+              "tier",
+              "erbe",
+              "eier",
+              "paar",
+              "rede"
+            ]
+          },
+          "delta_bg_r_vs_shuf": -0.0116,
+          "delta_3gram_ll_vs_shuf": 0.204,
+          "delta_dict46_pp_vs_shuf": 0.053
+        }
+      },
+      "TopStems_K20": {
+        "Latin_Celsus": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.2663,
+            "blind_even_bg_z_vs_perm": 3.07,
+            "blind_even_3gram_ll_bpc": -6.333,
+            "blind_even_dict46_hit_pct": 0.368,
+            "sample_dict_hits": [
+              "acer",
+              "aure",
+              "aere",
+              "rene",
+              "ater",
+              "erat"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.2226,
+            "blind_even_bg_z_vs_perm": 2.43,
+            "blind_even_3gram_ll_bpc": -5.625,
+            "blind_even_dict46_hit_pct": 0.388,
+            "sample_dict_hits": [
+              "orsa",
+              "alte",
+              "ater",
+              "seta",
+              "aere",
+              "esse"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0437,
+          "delta_3gram_ll_vs_shuf": -0.708,
+          "delta_dict46_pp_vs_shuf": -0.02
+        },
+        "Old_Italian": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.2786,
+            "blind_even_bg_z_vs_perm": 3.04,
+            "blind_even_3gram_ll_bpc": -5.22,
+            "blind_even_dict46_hit_pct": 0.296,
+            "sample_dict_hits": [
+              "aita",
+              "avea",
+              "vera",
+              "rari",
+              "arte",
+              "liti"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.2765,
+            "blind_even_bg_z_vs_perm": 2.89,
+            "blind_even_3gram_ll_bpc": -5.124,
+            "blind_even_dict46_hit_pct": 0.329,
+            "sample_dict_hits": [
+              "buia",
+              "savi",
+              "paia",
+              "apri",
+              "paro",
+              "rana"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0021,
+          "delta_3gram_ll_vs_shuf": -0.096,
+          "delta_dict46_pp_vs_shuf": -0.033
+        },
+        "German": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.3751,
+            "blind_even_bg_z_vs_perm": 4.54,
+            "blind_even_3gram_ll_bpc": -5.08,
+            "blind_even_dict46_hit_pct": 0.276,
+            "sample_dict_hits": [
+              "ehre",
+              "eier",
+              "rund",
+              "leer",
+              "eher",
+              "erbe"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.3801,
+            "blind_even_bg_z_vs_perm": 4.36,
+            "blind_even_3gram_ll_bpc": -4.976,
+            "blind_even_dict46_hit_pct": 0.316,
+            "sample_dict_hits": [
+              "gebe",
+              "eier",
+              "real",
+              "erst",
+              "leer",
+              "erbe"
+            ]
+          },
+          "delta_bg_r_vs_shuf": -0.005,
+          "delta_3gram_ll_vs_shuf": -0.104,
+          "delta_dict46_pp_vs_shuf": -0.04
+        }
+      },
+      "TopStems_K24": {
+        "Latin_Celsus": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.2846,
+            "blind_even_bg_z_vs_perm": 3.98,
+            "blind_even_3gram_ll_bpc": -6.918,
+            "blind_even_dict46_hit_pct": 0.302,
+            "sample_dict_hits": [
+              "acer",
+              "aper",
+              "aere",
+              "rene",
+              "aure",
+              "gere"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.2361,
+            "blind_even_bg_z_vs_perm": 3.2,
+            "blind_even_3gram_ll_bpc": -6.149,
+            "blind_even_dict46_hit_pct": 0.355,
+            "sample_dict_hits": [
+              "orsa",
+              "aves",
+              "tria",
+              "duae",
+              "aere",
+              "eius"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0485,
+          "delta_3gram_ll_vs_shuf": -0.769,
+          "delta_dict46_pp_vs_shuf": -0.053
+        },
+        "Old_Italian": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.2499,
+            "blind_even_bg_z_vs_perm": 3.25,
+            "blind_even_3gram_ll_bpc": -5.812,
+            "blind_even_dict46_hit_pct": 0.177,
+            "sample_dict_hits": [
+              "volo",
+              "movi",
+              "viso",
+              "pesi",
+              "pena",
+              "nomi"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.3008,
+            "blind_even_bg_z_vs_perm": 3.8,
+            "blind_even_3gram_ll_bpc": -5.467,
+            "blind_even_dict46_hit_pct": 0.256,
+            "sample_dict_hits": [
+              "cria",
+              "atto",
+              "miei",
+              "aita",
+              "cara",
+              "onda"
+            ]
+          },
+          "delta_bg_r_vs_shuf": -0.0509,
+          "delta_3gram_ll_vs_shuf": -0.345,
+          "delta_dict46_pp_vs_shuf": -0.079
+        },
+        "German": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.3802,
+            "blind_even_bg_z_vs_perm": 6.06,
+            "blind_even_3gram_ll_bpc": -5.412,
+            "blind_even_dict46_hit_pct": 0.21,
+            "sample_dict_hits": [
+              "vier",
+              "frei",
+              "leer",
+              "idee",
+              "ihre",
+              "denn"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.3732,
+            "blind_even_bg_z_vs_perm": 5.72,
+            "blind_even_3gram_ll_bpc": -5.508,
+            "blind_even_dict46_hit_pct": 0.197,
+            "sample_dict_hits": [
+              "eier",
+              "erbe",
+              "rede",
+              "meer",
+              "denn",
+              "neue"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.007,
+          "delta_3gram_ll_vs_shuf": 0.096,
+          "delta_dict46_pp_vs_shuf": 0.013
+        }
+      },
+      "AffixCorePos_K20": {
+        "Latin_Celsus": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.3786,
+            "blind_even_bg_z_vs_perm": 3.89,
+            "blind_even_3gram_ll_bpc": -5.684,
+            "blind_even_dict46_hit_pct": 0.473,
+            "sample_dict_hits": [
+              "cute",
+              "sese",
+              "alat",
+              "iste",
+              "toti",
+              "ovis"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.18,
+            "blind_even_bg_z_vs_perm": 1.82,
+            "blind_even_3gram_ll_bpc": -5.759,
+            "blind_even_dict46_hit_pct": 0.539,
+            "sample_dict_hits": [
+              "sana",
+              "omne",
+              "osse",
+              "suos",
+              "toto",
+              "scio"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.1986,
+          "delta_3gram_ll_vs_shuf": 0.075,
+          "delta_dict46_pp_vs_shuf": -0.066
+        },
+        "Old_Italian": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.3223,
+            "blind_even_bg_z_vs_perm": 3.23,
+            "blind_even_3gram_ll_bpc": -5.206,
+            "blind_even_dict46_hit_pct": 0.316,
+            "sample_dict_hits": [
+              "orlo",
+              "alma",
+              "lavi",
+              "indi",
+              "alta",
+              "rana"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.2888,
+            "blind_even_bg_z_vs_perm": 2.79,
+            "blind_even_3gram_ll_bpc": -5.189,
+            "blind_even_dict46_hit_pct": 0.5,
+            "sample_dict_hits": [
+              "issa",
+              "star",
+              "aita",
+              "sian",
+              "esso",
+              "cria"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.0335,
+          "delta_3gram_ll_vs_shuf": -0.017,
+          "delta_dict46_pp_vs_shuf": -0.184
+        },
+        "German": {
+          "ms408_real": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.3625,
+            "blind_even_bg_z_vs_perm": 3.8,
+            "blind_even_3gram_ll_bpc": -4.872,
+            "blind_even_dict46_hit_pct": 0.23,
+            "sample_dict_hits": [
+              "ehre",
+              "nein",
+              "neue",
+              "tier",
+              "eier",
+              "herr"
+            ]
+          },
+          "ms408_shuffled_null": {
+            "n_even_tokens": 5075,
+            "blind_even_bg_r": 0.2078,
+            "blind_even_bg_z_vs_perm": 2.1,
+            "blind_even_3gram_ll_bpc": -5.248,
+            "blind_even_dict46_hit_pct": 0.204,
+            "sample_dict_hits": [
+              "alte",
+              "halt",
+              "nett",
+              "laut",
+              "hell",
+              "leer"
+            ]
+          },
+          "delta_bg_r_vs_shuf": 0.1547,
+          "delta_3gram_ll_vs_shuf": 0.376,
+          "delta_dict46_pp_vs_shuf": 0.026
+        }
+      }
+    }
+  },
+  "part3_structural_compatibility": {
+    "MS408_Stars_Q20": {
+      "n_lines": 1033,
+      "n_tokens": 10290,
+      "within_line_mi30_bits": 0.1139,
+      "cross_line_mi30_bits": 0.0766,
+      "cross_to_within_retention_pct": 67.3,
+      "core_n_types": 332,
+      "core_min_dfa_states": 119
+    },
+    "MS408_Herbal_A": {
+      "n_lines": 1415,
+      "n_tokens": 10135,
+      "within_line_mi30_bits": 0.1086,
+      "cross_line_mi30_bits": 0.1052,
+      "cross_to_within_retention_pct": 96.9,
+      "core_n_types": 337,
+      "core_min_dfa_states": 132
+    },
+    "Trithemius_Latin_PosCtrl": {
+      "n_lines": 1112,
+      "n_tokens": 10000,
+      "within_line_mi30_bits": 0.1696,
+      "cross_line_mi30_bits": 0.5254,
+      "cross_to_within_retention_pct": 309.7,
+      "core_n_types": 155,
+      "core_min_dfa_states": 72
+    }
+  },
+  "summary": {
+    "posctrl_latin_char_acc_pct": 40.39,
+    "posctrl_latin_bg_r": 0.541,
+    "posctrl_latin_dict46_hit_pct": 2.284,
+    "posctrl_latin_delta_dict46_pp": 1.436,
+    "posctrl_italian_char_acc_pct": 31.55,
+    "posctrl_italian_bg_r": 0.5184,
+    "posctrl_italian_dict46_hit_pct": 1.222,
+    "ms408_max_blind_bg_r": 0.3802,
+    "ms408_max_delta_dict46_pp_vs_shuf": 0.656,
+    "ms408_max_delta_3gram_ll_vs_shuf": 0.954,
+    "trithemius_within_line_mi30": 0.1696,
+    "trithemius_cross_line_retention_pct": 309.7,
+    "ms408_q20_within_line_mi30": 0.1139,
+    "ms408_q20_cross_line_retention_pct": 67.3,
+    "verdict": "TRITHEMIUS_1WORD_1CHAR_REFUTED_ON_MS408_BOTH_CRYPTANALYTICALLY_AND_STRUCTURALLY"
+  },
+  "historical_plaintext_words_claimed": 0
+}

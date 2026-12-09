@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500">
+  <rect x="0" y="0" width="920" height="500" fill="#ffffff"/>
+  <text x="460" y="24" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="bold" fill="#111827">Fig. 362 (v15.242.0): Exp1127 External 15c Ciphers/SMILES/Alfonsine | Exp1128 Trithemius Attack | Exp1129 Syllables &amp; DFA-104</text>
+  <text x="460" y="41" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#4b5563">Zero historical plaintext words claimed | CREMMA single-MS mixing refuted | Trithemius 1w=1ch refuted | Euro 1-syl collapses FP8 | DFA-104 decompiled</text>
+
+  <!-- Panel A: Exp1127 Paleo Minimal DFA |Q| -->
+  <rect x="14" y="54" width="292" height="432" rx="6" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+  <text x="160" y="73" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#1e3a8a">A. Exp1127: Single-MS &amp; 4 External Families</text>
+  <text x="160" y="87" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4b5563">Paleo-Hist Minimal DFA |Q| (lower = tighter) &amp; FP8</text>
+
+  <!-- Bars Panel A (scale: max=410 -> 145px, x0=132) -->
+  <g font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#111827">
+    <text x="126" y="114" text-anchor="end" font-weight="bold" fill="#065f46">MS408 Q20 Paleo</text>
+    <rect x="132" y="104" width="37" height="14" fill="#10b981" rx="2"/>
+    <text x="173" y="114" font-weight="bold" fill="#065f46">104 (FP8=T)</text>
+
+    <text x="126" y="142" text-anchor="end">ESOL SMILES Sub</text>
+    <rect x="132" y="132" width="53" height="14" fill="#3b82f6" rx="2"/>
+    <text x="189" y="142">151 (1.45x, F)</text>
+
+    <text x="126" y="170" text-anchor="end">Copiale 18c 5Sym</text>
+    <rect x="132" y="160" width="79" height="14" fill="#6366f1" rx="2"/>
+    <text x="215" y="170">224 (2.15x, F)</text>
+
+    <text x="126" y="198" text-anchor="end">Isidore Glosses</text>
+    <rect x="132" y="188" width="88" height="14" fill="#f59e0b" rx="2"/>
+    <text x="224" y="198">250 (2.40x, F)</text>
+
+    <text x="126" y="226" text-anchor="end">Borg 17c Cipher</text>
+    <rect x="132" y="216" width="94" height="14" fill="#8b5cf6" rx="2"/>
+    <text x="230" y="226">265 (2.55x, F)</text>
+
+    <text x="126" y="254" text-anchor="end">CREMMA UBL758</text>
+    <rect x="132" y="244" width="103" height="14" fill="#ef4444" rx="2"/>
+    <text x="239" y="254">291 (2.80x, F)</text>
+
+    <text x="126" y="282" text-anchor="end">CREMMA BIS615</text>
+    <rect x="132" y="272" width="107" height="14" fill="#ef4444" rx="2"/>
+    <text x="243" y="282">304 (2.92x, F)</text>
+
+    <text x="126" y="310" text-anchor="end">CREMMA MSS915</text>
+    <rect x="132" y="300" width="115" height="14" fill="#dc2626" rx="2"/>
+    <text x="251" y="310">325 (3.12x, F)</text>
+
+    <text x="126" y="338" text-anchor="end">IT/DE Subst Ciph</text>
+    <rect x="132" y="328" width="138" height="14" fill="#9ca3af" rx="2"/>
+    <text x="273" y="338">378-406</text>
+  </g>
+  <rect x="24" y="360" width="272" height="114" rx="4" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="32" y="376" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#1e3a8a">Key Controls (Exp1127):</text>
+  <text x="32" y="392" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">• Single-MS CREMMA (291-325) &gt; pooled (279):</text>
+  <text x="38" y="405" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">multi-MS mixing confound fully refuted.</text>
+  <text x="32" y="421" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">• Alfonsine 15c table (strict N=611 cells):</text>
+  <text x="38" y="434" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">closed vocab |Q|=6, B=0.246, Hpx=16.7%.</text>
+  <text x="32" y="450" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">• All 4 new external families: 0 FP8 passers.</text>
+  <text x="32" y="465" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#6b7280">• decode_gallica: images only (0 txt).</text>
+
+  <!-- Panel B: Exp1128 Trithemius 1-Word=1-Char Attack -->
+  <rect x="314" y="54" width="292" height="432" rx="6" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+  <text x="460" y="73" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#7c2d12">B. Exp1128: Trithemius 1-Word=1-Char Attack</text>
+  <text x="460" y="87" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4b5563">Blind Even Bigram r &amp; Char 3-gram LL (bits/char)</text>
+
+  <g font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#111827">
+    <text x="422" y="116" text-anchor="end" font-weight="bold" fill="#065f46">PosCtrl Latin</text>
+    <rect x="428" y="106" width="119" height="14" fill="#10b981" rx="2"/>
+    <text x="551" y="116" font-weight="bold" fill="#065f46">0.541 (40%)</text>
+
+    <text x="422" y="144" text-anchor="end" font-weight="bold" fill="#065f46">PosCtrl Italian</text>
+    <rect x="428" y="134" width="114" height="14" fill="#34d399" rx="2"/>
+    <text x="546" y="144" font-weight="bold" fill="#065f46">0.518 (32%)</text>
+
+    <text x="422" y="176" text-anchor="end">Q20 Unsup K20</text>
+    <rect x="428" y="166" width="80" height="14" fill="#f59e0b" rx="2"/>
+    <text x="512" y="176">0.365 (-5.13)</text>
+
+    <text x="422" y="204" text-anchor="end">Q20 TopStem K20</text>
+    <rect x="428" y="194" width="76" height="14" fill="#f97316" rx="2"/>
+    <text x="508" y="204">0.346 (d+.01)</text>
+
+    <text x="422" y="232" text-anchor="end">Q20 AffixPos K20</text>
+    <rect x="428" y="222" width="79" height="14" fill="#fb923c" rx="2"/>
+    <text x="511" y="232">0.361 (-5.15)</text>
+
+    <text x="422" y="260" text-anchor="end">HA Unsup K20</text>
+    <rect x="428" y="250" width="55" height="14" fill="#ef4444" rx="2"/>
+    <text x="487" y="260">0.251 (-5.01)</text>
+
+    <text x="422" y="288" text-anchor="end">HA TopStem K24</text>
+    <rect x="428" y="278" width="84" height="14" fill="#ef4444" rx="2"/>
+    <text x="516" y="288">0.380 (d+.01)</text>
+
+    <text x="422" y="316" text-anchor="end" fill="#6b7280">Shuffled Null</text>
+    <rect x="428" y="306" width="66" height="14" fill="#9ca3af" rx="2"/>
+    <text x="498" y="316" fill="#6b7280">0.18-0.38</text>
+  </g>
+
+  <rect x="324" y="340" width="272" height="134" rx="4" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="332" y="356" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#7c2d12">Cryptanalytic &amp; Structural Refutation:</text>
+  <text x="332" y="372" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">• PosCtrl Latin: 3gLL -3.80 bpc (+2.14 vs null),</text>
+  <text x="338" y="385" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Dict46 2.28% (+1.44pp; sese/esse/suus/aere).</text>
+  <text x="332" y="401" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">• MS 408 (30 attacks): 3gLL stuck at -5.01..-6.60,</text>
+  <text x="338" y="414" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Dict46 0.21-0.47% (noise), 0 readable words.</text>
+  <text x="332" y="430" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">• Structural mismatch: Trithemius cross-line MI</text>
+  <text x="338" y="443" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Ret=309.7% (no reset) vs MS 408 Q20 67.3%.</text>
+  <text x="332" y="459" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">• Core DFA: Trithemius |Q|=72 vs MS 408 119.</text>
+
+  <!-- Panel C: Exp1129 Euro Syllabification & DFA-104 Blueprint -->
+  <rect x="614" y="54" width="292" height="432" rx="6" fill="#f9fafb" stroke="#d1d5db" stroke-width="1"/>
+  <text x="760" y="73" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#312e81">C. Exp1129: Syllables &amp; DFA-104 Blueprint</text>
+  <text x="760" y="87" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4b5563">Euro 1-Syl vs 1-2-Syl Trade-Off &amp; Top-5 Bottlenecks</text>
+
+  <g font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#111827">
+    <text x="720" y="114" text-anchor="end" font-weight="bold" fill="#065f46">MS408 Q20 Paleo</text>
+    <rect x="726" y="104" width="46" height="13" fill="#10b981" rx="2"/>
+    <text x="776" y="114" font-weight="bold" fill="#065f46">104 (B=.797)</text>
+
+    <text x="720" y="138" text-anchor="end">UD Latin 1Syl</text>
+    <rect x="726" y="128" width="49" height="13" fill="#3b82f6" rx="2"/>
+    <text x="779" y="138">111 (B=.435!)</text>
+
+    <text x="720" y="162" text-anchor="end">Old Ital 1Syl</text>
+    <rect x="726" y="152" width="50" height="13" fill="#3b82f6" rx="2"/>
+    <text x="780" y="162">113 (B=.458!)</text>
+
+    <text x="720" y="186" text-anchor="end">UD Latin 1-2Syl</text>
+    <rect x="726" y="176" width="100" height="13" fill="#ef4444" rx="2"/>
+    <text x="830" y="186">226 (2.17x)</text>
+
+    <text x="720" y="210" text-anchor="end">Old Ital 1-2Syl</text>
+    <rect x="726" y="200" width="98" height="13" fill="#ef4444" rx="2"/>
+    <text x="828" y="210">221 (2.12x)</text>
+
+    <text x="720" y="234" text-anchor="end">German 1-2Syl</text>
+    <rect x="726" y="224" width="114" height="13" fill="#dc2626" rx="2"/>
+    <text x="844" y="234">256 (2.46x)</text>
+  </g>
+
+  <rect x="624" y="254" width="272" height="220" rx="4" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="632" y="270" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#312e81">Decompiled Q20 Paleo DFA (|Q|=104, |E|=329):</text>
+  <text x="632" y="286" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">• Forbidden glyph bigrams: 78.93% (102/484 ok)</text>
+  <text x="632" y="302" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#1e40af">#1 S1 (d=2, 22.9%): [d,e,k,T,K] -&gt; [y] (100%)</text>
+  <text x="632" y="317" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">#2 S76 (d=1, 22.0%): [o] -&gt; [t,k,l,d,p]</text>
+  <text x="632" y="332" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">#3 S90 (d=2, 17.5%): [q-&gt;o] -&gt; [k,t,p,d,E]</text>
+  <text x="632" y="347" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">#4 S91 (d=1, 17.5%): [q] -&gt; [o] (100% pipe)</text>
+  <text x="632" y="362" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">#5 S24 (d=1, 17.2%): [C(ch)] -&gt; [e,o,E,d,a]</text>
+
+  <text x="632" y="383" font-family="Helvetica,Arial,sans-serif" font-size="9.2" font-weight="bold" fill="#065f46">Cross-Section Universal Skeleton:</text>
+  <text x="632" y="399" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">• Balneo Q13 covered by Q20: 91.11% (82/90)</text>
+  <text x="632" y="414" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">• Herbal A covered by Q20: 78.50% (84/107)</text>
+  <text x="632" y="429" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">• Shared across all 3 sections: 74/102 (72.6%)</text>
+  <text x="632" y="447" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#6b7280">• Q20 CommaMerged: |Q|=120, h2=1.77, FP8=T</text>
+  <text x="632" y="462" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#6b7280">• Q20 Adj2Merged: Core=8, B=0.990, FP8=F</text>
+</svg>
