@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1165,
-  "n_edges": 1760,
+  "n_nodes": 1168,
+  "n_edges": 1765,
   "status_counts": {
     "refuted": 48,
-    "supported": 1013,
+    "supported": 1016,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1370,
+    "derived_from": 1375,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -38805,6 +38805,11 @@
           "exp_id": "Exp1164",
           "exp_num": 1164,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1166",
+          "exp_num": 1166,
+          "relation": "derived_from"
         }
       ]
     },
@@ -39655,6 +39660,11 @@
           "exp_id": "Exp1164",
           "exp_num": 1164,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1168",
+          "exp_num": 1168,
+          "relation": "derived_from"
         }
       ]
     },
@@ -39801,7 +39811,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1167",
+          "exp_num": 1167,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1164",
@@ -39835,7 +39851,13 @@
           "relation": "synthesizes"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1166",
+          "exp_num": 1166,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1165",
@@ -39855,6 +39877,91 @@
         {
           "exp_id": "Exp1161",
           "exp_num": 1161,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1168",
+          "exp_num": 1168,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1166",
+      "exp_num": 1166,
+      "title": "Minimal 2-Parameter Hybrid Line-Reset Mechanism (Local Self-Copy + K*=108 Single-Ring Step + Zipf Decay): Joint 7D Lag=1 Reproduction & Mixing Ratio Estimation",
+      "headline": "Exp1166 (v15.255.0): Minimal 2-Parameter Hybrid Generative Mechanism with Line-Wrap Reset & Zipf Frequency Decay — Joint 7D Lag=1 Fingerprint Reproduction & MS 408",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 375",
+      "script": "src/exp1166_minimal_2param_hybrid_line_reset_7d_lag1_mixing_ratio.py",
+      "parents": [
+        {
+          "exp_id": "Exp1133",
+          "exp_num": 1133,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1164",
+          "exp_num": 1164,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1167",
+      "exp_num": 1167,
+      "title": "Forensic Audit of -d/+d Residual Drift Candidate: Word-Internal Position, Collapse Families & ZL==IT Unanimous Consensus Reproduction",
+      "headline": "Exp1167 (v15.255.0): Forensic Audit of the Residual -d/+d Directional Drift Candidate (55 vs 31, p=0.0127) — Word-Internal Position, Collapse Structure",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 375",
+      "script": "src/exp1167_d_indel_drift_position_collapse_and_zl_it_consensus_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1163",
+          "exp_num": 1163,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1168",
+      "exp_num": 1168,
+      "title": "Noise-Free Structural Re-Audit on ZL == IT Unanimous Consensus Lines: Lag=1 Repetition, Line-Wrap Reset OR, delta_ring=1 Excess & K*=108 3-Ring Coverage Bounds",
+      "headline": "Exp1168 (v15.255.0): Denoised Structural Re-Audit on Full-Codex ZL == IT Unanimous Consensus Lines (1,614 Lines, 12,229 Tokens) — Lag=1 Repetition,",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 375",
+      "script": "src/exp1168_zl_it_unanimous_lines_lag1_delta_ring1_and_k108_coverage_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1158",
+          "exp_num": 1158,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1165",
+          "exp_num": 1165,
           "relation": "derived_from"
         }
       ],
@@ -55334,6 +55441,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1133",
+      "target": "Exp1166",
+      "source_num": 1133,
+      "target_num": 1166,
+      "relation": "derived_from",
+      "note": "Cited in Exp1166 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1135",
       "target": "Exp1136",
       "source_num": 1135,
@@ -55667,6 +55783,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1158",
+      "target": "Exp1168",
+      "source_num": 1158,
+      "target_num": 1168,
+      "relation": "derived_from",
+      "note": "Cited in Exp1168 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1159",
       "target": "Exp1161",
       "source_num": 1159,
@@ -55700,6 +55825,33 @@
       "target_num": 1165,
       "relation": "derived_from",
       "note": "Cited in Exp1165 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1163",
+      "target": "Exp1167",
+      "source_num": 1163,
+      "target_num": 1167,
+      "relation": "derived_from",
+      "note": "Cited in Exp1167 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1164",
+      "target": "Exp1166",
+      "source_num": 1164,
+      "target_num": 1166,
+      "relation": "derived_from",
+      "note": "Cited in Exp1166 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1165",
+      "target": "Exp1168",
+      "source_num": 1165,
+      "target_num": 1168,
+      "relation": "derived_from",
+      "note": "Cited in Exp1168 docstring",
       "evidence_source": "docstring"
     }
   ]

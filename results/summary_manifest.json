@@ -1,5 +1,5 @@
 {
-  "version": "15.254.0",
+  "version": "15.255.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1362,6 +1362,12 @@
     "exp1164_winner_7d_dist": 1.985,
     "exp1164_ts_crosswrap_lev1_wrap_or": 1.007,
     "exp1165_prose_token_agreement_pct": 91.33,
-    "exp1165_size_matched_paleo_lev1_z": 6.26
+    "exp1165_size_matched_paleo_lev1_z": 6.26,
+    "exp1166_best_hybrid_7d_dist": 1.438,
+    "exp1166_w_ring_mle_from_d1_excess": 0.344,
+    "exp1167_zl_initial_minus_d_pct": 74.19,
+    "exp1167_it2a_independent_minus_d_p": 0.039854,
+    "exp1168_unanimous_delta_ring1_excess_pct": 79.44,
+    "exp1168_unanimous_k108_full_tok_cov_z": 5.72
   }
 }

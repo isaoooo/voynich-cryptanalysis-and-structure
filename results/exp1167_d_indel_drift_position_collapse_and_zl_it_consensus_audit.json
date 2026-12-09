@@ -1,0 +1,411 @@
+{
+  "experiment": "Exp1167",
+  "title": "Forensic Audit of -d/+d Residual Drift Candidate: Word-Internal Position, Collapse Families & ZL==IT Unanimous Consensus Reproduction",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt",
+      "[REPO-LOCAL] data/transcriptions/IT2a-n.txt"
+    ],
+    "n_zl_d_indel_within_line": 86,
+    "n_zl_it_unanimous_line_d_indel": 40,
+    "n_zl_it_pair_agreed_d_indel": 50,
+    "n_zl_it_pair_disagreed_d_indel": 5
+  },
+  "zl_full_within_line": {
+    "minus_d_n": 55,
+    "plus_d_n": 31,
+    "minus_d_pct": 63.95,
+    "binom_p": 0.012673,
+    "by_position": {
+      "INITIAL": {
+        "minus_d_n": 23,
+        "plus_d_n": 8,
+        "total": 31,
+        "minus_d_pct": 74.19,
+        "binom_p": 0.010674
+      },
+      "MEDIAL": {
+        "minus_d_n": 31,
+        "plus_d_n": 22,
+        "total": 53,
+        "minus_d_pct": 58.49,
+        "binom_p": 0.271679
+      },
+      "FINAL": {
+        "minus_d_n": 1,
+        "plus_d_n": 1,
+        "total": 2,
+        "minus_d_pct": 50.0,
+        "binom_p": 1.0
+      }
+    },
+    "by_separator": {
+      "DOT": {
+        "minus_d_n": 53,
+        "plus_d_n": 30,
+        "minus_d_pct": 63.86,
+        "binom_p": 0.015232
+      },
+      "COMMA": {
+        "minus_d_n": 2,
+        "plus_d_n": 1,
+        "minus_d_pct": 66.67,
+        "binom_p": 1.0
+      }
+    },
+    "by_collapse_family": {
+      "Xedy<->Xey(chedy/shedy/qokedy)": {
+        "minus_d_n": 26,
+        "plus_d_n": 17,
+        "total": 43,
+        "minus_d_pct": 60.47,
+        "binom_p": 0.222053
+      },
+      "d+short_core(dar/dal/dor/dain)": {
+        "minus_d_n": 14,
+        "plus_d_n": 5,
+        "total": 19,
+        "minus_d_pct": 73.68,
+        "binom_p": 0.063568
+      },
+      "daiin<->aiin": {
+        "minus_d_n": 1,
+        "plus_d_n": 1,
+        "total": 2,
+        "minus_d_pct": 50.0,
+        "binom_p": 1.0
+      },
+      "dy<->y": {
+        "minus_d_n": 0,
+        "plus_d_n": 1,
+        "total": 1,
+        "minus_d_pct": 0.0,
+        "binom_p": 1.0
+      },
+      "final_d_drop": {
+        "minus_d_n": 1,
+        "plus_d_n": 1,
+        "total": 2,
+        "minus_d_pct": 50.0,
+        "binom_p": 1.0
+      },
+      "other_initial_d": {
+        "minus_d_n": 8,
+        "plus_d_n": 1,
+        "total": 9,
+        "minus_d_pct": 88.89,
+        "binom_p": 0.039062
+      },
+      "other_medial_d": {
+        "minus_d_n": 5,
+        "plus_d_n": 5,
+        "total": 10,
+        "minus_d_pct": 50.0,
+        "binom_p": 1.0
+      }
+    },
+    "by_currier": {
+      "Currier_A": {
+        "minus_d_n": 9,
+        "plus_d_n": 7,
+        "minus_d_pct": 56.25,
+        "binom_p": 0.803619
+      },
+      "Currier_B": {
+        "minus_d_n": 45,
+        "plus_d_n": 24,
+        "minus_d_pct": 65.22,
+        "binom_p": 0.015432
+      }
+    },
+    "by_davis_scribe": {
+      "H1": {
+        "minus_d_n": 9,
+        "plus_d_n": 7,
+        "minus_d_pct": 56.25,
+        "binom_p": 0.803619
+      },
+      "H2": {
+        "minus_d_n": 25,
+        "plus_d_n": 11,
+        "minus_d_pct": 69.44,
+        "binom_p": 0.028817
+      },
+      "H3": {
+        "minus_d_n": 19,
+        "plus_d_n": 11,
+        "minus_d_pct": 63.33,
+        "binom_p": 0.200488
+      },
+      "H4": {
+        "minus_d_n": 1,
+        "plus_d_n": 0,
+        "minus_d_pct": 100.0,
+        "binom_p": 1.0
+      },
+      "H5": {
+        "minus_d_n": 0,
+        "plus_d_n": 0,
+        "minus_d_pct": 0.0,
+        "binom_p": 1.0
+      }
+    },
+    "top12_minus_d_pairs": [
+      [
+        "qokeedy->qokeey",
+        9
+      ],
+      [
+        "dar->ar",
+        8
+      ],
+      [
+        "dol->ol",
+        5
+      ],
+      [
+        "shedy->shey",
+        5
+      ],
+      [
+        "qokedy->qokey",
+        3
+      ],
+      [
+        "dchol->chol",
+        2
+      ],
+      [
+        "okedy->okey",
+        2
+      ],
+      [
+        "chdy->chy",
+        2
+      ],
+      [
+        "dair->air",
+        2
+      ],
+      [
+        "oteedy->oteey",
+        2
+      ],
+      [
+        "dody->ody",
+        1
+      ],
+      [
+        "chedy->chey",
+        1
+      ]
+    ],
+    "top12_plus_d_pairs": [
+      [
+        "qokeey->qokeedy",
+        9
+      ],
+      [
+        "qokey->qokedy",
+        3
+      ],
+      [
+        "ol->dol",
+        2
+      ],
+      [
+        "al->dal",
+        2
+      ],
+      [
+        "ain->dain",
+        1
+      ],
+      [
+        "chy->dchy",
+        1
+      ],
+      [
+        "chy->chdy",
+        1
+      ],
+      [
+        "shy->shdy",
+        1
+      ],
+      [
+        "aiin->daiin",
+        1
+      ],
+      [
+        "y->dy",
+        1
+      ],
+      [
+        "qoteey->qoteedy",
+        1
+      ],
+      [
+        "chcphy->chcphdy",
+        1
+      ]
+    ]
+  },
+  "marginal_line_position_gradient": {
+    "d_initial_mean_relpos": 0.5398,
+    "non_d_initial_mean_relpos": 0.4959,
+    "d_initial_10bin_spearman_rho": 0.6485,
+    "d_initial_10bin_spearman_p": 0.04254,
+    "d_any_mean_relpos": 0.5158,
+    "non_d_any_mean_relpos": 0.4922,
+    "d_any_10bin_spearman_rho": 0.5152,
+    "d_any_10bin_spearman_p": 0.127553,
+    "d_initial_rates_by_decile": [
+      0.132,
+      0.0543,
+      0.057,
+      0.0631,
+      0.0731,
+      0.0785,
+      0.0893,
+      0.0982,
+      0.1418,
+      0.1396
+    ]
+  },
+  "zl_it_consensus_audit": {
+    "unanimous_lines": {
+      "minus_d_n": 23,
+      "plus_d_n": 17,
+      "total": 40,
+      "minus_d_pct": 57.5,
+      "binom_p": 0.429591,
+      "by_position": {
+        "INITIAL": {
+          "minus_d": 7,
+          "plus_d": 4,
+          "minus_d_pct": 63.64,
+          "binom_p": 0.548828
+        },
+        "MEDIAL": {
+          "minus_d": 16,
+          "plus_d": 13,
+          "minus_d_pct": 55.17,
+          "binom_p": 0.711071
+        },
+        "FINAL": {
+          "minus_d": 0,
+          "plus_d": 0,
+          "minus_d_pct": 0.0,
+          "binom_p": 1.0
+        }
+      }
+    },
+    "pair_agreed_on_eqlen_lines": {
+      "minus_d_n": 32,
+      "plus_d_n": 18,
+      "total": 50,
+      "minus_d_pct": 64.0,
+      "binom_p": 0.064909,
+      "by_position": {
+        "INITIAL": {
+          "minus_d": 11,
+          "plus_d": 4,
+          "minus_d_pct": 73.33,
+          "binom_p": 0.118469
+        },
+        "MEDIAL": {
+          "minus_d": 20,
+          "plus_d": 14,
+          "minus_d_pct": 58.82,
+          "binom_p": 0.391528
+        },
+        "FINAL": {
+          "minus_d": 1,
+          "plus_d": 0,
+          "minus_d_pct": 100.0,
+          "binom_p": 1.0
+        }
+      }
+    },
+    "pair_disagreed_on_eqlen_lines": {
+      "minus_d_n": 3,
+      "plus_d_n": 2,
+      "total": 5,
+      "minus_d_pct": 60.0,
+      "binom_p": 1.0,
+      "by_position": {
+        "INITIAL": {
+          "minus_d": 3,
+          "plus_d": 0,
+          "minus_d_pct": 100.0,
+          "binom_p": 0.25
+        },
+        "MEDIAL": {
+          "minus_d": 0,
+          "plus_d": 2,
+          "minus_d_pct": 0.0,
+          "binom_p": 0.5
+        },
+        "FINAL": {
+          "minus_d": 0,
+          "plus_d": 0,
+          "minus_d_pct": 0.0,
+          "binom_p": 1.0
+        }
+      }
+    },
+    "it2a_full_prose_independent_check": {
+      "minus_d_n": 53,
+      "plus_d_n": 33,
+      "minus_d_pct": 61.63,
+      "binom_p": 0.039854,
+      "initial_minus_vs_plus": [
+        20,
+        11
+      ],
+      "medial_minus_vs_plus": [
+        32,
+        21
+      ]
+    }
+  },
+  "summary": {
+    "zl_full_minus_vs_plus_p": [
+      55,
+      31,
+      0.012673
+    ],
+    "zl_initial_minus_vs_plus_p": [
+      23,
+      8,
+      0.010674
+    ],
+    "zl_medial_minus_vs_plus_p": [
+      31,
+      22,
+      0.271679
+    ],
+    "zl_it_unanimous_lines_minus_vs_plus_p": [
+      23,
+      17,
+      0.429591
+    ],
+    "zl_it_pair_agreed_minus_vs_plus_p": [
+      32,
+      18,
+      0.064909
+    ],
+    "it2a_full_minus_vs_plus_p": [
+      53,
+      33,
+      0.039854
+    ],
+    "d_initial_line_gradient_rho_p": [
+      0.6485,
+      0.04254
+    ],
+    "verdict": "MINUS_D_DRIFT_DISSOLVES_OR_NON_SIGNIFICANT_ON_ZL_IT_CONSENSUS_MARGINAL_GRADIENT"
+  },
+  "historical_plaintext_words_claimed": 0
+}

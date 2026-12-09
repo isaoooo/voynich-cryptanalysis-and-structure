@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1165,
+  "n_experiments_indexed": 1168,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32088,6 +32088,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Full-Codex ZL == IT Unanimous Consensus Vocabulary Size, Hapax Legomena, Zipf Tail & Lev=1 Density Re-Audit",
       "headline": "Exp1165 (v15.254.0): Full-Codex Denoised Consensus (ZL == IT Unanimous Prose + Labels Corpus) — True Vocabulary Size, Hapax Legomena Rate, Zipf Tail & Lev=1",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1166,
+      "exp_id": "Exp1166",
+      "script": "src/exp1166_minimal_2param_hybrid_line_reset_7d_lag1_mixing_ratio.py",
+      "result_json": "results/exp1166_minimal_2param_hybrid_line_reset_7d_lag1_mixing_ratio.json",
+      "figure": "Fig. 375",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Minimal 2-Parameter Hybrid Line-Reset Mechanism (Local Self-Copy + K*=108 Single-Ring Step + Zipf Decay): Joint 7D Lag=1 Reproduction & Mixing Ratio Estimation",
+      "headline": "Exp1166 (v15.255.0): Minimal 2-Parameter Hybrid Generative Mechanism with Line-Wrap Reset & Zipf Frequency Decay — Joint 7D Lag=1 Fingerprint Reproduction & MS 408",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1167,
+      "exp_id": "Exp1167",
+      "script": "src/exp1167_d_indel_drift_position_collapse_and_zl_it_consensus_audit.py",
+      "result_json": "results/exp1167_d_indel_drift_position_collapse_and_zl_it_consensus_audit.json",
+      "figure": "Fig. 375",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Forensic Audit of -d/+d Residual Drift Candidate: Word-Internal Position, Collapse Families & ZL==IT Unanimous Consensus Reproduction",
+      "headline": "Exp1167 (v15.255.0): Forensic Audit of the Residual -d/+d Directional Drift Candidate (55 vs 31, p=0.0127) — Word-Internal Position, Collapse Structure",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1168,
+      "exp_id": "Exp1168",
+      "script": "src/exp1168_zl_it_unanimous_lines_lag1_delta_ring1_and_k108_coverage_audit.py",
+      "result_json": "results/exp1168_zl_it_unanimous_lines_lag1_delta_ring1_and_k108_coverage_audit.json",
+      "figure": "Fig. 375",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Noise-Free Structural Re-Audit on ZL == IT Unanimous Consensus Lines: Lag=1 Repetition, Line-Wrap Reset OR, delta_ring=1 Excess & K*=108 3-Ring Coverage Bounds",
+      "headline": "Exp1168 (v15.255.0): Denoised Structural Re-Audit on Full-Codex ZL == IT Unanimous Consensus Lines (1,614 Lines, 12,229 Tokens) — Lag=1 Repetition,",
       "fdr_tests": []
     }
   ]

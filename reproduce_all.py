@@ -1181,6 +1181,9 @@ from exp1162_clean31_residual21_3part_lev1_volvelle_and_pharma_lc4_context impor
 from exp1163_lev1_directional_asymmetry_and_comma_r2_spike_anatomy import run_exp1163
 from exp1164_timm_schinner_self_citation_vs_k108_single_ring_lag1_showdown import run_exp1164
 from exp1165_full_codex_zl_it_consensus_vocab_hapax_zipf_and_lev1_audit import run_exp1165
+from exp1166_minimal_2param_hybrid_line_reset_7d_lag1_mixing_ratio import run_exp1166
+from exp1167_d_indel_drift_position_collapse_and_zl_it_consensus_audit import run_exp1167
+from exp1168_zl_it_unanimous_lines_lag1_delta_ring1_and_k108_coverage_audit import run_exp1168
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2373,6 +2376,9 @@ def main():
     r1163 = run_exp1163()
     r1164 = run_exp1164()
     r1165 = run_exp1165()
+    r1166 = run_exp1166()
+    r1167 = run_exp1167()
+    r1168 = run_exp1168()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3757,6 +3763,12 @@ def main():
             "exp1164_ts_crosswrap_lev1_wrap_or": r1164["models_5seed_summary"]["M1_TimmSchinner_CrossWrap"]["within_line_vs_wrap_lev1_or"]["mean"],
             "exp1165_prose_token_agreement_pct": r1165["data_provenance"]["prose_token_agreement_pct"],
             "exp1165_size_matched_paleo_lev1_z": r1165["size_matched_raw_vs_consensus_prose"]["all_types_paleo_lev1_pct"]["z_score"],
+            "exp1166_best_hybrid_7d_dist": r1166["summary"]["best_confirm_7d_dist"],
+            "exp1166_w_ring_mle_from_d1_excess": r1166["summary"]["w_ring_mle_from_d1_excess"],
+            "exp1167_zl_initial_minus_d_pct": r1167["zl_full_within_line"]["by_position"]["INITIAL"]["minus_d_pct"],
+            "exp1167_it2a_independent_minus_d_p": r1167["zl_it_consensus_audit"]["it2a_full_prose_independent_check"]["binom_p"],
+            "exp1168_unanimous_delta_ring1_excess_pct": r1168["cohorts"]["zl_it_unanimous_lines"]["delta_ring_1_share_of_excess_pct"],
+            "exp1168_unanimous_k108_full_tok_cov_z": r1168["line_count_matched_raw_vs_unanimous"]["k108_full_tok_cov"]["z_vs_raw_matched"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
