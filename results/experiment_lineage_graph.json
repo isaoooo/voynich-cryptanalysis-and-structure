@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1177,
-  "n_edges": 1778,
+  "n_nodes": 1180,
+  "n_edges": 1782,
   "status_counts": {
     "refuted": 48,
-    "supported": 1025,
+    "supported": 1028,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1388,
+    "derived_from": 1392,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -40241,7 +40241,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1180",
+          "exp_num": 1180,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1177",
@@ -40266,6 +40272,98 @@
         {
           "exp_id": "Exp1173",
           "exp_num": 1173,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1178",
+          "exp_num": 1178,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1179",
+          "exp_num": 1179,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1180",
+          "exp_num": 1180,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1178",
+      "exp_num": 1178,
+      "title": "Direct Dissection of Gate C12 Interior Positional-Slot Syntax (W1..W_{L-2}) vs Real 15th-Century Latin (CREMMA & Alphita)",
+      "headline": "Exp1178 (v15.259.0): Direct Dissection of Gate C12 Interior Positional-Slot Syntax (z=+15.73) Strict W1..W_{L-2} Gradient, Slot-Locked Words/Affixes, Length-Scaling (Relative vs Absolute Index)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 379",
+      "script": "src/exp1178_c12_interior_positional_slot_syntax_vs_15c_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp1177",
+          "exp_num": 1177,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1179",
+      "exp_num": 1179,
+      "title": "Exhaustive Catalog of Gate C13 Supra-Domino Multi-Word Idioms (ZL==IT Priority) & Contrast vs 15th-Century Latin (CREMMA & Alphita)",
+      "headline": "Exp1179 (v15.259.0): Exhaustive Catalog of Gate C13 Supra-Domino Multi-Word Idioms (ZL == IT Unanimous Priority + Full Codex) & Structural Contrast vs Real 15th-Century",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 379",
+      "script": "src/exp1179_c13_supra_domino_idiom_catalog_and_15c_latin_formulaic.py",
+      "parents": [
+        {
+          "exp_id": "Exp1177",
+          "exp_num": 1177,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1180",
+      "exp_num": 1180,
+      "title": "Lexical, Morphological & Functional Dissection of Paragraph First Line P0 (C8 Hapax Spike + Zero d-Drop)",
+      "headline": "Exp1180 (v15.259.0): Lexical, Morphological & Functional Dissection of Paragraph First Line P0 (Gate C8 Hapax Spike + Exp1176 Zero d-Drop) — Header/Title vs Decorative Opening Line?",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 379",
+      "script": "src/exp1180_p0_paragraph_first_line_c8_hapax_gallows_and_function_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1176",
+          "exp_num": 1176,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1177",
+          "exp_num": 1177,
           "relation": "derived_from"
         }
       ],
@@ -56273,6 +56371,42 @@
       "target_num": 1176,
       "relation": "derived_from",
       "note": "Cited in Exp1176 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1176",
+      "target": "Exp1180",
+      "source_num": 1176,
+      "target_num": 1180,
+      "relation": "derived_from",
+      "note": "Cited in Exp1180 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1177",
+      "target": "Exp1178",
+      "source_num": 1177,
+      "target_num": 1178,
+      "relation": "derived_from",
+      "note": "Cited in Exp1178 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1177",
+      "target": "Exp1179",
+      "source_num": 1177,
+      "target_num": 1179,
+      "relation": "derived_from",
+      "note": "Cited in Exp1179 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1177",
+      "target": "Exp1180",
+      "source_num": 1177,
+      "target_num": 1180,
+      "relation": "derived_from",
+      "note": "Cited in Exp1180 docstring",
       "evidence_source": "docstring"
     }
   ]

@@ -32663,6 +32663,117 @@ def build_fig378_exp1175_1177(r1175: dict, r1176: dict, r1177: dict) -> str:
     return "\n".join(svg) + "\n"
 
 
+
+def build_fig379_exp1178_1180(r1178: dict, r1179: dict, r1180: dict) -> str:
+    """Fig. 379 (v15.259.0): 3-panel synthesis of Exp1178-Exp1180."""
+    W, H = 980, 410
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+        '<rect width="100%" height="100%" fill="#fafbfc"/>',
+        '<text x="490" y="28" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14.5" font-weight="bold" fill="#111827">Fig. 379 (v15.259.0): C12 Interior Slot Syntax, C13 Idioms &amp; P0 Opening-Line Dissection</text>',
+        '<text x="490" y="46" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.0" fill="#4b5563">Exp1178: R1 prefix z=+55.4 (5.9x rel-pos) | Exp1179: 158 interior idioms (96.6% Top-30) | Exp1180: P0 decorative (-0.27pp preview)</text>',
+    ]
+
+    # Panel A: Exp1178
+    ax, ay, aw, ah = 20, 62, 304, 326
+    svg.append(f'<rect x="{ax}" y="{ay}" width="{aw}" height="{ah}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{ax+12}" y="{ay+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#1e3a8a">A. Exp1178: C12 Strict Interior z</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">W1..W_{{L-2}} (L&gt;=5) positional chi2 z vs 15c Latin</text>')
+
+    s78 = r1178["summary"]
+    r1_z, r2_z, r3_z = s78["ring_z_R1_R2_R3"]
+    lat_z = s78["latin_15c_z_cremma_phys_sent_alphita_phys_entry"]
+    metrics_a = [
+        ("R1 Prefix Int.", r1_z, f"+{r1_z:.1f}", "#dc2626", 60.0),
+        ("MS408 Full", s78["ms408_full_interior_z_and_v"][0], f"+{s78['ms408_full_interior_z_and_v'][0]:.1f}", "#2563eb", 60.0),
+        ("R3 Suffix Int.", r3_z, f"+{r3_z:.1f}", "#ea580c", 60.0),
+        ("Alphita Entry", lat_z[3], f"+{lat_z[3]:.1f}", "#7c3aed", 60.0),
+        ("R2 Stem Int.", r2_z, f"+{r2_z:.1f}", "#059669", 60.0),
+        ("MS408 Unan.", s78["ms408_unanimous_interior_z_and_v"][0], f"+{s78['ms408_unanimous_interior_z_and_v'][0]:.1f}", "#0284c7", 60.0),
+        ("CREMMA Phys.", lat_z[0], f"+{lat_z[0]:.1f} (ns)", "#94a3b8", 60.0),
+    ]
+    bar_x = ax + 106
+    bar_max_w = 132
+    for i, (lbl, val, vtxt, col, denom) in enumerate(metrics_a):
+        y = ay + 56 + i * 33
+        bw = max(2.0, bar_max_w * min(val / denom, 1.0))
+        svg.append(f'<text x="{bar_x-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bar_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bar_x+bar_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">Odd/Even r={s78["word_catalog_sig_fdr_and_odd_even_r"][2]:.3f}; Short/Long r={s78["word_catalog_sig_fdr_and_odd_even_r"][3]:.3f}</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#1e40af">Rel-pos shift 0.103 vs Abs 0.602 (5.9x rel-slot lock)</text>')
+
+    # Panel B: Exp1179
+    bx, by, bw_box, bh = 338, 62, 304, 326
+    svg.append(f'<rect x="{bx}" y="{by}" width="{bw_box}" height="{bh}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{bx+12}" y="{by+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#065f46">B. Exp1179: C13 Idiom Coverage</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Non-repeat supra-domino pair share (%) &amp; Top-30</text>')
+
+    s79 = r1179["summary"]
+    ms_cov = s79["ms408_full_n_idioms_and_cov_pct"][1]
+    un_cov = s79["ms408_unan_n_idioms_and_cov_pct"][1]
+    cr_cov = s79["cremma_n_idioms_and_cov_pct"][1]
+    al_cov = s79["alphita_n_idioms_and_cov_pct"][1]
+    top30 = s79["any_top30_funcword_pct_ms_unan_cremma_alphita"]
+    metrics_b = [
+        ("Alphita (236)", al_cov, f"{al_cov:.2f}%", "#7c3aed", 12.0),
+        ("MS408 Full (158)", ms_cov, f"{ms_cov:.2f}%", "#2563eb", 12.0),
+        ("MS408 Unan (49)", un_cov, f"{un_cov:.2f}%", "#0284c7", 12.0),
+        ("CREMMA (126)", cr_cov, f"{cr_cov:.2f}%", "#64748b", 12.0),
+        ("MS408 Top30%", top30[0] / 8.333, f"{top30[0]:.1f}%", "#059669", 12.0),
+        ("CREMMA Top30%", top30[2] / 8.333, f"{top30[2]:.1f}%", "#ea580c", 12.0),
+        ("Alphita Top30%", top30[3] / 8.333, f"{top30[3]:.1f}%", "#d97706", 12.0),
+    ]
+    bx_bar = bx + 112
+    b_max_w = 128
+    for i, (lbl, val, vtxt, col, denom) in enumerate(metrics_b):
+        y = by + 56 + i * 33
+        bw = max(2.0, b_max_w * min(val / denom, 1.0))
+        svg.append(f'<text x="{bx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{b_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bx_bar+b_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">Interior enriched OR=1.83 (p=5.5e-19); W0 OR=0.50</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#b91c1c">P0 depleted OR=0.39; Top: s aiin, or aiin, chol daiin</text>')
+
+    # Panel C: Exp1180
+    cx, cy, cw, ch = 656, 62, 304, 326
+    svg.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{cx+12}" y="{cy+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#7c2d12">C. Exp1180: P0 Opening-Line Audit</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">4-zone hapax/p-f (%) &amp; own-para preview (pp)</text>')
+
+    s80 = r1180["summary"]
+    h4 = s80["full_hapax_P0W0_P0rest_BodyW0_BodyRest"]
+    pf = s80["pf_gallows_pct_P0W0_P0rest_Body"]
+    crem_d = r1180["latin_15c_benchmarks"]["CREMMA_Prose_Paragraphs"]["own_vs_other_para_sharing_P0_ALL"]["exact_delta_pp"]
+    alph_d = r1180["latin_15c_benchmarks"]["Alphita_Glossary_Entries"]["own_vs_other_para_sharing_P0_ALL"]["exact_delta_pp"]
+    ms_d = s80["own_vs_other_delta_pp_and_p_ALL_PF_NONPF"][0][0]
+    metrics_c = [
+        ("P0_W0 Hapax", h4[0], f"{h4[0]:.1f}%", "#dc2626", 60.0),
+        ("P0_rest Hapax", h4[1], f"{h4[1]:.1f}%", "#ea580c", 60.0),
+        ("Body_rest Hapax", h4[3], f"{h4[3]:.1f}%", "#64748b", 60.0),
+        ("P0_W0 p/f%", pf[0], f"{pf[0]:.1f}%", "#7c3aed", 60.0),
+        ("P0_rest p/f%", pf[1], f"{pf[1]:.1f}%", "#a855f7", 60.0),
+        ("CREMMA Prev.", crem_d * 4.0, f"+{crem_d:.1f}pp", "#059669", 60.0),
+        ("MS408 Prev.", max(0.0, ms_d * 4.0), f"{ms_d:+.2f}pp (ns)", "#94a3b8", 60.0),
+    ]
+    cx_bar = cx + 106
+    c_max_w = 128
+    for i, (lbl, val, vtxt, col, denom) in enumerate(metrics_c):
+        y = cy + 56 + i * 33
+        bw = max(2.0, c_max_w * min(val / denom, 1.0))
+        svg.append(f'<text x="{cx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{c_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{cx_bar+c_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">p/f-&gt;k/t/strip hits 75.8% body vocab (23.7% own)</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#b91c1c">Alphita +{alph_d:.1f}pp (p=4e-22) vs MS408 -0.27pp (ns)</text>')
+
+    svg.append('</svg>')
+    return "\n".join(svg) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -33829,6 +33940,9 @@ def generate_figures() -> list[Path]:
     r1175 = json.loads((RESULTS_DIR / "exp1175_scribe_h2_balneo_q13_outlier_and_reset_dissection.json").read_text(encoding="utf-8"))
     r1176 = json.loads((RESULTS_DIR / "exp1176_d_prefix_drop_clause_boundary_and_paragraph_position_audit.json").read_text(encoding="utf-8"))
     r1177 = json.loads((RESULTS_DIR / "exp1177_c4_dialect_split_19gate_and_fp8_holdout_diagnostic.json").read_text(encoding="utf-8"))
+    r1178 = json.loads((RESULTS_DIR / "exp1178_c12_interior_positional_slot_syntax_vs_15c_latin.json").read_text(encoding="utf-8"))
+    r1179 = json.loads((RESULTS_DIR / "exp1179_c13_supra_domino_idiom_catalog_and_15c_latin_formulaic.json").read_text(encoding="utf-8"))
+    r1180 = json.loads((RESULTS_DIR / "exp1180_p0_paragraph_first_line_c8_hapax_gallows_and_function_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -34209,6 +34323,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig376_exp1169_1171_boundary_hybrid_h2_ddrop_ink_and_currier_ab_split.svg", build_fig376_exp1169_1171(r1169, r1170, r1171)),
         (FIGURES_DIR / "fig377_exp1172_1174_wrap_7of7_closure_dialect_split_and_all_r1_prefixes.svg", build_fig377_exp1172_1174(r1172, r1173, r1174)),
         (FIGURES_DIR / "fig378_exp1175_1177_h2_outlier_d_drop_context_and_19gate_fp8_holdout.svg", build_fig378_exp1175_1177(r1175, r1176, r1177)),
+        (FIGURES_DIR / "fig379_exp1178_1180_c12_interior_c13_idioms_and_p0_function.svg", build_fig379_exp1178_1180(r1178, r1179, r1180)),
     ]
     written = []
     for path, content in outputs:

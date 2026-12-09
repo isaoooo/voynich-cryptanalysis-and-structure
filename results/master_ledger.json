@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1177,
+  "n_experiments_indexed": 1180,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32283,6 +32283,56 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Single-Pass Zero-Tuning External Holdout Audit of C4+DialectSplit on BENCHMARK.md 19-Gate & FP8",
       "headline": "Exp1177 (v15.258.0): Single-Pass, Zero-Tuning External Holdout Audit of C4+DialectSplit on BENCHMARK.md (19-Gate + 14D Mahalanobis + 6D) & FP8 + Minimal DFA.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1178,
+      "exp_id": "Exp1178",
+      "script": "src/exp1178_c12_interior_positional_slot_syntax_vs_15c_latin.py",
+      "result_json": "results/exp1178_c12_interior_positional_slot_syntax_vs_15c_latin.json",
+      "figure": "Fig. 379",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Direct Dissection of Gate C12 Interior Positional-Slot Syntax (W1..W_{L-2}) vs Real 15th-Century Latin (CREMMA & Alphita)",
+      "headline": "Exp1178 (v15.259.0): Direct Dissection of Gate C12 Interior Positional-Slot Syntax (z=+15.73) Strict W1..W_{L-2} Gradient, Slot-Locked Words/Affixes, Length-Scaling (Relative vs Absolute Index)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1179,
+      "exp_id": "Exp1179",
+      "script": "src/exp1179_c13_supra_domino_idiom_catalog_and_15c_latin_formulaic.py",
+      "result_json": "results/exp1179_c13_supra_domino_idiom_catalog_and_15c_latin_formulaic.json",
+      "figure": "Fig. 379",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Exhaustive Catalog of Gate C13 Supra-Domino Multi-Word Idioms (ZL==IT Priority) & Contrast vs 15th-Century Latin (CREMMA & Alphita)",
+      "headline": "Exp1179 (v15.259.0): Exhaustive Catalog of Gate C13 Supra-Domino Multi-Word Idioms (ZL == IT Unanimous Priority + Full Codex) & Structural Contrast vs Real 15th-Century",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1180,
+      "exp_id": "Exp1180",
+      "script": "src/exp1180_p0_paragraph_first_line_c8_hapax_gallows_and_function_audit.py",
+      "result_json": "results/exp1180_p0_paragraph_first_line_c8_hapax_gallows_and_function_audit.json",
+      "figure": "Fig. 379",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Lexical, Morphological & Functional Dissection of Paragraph First Line P0 (C8 Hapax Spike + Zero d-Drop)",
+      "headline": "Exp1180 (v15.259.0): Lexical, Morphological & Functional Dissection of Paragraph First Line P0 (Gate C8 Hapax Spike + Exp1176 Zero d-Drop) — Header/Title vs Decorative Opening Line?",
       "fdr_tests": []
     }
   ]

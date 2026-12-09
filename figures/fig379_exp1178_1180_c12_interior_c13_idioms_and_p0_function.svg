@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 410" width="980" height="410">
+<rect width="100%" height="100%" fill="#fafbfc"/>
+<text x="490" y="28" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14.5" font-weight="bold" fill="#111827">Fig. 379 (v15.259.0): C12 Interior Slot Syntax, C13 Idioms &amp; P0 Opening-Line Dissection</text>
+<text x="490" y="46" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.0" fill="#4b5563">Exp1178: R1 prefix z=+55.4 (5.9x rel-pos) | Exp1179: 158 interior idioms (96.6% Top-30) | Exp1180: P0 decorative (-0.27pp preview)</text>
+<rect x="20" y="62" width="304" height="326" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<text x="32" y="84" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#1e3a8a">A. Exp1178: C12 Strict Interior z</text>
+<text x="32" y="99" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">W1..W_{L-2} (L&gt;=5) positional chi2 z vs 15c Latin</text>
+<text x="120" y="130" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">R1 Prefix Int.</text>
+<rect x="126" y="118" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="118" width="122.0" height="15" rx="3" fill="#dc2626"/>
+<text x="263" y="130" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">+55.4</text>
+<text x="120" y="163" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">MS408 Full</text>
+<rect x="126" y="151" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="151" width="43.5" height="15" rx="3" fill="#2563eb"/>
+<text x="263" y="163" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">+19.8</text>
+<text x="120" y="196" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">R3 Suffix Int.</text>
+<rect x="126" y="184" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="184" width="30.1" height="15" rx="3" fill="#ea580c"/>
+<text x="263" y="196" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">+13.7</text>
+<text x="120" y="229" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Alphita Entry</text>
+<rect x="126" y="217" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="217" width="27.7" height="15" rx="3" fill="#7c3aed"/>
+<text x="263" y="229" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">+12.6</text>
+<text x="120" y="262" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">R2 Stem Int.</text>
+<rect x="126" y="250" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="250" width="21.0" height="15" rx="3" fill="#059669"/>
+<text x="263" y="262" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">+9.5</text>
+<text x="120" y="295" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">MS408 Unan.</text>
+<rect x="126" y="283" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="283" width="14.3" height="15" rx="3" fill="#0284c7"/>
+<text x="263" y="295" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">+6.5</text>
+<text x="120" y="328" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">CREMMA Phys.</text>
+<rect x="126" y="316" width="132" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="126" y="316" width="3.5" height="15" rx="3" fill="#94a3b8"/>
+<text x="263" y="328" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">+1.6 (ns)</text>
+<text x="32" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">Odd/Even r=0.499; Short/Long r=0.530</text>
+<text x="32" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#1e40af">Rel-pos shift 0.103 vs Abs 0.602 (5.9x rel-slot lock)</text>
+<rect x="338" y="62" width="304" height="326" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<text x="350" y="84" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#065f46">B. Exp1179: C13 Idiom Coverage</text>
+<text x="350" y="99" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Non-repeat supra-domino pair share (%) &amp; Top-30</text>
+<text x="444" y="130" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Alphita (236)</text>
+<rect x="450" y="118" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="450" y="118" width="110.5" height="15" rx="3" fill="#7c3aed"/>
+<text x="583" y="130" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">10.36%</text>
+<text x="444" y="163" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">MS408 Full (158)</text>
+<rect x="450" y="151" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="450" y="151" width="50.2" height="15" rx="3" fill="#2563eb"/>
+<text x="583" y="163" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">4.70%</text>
+<text x="444" y="196" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">MS408 Unan (49)</text>
+<rect x="450" y="184" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="450" y="184" width="28.4" height="15" rx="3" fill="#0284c7"/>
+<text x="583" y="196" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">2.67%</text>
+<text x="444" y="229" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">CREMMA (126)</text>
+<rect x="450" y="217" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="450" y="217" width="24.0" height="15" rx="3" fill="#64748b"/>
+<text x="583" y="229" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">2.25%</text>
+<text x="444" y="262" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">MS408 Top30%</text>
+<rect x="450" y="250" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="450" y="250" width="123.6" height="15" rx="3" fill="#059669"/>
+<text x="583" y="262" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">96.5%</text>
+<text x="444" y="295" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">CREMMA Top30%</text>
+<rect x="450" y="283" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="450" y="283" width="110.0" height="15" rx="3" fill="#ea580c"/>
+<text x="583" y="295" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">86.0%</text>
+<text x="444" y="328" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Alphita Top30%</text>
+<rect x="450" y="316" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="450" y="316" width="104.9" height="15" rx="3" fill="#d97706"/>
+<text x="583" y="328" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">81.9%</text>
+<text x="350" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">Interior enriched OR=1.83 (p=5.5e-19); W0 OR=0.50</text>
+<text x="350" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#b91c1c">P0 depleted OR=0.39; Top: s aiin, or aiin, chol daiin</text>
+<rect x="656" y="62" width="304" height="326" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<text x="668" y="84" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#7c2d12">C. Exp1180: P0 Opening-Line Audit</text>
+<text x="668" y="99" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">4-zone hapax/p-f (%) &amp; own-para preview (pp)</text>
+<text x="756" y="130" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">P0_W0 Hapax</text>
+<rect x="762" y="118" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="118" width="105.5" height="15" rx="3" fill="#dc2626"/>
+<text x="895" y="130" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">49.5%</text>
+<text x="756" y="163" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">P0_rest Hapax</text>
+<rect x="762" y="151" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="151" width="48.1" height="15" rx="3" fill="#ea580c"/>
+<text x="895" y="163" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">22.5%</text>
+<text x="756" y="196" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Body_rest Hapax</text>
+<rect x="762" y="184" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="184" width="23.2" height="15" rx="3" fill="#64748b"/>
+<text x="895" y="196" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">10.9%</text>
+<text x="756" y="229" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">P0_W0 p/f%</text>
+<rect x="762" y="217" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="217" width="95.1" height="15" rx="3" fill="#7c3aed"/>
+<text x="895" y="229" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">44.6%</text>
+<text x="756" y="262" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">P0_rest p/f%</text>
+<rect x="762" y="250" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="250" width="47.0" height="15" rx="3" fill="#a855f7"/>
+<text x="895" y="262" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">22.0%</text>
+<text x="756" y="295" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">CREMMA Prev.</text>
+<rect x="762" y="283" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="283" width="87.9" height="15" rx="3" fill="#059669"/>
+<text x="895" y="295" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">+10.3pp</text>
+<text x="756" y="328" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">MS408 Prev.</text>
+<rect x="762" y="316" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="762" y="316" width="2.0" height="15" rx="3" fill="#94a3b8"/>
+<text x="895" y="328" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">-0.27pp (ns)</text>
+<text x="668" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">p/f-&gt;k/t/strip hits 75.8% body vocab (23.7% own)</text>
+<text x="668" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#b91c1c">Alphita +5.7pp (p=4e-22) vs MS408 -0.27pp (ns)</text>
+</svg>

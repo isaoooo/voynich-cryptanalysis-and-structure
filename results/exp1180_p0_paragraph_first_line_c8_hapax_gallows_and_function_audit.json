@@ -1,0 +1,386 @@
+{
+  "experiment": "Exp1180",
+  "title": "Lexical, Morphological & Functional Dissection of Paragraph First Line P0 (C8 Hapax Spike + Zero d-Drop)",
+  "data_provenance": {
+    "source_files": [
+      "data/ZL3b-n.txt",
+      "data/transcriptions/IT2a-n.txt",
+      "CREMMA-Medieval-LAT",
+      "Alphita"
+    ],
+    "n_ms408_paragraphs": 285
+  },
+  "zones_full_zl": {
+    "P0_W0": {
+      "n_tokens": 285,
+      "mean_len": 6.067,
+      "hapax_pct": 49.47,
+      "long_ge7_pct": 42.81,
+      "pf_gallows_pct": 44.56,
+      "pf_initial_pct": 39.65,
+      "kt_gallows_pct": 48.42,
+      "any_gallows_pct": 87.72,
+      "outside_k108_pct": 69.82,
+      "zl_it_exact_match_pct": 48.42
+    },
+    "P0_W1_END": {
+      "n_tokens": 2037,
+      "mean_len": 5.142,
+      "hapax_pct": 22.53,
+      "long_ge7_pct": 22.93,
+      "pf_gallows_pct": 22.04,
+      "pf_initial_pct": 2.55,
+      "kt_gallows_pct": 32.25,
+      "any_gallows_pct": 52.97,
+      "outside_k108_pct": 29.46,
+      "zl_it_exact_match_pct": 51.84
+    },
+    "BODY_W0": {
+      "n_tokens": 3843,
+      "mean_len": 5.343,
+      "hapax_pct": 20.01,
+      "long_ge7_pct": 23.78,
+      "pf_gallows_pct": 8.09,
+      "pf_initial_pct": 7.57,
+      "kt_gallows_pct": 40.41,
+      "any_gallows_pct": 47.65,
+      "outside_k108_pct": 31.28,
+      "zl_it_exact_match_pct": 58.11
+    },
+    "BODY_W1_END": {
+      "n_tokens": 28163,
+      "mean_len": 4.882,
+      "hapax_pct": 10.88,
+      "long_ge7_pct": 16.7,
+      "pf_gallows_pct": 3.3,
+      "pf_initial_pct": 0.6,
+      "kt_gallows_pct": 46.39,
+      "any_gallows_pct": 49.53,
+      "outside_k108_pct": 15.82,
+      "zl_it_exact_match_pct": 55.7
+    },
+    "P0_ALL": {
+      "n_tokens": 2322,
+      "mean_len": 5.256,
+      "hapax_pct": 25.84,
+      "long_ge7_pct": 25.37,
+      "pf_gallows_pct": 24.81,
+      "pf_initial_pct": 7.11,
+      "kt_gallows_pct": 34.24,
+      "any_gallows_pct": 57.24,
+      "outside_k108_pct": 34.41,
+      "zl_it_exact_match_pct": 51.42
+    },
+    "BODY_ALL": {
+      "n_tokens": 32006,
+      "mean_len": 4.938,
+      "hapax_pct": 11.98,
+      "long_ge7_pct": 17.55,
+      "pf_gallows_pct": 3.87,
+      "pf_initial_pct": 1.44,
+      "kt_gallows_pct": 45.67,
+      "any_gallows_pct": 49.31,
+      "outside_k108_pct": 17.67,
+      "zl_it_exact_match_pct": 55.99
+    }
+  },
+  "zones_unanimous_zl_it": {
+    "P0_W0": {
+      "n_tokens": 87,
+      "mean_len": 6.184,
+      "hapax_pct": 59.77,
+      "long_ge7_pct": 43.68,
+      "pf_gallows_pct": 35.63,
+      "pf_initial_pct": 32.18,
+      "kt_gallows_pct": 59.77,
+      "any_gallows_pct": 91.95,
+      "outside_k108_pct": 68.97
+    },
+    "P0_W1_END": {
+      "n_tokens": 557,
+      "mean_len": 5.273,
+      "hapax_pct": 30.16,
+      "long_ge7_pct": 23.88,
+      "pf_gallows_pct": 22.8,
+      "pf_initial_pct": 2.51,
+      "kt_gallows_pct": 34.29,
+      "any_gallows_pct": 56.55,
+      "outside_k108_pct": 28.01
+    },
+    "BODY_W0": {
+      "n_tokens": 1527,
+      "mean_len": 5.46,
+      "hapax_pct": 26.39,
+      "long_ge7_pct": 25.02,
+      "pf_gallows_pct": 7.6,
+      "pf_initial_pct": 7.01,
+      "kt_gallows_pct": 41.91,
+      "any_gallows_pct": 48.66,
+      "outside_k108_pct": 29.6
+    },
+    "BODY_W1_END": {
+      "n_tokens": 10058,
+      "mean_len": 5.055,
+      "hapax_pct": 14.25,
+      "long_ge7_pct": 17.87,
+      "pf_gallows_pct": 3.11,
+      "pf_initial_pct": 0.63,
+      "kt_gallows_pct": 49.18,
+      "any_gallows_pct": 52.17,
+      "outside_k108_pct": 14.58
+    },
+    "P0_ALL": {
+      "n_tokens": 644,
+      "mean_len": 5.396,
+      "hapax_pct": 34.16,
+      "long_ge7_pct": 26.55,
+      "pf_gallows_pct": 24.53,
+      "pf_initial_pct": 6.52,
+      "kt_gallows_pct": 37.73,
+      "any_gallows_pct": 61.34,
+      "outside_k108_pct": 33.54
+    },
+    "BODY_ALL": {
+      "n_tokens": 11585,
+      "mean_len": 5.108,
+      "hapax_pct": 15.85,
+      "long_ge7_pct": 18.81,
+      "pf_gallows_pct": 3.7,
+      "pf_initial_pct": 1.47,
+      "kt_gallows_pct": 48.23,
+      "any_gallows_pct": 51.7,
+      "outside_k108_pct": 16.56
+    }
+  },
+  "cohort_p0_vs_body": {
+    "Currier_A": {
+      "p0_w0_hapax_pct": 52.82,
+      "p0_all_hapax_pct": 26.11,
+      "body_all_hapax_pct": 13.48,
+      "p0_all_pf_pct": 25.34,
+      "body_all_pf_pct": 2.28
+    },
+    "Currier_B": {
+      "p0_w0_hapax_pct": 48.65,
+      "p0_all_hapax_pct": 25.25,
+      "body_all_hapax_pct": 11.24,
+      "p0_all_pf_pct": 25.66,
+      "body_all_pf_pct": 4.62
+    },
+    "H1": {
+      "p0_w0_hapax_pct": 53.24,
+      "p0_all_hapax_pct": 25.65,
+      "body_all_hapax_pct": 13.08,
+      "p0_all_pf_pct": 24.87,
+      "body_all_pf_pct": 2.13
+    },
+    "H2": {
+      "p0_w0_hapax_pct": 46.58,
+      "p0_all_hapax_pct": 22.46,
+      "body_all_hapax_pct": 8.63,
+      "p0_all_pf_pct": 24.43,
+      "body_all_pf_pct": 3.49
+    },
+    "H3": {
+      "p0_w0_hapax_pct": 44.12,
+      "p0_all_hapax_pct": 29.46,
+      "body_all_hapax_pct": 13.57,
+      "p0_all_pf_pct": 26.49,
+      "body_all_pf_pct": 5.57
+    },
+    "Sec_B": {
+      "p0_w0_hapax_pct": 39.47,
+      "p0_all_hapax_pct": 17.16,
+      "body_all_hapax_pct": 7.77,
+      "p0_all_pf_pct": 17.82,
+      "body_all_pf_pct": 2.62
+    },
+    "Sec_H": {
+      "p0_w0_hapax_pct": 54.55,
+      "p0_all_hapax_pct": 27.32,
+      "body_all_hapax_pct": 12.62,
+      "p0_all_pf_pct": 29.0,
+      "body_all_pf_pct": 2.91
+    },
+    "Sec_P": {
+      "p0_w0_hapax_pct": 47.22,
+      "p0_all_hapax_pct": 25.15,
+      "body_all_hapax_pct": 11.49,
+      "p0_all_pf_pct": 20.76,
+      "body_all_pf_pct": 0.92
+    },
+    "Sec_S": {
+      "p0_w0_hapax_pct": 53.57,
+      "p0_all_hapax_pct": 29.17,
+      "body_all_hapax_pct": 13.76,
+      "p0_all_pf_pct": 24.65,
+      "body_all_pf_pct": 5.61
+    }
+  },
+  "own_vs_other_paragraph_sharing": {
+    "P0_ALL": {
+      "n_paragraphs": 101,
+      "own_body_exact_stem_pct": 11.25,
+      "other_para_same_folio_exact_stem_pct": 11.52,
+      "exact_delta_pp": -0.27,
+      "exact_wilcoxon_p_greater": 0.5173,
+      "own_body_lev1_stem_pct": 49.56,
+      "other_para_same_folio_lev1_stem_pct": 51.11,
+      "lev1_delta_pp": -1.55,
+      "lev1_wilcoxon_p_greater": 0.6263
+    },
+    "P0_W0": {
+      "n_paragraphs": 78,
+      "own_body_exact_stem_pct": 6.41,
+      "other_para_same_folio_exact_stem_pct": 6.62,
+      "exact_delta_pp": -0.21,
+      "exact_wilcoxon_p_greater": 0.5117,
+      "own_body_lev1_stem_pct": 25.64,
+      "other_para_same_folio_lev1_stem_pct": 32.05,
+      "lev1_delta_pp": -6.41,
+      "lev1_wilcoxon_p_greater": 0.8772
+    },
+    "P0_PF_GALLOWS": {
+      "n_paragraphs": 66,
+      "own_body_exact_stem_pct": 4.8,
+      "other_para_same_folio_exact_stem_pct": 4.37,
+      "exact_delta_pp": 0.43,
+      "exact_wilcoxon_p_greater": 0.4971,
+      "own_body_lev1_stem_pct": 34.24,
+      "other_para_same_folio_lev1_stem_pct": 31.33,
+      "lev1_delta_pp": 2.91,
+      "lev1_wilcoxon_p_greater": 0.3056
+    },
+    "P0_NON_PF_NORMAL": {
+      "n_paragraphs": 97,
+      "own_body_exact_stem_pct": 13.92,
+      "other_para_same_folio_exact_stem_pct": 12.93,
+      "exact_delta_pp": 0.99,
+      "exact_wilcoxon_p_greater": 0.2896,
+      "own_body_lev1_stem_pct": 56.87,
+      "other_para_same_folio_lev1_stem_pct": 57.15,
+      "lev1_delta_pp": -0.28,
+      "lev1_wilcoxon_p_greater": 0.5364
+    }
+  },
+  "pf_gallows_stripping_audit": {
+    "n_p0_pf_tokens": 570,
+    "raw_hit_own_body_pct": 2.81,
+    "kt_or_strip_hit_own_body_pct": 23.68,
+    "kt_or_strip_hit_any_body_pct": 75.79
+  },
+  "latin_15c_benchmarks": {
+    "CREMMA_Prose_Paragraphs": {
+      "n_multi_line_paras": 182,
+      "p0_w0_hapax_pct": 45.05,
+      "p0_all_hapax_pct": 33.92,
+      "body_hapax_pct": 30.41,
+      "p0_w0_minus_body_hapax_pp": 14.64,
+      "p0_all_minus_body_hapax_pp": 3.5,
+      "p0_mean_len_vs_body": [
+        5.129,
+        4.912
+      ],
+      "own_vs_other_para_sharing_P0_ALL": {
+        "n_paragraphs": 182,
+        "own_body_exact_stem_pct": 31.82,
+        "other_para_same_folio_exact_stem_pct": 21.52,
+        "exact_delta_pp": 10.3,
+        "exact_wilcoxon_p_greater": 8.53e-11,
+        "own_body_lev1_stem_pct": 49.82,
+        "other_para_same_folio_lev1_stem_pct": 39.28,
+        "lev1_delta_pp": 10.53,
+        "lev1_wilcoxon_p_greater": 2.443e-09
+      },
+      "own_vs_other_para_sharing_P0_W0": {
+        "n_paragraphs": 182,
+        "own_body_exact_stem_pct": 25.82,
+        "other_para_same_folio_exact_stem_pct": 17.31,
+        "exact_delta_pp": 8.52,
+        "exact_wilcoxon_p_greater": 0.000943,
+        "own_body_lev1_stem_pct": 40.11,
+        "other_para_same_folio_lev1_stem_pct": 34.34,
+        "lev1_delta_pp": 5.77,
+        "lev1_wilcoxon_p_greater": 0.02791
+      }
+    },
+    "Alphita_Glossary_Entries": {
+      "n_multi_line_paras": 1014,
+      "p0_w0_hapax_pct": 40.83,
+      "p0_all_hapax_pct": 27.17,
+      "body_hapax_pct": 27.0,
+      "p0_w0_minus_body_hapax_pp": 13.83,
+      "p0_all_minus_body_hapax_pp": 0.18,
+      "p0_mean_len_vs_body": [
+        5.405,
+        5.325
+      ],
+      "own_vs_other_para_sharing_P0_ALL": {
+        "n_paragraphs": 1014,
+        "own_body_exact_stem_pct": 13.63,
+        "other_para_same_folio_exact_stem_pct": 7.91,
+        "exact_delta_pp": 5.72,
+        "exact_wilcoxon_p_greater": 4.265e-22,
+        "own_body_lev1_stem_pct": 21.24,
+        "other_para_same_folio_lev1_stem_pct": 13.96,
+        "lev1_delta_pp": 7.28,
+        "lev1_wilcoxon_p_greater": 3.419e-25
+      },
+      "own_vs_other_para_sharing_P0_W0": {
+        "n_paragraphs": 1014,
+        "own_body_exact_stem_pct": 13.81,
+        "other_para_same_folio_exact_stem_pct": 5.65,
+        "exact_delta_pp": 8.16,
+        "exact_wilcoxon_p_greater": 3.184e-14,
+        "own_body_lev1_stem_pct": 21.3,
+        "other_para_same_folio_lev1_stem_pct": 10.76,
+        "lev1_delta_pp": 10.54,
+        "lev1_wilcoxon_p_greater": 8.462e-15
+      }
+    }
+  },
+  "summary": {
+    "full_hapax_P0W0_P0rest_BodyW0_BodyRest": [
+      49.47,
+      22.53,
+      20.01,
+      10.88
+    ],
+    "unanimous_hapax_P0W0_P0rest_BodyW0_BodyRest": [
+      59.77,
+      30.16,
+      26.39,
+      14.25
+    ],
+    "zl_it_match_pct_P0W0_P0rest_Body": [
+      48.42,
+      51.84,
+      55.99
+    ],
+    "pf_gallows_pct_P0W0_P0rest_Body": [
+      44.56,
+      22.04,
+      3.87
+    ],
+    "own_vs_other_delta_pp_and_p_ALL_PF_NONPF": [
+      [
+        -0.27,
+        0.5173
+      ],
+      [
+        0.43,
+        0.4971
+      ],
+      [
+        0.99,
+        0.2896
+      ]
+    ],
+    "latin_p0w0_minus_body_hapax_cremma_vs_alphita": [
+      14.64,
+      13.83
+    ],
+    "verdict": "DECORATIVE_OPENING_LINE_WITHOUT_OWN_PARAGRAPH_PREVIEW"
+  },
+  "historical_plaintext_words_claimed": 0
+}
