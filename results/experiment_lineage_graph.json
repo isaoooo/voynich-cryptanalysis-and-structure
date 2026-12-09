@@ -1,16 +1,16 @@
 {
-  "version": "15.68.0",
+  "version": "15.236.0",
   "is_dag_verified": true,
-  "n_nodes": 1108,
-  "n_edges": 1669,
+  "n_nodes": 1111,
+  "n_edges": 1679,
   "status_counts": {
     "refuted": 48,
-    "supported": 956,
+    "supported": 959,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1285,
+    "derived_from": 1295,
     "refutes": 25,
     "synthesizes": 294,
     "narrows": 65
@@ -10788,6 +10788,11 @@
           "exp_id": "Exp328",
           "exp_num": 328,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1109",
+          "exp_num": 1109,
+          "relation": "derived_from"
         }
       ]
     },
@@ -10995,6 +11000,11 @@
           "exp_id": "Exp359",
           "exp_num": 359,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1109",
+          "exp_num": 1109,
+          "relation": "derived_from"
         }
       ]
     },
@@ -12155,6 +12165,11 @@
         {
           "exp_id": "Exp363",
           "exp_num": 363,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1110",
+          "exp_num": 1110,
           "relation": "derived_from"
         }
       ]
@@ -14876,6 +14891,11 @@
         {
           "exp_id": "Exp747",
           "exp_num": 747,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1109",
+          "exp_num": 1109,
           "relation": "derived_from"
         }
       ]
@@ -30879,6 +30899,11 @@
           "exp_id": "Exp909",
           "exp_num": 909,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1110",
+          "exp_num": 1110,
+          "relation": "derived_from"
         }
       ]
     },
@@ -31553,6 +31578,11 @@
         {
           "exp_id": "Exp982",
           "exp_num": 982,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1110",
+          "exp_num": 1110,
           "relation": "derived_from"
         }
       ]
@@ -36984,6 +37014,11 @@
           "exp_id": "Exp1086",
           "exp_num": 1086,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1109",
+          "exp_num": 1109,
+          "relation": "derived_from"
         }
       ]
     },
@@ -37480,6 +37515,11 @@
           "exp_id": "Exp1102",
           "exp_num": 1102,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1111",
+          "exp_num": 1111,
+          "relation": "derived_from"
         }
       ]
     },
@@ -37841,7 +37881,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1111",
+          "exp_num": 1111,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1108",
@@ -37861,6 +37907,118 @@
         {
           "exp_id": "Exp1090",
           "exp_num": 1090,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1109",
+      "exp_num": 1109,
+      "title": "Herbal-A Scribe-1 Sole Visual Hits (Exp323/328 & Exp446/451/468) Under Exp1081 Raw Ink 3D, Left-18 PC1, and 4-Page Bifolium Fixed Effects",
+      "headline": "Exp1109: Resolving Contradiction #1 — Do MS 408's Sole Surviving Botanical Visual Hits (Exp323/328: vertical_paint_centroid & root_to_canopy_ratio vs Arch1/Arch2 & RF:t/G:t/RF:h/P:ch",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "figure": "Fig. 356",
+      "script": "src/exp1109_herbalA_exp323_328_446_ink_and_bifolium_confound_closure.py",
+      "parents": [
+        {
+          "exp_id": "Exp323",
+          "exp_num": 323,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp328",
+          "exp_num": 328,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp446",
+          "exp_num": 446,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1081",
+          "exp_num": 1081,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1110",
+      "exp_num": 1110,
+      "title": "Resolving Exp362/363 (No Hidden 6th Layer) vs Exp905/926/929 (Q20 Pure Atomic Rare Stem Leaf Sharing) via Direct 200x 5-Dial Swap & Cell Anatomy",
+      "headline": "Exp1110: Resolving the Core Contradiction Between Exp362/363 (\"No Hidden 6th Layer Beneath 5-Dial (P|G|V|RF|S)\") and Exp905/926/929 (\"Stars Q20 Pure Atomic Rare Stems Share 2.60x–4.59x",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "figure": "Fig. 356",
+      "script": "src/exp1110_five_dial_swap_vs_q20_pure_atomic_rare_stems_closure.py",
+      "parents": [
+        {
+          "exp_id": "Exp362",
+          "exp_num": 362,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp905",
+          "exp_num": 905,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp926",
+          "exp_num": 926,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1111",
+          "exp_num": 1111,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1111",
+      "exp_num": 1111,
+      "title": "Reversible (>=95%) Plaintext Entropy Ceiling H_max on 7 Hard Fingerprints & Candidate 8th Discriminating Fingerprint (Low-Entropy Records vs Non-Linguistic Generators vs MS 408)",
+      "headline": "Exp1111: Final Internal-Statistics Phase Transition — Exact Reversible (>=95%) Plaintext Entropy Ceiling H_max for 7/7 Hard Fingerprints & Candidate 8th Discriminating Fingerprint",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 356",
+      "script": "src/exp1111_reversible_hmax_phase_transition_and_eighth_fingerprint.py",
+      "parents": [
+        {
+          "exp_id": "Exp1095",
+          "exp_num": 1095,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1107",
+          "exp_num": 1107,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1110",
+          "exp_num": 1110,
           "relation": "derived_from"
         }
       ],
@@ -42270,6 +42428,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp323",
+      "target": "Exp1109",
+      "source_num": 323,
+      "target_num": 1109,
+      "relation": "derived_from",
+      "note": "Cited in Exp1109 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp325",
       "target": "Exp329",
       "source_num": 325,
@@ -42402,6 +42569,15 @@
       "target_num": 359,
       "relation": "synthesizes",
       "note": "Cited in Exp359 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp328",
+      "target": "Exp1109",
+      "source_num": 328,
+      "target_num": 1109,
+      "relation": "derived_from",
+      "note": "Cited in Exp1109 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -42879,6 +43055,15 @@
       "target_num": 363,
       "relation": "derived_from",
       "note": "Cited in Exp363 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp362",
+      "target": "Exp1110",
+      "source_num": 362,
+      "target_num": 1110,
+      "relation": "derived_from",
+      "note": "Cited in Exp1110 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -43851,6 +44036,15 @@
       "target_num": 747,
       "relation": "derived_from",
       "note": "Cited in Exp747 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp446",
+      "target": "Exp1109",
+      "source_num": 446,
+      "target_num": 1109,
+      "relation": "derived_from",
+      "note": "Cited in Exp1109 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -50217,6 +50411,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp905",
+      "target": "Exp1110",
+      "source_num": 905,
+      "target_num": 1110,
+      "relation": "derived_from",
+      "note": "Cited in Exp1110 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp907",
       "target": "Exp910",
       "source_num": 907,
@@ -50467,6 +50670,15 @@
       "relation": "derived_from",
       "note": "Cited in Exp982 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp926",
+      "target": "Exp1110",
+      "source_num": 926,
+      "target_num": 1110,
+      "relation": "derived_from",
+      "note": "[Contradiction #2 Closure: 5-Dial (P|G|V|RF|S) Swap vs Stars Q20 Pure Atomic Rare Stems] Reconciling Exp362/363 vs Exp905/926/929 on Q20 (25 folios, 292 paras, 11,586 tokens): under 200x within-5-dial random swap, All-Tokens shows excess above 5-dial (Rare_Lev2+ 2.36x vs 1.60x z=+4.49 p=0.005; Rare_Lev3+ 4.51x vs 1.93x z=+4.73 p=0.005; Pure_Atomic_Rare 4.08x vs 2.35x z=+3.49 p=0.010), BUT restricting strictly to multi-word swappable 5-dial cells (cell_size>=2) collapses Pure_Atomic_Rare to NULL (1.91x vs 1.68x, 75.1% retained by 5-dial, z=+0.41 p=0.343) and Rare_Lev2+ to NULL (z=+1.81 p=0.055), while ONLY Rare_Lev3+ (n=8 events, 7 stems) survives (4.32x vs 1.89x z=+3.83 p=0.010). Anatomy: 72.7% (8/11) of Pure_Atomic_Rare leaf-shared events span >=2 distinct 5-dial cells",
+      "evidence_source": "curated"
     },
     {
       "source": "Exp928",
@@ -52611,6 +52823,15 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1081",
+      "target": "Exp1109",
+      "source_num": 1081,
+      "target_num": 1109,
+      "relation": "derived_from",
+      "note": "[Contradiction #1 Closure: Herbal-A Visual Hits vs Exp1081 Ink 3D + Left-18 PC1 + 4p Bifolium FE] Across n=87 Scribe-1 Herbal-A folios (8 quires, 23 bifolia, 100% OCR-verified raw 150dpi images), vert_centroid & root_to_canopy correlate with ink_luminance_drop (r=+0.367/+0.355) and Left18_PC1 (r=-0.335/-0.286) while green_foliage is orthogonal (p>=0.52). Under full T3b control (Bifolium FE + Ink3D + L18 + Layout, 2,000x within-bifolium perm): Arch1 vs vert_centroid (+0.287 p=0.0225) & root_to_canopy (+0.312 p=0.0100) and w0 S:ol vs green_foliage (-0.254 p=0.0345 vs medial NULL -0.094 p=0.458) survive; Arch2 attenuates to NULL (p=0.082/0.168); Exp328 44-pair BH-FDR perm yields 0/44 across all tiers (P:ch collapses under Ink3D+L18, RF:t/G:t collapse under Bifolium FE, only RF:h survives T3b asym q=0.0205)",
+      "evidence_source": "curated"
+    },
+    {
       "source": "Exp1082",
       "target": "Exp1090",
       "source_num": 1082,
@@ -52800,6 +53021,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1095",
+      "target": "Exp1111",
+      "source_num": 1095,
+      "target_num": 1111,
+      "relation": "derived_from",
+      "note": "Cited in Exp1111 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1096",
       "target": "Exp1099",
       "source_num": 1096,
@@ -52888,6 +53118,24 @@
       "relation": "derived_from",
       "note": "[Conditional Stem Capacity H(Stem|L18,R18,Slot), Coupled-Table Encoders & Low-Entropy Structured Records] In MS408 Q20 (N=10,291), conditioning on (L18,R18,Slot) cuts stem entropy from 6.579 bits to H_plugin=2.306 / H_MM=2.443 bits (5-fold OOS CE 4.774; Full @P 2.630 / MM 2.761 / OOS 4.635), leaving <=4.8 bits/word residual payload. Coupled-table attested-word encoders (Opt3a FrameFirst & Opt3b StemFirst) across 4 languages still score 0/8 on 7/7 (Opt3a max 5/7 with 43-52% collision & h2~2.10; Opt3b max 4/7 with h2=2.07-2.23). Among low-entropy records, Tangtou Gejue real corpus fails (2/7, h2=2.06) while H<=5.4b structured benchmarks (Apothecary Dosage 4/7 h2=1.82 FP5 PASS; Ephemeris 4/7 h2=1.79; Computus 3/7 h2=1.79) enter MS408's h2<=1.85 zone",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1107",
+      "target": "Exp1111",
+      "source_num": 1107,
+      "target_num": 1111,
+      "relation": "derived_from",
+      "note": "[Internal-Statistics Phase Capstone: Reversible H_max Phase Transition & 8th Fingerprint (FP8)] Under Opt3b_StemFirst_Coupled (Dec=100%) on Q20 11-leaf template, sweeping H_in=1.90..7.48 bits pins the exact reversible h2<=1.85 phase transition at H_max~4.80b (h2=1.84 at 4.80b -> 1.89 at 5.68b, 0/7 sweep points reach 7/7). In Part 2, BOTH low-entropy structured records (Computus 6/7 [PPPPPPF] h2=1.83) AND zero-plaintext non-linguistic generators (NonLing_Hier_Leaf_Attested_Volvelle 6/7 [PPPPFPP] h2=1.93) hit 6/7. Candidate FP8 decisively separates MS 408 (Heaps beta=0.797, Hapax=68.6%, Atomic=2.565x) from ALL 6/7 survivors: low-entropy benchmarks collapse to beta=0.487-0.571 / Hapax=19.2-24.8% (-44 to -49 pp), and non-linguistic generators fall short at beta=0.686-0.698 / Hapax=41.4-45.0% (-24 to -27 pp) / Atomic=1.21-1.24x",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1110",
+      "target": "Exp1111",
+      "source_num": 1110,
+      "target_num": 1111,
+      "relation": "derived_from",
+      "note": "Cited in Exp1111 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

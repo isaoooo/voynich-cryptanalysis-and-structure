@@ -30828,6 +30828,10 @@ def build_fig355_exp1106_1108(r1106: dict, r1107: dict, r1108: dict) -> str:
     return (FIGURES_DIR / "fig355_exp1106_1108_linebreak_3layer_coupled_capacity_and_q13_ln_spatial.svg").read_text(encoding="utf-8")
 
 
+def build_fig356_exp1109_1111(r1109: dict, r1110: dict, r1111: dict) -> str:
+    return (FIGURES_DIR / "fig356_exp1109_1111_visual_ink_bifolium_5dial_atomic_and_hmax_fp8.svg").read_text(encoding="utf-8")
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31925,6 +31929,9 @@ def generate_figures() -> list[Path]:
     r1106 = json.loads((RESULTS_DIR / "exp1106_mid_paragraph_linebreak_3layer_autonomous_unit_audit.json").read_text(encoding="utf-8"))
     r1107 = json.loads((RESULTS_DIR / "exp1107_conditional_stem_capacity_coupled_encoder_and_low_entropy_records.json").read_text(encoding="utf-8"))
     r1108 = json.loads((RESULTS_DIR / "exp1108_balneo_q13_raw_image_ln_spatial_bands_and_local_echo.json").read_text(encoding="utf-8"))
+    r1109 = json.loads((RESULTS_DIR / "exp1109_herbalA_exp323_328_446_ink_and_bifolium_confound_closure.json").read_text(encoding="utf-8"))
+    r1110 = json.loads((RESULTS_DIR / "exp1110_five_dial_swap_vs_q20_pure_atomic_rare_stems_closure.json").read_text(encoding="utf-8"))
+    r1111 = json.loads((RESULTS_DIR / "exp1111_reversible_hmax_phase_transition_and_eighth_fingerprint.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -32282,6 +32289,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig353_exp1100_1102_gap_hypotheses_pure_consonant_and_reversible_encoder_wall.svg", build_fig353_exp1100_1102(r1100, r1101, r1102)),
         (FIGURES_DIR / "fig354_exp1103_1105_layout_gradient_lzls_closure_and_4lang_codebook_proof.svg", build_fig354_exp1103_1105(r1103, r1104, r1105)),
         (FIGURES_DIR / "fig355_exp1106_1108_linebreak_3layer_coupled_capacity_and_q13_ln_spatial.svg", build_fig355_exp1106_1108(r1106, r1107, r1108)),
+        (FIGURES_DIR / "fig356_exp1109_1111_visual_ink_bifolium_5dial_atomic_and_hmax_fp8.svg", build_fig356_exp1109_1111(r1109, r1110, r1111)),
     ]
     written = []
     for path, content in outputs:

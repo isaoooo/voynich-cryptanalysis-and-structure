@@ -1,0 +1,713 @@
+{
+  "experiment": "Exp1110",
+  "title": "Resolving Exp362/363 (No Hidden 6th Layer) vs Exp905/926/929 (Q20 Pure Atomic Rare Stem Leaf Sharing) via Direct 200x 5-Dial Swap & Cell Anatomy",
+  "reconciliation_context": {
+    "q20_total_tokens": 11586,
+    "q20_multi_word_5dial_cell_token_pct": 71.03,
+    "q20_top50_token_pct": 75.0,
+    "q20_rare_lev2plus_token_pct": 11.35,
+    "q20_pure_atomic_rare_token_pct": 4.73
+  },
+  "part1a_all_tokens_5dial_swap_200x": {
+    "Rare_Lev2plus": {
+      "n_rare_types_in_q20": 905,
+      "obs": {
+        "n_folios": 25,
+        "n_same_pairs": 1624,
+        "same": 0.007529,
+        "cross": 0.003195,
+        "ratio": 2.3567
+      },
+      "swap_200x_ratio_mean": 1.6027,
+      "swap_200x_ratio_std": 0.1679,
+      "swap_200x_same_mean": 0.005782,
+      "excess_ratio_obs_minus_swap": 0.754,
+      "excess_retention_by_5dial_pct": 44.43,
+      "z_obs_vs_swap": 4.49,
+      "p_emp_obs_gt_swap": 0.00498
+    },
+    "Rare_Lev3plus": {
+      "n_rare_types_in_q20": 487,
+      "obs": {
+        "n_folios": 25,
+        "n_same_pairs": 1117,
+        "same": 0.004373,
+        "cross": 0.000971,
+        "ratio": 4.5048
+      },
+      "swap_200x_ratio_mean": 1.9293,
+      "swap_200x_ratio_std": 0.5441,
+      "swap_200x_same_mean": 0.003598,
+      "excess_ratio_obs_minus_swap": 2.5755,
+      "excess_retention_by_5dial_pct": 26.52,
+      "z_obs_vs_swap": 4.73,
+      "p_emp_obs_gt_swap": 0.00498
+    },
+    "Pure_Atomic_Rare": {
+      "n_rare_types_in_q20": 451,
+      "obs": {
+        "n_folios": 25,
+        "n_same_pairs": 1184,
+        "same": 0.007585,
+        "cross": 0.001859,
+        "ratio": 4.081
+      },
+      "swap_200x_ratio_mean": 2.3471,
+      "swap_200x_ratio_std": 0.4962,
+      "swap_200x_same_mean": 0.00614,
+      "excess_ratio_obs_minus_swap": 1.7339,
+      "excess_retention_by_5dial_pct": 43.72,
+      "z_obs_vs_swap": 3.49,
+      "p_emp_obs_gt_swap": 0.00995
+    }
+  },
+  "part1b_strict_multiword_cell_only_5dial_swap_200x": {
+    "Rare_Lev2plus": {
+      "obs": {
+        "n_folios": 25,
+        "n_same_pairs": 1369,
+        "same": 0.006582,
+        "cross": 0.003679,
+        "ratio": 1.7889
+      },
+      "swap_200x_ratio_mean": 1.3858,
+      "swap_200x_ratio_std": 0.2226,
+      "swap_200x_same_mean": 0.006548,
+      "excess_ratio_obs_minus_swap": 0.4031,
+      "excess_retention_by_5dial_pct": 48.91,
+      "z_obs_vs_swap": 1.81,
+      "p_emp_obs_gt_swap": 0.05473
+    },
+    "Rare_Lev3plus": {
+      "obs": {
+        "n_folios": 25,
+        "n_same_pairs": 734,
+        "same": 0.006257,
+        "cross": 0.001448,
+        "ratio": 4.3204
+      },
+      "swap_200x_ratio_mean": 1.8901,
+      "swap_200x_ratio_std": 0.6351,
+      "swap_200x_same_mean": 0.00715,
+      "excess_ratio_obs_minus_swap": 2.4303,
+      "excess_retention_by_5dial_pct": 26.81,
+      "z_obs_vs_swap": 3.83,
+      "p_emp_obs_gt_swap": 0.00995
+    },
+    "Pure_Atomic_Rare": {
+      "obs": {
+        "n_folios": 25,
+        "n_same_pairs": 615,
+        "same": 0.007344,
+        "cross": 0.003855,
+        "ratio": 1.9053
+      },
+      "swap_200x_ratio_mean": 1.68,
+      "swap_200x_ratio_std": 0.5551,
+      "swap_200x_same_mean": 0.009662,
+      "excess_ratio_obs_minus_swap": 0.2253,
+      "excess_retention_by_5dial_pct": 75.12,
+      "z_obs_vs_swap": 0.41,
+      "p_emp_obs_gt_swap": 0.34328
+    }
+  },
+  "part2_leaf_shared_stem_5dial_cell_anatomy": {
+    "Rare_Lev2plus": {
+      "n_leaf_shared_events": 59,
+      "n_unique_shared_stems": 33,
+      "events_spanning_ge2_5dial_cells": 49,
+      "events_spanning_ge2_5dial_cells_pct": 83.05,
+      "events_locked_to_1_5dial_cell": 10,
+      "events_with_ge2_surface_words": 49,
+      "events_with_ge2_surface_words_pct": 83.05,
+      "total_shared_tokens": 135,
+      "multi_word_cell_tokens": 94,
+      "multi_word_cell_tokens_pct": 69.63,
+      "singleton_cell_tokens": 41,
+      "singleton_cell_tokens_pct": 30.37,
+      "sample_events": [
+        {
+          "folio": "f103r",
+          "stem": "pched",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 1,
+          "n_distinct_5dial_cells": 1,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "pchedal"
+          ],
+          "dial_cells": [
+            "P:p|G:p|V:e|RF:c|S:al"
+          ]
+        },
+        {
+          "folio": "f103r",
+          "stem": "lot",
+          "n_paras": 4,
+          "n_tokens": 4,
+          "n_distinct_surface_words": 3,
+          "n_distinct_5dial_cells": 3,
+          "n_multi_word_cell_tokens": 0,
+          "n_singleton_cell_tokens": 4,
+          "surface_words": [
+            "lotar",
+            "lotor",
+            "loty"
+          ],
+          "dial_cells": [
+            "P:NONE|G:t|V:o|RF:o|S:y",
+            "P:NONE|G:t|V:o|RF:t|S:ar",
+            "P:NONE|G:t|V:o|RF:t|S:or"
+          ]
+        },
+        {
+          "folio": "f103v",
+          "stem": "lkees",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "lkees",
+            "olkeeshy"
+          ],
+          "dial_cells": [
+            "P:NONE|G:k|V:e|RF:s|S:s",
+            "P:o|G:k|V:e|RF:s|S:y"
+          ]
+        },
+        {
+          "folio": "f104r",
+          "stem": "ctheo",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "octheody",
+            "qoctheody"
+          ],
+          "dial_cells": [
+            "P:o|G:t|V:e|RF:e|S:ody",
+            "P:qo|G:t|V:e|RF:e|S:ody"
+          ]
+        },
+        {
+          "folio": "f104r",
+          "stem": "lkeec",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "olkeechey",
+            "olkeechy"
+          ],
+          "dial_cells": [
+            "P:o|G:k|V:e|RF:c|S:y",
+            "P:o|G:k|V:e|RF:h|S:ey"
+          ]
+        },
+        {
+          "folio": "f104r",
+          "stem": "tsheod",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "qotsheod",
+            "tsheodl"
+          ],
+          "dial_cells": [
+            "P:qo|G:t|V:e|RF:c|S:NONE",
+            "P:t|G:t|V:e|RF:c|S:l"
+          ]
+        },
+        {
+          "folio": "f104v",
+          "stem": "eeda",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 1,
+          "n_singleton_cell_tokens": 1,
+          "surface_words": [
+            "oeedaiin",
+            "qoeeda"
+          ],
+          "dial_cells": [
+            "P:o|G:NONE|V:e|RF:c|S:aiin",
+            "P:qo|G:NONE|V:e|RF:a|S:NONE"
+          ]
+        },
+        {
+          "folio": "f104v",
+          "stem": "tched",
+          "n_paras": 3,
+          "n_tokens": 3,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 3,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "qotched",
+            "qotchedar"
+          ],
+          "dial_cells": [
+            "P:qo|G:t|V:e|RF:c|S:NONE",
+            "P:qo|G:t|V:e|RF:c|S:ar"
+          ]
+        },
+        {
+          "folio": "f104v",
+          "stem": "cheo",
+          "n_paras": 3,
+          "n_tokens": 3,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 3,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "scheo",
+            "ycheo"
+          ],
+          "dial_cells": [
+            "P:NONE|G:NONE|V:e|RF:o|S:NONE",
+            "P:y|G:NONE|V:e|RF:o|S:NONE"
+          ]
+        },
+        {
+          "folio": "f104v",
+          "stem": "cheeo",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "dcheeoy",
+            "otcheeo"
+          ],
+          "dial_cells": [
+            "P:d|G:NONE|V:e|RF:o|S:y",
+            "P:o|G:t|V:e|RF:o|S:NONE"
+          ]
+        },
+        {
+          "folio": "f105r",
+          "stem": "iin",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 1,
+          "n_distinct_5dial_cells": 1,
+          "n_multi_word_cell_tokens": 0,
+          "n_singleton_cell_tokens": 2,
+          "surface_words": [
+            "daiindy"
+          ],
+          "dial_cells": [
+            "P:d|G:NONE|V:a|RF:n|S:dy"
+          ]
+        },
+        {
+          "folio": "f105v",
+          "stem": "pcheda",
+          "n_paras": 3,
+          "n_tokens": 3,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 1,
+          "n_singleton_cell_tokens": 2,
+          "surface_words": [
+            "opchedaiin",
+            "pchedaiin"
+          ],
+          "dial_cells": [
+            "P:o|G:p|V:e|RF:c|S:aiin",
+            "P:p|G:p|V:e|RF:c|S:aiin"
+          ]
+        }
+      ]
+    },
+    "Rare_Lev3plus": {
+      "n_leaf_shared_events": 8,
+      "n_unique_shared_stems": 7,
+      "events_spanning_ge2_5dial_cells": 5,
+      "events_spanning_ge2_5dial_cells_pct": 62.5,
+      "events_locked_to_1_5dial_cell": 3,
+      "events_with_ge2_surface_words": 5,
+      "events_with_ge2_surface_words_pct": 62.5,
+      "total_shared_tokens": 19,
+      "multi_word_cell_tokens": 16,
+      "multi_word_cell_tokens_pct": 84.21,
+      "singleton_cell_tokens": 3,
+      "singleton_cell_tokens_pct": 15.79,
+      "sample_events": [
+        {
+          "folio": "f104r",
+          "stem": "ctheo",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "octheody",
+            "qoctheody"
+          ],
+          "dial_cells": [
+            "P:o|G:t|V:e|RF:e|S:ody",
+            "P:qo|G:t|V:e|RF:e|S:ody"
+          ]
+        },
+        {
+          "folio": "f104r",
+          "stem": "tsheod",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "qotsheod",
+            "tsheodl"
+          ],
+          "dial_cells": [
+            "P:qo|G:t|V:e|RF:c|S:NONE",
+            "P:t|G:t|V:e|RF:c|S:l"
+          ]
+        },
+        {
+          "folio": "f105v",
+          "stem": "pcheda",
+          "n_paras": 3,
+          "n_tokens": 3,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 1,
+          "n_singleton_cell_tokens": 2,
+          "surface_words": [
+            "opchedaiin",
+            "pchedaiin"
+          ],
+          "dial_cells": [
+            "P:o|G:p|V:e|RF:c|S:aiin",
+            "P:p|G:p|V:e|RF:c|S:aiin"
+          ]
+        },
+        {
+          "folio": "f108v",
+          "stem": "pcheda",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 1,
+          "n_singleton_cell_tokens": 1,
+          "surface_words": [
+            "opchedaiin",
+            "pchedaiin"
+          ],
+          "dial_cells": [
+            "P:o|G:p|V:e|RF:c|S:aiin",
+            "P:p|G:p|V:e|RF:c|S:aiin"
+          ]
+        },
+        {
+          "folio": "f113v",
+          "stem": "pola",
+          "n_paras": 4,
+          "n_tokens": 4,
+          "n_distinct_surface_words": 1,
+          "n_distinct_5dial_cells": 1,
+          "n_multi_word_cell_tokens": 4,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "polaiin"
+          ],
+          "dial_cells": [
+            "P:p|G:p|V:o|RF:f|S:aiin"
+          ]
+        },
+        {
+          "folio": "f114r",
+          "stem": "pcheos",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 1,
+          "n_distinct_5dial_cells": 1,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "pcheos"
+          ],
+          "dial_cells": [
+            "P:p|G:p|V:e|RF:s|S:s"
+          ]
+        },
+        {
+          "folio": "f114r",
+          "stem": "cheod",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "dcheod",
+            "ycheod"
+          ],
+          "dial_cells": [
+            "P:d|G:NONE|V:e|RF:c|S:NONE",
+            "P:y|G:NONE|V:e|RF:c|S:NONE"
+          ]
+        },
+        {
+          "folio": "f115v",
+          "stem": "rodam",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 1,
+          "n_distinct_5dial_cells": 1,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "rodam"
+          ],
+          "dial_cells": [
+            "P:NONE|G:NONE|V:o|RF:c|S:am"
+          ]
+        }
+      ]
+    },
+    "Pure_Atomic_Rare": {
+      "n_leaf_shared_events": 11,
+      "n_unique_shared_stems": 9,
+      "events_spanning_ge2_5dial_cells": 8,
+      "events_spanning_ge2_5dial_cells_pct": 72.73,
+      "events_locked_to_1_5dial_cell": 3,
+      "events_with_ge2_surface_words": 8,
+      "events_with_ge2_surface_words_pct": 72.73,
+      "total_shared_tokens": 27,
+      "multi_word_cell_tokens": 17,
+      "multi_word_cell_tokens_pct": 62.96,
+      "singleton_cell_tokens": 10,
+      "singleton_cell_tokens_pct": 37.04,
+      "sample_events": [
+        {
+          "folio": "f103r",
+          "stem": "lot",
+          "n_paras": 4,
+          "n_tokens": 4,
+          "n_distinct_surface_words": 3,
+          "n_distinct_5dial_cells": 3,
+          "n_multi_word_cell_tokens": 0,
+          "n_singleton_cell_tokens": 4,
+          "surface_words": [
+            "lotar",
+            "lotor",
+            "loty"
+          ],
+          "dial_cells": [
+            "P:NONE|G:t|V:o|RF:o|S:y",
+            "P:NONE|G:t|V:o|RF:t|S:ar",
+            "P:NONE|G:t|V:o|RF:t|S:or"
+          ]
+        },
+        {
+          "folio": "f104r",
+          "stem": "lkeec",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "olkeechey",
+            "olkeechy"
+          ],
+          "dial_cells": [
+            "P:o|G:k|V:e|RF:c|S:y",
+            "P:o|G:k|V:e|RF:h|S:ey"
+          ]
+        },
+        {
+          "folio": "f105r",
+          "stem": "iin",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 1,
+          "n_distinct_5dial_cells": 1,
+          "n_multi_word_cell_tokens": 0,
+          "n_singleton_cell_tokens": 2,
+          "surface_words": [
+            "daiindy"
+          ],
+          "dial_cells": [
+            "P:d|G:NONE|V:a|RF:n|S:dy"
+          ]
+        },
+        {
+          "folio": "f106r",
+          "stem": "iir",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "aiiry",
+            "daiiral"
+          ],
+          "dial_cells": [
+            "P:NONE|G:NONE|V:a|RF:f|S:ry",
+            "P:d|G:NONE|V:a|RF:f|S:al"
+          ]
+        },
+        {
+          "folio": "f107r",
+          "stem": "iin",
+          "n_paras": 3,
+          "n_tokens": 3,
+          "n_distinct_surface_words": 3,
+          "n_distinct_5dial_cells": 3,
+          "n_multi_word_cell_tokens": 1,
+          "n_singleton_cell_tokens": 2,
+          "surface_words": [
+            "aiinal",
+            "daiinar",
+            "oiinal"
+          ],
+          "dial_cells": [
+            "P:NONE|G:NONE|V:a|RF:n|S:al",
+            "P:d|G:NONE|V:a|RF:n|S:ar",
+            "P:o|G:NONE|V:o|RF:n|S:al"
+          ]
+        },
+        {
+          "folio": "f107r",
+          "stem": "paic",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 1,
+          "n_singleton_cell_tokens": 1,
+          "surface_words": [
+            "opaichy",
+            "paichy"
+          ],
+          "dial_cells": [
+            "P:o|G:p|V:o|RF:c|S:y",
+            "P:p|G:p|V:a|RF:c|S:y"
+          ]
+        },
+        {
+          "folio": "f108r",
+          "stem": "polch",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 1,
+          "n_singleton_cell_tokens": 1,
+          "surface_words": [
+            "polchal",
+            "polchedy"
+          ],
+          "dial_cells": [
+            "P:p|G:p|V:o|RF:h|S:al",
+            "P:p|G:p|V:o|RF:h|S:edy"
+          ]
+        },
+        {
+          "folio": "f111v",
+          "stem": "pol",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 1,
+          "n_distinct_5dial_cells": 1,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "polar"
+          ],
+          "dial_cells": [
+            "P:p|G:p|V:o|RF:f|S:ar"
+          ]
+        },
+        {
+          "folio": "f112v",
+          "stem": "pol",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "polor",
+            "poly"
+          ],
+          "dial_cells": [
+            "P:p|G:p|V:o|RF:f|S:ly",
+            "P:p|G:p|V:o|RF:f|S:or"
+          ]
+        },
+        {
+          "folio": "f113v",
+          "stem": "pola",
+          "n_paras": 4,
+          "n_tokens": 4,
+          "n_distinct_surface_words": 1,
+          "n_distinct_5dial_cells": 1,
+          "n_multi_word_cell_tokens": 4,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "polaiin"
+          ],
+          "dial_cells": [
+            "P:p|G:p|V:o|RF:f|S:aiin"
+          ]
+        },
+        {
+          "folio": "f58r",
+          "stem": "iral",
+          "n_paras": 2,
+          "n_tokens": 2,
+          "n_distinct_surface_words": 2,
+          "n_distinct_5dial_cells": 2,
+          "n_multi_word_cell_tokens": 2,
+          "n_singleton_cell_tokens": 0,
+          "surface_words": [
+            "airaldy",
+            "airaly"
+          ],
+          "dial_cells": [
+            "P:NONE|G:NONE|V:a|RF:f|S:dy",
+            "P:NONE|G:NONE|V:a|RF:f|S:ly"
+          ]
+        }
+      ]
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

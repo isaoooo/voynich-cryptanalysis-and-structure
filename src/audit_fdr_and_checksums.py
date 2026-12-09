@@ -976,6 +976,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1106 = load("exp1106_mid_paragraph_linebreak_3layer_autonomous_unit_audit.json")
     r1107 = load("exp1107_conditional_stem_capacity_coupled_encoder_and_low_entropy_records.json")
     r1108 = load("exp1108_balneo_q13_raw_image_ln_spatial_bands_and_local_echo.json")
+    r1109 = load("exp1109_herbalA_exp323_328_446_ink_and_bifolium_confound_closure.json")
+    r1110 = load("exp1110_five_dial_swap_vs_q20_pure_atomic_rare_stems_closure.json")
+    r1111 = load("exp1111_reversible_hmax_phase_transition_and_eighth_fingerprint.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2895,6 +2898,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1108_balneo_q13_ln_green_hi_vs_lo_noae_jsd_null", "null_control", float(r1108["part2_visual_band_and_green_audit"]["within_folio_jsd_perm"]["GreenHigh_vs_Low_NoAE"]["p"])),
         ("exp1108_balneo_q13_ln_nearest_para_raw_echo_null", "null_control", float(r1108["part3_local_prose_echo"]["Raw_Word"]["p_freq_matched_nearest"])),
         ("exp1108_balneo_q13_ln_nearest_para_noae_echo_null", "null_control", float(r1108["part3_local_prose_echo"]["NoAE_Skeleton"]["p_freq_matched_nearest"])),
+        ("exp1109_herbalA_arch1_vert_centroid_t3b_bifolium_ink_l18", "positive_claim", float(r1109["part1_exp323_archetypes_4pairs"]["Arch1_vs_vert_centroid"]["T3b_BifoliumFE_Ink3D_L18"]["p_perm"])),
+        ("exp1109_herbalA_arch1_root_canopy_t3b_bifolium_ink_l18", "positive_claim", float(r1109["part1_exp323_archetypes_4pairs"]["Arch1_vs_root_to_canopy"]["T3b_BifoliumFE_Ink3D_L18"]["p_perm"])),
+        ("exp1109_herbalA_arch2_vert_centroid_t3b_attenuated_null", "null_control", float(r1109["part1_exp323_archetypes_4pairs"]["Arch2_vs_vert_centroid"]["T3b_BifoliumFE_Ink3D_L18"]["p_perm"])),
+        ("exp1109_herbalA_w0_sol_green_foliage_t3b_bifolium_ink_l18", "positive_claim", float(r1109["part3_exp446_w0_sol_vs_green_foliage"]["w0_S_ol_vs_green_foliage"]["T3b_BifoliumFE_Ink3D_L18"]["p_perm"])),
+        ("exp1109_herbalA_medial_sol_green_foliage_t3b_null", "null_control", float(r1109["part3_exp446_w0_sol_vs_green_foliage"]["medial_S_ol_vs_green_foliage_ctrl"]["T3b_BifoliumFE_Ink3D_L18"]["p_perm"])),
+        ("exp1110_q20_pure_atomic_rare_all_toks_vs_5dial_swap", "positive_claim", float(r1110["part1a_all_tokens_5dial_swap_200x"]["Pure_Atomic_Rare"]["p_emp_obs_gt_swap"])),
+        ("exp1110_q20_pure_atomic_rare_multiword_cell_null", "null_control", float(r1110["part1b_strict_multiword_cell_only_5dial_swap_200x"]["Pure_Atomic_Rare"]["p_emp_obs_gt_swap"])),
+        ("exp1110_q20_rare_lev3plus_multiword_cell_vs_5dial_swap", "positive_claim", float(r1110["part1b_strict_multiword_cell_only_5dial_swap_200x"]["Rare_Lev3plus"]["p_emp_obs_gt_swap"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

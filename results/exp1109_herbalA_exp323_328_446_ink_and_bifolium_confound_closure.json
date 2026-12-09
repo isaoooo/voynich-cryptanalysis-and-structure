@@ -1,0 +1,572 @@
+{
+  "experiment": "Exp1109",
+  "title": "Herbal-A Scribe-1 Sole Visual Hits (Exp323/328 & Exp446/451/468) Under Exp1081 Raw Ink 3D, Left-18 PC1, and 4-Page Bifolium Fixed Effects",
+  "cohort": {
+    "n_folios": 87,
+    "n_quires": 8,
+    "n_bifolia_total": 23,
+    "n_bifolia_ge2_pages": 23,
+    "n_folios_in_ge2_bifolia": 87
+  },
+  "diagnostic_visual_vs_ink3d_and_l18_within_quire": {
+    "vertical_paint_centroid": {
+      "ink_luminance_drop": {
+        "r_wq": 0.3667,
+        "p_wq": 0.00048
+      },
+      "ink_warmth_rb": {
+        "r_wq": -0.2213,
+        "p_wq": 0.03942
+      },
+      "ink_hue_rg": {
+        "r_wq": -0.1734,
+        "p_wq": 0.10816
+      },
+      "Left18_PC1": {
+        "r_wq": -0.335,
+        "p_wq": 0.00152
+      }
+    },
+    "root_to_canopy_ratio": {
+      "ink_luminance_drop": {
+        "r_wq": 0.3553,
+        "p_wq": 0.00073
+      },
+      "ink_warmth_rb": {
+        "r_wq": -0.2099,
+        "p_wq": 0.05099
+      },
+      "ink_hue_rg": {
+        "r_wq": -0.1212,
+        "p_wq": 0.26352
+      },
+      "Left18_PC1": {
+        "r_wq": -0.2859,
+        "p_wq": 0.00726
+      }
+    },
+    "green_foliage_pct": {
+      "ink_luminance_drop": {
+        "r_wq": 0.0584,
+        "p_wq": 0.59127
+      },
+      "ink_warmth_rb": {
+        "r_wq": -0.1018,
+        "p_wq": 0.34823
+      },
+      "ink_hue_rg": {
+        "r_wq": -0.0195,
+        "p_wq": 0.85742
+      },
+      "Left18_PC1": {
+        "r_wq": -0.0697,
+        "p_wq": 0.52118
+      }
+    }
+  },
+  "part1_exp323_archetypes_4pairs": {
+    "Arch1_vs_vert_centroid": {
+      "T0_Quire_Layout": {
+        "r": 0.2952,
+        "p_asym": 0.005507,
+        "p_perm": 0.0085
+      },
+      "T1_Plus_Ink3D": {
+        "r": 0.3066,
+        "p_asym": 0.003876,
+        "p_perm": 0.006
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": 0.2977,
+        "p_asym": 0.005105,
+        "p_perm": 0.0095
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": 0.3333,
+        "p_asym": 0.001606,
+        "p_perm": 0.007
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": 0.2872,
+        "p_asym": 0.006994,
+        "p_perm": 0.02249
+      }
+    },
+    "Arch1_vs_root_to_canopy": {
+      "T0_Quire_Layout": {
+        "r": 0.2636,
+        "p_asym": 0.013622,
+        "p_perm": 0.02249
+      },
+      "T1_Plus_Ink3D": {
+        "r": 0.2897,
+        "p_asym": 0.006489,
+        "p_perm": 0.01299
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": 0.2944,
+        "p_asym": 0.005639,
+        "p_perm": 0.01349
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": 0.3234,
+        "p_asym": 0.002248,
+        "p_perm": 0.01349
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": 0.3123,
+        "p_asym": 0.003232,
+        "p_perm": 0.01
+      }
+    },
+    "Arch2_vs_vert_centroid": {
+      "T0_Quire_Layout": {
+        "r": -0.3074,
+        "p_asym": 0.003773,
+        "p_perm": 0.01049
+      },
+      "T1_Plus_Ink3D": {
+        "r": -0.3158,
+        "p_asym": 0.002885,
+        "p_perm": 0.0025
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": -0.3107,
+        "p_asym": 0.003406,
+        "p_perm": 0.0045
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": -0.3091,
+        "p_asym": 0.003574,
+        "p_perm": 0.006
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": -0.2122,
+        "p_asym": 0.048436,
+        "p_perm": 0.08146
+      }
+    },
+    "Arch2_vs_root_to_canopy": {
+      "T0_Quire_Layout": {
+        "r": -0.249,
+        "p_asym": 0.020037,
+        "p_perm": 0.02749
+      },
+      "T1_Plus_Ink3D": {
+        "r": -0.2549,
+        "p_asym": 0.017179,
+        "p_perm": 0.02299
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": -0.2898,
+        "p_asym": 0.006471,
+        "p_perm": 0.009
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": -0.2725,
+        "p_asym": 0.010674,
+        "p_perm": 0.03048
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": -0.1659,
+        "p_asym": 0.124639,
+        "p_perm": 0.16842
+      }
+    }
+  },
+  "part2_exp328_44pair_bh_fdr_summary": {
+    "T0_Quire_Layout": {
+      "n_surviving_bh_fdr_005_asym": 0,
+      "n_surviving_bh_fdr_005_perm": 0,
+      "survivors_asym": [],
+      "survivors_perm": []
+    },
+    "T1_Plus_Ink3D": {
+      "n_surviving_bh_fdr_005_asym": 0,
+      "n_surviving_bh_fdr_005_perm": 0,
+      "survivors_asym": [],
+      "survivors_perm": []
+    },
+    "T2_Plus_Ink3D_L18": {
+      "n_surviving_bh_fdr_005_asym": 0,
+      "n_surviving_bh_fdr_005_perm": 0,
+      "survivors_asym": [],
+      "survivors_perm": []
+    },
+    "T3a_BifoliumFE_Layout": {
+      "n_surviving_bh_fdr_005_asym": 5,
+      "n_surviving_bh_fdr_005_perm": 0,
+      "survivors_asym": [
+        "P:o_vs_vert_centroid (r=+0.308, q=0.0400)",
+        "P:o_vs_root_to_canopy (r=+0.323, q=0.0400)",
+        "P:ch_vs_vert_centroid (r=-0.309, q=0.0400)",
+        "P:ch_vs_root_to_canopy (r=-0.301, q=0.0400)",
+        "RF:h_vs_vert_centroid (r=-0.376, q=0.0145)"
+      ],
+      "survivors_perm": []
+    },
+    "T3b_BifoliumFE_Ink3D_L18": {
+      "n_surviving_bh_fdr_005_asym": 1,
+      "n_surviving_bh_fdr_005_perm": 0,
+      "survivors_asym": [
+        "RF:h_vs_vert_centroid (r=-0.367, q=0.0205)"
+      ],
+      "survivors_perm": []
+    }
+  },
+  "part2_exp328_headline_drivers": {
+    "P:ch_vs_vert_centroid": {
+      "T0_Quire_Layout": {
+        "r": -0.2557,
+        "p_asym": 0.01682,
+        "p_perm": 0.01099,
+        "q_asym_44": 0.26755,
+        "q_perm_44": 0.35919
+      },
+      "T1_Plus_Ink3D": {
+        "r": -0.1376,
+        "p_asym": 0.203801,
+        "p_perm": 0.22189,
+        "q_asym_44": 0.63439,
+        "q_perm_44": 0.69144
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": -0.0066,
+        "p_asym": 0.951372,
+        "p_perm": 0.95152,
+        "q_asym_44": 0.95137,
+        "q_perm_44": 0.95152
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": -0.3092,
+        "p_asym": 0.003564,
+        "p_perm": 0.0065,
+        "q_asym_44": 0.03998,
+        "q_perm_44": 0.09671
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": -0.0717,
+        "p_asym": 0.509505,
+        "p_perm": 0.57721,
+        "q_asym_44": 0.93409,
+        "q_perm_44": 0.998
+      }
+    },
+    "P:ch_vs_root_to_canopy": {
+      "T0_Quire_Layout": {
+        "r": -0.1786,
+        "p_asym": 0.097986,
+        "p_perm": 0.10445,
+        "q_asym_44": 0.46219,
+        "q_perm_44": 0.51309
+      },
+      "T1_Plus_Ink3D": {
+        "r": -0.0615,
+        "p_asym": 0.571752,
+        "p_perm": 0.58271,
+        "q_asym_44": 0.83857,
+        "q_perm_44": 0.85464
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": 0.0216,
+        "p_asym": 0.842348,
+        "p_perm": 0.85007,
+        "q_asym_44": 0.92759,
+        "q_perm_44": 0.92303
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": -0.3015,
+        "p_asym": 0.004543,
+        "p_perm": 0.01,
+        "q_asym_44": 0.03998,
+        "q_perm_44": 0.09671
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": 0.0147,
+        "p_asym": 0.892181,
+        "p_perm": 0.91454,
+        "q_asym_44": 0.99759,
+        "q_perm_44": 0.998
+      }
+    },
+    "G:t_vs_vert_centroid": {
+      "T0_Quire_Layout": {
+        "r": 0.1925,
+        "p_asym": 0.073998,
+        "p_perm": 0.08946,
+        "q_asym_44": 0.46219,
+        "q_perm_44": 0.51309
+      },
+      "T1_Plus_Ink3D": {
+        "r": 0.2424,
+        "p_asym": 0.02368,
+        "p_perm": 0.02999,
+        "q_asym_44": 0.19572,
+        "q_perm_44": 0.26385
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": 0.2423,
+        "p_asym": 0.023767,
+        "p_perm": 0.03848,
+        "q_asym_44": 0.21613,
+        "q_perm_44": 0.28219
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": -0.0304,
+        "p_asym": 0.779976,
+        "p_perm": 0.81359,
+        "q_asym_44": 0.89469,
+        "q_perm_44": 0.92024
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": -0.1338,
+        "p_asym": 0.216597,
+        "p_perm": 0.28086,
+        "q_asym_44": 0.63535,
+        "q_perm_44": 0.82386
+      }
+    },
+    "G:t_vs_root_to_canopy": {
+      "T0_Quire_Layout": {
+        "r": 0.2055,
+        "p_asym": 0.056163,
+        "p_perm": 0.06097,
+        "q_asym_44": 0.46219,
+        "q_perm_44": 0.51309
+      },
+      "T1_Plus_Ink3D": {
+        "r": 0.2376,
+        "p_asym": 0.026689,
+        "p_perm": 0.03598,
+        "q_asym_44": 0.19572,
+        "q_perm_44": 0.26385
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": 0.232,
+        "p_asym": 0.030604,
+        "p_perm": 0.03548,
+        "q_asym_44": 0.22443,
+        "q_perm_44": 0.28219
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": -0.0182,
+        "p_asym": 0.867331,
+        "p_perm": 0.89205,
+        "q_asym_44": 0.93079,
+        "q_perm_44": 0.95652
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": -0.1128,
+        "p_asym": 0.298318,
+        "p_perm": 0.38581,
+        "q_asym_44": 0.69084,
+        "q_perm_44": 0.89345
+      }
+    },
+    "RF:h_vs_vert_centroid": {
+      "T0_Quire_Layout": {
+        "r": -0.2528,
+        "p_asym": 0.018156,
+        "p_perm": 0.02149,
+        "q_asym_44": 0.26755,
+        "q_perm_44": 0.35919
+      },
+      "T1_Plus_Ink3D": {
+        "r": -0.1895,
+        "p_asym": 0.078743,
+        "p_perm": 0.10295,
+        "q_asym_44": 0.49496,
+        "q_perm_44": 0.64711
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": -0.1612,
+        "p_asym": 0.135792,
+        "p_perm": 0.15942,
+        "q_asym_44": 0.53044,
+        "q_perm_44": 0.60385
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": -0.3761,
+        "p_asym": 0.00033,
+        "p_perm": 0.0015,
+        "q_asym_44": 0.01452,
+        "q_perm_44": 0.066
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": -0.3673,
+        "p_asym": 0.000466,
+        "p_perm": 0.0045,
+        "q_asym_44": 0.0205,
+        "q_perm_44": 0.198
+      }
+    },
+    "RF:h_vs_root_to_canopy": {
+      "T0_Quire_Layout": {
+        "r": -0.1559,
+        "p_asym": 0.149412,
+        "p_perm": 0.18341,
+        "q_asym_44": 0.46958,
+        "q_perm_44": 0.56877
+      },
+      "T1_Plus_Ink3D": {
+        "r": -0.1291,
+        "p_asym": 0.233459,
+        "p_perm": 0.25237,
+        "q_asym_44": 0.63439,
+        "q_perm_44": 0.69144
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": -0.1085,
+        "p_asym": 0.316997,
+        "p_perm": 0.35032,
+        "q_asym_44": 0.77282,
+        "q_perm_44": 0.77798
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": -0.2549,
+        "p_asym": 0.017195,
+        "p_perm": 0.05897,
+        "q_asym_44": 0.11144,
+        "q_perm_44": 0.36558
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": -0.2592,
+        "p_asym": 0.015337,
+        "p_perm": 0.04848,
+        "q_asym_44": 0.16871,
+        "q_perm_44": 0.49111
+      }
+    },
+    "RF:t_vs_vert_centroid": {
+      "T0_Quire_Layout": {
+        "r": 0.2526,
+        "p_asym": 0.018242,
+        "p_perm": 0.02449,
+        "q_asym_44": 0.26755,
+        "q_perm_44": 0.35919
+      },
+      "T1_Plus_Ink3D": {
+        "r": 0.2809,
+        "p_asym": 0.008409,
+        "p_perm": 0.01449,
+        "q_asym_44": 0.185,
+        "q_perm_44": 0.26385
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": 0.2807,
+        "p_asym": 0.008462,
+        "p_perm": 0.01,
+        "q_asym_44": 0.18616,
+        "q_perm_44": 0.22
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": 0.0573,
+        "p_asym": 0.598307,
+        "p_perm": 0.64918,
+        "q_asym_44": 0.82267,
+        "q_perm_44": 0.89262
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": -0.0473,
+        "p_asym": 0.663559,
+        "p_perm": 0.70165,
+        "q_asym_44": 0.99759,
+        "q_perm_44": 0.998
+      }
+    },
+    "RF:t_vs_root_to_canopy": {
+      "T0_Quire_Layout": {
+        "r": 0.234,
+        "p_asym": 0.02918,
+        "p_perm": 0.03798,
+        "q_asym_44": 0.32098,
+        "q_perm_44": 0.41778
+      },
+      "T1_Plus_Ink3D": {
+        "r": 0.2433,
+        "p_asym": 0.023187,
+        "p_perm": 0.02849,
+        "q_asym_44": 0.19572,
+        "q_perm_44": 0.26385
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": 0.241,
+        "p_asym": 0.02456,
+        "p_perm": 0.03048,
+        "q_asym_44": 0.21613,
+        "q_perm_44": 0.28219
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": 0.0264,
+        "p_asym": 0.807897,
+        "p_perm": 0.82459,
+        "q_asym_44": 0.89469,
+        "q_perm_44": 0.92024
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": -0.0778,
+        "p_asym": 0.47401,
+        "p_perm": 0.50875,
+        "q_asym_44": 0.93409,
+        "q_perm_44": 0.998
+      }
+    }
+  },
+  "part3_exp446_w0_sol_vs_green_foliage": {
+    "w0_S_ol_vs_green_foliage": {
+      "T0_Quire_Layout": {
+        "r": -0.3086,
+        "p_asym": 0.003632,
+        "p_perm": 0.0055
+      },
+      "T1_Plus_Ink3D": {
+        "r": -0.2787,
+        "p_asym": 0.008963,
+        "p_perm": 0.01449
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": -0.289,
+        "p_asym": 0.006634,
+        "p_perm": 0.007
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": -0.2392,
+        "p_asym": 0.025652,
+        "p_perm": 0.05447
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": -0.2543,
+        "p_asym": 0.017477,
+        "p_perm": 0.03448
+      }
+    },
+    "medial_S_ol_vs_green_foliage_ctrl": {
+      "T0_Quire_Layout": {
+        "r": -0.1068,
+        "p_asym": 0.324825,
+        "p_perm": 0.33833
+      },
+      "T1_Plus_Ink3D": {
+        "r": -0.1106,
+        "p_asym": 0.307766,
+        "p_perm": 0.33183
+      },
+      "T2_Plus_Ink3D_L18": {
+        "r": -0.1082,
+        "p_asym": 0.318471,
+        "p_perm": 0.33933
+      },
+      "T3a_BifoliumFE_Layout": {
+        "r": -0.0427,
+        "p_asym": 0.694402,
+        "p_perm": 0.73363
+      },
+      "T3b_BifoliumFE_Ink3D_L18": {
+        "r": -0.0937,
+        "p_asym": 0.388113,
+        "p_perm": 0.45777
+      }
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

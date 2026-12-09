@@ -1,6 +1,6 @@
 {
-  "version": "15.68.0",
-  "n_experiments_indexed": 1108,
+  "version": "15.236.0",
+  "n_experiments_indexed": 1111,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -684,24 +684,19 @@
   ],
   "open_questions": [
     {
-      "id": "Q1_1Sheet_Volvelle_vs_3_Classic_15c_16c_Ciphers_on_5D_Fingerprint",
-      "title_ja": "疑問1：【堅実1・方針B】同一のラテン語医学平文から生成した15〜16世紀の古典暗号3種（アルベルティ1467円盤・ヴィジュネル多表・同音異字ノメンクラトール）を、`Exp866` で確立したアルファベット不変の5次元ボルベル指紋（`K*=108`・`top-72`・外輪MI比・`R3→R1` 継ぎ目・改行リセット）で直接対決させる。（W2/W3）",
-      "why_new_ja": "「15世紀の古典暗号盤ではMS 408の5次元同心円盤指紋を再現できない」ことを同一平文対照で直接反証できる。"
+      "id": "Q1_External_15c_Structured_Historical_Corpora_vs_8FP",
+      "title_ja": "疑問1：【外部歴史資料1・フェーズ4移行】未導入の15世紀実在低エントロピー構造化史料（中世天文暦・エフェメリス実表、薬局方処方・用量台帳、教会暦コンプトゥス実表）を外部コーパスとして導入し、`Exp1111` で確定した7硬質指紋＋第8指紋（Heaps β=0.797・ハパックス率68.6%・Pure Atomic Rare葉共有2.565x）を同時再現できるかを直接検証する。（W1/W2）",
+      "why_new_ja": "Exp1109–1111でMS 408内部テキスト・生画像統計フェーズが完結し、内部操作のみでは低エントロピー記録・非言語生成器とも第8指紋で-24〜-49pp乖離する壁が露呈した。実在15世紀構造化史料の外部導入は未踏。"
     },
     {
-      "id": "Q2_870Exp_Milestone_Label_vs_Prose_108Slot_Sector_Specialization",
-      "title_ja": "疑問2：【堅実2・870実験節目・方針A】全物理図版ラベル（`Class L`）と全直線散文（`Class P`）のあいだで、`108` スロット円盤（Ring 1/2/3）のどのスロットが「図版ラベル専用セクター」で、どのスロットが「散文専用セクター」かを定量分離する。（W3）",
-      "why_new_ja": "書記が図版ラベルを書くときと散文を書くときで、同じ1枚円盤のどの領域を使い分けていたかを1スロット単位で可視化できる。"
+      "id": "Q2_Paradox_Resolution_LowH2_HighHeapsHapax_Mechanism",
+      "title_ja": "疑問2：【外部機構・フェーズ4移行】『局所的な低エントロピー（h2=1.76, 可逆上限 H_max≈4.8b）』と『開放的な高語彙成長（Heaps β=0.797, ハパックス68.6%）』の同時成立を生む15世紀歴史的実務体系（例：専門用語・固有名詞のみ開集合＋定型枠が閉集合のハイブリッド表、または書記の音韻・綴り変種を伴う構造化記録）を実在歴史写本コーパス上で検証する。（W1/W2）",
+      "why_new_ja": "Exp1111で全固定語彙ベンチマークと非言語生成器が第8指紋で全滅した一方、開集合語尾・固有名詞層を持つ実在15世紀ハイブリッド台帳の検証は未踏。"
     },
     {
-      "id": "Q3_870Exp_Milestone_Standalone_Core_TrackAB_Verification_Audit",
-      "title_ja": "疑問3：【本丸・870実験節目・方針A＋B】`Exp1`–`Exp870` の6大核心指標（医療暦 `19/19`・回帰夏至 `84.5°`・全物理ラベル乾極 `OR=3.21`・4翻字共通 `K*=108`・5書記LOSO `97.5%`・`V5+Seam 5/5`）を単一監査で再照合し、層1〜3収束と層4境界（確定平文 `0` 語）の最終確定版を作成する。（W2/W3）",
-      "why_new_ja": "870実験節目の再現性チェックポイントとして全核心成果の整合性を1画面で検証可能にする。"
-    },
-    {
-      "id": "Q4_External_Bilingual_Crib_Bridge",
-      "title_ja": "疑問4：外部の確証ある対訳手がかり（クリブ）との橋渡し（W3）",
-      "why_new_ja": "Exp134/142/520/568A/586/625/640/643/655/685/692/700/703/706/709/712/715/718/721/724/727/730/733/736/739/742/745/748/751/754/757/760/763/766/769/772/775/778/781/784/787/790/793/796/799/802/805/808/811/814/817/820/823/826/829/832/835/838/841/844/847/850/853/856/859/862/865/868/871/874/877/880/883/886/889/892/895/898が示した通り、現時点で確定平文語は0語。外部対訳手がかりとの照合基準（k*=10..20）を維持する。"
+      "id": "Q3_Paleographic_Physical_Archive_and_External_Crib_Bridge",
+      "title_ja": "疑問3：【外部物理・古書体・対訳クリブ橋渡し】Beinecke高解像度画像を超えた物理科学データ（マルチスペクトル／顕微インク分析）および外部15世紀北イタリア・アルプス圏の同時代写本・確証対訳クリブ（k*=10..20照合基準）との外部照合へ移行する。（W3/W4）",
+      "why_new_ja": "Exp1–1111の全内部統計検証を経て確定平文語は依然0語。Exp1109で残存した極微小な視覚残差（Arch1 vs 垂直重心・w0 S:ol vs 緑葉）やExp1110のLev≥3希少語幹（8事象）の意味確定には外部史料・外部クリブが必須。"
     }
   ],
   "experiments": [
@@ -31117,6 +31112,106 @@
           "survives_fdr_005": false
         }
       ]
+    },
+    {
+      "exp_num": 1109,
+      "exp_id": "Exp1109",
+      "script": "src/exp1109_herbalA_exp323_328_446_ink_and_bifolium_confound_closure.py",
+      "result_json": "results/exp1109_herbalA_exp323_328_446_ink_and_bifolium_confound_closure.json",
+      "figure": "Fig. 356",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (3/3)",
+      "title": "Herbal-A Scribe-1 Sole Visual Hits (Exp323/328 & Exp446/451/468) Under Exp1081 Raw Ink 3D, Left-18 PC1, and 4-Page Bifolium Fixed Effects",
+      "headline": "Exp1109: Resolving Contradiction #1 — Do MS 408's Sole Surviving Botanical Visual Hits (Exp323/328: vertical_paint_centroid & root_to_canopy_ratio vs Arch1/Arch2 & RF:t/G:t/RF:h/P:ch",
+      "fdr_tests": [
+        {
+          "test_id": "exp1109_herbalA_arch1_vert_centroid_t3b_bifolium_ink_l18",
+          "role": "positive_claim",
+          "raw_p": 0.02249,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1109_herbalA_arch1_root_canopy_t3b_bifolium_ink_l18",
+          "role": "positive_claim",
+          "raw_p": 0.01,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1109_herbalA_arch2_vert_centroid_t3b_attenuated_null",
+          "role": "null_control",
+          "raw_p": 0.08146,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1109_herbalA_w0_sol_green_foliage_t3b_bifolium_ink_l18",
+          "role": "positive_claim",
+          "raw_p": 0.03448,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1109_herbalA_medial_sol_green_foliage_t3b_null",
+          "role": "null_control",
+          "raw_p": 0.45777,
+          "survives_fdr_005": false
+        }
+      ]
+    },
+    {
+      "exp_num": 1110,
+      "exp_id": "Exp1110",
+      "script": "src/exp1110_five_dial_swap_vs_q20_pure_atomic_rare_stems_closure.py",
+      "result_json": "results/exp1110_five_dial_swap_vs_q20_pure_atomic_rare_stems_closure.json",
+      "figure": "Fig. 356",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "Resolving Exp362/363 (No Hidden 6th Layer) vs Exp905/926/929 (Q20 Pure Atomic Rare Stem Leaf Sharing) via Direct 200x 5-Dial Swap & Cell Anatomy",
+      "headline": "Exp1110: Resolving the Core Contradiction Between Exp362/363 (\"No Hidden 6th Layer Beneath 5-Dial (P|G|V|RF|S)\") and Exp905/926/929 (\"Stars Q20 Pure Atomic Rare Stems Share 2.60x–4.59x",
+      "fdr_tests": [
+        {
+          "test_id": "exp1110_q20_pure_atomic_rare_all_toks_vs_5dial_swap",
+          "role": "positive_claim",
+          "raw_p": 0.00995,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1110_q20_pure_atomic_rare_multiword_cell_null",
+          "role": "null_control",
+          "raw_p": 0.34328,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1110_q20_rare_lev3plus_multiword_cell_vs_5dial_swap",
+          "role": "positive_claim",
+          "raw_p": 0.00995,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1111,
+      "exp_id": "Exp1111",
+      "script": "src/exp1111_reversible_hmax_phase_transition_and_eighth_fingerprint.py",
+      "result_json": "results/exp1111_reversible_hmax_phase_transition_and_eighth_fingerprint.json",
+      "figure": "Fig. 356",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Reversible (>=95%) Plaintext Entropy Ceiling H_max on 7 Hard Fingerprints & Candidate 8th Discriminating Fingerprint (Low-Entropy Records vs Non-Linguistic Generators vs MS 408)",
+      "headline": "Exp1111: Final Internal-Statistics Phase Transition — Exact Reversible (>=95%) Plaintext Entropy Ceiling H_max for 7/7 Hard Fingerprints & Candidate 8th Discriminating Fingerprint",
+      "fdr_tests": []
     }
   ]
 }

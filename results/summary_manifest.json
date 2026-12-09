@@ -1,5 +1,5 @@
 {
-  "version": "15.235.0",
+  "version": "15.236.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1257,7 +1257,7 @@
     "exp1067_drop_e_resid_49d_lag1_z": -0.23,
     "exp1068_herbalA_5confound_r2": 0.4738,
     "exp1069_hand2_between_quire_pct": 63.89,
-    "audit_positive_claims_surviving_bh_fdr_005": 1326,
+    "audit_positive_claims_surviving_bh_fdr_005": 1331,
     "exp1070_stars_post_36affix_leaf_r2_ret_pct": 8.1,
     "exp1072_herbalA_left18_post_conf_bif_pct": 53.7,
     "exp1071_herbalB_quire_perm_leaf_p": 0.0474,
@@ -1296,6 +1296,9 @@
     "exp1105_best_optimal_codebook_score_out_of_7": 6,
     "exp1106_q20_rare_c2_adj_ratio": 0.818,
     "exp1107_q20_h_stem_given_lrs_mm_bits": 2.443,
-    "exp1108_q13_ln_nearest_para_raw_hits": 1
+    "exp1108_q13_ln_nearest_para_raw_hits": 1,
+    "exp1109_arch1_vert_centroid_t3b_r": 0.287,
+    "exp1110_pure_atomic_multiword_cell_z": 0.41,
+    "exp1111_ms408_heaps_beta": 0.797
   }
 }
