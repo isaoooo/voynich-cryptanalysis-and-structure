@@ -30977,6 +30977,98 @@ def build_fig363_exp1130_1132(r1130: dict, r1131: dict, r1132: dict) -> str:
     return "\n".join(parts)
 
 
+
+
+def build_fig364_exp1133_1135(r1133: dict, r1134: dict, r1135: dict) -> str:
+    """Fig. 364 (Exp1133-Exp1135, v15.244.0): V5 10-Gate Closure, Stroke/Vogt Cipher & f116v/f57v vs DFA-104."""
+    w, h = 920, 500
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">',
+        '<rect x="0" y="0" width="920" height="500" fill="#f8fafc"/>',
+        '<text x="20" y="28" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Fig. 364 (v15.244.0 / Exp1133-1135): V5 Pen-and-Paper Closure, Stroke/Vogt Attack &amp; f116v/f57v Anchors</text>',
+        '<text x="20" y="46" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#475569">Exp1133: Zero-plaintext V5 reaches 9/10 (0/5 10/10) | Exp1134: Vogt stroke cipher fails (|Q|=196-209); de-EVA stays compact | Exp1135: f116v/f57v NULL</text>',
+    ]
+
+    # Panel A (Left): Exp1133 V5 10-Gate Closure (x=18..304)
+    parts.append('<rect x="18" y="60" width="286" height="422" rx="8" fill="#ffffff" stroke="#cbd5e1"/>')
+    parts.append('<text x="30" y="80" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#1e293b">A. Exp1133: V5 10-Gate Final Closure</text>')
+    parts.append('<text x="30" y="95" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#64748b">2 sheets, 164 entries, 9.5 bits, 0 plaintext</text>')
+    bars_a = [
+        ("MS408 Q20 Real", 10, "#0f766e", "10/10"),
+        ("V4 Baseline", 7, "#64748b", "7/10"),
+        ("V5a +OpenTail", 8, "#2563eb", "8/10 FP8=T"),
+        ("V5b +ParaEcho", 9, "#7c3aed", "9/10 7/7"),
+        ("V5 Main Seed", 9, "#d97706", "9/10"),
+        ("V5 5-Seed Mean", 8.0, "#ea580c", "8.0 (0/5 10/10)"),
+    ]
+    for i, (lbl, val, col, tag) in enumerate(bars_a):
+        y = 114 + i * 38
+        bw = max(6.0, val * 16.5)
+        parts.append(f'<text x="30" y="{y}" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#334155">{lbl}</text>')
+        parts.append(f'<rect x="30" y="{y+5}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        parts.append(f'<text x="{35+bw:.1f}" y="{y+16}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#0f172a">{tag}</text>')
+    parts.append('<text x="30" y="362" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="bold" fill="#991b1b">Residual Trade-off (0/5 10/10):</text>')
+    parts.append('<text x="30" y="378" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- V5b hits 7/7 (afZ=+0.89), fails FP8</text>')
+    parts.append('<text x="30" y="394" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- V5 hits FP8 (4/5), TT (5/5), DFA (4/5)</text>')
+    parts.append('<text x="30" y="410" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- OpenTail dilutes afZ to +0.72..+0.81</text>')
+    parts.append('<text x="30" y="426" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Scorecard tuning permanently closed.</text>')
+
+    # Panel B (Center): Exp1134 Vogt Stroke Cipher & De-EVA Re-Chunking (x=316..604)
+    parts.append('<rect x="316" y="60" width="288" height="422" rx="8" fill="#ffffff" stroke="#cbd5e1"/>')
+    parts.append('<text x="328" y="80" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#1e293b">B. Exp1134: Stroke/Vogt &amp; De-EVA</text>')
+    parts.append('<text x="328" y="95" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#64748b">Minimal DFA |Q| (lower = tighter slots)</text>')
+    bars_b = [
+        ("MS408 Paleo1G", 104, "#0f766e", "104 (79% Forb)"),
+        ("Q20 De-EVA BPE22", 129, "#0284c7", "129 (74% Forb)"),
+        ("HerbalA De-EVA", 127, "#0369a1", "127 (75% Forb)"),
+        ("VogtAbj Latin", 196, "#dc2626", "196 (57% Forb)"),
+        ("VogtRaw Latin", 205, "#b91c1c", "205 (44% Forb)"),
+        ("VogtRaw German", 209, "#991b1b", "209 (52% Forb)"),
+        ("PosCtrl BPE24", 265, "#7f1d1d", "265 (55% Forb)"),
+    ]
+    for i, (lbl, val, col, tag) in enumerate(bars_b):
+        y = 114 + i * 34
+        bw = max(6.0, val * 0.62)
+        parts.append(f'<text x="328" y="{y}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">{lbl}</text>')
+        parts.append(f'<rect x="328" y="{y+4}" width="{bw:.1f}" height="14" rx="3" fill="{col}"/>')
+        parts.append(f'<text x="{333+bw:.1f}" y="{y+15}" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">{tag}</text>')
+    parts.append('<text x="328" y="366" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="bold" fill="#1e293b">Odd-&gt;Even Blind QAP vs Latin:</text>')
+    parts.append('<text x="328" y="382" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- PosCtrl VogtLatin BPE: r=+0.4116</text>')
+    parts.append('<text x="328" y="398" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- MS408 Raw EVA: r=+0.4128</text>')
+    parts.append('<text x="328" y="414" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- MS408 De-EVA BPE22: r=+0.3770 (down)</text>')
+    parts.append('<text x="328" y="430" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Forward Vogt FP8: 0/6 (h2=2.43-2.63)</text>')
+
+    # Panel C (Right): Exp1135 f116v Concordance & f57v vs DFA-104 (x=616..902)
+    parts.append('<rect x="616" y="60" width="286" height="422" rx="8" fill="#ffffff" stroke="#cbd5e1"/>')
+    parts.append('<text x="628" y="80" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#1e293b">C. Exp1135: f116v &amp; f57v vs DFA-104</text>')
+    parts.append('<text x="628" y="96" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="bold" fill="#0f172a">1) f116v oror/sheey Co-Occurrence</text>')
+    parts.append('<text x="628" y="112" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Exact oror: 7 total (5 prose, 1 P/L, f116v)</text>')
+    parts.append('<text x="628" y="128" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Same-line fam: 91 vs 86.3 (1.06x, p=0.26)</text>')
+    parts.append('<text x="628" y="144" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Para-final fam: 4 vs 9.2 (0.44x, p=0.98)</text>')
+    parts.append('<text x="628" y="160" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Exact sheey+oror-fam: 10 vs 9.1 (p=0.42)</text>')
+    parts.append('<text x="628" y="176" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#64748b">  (Ordered 7.5x is purely Wlast slot lock)</text>')
+
+    parts.append('<text x="628" y="206" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="bold" fill="#0f172a">2) f57v 4 Rings vs DFA-104 Layers</text>')
+    rings_c = [
+        ("Ring2 Outer", 90.5, "#0284c7", "19/21 (alien: g,v)"),
+        ("Ring3 4x13", 78.6, "#dc2626", "11/14 (alien: c,v,x)"),
+        ("Ring4 Inner", 88.9, "#0284c7", "16/18 (alien: v,x)"),
+        ("Ring5 Core", 84.2, "#ea580c", "16/19 (alien: c,v,x)"),
+    ]
+    for i, (lbl, pct, col, tag) in enumerate(rings_c):
+        y = 222 + i * 36
+        bw = pct * 1.45
+        parts.append(f'<text x="628" y="{y}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">{lbl}: {tag}</text>')
+        parts.append(f'<rect x="628" y="{y+5}" width="{bw:.1f}" height="13" rx="3" fill="{col}"/>')
+        parts.append(f'<text x="{633+bw:.1f}" y="{y+15}" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">{pct:.1f}%</text>')
+    parts.append('<text x="628" y="382" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#991b1b">4x4 Bijection vs DFA-104: NULL</text>')
+    parts.append('<text x="628" y="398" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- meanJ=0.4919 vs null 0.4598 (p=0.142)</text>')
+    parts.append('<text x="628" y="414" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Ring3 vs Depth0(13): 8/14 (p=0.337)</text>')
+    parts.append('<text x="628" y="430" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- f57v is distinct from DFA-104 table.</text>')
+    parts.append('</svg>')
+    return "\n".join(parts)
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -32463,6 +32555,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig361_exp1124_1126_external_15c_cremma_alphita_abc_qap_and_hybrid.svg", build_fig361_exp1124_1126(r1124, r1125, r1126)),
         (FIGURES_DIR / "fig362_exp1127_1129_external_ciphers_trithemius_syllable_and_dfa104.svg", build_fig362_exp1127_1129(r1127, r1128, r1129)),
         (FIGURES_DIR / "fig363_exp1130_1132_numerals_f116v_zodiac_and_pen_paper_dfa104.svg", build_fig363_exp1130_1132(r1130, r1131, r1132)),
+        (FIGURES_DIR / "fig364_exp1133_1135_v5_closure_stroke_vogt_and_f116v_f57v.svg", build_fig364_exp1133_1135(r1133, r1134, r1135)),
     ]
     written = []
     for path, content in outputs:

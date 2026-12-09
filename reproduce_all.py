@@ -1148,6 +1148,9 @@ from exp1129_euro_syllable_split_and_dfa104_decompiled_blueprint import run_exp1
 from exp1130_positional_numeral_and_apothecary_code_dfa_fp8 import run_exp1130
 from exp1131_f116v_oror_sheey_paradigm_and_zodiac_crib import run_exp1131
 from exp1132_15c_pen_and_paper_dfa104_reverse_engineering import run_exp1132
+from exp1133_pen_and_paper_v5_10gate_final_verdict import run_exp1133
+from exp1134_stroke_decomposition_vogt_cipher_and_de_eva_rechunk import run_exp1134
+from exp1135_f116v_concordance_and_f57v_4ring_dfa104_mapping import run_exp1135
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2307,6 +2310,9 @@ def main():
     r1130 = run_exp1130()
     r1131 = run_exp1131()
     r1132 = run_exp1132()
+    r1133 = run_exp1133()
+    r1134 = run_exp1134()
+    r1135 = run_exp1135()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3649,6 +3655,9 @@ def main():
             "exp1130_numeral_codes_joint_dfa_fp8_passers": r1130["summary_counts"]["joint_dfa_and_fp8_passers"],
             "exp1131_zodiac_4slot_crib_pooled_or": r1131["part3_zodiac_lz_crib_summary"]["pooled_4slot_odds_ratio"],
             "exp1132_pen_paper_v4_best_10gate_score": max(x["total_10"] for x in r1132["v4_5seed_stability"]),
+            "exp1133_pen_paper_v5_max_10gate_score": r1133["v5_5seed_summary"]["max_score"],
+            "exp1134_vogt_forward_fp8_passers": r1134["summary"]["forward_fp8_passers"],
+            "exp1135_f57v_dfa104_bijection_perm_p": r1135["part2_f57v_vs_dfa104"]["optimal_4x4_bijection"]["perm_p_5000x"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

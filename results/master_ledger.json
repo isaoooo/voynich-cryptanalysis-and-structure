@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1132,
+  "n_experiments_indexed": 1135,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31549,6 +31549,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "15th-Century Pen-and-Paper Reverse-Engineering of DFA-104 (Zero Plaintext) on Full 10-Gate Unified Scorecard (7FP + FP8 + Two-Tier + DFA-104)",
       "headline": "Exp1132 (v15.243.0, Phase 4 Batch 3 — Route 3: 15th-Century \"Pen-and-Paper\" Reverse-Engineering of DFA-104 & Full 10-Gate Scorecard) Uses the decompiled Q20 Paleo Minimal DFA blueprint (|Q|=104, 78.93% forbidden bigrams, 5 bottlenecks)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1133,
+      "exp_id": "Exp1133",
+      "script": "src/exp1133_pen_and_paper_v5_10gate_final_verdict.py",
+      "result_json": "results/exp1133_pen_and_paper_v5_10gate_final_verdict.json",
+      "figure": "Fig. 364",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Final Closure of 10-Gate Scorecard Competition: Zero-Plaintext 15th-Century 2-Sheet Pen-and-Paper Procedure (V5) with Open-Tail & 1-Paragraph Glance-Back",
+      "headline": "Exp1133 (v15.244.0 — Final Closure of 10-Gate Scorecard Competition: Can a Zero-Plaintext 15th-Century \"Pen-and-Paper\" Procedure Break 10/10?)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1134,
+      "exp_id": "Exp1134",
+      "script": "src/exp1134_stroke_decomposition_vogt_cipher_and_de_eva_rechunk.py",
+      "result_json": "results/exp1134_stroke_decomposition_vogt_cipher_and_de_eva_rechunk.json",
+      "figure": "Fig. 364",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Paleographic Stroke-Primitive Decomposition & Vogt-Style Stroke-Expansion Cipher Bidirectional Attack (Forward DFA/FP8 + Reverse De-EVA BPE Re-Chunking QAP)",
+      "headline": "Exp1134 (v15.244.0 — Breaking the EVA Character-Unit Assumption: Paleographic Stroke-Primitive Decomposition & Vogt-Style Stroke-Expansion Cipher Bidirectional Attack)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1135,
+      "exp_id": "Exp1135",
+      "script": "src/exp1135_f116v_concordance_and_f57v_4ring_dfa104_mapping.py",
+      "result_json": "results/exp1135_f116v_concordance_and_f57v_4ring_dfa104_mapping.json",
+      "figure": "Fig. 364",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Physical Anchor Direct Anatomy: f116v Prescription-Closing Concordance (oror/sheey) & f57v 4-Ring vs Exp1129 DFA-104 Blueprint Mapping",
+      "headline": "Exp1135 (v15.244.0 — Physical Anchor Direct Anatomy: f116v Prescription-Closing Concordance & f57v 4-Concentric-Ring vs Exp1129 DFA-104 Decompiled Blueprint Direct Mapping)",
       "fdr_tests": []
     }
   ]

@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1132,
-  "n_edges": 1712,
+  "n_nodes": 1135,
+  "n_edges": 1715,
   "status_counts": {
     "refuted": 48,
-    "supported": 980,
+    "supported": 983,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1325,
+    "derived_from": 1328,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -38423,6 +38423,11 @@
           "exp_id": "Exp1130",
           "exp_num": 1130,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1134",
+          "exp_num": 1134,
+          "relation": "derived_from"
         }
       ]
     },
@@ -38666,6 +38671,11 @@
           "exp_id": "Exp1132",
           "exp_num": 1132,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1135",
+          "exp_num": 1135,
+          "relation": "derived_from"
         }
       ]
     },
@@ -38739,6 +38749,82 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "figure": "Fig. 363",
       "script": "src/exp1132_15c_pen_and_paper_dfa104_reverse_engineering.py",
+      "parents": [
+        {
+          "exp_id": "Exp1129",
+          "exp_num": 1129,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1133",
+          "exp_num": 1133,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1133",
+      "exp_num": 1133,
+      "title": "Final Closure of 10-Gate Scorecard Competition: Zero-Plaintext 15th-Century 2-Sheet Pen-and-Paper Procedure (V5) with Open-Tail & 1-Paragraph Glance-Back",
+      "headline": "Exp1133 (v15.244.0 — Final Closure of 10-Gate Scorecard Competition: Can a Zero-Plaintext 15th-Century \"Pen-and-Paper\" Procedure Break 10/10?)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 364",
+      "script": "src/exp1133_pen_and_paper_v5_10gate_final_verdict.py",
+      "parents": [
+        {
+          "exp_id": "Exp1132",
+          "exp_num": 1132,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1134",
+      "exp_num": 1134,
+      "title": "Paleographic Stroke-Primitive Decomposition & Vogt-Style Stroke-Expansion Cipher Bidirectional Attack (Forward DFA/FP8 + Reverse De-EVA BPE Re-Chunking QAP)",
+      "headline": "Exp1134 (v15.244.0 — Breaking the EVA Character-Unit Assumption: Paleographic Stroke-Primitive Decomposition & Vogt-Style Stroke-Expansion Cipher Bidirectional Attack)",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 364",
+      "script": "src/exp1134_stroke_decomposition_vogt_cipher_and_de_eva_rechunk.py",
+      "parents": [
+        {
+          "exp_id": "Exp1121",
+          "exp_num": 1121,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1135",
+      "exp_num": 1135,
+      "title": "Physical Anchor Direct Anatomy: f116v Prescription-Closing Concordance (oror/sheey) & f57v 4-Ring vs Exp1129 DFA-104 Blueprint Mapping",
+      "headline": "Exp1135 (v15.244.0 — Physical Anchor Direct Anatomy: f116v Prescription-Closing Concordance & f57v 4-Concentric-Ring vs Exp1129 DFA-104 Decompiled Blueprint Direct Mapping)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 364",
+      "script": "src/exp1135_f116v_concordance_and_f57v_4ring_dfa104_mapping.py",
       "parents": [
         {
           "exp_id": "Exp1129",
@@ -54105,6 +54191,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1121",
+      "target": "Exp1134",
+      "source_num": 1121,
+      "target_num": 1134,
+      "relation": "derived_from",
+      "note": "Sequential progression in E_Codicology_and_Materiality",
+      "evidence_source": "theme_chain"
+    },
+    {
       "source": "Exp1122",
       "target": "Exp1125",
       "source_num": 1122,
@@ -54157,6 +54252,24 @@
       "relation": "derived_from",
       "note": "[Phase 4 Batch 3 Route 3: 15c Pen-and-Paper Reverse-Engineering of DFA-104 on Full 10-Gate Scorecard] Distills DFA-104 into a 2-sheet human-executable zero-plaintext procedure (158 chart entries, 44 states, 961.9 spec bits, 8.0 working-memory bits): V4 achieves 6-8/10 across 5 seeds (best 8/10: 6/7 7FP, Two-Tier 5/5, exact DFA-104 |Q|=100-112 & forb=80.0-82.4% & top3=57.8-61.7% 5/5) while pinpointing 2 remaining walls blocking 10/10: finite-chart Heaps saturation (beta=0.716-0.745 < 0.75) and affix-only AR(1) drift (FP1 afZ=-0.04 vs 1.74)",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1129",
+      "target": "Exp1135",
+      "source_num": 1129,
+      "target_num": 1135,
+      "relation": "derived_from",
+      "note": "Cited in Exp1135 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1132",
+      "target": "Exp1133",
+      "source_num": 1132,
+      "target_num": 1133,
+      "relation": "derived_from",
+      "note": "Cited in Exp1133 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

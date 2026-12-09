@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500">
+<rect x="0" y="0" width="920" height="500" fill="#f8fafc"/>
+<text x="20" y="28" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Fig. 364 (v15.244.0 / Exp1133-1135): V5 Pen-and-Paper Closure, Stroke/Vogt Attack &amp; f116v/f57v Anchors</text>
+<text x="20" y="46" font-family="Helvetica,Arial,sans-serif" font-size="11" fill="#475569">Exp1133: Zero-plaintext V5 reaches 9/10 (0/5 10/10) | Exp1134: Vogt stroke cipher fails (|Q|=196-209); de-EVA stays compact | Exp1135: f116v/f57v NULL</text>
+<rect x="18" y="60" width="286" height="422" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="30" y="80" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#1e293b">A. Exp1133: V5 10-Gate Final Closure</text>
+<text x="30" y="95" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#64748b">2 sheets, 164 entries, 9.5 bits, 0 plaintext</text>
+<text x="30" y="114" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#334155">MS408 Q20 Real</text>
+<rect x="30" y="119" width="165.0" height="15" rx="3" fill="#0f766e"/>
+<text x="200.0" y="130" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#0f172a">10/10</text>
+<text x="30" y="152" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#334155">V4 Baseline</text>
+<rect x="30" y="157" width="115.5" height="15" rx="3" fill="#64748b"/>
+<text x="150.5" y="168" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#0f172a">7/10</text>
+<text x="30" y="190" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#334155">V5a +OpenTail</text>
+<rect x="30" y="195" width="132.0" height="15" rx="3" fill="#2563eb"/>
+<text x="167.0" y="206" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#0f172a">8/10 FP8=T</text>
+<text x="30" y="228" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#334155">V5b +ParaEcho</text>
+<rect x="30" y="233" width="148.5" height="15" rx="3" fill="#7c3aed"/>
+<text x="183.5" y="244" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#0f172a">9/10 7/7</text>
+<text x="30" y="266" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#334155">V5 Main Seed</text>
+<rect x="30" y="271" width="148.5" height="15" rx="3" fill="#d97706"/>
+<text x="183.5" y="282" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#0f172a">9/10</text>
+<text x="30" y="304" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#334155">V5 5-Seed Mean</text>
+<rect x="30" y="309" width="132.0" height="15" rx="3" fill="#ea580c"/>
+<text x="167.0" y="320" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#0f172a">8.0 (0/5 10/10)</text>
+<text x="30" y="362" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="bold" fill="#991b1b">Residual Trade-off (0/5 10/10):</text>
+<text x="30" y="378" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- V5b hits 7/7 (afZ=+0.89), fails FP8</text>
+<text x="30" y="394" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- V5 hits FP8 (4/5), TT (5/5), DFA (4/5)</text>
+<text x="30" y="410" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- OpenTail dilutes afZ to +0.72..+0.81</text>
+<text x="30" y="426" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Scorecard tuning permanently closed.</text>
+<rect x="316" y="60" width="288" height="422" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="328" y="80" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#1e293b">B. Exp1134: Stroke/Vogt &amp; De-EVA</text>
+<text x="328" y="95" font-family="Helvetica,Arial,sans-serif" font-size="10" fill="#64748b">Minimal DFA |Q| (lower = tighter slots)</text>
+<text x="328" y="114" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">MS408 Paleo1G</text>
+<rect x="328" y="118" width="64.5" height="14" rx="3" fill="#0f766e"/>
+<text x="397.5" y="129" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">104 (79% Forb)</text>
+<text x="328" y="148" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">Q20 De-EVA BPE22</text>
+<rect x="328" y="152" width="80.0" height="14" rx="3" fill="#0284c7"/>
+<text x="413.0" y="163" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">129 (74% Forb)</text>
+<text x="328" y="182" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">HerbalA De-EVA</text>
+<rect x="328" y="186" width="78.7" height="14" rx="3" fill="#0369a1"/>
+<text x="411.7" y="197" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">127 (75% Forb)</text>
+<text x="328" y="216" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">VogtAbj Latin</text>
+<rect x="328" y="220" width="121.5" height="14" rx="3" fill="#dc2626"/>
+<text x="454.5" y="231" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">196 (57% Forb)</text>
+<text x="328" y="250" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">VogtRaw Latin</text>
+<rect x="328" y="254" width="127.1" height="14" rx="3" fill="#b91c1c"/>
+<text x="460.1" y="265" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">205 (44% Forb)</text>
+<text x="328" y="284" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">VogtRaw German</text>
+<rect x="328" y="288" width="129.6" height="14" rx="3" fill="#991b1b"/>
+<text x="462.6" y="299" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">209 (52% Forb)</text>
+<text x="328" y="318" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">PosCtrl BPE24</text>
+<rect x="328" y="322" width="164.3" height="14" rx="3" fill="#7f1d1d"/>
+<text x="497.3" y="333" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">265 (55% Forb)</text>
+<text x="328" y="366" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="bold" fill="#1e293b">Odd-&gt;Even Blind QAP vs Latin:</text>
+<text x="328" y="382" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- PosCtrl VogtLatin BPE: r=+0.4116</text>
+<text x="328" y="398" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- MS408 Raw EVA: r=+0.4128</text>
+<text x="328" y="414" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- MS408 De-EVA BPE22: r=+0.3770 (down)</text>
+<text x="328" y="430" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Forward Vogt FP8: 0/6 (h2=2.43-2.63)</text>
+<rect x="616" y="60" width="286" height="422" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+<text x="628" y="80" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="bold" fill="#1e293b">C. Exp1135: f116v &amp; f57v vs DFA-104</text>
+<text x="628" y="96" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="bold" fill="#0f172a">1) f116v oror/sheey Co-Occurrence</text>
+<text x="628" y="112" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Exact oror: 7 total (5 prose, 1 P/L, f116v)</text>
+<text x="628" y="128" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Same-line fam: 91 vs 86.3 (1.06x, p=0.26)</text>
+<text x="628" y="144" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Para-final fam: 4 vs 9.2 (0.44x, p=0.98)</text>
+<text x="628" y="160" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Exact sheey+oror-fam: 10 vs 9.1 (p=0.42)</text>
+<text x="628" y="176" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#64748b">  (Ordered 7.5x is purely Wlast slot lock)</text>
+<text x="628" y="206" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="bold" fill="#0f172a">2) f57v 4 Rings vs DFA-104 Layers</text>
+<text x="628" y="222" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">Ring2 Outer: 19/21 (alien: g,v)</text>
+<rect x="628" y="227" width="131.2" height="13" rx="3" fill="#0284c7"/>
+<text x="764.2" y="237" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">90.5%</text>
+<text x="628" y="258" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">Ring3 4x13: 11/14 (alien: c,v,x)</text>
+<rect x="628" y="263" width="114.0" height="13" rx="3" fill="#dc2626"/>
+<text x="747.0" y="273" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">78.6%</text>
+<text x="628" y="294" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">Ring4 Inner: 16/18 (alien: v,x)</text>
+<rect x="628" y="299" width="128.9" height="13" rx="3" fill="#0284c7"/>
+<text x="761.9" y="309" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">88.9%</text>
+<text x="628" y="330" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">Ring5 Core: 16/19 (alien: c,v,x)</text>
+<rect x="628" y="335" width="122.1" height="13" rx="3" fill="#ea580c"/>
+<text x="755.1" y="345" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#0f172a">84.2%</text>
+<text x="628" y="382" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#991b1b">4x4 Bijection vs DFA-104: NULL</text>
+<text x="628" y="398" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- meanJ=0.4919 vs null 0.4598 (p=0.142)</text>
+<text x="628" y="414" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- Ring3 vs Depth0(13): 8/14 (p=0.337)</text>
+<text x="628" y="430" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">- f57v is distinct from DFA-104 table.</text>
+</svg>

@@ -1,0 +1,921 @@
+{
+  "experiment": "Exp1135",
+  "version": "v15.244.0",
+  "title": "Physical Anchor Direct Anatomy: f116v Prescription-Closing Concordance (oror/sheey) & f57v 4-Ring vs Exp1129 DFA-104 Blueprint Mapping",
+  "part1_f116v_concordance": {
+    "f116v_transcription_caveat": "ZL3b-n.txt transcribes <f116v.1,@Lx> as `oror.sheey<!valsch vbren so nim gaf mich o>`. Multispectral imaging published by the Lazarus Project (2024) has reopened reading debates on several characters of the German-Latin marginalia; all findings here are strictly conditional on the Voynich-script tokens `oror` and `sheey` in ZL3b-n.txt.",
+    "oror_exact_concordance_all_loci": [
+      {
+        "folio": "f81r",
+        "line_id": "18",
+        "section": "B",
+        "locus_class": "P",
+        "pos_idx": 5,
+        "line_len": 6,
+        "is_line_final": true,
+        "word": "oror",
+        "ctx_pm2": "shedy okeedy oror"
+      },
+      {
+        "folio": "f84r",
+        "line_id": "46",
+        "section": "B",
+        "locus_class": "P",
+        "pos_idx": 3,
+        "line_len": 6,
+        "is_line_final": false,
+        "word": "oror",
+        "ctx_pm2": "qokedy ar oror okedy okedy"
+      },
+      {
+        "folio": "f84v",
+        "line_id": "23",
+        "section": "B",
+        "locus_class": "P",
+        "pos_idx": 6,
+        "line_len": 7,
+        "is_line_final": true,
+        "word": "oror",
+        "ctx_pm2": "cthy korol oror"
+      },
+      {
+        "folio": "f102v2",
+        "line_id": "3",
+        "section": "P",
+        "locus_class": "L",
+        "pos_idx": 0,
+        "line_len": 1,
+        "is_line_final": true,
+        "word": "oror",
+        "ctx_pm2": "oror"
+      },
+      {
+        "folio": "f112v",
+        "line_id": "10",
+        "section": "S",
+        "locus_class": "P",
+        "pos_idx": 3,
+        "line_len": 4,
+        "is_line_final": true,
+        "word": "oror",
+        "ctx_pm2": "sheey okchedy oror"
+      },
+      {
+        "folio": "f113v",
+        "line_id": "12",
+        "section": "S",
+        "locus_class": "P",
+        "pos_idx": 4,
+        "line_len": 5,
+        "is_line_final": true,
+        "word": "oror",
+        "ctx_pm2": "arl olchey oror"
+      },
+      {
+        "folio": "f116v",
+        "line_id": "1",
+        "section": "T",
+        "locus_class": "L",
+        "pos_idx": 0,
+        "line_len": 2,
+        "is_line_final": false,
+        "word": "oror",
+        "ctx_pm2": "oror sheey"
+      }
+    ],
+    "oror_derivative_concordance_count": 17,
+    "oror_derivative_sample": [
+      {
+        "folio": "f13r",
+        "line_id": "10",
+        "section": "H",
+        "locus_class": "P",
+        "pos_idx": 2,
+        "line_len": 3,
+        "is_line_final": true,
+        "word": "okorory",
+        "ctx_pm2": "sotchy kchy okorory"
+      },
+      {
+        "folio": "f15v",
+        "line_id": "1",
+        "section": "H",
+        "locus_class": "P",
+        "pos_idx": 0,
+        "line_len": 5,
+        "is_line_final": false,
+        "word": "poror",
+        "ctx_pm2": "poror orshy choiin"
+      },
+      {
+        "folio": "f16r",
+        "line_id": "10",
+        "section": "H",
+        "locus_class": "P",
+        "pos_idx": 0,
+        "line_len": 7,
+        "is_line_final": false,
+        "word": "toror",
+        "ctx_pm2": "toror daly dal"
+      },
+      {
+        "folio": "f28r",
+        "line_id": "5",
+        "section": "H",
+        "locus_class": "P",
+        "pos_idx": 2,
+        "line_len": 7,
+        "is_line_final": false,
+        "word": "kchoror",
+        "ctx_pm2": "oksho otorchy kchoror chodaiin sho"
+      },
+      {
+        "folio": "f36r",
+        "line_id": "7",
+        "section": "H",
+        "locus_class": "P",
+        "pos_idx": 5,
+        "line_len": 7,
+        "is_line_final": false,
+        "word": "ytorory",
+        "ctx_pm2": "dy okchy ytorory sold"
+      },
+      {
+        "folio": "f37v",
+        "line_id": "11",
+        "section": "H",
+        "locus_class": "P",
+        "pos_idx": 1,
+        "line_len": 4,
+        "is_line_final": false,
+        "word": "choror",
+        "ctx_pm2": "qotoiin choror cthol daiin"
+      },
+      {
+        "folio": "f56v",
+        "line_id": "1",
+        "section": "H",
+        "locus_class": "P",
+        "pos_idx": 6,
+        "line_len": 7,
+        "is_line_final": true,
+        "word": "choror",
+        "ctx_pm2": "shor qotcheol choror"
+      },
+      {
+        "folio": "f78r",
+        "line_id": "46",
+        "section": "B",
+        "locus_class": "L",
+        "pos_idx": 1,
+        "line_len": 2,
+        "is_line_final": true,
+        "word": "orory",
+        "ctx_pm2": "otarodlay orory"
+      },
+      {
+        "folio": "f82r",
+        "line_id": "40",
+        "section": "B",
+        "locus_class": "L",
+        "pos_idx": 0,
+        "line_len": 1,
+        "is_line_final": true,
+        "word": "sororl",
+        "ctx_pm2": "sororl"
+      },
+      {
+        "folio": "f86v6",
+        "line_id": "38",
+        "section": "T",
+        "locus_class": "P",
+        "pos_idx": 3,
+        "line_len": 10,
+        "is_line_final": false,
+        "word": "toror",
+        "ctx_pm2": "otal kal toror olaiin okeockhey"
+      },
+      {
+        "folio": "f88r",
+        "line_id": "16",
+        "section": "P",
+        "locus_class": "L",
+        "pos_idx": 0,
+        "line_len": 1,
+        "is_line_final": true,
+        "word": "sorory",
+        "ctx_pm2": "sorory"
+      },
+      {
+        "folio": "f99v",
+        "line_id": "21",
+        "section": "P",
+        "locus_class": "P",
+        "pos_idx": 0,
+        "line_len": 10,
+        "is_line_final": false,
+        "word": "doror",
+        "ctx_pm2": "doror okeeody opar"
+      }
+    ],
+    "sheey_prose_count": 144,
+    "sheey_top10_left1": [
+      [
+        "ol",
+        11
+      ],
+      [
+        "qokain",
+        4
+      ],
+      [
+        "chor",
+        3
+      ],
+      [
+        "aiin",
+        3
+      ],
+      [
+        "qol",
+        3
+      ],
+      [
+        "dor",
+        2
+      ],
+      [
+        "ar",
+        2
+      ],
+      [
+        "cheeky",
+        2
+      ],
+      [
+        "okeor",
+        2
+      ],
+      [
+        "l",
+        2
+      ]
+    ],
+    "sheey_top10_right1": [
+      [
+        "qokain",
+        6
+      ],
+      [
+        "qokey",
+        4
+      ],
+      [
+        "qokaiin",
+        4
+      ],
+      [
+        "daiin",
+        3
+      ],
+      [
+        "or",
+        3
+      ],
+      [
+        "qol",
+        3
+      ],
+      [
+        "qokeey",
+        3
+      ],
+      [
+        "qokol",
+        3
+      ],
+      [
+        "cthy",
+        2
+      ],
+      [
+        "s",
+        2
+      ]
+    ],
+    "sheey_family": [
+      "chedy",
+      "cheey",
+      "chey",
+      "shedy",
+      "sheey",
+      "shey"
+    ],
+    "oror_family": [
+      "am",
+      "ary",
+      "dam",
+      "okam",
+      "oly",
+      "oror"
+    ],
+    "cooccurrence_permutation_5000x": {
+      "same_line_sheey_fam_and_oror_fam": {
+        "observed": 91,
+        "null_mean": 86.27,
+        "ratio": 1.055,
+        "z_score": 0.72,
+        "perm_p_one_sided": 0.2641
+      },
+      "ordered_frame_sheey_fam_before_linefinal_oror_fam": {
+        "observed": 68,
+        "null_mean": 9.02,
+        "ratio": 7.538,
+        "z_score": 19.72,
+        "perm_p_one_sided": 0.0002
+      },
+      "para_final_line_sheey_fam_and_oror_fam": {
+        "observed": 4,
+        "null_mean": 9.16,
+        "ratio": 0.437,
+        "z_score": -1.82,
+        "perm_p_one_sided": 0.983
+      },
+      "exact_sheey_and_oror_fam_same_line": {
+        "observed": 10,
+        "null_mean": 9.09,
+        "ratio": 1.1,
+        "z_score": 0.33,
+        "perm_p_one_sided": 0.4241
+      }
+    },
+    "exact_sheey_plus_oror_fam_lines_count": 10,
+    "exact_sheey_plus_oror_fam_sample": [
+      {
+        "folio": "f8r",
+        "section": "H",
+        "is_para_final": false,
+        "line": "qotor chor chor sheey dchol shesed chof chy dam"
+      },
+      {
+        "folio": "f54r",
+        "section": "H",
+        "is_para_final": false,
+        "line": "dor s sheey ksheody sho or cheey chety sol desh dam dam"
+      },
+      {
+        "folio": "f79v",
+        "section": "B",
+        "is_para_final": false,
+        "line": "dol sheey qol olkshey qokeedy olkeedy qol okaiin oly"
+      },
+      {
+        "folio": "f80r",
+        "section": "B",
+        "is_para_final": false,
+        "line": "okchey qoky chedy qokain shedy qol sheey qokal dar ary"
+      },
+      {
+        "folio": "f84r",
+        "section": "B",
+        "is_para_final": false,
+        "line": "tol or sheey chckhdy schckhy dal y shedy otedy qol or ol eedy qokeey or oly"
+      },
+      {
+        "folio": "f86v6",
+        "section": "T",
+        "is_para_final": false,
+        "line": "oreeey lkeeor daiin olteody tar otyteeodaiin yty sheey tar ar am ody"
+      },
+      {
+        "folio": "f101r",
+        "section": "P",
+        "is_para_final": false,
+        "line": "okeor r sheol qokol shey dol shey okeey ctheey yteeoldy kchol ol sheody or ol sheor qotoiir otol sheey s sheo tchey ol dar am"
+      },
+      {
+        "folio": "f101v",
+        "section": "P",
+        "is_para_final": false,
+        "line": "olaiin okeol cheo kol ches sheey qoor qokeody cheor okeo cheey cthey ory ctheey qokeey shol ody cheol oralar shey qokar ary"
+      },
+      {
+        "folio": "f112v",
+        "section": "S",
+        "is_para_final": true,
+        "line": "dain sheey okchedy oror"
+      },
+      {
+        "folio": "f112v",
+        "section": "S",
+        "is_para_final": false,
+        "line": "pchodain okeedy qokeedy olkeedy qokain sheey qokedar aiin am"
+      }
+    ]
+  },
+  "part2_f57v_vs_dfa104": {
+    "f57v_rings_inventory": {
+      "Ring2_OuterText": {
+        "line_id": "2",
+        "n_tokens": 54,
+        "n_glyphs": 151,
+        "unique_glyphs": [
+          "C",
+          "E",
+          "I",
+          "S",
+          "a",
+          "d",
+          "e",
+          "f",
+          "g",
+          "k",
+          "l",
+          "m",
+          "n",
+          "o",
+          "p",
+          "q",
+          "r",
+          "s",
+          "t",
+          "v",
+          "y"
+        ],
+        "glyph_counts": {
+          "o": 21,
+          "a": 19,
+          "d": 15,
+          "s": 14,
+          "y": 12,
+          "k": 11,
+          "l": 10,
+          "r": 10,
+          "e": 8,
+          "f": 4,
+          "S": 4,
+          "v": 3,
+          "E": 3,
+          "C": 3,
+          "t": 3,
+          "I": 3,
+          "m": 2,
+          "p": 2,
+          "n": 2,
+          "g": 1,
+          "q": 1
+        },
+        "n_unique_glyphs": 21,
+        "paleo_bigrams": [
+          "CC",
+          "CE",
+          "Cy",
+          "Es",
+          "Ey",
+          "In",
+          "Ir",
+          "Sd",
+          "Se",
+          "Sk",
+          "aI",
+          "al",
+          "am",
+          "ar",
+          "as",
+          "dS",
+          "da",
+          "dd",
+          "de",
+          "dk",
+          "dy",
+          "ea",
+          "ed",
+          "ef",
+          "eo",
+          "er",
+          "ey",
+          "fC",
+          "fo",
+          "kE",
+          "ka",
+          "ke",
+          "ls",
+          "od",
+          "oe",
+          "of",
+          "ok",
+          "ol",
+          "op",
+          "os",
+          "ot",
+          "pC",
+          "pa",
+          "qo",
+          "ra",
+          "rk",
+          "ro",
+          "sa",
+          "so",
+          "te",
+          "ty",
+          "vs",
+          "yt"
+        ]
+      },
+      "Ring3_4x13_Key": {
+        "line_id": "3",
+        "n_tokens": 56,
+        "n_glyphs": 56,
+        "unique_glyphs": [
+          "c",
+          "d",
+          "f",
+          "i",
+          "k",
+          "l",
+          "m",
+          "o",
+          "p",
+          "r",
+          "t",
+          "v",
+          "x",
+          "y"
+        ],
+        "glyph_counts": {
+          "r": 8,
+          "v": 8,
+          "o": 4,
+          "l": 4,
+          "d": 4,
+          "x": 4,
+          "k": 4,
+          "m": 4,
+          "t": 4,
+          "y": 4,
+          "c": 3,
+          "f": 2,
+          "p": 2,
+          "i": 1
+        },
+        "n_unique_glyphs": 14,
+        "paleo_bigrams": []
+      },
+      "Ring4_InnerText": {
+        "line_id": "4",
+        "n_tokens": 30,
+        "n_glyphs": 93,
+        "unique_glyphs": [
+          "C",
+          "E",
+          "I",
+          "S",
+          "a",
+          "d",
+          "e",
+          "f",
+          "k",
+          "l",
+          "n",
+          "o",
+          "r",
+          "s",
+          "t",
+          "v",
+          "x",
+          "y"
+        ],
+        "glyph_counts": {
+          "o": 13,
+          "d": 12,
+          "a": 11,
+          "e": 7,
+          "l": 6,
+          "y": 5,
+          "k": 5,
+          "r": 5,
+          "I": 4,
+          "n": 4,
+          "t": 4,
+          "C": 4,
+          "E": 4,
+          "s": 3,
+          "f": 2,
+          "v": 2,
+          "S": 1,
+          "x": 1
+        },
+        "n_unique_glyphs": 18,
+        "paleo_bigrams": [
+          "Ce",
+          "Co",
+          "Ee",
+          "Eo",
+          "In",
+          "Se",
+          "aI",
+          "al",
+          "ar",
+          "dE",
+          "da",
+          "dk",
+          "ed",
+          "es",
+          "et",
+          "ey",
+          "fC",
+          "kE",
+          "ke",
+          "lk",
+          "od",
+          "of",
+          "ok",
+          "ol",
+          "or",
+          "os",
+          "ot",
+          "ro",
+          "tC",
+          "ta",
+          "te",
+          "ty",
+          "vo",
+          "yf"
+        ]
+      },
+      "Ring5_CoreKey": {
+        "line_id": "5",
+        "n_tokens": 33,
+        "n_glyphs": 56,
+        "unique_glyphs": [
+          "E",
+          "I",
+          "S",
+          "a",
+          "c",
+          "d",
+          "e",
+          "f",
+          "k",
+          "l",
+          "m",
+          "n",
+          "o",
+          "r",
+          "s",
+          "t",
+          "v",
+          "x",
+          "y"
+        ],
+        "glyph_counts": {
+          "o": 7,
+          "l": 6,
+          "r": 6,
+          "a": 6,
+          "d": 6,
+          "y": 4,
+          "t": 4,
+          "s": 3,
+          "k": 2,
+          "x": 2,
+          "e": 2,
+          "v": 1,
+          "m": 1,
+          "I": 1,
+          "n": 1,
+          "c": 1,
+          "f": 1,
+          "S": 1,
+          "E": 1
+        },
+        "n_unique_glyphs": 19,
+        "paleo_bigrams": [
+          "Eo",
+          "In",
+          "Se",
+          "aI",
+          "al",
+          "ar",
+          "da",
+          "dy",
+          "ek",
+          "eo",
+          "ky",
+          "od",
+          "ot",
+          "tE",
+          "te",
+          "to"
+        ]
+      }
+    },
+    "dfa104_4layers": {
+      "L0_Depth0_Prefix13": [
+        "C",
+        "S",
+        "a",
+        "d",
+        "k",
+        "l",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "y"
+      ],
+      "L1_Depth1_2_MedialHub": [
+        "E",
+        "I",
+        "K",
+        "T",
+        "a",
+        "d",
+        "e",
+        "f",
+        "k",
+        "l",
+        "m",
+        "o",
+        "p",
+        "r",
+        "t",
+        "y"
+      ],
+      "L2_Top5_Bottleneck_In": [
+        "C",
+        "K",
+        "T",
+        "d",
+        "e",
+        "k",
+        "o",
+        "q"
+      ],
+      "L3_Depth3_5_Closing": [
+        "C",
+        "E",
+        "I",
+        "a",
+        "d",
+        "e",
+        "i",
+        "l",
+        "m",
+        "n",
+        "o",
+        "r",
+        "s",
+        "y"
+      ]
+    },
+    "ring_dfa104_diagnostics": {
+      "Ring2_OuterText": {
+        "n_unique_glyphs": 21,
+        "inside_dfa104_22glyphs": 19,
+        "outside_dfa104_alien_glyphs": [
+          "g",
+          "v"
+        ],
+        "dfa104_coverage_pct": 90.48,
+        "n_ring_bigrams": 53,
+        "dfa104_allowed_bigram_compliance_pct": 75.47
+      },
+      "Ring3_4x13_Key": {
+        "n_unique_glyphs": 14,
+        "inside_dfa104_22glyphs": 11,
+        "outside_dfa104_alien_glyphs": [
+          "c",
+          "v",
+          "x"
+        ],
+        "dfa104_coverage_pct": 78.57,
+        "n_ring_bigrams": 0,
+        "dfa104_allowed_bigram_compliance_pct": null
+      },
+      "Ring4_InnerText": {
+        "n_unique_glyphs": 18,
+        "inside_dfa104_22glyphs": 16,
+        "outside_dfa104_alien_glyphs": [
+          "v",
+          "x"
+        ],
+        "dfa104_coverage_pct": 88.89,
+        "n_ring_bigrams": 34,
+        "dfa104_allowed_bigram_compliance_pct": 85.29
+      },
+      "Ring5_CoreKey": {
+        "n_unique_glyphs": 19,
+        "inside_dfa104_22glyphs": 16,
+        "outside_dfa104_alien_glyphs": [
+          "c",
+          "v",
+          "x"
+        ],
+        "dfa104_coverage_pct": 84.21,
+        "n_ring_bigrams": 16,
+        "dfa104_allowed_bigram_compliance_pct": 100.0
+      }
+    },
+    "jaccard_4x4_matrix": {
+      "Ring2_OuterText": {
+        "L0_Depth0_Prefix13": 0.619,
+        "L1_Depth1_2_MedialHub": 0.6087,
+        "L2_Top5_Bottleneck_In": 0.2609,
+        "L3_Depth3_5_Closing": 0.5909
+      },
+      "Ring3_4x13_Key": {
+        "L0_Depth0_Prefix13": 0.4211,
+        "L1_Depth1_2_MedialHub": 0.5,
+        "L2_Top5_Bottleneck_In": 0.1579,
+        "L3_Depth3_5_Closing": 0.3333
+      },
+      "Ring4_InnerText": {
+        "L0_Depth0_Prefix13": 0.55,
+        "L1_Depth1_2_MedialHub": 0.5455,
+        "L2_Top5_Bottleneck_In": 0.2381,
+        "L3_Depth3_5_Closing": 0.6
+      },
+      "Ring5_CoreKey": {
+        "L0_Depth0_Prefix13": 0.4545,
+        "L1_Depth1_2_MedialHub": 0.5909,
+        "L2_Top5_Bottleneck_In": 0.1739,
+        "L3_Depth3_5_Closing": 0.5714
+      }
+    },
+    "optimal_4x4_bijection": {
+      "mapping": [
+        [
+          "Ring2_OuterText",
+          "L0_Depth0_Prefix13"
+        ],
+        [
+          "Ring3_4x13_Key",
+          "L2_Top5_Bottleneck_In"
+        ],
+        [
+          "Ring4_InnerText",
+          "L3_Depth3_5_Closing"
+        ],
+        [
+          "Ring5_CoreKey",
+          "L1_Depth1_2_MedialHub"
+        ]
+      ],
+      "mean_jaccard": 0.4919,
+      "null_mean_max_jaccard": 0.4598,
+      "z_score": 1.07,
+      "perm_p_5000x": 0.1418
+    },
+    "ring3_key_vs_dfa104_depth0_13glyph": {
+      "ring3_unique_glyphs": [
+        "c",
+        "d",
+        "f",
+        "i",
+        "k",
+        "l",
+        "m",
+        "o",
+        "p",
+        "r",
+        "t",
+        "v",
+        "x",
+        "y"
+      ],
+      "dfa104_depth0_13glyphs": [
+        "C",
+        "S",
+        "a",
+        "d",
+        "k",
+        "l",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "y"
+      ],
+      "shared_glyphs": [
+        "d",
+        "k",
+        "l",
+        "o",
+        "p",
+        "r",
+        "t",
+        "y"
+      ],
+      "n_shared": 8,
+      "jaccard": 0.4211,
+      "null_mean_shared": 6.97,
+      "perm_p_5000x": 0.3367
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}
