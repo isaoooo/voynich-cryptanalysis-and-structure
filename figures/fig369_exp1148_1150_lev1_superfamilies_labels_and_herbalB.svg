@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500">
+<rect x="0" y="0" width="920" height="500" fill="#fbfbfa"/>
+<text x="24" y="28" font-family="Helvetica,Arial,sans-serif" font-size="13.0" font-weight="bold" fill="#18222f">Fig. 369 (v15.249.0): Lev=1 Super-Stems (Exp1148), @L Label Network (Exp1149), Herbal B &amp; Alphita Labels (Exp1150)</text>
+<text x="24" y="45" font-family="Helvetica,Arial,sans-serif" font-size="9.9" fill="#4c5b6b">201 stems -&gt; 85 Lev=1 families &amp; Botanical NULL | 1,186 @L labels &amp; Pharma Lf/Lc split | @L-Exclusive drops to 15c Alphita Lev=1 sparsity</text>
+<rect x="20" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>
+<text x="32" y="78" font-family="Helvetica,Arial,sans-serif" font-size="10.8" font-weight="bold" fill="#18222f">A. Lev=1 Super-Stems (Exp1148)</text>
+<text x="32" y="94" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#4c5b6b">Collapsed Max-Folio Share vs Uncollapsed (Exp1145)</text>
+<text x="32" y="108" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">HA &amp; Q20 drop to shuffle NULL; HB/Q13 stay high</text>
+<text x="32" y="134" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#18222f">HerbalA 50-&gt;18 <tspan font-weight="normal" fill="#566573">(z=+0.55 ns)</tspan></text>
+<rect x="32" y="139" width="60.4" height="11" rx="2" fill="#b9770e"/>
+<text x="97.4" y="148" font-family="Helvetica,Arial,sans-serif" font-size="8.2" fill="#18222f">Coll 0.158</text>
+<rect x="32" y="153" width="74.9" height="11" rx="2" fill="#aab7b8"/>
+<text x="111.9" y="162" font-family="Helvetica,Arial,sans-serif" font-size="8.2" fill="#566573">Raw 0.196</text>
+<text x="32" y="192" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#18222f">Stars Q20 97-&gt;35 <tspan font-weight="normal" fill="#566573">(z=+0.87 ns)</tspan></text>
+<rect x="32" y="197" width="84.1" height="11" rx="2" fill="#1f618d"/>
+<text x="121.1" y="206" font-family="Helvetica,Arial,sans-serif" font-size="8.2" fill="#18222f">Coll 0.221</text>
+<rect x="32" y="211" width="100.7" height="11" rx="2" fill="#aab7b8"/>
+<text x="137.7" y="220" font-family="Helvetica,Arial,sans-serif" font-size="8.2" fill="#566573">Raw 0.264</text>
+<text x="32" y="250" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#18222f">HerbalB 13-&gt;9 <tspan font-weight="normal" fill="#566573">(z=+3.18*)</tspan></text>
+<rect x="32" y="255" width="125.0" height="11" rx="2" fill="#c0392b"/>
+<text x="162.0" y="264" font-family="Helvetica,Arial,sans-serif" font-size="8.2" fill="#18222f">Coll 0.328</text>
+<rect x="32" y="269" width="120.5" height="11" rx="2" fill="#aab7b8"/>
+<text x="157.5" y="278" font-family="Helvetica,Arial,sans-serif" font-size="8.2" fill="#566573">Raw 0.316</text>
+<text x="32" y="308" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#18222f">BalneoQ13 41-&gt;23 <tspan font-weight="normal" fill="#566573">(z=+4.68*)</tspan></text>
+<rect x="32" y="313" width="126.1" height="11" rx="2" fill="#117a65"/>
+<text x="163.1" y="322" font-family="Helvetica,Arial,sans-serif" font-size="8.2" fill="#18222f">Coll 0.331</text>
+<rect x="32" y="327" width="111.2" height="11" rx="2" fill="#aab7b8"/>
+<text x="148.2" y="336" font-family="Helvetica,Arial,sans-serif" font-size="8.2" fill="#566573">Raw 0.291</text>
+<rect x="30" y="362" width="266" height="106" rx="4" fill="#fef9e7" stroke="#f9e79f" stroke-width="1"/>
+<text x="38" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#7d6608">Herbal A 87-Folio Re-Test: STILL NULL</text>
+<text x="38" y="394" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">All 18 Super-Fams Partial Mantel r=-0.112 (p=0.978)</text>
+<text x="38" y="409" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">5D CCA r1=0.372 (p=0.643) | BH-FDR 0/10</text>
+<text x="38" y="424" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">Multi-Stem (&gt;=2) Partial Mantel r=-0.106 (p=0.978)</text>
+<text x="38" y="440" font-family="Helvetica,Arial,sans-serif" font-size="8.3" font-weight="bold" fill="#922b21">Herbal B (24f, Exp1150) ALSO NULL:</text>
+<text x="38" y="455" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">Partial Mantel r=+0.080 (p=0.131) | FDR 0/10</text>
+<rect x="316" y="58" width="288" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>
+<text x="328" y="78" font-family="Helvetica,Arial,sans-serif" font-size="10.8" font-weight="bold" fill="#18222f">B. @L Label Transfer (Exp1149)</text>
+<text x="328" y="94" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#4c5b6b">All 226f: 1,186 tok / 855 types | Excl 53.3%</text>
+<text x="328" y="108" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">% of @L Types Appearing in Any @P Prose</text>
+<text x="328" y="132" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#18222f">Stars @L (n=37)</text>
+<rect x="430" y="122" width="98.5" height="12" rx="2" fill="#1f618d"/>
+<text x="532.5" y="132" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#1f618d">73.0%</text>
+<text x="328" y="159" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#18222f">Balneo @L (n=113)</text>
+<rect x="430" y="149" width="94.4" height="12" rx="2" fill="#117a65"/>
+<text x="528.4" y="159" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#117a65">69.9%</text>
+<text x="328" y="186" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#18222f">Herbal @L (n=20)</text>
+<rect x="430" y="176" width="87.8" height="12" rx="2" fill="#27ae60"/>
+<text x="521.8" y="186" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#27ae60">65.0%</text>
+<text x="328" y="213" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#18222f">Cosmo @L (n=194)</text>
+<rect x="430" y="203" width="77.2" height="12" rx="2" fill="#2980b9"/>
+<text x="511.2" y="213" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#2980b9">57.2%</text>
+<text x="328" y="240" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#18222f">Astro @L (n=142)</text>
+<rect x="430" y="230" width="76.1" height="12" rx="2" fill="#5dade2"/>
+<text x="510.1" y="240" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#5dade2">56.3%</text>
+<text x="328" y="267" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#18222f">Pharma @Lf Plant</text>
+<rect x="430" y="257" width="70.3" height="12" rx="2" fill="#d35400"/>
+<text x="504.3" y="267" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#d35400">52.0%</text>
+<text x="328" y="294" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#18222f">Zodiac @Lz (n=282)</text>
+<rect x="430" y="284" width="68.5" height="12" rx="2" fill="#8e44ad"/>
+<text x="502.5" y="294" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#8e44ad">50.7%</text>
+<text x="328" y="321" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#18222f">Pharma @Lc Jar</text>
+<rect x="430" y="311" width="13.5" height="12" rx="2" fill="#c0392b"/>
+<text x="447.5" y="321" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#c0392b">10.0%</text>
+<rect x="326" y="346" width="268" height="122" rx="4" fill="#eaf2f8" stroke="#a9cce3" stroke-width="1"/>
+<text x="334" y="362" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#1b4f72">Pharma @Lf vs @Lc Double Dissociation</text>
+<text x="334" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">To HerbalA: @Lf 30.6% vs @Lc 5.0% (p=0.0003*)</text>
+<text x="334" y="393" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">To Q20: @Lf 23.0% vs @Lc 2.5% (p=0.0017*)</text>
+<text x="334" y="408" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">@Lf-&gt;Q20 vs CurA prose null: z=+13.24*</text>
+<text x="334" y="425" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#1b4f72">@L-Exclusive (53.3%) Morphology:</text>
+<text x="334" y="441" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">Longer: 6.61 vs 4.88 EVA (p&lt;1e-8) | qo 0.7%</text>
+<text x="334" y="456" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">Alien glyphs 4.2x enriched (7.0% vs 1.8%*)</text>
+<rect x="614" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>
+<text x="626" y="78" font-family="Helvetica,Arial,sans-serif" font-size="10.8" font-weight="bold" fill="#18222f">C. @L vs 15c Alphita (Exp1150)</text>
+<text x="626" y="94" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#4c5b6b">Paleo Lev=1 Neighbor % (color) vs Alphita (gray)</text>
+<text x="626" y="108" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">Length- &amp; Size-Matched 15c Noun Benchmark</text>
+<text x="626" y="132" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#18222f">All @L Shared <tspan font-weight="normal" fill="#566573">(3.4x*)</tspan></text>
+<rect x="626" y="136" width="128.4" height="10" rx="2" fill="#c0392b"/>
+<text x="759.4" y="144" font-family="Helvetica,Arial,sans-serif" font-size="8.0" fill="#18222f">62.0%</text>
+<rect x="626" y="148" width="38.0" height="9" rx="2" fill="#aab7b8"/>
+<text x="669.0" y="156" font-family="Helvetica,Arial,sans-serif" font-size="7.8" fill="#566573">Alph 18.3%</text>
+<text x="626" y="174" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#18222f">Zodiac @Lz All <tspan font-weight="normal" fill="#566573">(6.2x*)</tspan></text>
+<rect x="626" y="178" width="120.1" height="10" rx="2" fill="#8e44ad"/>
+<text x="751.1" y="186" font-family="Helvetica,Arial,sans-serif" font-size="8.0" fill="#18222f">58.0%</text>
+<rect x="626" y="190" width="19.5" height="9" rx="2" fill="#aab7b8"/>
+<text x="650.5" y="198" font-family="Helvetica,Arial,sans-serif" font-size="7.8" fill="#566573">Alph 9.4%</text>
+<text x="626" y="216" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#18222f">Pharma @Lf Plant <tspan font-weight="normal" fill="#566573">(3.8x*)</tspan></text>
+<rect x="626" y="220" width="82.9" height="10" rx="2" fill="#d35400"/>
+<text x="713.9" y="228" font-family="Helvetica,Arial,sans-serif" font-size="8.0" fill="#18222f">40.0%</text>
+<rect x="626" y="232" width="22.1" height="9" rx="2" fill="#aab7b8"/>
+<text x="653.1" y="240" font-family="Helvetica,Arial,sans-serif" font-size="7.8" fill="#566573">Alph 10.7%</text>
+<text x="626" y="258" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#18222f">Zodiac @Lz Excl <tspan font-weight="normal" fill="#566573">(2.3x*)</tspan></text>
+<rect x="626" y="262" width="37.3" height="10" rx="2" fill="#2980b9"/>
+<text x="668.3" y="270" font-family="Helvetica,Arial,sans-serif" font-size="8.0" fill="#18222f">18.0%</text>
+<rect x="626" y="274" width="16.5" height="9" rx="2" fill="#aab7b8"/>
+<text x="647.5" y="282" font-family="Helvetica,Arial,sans-serif" font-size="7.8" fill="#566573">Alph 8.0%</text>
+<text x="626" y="300" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#18222f">Pharma @Lc Jar <tspan font-weight="normal" fill="#566573">(ns)</tspan></text>
+<rect x="626" y="304" width="20.7" height="10" rx="2" fill="#16a085"/>
+<text x="651.7" y="312" font-family="Helvetica,Arial,sans-serif" font-size="8.0" fill="#18222f">10.0%</text>
+<rect x="626" y="316" width="7.0" height="9" rx="2" fill="#aab7b8"/>
+<text x="638.0" y="324" font-family="Helvetica,Arial,sans-serif" font-size="7.8" fill="#566573">Alph 3.4%</text>
+<text x="626" y="342" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#18222f">All @L Exclusive <tspan font-weight="normal" fill="#566573">(1.2x ns)</tspan></text>
+<rect x="626" y="346" width="20.7" height="10" rx="2" fill="#117a65"/>
+<text x="651.7" y="354" font-family="Helvetica,Arial,sans-serif" font-size="8.0" fill="#18222f">10.0%</text>
+<rect x="626" y="358" width="17.0" height="9" rx="2" fill="#aab7b8"/>
+<text x="648.0" y="366" font-family="Helvetica,Arial,sans-serif" font-size="7.8" fill="#566573">Alph 8.2%</text>
+<rect x="624" y="384" width="266" height="84" rx="4" fill="#e8f8f5" stroke="#a3e4d7" stroke-width="1"/>
+<text x="632" y="400" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#0e6251">Sharp Bifurcation Inside @L Labels!</text>
+<text x="632" y="416" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">Prose-shared @L: 62.0% Lev=1 (3.4x Alphita)</text>
+<text x="632" y="431" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">Zodiac @Lz / @Lf: 40-58% (3.8-6.2x Alphita)</text>
+<text x="632" y="446" font-family="Helvetica,Arial,sans-serif" font-size="8.3" font-weight="bold" fill="#0e6251">@L-Exclusive drops to 10.0% vs 8.2% (p=0.37)</text>
+<text x="632" y="460" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">(EVA: 2.0% vs 6.2%) -&gt; Alphita-like sparsity!</text>
+</svg>

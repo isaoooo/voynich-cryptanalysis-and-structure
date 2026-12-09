@@ -1,0 +1,784 @@
+{
+  "experiment": "Exp1148",
+  "title": "Irreducible Stem Lev=1 Super-Stem Family Collapse & Herbal A Botanical Illustration Re-Test",
+  "data_provenance": {
+    "ms408": "[REAL-MS408] ZL3b-n.txt + Exp1145 catalog",
+    "images": "[REAL-RAW-IMAGE-150DPI] 87 mapped Herbal A folios (Exp1143/1147 pigment-safe mask)"
+  },
+  "section_collapse_and_specificity": {
+    "HerbalA": {
+      "n_stems_input": 50,
+      "n_lev1_families_paleo": 18,
+      "collapse_ratio_paleo": 0.36,
+      "n_lev1_families_eva": 26,
+      "collapse_ratio_eva": 0.52,
+      "n_multistem_families_paleo": 7,
+      "n_singletons_paleo": 11,
+      "largest_family_size_paleo": 12,
+      "largest_family_members_paleo": [
+        "Can",
+        "S",
+        "San",
+        "Se",
+        "To",
+        "Tom",
+        "d",
+        "da",
+        "dan",
+        "do",
+        "g",
+        "t"
+      ],
+      "collapsed_metrics": {
+        "single_folio_max_share": 0.1582,
+        "norm_folio_entropy": 0.5092,
+        "folio_gini": 0.8638,
+        "within_folio_repeat_rate": 0.1309,
+        "within_para_repeat_rate": 0.0812,
+        "pct_single_folio_ge50": 0.0,
+        "n_families": 16,
+        "n_multistem_families": 7,
+        "max_family_size": 12
+      },
+      "multistem_only_max_share": 0.1003,
+      "multistem_only_folio_rep": 0.2476,
+      "uncollapsed_exp1145_max_share": 0.1963,
+      "uncollapsed_exp1145_folio_rep": 0.0849,
+      "delta_collapsed_minus_uncollapsed_max_share": -0.0381,
+      "folio_shuffle_null_200x": {
+        "single_folio_max_share": {
+          "mean": 0.151,
+          "sd": 0.0131
+        },
+        "norm_folio_entropy": {
+          "mean": 0.5189,
+          "sd": 0.0046
+        },
+        "within_folio_repeat_rate": {
+          "mean": 0.1089,
+          "sd": 0.0169
+        }
+      },
+      "collapsed_vs_shuf_max_share_z": 0.55,
+      "collapsed_vs_shuf_folio_rep_z": 1.302,
+      "top_families_by_size": [
+        {
+          "family_id": "F01_Can",
+          "n_stems": 12,
+          "freq_p": 85,
+          "n_folios": 48,
+          "top_folio": "f8r",
+          "single_folio_max_share": 0.0471,
+          "members": [
+            "Can",
+            "S",
+            "San",
+            "Se",
+            "To",
+            "Tom",
+            "d",
+            "da",
+            "dan",
+            "do",
+            "g",
+            "t"
+          ]
+        },
+        {
+          "family_id": "F02_Ceedy",
+          "n_stems": 11,
+          "freq_p": 161,
+          "n_folios": 60,
+          "top_folio": "f17v",
+          "single_folio_max_share": 0.0745,
+          "members": [
+            "Ceedy",
+            "Seedy",
+            "Teedy",
+            "kCeedy",
+            "keedy",
+            "okeedy",
+            "oteedy",
+            "qokeedy",
+            "teedy",
+            "yCeedy",
+            "ykeedy"
+          ]
+        },
+        {
+          "family_id": "F03_Coly",
+          "n_stems": 4,
+          "freq_p": 30,
+          "n_folios": 28,
+          "top_folio": "f47r",
+          "single_folio_max_share": 0.0667,
+          "members": [
+            "Coly",
+            "Cory",
+            "Coy",
+            "oly"
+          ]
+        },
+        {
+          "family_id": "F04_kCo",
+          "n_stems": 4,
+          "freq_p": 21,
+          "n_folios": 17,
+          "top_folio": "f30v",
+          "single_folio_max_share": 0.0952,
+          "members": [
+            "kCo",
+            "kSo",
+            "kSy",
+            "tCo"
+          ]
+        },
+        {
+          "family_id": "F05_Fy",
+          "n_stems": 3,
+          "freq_p": 32,
+          "n_folios": 25,
+          "top_folio": "f90v1",
+          "single_folio_max_share": 0.0938,
+          "members": [
+            "Fy",
+            "Py",
+            "sy"
+          ]
+        },
+        {
+          "family_id": "F06_qokCo",
+          "n_stems": 3,
+          "freq_p": 19,
+          "n_folios": 16,
+          "top_folio": "f49v",
+          "single_folio_max_share": 0.1579,
+          "members": [
+            "qokCo",
+            "qokCod",
+            "qotCo"
+          ]
+        },
+        {
+          "family_id": "F07_Tody",
+          "n_stems": 2,
+          "freq_p": 6,
+          "n_folios": 6,
+          "top_folio": "f17r",
+          "single_folio_max_share": 0.1667,
+          "members": [
+            "Tody",
+            "kody"
+          ]
+        },
+        {
+          "family_id": "F08_Cs",
+          "n_stems": 1,
+          "freq_p": 5,
+          "n_folios": 5,
+          "top_folio": "f16r",
+          "single_folio_max_share": 0.2,
+          "members": [
+            "Cs"
+          ]
+        }
+      ]
+    },
+    "HerbalB": {
+      "n_stems_input": 13,
+      "n_lev1_families_paleo": 9,
+      "collapse_ratio_paleo": 0.6923,
+      "n_lev1_families_eva": 10,
+      "collapse_ratio_eva": 0.7692,
+      "n_multistem_families_paleo": 2,
+      "n_singletons_paleo": 7,
+      "largest_family_size_paleo": 3,
+      "largest_family_members_paleo": [
+        "olaIn",
+        "olkaIn",
+        "oraIn"
+      ],
+      "collapsed_metrics": {
+        "single_folio_max_share": 0.3275,
+        "norm_folio_entropy": 0.4779,
+        "folio_gini": 0.8237,
+        "within_folio_repeat_rate": 0.25,
+        "within_para_repeat_rate": 0.1905,
+        "pct_single_folio_ge50": 14.29,
+        "n_families": 7,
+        "n_multistem_families": 2,
+        "max_family_size": 3
+      },
+      "multistem_only_max_share": 0.2692,
+      "multistem_only_folio_rep": 0.2917,
+      "uncollapsed_exp1145_max_share": 0.3157,
+      "uncollapsed_exp1145_folio_rep": 0.1657,
+      "delta_collapsed_minus_uncollapsed_max_share": 0.0118,
+      "folio_shuffle_null_200x": {
+        "single_folio_max_share": {
+          "mean": 0.2271,
+          "sd": 0.0316
+        },
+        "norm_folio_entropy": {
+          "mean": 0.5341,
+          "sd": 0.0175
+        },
+        "within_folio_repeat_rate": {
+          "mean": 0.1326,
+          "sd": 0.0473
+        }
+      },
+      "collapsed_vs_shuf_max_share_z": 3.177,
+      "collapsed_vs_shuf_folio_rep_z": 2.482,
+      "top_families_by_size": [
+        {
+          "family_id": "F01_olaIn",
+          "n_stems": 3,
+          "freq_p": 13,
+          "n_folios": 11,
+          "top_folio": "f40r",
+          "single_folio_max_share": 0.1538,
+          "members": [
+            "olaIn",
+            "olkaIn",
+            "oraIn"
+          ]
+        },
+        {
+          "family_id": "F02_Cekal",
+          "n_stems": 2,
+          "freq_p": 13,
+          "n_folios": 8,
+          "top_folio": "f41r",
+          "single_folio_max_share": 0.3846,
+          "members": [
+            "Cekal",
+            "Cekol"
+          ]
+        },
+        {
+          "family_id": "F04_CekaIn",
+          "n_stems": 1,
+          "freq_p": 5,
+          "n_folios": 4,
+          "top_folio": "f95r1",
+          "single_folio_max_share": 0.4,
+          "members": [
+            "CekaIn"
+          ]
+        },
+        {
+          "family_id": "F05_SE",
+          "n_stems": 1,
+          "freq_p": 5,
+          "n_folios": 2,
+          "top_folio": "f46r",
+          "single_folio_max_share": 0.8,
+          "members": [
+            "SE"
+          ]
+        },
+        {
+          "family_id": "F06_daly",
+          "n_stems": 1,
+          "freq_p": 5,
+          "n_folios": 5,
+          "top_folio": "f34r",
+          "single_folio_max_share": 0.2,
+          "members": [
+            "daly"
+          ]
+        },
+        {
+          "family_id": "F07_kCdy",
+          "n_stems": 1,
+          "freq_p": 13,
+          "n_folios": 11,
+          "top_folio": "f34v",
+          "single_folio_max_share": 0.1538,
+          "members": [
+            "kCdy"
+          ]
+        }
+      ]
+    },
+    "Q20": {
+      "n_stems_input": 97,
+      "n_lev1_families_paleo": 35,
+      "collapse_ratio_paleo": 0.3608,
+      "n_lev1_families_eva": 41,
+      "collapse_ratio_eva": 0.4227,
+      "n_multistem_families_paleo": 10,
+      "n_singletons_paleo": 25,
+      "largest_family_size_paleo": 12,
+      "largest_family_members_paleo": [
+        "CEey",
+        "CEky",
+        "SEky",
+        "kEey",
+        "lkEey",
+        "okEey",
+        "olkEey",
+        "olkEy",
+        "otEey",
+        "qokECy",
+        "qokEey",
+        "qokeCy"
+      ],
+      "collapsed_metrics": {
+        "single_folio_max_share": 0.2205,
+        "norm_folio_entropy": 0.6628,
+        "folio_gini": 0.6577,
+        "within_folio_repeat_rate": 0.2929,
+        "within_para_repeat_rate": 0.075,
+        "pct_single_folio_ge50": 0.0,
+        "n_families": 21,
+        "n_multistem_families": 10,
+        "max_family_size": 12
+      },
+      "multistem_only_max_share": 0.175,
+      "multistem_only_folio_rep": 0.4363,
+      "uncollapsed_exp1145_max_share": 0.264,
+      "uncollapsed_exp1145_folio_rep": 0.2001,
+      "delta_collapsed_minus_uncollapsed_max_share": -0.0435,
+      "folio_shuffle_null_200x": {
+        "single_folio_max_share": {
+          "mean": 0.2075,
+          "sd": 0.0149
+        },
+        "norm_folio_entropy": {
+          "mean": 0.6774,
+          "sd": 0.0108
+        },
+        "within_folio_repeat_rate": {
+          "mean": 0.2807,
+          "sd": 0.0253
+        }
+      },
+      "collapsed_vs_shuf_max_share_z": 0.872,
+      "collapsed_vs_shuf_folio_rep_z": 0.482,
+      "top_families_by_size": [
+        {
+          "family_id": "F01_CEey",
+          "n_stems": 12,
+          "freq_p": 13,
+          "n_folios": 10,
+          "top_folio": "f108v",
+          "single_folio_max_share": 0.2308,
+          "members": [
+            "CEey",
+            "CEky",
+            "SEky",
+            "kEey",
+            "lkEey",
+            "okEey",
+            "olkEey",
+            "olkEy",
+            "otEey",
+            "qokECy",
+            "qokEey",
+            "qokeCy"
+          ]
+        },
+        {
+          "family_id": "F02_Ckain",
+          "n_stems": 12,
+          "freq_p": 59,
+          "n_folios": 21,
+          "top_folio": "f107r",
+          "single_folio_max_share": 0.1525,
+          "members": [
+            "Ckain",
+            "Cokain",
+            "alkain",
+            "kain",
+            "kair",
+            "lkain",
+            "qokain",
+            "qokair",
+            "qotain",
+            "tain",
+            "tair",
+            "ytain"
+          ]
+        },
+        {
+          "family_id": "F04_olCey",
+          "n_stems": 7,
+          "freq_p": 21,
+          "n_folios": 14,
+          "top_folio": "f106v",
+          "single_folio_max_share": 0.1429,
+          "members": [
+            "olCey",
+            "opCdy",
+            "opCey",
+            "qokCdy",
+            "qopCdy",
+            "qopCey",
+            "qotCdy"
+          ]
+        },
+        {
+          "family_id": "F05_Ceal",
+          "n_stems": 5,
+          "freq_p": 71,
+          "n_folios": 20,
+          "top_folio": "f108v",
+          "single_folio_max_share": 0.1408,
+          "members": [
+            "Ceal",
+            "Cedal",
+            "Cedam",
+            "Cedar",
+            "Seal"
+          ]
+        },
+        {
+          "family_id": "F06_araIn",
+          "n_stems": 5,
+          "freq_p": 36,
+          "n_folios": 17,
+          "top_folio": "f113v",
+          "single_folio_max_share": 0.1944,
+          "members": [
+            "araIn",
+            "olaIn",
+            "olkaIn",
+            "oraIn",
+            "polaIn"
+          ]
+        },
+        {
+          "family_id": "F08_Ced",
+          "n_stems": 4,
+          "freq_p": 13,
+          "n_folios": 11,
+          "top_folio": "f106v",
+          "single_folio_max_share": 0.1538,
+          "members": [
+            "Ced",
+            "Ces",
+            "Sed",
+            "Seod"
+          ]
+        }
+      ]
+    },
+    "BalneoQ13": {
+      "n_stems_input": 41,
+      "n_lev1_families_paleo": 23,
+      "collapse_ratio_paleo": 0.561,
+      "n_lev1_families_eva": 25,
+      "collapse_ratio_eva": 0.6098,
+      "n_multistem_families_paleo": 6,
+      "n_singletons_paleo": 17,
+      "largest_family_size_paleo": 8,
+      "largest_family_members_paleo": [
+        "olCol",
+        "olSol",
+        "olkal",
+        "olkar",
+        "olkol",
+        "oltol",
+        "qolCol",
+        "qolkol"
+      ],
+      "collapsed_metrics": {
+        "single_folio_max_share": 0.3305,
+        "norm_folio_entropy": 0.5673,
+        "folio_gini": 0.7259,
+        "within_folio_repeat_rate": 0.4163,
+        "within_para_repeat_rate": 0.188,
+        "pct_single_folio_ge50": 6.67,
+        "n_families": 15,
+        "n_multistem_families": 6,
+        "max_family_size": 8
+      },
+      "multistem_only_max_share": 0.2037,
+      "multistem_only_folio_rep": 0.3511,
+      "uncollapsed_exp1145_max_share": 0.2915,
+      "uncollapsed_exp1145_folio_rep": 0.2949,
+      "delta_collapsed_minus_uncollapsed_max_share": 0.039,
+      "folio_shuffle_null_200x": {
+        "single_folio_max_share": {
+          "mean": 0.2309,
+          "sd": 0.0213
+        },
+        "norm_folio_entropy": {
+          "mean": 0.6556,
+          "sd": 0.0145
+        },
+        "within_folio_repeat_rate": {
+          "mean": 0.2532,
+          "sd": 0.0324
+        }
+      },
+      "collapsed_vs_shuf_max_share_z": 4.676,
+      "collapsed_vs_shuf_folio_rep_z": 5.034,
+      "top_families_by_size": [
+        {
+          "family_id": "F01_olCol",
+          "n_stems": 8,
+          "freq_p": 27,
+          "n_folios": 13,
+          "top_folio": "f75r",
+          "single_folio_max_share": 0.1852,
+          "members": [
+            "olCol",
+            "olSol",
+            "olkal",
+            "olkar",
+            "olkol",
+            "oltol",
+            "qolCol",
+            "qolkol"
+          ]
+        },
+        {
+          "family_id": "F02_CEky",
+          "n_stems": 3,
+          "freq_p": 27,
+          "n_folios": 16,
+          "top_folio": "f75r",
+          "single_folio_max_share": 0.1481,
+          "members": [
+            "CEky",
+            "SEky",
+            "SEty"
+          ]
+        },
+        {
+          "family_id": "F04_olaIn",
+          "n_stems": 3,
+          "freq_p": 6,
+          "n_folios": 6,
+          "top_folio": "f75r",
+          "single_folio_max_share": 0.1667,
+          "members": [
+            "olaIn",
+            "olkaIn",
+            "olkain"
+          ]
+        },
+        {
+          "family_id": "F05_Ced",
+          "n_stems": 2,
+          "freq_p": 9,
+          "n_folios": 8,
+          "top_folio": "f76v",
+          "single_folio_max_share": 0.2222,
+          "members": [
+            "Ced",
+            "Ces"
+          ]
+        },
+        {
+          "family_id": "F06_SeKy",
+          "n_stems": 2,
+          "freq_p": 33,
+          "n_folios": 12,
+          "top_folio": "f80r",
+          "single_folio_max_share": 0.3333,
+          "members": [
+            "SeKy",
+            "SeTy"
+          ]
+        },
+        {
+          "family_id": "F07_aly",
+          "n_stems": 2,
+          "freq_p": 12,
+          "n_folios": 8,
+          "top_folio": "f75r",
+          "single_folio_max_share": 0.1667,
+          "members": [
+            "aly",
+            "daly"
+          ]
+        }
+      ]
+    }
+  },
+  "herbalA_botanical_retest": {
+    "n_herbalA_folios": 87,
+    "all_superfamilies": {
+      "subset": "HerbalA_Lev1_SuperFamilies_All",
+      "n_families": 16,
+      "n_active_folios": 82,
+      "mantel": {
+        "n_folios": 82,
+        "mantel_r": -0.1185,
+        "mantel_z": -1.893,
+        "mantel_perm_p_ge": 0.9836,
+        "partial_mantel_r_ctrl_order": -0.1115,
+        "partial_mantel_z": -1.806,
+        "partial_mantel_perm_p_ge": 0.9778,
+        "n_perm": 5000
+      },
+      "cca_5d": {
+        "k_pca_dims": [
+          5,
+          5
+        ],
+        "cca_r1": 0.3719,
+        "cca_r1_null_mean": 0.4045,
+        "cca_r1_perm_p": 0.64307,
+        "pillai_trace": 0.3226,
+        "pillai_null_mean": 0.3088,
+        "pillai_perm_p": 0.37552,
+        "n_perm": 5000
+      }
+    },
+    "multistem_superfamilies": {
+      "subset": "HerbalA_Lev1_SuperFamilies_MultiStem_ge2",
+      "n_families": 7,
+      "n_active_folios": 82,
+      "mantel": {
+        "n_folios": 82,
+        "mantel_r": -0.1136,
+        "mantel_z": -1.891,
+        "mantel_perm_p_ge": 0.9838,
+        "partial_mantel_r_ctrl_order": -0.1065,
+        "partial_mantel_z": -1.796,
+        "partial_mantel_perm_p_ge": 0.9782,
+        "n_perm": 5000
+      },
+      "cca_5d": {
+        "k_pca_dims": [
+          5,
+          5
+        ],
+        "cca_r1": 0.3543,
+        "cca_r1_null_mean": 0.4055,
+        "cca_r1_perm_p": 0.73045,
+        "pillai_trace": 0.2862,
+        "pillai_null_mean": 0.3068,
+        "pillai_perm_p": 0.5021,
+        "n_perm": 5000
+      }
+    },
+    "highspec_superfamilies": {
+      "n_families": 1,
+      "n_active_folios": 0,
+      "status": "too_few_families"
+    },
+    "per_feature_spearman_vs_superfamily_richness": [
+      {
+        "feature": "illus_area_frac",
+        "spearman_r": -0.0779,
+        "p": 0.47332,
+        "bh_fdr_q": 0.78887
+      },
+      {
+        "feature": "green_ratio",
+        "spearman_r": 0.0277,
+        "p": 0.79905,
+        "bh_fdr_q": 0.8821
+      },
+      {
+        "feature": "blue_ratio",
+        "spearman_r": -0.0242,
+        "p": 0.82375,
+        "bh_fdr_q": 0.8821
+      },
+      {
+        "feature": "red_ratio",
+        "spearman_r": 0.1114,
+        "p": 0.30422,
+        "bh_fdr_q": 0.6879
+      },
+      {
+        "feature": "q1_top_share",
+        "spearman_r": -0.0161,
+        "p": 0.8821,
+        "bh_fdr_q": 0.8821
+      },
+      {
+        "feature": "q2_upper_share",
+        "spearman_r": -0.1338,
+        "p": 0.21653,
+        "bh_fdr_q": 0.6879
+      },
+      {
+        "feature": "q3_lower_share",
+        "spearman_r": 0.1027,
+        "p": 0.34395,
+        "bh_fdr_q": 0.6879
+      },
+      {
+        "feature": "q4_bottom_share",
+        "spearman_r": -0.0344,
+        "p": 0.7521,
+        "bh_fdr_q": 0.8821
+      },
+      {
+        "feature": "edge_complexity",
+        "spearman_r": -0.1171,
+        "p": 0.28015,
+        "bh_fdr_q": 0.6879
+      },
+      {
+        "feature": "aspect_h_over_w",
+        "spearman_r": 0.2415,
+        "p": 0.02424,
+        "bh_fdr_q": 0.24236
+      }
+    ],
+    "per_feature_bh_fdr_sig_count": 0
+  },
+  "summary": {
+    "HerbalA_50_to_K_paleo": [
+      50,
+      18,
+      12
+    ],
+    "HerbalB_13_to_K_paleo": [
+      13,
+      9,
+      3
+    ],
+    "Q20_97_to_K_paleo": [
+      97,
+      35,
+      12
+    ],
+    "BalneoQ13_41_to_K_paleo": [
+      41,
+      23,
+      8
+    ],
+    "HerbalA_collapsed_vs_uncollapsed_maxShare": [
+      0.1582,
+      0.1963,
+      0.55
+    ],
+    "HerbalA_all_superfam_mantel_r_p": [
+      -0.1185,
+      0.9836
+    ],
+    "HerbalA_all_superfam_partial_mantel_r_p": [
+      -0.1115,
+      0.9778
+    ],
+    "HerbalA_all_superfam_cca_r1_p": [
+      0.3719,
+      0.64307
+    ],
+    "HerbalA_all_superfam_pillai_p": [
+      0.3226,
+      0.37552
+    ],
+    "HerbalA_multi_superfam_partial_mantel_r_p": [
+      -0.1065,
+      0.9782
+    ],
+    "HerbalA_multi_superfam_cca_r1_p": [
+      0.3543,
+      0.73045
+    ],
+    "per_feature_bh_fdr_sig_count": 0,
+    "verdict": "LEV1_SUPERFAMILY_COLLAPSE_PRESERVES_BOTANICAL_NULL_AND_REDUCES_FOLIO_SPECIFICITY"
+  },
+  "historical_plaintext_words_claimed": 0
+}

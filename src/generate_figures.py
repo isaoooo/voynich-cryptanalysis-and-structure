@@ -31594,6 +31594,123 @@ def build_fig368_exp1145_1147(r1145: dict, r1146: dict, r1147: dict) -> str:
     return "\n".join(parts)
 
 
+def build_fig369_exp1148_1150(r1148: dict, r1149: dict, r1150: dict) -> str:
+    """Fig. 369 (Exp1148-1150, v15.249.0): Lev=1 Super-Stem Collapse, @L Label Reuse/Transfer & Herbal B / Alphita Lev=1 Audit."""
+    s48 = r1148["summary"]
+    sec48 = r1148["section_collapse_and_specificity"]
+    s49 = r1149["summary"]
+    tr49 = r1149["label_to_prose_transfer"]
+    s50 = r1150["summary"]
+    p2 = r1150["part2_labels_vs_15c_alphita_cremma"]["vs_alphita"]
+
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500">',
+        '<rect x="0" y="0" width="920" height="500" fill="#fbfbfa"/>',
+        '<text x="24" y="28" font-family="Helvetica,Arial,sans-serif" font-size="13.0" font-weight="bold" fill="#18222f">Fig. 369 (v15.249.0): Lev=1 Super-Stems (Exp1148), @L Label Network (Exp1149), Herbal B &amp; Alphita Labels (Exp1150)</text>',
+        '<text x="24" y="45" font-family="Helvetica,Arial,sans-serif" font-size="9.9" fill="#4c5b6b">201 stems -&gt; 85 Lev=1 families &amp; Botanical NULL | 1,186 @L labels &amp; Pharma Lf/Lc split | @L-Exclusive drops to 15c Alphita Lev=1 sparsity</text>',
+    ]
+
+    # Panel A (Left): Exp1148 Lev=1 Collapse & Folio Specificity Shift + Botanical NULL
+    parts.append('<rect x="20" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="32" y="78" font-family="Helvetica,Arial,sans-serif" font-size="10.8" font-weight="bold" fill="#18222f">A. Lev=1 Super-Stems (Exp1148)</text>')
+    parts.append('<text x="32" y="94" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#4c5b6b">Collapsed Max-Folio Share vs Uncollapsed (Exp1145)</text>')
+    parts.append('<text x="32" y="108" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">HA &amp; Q20 drop to shuffle NULL; HB/Q13 stay high</text>')
+
+    a_rows = [
+        ("HerbalA 50-&gt;18", sec48["HerbalA"]["collapsed_metrics"]["single_folio_max_share"], sec48["HerbalA"]["uncollapsed_exp1145_max_share"], f'z=+{sec48["HerbalA"]["collapsed_vs_shuf_max_share_z"]:.2f} ns', "#b9770e"),
+        ("Stars Q20 97-&gt;35", sec48["Q20"]["collapsed_metrics"]["single_folio_max_share"], sec48["Q20"]["uncollapsed_exp1145_max_share"], f'z=+{sec48["Q20"]["collapsed_vs_shuf_max_share_z"]:.2f} ns', "#1f618d"),
+        ("HerbalB 13-&gt;9", sec48["HerbalB"]["collapsed_metrics"]["single_folio_max_share"], sec48["HerbalB"]["uncollapsed_exp1145_max_share"], f'z=+{sec48["HerbalB"]["collapsed_vs_shuf_max_share_z"]:.2f}*', "#c0392b"),
+        ("BalneoQ13 41-&gt;23", sec48["BalneoQ13"]["collapsed_metrics"]["single_folio_max_share"], sec48["BalneoQ13"]["uncollapsed_exp1145_max_share"], f'z=+{sec48["BalneoQ13"]["collapsed_vs_shuf_max_share_z"]:.2f}*', "#117a65"),
+    ]
+    ay0 = 124
+    max_sh = 0.38
+    for idx, (lbl, csh, ush, ztxt, col) in enumerate(a_rows):
+        y = ay0 + idx * 58
+        bw_c = min(145.0, (csh / max_sh) * 145.0)
+        bw_u = min(145.0, (ush / max_sh) * 145.0)
+        parts.append(f'<text x="32" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#18222f">{lbl} <tspan font-weight="normal" fill="#566573">({ztxt})</tspan></text>')
+        parts.append(f'<rect x="32" y="{y+15}" width="{bw_c:.1f}" height="11" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{37+bw_c:.1f}" y="{y+24}" font-family="Helvetica,Arial,sans-serif" font-size="8.2" fill="#18222f">Coll {csh:.3f}</text>')
+        parts.append(f'<rect x="32" y="{y+29}" width="{bw_u:.1f}" height="11" rx="2" fill="#aab7b8"/>')
+        parts.append(f'<text x="{37+bw_u:.1f}" y="{y+38}" font-family="Helvetica,Arial,sans-serif" font-size="8.2" fill="#566573">Raw {ush:.3f}</text>')
+
+    parts.append('<rect x="30" y="362" width="266" height="106" rx="4" fill="#fef9e7" stroke="#f9e79f" stroke-width="1"/>')
+    parts.append('<text x="38" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#7d6608">Herbal A 87-Folio Re-Test: STILL NULL</text>')
+    parts.append(f'<text x="38" y="394" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">All 18 Super-Fams Partial Mantel r={s48["HerbalA_all_superfam_partial_mantel_r_p"][0]:+.3f} (p={s48["HerbalA_all_superfam_partial_mantel_r_p"][1]:.3f})</text>')
+    parts.append(f'<text x="38" y="409" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">5D CCA r1={s48["HerbalA_all_superfam_cca_r1_p"][0]:.3f} (p={s48["HerbalA_all_superfam_cca_r1_p"][1]:.3f}) | BH-FDR 0/10</text>')
+    parts.append(f'<text x="38" y="424" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">Multi-Stem (&gt;=2) Partial Mantel r={s48["HerbalA_multi_superfam_partial_mantel_r_p"][0]:+.3f} (p={s48["HerbalA_multi_superfam_partial_mantel_r_p"][1]:.3f})</text>')
+    parts.append('<text x="38" y="440" font-family="Helvetica,Arial,sans-serif" font-size="8.3" font-weight="bold" fill="#922b21">Herbal B (24f, Exp1150) ALSO NULL:</text>')
+    parts.append(f'<text x="38" y="455" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">Partial Mantel r={s50["herbalB_irred13_partial_mantel_r_p"][0]:+.3f} (p={s50["herbalB_irred13_partial_mantel_r_p"][1]:.3f}) | FDR 0/10</text>')
+
+    # Panel B (Center): Exp1149 @L Label Reuse & Prose Transfer Network
+    parts.append('<rect x="316" y="58" width="288" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="328" y="78" font-family="Helvetica,Arial,sans-serif" font-size="10.8" font-weight="bold" fill="#18222f">B. @L Label Transfer (Exp1149)</text>')
+    parts.append(f'<text x="328" y="94" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#4c5b6b">All 226f: {s49["total_L_tokens_and_types"][0]:,} tok / {s49["total_L_tokens_and_types"][1]} types | Excl {s49["label_exclusive_type_and_token_pct"][0]:.1f}%</text>')
+    parts.append('<text x="328" y="108" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">% of @L Types Appearing in Any @P Prose</text>')
+
+    b_rows = [
+        ("Stars @L (n=37)", tr49["Stars_L"]["transfer_type_pct"]["Any_P"], "#1f618d"),
+        ("Balneo @L (n=113)", tr49["Balneo_L"]["transfer_type_pct"]["Any_P"], "#117a65"),
+        ("Herbal @L (n=20)", tr49["Herbal_L"]["transfer_type_pct"]["Any_P"], "#27ae60"),
+        ("Cosmo @L (n=194)", tr49["Cosmo_L"]["transfer_type_pct"]["Any_P"], "#2980b9"),
+        ("Astro @L (n=142)", tr49["Astro_L"]["transfer_type_pct"]["Any_P"], "#5dade2"),
+        ("Pharma @Lf Plant", tr49["Pharma_Lf_Plant"]["transfer_type_pct"]["Any_P"], "#d35400"),
+        ("Zodiac @Lz (n=282)", tr49["Zodiac_Lz"]["transfer_type_pct"]["Any_P"], "#8e44ad"),
+        ("Pharma @Lc Jar", tr49["Pharma_Lc_Jar"]["transfer_type_pct"]["Any_P"], "#c0392b"),
+    ]
+    by0 = 122
+    for idx, (lbl, pct, col) in enumerate(b_rows):
+        y = by0 + idx * 27
+        bw = (pct / 100.0) * 135.0
+        parts.append(f'<text x="328" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#18222f">{lbl}</text>')
+        parts.append(f'<rect x="430" y="{y}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{434+bw:.1f}" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="{col}">{pct:.1f}%</text>')
+
+    parts.append('<rect x="326" y="346" width="268" height="122" rx="4" fill="#eaf2f8" stroke="#a9cce3" stroke-width="1"/>')
+    parts.append('<text x="334" y="362" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#1b4f72">Pharma @Lf vs @Lc Double Dissociation</text>')
+    parts.append(f'<text x="334" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">To HerbalA: @Lf 30.6% vs @Lc 5.0% (p=0.0003*)</text>')
+    parts.append(f'<text x="334" y="393" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">To Q20: @Lf 23.0% vs @Lc 2.5% (p=0.0017*)</text>')
+    parts.append(f'<text x="334" y="408" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">@Lf-&gt;Q20 vs CurA prose null: z=+{s49["Pharma_Lf_to_Q20_vs_CurA_prose_null_z"]:.2f}*</text>')
+    parts.append('<text x="334" y="425" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#1b4f72">@L-Exclusive (53.3%) Morphology:</text>')
+    parts.append('<text x="334" y="441" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">Longer: 6.61 vs 4.88 EVA (p&lt;1e-8) | qo 0.7%</text>')
+    parts.append('<text x="334" y="456" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">Alien glyphs 4.2x enriched (7.0% vs 1.8%*)</text>')
+
+    # Panel C (Right): Exp1150 Part 2 — @L Labels vs 15c Alphita Lev=1 Density
+    parts.append('<rect x="614" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="626" y="78" font-family="Helvetica,Arial,sans-serif" font-size="10.8" font-weight="bold" fill="#18222f">C. @L vs 15c Alphita (Exp1150)</text>')
+    parts.append('<text x="626" y="94" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#4c5b6b">Paleo Lev=1 Neighbor % (color) vs Alphita (gray)</text>')
+    parts.append('<text x="626" y="108" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">Length- &amp; Size-Matched 15c Noun Benchmark</text>')
+
+    c_rows = [
+        ("All @L Shared", p2["All_L_ProseShared"]["paleo_vs_alphita"]["ms408_obs"]["lev1_has_nb_pct"], p2["All_L_ProseShared"]["paleo_vs_alphita"]["ref_matched_mean_lev1_pct"], "3.4x*", "#c0392b"),
+        ("Zodiac @Lz All", p2["Zodiac_Lz_All"]["paleo_vs_alphita"]["ms408_obs"]["lev1_has_nb_pct"], p2["Zodiac_Lz_All"]["paleo_vs_alphita"]["ref_matched_mean_lev1_pct"], "6.2x*", "#8e44ad"),
+        ("Pharma @Lf Plant", p2["Pharma_Lf_Plant"]["paleo_vs_alphita"]["ms408_obs"]["lev1_has_nb_pct"], p2["Pharma_Lf_Plant"]["paleo_vs_alphita"]["ref_matched_mean_lev1_pct"], "3.8x*", "#d35400"),
+        ("Zodiac @Lz Excl", p2["Zodiac_Lz_Exclusive"]["paleo_vs_alphita"]["ms408_obs"]["lev1_has_nb_pct"], p2["Zodiac_Lz_Exclusive"]["paleo_vs_alphita"]["ref_matched_mean_lev1_pct"], "2.3x*", "#2980b9"),
+        ("Pharma @Lc Jar", p2["Pharma_Lc_Jar"]["paleo_vs_alphita"]["ms408_obs"]["lev1_has_nb_pct"], p2["Pharma_Lc_Jar"]["paleo_vs_alphita"]["ref_matched_mean_lev1_pct"], "ns", "#16a085"),
+        ("All @L Exclusive", p2["All_L_Exclusive"]["paleo_vs_alphita"]["ms408_obs"]["lev1_has_nb_pct"], p2["All_L_Exclusive"]["paleo_vs_alphita"]["ref_matched_mean_lev1_pct"], "1.2x ns", "#117a65"),
+    ]
+    cy0 = 122
+    for idx, (lbl, obs, ref, rtxt, col) in enumerate(c_rows):
+        y = cy0 + idx * 42
+        bw_o = min(145.0, (obs / 70.0) * 145.0)
+        bw_r = min(145.0, (ref / 70.0) * 145.0)
+        parts.append(f'<text x="626" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#18222f">{lbl} <tspan font-weight="normal" fill="#566573">({rtxt})</tspan></text>')
+        parts.append(f'<rect x="626" y="{y+14}" width="{max(2.0, bw_o):.1f}" height="10" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{631+bw_o:.1f}" y="{y+22}" font-family="Helvetica,Arial,sans-serif" font-size="8.0" fill="#18222f">{obs:.1f}%</text>')
+        parts.append(f'<rect x="626" y="{y+26}" width="{max(2.0, bw_r):.1f}" height="9" rx="2" fill="#aab7b8"/>')
+        parts.append(f'<text x="{631+bw_r:.1f}" y="{y+34}" font-family="Helvetica,Arial,sans-serif" font-size="7.8" fill="#566573">Alph {ref:.1f}%</text>')
+
+    parts.append('<rect x="624" y="384" width="266" height="84" rx="4" fill="#e8f8f5" stroke="#a3e4d7" stroke-width="1"/>')
+    parts.append('<text x="632" y="400" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#0e6251">Sharp Bifurcation Inside @L Labels!</text>')
+    parts.append('<text x="632" y="416" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">Prose-shared @L: 62.0% Lev=1 (3.4x Alphita)</text>')
+    parts.append('<text x="632" y="431" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">Zodiac @Lz / @Lf: 40-58% (3.8-6.2x Alphita)</text>')
+    parts.append('<text x="632" y="446" font-family="Helvetica,Arial,sans-serif" font-size="8.3" font-weight="bold" fill="#0e6251">@L-Exclusive drops to 10.0% vs 8.2% (p=0.37)</text>')
+    parts.append('<text x="632" y="460" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#4c5b6b">(EVA: 2.0% vs 6.2%) -&gt; Alphita-like sparsity!</text>')
+
+    parts.append('</svg>')
+    return "\n".join(parts)
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -32730,6 +32847,9 @@ def generate_figures() -> list[Path]:
     r1145 = json.loads((RESULTS_DIR / "exp1145_irreducible_stem_catalog.json").read_text(encoding="utf-8"))
     r1146 = json.loads((RESULTS_DIR / "exp1146_irreducible_stems_vs_alphita_cremma_network.json").read_text(encoding="utf-8"))
     r1147 = json.loads((RESULTS_DIR / "exp1147_herbalA_irreducible_stems_vs_raw_botanical_illustrations.json").read_text(encoding="utf-8"))
+    r1148 = json.loads((RESULTS_DIR / "exp1148_irreducible_stem_lev1_superfamily_and_botanical_retest.json").read_text(encoding="utf-8"))
+    r1149 = json.loads((RESULTS_DIR / "exp1149_diagram_label_reuse_network_and_prose_transfer.json").read_text(encoding="utf-8"))
+    r1150 = json.loads((RESULTS_DIR / "exp1150_herbalB_botanical_coupling_and_label_alphita_lev1.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -33100,6 +33220,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig366_exp1139_1141_f57v_f66r_ink_3sec_dfa_and_transducer.svg", build_fig366_exp1139_1141(r1139, r1140, r1141)),
         (FIGURES_DIR / "fig367_exp1142_1144_circular_ctrl_87herbal_and_2stage_wall.svg", build_fig367_exp1142_1144(r1142, r1143, r1144)),
         (FIGURES_DIR / "fig368_exp1145_1147_irreducible_stems_alphita_and_botanical_mantel.svg", build_fig368_exp1145_1147(r1145, r1146, r1147)),
+        (FIGURES_DIR / "fig369_exp1148_1150_lev1_superfamilies_labels_and_herbalB.svg", build_fig369_exp1148_1150(r1148, r1149, r1150)),
     ]
     written = []
     for path, content in outputs:

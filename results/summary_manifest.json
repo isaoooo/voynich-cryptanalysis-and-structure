@@ -1,5 +1,5 @@
 {
-  "version": "15.248.0",
+  "version": "15.249.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1335,6 +1335,9 @@
     "exp1144_hb_to_ha_2stage_best_cos": 0.6626,
     "exp1145_total_irreducible_types": 201,
     "exp1146_herbalA_paleo_lev1_hasNb_pct": 78.0,
-    "exp1147_irred_all_partial_mantel_p": 0.9798
+    "exp1147_irred_all_partial_mantel_p": 0.9798,
+    "exp1148_herbalA_superfam_partial_mantel_p": 0.9778,
+    "exp1149_label_exclusive_type_pct": 53.33,
+    "exp1150_all_L_exclusive_lev1_vs_alphita_p": 0.36634
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1147,
+  "n_experiments_indexed": 1150,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31794,6 +31794,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Herbal A Irreducible Stems (Exp1145) vs 150-dpi Raw-Image Botanical Illustration Features (All 87 Folios, Mantel & CCA)",
       "headline": "Exp1147 (v15.248.0): Herbal A Irreducible Stems (Exp1145) vs 150-dpi Raw-Image Botanical Illustration Features Across All 87 Mapped Herbal A Folios (Mantel & CCA Permutation Audit).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1148,
+      "exp_id": "Exp1148",
+      "script": "src/exp1148_irreducible_stem_lev1_superfamily_and_botanical_retest.py",
+      "result_json": "results/exp1148_irreducible_stem_lev1_superfamily_and_botanical_retest.json",
+      "figure": "Fig. 369",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Irreducible Stem Lev=1 Super-Stem Family Collapse & Herbal A Botanical Illustration Re-Test",
+      "headline": "Exp1148 (v15.249.0): Irreducible Stem Lev=1 Super-Stem Family Collapse & Herbal A Botanical Re-Test. Exp1146 revealed that Exp1145's section-specific irreducible stems are tightly linked in",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1149,
+      "exp_id": "Exp1149",
+      "script": "src/exp1149_diagram_label_reuse_network_and_prose_transfer.py",
+      "result_json": "results/exp1149_diagram_label_reuse_network_and_prose_transfer.json",
+      "figure": "Fig. 369",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Full-Manuscript @L Diagram-Label Reuse Network, Prose Transfer & Label-Exclusive Morphology",
+      "headline": "Exp1149 (v15.249.0): Full-Manuscript @L Diagram-Label Reuse Network & Prose-Transfer Audit. Extracts all @L diagram-label tokens across all 226 folios of ZL3b-n.txt (Pharma @Lf/@Lc,",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1150,
+      "exp_id": "Exp1150",
+      "script": "src/exp1150_herbalB_botanical_coupling_and_label_alphita_lev1.py",
+      "result_json": "results/exp1150_herbalB_botanical_coupling_and_label_alphita_lev1.json",
+      "figure": "Fig. 369",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Herbal B Irreducible Stems vs 150-dpi Botanical Illustrations & @L Diagram Labels vs 15c Alphita Lev=1 Density",
+      "headline": "Exp1150 (v15.249.0): Herbal B Irreducible Stems vs 150-dpi Botanical Illustrations + @L Labels vs 15c Alphita Lev=1 Density. Two decisive probes",
       "fdr_tests": []
     }
   ]

@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1147,
-  "n_edges": 1730,
+  "n_nodes": 1150,
+  "n_edges": 1738,
   "status_counts": {
     "refuted": 48,
-    "supported": 995,
+    "supported": 998,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1343,
+    "derived_from": 1351,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -38876,6 +38876,11 @@
           "exp_id": "Exp1139",
           "exp_num": 1139,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1149",
+          "exp_num": 1149,
+          "relation": "derived_from"
         }
       ]
     },
@@ -39096,6 +39101,11 @@
           "exp_id": "Exp1147",
           "exp_num": 1147,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1150",
+          "exp_num": 1150,
+          "relation": "derived_from"
         }
       ]
     },
@@ -39159,6 +39169,16 @@
           "exp_id": "Exp1147",
           "exp_num": 1147,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1148",
+          "exp_num": 1148,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1150",
+          "exp_num": 1150,
+          "relation": "derived_from"
         }
       ]
     },
@@ -39184,7 +39204,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1148",
+          "exp_num": 1148,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1150",
+          "exp_num": 1150,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1147",
@@ -39209,6 +39240,112 @@
         {
           "exp_id": "Exp1145",
           "exp_num": 1145,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1148",
+          "exp_num": 1148,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1150",
+          "exp_num": 1150,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1148",
+      "exp_num": 1148,
+      "title": "Irreducible Stem Lev=1 Super-Stem Family Collapse & Herbal A Botanical Illustration Re-Test",
+      "headline": "Exp1148 (v15.249.0): Irreducible Stem Lev=1 Super-Stem Family Collapse & Herbal A Botanical Re-Test. Exp1146 revealed that Exp1145's section-specific irreducible stems are tightly linked in",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 369",
+      "script": "src/exp1148_irreducible_stem_lev1_superfamily_and_botanical_retest.py",
+      "parents": [
+        {
+          "exp_id": "Exp1145",
+          "exp_num": 1145,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1146",
+          "exp_num": 1146,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1147",
+          "exp_num": 1147,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1149",
+      "exp_num": 1149,
+      "title": "Full-Manuscript @L Diagram-Label Reuse Network, Prose Transfer & Label-Exclusive Morphology",
+      "headline": "Exp1149 (v15.249.0): Full-Manuscript @L Diagram-Label Reuse Network & Prose-Transfer Audit. Extracts all @L diagram-label tokens across all 226 folios of ZL3b-n.txt (Pharma @Lf/@Lc,",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 369",
+      "script": "src/exp1149_diagram_label_reuse_network_and_prose_transfer.py",
+      "parents": [
+        {
+          "exp_id": "Exp1136",
+          "exp_num": 1136,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1150",
+      "exp_num": 1150,
+      "title": "Herbal B Irreducible Stems vs 150-dpi Botanical Illustrations & @L Diagram Labels vs 15c Alphita Lev=1 Density",
+      "headline": "Exp1150 (v15.249.0): Herbal B Irreducible Stems vs 150-dpi Botanical Illustrations + @L Labels vs 15c Alphita Lev=1 Density. Two decisive probes",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 369",
+      "script": "src/exp1150_herbalB_botanical_coupling_and_label_alphita_lev1.py",
+      "parents": [
+        {
+          "exp_id": "Exp1143",
+          "exp_num": 1143,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1145",
+          "exp_num": 1145,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1146",
+          "exp_num": 1146,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1147",
+          "exp_num": 1147,
           "relation": "derived_from"
         }
       ],
@@ -54688,6 +54825,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1136",
+      "target": "Exp1149",
+      "source_num": 1136,
+      "target_num": 1149,
+      "relation": "derived_from",
+      "note": "Cited in Exp1149 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1137",
       "target": "Exp1139",
       "source_num": 1137,
@@ -54760,6 +54906,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1143",
+      "target": "Exp1150",
+      "source_num": 1143,
+      "target_num": 1150,
+      "relation": "derived_from",
+      "note": "Cited in Exp1150 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1144",
       "target": "Exp1145",
       "source_num": 1144,
@@ -54784,6 +54939,60 @@
       "target_num": 1147,
       "relation": "derived_from",
       "note": "Cited in Exp1147 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1145",
+      "target": "Exp1148",
+      "source_num": 1145,
+      "target_num": 1148,
+      "relation": "derived_from",
+      "note": "Cited in Exp1148 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1145",
+      "target": "Exp1150",
+      "source_num": 1145,
+      "target_num": 1150,
+      "relation": "derived_from",
+      "note": "Cited in Exp1150 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1146",
+      "target": "Exp1148",
+      "source_num": 1146,
+      "target_num": 1148,
+      "relation": "derived_from",
+      "note": "Cited in Exp1148 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1146",
+      "target": "Exp1150",
+      "source_num": 1146,
+      "target_num": 1150,
+      "relation": "derived_from",
+      "note": "Cited in Exp1150 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1147",
+      "target": "Exp1148",
+      "source_num": 1147,
+      "target_num": 1148,
+      "relation": "derived_from",
+      "note": "Cited in Exp1148 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1147",
+      "target": "Exp1150",
+      "source_num": 1147,
+      "target_num": 1150,
+      "relation": "derived_from",
+      "note": "Cited in Exp1150 docstring",
       "evidence_source": "docstring"
     }
   ]

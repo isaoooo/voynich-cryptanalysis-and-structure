@@ -1,0 +1,1074 @@
+{
+  "experiment": "Exp1149",
+  "title": "Full-Manuscript @L Diagram-Label Reuse Network, Prose Transfer & Label-Exclusive Morphology",
+  "data_provenance": {
+    "ms408": "[REAL-MS408] ZL3b-n.txt all 226 folios (clean tokens)"
+  },
+  "global_label_inventory": {
+    "total_L_tokens": 1186,
+    "total_L_types": 855,
+    "total_P_tokens": 34298,
+    "total_P_types": 7300,
+    "multi_folio_L_types": 130,
+    "multi_folio_L_type_pct": 15.2,
+    "multi_section_L_types": 109,
+    "multi_section_L_type_pct": 12.75,
+    "label_exclusive_types": 456,
+    "label_exclusive_type_pct": 53.33,
+    "label_exclusive_token_pct": 39.97,
+    "top_25_reused_labels": [
+      {
+        "word": "o",
+        "label_tokens": 15,
+        "n_label_folios": 9,
+        "n_label_sections": 6,
+        "label_sections": [
+          "Astro",
+          "Balneo",
+          "Cosmo",
+          "HerbalA",
+          "StarsQ20",
+          "Zodiac"
+        ],
+        "prose_tokens": 145
+      },
+      {
+        "word": "y",
+        "label_tokens": 14,
+        "n_label_folios": 7,
+        "n_label_sections": 7,
+        "label_sections": [
+          "Astro",
+          "Balneo",
+          "Cosmo",
+          "HerbalA",
+          "Pharma",
+          "StarsQ20",
+          "Zodiac"
+        ],
+        "prose_tokens": 275
+      },
+      {
+        "word": "otedy",
+        "label_tokens": 10,
+        "n_label_folios": 7,
+        "n_label_sections": 3,
+        "label_sections": [
+          "Balneo",
+          "Cosmo",
+          "Zodiac"
+        ],
+        "prose_tokens": 139
+      },
+      {
+        "word": "otaly",
+        "label_tokens": 9,
+        "n_label_folios": 7,
+        "n_label_sections": 3,
+        "label_sections": [
+          "Balneo",
+          "Pharma",
+          "Zodiac"
+        ],
+        "prose_tokens": 9
+      },
+      {
+        "word": "oky",
+        "label_tokens": 8,
+        "n_label_folios": 7,
+        "n_label_sections": 4,
+        "label_sections": [
+          "Astro",
+          "Cosmo",
+          "Pharma",
+          "Zodiac"
+        ],
+        "prose_tokens": 79
+      },
+      {
+        "word": "okol",
+        "label_tokens": 7,
+        "n_label_folios": 7,
+        "n_label_sections": 4,
+        "label_sections": [
+          "Astro",
+          "Balneo",
+          "Pharma",
+          "Zodiac"
+        ],
+        "prose_tokens": 61
+      },
+      {
+        "word": "s",
+        "label_tokens": 12,
+        "n_label_folios": 6,
+        "n_label_sections": 5,
+        "label_sections": [
+          "Astro",
+          "Balneo",
+          "Cosmo",
+          "HerbalA",
+          "StarsQ20"
+        ],
+        "prose_tokens": 272
+      },
+      {
+        "word": "okal",
+        "label_tokens": 7,
+        "n_label_folios": 6,
+        "n_label_sections": 3,
+        "label_sections": [
+          "Astro",
+          "Balneo",
+          "Zodiac"
+        ],
+        "prose_tokens": 131
+      },
+      {
+        "word": "otal",
+        "label_tokens": 7,
+        "n_label_folios": 6,
+        "n_label_sections": 3,
+        "label_sections": [
+          "Balneo",
+          "Pharma",
+          "Zodiac"
+        ],
+        "prose_tokens": 118
+      },
+      {
+        "word": "am",
+        "label_tokens": 6,
+        "n_label_folios": 6,
+        "n_label_sections": 4,
+        "label_sections": [
+          "Astro",
+          "Cosmo",
+          "Pharma",
+          "Zodiac"
+        ],
+        "prose_tokens": 72
+      },
+      {
+        "word": "dy",
+        "label_tokens": 6,
+        "n_label_folios": 6,
+        "n_label_sections": 4,
+        "label_sections": [
+          "Astro",
+          "Cosmo",
+          "Pharma",
+          "Zodiac"
+        ],
+        "prose_tokens": 205
+      },
+      {
+        "word": "okeey",
+        "label_tokens": 6,
+        "n_label_folios": 6,
+        "n_label_sections": 3,
+        "label_sections": [
+          "Balneo",
+          "Cosmo",
+          "Zodiac"
+        ],
+        "prose_tokens": 158
+      },
+      {
+        "word": "ar",
+        "label_tokens": 8,
+        "n_label_folios": 5,
+        "n_label_sections": 2,
+        "label_sections": [
+          "Cosmo",
+          "Zodiac"
+        ],
+        "prose_tokens": 332
+      },
+      {
+        "word": "d",
+        "label_tokens": 8,
+        "n_label_folios": 5,
+        "n_label_sections": 3,
+        "label_sections": [
+          "Cosmo",
+          "HerbalA",
+          "StarsQ20"
+        ],
+        "prose_tokens": 43
+      },
+      {
+        "word": "otar",
+        "label_tokens": 8,
+        "n_label_folios": 5,
+        "n_label_sections": 3,
+        "label_sections": [
+          "Astro",
+          "Pharma",
+          "Zodiac"
+        ],
+        "prose_tokens": 122
+      },
+      {
+        "word": "l",
+        "label_tokens": 6,
+        "n_label_folios": 5,
+        "n_label_sections": 3,
+        "label_sections": [
+          "Balneo",
+          "Cosmo",
+          "StarsQ20"
+        ],
+        "prose_tokens": 166
+      },
+      {
+        "word": "daiin",
+        "label_tokens": 5,
+        "n_label_folios": 5,
+        "n_label_sections": 4,
+        "label_sections": [
+          "Astro",
+          "Cosmo",
+          "StarsQ20",
+          "Zodiac"
+        ],
+        "prose_tokens": 768
+      },
+      {
+        "word": "okary",
+        "label_tokens": 5,
+        "n_label_folios": 5,
+        "n_label_sections": 4,
+        "label_sections": [
+          "Balneo",
+          "Cosmo",
+          "Pharma",
+          "Zodiac"
+        ],
+        "prose_tokens": 6
+      },
+      {
+        "word": "otol",
+        "label_tokens": 5,
+        "n_label_folios": 5,
+        "n_label_sections": 4,
+        "label_sections": [
+          "Astro",
+          "Balneo",
+          "Cosmo",
+          "Pharma"
+        ],
+        "prose_tokens": 61
+      },
+      {
+        "word": "otoldy",
+        "label_tokens": 5,
+        "n_label_folios": 5,
+        "n_label_sections": 2,
+        "label_sections": [
+          "Cosmo",
+          "Pharma"
+        ],
+        "prose_tokens": 5
+      },
+      {
+        "word": "r",
+        "label_tokens": 5,
+        "n_label_folios": 5,
+        "n_label_sections": 4,
+        "label_sections": [
+          "Balneo",
+          "HerbalA",
+          "Pharma",
+          "StarsQ20"
+        ],
+        "prose_tokens": 137
+      },
+      {
+        "word": "otchdy",
+        "label_tokens": 6,
+        "n_label_folios": 4,
+        "n_label_sections": 3,
+        "label_sections": [
+          "Astro",
+          "Balneo",
+          "Cosmo"
+        ],
+        "prose_tokens": 21
+      },
+      {
+        "word": "air",
+        "label_tokens": 5,
+        "n_label_folios": 4,
+        "n_label_sections": 4,
+        "label_sections": [
+          "Astro",
+          "Cosmo",
+          "StarsQ20",
+          "Zodiac"
+        ],
+        "prose_tokens": 64
+      },
+      {
+        "word": "ary",
+        "label_tokens": 5,
+        "n_label_folios": 4,
+        "n_label_sections": 3,
+        "label_sections": [
+          "Astro",
+          "Cosmo",
+          "Zodiac"
+        ],
+        "prose_tokens": 17
+      },
+      {
+        "word": "okar",
+        "label_tokens": 5,
+        "n_label_folios": 4,
+        "n_label_sections": 4,
+        "label_sections": [
+          "Astro",
+          "Balneo",
+          "Cosmo",
+          "Pharma"
+        ],
+        "prose_tokens": 118
+      }
+    ]
+  },
+  "pairwise_section_L_overlap": {
+    "Pharma_vs_Zodiac": {
+      "n1": 233,
+      "n2": 282,
+      "shared_types": 26,
+      "jaccard": 0.0532,
+      "sample_shared": [
+        "am",
+        "arom",
+        "ches",
+        "dan",
+        "dy",
+        "okaiin",
+        "okam",
+        "okary",
+        "okeeos",
+        "okeody"
+      ]
+    },
+    "Pharma_vs_Astro": {
+      "n1": 233,
+      "n2": 142,
+      "shared_types": 14,
+      "jaccard": 0.0388,
+      "sample_shared": [
+        "am",
+        "chol",
+        "dar",
+        "dy",
+        "okain",
+        "okar",
+        "okol",
+        "okos",
+        "oky",
+        "otar"
+      ]
+    },
+    "Pharma_vs_Cosmo": {
+      "n1": 233,
+      "n2": 194,
+      "shared_types": 17,
+      "jaccard": 0.0415,
+      "sample_shared": [
+        "ain",
+        "am",
+        "dar",
+        "dy",
+        "okar",
+        "okary",
+        "okody",
+        "okor",
+        "oky",
+        "os"
+      ]
+    },
+    "Pharma_vs_Balneo": {
+      "n1": 233,
+      "n2": 113,
+      "shared_types": 19,
+      "jaccard": 0.0581,
+      "sample_shared": [
+        "dar",
+        "darary",
+        "dary",
+        "dchdy",
+        "okaiin",
+        "okain",
+        "okar",
+        "okary",
+        "okol",
+        "okolo"
+      ]
+    },
+    "Pharma_vs_HerbalA": {
+      "n1": 233,
+      "n2": 16,
+      "shared_types": 2,
+      "jaccard": 0.0081,
+      "sample_shared": [
+        "r",
+        "y"
+      ]
+    },
+    "Pharma_vs_StarsQ20": {
+      "n1": 233,
+      "n2": 37,
+      "shared_types": 5,
+      "jaccard": 0.0189,
+      "sample_shared": [
+        "dary",
+        "doly",
+        "oror",
+        "r",
+        "y"
+      ]
+    },
+    "Zodiac_vs_Astro": {
+      "n1": 282,
+      "n2": 142,
+      "shared_types": 15,
+      "jaccard": 0.0367,
+      "sample_shared": [
+        "air",
+        "am",
+        "ary",
+        "chy",
+        "daiin",
+        "dy",
+        "o",
+        "oeeody",
+        "okal",
+        "okol"
+      ]
+    },
+    "Zodiac_vs_Cosmo": {
+      "n1": 282,
+      "n2": 194,
+      "shared_types": 30,
+      "jaccard": 0.0673,
+      "sample_shared": [
+        "air",
+        "al",
+        "am",
+        "ar",
+        "araly",
+        "arar",
+        "ary",
+        "char",
+        "chdy",
+        "daiin"
+      ]
+    },
+    "Zodiac_vs_Balneo": {
+      "n1": 282,
+      "n2": 113,
+      "shared_types": 22,
+      "jaccard": 0.059,
+      "sample_shared": [
+        "o",
+        "okaiin",
+        "okal",
+        "okaldy",
+        "okaly",
+        "okary",
+        "okedy",
+        "okeey",
+        "okol",
+        "okolshy"
+      ]
+    },
+    "Zodiac_vs_HerbalA": {
+      "n1": 282,
+      "n2": 16,
+      "shared_types": 2,
+      "jaccard": 0.0068,
+      "sample_shared": [
+        "o",
+        "y"
+      ]
+    },
+    "Zodiac_vs_StarsQ20": {
+      "n1": 282,
+      "n2": 37,
+      "shared_types": 5,
+      "jaccard": 0.0159,
+      "sample_shared": [
+        "air",
+        "daiin",
+        "o",
+        "rary",
+        "y"
+      ]
+    },
+    "Astro_vs_Cosmo": {
+      "n1": 142,
+      "n2": 194,
+      "shared_types": 18,
+      "jaccard": 0.0566,
+      "sample_shared": [
+        "air",
+        "am",
+        "ary",
+        "daiin",
+        "dal",
+        "dar",
+        "dy",
+        "o",
+        "odair",
+        "okar"
+      ]
+    },
+    "Astro_vs_Balneo": {
+      "n1": 142,
+      "n2": 113,
+      "shared_types": 13,
+      "jaccard": 0.0537,
+      "sample_shared": [
+        "dal",
+        "dar",
+        "o",
+        "okain",
+        "okal",
+        "okar",
+        "okol",
+        "okoldy",
+        "otchdy",
+        "otol"
+      ]
+    },
+    "Astro_vs_HerbalA": {
+      "n1": 142,
+      "n2": 16,
+      "shared_types": 4,
+      "jaccard": 0.026,
+      "sample_shared": [
+        "e",
+        "o",
+        "s",
+        "y"
+      ]
+    },
+    "Astro_vs_StarsQ20": {
+      "n1": 142,
+      "n2": 37,
+      "shared_types": 8,
+      "jaccard": 0.0468,
+      "sample_shared": [
+        "air",
+        "daiin",
+        "o",
+        "s",
+        "sheey",
+        "y",
+        "ykaly",
+        "ykees"
+      ]
+    },
+    "Cosmo_vs_Balneo": {
+      "n1": 194,
+      "n2": 113,
+      "shared_types": 21,
+      "jaccard": 0.0734,
+      "sample_shared": [
+        "dal",
+        "dar",
+        "l",
+        "o",
+        "okar",
+        "okary",
+        "okchdy",
+        "okedy",
+        "okeey",
+        "okor"
+      ]
+    },
+    "Cosmo_vs_HerbalA": {
+      "n1": 194,
+      "n2": 16,
+      "shared_types": 4,
+      "jaccard": 0.0194,
+      "sample_shared": [
+        "d",
+        "o",
+        "s",
+        "y"
+      ]
+    },
+    "Cosmo_vs_StarsQ20": {
+      "n1": 194,
+      "n2": 37,
+      "shared_types": 8,
+      "jaccard": 0.0359,
+      "sample_shared": [
+        "air",
+        "d",
+        "daiin",
+        "l",
+        "o",
+        "qokal",
+        "s",
+        "y"
+      ]
+    },
+    "Balneo_vs_HerbalA": {
+      "n1": 113,
+      "n2": 16,
+      "shared_types": 4,
+      "jaccard": 0.032,
+      "sample_shared": [
+        "o",
+        "r",
+        "s",
+        "y"
+      ]
+    },
+    "Balneo_vs_StarsQ20": {
+      "n1": 113,
+      "n2": 37,
+      "shared_types": 7,
+      "jaccard": 0.049,
+      "sample_shared": [
+        "dary",
+        "l",
+        "o",
+        "qokal",
+        "r",
+        "s",
+        "y"
+      ]
+    },
+    "HerbalA_vs_StarsQ20": {
+      "n1": 16,
+      "n2": 37,
+      "shared_types": 8,
+      "jaccard": 0.1778,
+      "sample_shared": [
+        "d",
+        "f",
+        "k",
+        "o",
+        "p",
+        "r",
+        "s",
+        "y"
+      ]
+    }
+  },
+  "label_to_prose_transfer": {
+    "All_L": {
+      "n_tokens": 1186,
+      "n_types": 855,
+      "exclusive_types": 456,
+      "exclusive_type_pct": 53.33,
+      "exclusive_token_pct": 39.97,
+      "transfer_type_pct": {
+        "Any_P": 46.67,
+        "HerbalA": 25.15,
+        "HerbalB": 24.91,
+        "StarsQ20": 19.06,
+        "Balneo": 20.47,
+        "Pharma": 17.66
+      },
+      "transfer_token_pct": {
+        "Any_P": 60.03,
+        "HerbalA": 36.51,
+        "HerbalB": 40.81,
+        "StarsQ20": 32.55,
+        "Balneo": 35.41,
+        "Pharma": 29.51
+      }
+    },
+    "Pharma_All": {
+      "n_tokens": 247,
+      "n_types": 233,
+      "exclusive_types": 130,
+      "exclusive_type_pct": 55.79,
+      "exclusive_token_pct": 53.04,
+      "transfer_type_pct": {
+        "Any_P": 44.21,
+        "HerbalA": 26.18,
+        "HerbalB": 25.75,
+        "StarsQ20": 19.74,
+        "Balneo": 21.03,
+        "Pharma": 19.31
+      },
+      "transfer_token_pct": {
+        "Any_P": 46.96,
+        "HerbalA": 28.74,
+        "HerbalB": 29.15,
+        "StarsQ20": 21.46,
+        "Balneo": 24.29,
+        "Pharma": 21.05
+      }
+    },
+    "Pharma_Lf_Plant": {
+      "n_tokens": 207,
+      "n_types": 196,
+      "exclusive_types": 94,
+      "exclusive_type_pct": 47.96,
+      "exclusive_token_pct": 45.89,
+      "transfer_type_pct": {
+        "Any_P": 52.04,
+        "HerbalA": 30.61,
+        "HerbalB": 30.1,
+        "StarsQ20": 22.96,
+        "Balneo": 24.49,
+        "Pharma": 22.96
+      },
+      "transfer_token_pct": {
+        "Any_P": 54.11,
+        "HerbalA": 33.33,
+        "HerbalB": 33.33,
+        "StarsQ20": 25.12,
+        "Balneo": 27.05,
+        "Pharma": 25.12
+      }
+    },
+    "Pharma_Lc_Jar": {
+      "n_tokens": 40,
+      "n_types": 40,
+      "exclusive_types": 36,
+      "exclusive_type_pct": 90.0,
+      "exclusive_token_pct": 90.0,
+      "transfer_type_pct": {
+        "Any_P": 10.0,
+        "HerbalA": 5.0,
+        "HerbalB": 7.5,
+        "StarsQ20": 2.5,
+        "Balneo": 10.0,
+        "Pharma": 0.0
+      },
+      "transfer_token_pct": {
+        "Any_P": 10.0,
+        "HerbalA": 5.0,
+        "HerbalB": 7.5,
+        "StarsQ20": 2.5,
+        "Balneo": 10.0,
+        "Pharma": 0.0
+      }
+    },
+    "Zodiac_Lz": {
+      "n_tokens": 350,
+      "n_types": 282,
+      "exclusive_types": 139,
+      "exclusive_type_pct": 49.29,
+      "exclusive_token_pct": 41.43,
+      "transfer_type_pct": {
+        "Any_P": 50.71,
+        "HerbalA": 29.08,
+        "HerbalB": 30.85,
+        "StarsQ20": 23.4,
+        "Balneo": 21.63,
+        "Pharma": 23.4
+      },
+      "transfer_token_pct": {
+        "Any_P": 58.57,
+        "HerbalA": 35.14,
+        "HerbalB": 40.86,
+        "StarsQ20": 30.57,
+        "Balneo": 31.14,
+        "Pharma": 30.57
+      }
+    },
+    "Astro_L": {
+      "n_tokens": 150,
+      "n_types": 142,
+      "exclusive_types": 62,
+      "exclusive_type_pct": 43.66,
+      "exclusive_token_pct": 41.33,
+      "transfer_type_pct": {
+        "Any_P": 56.34,
+        "HerbalA": 38.73,
+        "HerbalB": 36.62,
+        "StarsQ20": 28.87,
+        "Balneo": 26.76,
+        "Pharma": 28.87
+      },
+      "transfer_token_pct": {
+        "Any_P": 58.67,
+        "HerbalA": 42.0,
+        "HerbalB": 38.67,
+        "StarsQ20": 32.0,
+        "Balneo": 30.0,
+        "Pharma": 30.67
+      }
+    },
+    "Cosmo_L": {
+      "n_tokens": 220,
+      "n_types": 194,
+      "exclusive_types": 83,
+      "exclusive_type_pct": 42.78,
+      "exclusive_token_pct": 37.73,
+      "transfer_type_pct": {
+        "Any_P": 57.22,
+        "HerbalA": 32.47,
+        "HerbalB": 36.6,
+        "StarsQ20": 28.87,
+        "Balneo": 32.99,
+        "Pharma": 24.23
+      },
+      "transfer_token_pct": {
+        "Any_P": 62.27,
+        "HerbalA": 35.0,
+        "HerbalB": 42.27,
+        "StarsQ20": 35.0,
+        "Balneo": 39.09,
+        "Pharma": 26.82
+      }
+    },
+    "Herbal_L": {
+      "n_tokens": 31,
+      "n_types": 20,
+      "exclusive_types": 7,
+      "exclusive_type_pct": 35.0,
+      "exclusive_token_pct": 22.58,
+      "transfer_type_pct": {
+        "Any_P": 65.0,
+        "HerbalA": 40.0,
+        "HerbalB": 40.0,
+        "StarsQ20": 30.0,
+        "Balneo": 30.0,
+        "Pharma": 35.0
+      },
+      "transfer_token_pct": {
+        "Any_P": 77.42,
+        "HerbalA": 48.39,
+        "HerbalB": 51.61,
+        "StarsQ20": 38.71,
+        "Balneo": 38.71,
+        "Pharma": 51.61
+      }
+    },
+    "Balneo_L": {
+      "n_tokens": 126,
+      "n_types": 113,
+      "exclusive_types": 34,
+      "exclusive_type_pct": 30.09,
+      "exclusive_token_pct": 26.98,
+      "transfer_type_pct": {
+        "Any_P": 69.91,
+        "HerbalA": 32.74,
+        "HerbalB": 46.9,
+        "StarsQ20": 40.71,
+        "Balneo": 49.56,
+        "Pharma": 26.55
+      },
+      "transfer_token_pct": {
+        "Any_P": 73.02,
+        "HerbalA": 35.71,
+        "HerbalB": 50.79,
+        "StarsQ20": 45.24,
+        "Balneo": 53.17,
+        "Pharma": 28.57
+      }
+    },
+    "Stars_L": {
+      "n_tokens": 62,
+      "n_types": 37,
+      "exclusive_types": 10,
+      "exclusive_type_pct": 27.03,
+      "exclusive_token_pct": 19.35,
+      "transfer_type_pct": {
+        "Any_P": 72.97,
+        "HerbalA": 51.35,
+        "HerbalB": 51.35,
+        "StarsQ20": 35.14,
+        "Balneo": 56.76,
+        "Pharma": 40.54
+      },
+      "transfer_token_pct": {
+        "Any_P": 80.65,
+        "HerbalA": 62.9,
+        "HerbalB": 61.29,
+        "StarsQ20": 51.61,
+        "Balneo": 66.13,
+        "Pharma": 54.84
+      }
+    }
+  },
+  "pharma_Lf_vs_Lc_prose_transfer_fisher": {
+    "Any_P": {
+      "Lf_hit": 102,
+      "Lf_miss": 94,
+      "Lc_hit": 4,
+      "Lc_miss": 36,
+      "Lf_pct": 52.04,
+      "Lc_pct": 10.0,
+      "odds_ratio": 9.766,
+      "fisher_p": 0.0
+    },
+    "HerbalA": {
+      "Lf_hit": 60,
+      "Lf_miss": 136,
+      "Lc_hit": 2,
+      "Lc_miss": 38,
+      "Lf_pct": 30.61,
+      "Lc_pct": 5.0,
+      "odds_ratio": 8.382,
+      "fisher_p": 0.00032
+    },
+    "StarsQ20": {
+      "Lf_hit": 45,
+      "Lf_miss": 151,
+      "Lc_hit": 1,
+      "Lc_miss": 39,
+      "Lf_pct": 22.96,
+      "Lc_pct": 2.5,
+      "odds_ratio": 11.623,
+      "fisher_p": 0.001652
+    },
+    "Balneo": {
+      "Lf_hit": 48,
+      "Lf_miss": 148,
+      "Lc_hit": 4,
+      "Lc_miss": 36,
+      "Lf_pct": 24.49,
+      "Lc_pct": 10.0,
+      "odds_ratio": 2.919,
+      "fisher_p": 0.057888
+    }
+  },
+  "pharma_Lf_to_Q20_vs_freq_matched_CurA_prose": {
+    "Lf_to_Q20_type_pct": 22.96,
+    "CurA_prose_null_mean_pct": 4.7,
+    "CurA_prose_null_sd_pct": 1.38,
+    "z_score": 13.242
+  },
+  "morphology_comparison": {
+    "L_exclusive": {
+      "n_types": 456,
+      "mean_eva_len": 6.614,
+      "mean_paleo_len": 6.029,
+      "pct_len1": 0.66,
+      "pct_qo_prefix": 0.66,
+      "pct_ch_sh_prefix": 6.14,
+      "pct_o_initial": 54.39,
+      "pct_y_final": 39.25,
+      "pct_dy_edy_suffix": 10.75,
+      "pct_ol_or_suffix": 5.7,
+      "pct_aiin_ain_suffix": 5.7,
+      "pct_has_gallows": 62.72,
+      "pct_has_alien_glyph": 7.02
+    },
+    "L_prose_shared": {
+      "n_types": 399,
+      "mean_eva_len": 4.877,
+      "mean_paleo_len": 4.388,
+      "pct_len1": 3.01,
+      "pct_qo_prefix": 1.25,
+      "pct_ch_sh_prefix": 13.78,
+      "pct_o_initial": 50.63,
+      "pct_y_final": 40.6,
+      "pct_dy_edy_suffix": 16.04,
+      "pct_ol_or_suffix": 13.03,
+      "pct_aiin_ain_suffix": 6.52,
+      "pct_has_gallows": 58.9,
+      "pct_has_alien_glyph": 1.75
+    },
+    "P_prose_all": {
+      "n_types": 7300,
+      "mean_eva_len": 6.642,
+      "mean_paleo_len": 5.594,
+      "pct_len1": 0.21,
+      "pct_qo_prefix": 10.45,
+      "pct_ch_sh_prefix": 20.71,
+      "pct_o_initial": 19.01,
+      "pct_y_final": 37.34,
+      "pct_dy_edy_suffix": 14.0,
+      "pct_ol_or_suffix": 11.7,
+      "pct_aiin_ain_suffix": 10.37,
+      "pct_has_gallows": 66.25,
+      "pct_has_alien_glyph": 4.21
+    },
+    "L_exclusive_vs_L_shared_tests": {
+      "eva_length_mw_p": 0.0,
+      "qo_prefix": {
+        "excl_pct": 0.66,
+        "shared_pct": 1.25,
+        "odds_ratio": 0.522,
+        "fisher_p": 0.4837618
+      },
+      "o_initial": {
+        "excl_pct": 54.39,
+        "shared_pct": 50.63,
+        "odds_ratio": 1.163,
+        "fisher_p": 0.2731708
+      },
+      "dy_edy_suffix": {
+        "excl_pct": 10.75,
+        "shared_pct": 16.04,
+        "odds_ratio": 0.63,
+        "fisher_p": 0.02583448
+      },
+      "ol_or_suffix": {
+        "excl_pct": 5.7,
+        "shared_pct": 13.03,
+        "odds_ratio": 0.403,
+        "fisher_p": 0.0003054
+      },
+      "has_gallows": {
+        "excl_pct": 62.72,
+        "shared_pct": 58.9,
+        "odds_ratio": 1.174,
+        "fisher_p": 0.26160331
+      },
+      "has_alien_glyph": {
+        "excl_pct": 7.02,
+        "shared_pct": 1.75,
+        "odds_ratio": 4.226,
+        "fisher_p": 0.00021297
+      }
+    }
+  },
+  "summary": {
+    "total_L_tokens_and_types": [
+      1186,
+      855
+    ],
+    "multi_folio_L_type_pct": 15.2,
+    "multi_section_L_type_pct": 12.75,
+    "label_exclusive_type_and_token_pct": [
+      53.33,
+      39.97
+    ],
+    "Pharma_Lf_vs_Lc_to_HerbalA_pct_p": [
+      30.61,
+      5.0,
+      0.00032
+    ],
+    "Pharma_Lf_vs_Lc_to_Q20_pct_p": [
+      22.96,
+      2.5,
+      0.001652
+    ],
+    "Pharma_Lf_to_Q20_vs_CurA_prose_null_z": 13.242,
+    "L_excl_vs_L_shared_eva_len": [
+      6.614,
+      4.877,
+      0.0
+    ],
+    "L_excl_vs_L_shared_o_initial_pct": [
+      54.39,
+      50.63
+    ],
+    "L_excl_vs_L_shared_qo_prefix_pct": [
+      0.66,
+      1.25
+    ],
+    "L_excl_vs_L_shared_alien_pct": [
+      7.02,
+      1.75
+    ],
+    "verdict": "SPARSE_LABEL_REUSE_WITH_STRONG_PROSE_TRANSFER_AND_LONGER_O_INITIAL_EXCLUSIVE_TAILS"
+  },
+  "historical_plaintext_words_claimed": 0
+}

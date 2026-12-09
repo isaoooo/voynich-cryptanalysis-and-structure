@@ -1,0 +1,806 @@
+{
+  "experiment": "Exp1150",
+  "title": "Herbal B Irreducible Stems vs 150-dpi Botanical Illustrations & @L Diagram Labels vs 15c Alphita Lev=1 Density",
+  "data_provenance": {
+    "herbalB_images": "[REAL-RAW-IMAGE-150DPI] 24 mapped Herbal B folios (Exp1143/1147 pigment-safe mask)",
+    "external_15c": "[REAL-EXTERNAL-15C] Alphita (620 types, freq>=2) & CREMMA (5145 types, freq>=2)"
+  },
+  "part1_herbalB_botanical_coupling": {
+    "n_herbalB_mapped_folios": 24,
+    "mapped_folios": [
+      "f26r",
+      "f26v",
+      "f31r",
+      "f31v",
+      "f33r",
+      "f33v",
+      "f34r",
+      "f34v",
+      "f39r",
+      "f39v",
+      "f40r",
+      "f40v",
+      "f41r",
+      "f41v",
+      "f43r",
+      "f43v",
+      "f46r",
+      "f46v",
+      "f48r",
+      "f48v",
+      "f50r",
+      "f50v",
+      "f55r",
+      "f55v"
+    ],
+    "mean_illus_area_pct": 21.88,
+    "mean_green_blue_red_pct": [
+      9.1,
+      8.03,
+      1.31
+    ],
+    "irred_all13": {
+      "subset": "HerbalB_Irreducible_All13",
+      "n_items": 13,
+      "n_active_folios": 22,
+      "mantel": {
+        "n_folios": 22,
+        "mantel_r": 0.0796,
+        "mantel_z": 1.127,
+        "mantel_perm_p_ge": 0.13157,
+        "partial_mantel_r_ctrl_order": 0.0801,
+        "partial_mantel_z": 1.131,
+        "partial_mantel_perm_p_ge": 0.13097,
+        "n_perm": 5000
+      },
+      "cca": {
+        "k_pca_dims": [
+          5,
+          5
+        ],
+        "cca_r1": 0.8641,
+        "cca_r1_null_mean": 0.7541,
+        "cca_r1_perm_p": 0.07239,
+        "pillai_trace": 1.5786,
+        "pillai_null_mean": 1.1892,
+        "pillai_perm_p": 0.07119,
+        "n_perm": 5000
+      }
+    },
+    "irred_lev1_collapsed": {
+      "subset": "HerbalB_Irreducible_Lev1_Collapsed",
+      "n_items": 9,
+      "n_active_folios": 22,
+      "mantel": {
+        "n_folios": 22,
+        "mantel_r": -0.0288,
+        "mantel_z": -0.399,
+        "mantel_perm_p_ge": 0.63807,
+        "partial_mantel_r_ctrl_order": -0.0286,
+        "partial_mantel_z": -0.395,
+        "partial_mantel_perm_p_ge": 0.63587,
+        "n_perm": 5000
+      },
+      "cca": {
+        "k_pca_dims": [
+          5,
+          5
+        ],
+        "cca_r1": 0.7394,
+        "cca_r1_null_mean": 0.7563,
+        "cca_r1_perm_p": 0.60428,
+        "pillai_trace": 1.3594,
+        "pillai_null_mean": 1.1926,
+        "pillai_perm_p": 0.24735,
+        "n_perm": 5000
+      }
+    },
+    "shared_core_control": {
+      "subset": "HerbalB_Shared_Core_Control",
+      "n_items": 113,
+      "n_active_folios": 24,
+      "mantel": {
+        "n_folios": 24,
+        "mantel_r": 0.1293,
+        "mantel_z": 1.599,
+        "mantel_perm_p_ge": 0.05859,
+        "partial_mantel_r_ctrl_order": 0.1327,
+        "partial_mantel_z": 1.639,
+        "partial_mantel_perm_p_ge": 0.05339,
+        "n_perm": 5000
+      },
+      "cca": {
+        "k_pca_dims": [
+          5,
+          5
+        ],
+        "cca_r1": 0.7838,
+        "cca_r1_null_mean": 0.727,
+        "cca_r1_perm_p": 0.25075,
+        "pillai_trace": 1.6257,
+        "pillai_null_mean": 1.0894,
+        "pillai_perm_p": 0.017,
+        "n_perm": 5000
+      }
+    },
+    "per_feature_spearman": [
+      {
+        "feature": "illus_area_frac",
+        "spearman_r": 0.0209,
+        "p": 0.92286,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "feature": "green_ratio",
+        "spearman_r": 0.1022,
+        "p": 0.63459,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "feature": "blue_ratio",
+        "spearman_r": 0.0492,
+        "p": 0.81959,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "feature": "red_ratio",
+        "spearman_r": -0.1427,
+        "p": 0.50602,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "feature": "q1_top_share",
+        "spearman_r": -0.0687,
+        "p": 0.74966,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "feature": "q2_upper_share",
+        "spearman_r": -0.0026,
+        "p": 0.99034,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "feature": "q3_lower_share",
+        "spearman_r": 0.1979,
+        "p": 0.35391,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "feature": "q4_bottom_share",
+        "spearman_r": -0.1005,
+        "p": 0.64039,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "feature": "edge_complexity",
+        "spearman_r": -0.1618,
+        "p": 0.45002,
+        "bh_fdr_q": 1.0
+      },
+      {
+        "feature": "aspect_h_over_w",
+        "spearman_r": 0.0,
+        "p": 1.0,
+        "bh_fdr_q": 1.0
+      }
+    ],
+    "per_feature_bh_fdr_sig_count": 0
+  },
+  "part2_labels_vs_15c_alphita_cremma": {
+    "vs_alphita": {
+      "All_L_Exclusive": {
+        "total_types_paleo": 453,
+        "total_types_eva": 453,
+        "full_obs_paleo_lev1_pct": 30.46,
+        "full_obs_eva_lev1_pct": 25.83,
+        "paleo_vs_alphita": {
+          "n_types": 100,
+          "mean_unit_len": 5.76,
+          "ms408_obs": {
+            "n_types": 100,
+            "mean_word_len": 5.76,
+            "lev1_has_nb_pct": 10.0,
+            "lev1_mean_deg": 0.1,
+            "lev2_has_nb_pct": 66.0,
+            "lev2_mean_deg": 1.7,
+            "lev1_giant_comp_pct": 2.0
+          },
+          "ref_matched_mean_lev1_pct": 8.19,
+          "ref_matched_sd_lev1_pct": 4.01,
+          "ref_matched_mean_lev1_deg": 0.089,
+          "ref_matched_mean_lev1_gc_pct": 2.37,
+          "ref_matched_mean_lev2_pct": 36.32,
+          "lev1_ratio_ms408_over_ref": 1.22,
+          "lev1_z_vs_ref": 0.45,
+          "lev1_perm_p": 0.36634
+        },
+        "eva_vs_alphita": {
+          "n_types": 100,
+          "mean_unit_len": 6.56,
+          "ms408_obs": {
+            "n_types": 100,
+            "mean_word_len": 6.56,
+            "lev1_has_nb_pct": 2.0,
+            "lev1_mean_deg": 0.02,
+            "lev2_has_nb_pct": 47.0,
+            "lev2_mean_deg": 0.88,
+            "lev1_giant_comp_pct": 2.0
+          },
+          "ref_matched_mean_lev1_pct": 6.24,
+          "ref_matched_sd_lev1_pct": 3.4,
+          "ref_matched_mean_lev1_deg": 0.065,
+          "ref_matched_mean_lev1_gc_pct": 2.12,
+          "ref_matched_mean_lev2_pct": 23.68,
+          "lev1_ratio_ms408_over_ref": 0.32,
+          "lev1_z_vs_ref": -1.25,
+          "lev1_perm_p": 0.9802
+        }
+      },
+      "All_L_ProseShared": {
+        "total_types_paleo": 386,
+        "total_types_eva": 387,
+        "full_obs_paleo_lev1_pct": 93.01,
+        "full_obs_eva_lev1_pct": 89.66,
+        "paleo_vs_alphita": {
+          "n_types": 100,
+          "mean_unit_len": 4.61,
+          "ms408_obs": {
+            "n_types": 100,
+            "mean_word_len": 4.61,
+            "lev1_has_nb_pct": 62.0,
+            "lev1_mean_deg": 1.16,
+            "lev2_has_nb_pct": 97.0,
+            "lev2_mean_deg": 8.6,
+            "lev1_giant_comp_pct": 15.0
+          },
+          "ref_matched_mean_lev1_pct": 18.33,
+          "ref_matched_sd_lev1_pct": 4.91,
+          "ref_matched_mean_lev1_deg": 0.218,
+          "ref_matched_mean_lev1_gc_pct": 3.56,
+          "ref_matched_mean_lev2_pct": 67.93,
+          "lev1_ratio_ms408_over_ref": 3.38,
+          "lev1_z_vs_ref": 8.9,
+          "lev1_perm_p": 0.0099
+        },
+        "eva_vs_alphita": {
+          "n_types": 100,
+          "mean_unit_len": 4.97,
+          "ms408_obs": {
+            "n_types": 100,
+            "mean_word_len": 4.97,
+            "lev1_has_nb_pct": 62.0,
+            "lev1_mean_deg": 1.06,
+            "lev2_has_nb_pct": 97.0,
+            "lev2_mean_deg": 6.0,
+            "lev1_giant_comp_pct": 12.0
+          },
+          "ref_matched_mean_lev1_pct": 13.99,
+          "ref_matched_sd_lev1_pct": 4.22,
+          "ref_matched_mean_lev1_deg": 0.167,
+          "ref_matched_mean_lev1_gc_pct": 3.28,
+          "ref_matched_mean_lev2_pct": 53.6,
+          "lev1_ratio_ms408_over_ref": 4.43,
+          "lev1_z_vs_ref": 11.38,
+          "lev1_perm_p": 0.0099
+        }
+      },
+      "Pharma_All_L": {
+        "total_types_paleo": 231,
+        "total_types_eva": 231,
+        "full_obs_paleo_lev1_pct": 48.05,
+        "full_obs_eva_lev1_pct": 45.45,
+        "paleo_vs_alphita": {
+          "n_types": 100,
+          "mean_unit_len": 5.39,
+          "ms408_obs": {
+            "n_types": 100,
+            "mean_word_len": 5.39,
+            "lev1_has_nb_pct": 33.0,
+            "lev1_mean_deg": 0.5,
+            "lev2_has_nb_pct": 75.0,
+            "lev2_mean_deg": 3.46,
+            "lev1_giant_comp_pct": 10.0
+          },
+          "ref_matched_mean_lev1_pct": 10.32,
+          "ref_matched_sd_lev1_pct": 3.95,
+          "ref_matched_mean_lev1_deg": 0.112,
+          "ref_matched_mean_lev1_gc_pct": 2.49,
+          "ref_matched_mean_lev2_pct": 47.84,
+          "lev1_ratio_ms408_over_ref": 3.2,
+          "lev1_z_vs_ref": 5.74,
+          "lev1_perm_p": 0.0099
+        },
+        "eva_vs_alphita": {
+          "n_types": 100,
+          "mean_unit_len": 6.24,
+          "ms408_obs": {
+            "n_types": 100,
+            "mean_word_len": 6.24,
+            "lev1_has_nb_pct": 22.0,
+            "lev1_mean_deg": 0.3,
+            "lev2_has_nb_pct": 60.0,
+            "lev2_mean_deg": 2.08,
+            "lev1_giant_comp_pct": 7.0
+          },
+          "ref_matched_mean_lev1_pct": 6.17,
+          "ref_matched_sd_lev1_pct": 3.14,
+          "ref_matched_mean_lev1_deg": 0.064,
+          "ref_matched_mean_lev1_gc_pct": 2.18,
+          "ref_matched_mean_lev2_pct": 28.62,
+          "lev1_ratio_ms408_over_ref": 3.57,
+          "lev1_z_vs_ref": 5.05,
+          "lev1_perm_p": 0.0099
+        }
+      },
+      "Pharma_Lf_Plant": {
+        "total_types_paleo": 194,
+        "total_types_eva": 194,
+        "full_obs_paleo_lev1_pct": 54.12,
+        "full_obs_eva_lev1_pct": 51.03,
+        "paleo_vs_alphita": {
+          "n_types": 100,
+          "mean_unit_len": 5.2,
+          "ms408_obs": {
+            "n_types": 100,
+            "mean_word_len": 5.2,
+            "lev1_has_nb_pct": 40.0,
+            "lev1_mean_deg": 0.6,
+            "lev2_has_nb_pct": 78.0,
+            "lev2_mean_deg": 4.56,
+            "lev1_giant_comp_pct": 8.0
+          },
+          "ref_matched_mean_lev1_pct": 10.68,
+          "ref_matched_sd_lev1_pct": 4.31,
+          "ref_matched_mean_lev1_deg": 0.116,
+          "ref_matched_mean_lev1_gc_pct": 2.59,
+          "ref_matched_mean_lev2_pct": 51.12,
+          "lev1_ratio_ms408_over_ref": 3.75,
+          "lev1_z_vs_ref": 6.8,
+          "lev1_perm_p": 0.0099
+        },
+        "eva_vs_alphita": {
+          "n_types": 100,
+          "mean_unit_len": 5.77,
+          "ms408_obs": {
+            "n_types": 100,
+            "mean_word_len": 5.77,
+            "lev1_has_nb_pct": 35.0,
+            "lev1_mean_deg": 0.66,
+            "lev2_has_nb_pct": 67.0,
+            "lev2_mean_deg": 3.62,
+            "lev1_giant_comp_pct": 20.0
+          },
+          "ref_matched_mean_lev1_pct": 8.63,
+          "ref_matched_sd_lev1_pct": 4.37,
+          "ref_matched_mean_lev1_deg": 0.093,
+          "ref_matched_mean_lev1_gc_pct": 2.4,
+          "ref_matched_mean_lev2_pct": 41.24,
+          "lev1_ratio_ms408_over_ref": 4.06,
+          "lev1_z_vs_ref": 6.04,
+          "lev1_perm_p": 0.0099
+        }
+      },
+      "Pharma_Lc_Jar": {
+        "total_types_paleo": 40,
+        "total_types_eva": 40,
+        "full_obs_paleo_lev1_pct": 10.0,
+        "full_obs_eva_lev1_pct": 10.0,
+        "paleo_vs_alphita": {
+          "n_types": 40,
+          "mean_unit_len": 6.42,
+          "ms408_obs": {
+            "n_types": 40,
+            "mean_word_len": 6.425,
+            "lev1_has_nb_pct": 10.0,
+            "lev1_mean_deg": 0.1,
+            "lev2_has_nb_pct": 32.5,
+            "lev2_mean_deg": 0.6,
+            "lev1_giant_comp_pct": 5.0
+          },
+          "ref_matched_mean_lev1_pct": 3.4,
+          "ref_matched_sd_lev1_pct": 3.88,
+          "ref_matched_mean_lev1_deg": 0.035,
+          "ref_matched_mean_lev1_gc_pct": 3.88,
+          "ref_matched_mean_lev2_pct": 11.5,
+          "lev1_ratio_ms408_over_ref": 2.94,
+          "lev1_z_vs_ref": 1.7,
+          "lev1_perm_p": 0.12871
+        },
+        "eva_vs_alphita": {
+          "n_types": 40,
+          "mean_unit_len": 6.85,
+          "ms408_obs": {
+            "n_types": 40,
+            "mean_word_len": 6.85,
+            "lev1_has_nb_pct": 10.0,
+            "lev1_mean_deg": 0.1,
+            "lev2_has_nb_pct": 30.0,
+            "lev2_mean_deg": 0.5,
+            "lev1_giant_comp_pct": 5.0
+          },
+          "ref_matched_mean_lev1_pct": 2.38,
+          "ref_matched_sd_lev1_pct": 3.52,
+          "ref_matched_mean_lev1_deg": 0.024,
+          "ref_matched_mean_lev1_gc_pct": 3.4,
+          "ref_matched_mean_lev2_pct": 9.62,
+          "lev1_ratio_ms408_over_ref": 4.21,
+          "lev1_z_vs_ref": 2.16,
+          "lev1_perm_p": 0.12871
+        }
+      },
+      "Zodiac_Lz_All": {
+        "total_types_paleo": 280,
+        "total_types_eva": 280,
+        "full_obs_paleo_lev1_pct": 68.57,
+        "full_obs_eva_lev1_pct": 67.14,
+        "paleo_vs_alphita": {
+          "n_types": 100,
+          "mean_unit_len": 5.38,
+          "ms408_obs": {
+            "n_types": 100,
+            "mean_word_len": 5.38,
+            "lev1_has_nb_pct": 58.0,
+            "lev1_mean_deg": 1.0,
+            "lev2_has_nb_pct": 89.0,
+            "lev2_mean_deg": 5.62,
+            "lev1_giant_comp_pct": 14.0
+          },
+          "ref_matched_mean_lev1_pct": 9.43,
+          "ref_matched_sd_lev1_pct": 4.11,
+          "ref_matched_mean_lev1_deg": 0.102,
+          "ref_matched_mean_lev1_gc_pct": 2.43,
+          "ref_matched_mean_lev2_pct": 43.87,
+          "lev1_ratio_ms408_over_ref": 6.15,
+          "lev1_z_vs_ref": 11.81,
+          "lev1_perm_p": 0.0099
+        },
+        "eva_vs_alphita": {
+          "n_types": 100,
+          "mean_unit_len": 5.71,
+          "ms408_obs": {
+            "n_types": 100,
+            "mean_word_len": 5.71,
+            "lev1_has_nb_pct": 51.0,
+            "lev1_mean_deg": 1.12,
+            "lev2_has_nb_pct": 80.0,
+            "lev2_mean_deg": 5.22,
+            "lev1_giant_comp_pct": 24.0
+          },
+          "ref_matched_mean_lev1_pct": 9.77,
+          "ref_matched_sd_lev1_pct": 4.03,
+          "ref_matched_mean_lev1_deg": 0.108,
+          "ref_matched_mean_lev1_gc_pct": 2.55,
+          "ref_matched_mean_lev2_pct": 38.01,
+          "lev1_ratio_ms408_over_ref": 5.22,
+          "lev1_z_vs_ref": 10.23,
+          "lev1_perm_p": 0.0099
+        }
+      },
+      "Zodiac_Lz_Exclusive": {
+        "total_types_paleo": 139,
+        "total_types_eva": 139,
+        "full_obs_paleo_lev1_pct": 30.22,
+        "full_obs_eva_lev1_pct": 30.22,
+        "paleo_vs_alphita": {
+          "n_types": 100,
+          "mean_unit_len": 5.97,
+          "ms408_obs": {
+            "n_types": 100,
+            "mean_word_len": 5.97,
+            "lev1_has_nb_pct": 18.0,
+            "lev1_mean_deg": 0.2,
+            "lev2_has_nb_pct": 72.0,
+            "lev2_mean_deg": 1.8,
+            "lev1_giant_comp_pct": 4.0
+          },
+          "ref_matched_mean_lev1_pct": 7.96,
+          "ref_matched_sd_lev1_pct": 3.63,
+          "ref_matched_mean_lev1_deg": 0.087,
+          "ref_matched_mean_lev1_gc_pct": 2.37,
+          "ref_matched_mean_lev2_pct": 31.34,
+          "lev1_ratio_ms408_over_ref": 2.26,
+          "lev1_z_vs_ref": 2.76,
+          "lev1_perm_p": 0.0099
+        },
+        "eva_vs_alphita": {
+          "n_types": 100,
+          "mean_unit_len": 6.37,
+          "ms408_obs": {
+            "n_types": 100,
+            "mean_word_len": 6.37,
+            "lev1_has_nb_pct": 19.0,
+            "lev1_mean_deg": 0.24,
+            "lev2_has_nb_pct": 63.0,
+            "lev2_mean_deg": 1.8,
+            "lev1_giant_comp_pct": 6.0
+          },
+          "ref_matched_mean_lev1_pct": 6.56,
+          "ref_matched_sd_lev1_pct": 3.16,
+          "ref_matched_mean_lev1_deg": 0.068,
+          "ref_matched_mean_lev1_gc_pct": 2.14,
+          "ref_matched_mean_lev2_pct": 26.05,
+          "lev1_ratio_ms408_over_ref": 2.9,
+          "lev1_z_vs_ref": 3.94,
+          "lev1_perm_p": 0.0099
+        }
+      },
+      "Herbal_L_All": {
+        "total_types_paleo": 11,
+        "total_types_eva": 11,
+        "full_obs_paleo_lev1_pct": 18.18,
+        "full_obs_eva_lev1_pct": 18.18,
+        "paleo_vs_alphita": {
+          "n_types": 11,
+          "mean_unit_len": 3.91,
+          "ms408_obs": {
+            "n_types": 11,
+            "mean_word_len": 3.909,
+            "lev1_has_nb_pct": 18.18,
+            "lev1_mean_deg": 0.182,
+            "lev2_has_nb_pct": 63.64,
+            "lev2_mean_deg": 1.455,
+            "lev1_giant_comp_pct": 18.18
+          },
+          "ref_matched_mean_lev1_pct": 9.0,
+          "ref_matched_sd_lev1_pct": 11.02,
+          "ref_matched_mean_lev1_deg": 0.098,
+          "ref_matched_mean_lev1_gc_pct": 13.45,
+          "ref_matched_mean_lev2_pct": 50.73,
+          "lev1_ratio_ms408_over_ref": 2.02,
+          "lev1_z_vs_ref": 0.83,
+          "lev1_perm_p": 0.43564
+        },
+        "eva_vs_alphita": {
+          "n_types": 11,
+          "mean_unit_len": 4.18,
+          "ms408_obs": {
+            "n_types": 11,
+            "mean_word_len": 4.182,
+            "lev1_has_nb_pct": 18.18,
+            "lev1_mean_deg": 0.182,
+            "lev2_has_nb_pct": 54.55,
+            "lev2_mean_deg": 1.273,
+            "lev1_giant_comp_pct": 18.18
+          },
+          "ref_matched_mean_lev1_pct": 8.27,
+          "ref_matched_sd_lev1_pct": 10.21,
+          "ref_matched_mean_lev1_deg": 0.086,
+          "ref_matched_mean_lev1_gc_pct": 13.0,
+          "ref_matched_mean_lev2_pct": 43.09,
+          "lev1_ratio_ms408_over_ref": 2.2,
+          "lev1_z_vs_ref": 0.97,
+          "lev1_perm_p": 0.42574
+        }
+      }
+    },
+    "vs_cremma_paleo": {
+      "All_L_Exclusive": {
+        "n_types": 100,
+        "mean_unit_len": 5.76,
+        "ms408_obs": {
+          "n_types": 100,
+          "mean_word_len": 5.76,
+          "lev1_has_nb_pct": 10.0,
+          "lev1_mean_deg": 0.1,
+          "lev2_has_nb_pct": 66.0,
+          "lev2_mean_deg": 1.7,
+          "lev1_giant_comp_pct": 2.0
+        },
+        "ref_matched_mean_lev1_pct": 3.8,
+        "ref_matched_sd_lev1_pct": 2.35,
+        "ref_matched_mean_lev1_deg": 0.039,
+        "ref_matched_mean_lev1_gc_pct": 2.0,
+        "ref_matched_mean_lev2_pct": 23.54,
+        "lev1_ratio_ms408_over_ref": 2.63,
+        "lev1_z_vs_ref": 2.64,
+        "lev1_perm_p": 0.0396
+      },
+      "All_L_ProseShared": {
+        "n_types": 100,
+        "mean_unit_len": 4.61,
+        "ms408_obs": {
+          "n_types": 100,
+          "mean_word_len": 4.61,
+          "lev1_has_nb_pct": 62.0,
+          "lev1_mean_deg": 1.16,
+          "lev2_has_nb_pct": 97.0,
+          "lev2_mean_deg": 8.6,
+          "lev1_giant_comp_pct": 15.0
+        },
+        "ref_matched_mean_lev1_pct": 8.92,
+        "ref_matched_sd_lev1_pct": 3.67,
+        "ref_matched_mean_lev1_deg": 0.097,
+        "ref_matched_mean_lev1_gc_pct": 2.49,
+        "ref_matched_mean_lev2_pct": 55.05,
+        "lev1_ratio_ms408_over_ref": 6.95,
+        "lev1_z_vs_ref": 14.47,
+        "lev1_perm_p": 0.0099
+      },
+      "Pharma_All_L": {
+        "n_types": 100,
+        "mean_unit_len": 5.39,
+        "ms408_obs": {
+          "n_types": 100,
+          "mean_word_len": 5.39,
+          "lev1_has_nb_pct": 33.0,
+          "lev1_mean_deg": 0.5,
+          "lev2_has_nb_pct": 75.0,
+          "lev2_mean_deg": 3.46,
+          "lev1_giant_comp_pct": 10.0
+        },
+        "ref_matched_mean_lev1_pct": 4.64,
+        "ref_matched_sd_lev1_pct": 2.7,
+        "ref_matched_mean_lev1_deg": 0.049,
+        "ref_matched_mean_lev1_gc_pct": 2.15,
+        "ref_matched_mean_lev2_pct": 34.38,
+        "lev1_ratio_ms408_over_ref": 7.11,
+        "lev1_z_vs_ref": 10.5,
+        "lev1_perm_p": 0.0099
+      },
+      "Pharma_Lf_Plant": {
+        "n_types": 100,
+        "mean_unit_len": 5.2,
+        "ms408_obs": {
+          "n_types": 100,
+          "mean_word_len": 5.2,
+          "lev1_has_nb_pct": 40.0,
+          "lev1_mean_deg": 0.6,
+          "lev2_has_nb_pct": 78.0,
+          "lev2_mean_deg": 4.56,
+          "lev1_giant_comp_pct": 8.0
+        },
+        "ref_matched_mean_lev1_pct": 5.04,
+        "ref_matched_sd_lev1_pct": 2.8,
+        "ref_matched_mean_lev1_deg": 0.053,
+        "ref_matched_mean_lev1_gc_pct": 2.14,
+        "ref_matched_mean_lev2_pct": 38.4,
+        "lev1_ratio_ms408_over_ref": 7.94,
+        "lev1_z_vs_ref": 12.49,
+        "lev1_perm_p": 0.0099
+      },
+      "Pharma_Lc_Jar": {
+        "n_types": 40,
+        "mean_unit_len": 6.42,
+        "ms408_obs": {
+          "n_types": 40,
+          "mean_word_len": 6.425,
+          "lev1_has_nb_pct": 10.0,
+          "lev1_mean_deg": 0.1,
+          "lev2_has_nb_pct": 32.5,
+          "lev2_mean_deg": 0.6,
+          "lev1_giant_comp_pct": 5.0
+        },
+        "ref_matched_mean_lev1_pct": 0.8,
+        "ref_matched_sd_lev1_pct": 2.09,
+        "ref_matched_mean_lev1_deg": 0.008,
+        "ref_matched_mean_lev1_gc_pct": 2.85,
+        "ref_matched_mean_lev2_pct": 4.97,
+        "lev1_ratio_ms408_over_ref": 12.5,
+        "lev1_z_vs_ref": 4.41,
+        "lev1_perm_p": 0.0297
+      },
+      "Zodiac_Lz_All": {
+        "n_types": 100,
+        "mean_unit_len": 5.38,
+        "ms408_obs": {
+          "n_types": 100,
+          "mean_word_len": 5.38,
+          "lev1_has_nb_pct": 58.0,
+          "lev1_mean_deg": 1.0,
+          "lev2_has_nb_pct": 89.0,
+          "lev2_mean_deg": 5.62,
+          "lev1_giant_comp_pct": 14.0
+        },
+        "ref_matched_mean_lev1_pct": 4.4,
+        "ref_matched_sd_lev1_pct": 2.94,
+        "ref_matched_mean_lev1_deg": 0.046,
+        "ref_matched_mean_lev1_gc_pct": 2.04,
+        "ref_matched_mean_lev2_pct": 31.68,
+        "lev1_ratio_ms408_over_ref": 13.18,
+        "lev1_z_vs_ref": 18.26,
+        "lev1_perm_p": 0.0099
+      },
+      "Zodiac_Lz_Exclusive": {
+        "n_types": 100,
+        "mean_unit_len": 5.97,
+        "ms408_obs": {
+          "n_types": 100,
+          "mean_word_len": 5.97,
+          "lev1_has_nb_pct": 18.0,
+          "lev1_mean_deg": 0.2,
+          "lev2_has_nb_pct": 72.0,
+          "lev2_mean_deg": 1.8,
+          "lev1_giant_comp_pct": 4.0
+        },
+        "ref_matched_mean_lev1_pct": 2.7,
+        "ref_matched_sd_lev1_pct": 2.17,
+        "ref_matched_mean_lev1_deg": 0.027,
+        "ref_matched_mean_lev1_gc_pct": 1.8,
+        "ref_matched_mean_lev2_pct": 20.01,
+        "lev1_ratio_ms408_over_ref": 6.67,
+        "lev1_z_vs_ref": 7.03,
+        "lev1_perm_p": 0.0099
+      },
+      "Herbal_L_All": {
+        "n_types": 11,
+        "mean_unit_len": 3.91,
+        "ms408_obs": {
+          "n_types": 11,
+          "mean_word_len": 3.909,
+          "lev1_has_nb_pct": 18.18,
+          "lev1_mean_deg": 0.182,
+          "lev2_has_nb_pct": 63.64,
+          "lev2_mean_deg": 1.455,
+          "lev1_giant_comp_pct": 18.18
+        },
+        "ref_matched_mean_lev1_pct": 5.09,
+        "ref_matched_sd_lev1_pct": 9.12,
+        "ref_matched_mean_lev1_deg": 0.056,
+        "ref_matched_mean_lev1_gc_pct": 11.73,
+        "ref_matched_mean_lev2_pct": 45.73,
+        "lev1_ratio_ms408_over_ref": 3.57,
+        "lev1_z_vs_ref": 1.44,
+        "lev1_perm_p": 0.25743
+      }
+    }
+  },
+  "summary": {
+    "herbalB_n_mapped_folios": 24,
+    "herbalB_irred13_mantel_r_p": [
+      0.0796,
+      0.13157
+    ],
+    "herbalB_irred13_partial_mantel_r_p": [
+      0.0801,
+      0.13097
+    ],
+    "herbalB_irred13_cca_r1_p": [
+      0.8641,
+      0.07239
+    ],
+    "herbalB_shared_partial_mantel_r_p": [
+      0.1327,
+      0.05339
+    ],
+    "herbalB_per_feature_bh_fdr_sig_count": 0,
+    "All_L_Exclusive_Paleo_vs_Alphita_Lev1_pct": [
+      10.0,
+      8.19,
+      1.22,
+      0.36634
+    ],
+    "Pharma_All_L_Paleo_vs_Alphita_Lev1_pct": [
+      33.0,
+      10.32,
+      3.2,
+      0.0099
+    ],
+    "Pharma_Lf_Plant_Paleo_vs_Alphita_Lev1_pct": [
+      40.0,
+      10.68,
+      3.75,
+      0.0099
+    ],
+    "Pharma_Lc_Jar_Paleo_vs_Alphita_Lev1_pct": [
+      10.0,
+      3.4,
+      2.94,
+      0.12871
+    ],
+    "Zodiac_Lz_All_Paleo_vs_Alphita_Lev1_pct": [
+      58.0,
+      9.43,
+      6.15,
+      0.0099
+    ],
+    "Herbal_L_All_Paleo_vs_Alphita_Lev1_pct": [
+      18.18,
+      9.0,
+      2.02,
+      0.43564
+    ],
+    "verdict": "HERBALB_BOTANICAL_NULL_AND_LABELS_REMAIN_TEMPLATE_CLUSTERED_ABOVE_ALPHITA"
+  },
+  "historical_plaintext_words_claimed": 0
+}

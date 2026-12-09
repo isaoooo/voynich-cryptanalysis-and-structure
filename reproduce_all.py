@@ -1163,6 +1163,9 @@ from exp1144_currier_ab_residual_wall_and_2stage_transducer import run_exp1144
 from exp1145_irreducible_stem_catalog_and_folio_specificity import run_exp1145
 from exp1146_irreducible_stems_vs_alphita_cremma_network import run_exp1146
 from exp1147_herbalA_irreducible_stems_vs_raw_botanical_illustrations import run_exp1147
+from exp1148_irreducible_stem_lev1_superfamily_and_botanical_retest import run_exp1148
+from exp1149_diagram_label_reuse_network_and_prose_transfer import run_exp1149
+from exp1150_herbalB_botanical_coupling_and_label_alphita_lev1 import run_exp1150
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2337,6 +2340,9 @@ def main():
     r1145 = run_exp1145()
     r1146 = run_exp1146()
     r1147 = run_exp1147()
+    r1148 = run_exp1148()
+    r1149 = run_exp1149()
+    r1150 = run_exp1150()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3694,6 +3700,9 @@ def main():
             "exp1145_total_irreducible_types": r1145["summary"]["total_irreducible_types_4sections"],
             "exp1146_herbalA_paleo_lev1_hasNb_pct": r1146["summary"]["HerbalA_MS408_Paleo_vs_EVA_vs_Alphita_vs_CREMMA_Lev1_hasNb_pct"][0],
             "exp1147_irred_all_partial_mantel_p": r1147["summary"]["irred_all_partial_mantel_r_p"][1],
+            "exp1148_herbalA_superfam_partial_mantel_p": r1148["summary"]["HerbalA_all_superfam_partial_mantel_r_p"][1],
+            "exp1149_label_exclusive_type_pct": r1149["summary"]["label_exclusive_type_and_token_pct"][0],
+            "exp1150_all_L_exclusive_lev1_vs_alphita_p": r1150["summary"]["All_L_Exclusive_Paleo_vs_Alphita_Lev1_pct"][3],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
