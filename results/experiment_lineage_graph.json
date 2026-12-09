@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1171,
-  "n_edges": 1769,
+  "n_nodes": 1174,
+  "n_edges": 1774,
   "status_counts": {
     "refuted": 48,
-    "supported": 1019,
+    "supported": 1022,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1379,
+    "derived_from": 1384,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -39861,6 +39861,11 @@
           "exp_id": "Exp1166",
           "exp_num": 1166,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1172",
+          "exp_num": 1172,
+          "relation": "derived_from"
         }
       ]
     },
@@ -40016,7 +40021,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1172",
+          "exp_num": 1172,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1173",
+          "exp_num": 1173,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1170",
@@ -40039,7 +40055,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1174",
+          "exp_num": 1174,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1171",
@@ -40059,6 +40081,91 @@
         {
           "exp_id": "Exp1168",
           "exp_num": 1168,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1173",
+          "exp_num": 1173,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1172",
+      "exp_num": 1172,
+      "title": "Anatomy of Cross-Line Wrap Exact-Repeat Suppression (within_line_vs_wrap_exact_or=5.423 vs B3=2.358) & 7/7 Full Convergence Test",
+      "headline": "Exp1172 (v15.257.0): Anatomy of Cross-Line Wrap Exact-Repeat Suppression (within_line_vs_wrap_exact_or = 5.423 vs B3 = 2.358) & 7/7 Full Convergence Test.",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 377",
+      "script": "src/exp1172_cross_line_wrap_exact_repeat_suppression_and_7of7_closure.py",
+      "parents": [
+        {
+          "exp_id": "Exp1164",
+          "exp_num": 1164,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1169",
+          "exp_num": 1169,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1173",
+      "exp_num": 1173,
+      "title": "Dialect-Split 3-Element Boundary Hybrid (Currier A w_ring*=0.05/R2 vs Currier B w_ring*=0.45/R1-R3) & Scribe H1/H2/H3 7D Reproduction",
+      "headline": "Exp1173 (v15.257.0): Dialect-Split 3-Element Boundary Hybrid (Currier A w_ring*=0.05, R2-Weighted vs Currier B w_ring*=0.45, R1/R3-Weighted) & Scribe-Specific H1/H2/H3",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 377",
+      "script": "src/exp1173_dialect_split_3elem_hybrid_h1_h2_h3_7d_reproduction.py",
+      "parents": [
+        {
+          "exp_id": "Exp1169",
+          "exp_num": 1169,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1171",
+          "exp_num": 1171,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1174",
+      "exp_num": 1174,
+      "title": "Generalization Test of Currier B / H2 Short-Slot Switching: Directional Full->Bare-Stem Asymmetry Across All R1 Prefixes",
+      "headline": "Exp1174 (v15.257.0): Generalization Test of Currier B / H2 Short-Slot Switching Directional \"Prefixed -> Bare-Stem\" Asymmetry Across ALL R1 Prefixes",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 377",
+      "script": "src/exp1174_all_r1_prefixes_directional_full_to_bare_stem_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1170",
+          "exp_num": 1170,
           "relation": "derived_from"
         }
       ],
@@ -55952,6 +56059,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1164",
+      "target": "Exp1172",
+      "source_num": 1164,
+      "target_num": 1172,
+      "relation": "derived_from",
+      "note": "Cited in Exp1172 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1165",
       "target": "Exp1168",
       "source_num": 1165,
@@ -55985,6 +56101,42 @@
       "target_num": 1171,
       "relation": "derived_from",
       "note": "Cited in Exp1171 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1169",
+      "target": "Exp1172",
+      "source_num": 1169,
+      "target_num": 1172,
+      "relation": "derived_from",
+      "note": "Cited in Exp1172 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1169",
+      "target": "Exp1173",
+      "source_num": 1169,
+      "target_num": 1173,
+      "relation": "derived_from",
+      "note": "Cited in Exp1173 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1170",
+      "target": "Exp1174",
+      "source_num": 1170,
+      "target_num": 1174,
+      "relation": "derived_from",
+      "note": "Cited in Exp1174 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1171",
+      "target": "Exp1173",
+      "source_num": 1171,
+      "target_num": 1173,
+      "relation": "derived_from",
+      "note": "Cited in Exp1173 docstring",
       "evidence_source": "docstring"
     }
   ]

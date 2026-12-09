@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1171,
+  "n_experiments_indexed": 1174,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32184,6 +32184,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Currier A (H1) vs Currier B (H2/H3) Divergence on ZL==IT Unanimous Lines: delta_ring=1 Excess, R1/R2/R3 Slot Decomposition & Dialect Mixing Ratios w_ring*(A) vs w_ring*(B)",
       "headline": "Exp1171 (v15.256.0): Currier A (H1) vs Currier B (H2/H3) Divergence on ZL==IT Unanimous Consensus Lines — delta_ring=1 Excess, R1/R2/R3 Ring-Slot Decomposition",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1172,
+      "exp_id": "Exp1172",
+      "script": "src/exp1172_cross_line_wrap_exact_repeat_suppression_and_7of7_closure.py",
+      "result_json": "results/exp1172_cross_line_wrap_exact_repeat_suppression_and_7of7_closure.json",
+      "figure": "Fig. 377",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Anatomy of Cross-Line Wrap Exact-Repeat Suppression (within_line_vs_wrap_exact_or=5.423 vs B3=2.358) & 7/7 Full Convergence Test",
+      "headline": "Exp1172 (v15.257.0): Anatomy of Cross-Line Wrap Exact-Repeat Suppression (within_line_vs_wrap_exact_or = 5.423 vs B3 = 2.358) & 7/7 Full Convergence Test.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1173,
+      "exp_id": "Exp1173",
+      "script": "src/exp1173_dialect_split_3elem_hybrid_h1_h2_h3_7d_reproduction.py",
+      "result_json": "results/exp1173_dialect_split_3elem_hybrid_h1_h2_h3_7d_reproduction.json",
+      "figure": "Fig. 377",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Dialect-Split 3-Element Boundary Hybrid (Currier A w_ring*=0.05/R2 vs Currier B w_ring*=0.45/R1-R3) & Scribe H1/H2/H3 7D Reproduction",
+      "headline": "Exp1173 (v15.257.0): Dialect-Split 3-Element Boundary Hybrid (Currier A w_ring*=0.05, R2-Weighted vs Currier B w_ring*=0.45, R1/R3-Weighted) & Scribe-Specific H1/H2/H3",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1174,
+      "exp_id": "Exp1174",
+      "script": "src/exp1174_all_r1_prefixes_directional_full_to_bare_stem_audit.py",
+      "result_json": "results/exp1174_all_r1_prefixes_directional_full_to_bare_stem_audit.json",
+      "figure": "Fig. 377",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Generalization Test of Currier B / H2 Short-Slot Switching: Directional Full->Bare-Stem Asymmetry Across All R1 Prefixes",
+      "headline": "Exp1174 (v15.257.0): Generalization Test of Currier B / H2 Short-Slot Switching Directional \"Prefixed -> Bare-Stem\" Asymmetry Across ALL R1 Prefixes",
       "fdr_tests": []
     }
   ]

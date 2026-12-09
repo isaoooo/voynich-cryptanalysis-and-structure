@@ -1,0 +1,1997 @@
+{
+  "experiment": "Exp1174",
+  "title": "Generalization Test of Currier B / H2 Short-Slot Switching: Directional Full->Bare-Stem Asymmetry Across All R1 Prefixes",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt",
+      "[REPO-LOCAL] data/transcriptions/IT2a-n.txt"
+    ],
+    "n_zl_loci": 4101,
+    "n_it_loci": 4117,
+    "n_unanimous_loci": 1594,
+    "n_prefixes_tested": 14
+  },
+  "zl_full_audit": {
+    "rows_by_prefix": [
+      {
+        "prefix": "qo",
+        "drop_n": 7,
+        "add_n": 13,
+        "total": 20,
+        "drop_pct": 35.0,
+        "binom_p": 0.263176,
+        "Currier_A_drop_add": [
+          2,
+          7
+        ],
+        "Currier_B_drop_add": [
+          5,
+          6
+        ],
+        "H1_drop_add": [
+          2,
+          7
+        ],
+        "H2_drop_add": [
+          2,
+          2
+        ],
+        "H3_drop_add": [
+          2,
+          4
+        ],
+        "top5_drop_pairs": [
+          [
+            "qotchy->tchy",
+            1
+          ],
+          [
+            "qokol->kol",
+            1
+          ],
+          [
+            "qoty->ty",
+            1
+          ],
+          [
+            "qokchey->kchey",
+            1
+          ],
+          [
+            "qodaiin->daiin",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.736893,
+        "H2_binom_p": 1.0,
+        "H2_bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "ch",
+        "drop_n": 23,
+        "add_n": 16,
+        "total": 39,
+        "drop_pct": 58.97,
+        "binom_p": 0.336784,
+        "Currier_A_drop_add": [
+          10,
+          10
+        ],
+        "Currier_B_drop_add": [
+          13,
+          6
+        ],
+        "H1_drop_add": [
+          7,
+          10
+        ],
+        "H2_drop_add": [
+          7,
+          3
+        ],
+        "H3_drop_add": [
+          9,
+          3
+        ],
+        "top5_drop_pairs": [
+          [
+            "chol->ol",
+            9
+          ],
+          [
+            "char->ar",
+            5
+          ],
+          [
+            "chor->or",
+            4
+          ],
+          [
+            "chdy->dy",
+            2
+          ],
+          [
+            "chshy->shy",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.766621,
+        "H2_binom_p": 0.34375,
+        "H2_bh_fdr_q": 0.814074
+      },
+      {
+        "prefix": "sh",
+        "drop_n": 2,
+        "add_n": 2,
+        "total": 4,
+        "drop_pct": 50.0,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          1,
+          1
+        ],
+        "Currier_B_drop_add": [
+          1,
+          1
+        ],
+        "H1_drop_add": [
+          1,
+          1
+        ],
+        "H2_drop_add": [
+          1,
+          0
+        ],
+        "H3_drop_add": [
+          0,
+          1
+        ],
+        "top5_drop_pairs": [
+          [
+            "shor->or",
+            1
+          ],
+          [
+            "shey->ey",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0,
+        "H2_binom_p": 1.0,
+        "H2_bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "q",
+        "drop_n": 46,
+        "add_n": 45,
+        "total": 91,
+        "drop_pct": 50.55,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          4,
+          5
+        ],
+        "Currier_B_drop_add": [
+          42,
+          40
+        ],
+        "H1_drop_add": [
+          2,
+          5
+        ],
+        "H2_drop_add": [
+          24,
+          17
+        ],
+        "H3_drop_add": [
+          20,
+          23
+        ],
+        "top5_drop_pairs": [
+          [
+            "qokeey->okeey",
+            7
+          ],
+          [
+            "qokar->okar",
+            6
+          ],
+          [
+            "qokain->okain",
+            5
+          ],
+          [
+            "qol->ol",
+            4
+          ],
+          [
+            "qokeedy->okeedy",
+            4
+          ]
+        ],
+        "bh_fdr_q": 1.0,
+        "H2_binom_p": 0.348889,
+        "H2_bh_fdr_q": 0.814074
+      },
+      {
+        "prefix": "d",
+        "drop_n": 25,
+        "add_n": 10,
+        "total": 35,
+        "drop_pct": 71.43,
+        "binom_p": 0.016674,
+        "Currier_A_drop_add": [
+          9,
+          8
+        ],
+        "Currier_B_drop_add": [
+          15,
+          2
+        ],
+        "H1_drop_add": [
+          9,
+          8
+        ],
+        "H2_drop_add": [
+          12,
+          1
+        ],
+        "H3_drop_add": [
+          2,
+          1
+        ],
+        "top5_drop_pairs": [
+          [
+            "dar->ar",
+            8
+          ],
+          [
+            "dol->ol",
+            5
+          ],
+          [
+            "dchol->chol",
+            2
+          ],
+          [
+            "daiin->aiin",
+            2
+          ],
+          [
+            "dair->air",
+            2
+          ]
+        ],
+        "bh_fdr_q": 0.233434,
+        "H2_binom_p": 0.003418,
+        "H2_bh_fdr_q": 0.047852
+      },
+      {
+        "prefix": "o",
+        "drop_n": 21,
+        "add_n": 11,
+        "total": 32,
+        "drop_pct": 65.62,
+        "binom_p": 0.110184,
+        "Currier_A_drop_add": [
+          7,
+          1
+        ],
+        "Currier_B_drop_add": [
+          14,
+          10
+        ],
+        "H1_drop_add": [
+          7,
+          1
+        ],
+        "H2_drop_add": [
+          8,
+          6
+        ],
+        "H3_drop_add": [
+          6,
+          4
+        ],
+        "top5_drop_pairs": [
+          [
+            "otchy->tchy",
+            2
+          ],
+          [
+            "otedy->tedy",
+            2
+          ],
+          [
+            "olchey->lchey",
+            2
+          ],
+          [
+            "opchedy->pchedy",
+            2
+          ],
+          [
+            "okeey->keey",
+            2
+          ]
+        ],
+        "bh_fdr_q": 0.552856,
+        "H2_binom_p": 0.790527,
+        "H2_bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "s",
+        "drop_n": 6,
+        "add_n": 3,
+        "total": 9,
+        "drop_pct": 66.67,
+        "binom_p": 0.507812,
+        "Currier_A_drop_add": [
+          0,
+          2
+        ],
+        "Currier_B_drop_add": [
+          6,
+          1
+        ],
+        "H1_drop_add": [
+          0,
+          2
+        ],
+        "H2_drop_add": [
+          2,
+          0
+        ],
+        "H3_drop_add": [
+          4,
+          1
+        ],
+        "top5_drop_pairs": [
+          [
+            "sain->ain",
+            2
+          ],
+          [
+            "solchedy->olchedy",
+            1
+          ],
+          [
+            "sol->ol",
+            1
+          ],
+          [
+            "soin->oin",
+            1
+          ],
+          [
+            "sair->air",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.789931,
+        "H2_binom_p": 0.5,
+        "H2_bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "y",
+        "drop_n": 11,
+        "add_n": 4,
+        "total": 15,
+        "drop_pct": 73.33,
+        "binom_p": 0.118469,
+        "Currier_A_drop_add": [
+          6,
+          2
+        ],
+        "Currier_B_drop_add": [
+          5,
+          2
+        ],
+        "H1_drop_add": [
+          6,
+          1
+        ],
+        "H2_drop_add": [
+          2,
+          2
+        ],
+        "H3_drop_add": [
+          2,
+          1
+        ],
+        "top5_drop_pairs": [
+          [
+            "ychor->chor",
+            2
+          ],
+          [
+            "ychol->chol",
+            2
+          ],
+          [
+            "ytedy->tedy",
+            2
+          ],
+          [
+            "ykchy->kchy",
+            1
+          ],
+          [
+            "ysho->sho",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.552856,
+        "H2_binom_p": 1.0,
+        "H2_bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "t",
+        "drop_n": 11,
+        "add_n": 7,
+        "total": 18,
+        "drop_pct": 61.11,
+        "binom_p": 0.480682,
+        "Currier_A_drop_add": [
+          4,
+          6
+        ],
+        "Currier_B_drop_add": [
+          7,
+          1
+        ],
+        "H1_drop_add": [
+          3,
+          5
+        ],
+        "H2_drop_add": [
+          4,
+          0
+        ],
+        "H3_drop_add": [
+          4,
+          2
+        ],
+        "top5_drop_pairs": [
+          [
+            "tar->ar",
+            3
+          ],
+          [
+            "tor->or",
+            2
+          ],
+          [
+            "tchol->chol",
+            2
+          ],
+          [
+            "tchor->chor",
+            1
+          ],
+          [
+            "tshdy->shdy",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.789931,
+        "H2_binom_p": 0.125,
+        "H2_bh_fdr_q": 0.814074
+      },
+      {
+        "prefix": "k",
+        "drop_n": 12,
+        "add_n": 10,
+        "total": 22,
+        "drop_pct": 54.55,
+        "binom_p": 0.831812,
+        "Currier_A_drop_add": [
+          6,
+          6
+        ],
+        "Currier_B_drop_add": [
+          6,
+          4
+        ],
+        "H1_drop_add": [
+          6,
+          6
+        ],
+        "H2_drop_add": [
+          3,
+          0
+        ],
+        "H3_drop_add": [
+          3,
+          4
+        ],
+        "top5_drop_pairs": [
+          [
+            "kchol->chol",
+            3
+          ],
+          [
+            "kar->ar",
+            3
+          ],
+          [
+            "kchedy->chedy",
+            2
+          ],
+          [
+            "kchey->chey",
+            1
+          ],
+          [
+            "kchor->chor",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0,
+        "H2_binom_p": 0.25,
+        "H2_bh_fdr_q": 0.814074
+      },
+      {
+        "prefix": "p",
+        "drop_n": 5,
+        "add_n": 1,
+        "total": 6,
+        "drop_pct": 83.33,
+        "binom_p": 0.21875,
+        "Currier_A_drop_add": [
+          1,
+          0
+        ],
+        "Currier_B_drop_add": [
+          4,
+          1
+        ],
+        "H1_drop_add": [
+          1,
+          0
+        ],
+        "H2_drop_add": [
+          3,
+          1
+        ],
+        "H3_drop_add": [
+          1,
+          0
+        ],
+        "top5_drop_pairs": [
+          [
+            "pol->ol",
+            2
+          ],
+          [
+            "por->or",
+            1
+          ],
+          [
+            "pshody->shody",
+            1
+          ],
+          [
+            "par->ar",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.736893,
+        "H2_binom_p": 0.625,
+        "H2_bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "f",
+        "drop_n": 0,
+        "add_n": 0,
+        "total": 0,
+        "drop_pct": 0.0,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          0,
+          0
+        ],
+        "Currier_B_drop_add": [
+          0,
+          0
+        ],
+        "H1_drop_add": [
+          0,
+          0
+        ],
+        "H2_drop_add": [
+          0,
+          0
+        ],
+        "H3_drop_add": [
+          0,
+          0
+        ],
+        "top5_drop_pairs": [],
+        "bh_fdr_q": 1.0,
+        "H2_binom_p": 1.0,
+        "H2_bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "l",
+        "drop_n": 8,
+        "add_n": 13,
+        "total": 21,
+        "drop_pct": 38.1,
+        "binom_p": 0.38331,
+        "Currier_A_drop_add": [
+          0,
+          0
+        ],
+        "Currier_B_drop_add": [
+          8,
+          13
+        ],
+        "H1_drop_add": [
+          0,
+          0
+        ],
+        "H2_drop_add": [
+          4,
+          9
+        ],
+        "H3_drop_add": [
+          4,
+          4
+        ],
+        "top5_drop_pairs": [
+          [
+            "lchedy->chedy",
+            6
+          ],
+          [
+            "lchey->chey",
+            1
+          ],
+          [
+            "lar->ar",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.766621,
+        "H2_binom_p": 0.266846,
+        "H2_bh_fdr_q": 0.814074
+      },
+      {
+        "prefix": "r",
+        "drop_n": 1,
+        "add_n": 1,
+        "total": 2,
+        "drop_pct": 50.0,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          0,
+          0
+        ],
+        "Currier_B_drop_add": [
+          1,
+          1
+        ],
+        "H1_drop_add": [
+          0,
+          0
+        ],
+        "H2_drop_add": [
+          1,
+          1
+        ],
+        "H3_drop_add": [
+          0,
+          0
+        ],
+        "top5_drop_pairs": [
+          [
+            "rar->ar",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0,
+        "H2_binom_p": 1.0,
+        "H2_bh_fdr_q": 1.0
+      }
+    ],
+    "all_prefixes_total": {
+      "drop_n": 178,
+      "add_n": 136,
+      "drop_pct": 56.69,
+      "binom_p": 0.020534
+    },
+    "non_d_prefixes_total": {
+      "drop_n": 153,
+      "add_n": 126,
+      "drop_pct": 54.84,
+      "binom_p": 0.119413
+    }
+  },
+  "it2a_independent_audit": {
+    "rows_by_prefix": [
+      {
+        "prefix": "qo",
+        "drop_n": 7,
+        "add_n": 12,
+        "total": 19,
+        "drop_pct": 36.84,
+        "binom_p": 0.359283,
+        "Currier_A_drop_add": [
+          2,
+          6
+        ],
+        "Currier_B_drop_add": [
+          5,
+          6
+        ],
+        "H1_drop_add": [
+          2,
+          6
+        ],
+        "H2_drop_add": [
+          2,
+          2
+        ],
+        "H3_drop_add": [
+          2,
+          4
+        ],
+        "top5_drop_pairs": [
+          [
+            "qochol->chol",
+            1
+          ],
+          [
+            "qotchy->tchy",
+            1
+          ],
+          [
+            "qoty->ty",
+            1
+          ],
+          [
+            "qokchey->kchey",
+            1
+          ],
+          [
+            "qodaiin->daiin",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.65625
+      },
+      {
+        "prefix": "ch",
+        "drop_n": 20,
+        "add_n": 17,
+        "total": 37,
+        "drop_pct": 54.05,
+        "binom_p": 0.742829,
+        "Currier_A_drop_add": [
+          8,
+          9
+        ],
+        "Currier_B_drop_add": [
+          12,
+          8
+        ],
+        "H1_drop_add": [
+          6,
+          9
+        ],
+        "H2_drop_add": [
+          6,
+          3
+        ],
+        "H3_drop_add": [
+          7,
+          5
+        ],
+        "top5_drop_pairs": [
+          [
+            "chol->ol",
+            7
+          ],
+          [
+            "char->ar",
+            4
+          ],
+          [
+            "chor->or",
+            3
+          ],
+          [
+            "chdy->dy",
+            2
+          ],
+          [
+            "chshy->shy",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.953691
+      },
+      {
+        "prefix": "sh",
+        "drop_n": 1,
+        "add_n": 2,
+        "total": 3,
+        "drop_pct": 33.33,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          1,
+          1
+        ],
+        "Currier_B_drop_add": [
+          0,
+          1
+        ],
+        "H1_drop_add": [
+          1,
+          1
+        ],
+        "H2_drop_add": [
+          0,
+          0
+        ],
+        "H3_drop_add": [
+          0,
+          1
+        ],
+        "top5_drop_pairs": [
+          [
+            "shor->or",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "q",
+        "drop_n": 46,
+        "add_n": 42,
+        "total": 88,
+        "drop_pct": 52.27,
+        "binom_p": 0.749329,
+        "Currier_A_drop_add": [
+          5,
+          5
+        ],
+        "Currier_B_drop_add": [
+          41,
+          37
+        ],
+        "H1_drop_add": [
+          2,
+          5
+        ],
+        "H2_drop_add": [
+          21,
+          15
+        ],
+        "H3_drop_add": [
+          23,
+          22
+        ],
+        "top5_drop_pairs": [
+          [
+            "qokeey->okeey",
+            8
+          ],
+          [
+            "qokar->okar",
+            6
+          ],
+          [
+            "qotedy->otedy",
+            4
+          ],
+          [
+            "qokedy->okedy",
+            4
+          ],
+          [
+            "qokain->okain",
+            4
+          ]
+        ],
+        "bh_fdr_q": 0.953691
+      },
+      {
+        "prefix": "d",
+        "drop_n": 20,
+        "add_n": 11,
+        "total": 31,
+        "drop_pct": 64.52,
+        "binom_p": 0.149613,
+        "Currier_A_drop_add": [
+          7,
+          7
+        ],
+        "Currier_B_drop_add": [
+          12,
+          4
+        ],
+        "H1_drop_add": [
+          7,
+          7
+        ],
+        "H2_drop_add": [
+          10,
+          1
+        ],
+        "H3_drop_add": [
+          1,
+          3
+        ],
+        "top5_drop_pairs": [
+          [
+            "dar->ar",
+            6
+          ],
+          [
+            "dol->ol",
+            5
+          ],
+          [
+            "dor->or",
+            2
+          ],
+          [
+            "dshol->shol",
+            1
+          ],
+          [
+            "dchol->chol",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.523645
+      },
+      {
+        "prefix": "o",
+        "drop_n": 21,
+        "add_n": 13,
+        "total": 34,
+        "drop_pct": 61.76,
+        "binom_p": 0.229481,
+        "Currier_A_drop_add": [
+          6,
+          2
+        ],
+        "Currier_B_drop_add": [
+          15,
+          11
+        ],
+        "H1_drop_add": [
+          6,
+          2
+        ],
+        "H2_drop_add": [
+          9,
+          5
+        ],
+        "H3_drop_add": [
+          6,
+          6
+        ],
+        "top5_drop_pairs": [
+          [
+            "otchy->tchy",
+            2
+          ],
+          [
+            "otedy->tedy",
+            2
+          ],
+          [
+            "olchey->lchey",
+            2
+          ],
+          [
+            "opchedy->pchedy",
+            2
+          ],
+          [
+            "okeey->keey",
+            2
+          ]
+        ],
+        "bh_fdr_q": 0.62264
+      },
+      {
+        "prefix": "s",
+        "drop_n": 9,
+        "add_n": 4,
+        "total": 13,
+        "drop_pct": 69.23,
+        "binom_p": 0.266846,
+        "Currier_A_drop_add": [
+          1,
+          3
+        ],
+        "Currier_B_drop_add": [
+          8,
+          1
+        ],
+        "H1_drop_add": [
+          1,
+          3
+        ],
+        "H2_drop_add": [
+          3,
+          0
+        ],
+        "H3_drop_add": [
+          5,
+          1
+        ],
+        "top5_drop_pairs": [
+          [
+            "sain->ain",
+            3
+          ],
+          [
+            "sol->ol",
+            2
+          ],
+          [
+            "schol->chol",
+            1
+          ],
+          [
+            "solchedy->olchedy",
+            1
+          ],
+          [
+            "sor->or",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.62264
+      },
+      {
+        "prefix": "y",
+        "drop_n": 14,
+        "add_n": 4,
+        "total": 18,
+        "drop_pct": 77.78,
+        "binom_p": 0.030884,
+        "Currier_A_drop_add": [
+          7,
+          2
+        ],
+        "Currier_B_drop_add": [
+          7,
+          2
+        ],
+        "H1_drop_add": [
+          7,
+          1
+        ],
+        "H2_drop_add": [
+          2,
+          2
+        ],
+        "H3_drop_add": [
+          4,
+          1
+        ],
+        "top5_drop_pairs": [
+          [
+            "ychor->chor",
+            2
+          ],
+          [
+            "ychol->chol",
+            2
+          ],
+          [
+            "ytedy->tedy",
+            2
+          ],
+          [
+            "ykchy->kchy",
+            1
+          ],
+          [
+            "ysho->sho",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.216187
+      },
+      {
+        "prefix": "t",
+        "drop_n": 14,
+        "add_n": 4,
+        "total": 18,
+        "drop_pct": 77.78,
+        "binom_p": 0.030884,
+        "Currier_A_drop_add": [
+          4,
+          3
+        ],
+        "Currier_B_drop_add": [
+          10,
+          1
+        ],
+        "H1_drop_add": [
+          2,
+          3
+        ],
+        "H2_drop_add": [
+          4,
+          0
+        ],
+        "H3_drop_add": [
+          7,
+          1
+        ],
+        "top5_drop_pairs": [
+          [
+            "tar->ar",
+            5
+          ],
+          [
+            "tor->or",
+            2
+          ],
+          [
+            "tchor->chor",
+            1
+          ],
+          [
+            "tshdy->shdy",
+            1
+          ],
+          [
+            "tchdy->chdy",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.216187
+      },
+      {
+        "prefix": "k",
+        "drop_n": 9,
+        "add_n": 10,
+        "total": 19,
+        "drop_pct": 47.37,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          4,
+          7
+        ],
+        "Currier_B_drop_add": [
+          5,
+          3
+        ],
+        "H1_drop_add": [
+          4,
+          7
+        ],
+        "H2_drop_add": [
+          3,
+          0
+        ],
+        "H3_drop_add": [
+          2,
+          3
+        ],
+        "top5_drop_pairs": [
+          [
+            "kchol->chol",
+            2
+          ],
+          [
+            "kchedy->chedy",
+            2
+          ],
+          [
+            "kar->ar",
+            2
+          ],
+          [
+            "kchey->chey",
+            1
+          ],
+          [
+            "kchedaiin->chedaiin",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "p",
+        "drop_n": 4,
+        "add_n": 1,
+        "total": 5,
+        "drop_pct": 80.0,
+        "binom_p": 0.375,
+        "Currier_A_drop_add": [
+          1,
+          0
+        ],
+        "Currier_B_drop_add": [
+          3,
+          1
+        ],
+        "H1_drop_add": [
+          1,
+          0
+        ],
+        "H2_drop_add": [
+          2,
+          1
+        ],
+        "H3_drop_add": [
+          1,
+          0
+        ],
+        "top5_drop_pairs": [
+          [
+            "pol->ol",
+            1
+          ],
+          [
+            "pshody->shody",
+            1
+          ],
+          [
+            "par->ar",
+            1
+          ],
+          [
+            "pcheol->cheol",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.65625
+      },
+      {
+        "prefix": "f",
+        "drop_n": 0,
+        "add_n": 0,
+        "total": 0,
+        "drop_pct": 0.0,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          0,
+          0
+        ],
+        "Currier_B_drop_add": [
+          0,
+          0
+        ],
+        "H1_drop_add": [
+          0,
+          0
+        ],
+        "H2_drop_add": [
+          0,
+          0
+        ],
+        "H3_drop_add": [
+          0,
+          0
+        ],
+        "top5_drop_pairs": [],
+        "bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "l",
+        "drop_n": 7,
+        "add_n": 16,
+        "total": 23,
+        "drop_pct": 30.43,
+        "binom_p": 0.09314,
+        "Currier_A_drop_add": [
+          0,
+          1
+        ],
+        "Currier_B_drop_add": [
+          7,
+          15
+        ],
+        "H1_drop_add": [
+          0,
+          1
+        ],
+        "H2_drop_add": [
+          2,
+          10
+        ],
+        "H3_drop_add": [
+          5,
+          5
+        ],
+        "top5_drop_pairs": [
+          [
+            "lchedy->chedy",
+            5
+          ],
+          [
+            "lchey->chey",
+            1
+          ],
+          [
+            "lar->ar",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.434652
+      },
+      {
+        "prefix": "r",
+        "drop_n": 3,
+        "add_n": 1,
+        "total": 4,
+        "drop_pct": 75.0,
+        "binom_p": 0.625,
+        "Currier_A_drop_add": [
+          0,
+          0
+        ],
+        "Currier_B_drop_add": [
+          3,
+          1
+        ],
+        "H1_drop_add": [
+          0,
+          0
+        ],
+        "H2_drop_add": [
+          3,
+          1
+        ],
+        "H3_drop_add": [
+          0,
+          0
+        ],
+        "top5_drop_pairs": [
+          [
+            "rol->ol",
+            2
+          ],
+          [
+            "rar->ar",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.953691
+      }
+    ],
+    "all_prefixes_total": {
+      "drop_n": 175,
+      "add_n": 137,
+      "drop_pct": 56.09,
+      "binom_p": 0.036028
+    },
+    "non_d_prefixes_total": {
+      "drop_n": 155,
+      "add_n": 126,
+      "drop_pct": 55.16,
+      "binom_p": 0.094677
+    }
+  },
+  "zl_it_unanimous_audit": {
+    "rows_by_prefix": [
+      {
+        "prefix": "qo",
+        "drop_n": 0,
+        "add_n": 5,
+        "total": 5,
+        "drop_pct": 0.0,
+        "binom_p": 0.0625,
+        "Currier_A_drop_add": [
+          0,
+          4
+        ],
+        "Currier_B_drop_add": [
+          0,
+          1
+        ],
+        "H1_drop_add": [
+          0,
+          4
+        ],
+        "H2_drop_add": [
+          0,
+          0
+        ],
+        "H3_drop_add": [
+          0,
+          1
+        ],
+        "top5_drop_pairs": [],
+        "bh_fdr_q": 0.305339
+      },
+      {
+        "prefix": "ch",
+        "drop_n": 7,
+        "add_n": 9,
+        "total": 16,
+        "drop_pct": 43.75,
+        "binom_p": 0.803619,
+        "Currier_A_drop_add": [
+          1,
+          8
+        ],
+        "Currier_B_drop_add": [
+          6,
+          1
+        ],
+        "H1_drop_add": [
+          1,
+          8
+        ],
+        "H2_drop_add": [
+          4,
+          0
+        ],
+        "H3_drop_add": [
+          2,
+          1
+        ],
+        "top5_drop_pairs": [
+          [
+            "chol->ol",
+            3
+          ],
+          [
+            "chor->or",
+            2
+          ],
+          [
+            "chshy->shy",
+            1
+          ],
+          [
+            "chokain->okain",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "sh",
+        "drop_n": 1,
+        "add_n": 1,
+        "total": 2,
+        "drop_pct": 50.0,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          1,
+          0
+        ],
+        "Currier_B_drop_add": [
+          0,
+          1
+        ],
+        "H1_drop_add": [
+          1,
+          0
+        ],
+        "H2_drop_add": [
+          0,
+          0
+        ],
+        "H3_drop_add": [
+          0,
+          1
+        ],
+        "top5_drop_pairs": [
+          [
+            "shor->or",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "q",
+        "drop_n": 15,
+        "add_n": 18,
+        "total": 33,
+        "drop_pct": 45.45,
+        "binom_p": 0.728332,
+        "Currier_A_drop_add": [
+          0,
+          3
+        ],
+        "Currier_B_drop_add": [
+          15,
+          15
+        ],
+        "H1_drop_add": [
+          0,
+          3
+        ],
+        "H2_drop_add": [
+          8,
+          4
+        ],
+        "H3_drop_add": [
+          7,
+          11
+        ],
+        "top5_drop_pairs": [
+          [
+            "qokedy->okedy",
+            3
+          ],
+          [
+            "qokeey->okeey",
+            3
+          ],
+          [
+            "qol->ol",
+            2
+          ],
+          [
+            "qotedy->otedy",
+            1
+          ],
+          [
+            "qokain->okain",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "d",
+        "drop_n": 7,
+        "add_n": 4,
+        "total": 11,
+        "drop_pct": 63.64,
+        "binom_p": 0.548828,
+        "Currier_A_drop_add": [
+          3,
+          3
+        ],
+        "Currier_B_drop_add": [
+          4,
+          1
+        ],
+        "H1_drop_add": [
+          3,
+          3
+        ],
+        "H2_drop_add": [
+          4,
+          0
+        ],
+        "H3_drop_add": [
+          0,
+          1
+        ],
+        "top5_drop_pairs": [
+          [
+            "dshol->shol",
+            1
+          ],
+          [
+            "dol->ol",
+            1
+          ],
+          [
+            "dody->ody",
+            1
+          ],
+          [
+            "dchdy->chdy",
+            1
+          ],
+          [
+            "dar->ar",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "o",
+        "drop_n": 9,
+        "add_n": 2,
+        "total": 11,
+        "drop_pct": 81.82,
+        "binom_p": 0.06543,
+        "Currier_A_drop_add": [
+          2,
+          0
+        ],
+        "Currier_B_drop_add": [
+          7,
+          2
+        ],
+        "H1_drop_add": [
+          2,
+          0
+        ],
+        "H2_drop_add": [
+          5,
+          2
+        ],
+        "H3_drop_add": [
+          2,
+          0
+        ],
+        "top5_drop_pairs": [
+          [
+            "olchey->lchey",
+            2
+          ],
+          [
+            "opchedy->pchedy",
+            2
+          ],
+          [
+            "otchy->tchy",
+            1
+          ],
+          [
+            "okchy->kchy",
+            1
+          ],
+          [
+            "otedy->tedy",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.305339
+      },
+      {
+        "prefix": "s",
+        "drop_n": 4,
+        "add_n": 1,
+        "total": 5,
+        "drop_pct": 80.0,
+        "binom_p": 0.375,
+        "Currier_A_drop_add": [
+          0,
+          1
+        ],
+        "Currier_B_drop_add": [
+          4,
+          0
+        ],
+        "H1_drop_add": [
+          0,
+          1
+        ],
+        "H2_drop_add": [
+          1,
+          0
+        ],
+        "H3_drop_add": [
+          3,
+          0
+        ],
+        "top5_drop_pairs": [
+          [
+            "sain->ain",
+            2
+          ],
+          [
+            "solchedy->olchedy",
+            1
+          ],
+          [
+            "sair->air",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "y",
+        "drop_n": 9,
+        "add_n": 3,
+        "total": 12,
+        "drop_pct": 75.0,
+        "binom_p": 0.145996,
+        "Currier_A_drop_add": [
+          5,
+          2
+        ],
+        "Currier_B_drop_add": [
+          4,
+          1
+        ],
+        "H1_drop_add": [
+          5,
+          1
+        ],
+        "H2_drop_add": [
+          1,
+          1
+        ],
+        "H3_drop_add": [
+          2,
+          1
+        ],
+        "top5_drop_pairs": [
+          [
+            "ychor->chor",
+            2
+          ],
+          [
+            "ytedy->tedy",
+            2
+          ],
+          [
+            "ykchy->kchy",
+            1
+          ],
+          [
+            "ychol->chol",
+            1
+          ],
+          [
+            "ysho->sho",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.510986
+      },
+      {
+        "prefix": "t",
+        "drop_n": 3,
+        "add_n": 2,
+        "total": 5,
+        "drop_pct": 60.0,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          1,
+          2
+        ],
+        "Currier_B_drop_add": [
+          2,
+          0
+        ],
+        "H1_drop_add": [
+          1,
+          2
+        ],
+        "H2_drop_add": [
+          0,
+          0
+        ],
+        "H3_drop_add": [
+          2,
+          0
+        ],
+        "top5_drop_pairs": [
+          [
+            "tsheody->sheody",
+            1
+          ],
+          [
+            "tor->or",
+            1
+          ],
+          [
+            "tar->ar",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "k",
+        "drop_n": 4,
+        "add_n": 3,
+        "total": 7,
+        "drop_pct": 57.14,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          2,
+          3
+        ],
+        "Currier_B_drop_add": [
+          2,
+          0
+        ],
+        "H1_drop_add": [
+          2,
+          3
+        ],
+        "H2_drop_add": [
+          2,
+          0
+        ],
+        "H3_drop_add": [
+          0,
+          0
+        ],
+        "top5_drop_pairs": [
+          [
+            "kchol->chol",
+            2
+          ],
+          [
+            "kchedy->chedy",
+            1
+          ],
+          [
+            "kar->ar",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "p",
+        "drop_n": 0,
+        "add_n": 1,
+        "total": 1,
+        "drop_pct": 0.0,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          0,
+          0
+        ],
+        "Currier_B_drop_add": [
+          0,
+          1
+        ],
+        "H1_drop_add": [
+          0,
+          0
+        ],
+        "H2_drop_add": [
+          0,
+          1
+        ],
+        "H3_drop_add": [
+          0,
+          0
+        ],
+        "top5_drop_pairs": [],
+        "bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "f",
+        "drop_n": 0,
+        "add_n": 0,
+        "total": 0,
+        "drop_pct": 0.0,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          0,
+          0
+        ],
+        "Currier_B_drop_add": [
+          0,
+          0
+        ],
+        "H1_drop_add": [
+          0,
+          0
+        ],
+        "H2_drop_add": [
+          0,
+          0
+        ],
+        "H3_drop_add": [
+          0,
+          0
+        ],
+        "top5_drop_pairs": [],
+        "bh_fdr_q": 1.0
+      },
+      {
+        "prefix": "l",
+        "drop_n": 1,
+        "add_n": 8,
+        "total": 9,
+        "drop_pct": 11.11,
+        "binom_p": 0.039062,
+        "Currier_A_drop_add": [
+          0,
+          0
+        ],
+        "Currier_B_drop_add": [
+          1,
+          8
+        ],
+        "H1_drop_add": [
+          0,
+          0
+        ],
+        "H2_drop_add": [
+          1,
+          6
+        ],
+        "H3_drop_add": [
+          0,
+          2
+        ],
+        "top5_drop_pairs": [
+          [
+            "lchey->chey",
+            1
+          ]
+        ],
+        "bh_fdr_q": 0.305339
+      },
+      {
+        "prefix": "r",
+        "drop_n": 1,
+        "add_n": 1,
+        "total": 2,
+        "drop_pct": 50.0,
+        "binom_p": 1.0,
+        "Currier_A_drop_add": [
+          0,
+          0
+        ],
+        "Currier_B_drop_add": [
+          1,
+          1
+        ],
+        "H1_drop_add": [
+          0,
+          0
+        ],
+        "H2_drop_add": [
+          1,
+          1
+        ],
+        "H3_drop_add": [
+          0,
+          0
+        ],
+        "top5_drop_pairs": [
+          [
+            "rar->ar",
+            1
+          ]
+        ],
+        "bh_fdr_q": 1.0
+      }
+    ],
+    "all_prefixes_total": {
+      "drop_n": 61,
+      "add_n": 58,
+      "drop_pct": 51.26,
+      "binom_p": 0.85463
+    },
+    "non_d_prefixes_total": {
+      "drop_n": 54,
+      "add_n": 54,
+      "drop_pct": 50.0,
+      "binom_p": 1.0
+    }
+  },
+  "summary": {
+    "zl_all_prefixes_drop_vs_add": [
+      178,
+      136,
+      0.020534
+    ],
+    "zl_non_d_prefixes_drop_vs_add": [
+      153,
+      126,
+      0.119413
+    ],
+    "it2a_non_d_prefixes_drop_vs_add": [
+      155,
+      126,
+      0.094677
+    ],
+    "prefixes_nominally_sig_zl": [
+      "d"
+    ],
+    "prefixes_surviving_bh_fdr_zl": [],
+    "prefixes_surviving_bh_fdr_h2": [
+      "d"
+    ],
+    "verdict": "PREFIX_DROP_ASYMMETRY_SPECIFIC_TO_D_PREFIX_NOT_GENERAL_R1_DROPPING"
+  },
+  "historical_plaintext_words_claimed": 0
+}
