@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1141,
+  "n_experiments_indexed": 1144,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31695,6 +31695,56 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Currier A <-> B Minimal 10-Edge Rewiring Transducer — Bidirectional Dialect Translation & Preservation Audit",
       "headline": "Exp1141 (v15.246.0): Currier A <-> B Minimal 10-Edge Rewiring Transducer — Bidirectional Dialect Translation & Lexical/Topic Preservation Audit.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1142,
+      "exp_id": "Exp1142",
+      "script": "src/exp1142_f57v_polar_autocorr_and_circular_writing_control.py",
+      "result_json": "results/exp1142_f57v_polar_autocorr_and_circular_writing_control.json",
+      "figure": "Fig. 367",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "f57v 4-Ring Physical Stroke-Skeleton Polar-Angle Autocorrelation & Circular-Writing Control",
+      "headline": "Exp1142 (v15.247.0): f57v 4-Ring Physical Stroke-Skeleton Polar-Angle Autocorrelation & Circular-Writing Artifact Control (Same-Scale Zodiac f70v2/f71r & Astro f67r1/f67r2).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1143,
+      "exp_id": "Exp1143",
+      "script": "src/exp1143_herbalA_all87_masked_dfa_equalized_and_scribe_pen_geometry.py",
+      "result_json": "results/exp1143_herbalA_all87_masked_dfa_equalized_and_scribe_pen_geometry.json",
+      "figure": "Fig. 367",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "All 87 Mapped Herbal A Pigment/Illustration-Masked Zero-Trans DFA, Budget Equalization & Scribe 1/2/3 10D Pen Geometry",
+      "headline": "Exp1143 (v15.247.0): All 87 Mapped Herbal A Raw 150-dpi Folios with RGB Pigment & Illustration-Region Masking + Exact Core-Type Budget Equalization + Direct Raw-Ink",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1144,
+      "exp_id": "Exp1144",
+      "script": "src/exp1144_currier_ab_residual_wall_and_2stage_transducer.py",
+      "result_json": "results/exp1144_currier_ab_residual_wall_and_2stage_transducer.json",
+      "figure": "Fig. 367",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Currier A<->B Post-k=3 Residual Lexical Wall Anatomy & 2-Stage Slot-Aware Transducer Ceiling",
+      "headline": "Exp1144 (v15.247.0): Currier A <-> B Post-k=3 Residual Lexical Wall Anatomy & 2-Stage Zero-Dictionary Slot-Aware Transducer Ceiling Audit.",
       "fdr_tests": []
     }
   ]

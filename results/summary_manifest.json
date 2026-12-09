@@ -1,5 +1,5 @@
 {
-  "version": "15.246.0",
+  "version": "15.247.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1329,6 +1329,9 @@
     "exp1138_q20_into_herbalA_k10_rewire_pct": 92.77,
     "exp1139_f57v_allrings_vs_q20even_nn_z": 6.909,
     "exp1140_82folio_3sec_q20_min_dfa_q": 74,
-    "exp1141_herbalB_to_herbalA_k3_cos": 0.6445
+    "exp1141_herbalB_to_herbalA_k3_cos": 0.6445,
+    "exp1142_f57v_all_vs_zodiac_circ_nn_p": 0.14877,
+    "exp1143_herbalA_87p_masked_dfa_p": 0.01493,
+    "exp1144_hb_to_ha_2stage_best_cos": 0.6626
   }
 }

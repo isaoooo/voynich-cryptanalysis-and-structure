@@ -1,0 +1,599 @@
+{
+  "experiment": "Exp1144",
+  "title": "Currier A<->B Post-k=3 Residual Lexical Wall Anatomy & 2-Stage Slot-Aware Transducer Ceiling",
+  "corpus_sizes": {
+    "Q20_words": 10291,
+    "HerbalA_words": 7967,
+    "HerbalB_words": 3462
+  },
+  "Q20_to_HerbalA": {
+    "residual_anatomy_after_k3": {
+      "total_core_types": 327,
+      "total_core_tokens": 6835,
+      "categories": {
+        "matched_exact_after_k3": {
+          "types": 136,
+          "type_pct": 41.59,
+          "tokens": 4635,
+          "token_pct": 67.81,
+          "examples": [
+            "Col",
+            "qokol",
+            "aIn",
+            "Sol",
+            "qokEy",
+            "ar",
+            "al",
+            "otol"
+          ]
+        },
+        "prefix_slot_switch": {
+          "types": 91,
+          "type_pct": 27.83,
+          "tokens": 1257,
+          "token_pct": 18.39,
+          "examples": [
+            "okain->Cain",
+            "lCol->okCol",
+            "otain->Cain",
+            "lkol->qokol",
+            "ain->Cain",
+            "qokar->okar",
+            "qokal->okal",
+            "lkaIn->qokaIn"
+          ]
+        },
+        "gallows_swap": {
+          "types": 3,
+          "type_pct": 0.92,
+          "tokens": 30,
+          "token_pct": 0.44,
+          "examples": [
+            "CeKy->Ceky",
+            "CeTy->Cety",
+            "pol->Pol"
+          ]
+        },
+        "irreducible_section_stem": {
+          "types": 97,
+          "type_pct": 29.66,
+          "tokens": 913,
+          "token_pct": 13.36,
+          "examples": [
+            "qokain",
+            "qotain",
+            "lkain",
+            "Cedar",
+            "olkol",
+            "CedaIn",
+            "kain",
+            "Cedal",
+            "qokEey",
+            "CEo"
+          ]
+        }
+      },
+      "unmatched_breakdown": {
+        "unmatched_types": 191,
+        "unmatched_tokens": 2200,
+        "prefix_pct_of_unmatched_toks": 57.14,
+        "gallows_pct_of_unmatched_toks": 1.36,
+        "irreducible_pct_of_unmatched_toks": 41.5
+      },
+      "top10_stage2_rules": [
+        {
+          "pattern": "^qo",
+          "replace": "o",
+          "gain_tokens": 171
+        },
+        {
+          "pattern": "^l",
+          "replace": "qo",
+          "gain_tokens": 156
+        },
+        {
+          "pattern": "^l",
+          "replace": "ok",
+          "gain_tokens": 97
+        },
+        {
+          "pattern": "^ok",
+          "replace": "C",
+          "gain_tokens": 79
+        },
+        {
+          "pattern": "^ot",
+          "replace": "C",
+          "gain_tokens": 74
+        },
+        {
+          "pattern": "^l",
+          "replace": "o",
+          "gain_tokens": 38
+        },
+        {
+          "pattern": "^r",
+          "replace": "qo",
+          "gain_tokens": 36
+        },
+        {
+          "pattern": "^l",
+          "replace": "",
+          "gain_tokens": 32
+        },
+        {
+          "pattern": "^r",
+          "replace": "ok",
+          "gain_tokens": 32
+        },
+        {
+          "pattern": "^C",
+          "replace": "qo",
+          "gain_tokens": 28
+        }
+      ]
+    },
+    "two_stage_trajectory": {
+      "stage0_raw": {
+        "lexical_cosine": 0.4063,
+        "core_jaccard_pct": 26.34,
+        "token_coverage_in_tgt_core_pct": 36.36,
+        "exact_tgt_dfa_acceptance_pct": 36.36,
+        "top50_spearman_r": 0.2368,
+        "boundary_bigram_jsd_bits": 0.1301
+      },
+      "stage1_k3_only": {
+        "lexical_cosine": 0.5384,
+        "core_jaccard_pct": 30.29,
+        "token_coverage_in_tgt_core_pct": 46.49,
+        "exact_tgt_dfa_acceptance_pct": 46.49,
+        "top50_spearman_r": 0.1537,
+        "boundary_bigram_jsd_bits": 0.0969
+      },
+      "stage2_kp=1": {
+        "lexical_cosine": 0.4797,
+        "core_jaccard_pct": 27.43,
+        "token_coverage_in_tgt_core_pct": 48.14,
+        "exact_tgt_dfa_acceptance_pct": 48.14,
+        "top50_spearman_r": 0.1037,
+        "boundary_bigram_jsd_bits": 0.1176
+      },
+      "stage2_kp=3": {
+        "lexical_cosine": 0.486,
+        "core_jaccard_pct": 29.73,
+        "token_coverage_in_tgt_core_pct": 49.89,
+        "exact_tgt_dfa_acceptance_pct": 49.89,
+        "top50_spearman_r": 0.1032,
+        "boundary_bigram_jsd_bits": 0.0953
+      },
+      "stage2_kp=5": {
+        "lexical_cosine": 0.5114,
+        "core_jaccard_pct": 25.29,
+        "token_coverage_in_tgt_core_pct": 52.25,
+        "exact_tgt_dfa_acceptance_pct": 52.25,
+        "top50_spearman_r": 0.3723,
+        "boundary_bigram_jsd_bits": 0.1065
+      },
+      "stage2_kp=10": {
+        "lexical_cosine": 0.1849,
+        "core_jaccard_pct": 18.61,
+        "token_coverage_in_tgt_core_pct": 27.98,
+        "exact_tgt_dfa_acceptance_pct": 27.98,
+        "top50_spearman_r": 0.2934,
+        "boundary_bigram_jsd_bits": 0.1898
+      }
+    },
+    "best_stage_by_cosine": "stage1_k3_only",
+    "best_cosine": 0.5384,
+    "rand_stage2_ctrl_200x": {
+      "kp5_mean_cos": 0.3668,
+      "kp5_perm_p": 0.04478,
+      "kp10_mean_cos": 0.2808,
+      "kp10_perm_p": 0.81592
+    }
+  },
+  "HerbalA_to_Q20": {
+    "residual_anatomy_after_k3": {
+      "total_core_types": 246,
+      "total_core_tokens": 5208,
+      "categories": {
+        "matched_exact_after_k3": {
+          "types": 118,
+          "type_pct": 47.97,
+          "tokens": 3733,
+          "token_pct": 71.68,
+          "examples": [
+            "daIn",
+            "Cedy",
+            "Sedy",
+            "s",
+            "dy",
+            "Cy",
+            "So",
+            "dain"
+          ]
+        },
+        "prefix_slot_switch": {
+          "types": 73,
+          "type_pct": 29.67,
+          "tokens": 846,
+          "token_pct": 16.24,
+          "examples": [
+            "Ty->CTy",
+            "dedy->okedy",
+            "sedy->okedy",
+            "kCy->qokCy",
+            "otCy->Cy",
+            "dCy->Cy",
+            "tCy->qotCy",
+            "ytedy->qotedy"
+          ]
+        },
+        "gallows_swap": {
+          "types": 5,
+          "type_pct": 2.03,
+          "tokens": 120,
+          "token_pct": 2.3,
+          "examples": [
+            "Tedy->tedy",
+            "TaIn->taIn",
+            "Tar->tar",
+            "Cety->CeTy",
+            "TEy->tEy"
+          ]
+        },
+        "irreducible_section_stem": {
+          "types": 50,
+          "type_pct": 20.33,
+          "tokens": 509,
+          "token_pct": 9.77,
+          "examples": [
+            "Ceedy",
+            "d",
+            "Seedy",
+            "Tey",
+            "sy",
+            "To",
+            "keedy",
+            "dan",
+            "do",
+            "okeedy"
+          ]
+        }
+      },
+      "unmatched_breakdown": {
+        "unmatched_types": 128,
+        "unmatched_tokens": 1475,
+        "prefix_pct_of_unmatched_toks": 57.36,
+        "gallows_pct_of_unmatched_toks": 8.14,
+        "irreducible_pct_of_unmatched_toks": 34.51
+      },
+      "top10_stage2_rules": [
+        {
+          "pattern": "T",
+          "replace": "t",
+          "gain_tokens": 114
+        },
+        {
+          "pattern": "^y",
+          "replace": "qo",
+          "gain_tokens": 108
+        },
+        {
+          "pattern": "^d",
+          "replace": "ok",
+          "gain_tokens": 89
+        },
+        {
+          "pattern": "^d",
+          "replace": "",
+          "gain_tokens": 73
+        },
+        {
+          "pattern": "^Co",
+          "replace": "qo",
+          "gain_tokens": 64
+        },
+        {
+          "pattern": "^s",
+          "replace": "ok",
+          "gain_tokens": 40
+        },
+        {
+          "pattern": "^ot",
+          "replace": "",
+          "gain_tokens": 34
+        },
+        {
+          "pattern": "^y",
+          "replace": "ok",
+          "gain_tokens": 23
+        },
+        {
+          "pattern": "^C",
+          "replace": "qo",
+          "gain_tokens": 22
+        },
+        {
+          "pattern": "^Co",
+          "replace": "o",
+          "gain_tokens": 19
+        }
+      ]
+    },
+    "two_stage_trajectory": {
+      "stage0_raw": {
+        "lexical_cosine": 0.4063,
+        "core_jaccard_pct": 26.34,
+        "token_coverage_in_tgt_core_pct": 47.35,
+        "exact_tgt_dfa_acceptance_pct": 47.35,
+        "top50_spearman_r": 0.0732,
+        "boundary_bigram_jsd_bits": 0.1301
+      },
+      "stage1_k3_only": {
+        "lexical_cosine": 0.5318,
+        "core_jaccard_pct": 25.65,
+        "token_coverage_in_tgt_core_pct": 49.32,
+        "exact_tgt_dfa_acceptance_pct": 49.32,
+        "top50_spearman_r": 0.2406,
+        "boundary_bigram_jsd_bits": 0.1087
+      },
+      "stage2_kp=1": {
+        "lexical_cosine": 0.5293,
+        "core_jaccard_pct": 25.99,
+        "token_coverage_in_tgt_core_pct": 50.88,
+        "exact_tgt_dfa_acceptance_pct": 50.88,
+        "top50_spearman_r": 0.2424,
+        "boundary_bigram_jsd_bits": 0.1077
+      },
+      "stage2_kp=3": {
+        "lexical_cosine": 0.5101,
+        "core_jaccard_pct": 25.66,
+        "token_coverage_in_tgt_core_pct": 53.71,
+        "exact_tgt_dfa_acceptance_pct": 53.71,
+        "top50_spearman_r": 0.2812,
+        "boundary_bigram_jsd_bits": 0.0983
+      },
+      "stage2_kp=5": {
+        "lexical_cosine": 0.5117,
+        "core_jaccard_pct": 25.17,
+        "token_coverage_in_tgt_core_pct": 54.74,
+        "exact_tgt_dfa_acceptance_pct": 54.74,
+        "top50_spearman_r": 0.29,
+        "boundary_bigram_jsd_bits": 0.0964
+      },
+      "stage2_kp=10": {
+        "lexical_cosine": 0.3331,
+        "core_jaccard_pct": 18.24,
+        "token_coverage_in_tgt_core_pct": 46.24,
+        "exact_tgt_dfa_acceptance_pct": 46.24,
+        "top50_spearman_r": 0.1822,
+        "boundary_bigram_jsd_bits": 0.1309
+      }
+    },
+    "best_stage_by_cosine": "stage1_k3_only",
+    "best_cosine": 0.5318,
+    "rand_stage2_ctrl_200x": {
+      "kp5_mean_cos": 0.4017,
+      "kp5_perm_p": 0.06965,
+      "kp10_mean_cos": 0.3036,
+      "kp10_perm_p": 0.37313
+    }
+  },
+  "SameGenre_HerbalB_to_HerbalA": {
+    "residual_anatomy_after_k3": {
+      "total_core_types": 127,
+      "total_core_tokens": 1935,
+      "categories": {
+        "matched_exact_after_k3": {
+          "types": 83,
+          "type_pct": 65.35,
+          "tokens": 1567,
+          "token_pct": 80.98,
+          "examples": [
+            "Col",
+            "daIn",
+            "aIn",
+            "or",
+            "qokol",
+            "ar",
+            "Sol",
+            "Cdy"
+          ]
+        },
+        "prefix_slot_switch": {
+          "types": 29,
+          "type_pct": 22.83,
+          "tokens": 264,
+          "token_pct": 13.64,
+          "examples": [
+            "qokar->okar",
+            "kar->okar",
+            "Sdy->Cody",
+            "okain->Cain",
+            "okam->otam",
+            "ykar->okar",
+            "ain->Cain",
+            "air->dair"
+          ]
+        },
+        "gallows_swap": {
+          "types": 2,
+          "type_pct": 1.57,
+          "tokens": 14,
+          "token_pct": 0.72,
+          "examples": [
+            "keody->Keody",
+            "CeKy->Ceky"
+          ]
+        },
+        "irreducible_section_stem": {
+          "types": 13,
+          "type_pct": 10.24,
+          "tokens": 90,
+          "token_pct": 4.65,
+          "examples": [
+            "qokCdy",
+            "kCdy",
+            "Cekol",
+            "olaIn",
+            "qokain",
+            "oraIn",
+            "CekaIn",
+            "SE",
+            "daly",
+            "Cekal"
+          ]
+        }
+      },
+      "unmatched_breakdown": {
+        "unmatched_types": 44,
+        "unmatched_tokens": 368,
+        "prefix_pct_of_unmatched_toks": 71.74,
+        "gallows_pct_of_unmatched_toks": 3.8,
+        "irreducible_pct_of_unmatched_toks": 24.46
+      },
+      "top10_stage2_rules": [
+        {
+          "pattern": "^qo",
+          "replace": "o",
+          "gain_tokens": 45
+        },
+        {
+          "pattern": "^ok",
+          "replace": "C",
+          "gain_tokens": 28
+        },
+        {
+          "pattern": "^y",
+          "replace": "o",
+          "gain_tokens": 20
+        },
+        {
+          "pattern": "^C",
+          "replace": "qo",
+          "gain_tokens": 19
+        },
+        {
+          "pattern": "^S",
+          "replace": "Co",
+          "gain_tokens": 15
+        },
+        {
+          "pattern": "^ok",
+          "replace": "ot",
+          "gain_tokens": 13
+        },
+        {
+          "pattern": "^ot",
+          "replace": "C",
+          "gain_tokens": 9
+        },
+        {
+          "pattern": "^ot",
+          "replace": "",
+          "gain_tokens": 7
+        },
+        {
+          "pattern": "^d",
+          "replace": "",
+          "gain_tokens": 7
+        },
+        {
+          "pattern": "k",
+          "replace": "K",
+          "gain_tokens": 7
+        }
+      ]
+    },
+    "two_stage_trajectory": {
+      "stage0_raw": {
+        "lexical_cosine": 0.5259,
+        "core_jaccard_pct": 22.81,
+        "token_coverage_in_tgt_core_pct": 40.35,
+        "exact_tgt_dfa_acceptance_pct": 40.35,
+        "top50_spearman_r": 0.3822,
+        "boundary_bigram_jsd_bits": 0.1114
+      },
+      "stage1_k3_only": {
+        "lexical_cosine": 0.6445,
+        "core_jaccard_pct": 27.48,
+        "token_coverage_in_tgt_core_pct": 50.64,
+        "exact_tgt_dfa_acceptance_pct": 50.64,
+        "top50_spearman_r": 0.3428,
+        "boundary_bigram_jsd_bits": 0.0742
+      },
+      "stage2_kp=1": {
+        "lexical_cosine": 0.5954,
+        "core_jaccard_pct": 26.25,
+        "token_coverage_in_tgt_core_pct": 52.11,
+        "exact_tgt_dfa_acceptance_pct": 52.11,
+        "top50_spearman_r": 0.3034,
+        "boundary_bigram_jsd_bits": 0.0961
+      },
+      "stage2_kp=3": {
+        "lexical_cosine": 0.6626,
+        "core_jaccard_pct": 26.6,
+        "token_coverage_in_tgt_core_pct": 55.2,
+        "exact_tgt_dfa_acceptance_pct": 55.2,
+        "top50_spearman_r": 0.3069,
+        "boundary_bigram_jsd_bits": 0.0974
+      },
+      "stage2_kp=5": {
+        "lexical_cosine": 0.3561,
+        "core_jaccard_pct": 17.87,
+        "token_coverage_in_tgt_core_pct": 35.73,
+        "exact_tgt_dfa_acceptance_pct": 35.73,
+        "top50_spearman_r": 0.0105,
+        "boundary_bigram_jsd_bits": 0.1334
+      },
+      "stage2_kp=10": {
+        "lexical_cosine": 0.2744,
+        "core_jaccard_pct": 14.29,
+        "token_coverage_in_tgt_core_pct": 35.96,
+        "exact_tgt_dfa_acceptance_pct": 35.96,
+        "top50_spearman_r": 0.2128,
+        "boundary_bigram_jsd_bits": 0.1999
+      }
+    },
+    "best_stage_by_cosine": "stage2_kp=3",
+    "best_cosine": 0.6626,
+    "rand_stage2_ctrl_200x": {
+      "kp5_mean_cos": 0.4575,
+      "kp5_perm_p": 0.801,
+      "kp10_mean_cos": 0.3527,
+      "kp10_perm_p": 0.66169
+    }
+  },
+  "summary": {
+    "Q20_to_HA_unmatched_prefix_pct": 57.14,
+    "Q20_to_HA_unmatched_gallows_pct": 1.36,
+    "Q20_to_HA_unmatched_irreducible_pct": 41.5,
+    "Q20_to_HA_cos_s0_s1_s2best": [
+      0.4063,
+      0.5384,
+      0.5384
+    ],
+    "Q20_to_HA_best_stage": "stage1_k3_only",
+    "HA_to_Q20_unmatched_prefix_pct": 57.36,
+    "HA_to_Q20_unmatched_gallows_pct": 8.14,
+    "HA_to_Q20_unmatched_irreducible_pct": 34.51,
+    "HA_to_Q20_cos_s0_s1_s2best": [
+      0.4063,
+      0.5318,
+      0.5318
+    ],
+    "HA_to_Q20_best_stage": "stage1_k3_only",
+    "HB_to_HA_unmatched_prefix_pct": 71.74,
+    "HB_to_HA_unmatched_gallows_pct": 3.8,
+    "HB_to_HA_unmatched_irreducible_pct": 24.46,
+    "HB_to_HA_cos_s0_s1_s2best": [
+      0.5259,
+      0.6445,
+      0.6626
+    ],
+    "HB_to_HA_best_stage": "stage2_kp=3",
+    "verdict": "TWO_STAGE_SLOT_TRANSDUCER_CEILING_ESTABLISHED"
+  },
+  "historical_plaintext_words_claimed": 0
+}

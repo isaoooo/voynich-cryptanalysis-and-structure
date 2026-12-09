@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1141,
-  "n_edges": 1723,
+  "n_nodes": 1144,
+  "n_edges": 1726,
   "status_counts": {
     "refuted": 48,
-    "supported": 989,
+    "supported": 992,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1336,
+    "derived_from": 1339,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -38974,7 +38974,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1142",
+          "exp_num": 1142,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1140",
@@ -39002,7 +39008,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1143",
+          "exp_num": 1143,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1141",
@@ -39022,6 +39034,83 @@
         {
           "exp_id": "Exp1138",
           "exp_num": 1138,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1144",
+          "exp_num": 1144,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1142",
+      "exp_num": 1142,
+      "title": "f57v 4-Ring Physical Stroke-Skeleton Polar-Angle Autocorrelation & Circular-Writing Control",
+      "headline": "Exp1142 (v15.247.0): f57v 4-Ring Physical Stroke-Skeleton Polar-Angle Autocorrelation & Circular-Writing Artifact Control (Same-Scale Zodiac f70v2/f71r & Astro f67r1/f67r2).",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 367",
+      "script": "src/exp1142_f57v_polar_autocorr_and_circular_writing_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp1139",
+          "exp_num": 1139,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1143",
+      "exp_num": 1143,
+      "title": "All 87 Mapped Herbal A Pigment/Illustration-Masked Zero-Trans DFA, Budget Equalization & Scribe 1/2/3 10D Pen Geometry",
+      "headline": "Exp1143 (v15.247.0): All 87 Mapped Herbal A Raw 150-dpi Folios with RGB Pigment & Illustration-Region Masking + Exact Core-Type Budget Equalization + Direct Raw-Ink",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 367",
+      "script": "src/exp1143_herbalA_all87_masked_dfa_equalized_and_scribe_pen_geometry.py",
+      "parents": [
+        {
+          "exp_id": "Exp1140",
+          "exp_num": 1140,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1144",
+      "exp_num": 1144,
+      "title": "Currier A<->B Post-k=3 Residual Lexical Wall Anatomy & 2-Stage Slot-Aware Transducer Ceiling",
+      "headline": "Exp1144 (v15.247.0): Currier A <-> B Post-k=3 Residual Lexical Wall Anatomy & 2-Stage Zero-Dictionary Slot-Aware Transducer Ceiling Audit.",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 367",
+      "script": "src/exp1144_currier_ab_residual_wall_and_2stage_transducer.py",
+      "parents": [
+        {
+          "exp_id": "Exp1141",
+          "exp_num": 1141,
           "relation": "derived_from"
         }
       ],
@@ -54534,6 +54623,33 @@
       "target_num": 1141,
       "relation": "derived_from",
       "note": "Cited in Exp1141 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1139",
+      "target": "Exp1142",
+      "source_num": 1139,
+      "target_num": 1142,
+      "relation": "derived_from",
+      "note": "Cited in Exp1142 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1140",
+      "target": "Exp1143",
+      "source_num": 1140,
+      "target_num": 1143,
+      "relation": "derived_from",
+      "note": "Cited in Exp1143 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1141",
+      "target": "Exp1144",
+      "source_num": 1141,
+      "target_num": 1144,
+      "relation": "derived_from",
+      "note": "Cited in Exp1144 docstring",
       "evidence_source": "docstring"
     }
   ]

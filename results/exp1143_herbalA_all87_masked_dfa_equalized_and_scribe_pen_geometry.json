@@ -1,0 +1,353 @@
+{
+  "experiment": "Exp1143",
+  "title": "All 87 Mapped Herbal A Pigment/Illustration-Masked Zero-Trans DFA, Budget Equalization & Scribe 1/2/3 10D Pen Geometry",
+  "inventory": {
+    "HerbalA_pages": 87,
+    "HerbalA_mean_pigment_masked_pct": 19.61,
+    "HerbalA_components": 39353,
+    "HerbalA_words": 7763,
+    "BalneoQ13_pages": 19,
+    "BalneoQ13_components": 23308,
+    "BalneoQ13_words": 5000,
+    "Q20_pages": 23,
+    "Q20_components": 40839,
+    "Q20_words": 7861
+  },
+  "full_section_dfa_K22": {
+    "HerbalA_All87_Masked": {
+      "K_clusters": 22,
+      "n_word_tokens": 7763,
+      "n_unique_word_types": 5400,
+      "n_core_types": 332,
+      "mean_word_len_components": 4.178,
+      "stream_h2_bits": 3.766,
+      "core_h2_bits": 3.282,
+      "min_dfa_states": 63,
+      "min_dfa_edges": 352,
+      "forbidden_bigram_pct": 42.63,
+      "top3_bottleneck_share": 0.319,
+      "ctrl1_within_word_shuffle_200x": {
+        "mean_dfa_states": 70.75,
+        "sd_dfa_states": 2.82,
+        "ratio_real_to_shuffle": 0.89,
+        "z_score": -2.746,
+        "perm_p_smaller": 0.01493,
+        "mean_forbidden_bigram_pct": 45.16
+      },
+      "ctrl2_unigram_iid": {
+        "n_types": 332,
+        "min_dfa_states": 74,
+        "ratio_real_to_iid": 0.851,
+        "forbidden_bigram_pct": 36.28
+      },
+      "ctrl3_uniform_random": {
+        "n_types": 332,
+        "min_dfa_states": 82,
+        "ratio_real_to_uniform": 0.768
+      }
+    },
+    "BalneoQ13_19p": {
+      "K_clusters": 22,
+      "n_word_tokens": 5000,
+      "n_unique_word_types": 3552,
+      "n_core_types": 284,
+      "mean_word_len_components": 3.994,
+      "stream_h2_bits": 3.752,
+      "core_h2_bits": 3.144,
+      "min_dfa_states": 52,
+      "min_dfa_edges": 295,
+      "forbidden_bigram_pct": 53.93,
+      "top3_bottleneck_share": 0.324,
+      "ctrl1_within_word_shuffle_200x": {
+        "mean_dfa_states": 77.69,
+        "sd_dfa_states": 2.83,
+        "ratio_real_to_shuffle": 0.669,
+        "z_score": -9.066,
+        "perm_p_smaller": 0.00498,
+        "mean_forbidden_bigram_pct": 54.45
+      },
+      "ctrl2_unigram_iid": {
+        "n_types": 284,
+        "min_dfa_states": 90,
+        "ratio_real_to_iid": 0.578,
+        "forbidden_bigram_pct": 45.45
+      },
+      "ctrl3_uniform_random": {
+        "n_types": 284,
+        "min_dfa_states": 93,
+        "ratio_real_to_uniform": 0.559
+      }
+    },
+    "Q20_23p": {
+      "K_clusters": 22,
+      "n_word_tokens": 7861,
+      "n_unique_word_types": 5747,
+      "n_core_types": 332,
+      "mean_word_len_components": 4.537,
+      "stream_h2_bits": 3.727,
+      "core_h2_bits": 3.098,
+      "min_dfa_states": 65,
+      "min_dfa_edges": 342,
+      "forbidden_bigram_pct": 52.27,
+      "top3_bottleneck_share": 0.392,
+      "ctrl1_within_word_shuffle_200x": {
+        "mean_dfa_states": 99.69,
+        "sd_dfa_states": 3.21,
+        "ratio_real_to_shuffle": 0.652,
+        "z_score": -10.82,
+        "perm_p_smaller": 0.00498,
+        "mean_forbidden_bigram_pct": 49.56
+      },
+      "ctrl2_unigram_iid": {
+        "n_types": 332,
+        "min_dfa_states": 110,
+        "ratio_real_to_iid": 0.591,
+        "forbidden_bigram_pct": 40.5
+      },
+      "ctrl3_uniform_random": {
+        "n_types": 332,
+        "min_dfa_states": 117,
+        "ratio_real_to_uniform": 0.556
+      }
+    }
+  },
+  "equalized_budget_dfa_K22": {
+    "HerbalA_Masked_Eq": {
+      "n_words_equalized": 5000,
+      "mean_n_core_types": 238.8,
+      "mean_real_Q": 45.2,
+      "mean_shuf_Q": 51.5,
+      "mean_compression_ratio": 0.8776,
+      "std_compression_ratio": 0.0208,
+      "mean_z": -3.106
+    },
+    "BalneoQ13_Eq": {
+      "n_words_equalized": 5000,
+      "mean_n_core_types": 284.0,
+      "mean_real_Q": 52.0,
+      "mean_shuf_Q": 77.96,
+      "mean_compression_ratio": 0.667,
+      "std_compression_ratio": 0.0016,
+      "mean_z": -9.992
+    },
+    "Q20_Eq": {
+      "n_words_equalized": 5000,
+      "mean_n_core_types": 217.8,
+      "mean_real_Q": 51.0,
+      "mean_shuf_Q": 72.55,
+      "mean_compression_ratio": 0.7027,
+      "std_compression_ratio": 0.0301,
+      "mean_z": -8.633
+    }
+  },
+  "physical_cross_section_jsd_bits": {
+    "Q20_vs_BalneoQ13_SameCurB": 0.0231,
+    "HerbalA_Masked_vs_Q20_CrossAB": 0.0606,
+    "HerbalA_Masked_vs_BalneoQ13_CrossAB": 0.0642
+  },
+  "raw_ink_10d_scribe_pen_geometry": {
+    "Scribe1_HerbalA_vs_Scribe2_BalneoQ13": {
+      "n_pages_A": 87,
+      "n_pages_B": 19,
+      "lopo_centroid_acc_pct": 92.45,
+      "feature_diffs": {
+        "skel_len_norm": {
+          "mean_A": 2.4256,
+          "mean_B": 2.4364,
+          "cohens_d": -0.053,
+          "mw_p": 0.6505286155972811
+        },
+        "endpoints": {
+          "mean_A": 2.1242,
+          "mean_B": 2.0283,
+          "cohens_d": 0.722,
+          "mw_p": 0.0007776106769783319
+        },
+        "junctions": {
+          "mean_A": 10.1125,
+          "mean_B": 12.9463,
+          "cohens_d": -1.992,
+          "mw_p": 2.0313521865082917e-08
+        },
+        "holes": {
+          "mean_A": 0.5268,
+          "mean_B": 0.7597,
+          "cohens_d": -1.704,
+          "mw_p": 3.7318669731994897e-07
+        },
+        "bh_norm": {
+          "mean_A": 1.2086,
+          "mean_B": 1.0935,
+          "cohens_d": 1.942,
+          "mw_p": 7.369315326977376e-09
+        },
+        "aspect_bw_bh": {
+          "mean_A": 1.0268,
+          "mean_B": 1.0699,
+          "cohens_d": -0.63,
+          "mw_p": 0.003547180142075631
+        },
+        "ink_fill": {
+          "mean_A": 0.4395,
+          "mean_B": 0.4303,
+          "cohens_d": 0.373,
+          "mw_p": 0.21663303123656052
+        },
+        "top_balance": {
+          "mean_A": 0.4792,
+          "mean_B": 0.4928,
+          "cohens_d": -1.249,
+          "mw_p": 5.037330204730515e-06
+        },
+        "left_balance": {
+          "mean_A": 0.4782,
+          "mean_B": 0.4655,
+          "cohens_d": 1.883,
+          "mw_p": 8.126644316975496e-09
+        }
+      }
+    },
+    "Scribe1_HerbalA_vs_Scribe3_StarsQ20": {
+      "n_pages_A": 87,
+      "n_pages_B": 23,
+      "lopo_centroid_acc_pct": 94.55,
+      "feature_diffs": {
+        "skel_len_norm": {
+          "mean_A": 2.4256,
+          "mean_B": 2.5919,
+          "cohens_d": -0.776,
+          "mw_p": 0.0018299246312531282
+        },
+        "endpoints": {
+          "mean_A": 2.1242,
+          "mean_B": 1.9291,
+          "cohens_d": 1.561,
+          "mw_p": 2.9981541298199596e-09
+        },
+        "junctions": {
+          "mean_A": 10.1125,
+          "mean_B": 12.4867,
+          "cohens_d": -1.696,
+          "mw_p": 1.9584057177462194e-08
+        },
+        "holes": {
+          "mean_A": 0.5268,
+          "mean_B": 0.7881,
+          "cohens_d": -2.209,
+          "mw_p": 1.2633393560216546e-10
+        },
+        "bh_norm": {
+          "mean_A": 1.2086,
+          "mean_B": 1.1347,
+          "cohens_d": 1.092,
+          "mw_p": 1.3989077781029236e-05
+        },
+        "aspect_bw_bh": {
+          "mean_A": 1.0268,
+          "mean_B": 1.1077,
+          "cohens_d": -1.025,
+          "mw_p": 3.282530442969977e-05
+        },
+        "ink_fill": {
+          "mean_A": 0.4395,
+          "mean_B": 0.461,
+          "cohens_d": -1.198,
+          "mw_p": 1.4464950567286057e-05
+        },
+        "top_balance": {
+          "mean_A": 0.4792,
+          "mean_B": 0.483,
+          "cohens_d": -0.317,
+          "mw_p": 0.6380551437104578
+        },
+        "left_balance": {
+          "mean_A": 0.4782,
+          "mean_B": 0.477,
+          "cohens_d": 0.17,
+          "mw_p": 0.46232068332352727
+        }
+      }
+    },
+    "Scribe2_BalneoQ13_vs_Scribe3_StarsQ20": {
+      "n_pages_A": 19,
+      "n_pages_B": 23,
+      "lopo_centroid_acc_pct": 92.86,
+      "feature_diffs": {
+        "skel_len_norm": {
+          "mean_A": 2.4364,
+          "mean_B": 2.5919,
+          "cohens_d": -1.118,
+          "mw_p": 0.0036594128451586014
+        },
+        "endpoints": {
+          "mean_A": 2.0283,
+          "mean_B": 1.9291,
+          "cohens_d": 0.983,
+          "mw_p": 0.0039660532335937726
+        },
+        "junctions": {
+          "mean_A": 12.9463,
+          "mean_B": 12.4867,
+          "cohens_d": 0.308,
+          "mw_p": 0.2251339710040211
+        },
+        "holes": {
+          "mean_A": 0.7597,
+          "mean_B": 0.7881,
+          "cohens_d": -0.203,
+          "mw_p": 0.8004953555939399
+        },
+        "bh_norm": {
+          "mean_A": 1.0935,
+          "mean_B": 1.1347,
+          "cohens_d": -0.821,
+          "mw_p": 0.02007752942253172
+        },
+        "aspect_bw_bh": {
+          "mean_A": 1.0699,
+          "mean_B": 1.1077,
+          "cohens_d": -0.637,
+          "mw_p": 0.09043059554948384
+        },
+        "ink_fill": {
+          "mean_A": 0.4303,
+          "mean_B": 0.461,
+          "cohens_d": -1.572,
+          "mw_p": 5.627523180028554e-07
+        },
+        "top_balance": {
+          "mean_A": 0.4928,
+          "mean_B": 0.483,
+          "cohens_d": 0.995,
+          "mw_p": 0.004295848686598956
+        },
+        "left_balance": {
+          "mean_A": 0.4655,
+          "mean_B": 0.477,
+          "cohens_d": -2.075,
+          "mw_p": 5.397594559993719e-06
+        }
+      }
+    }
+  },
+  "summary": {
+    "herbalA_pages_masked": 87,
+    "herbalA_words_masked": 7763,
+    "herbalA_full_Q": 63,
+    "herbalA_full_shuf_Q": 70.75,
+    "herbalA_full_ratio": 0.8905,
+    "herbalA_full_z": -2.746,
+    "herbalA_full_p": 0.01493,
+    "equalized_n_words": 5000,
+    "eq_ratio_HA_vs_Q13_vs_Q20": [
+      0.8776,
+      0.667,
+      0.7027
+    ],
+    "scribe1_vs_scribe2_lopo_acc_pct": 92.45,
+    "scribe1_vs_scribe3_lopo_acc_pct": 94.55,
+    "scribe2_vs_scribe3_lopo_acc_pct": 92.86,
+    "verdict": "HERBAL_A_STILL_WEAKER_THAN_CURRIER_B_EVEN_AT_87_MASKED_FOLIOS"
+  },
+  "historical_plaintext_words_claimed": 0
+}

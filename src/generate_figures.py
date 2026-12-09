@@ -31333,6 +31333,134 @@ def build_fig366_exp1139_1141(r1139: dict, r1140: dict, r1141: dict) -> str:
     return "\n".join(parts)
 
 
+
+def build_fig367_exp1142_1144(r1142: dict, r1143: dict, r1144: dict) -> str:
+    """Fig. 367 (Exp1142-1144, v15.247.0): f57v Circular-Writing Control, All-87 Herbal A Masked DFA/Scribes & 2-Stage A/B Wall."""
+    s42 = r1142["summary"]
+    sc42 = r1142["circular_writing_6d_scores"]
+    s43 = r1143["summary"]
+    eq43 = r1143["equalized_budget_dfa_K22"]
+    s44 = r1144["summary"]
+
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500">',
+        '<rect x="0" y="0" width="920" height="500" fill="#fbfbfa"/>',
+        '<text x="24" y="28" font-family="Helvetica,Arial,sans-serif" font-size="13.5" font-weight="bold" fill="#18222f">Fig. 367 (v15.247.0): f57v Circular Control (Exp1142), 87-Folio Herbal A &amp; Scribes (Exp1143), 2-Stage Wall (Exp1144)</text>',
+        '<text x="24" y="45" font-family="Helvetica,Arial,sans-serif" font-size="10.2" fill="#4c5b6b">Same-scale Zodiac/Astro circular-writing control | 129-page pigment-masked ink DFA &amp; 10D Scribe LOPO | Post-k=3 residual wall anatomy</text>',
+    ]
+
+    # Panel A (Left): Exp1142 f57v vs Circular-Writing Controls (6D Rot-Inv NN & Hole %)
+    parts.append('<rect x="20" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="32" y="78" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#18222f">A. f57v Circular Control (Exp1142)</text>')
+    parts.append(f'<text x="32" y="94" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#4c5b6b">f57v All4R vs Zodiac Circ: z=+{s42["f57v_all_vs_zodiac_circ_nn_z"]:.2f} (p=0.149 ns)</text>')
+    parts.append(f'<text x="32" y="108" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#4c5b6b">f57v Ring3 vs Zodiac Circ: z=+{s42["f57v_ring3_vs_zodiac_circ_nn_z"]:.2f} (p=0.032*)</text>')
+
+    a_rows = [
+        ("f57v Ring3 (n=149)", sc42["f57v_Ring3_KeyAnnulus"]["mean_nn_cluster_dist"], sc42["f57v_Ring3_KeyAnnulus"]["pct_with_hole"], "#c0392b"),
+        ("Astro f67r (n=470)", sc42["Astro_f67r1_f67r2_CircularCtrl"]["mean_nn_cluster_dist"], sc42["Astro_f67r1_f67r2_CircularCtrl"]["pct_with_hole"], "#8e44ad"),
+        ("f57v All4R (n=591)", sc42["f57v_All4Rings"]["mean_nn_cluster_dist"], sc42["f57v_All4Rings"]["pct_with_hole"], "#e74c3c"),
+        ("Zodiac Circ (n=514)", sc42["Zodiac_SameScale_CircularCtrl"]["mean_nn_cluster_dist"], sc42["Zodiac_SameScale_CircularCtrl"]["pct_with_hole"], "#2980b9"),
+        ("Q20 Even (n=10,820)", sc42["Q20_BlindEven_Ctrl"]["mean_nn_cluster_dist"], sc42["Q20_BlindEven_Ctrl"]["pct_with_hole"], "#7f8c8d"),
+    ]
+    ay0 = 132
+    max_nn = 1.15
+    for idx, (lbl, nn, hp, col) in enumerate(a_rows):
+        y = ay0 + idx * 54
+        bw = min(155.0, (nn / max_nn) * 155.0)
+        parts.append(f'<text x="32" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="9.0" font-weight="bold" fill="#18222f">{lbl} <tspan font-weight="normal" fill="#566573">(Holes {hp:.1f}%)</tspan></text>')
+        parts.append(f'<rect x="32" y="{y+16}" width="{bw:.1f}" height="14" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{37+bw:.1f}" y="{y+27}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#18222f">NN={nn:.3f}</text>')
+
+    parts.append('<rect x="30" y="408" width="266" height="60" rx="4" fill="#fef9e7" stroke="#f9e79f" stroke-width="1"/>')
+    parts.append('<text x="38" y="424" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#7d6608">Self-correction: Circular-writing artifact!</text>')
+    parts.append('<text x="38" y="439" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">Zodiac rings also drop Holes to 27.4% (z=+4.56*)</text>')
+    parts.append(f'<text x="38" y="454" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">Ring3 90deg autocorr NULL (z={s42["f57v_ring3_q90_z"]:.2f}, p=0.51)</text>')
+
+    # Panel B (Center): Exp1143 Equalized 5,000-Word Ink DFA + 10D Scribe LOPO
+    parts.append('<rect x="316" y="58" width="288" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="328" y="78" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#18222f">B. 87p Herbal A &amp; Scribes (Exp1143)</text>')
+    parts.append(f'<text x="328" y="94" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#4c5b6b">129p uniform pigment mask | HA 87p: {s43["herbalA_words_masked"]:,}w</text>')
+    parts.append('<text x="328" y="108" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#4c5b6b">Equalized N=5,000 Words DFA Ratio (Real/Shuf)</text>')
+
+    b_rows = [
+        ("Balneo Q13 (CurB)", eq43["BalneoQ13_Eq"]["mean_compression_ratio"], eq43["BalneoQ13_Eq"]["mean_z"], "#117a65"),
+        ("Stars Q20 (CurB)", eq43["Q20_Eq"]["mean_compression_ratio"], eq43["Q20_Eq"]["mean_z"], "#1f618d"),
+        ("Herbal A (CurA)", eq43["HerbalA_Masked_Eq"]["mean_compression_ratio"], eq43["HerbalA_Masked_Eq"]["mean_z"], "#b9770e"),
+    ]
+    by0 = 132
+    for idx, (lbl, rat, zz, col) in enumerate(b_rows):
+        y = by0 + idx * 48
+        bw = min(165.0, rat * 165.0)
+        parts.append(f'<text x="328" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="9.0" font-weight="bold" fill="#18222f">{lbl} <tspan font-weight="normal" fill="#566573">(z={zz:.2f})</tspan></text>')
+        parts.append(f'<rect x="328" y="{y+15}" width="{bw:.1f}" height="14" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{333+bw:.1f}" y="{y+26}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#18222f">{rat:.3f}x</text>')
+
+    # 10D Scribe LOPO Box
+    parts.append('<rect x="326" y="284" width="268" height="114" rx="4" fill="#f4f6f7" stroke="#d5dbdb" stroke-width="1"/>')
+    parts.append('<text x="334" y="302" font-family="Helvetica,Arial,sans-serif" font-size="9.2" font-weight="bold" fill="#18222f">Zero-EVA 10D Raw-Ink Scribe LOPO Acc:</text>')
+    s_bars = [
+        ("S1 (HA) vs S3 (Q20)", s43["scribe1_vs_scribe3_lopo_acc_pct"], "#1f618d"),
+        ("S2 (Q13) vs S3 (Q20)", s43["scribe2_vs_scribe3_lopo_acc_pct"], "#117a65"),
+        ("S1 (HA) vs S2 (Q13)", s43["scribe1_vs_scribe2_lopo_acc_pct"], "#8e44ad"),
+    ]
+    for idx, (lbl, acc, col) in enumerate(s_bars):
+        yy = 314 + idx * 26
+        bw = (acc / 100.0) * 115.0
+        parts.append(f'<text x="334" y="{yy+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#18222f">{lbl}</text>')
+        parts.append(f'<rect x="444" y="{yy}" width="{bw:.1f}" height="13" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{448+bw:.1f}" y="{yy+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="{col}">{acc:.1f}%</text>')
+
+    parts.append('<rect x="326" y="408" width="268" height="60" rx="4" fill="#eaf2f8" stroke="#a9cce3" stroke-width="1"/>')
+    parts.append('<text x="334" y="424" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#1b4f72">All 3 sections confirmed (HA 87p p=0.015*)</text>')
+    parts.append('<text x="334" y="439" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">Equalized CurA (0.878x) &lt; CurB (0.667-0.703x)</text>')
+    parts.append('<text x="334" y="454" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">Same-CurB JSD=0.023b vs Cross-AB 0.061-0.064b</text>')
+
+    # Panel C (Right): Exp1144 Post-k=3 Residual Wall Anatomy & 2-Stage Transducer Ceiling
+    parts.append('<rect x="614" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="626" y="78" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#18222f">C. Post-k=3 Residual Wall (Exp1144)</text>')
+    parts.append('<text x="626" y="94" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#4c5b6b">Unmatched Core Tokens: Prefix / Gallows / Stem</text>')
+    parts.append('<text x="626" y="108" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#4c5b6b">100% Stacked Bar Breakdown (Post-Stage 1 k=3)</text>')
+
+    c_rows = [
+        ("HB -> HA (Same Genre)", s44["HB_to_HA_unmatched_prefix_pct"], s44["HB_to_HA_unmatched_gallows_pct"], s44["HB_to_HA_unmatched_irreducible_pct"]),
+        ("HA -> Q20 (Cross A->B)", s44["HA_to_Q20_unmatched_prefix_pct"], s44["HA_to_Q20_unmatched_gallows_pct"], s44["HA_to_Q20_unmatched_irreducible_pct"]),
+        ("Q20 -> HA (Cross B->A)", s44["Q20_to_HA_unmatched_prefix_pct"], s44["Q20_to_HA_unmatched_gallows_pct"], s44["Q20_to_HA_unmatched_irreducible_pct"]),
+    ]
+    cy0 = 132
+    bar_w = 248.0
+    for idx, (lbl, p_pct, g_pct, i_pct) in enumerate(c_rows):
+        y = cy0 + idx * 50
+        wp = (p_pct / 100.0) * bar_w
+        wg = (g_pct / 100.0) * bar_w
+        wi = max(0.0, bar_w - wp - wg)
+        parts.append(f'<text x="626" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="9.0" font-weight="bold" fill="#18222f">{lbl}</text>')
+        parts.append(f'<rect x="626" y="{y+16}" width="{wp:.1f}" height="18" fill="#2980b9"/>')
+        parts.append(f'<rect x="{626+wp:.1f}" y="{y+16}" width="{wg:.1f}" height="18" fill="#f39c12"/>')
+        parts.append(f'<rect x="{626+wp+wg:.1f}" y="{y+16}" width="{wi:.1f}" height="18" fill="#c0392b"/>')
+        parts.append(f'<text x="632" y="{y+29}" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#ffffff">Pref {p_pct:.1f}%</text>')
+        parts.append(f'<text x="{626+wp+wg+4:.1f}" y="{y+29}" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#ffffff">Stem {i_pct:.1f}%</text>')
+
+    # Legend
+    parts.append('<rect x="626" y="284" width="10" height="10" fill="#2980b9"/><text x="640" y="293" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#18222f">Prefix Switch</text>')
+    parts.append('<rect x="710" y="284" width="10" height="10" fill="#f39c12"/><text x="724" y="293" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#18222f">Gallows</text>')
+    parts.append('<rect x="774" y="284" width="10" height="10" fill="#c0392b"/><text x="788" y="293" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#18222f">Irreducible Stem</text>')
+
+    # 2-Stage Ceiling Table Box
+    parts.append('<rect x="624" y="306" width="266" height="92" rx="4" fill="#f4f6f7" stroke="#d5dbdb" stroke-width="1"/>')
+    parts.append('<text x="632" y="324" font-family="Helvetica,Arial,sans-serif" font-size="9.0" font-weight="bold" fill="#18222f">2-Stage Transducer Cosine Ceiling:</text>')
+    parts.append(f'<text x="632" y="342" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#117a65">HB-&gt;HA: 0.526 -&gt; 0.645 (S1) -&gt; 0.663 (S2 kp=3)</text>')
+    parts.append(f'<text x="632" y="360" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#1f618d">Q20-&gt;HA: 0.406 -&gt; 0.538 (S1 peak; S2 cap 0.511)</text>')
+    parts.append(f'<text x="632" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#c0392b">HA-&gt;Q20: 0.406 -&gt; 0.532 (S1 peak; S2 cap 0.529)</text>')
+
+    parts.append('<rect x="624" y="408" width="266" height="60" rx="4" fill="#fdf2f2" stroke="#e6b0aa" stroke-width="1"/>')
+    parts.append('<text x="632" y="424" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#922b21">57-72% of residual is prefix-slot switching</text>')
+    parts.append('<text x="632" y="439" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">Unconditional Stage-2 caps at 0.53-0.66 Cosine</text>')
+    parts.append('<text x="632" y="454" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">Prefix choice is stem-conditioned + 24-42% stems</text>')
+
+    parts.append('</svg>')
+    return "\n".join(parts)
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -32463,6 +32591,9 @@ def generate_figures() -> list[Path]:
     r1139 = json.loads((RESULTS_DIR / "exp1139_f57v_f66r_raw_image_physical_skeleton_alien_glyph_audit.json").read_text(encoding="utf-8"))
     r1140 = json.loads((RESULTS_DIR / "exp1140_raw_image_zero_transcription_3section_83folio_rewiring.json").read_text(encoding="utf-8"))
     r1141 = json.loads((RESULTS_DIR / "exp1141_currier_ab_minimal_10edge_rewiring_transducer_audit.json").read_text(encoding="utf-8"))
+    r1142 = json.loads((RESULTS_DIR / "exp1142_f57v_polar_autocorr_and_circular_writing_control.json").read_text(encoding="utf-8"))
+    r1143 = json.loads((RESULTS_DIR / "exp1143_herbalA_all87_masked_dfa_equalized_and_scribe_pen_geometry.json").read_text(encoding="utf-8"))
+    r1144 = json.loads((RESULTS_DIR / "exp1144_currier_ab_residual_wall_and_2stage_transducer.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -32831,6 +32962,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig364_exp1133_1135_v5_closure_stroke_vogt_and_f116v_f57v.svg", build_fig364_exp1133_1135(r1133, r1134, r1135)),
         (FIGURES_DIR / "fig365_exp1136_1138_alien_glyphs_zero_trans_dfa_and_rewiring.svg", build_fig365_exp1136_1138(r1136, r1137, r1138)),
         (FIGURES_DIR / "fig366_exp1139_1141_f57v_f66r_ink_3sec_dfa_and_transducer.svg", build_fig366_exp1139_1141(r1139, r1140, r1141)),
+        (FIGURES_DIR / "fig367_exp1142_1144_circular_ctrl_87herbal_and_2stage_wall.svg", build_fig367_exp1142_1144(r1142, r1143, r1144)),
     ]
     written = []
     for path, content in outputs:
