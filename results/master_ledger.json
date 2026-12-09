@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1198,
+  "n_experiments_indexed": 1201,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32626,6 +32626,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Within-Paragraph Progression Drift Audit of Long Currier B Paragraphs (>80 Words): Early / Mid / Late Thirds Trajectory of Bigram Burstiness, k/(k+t) Ratio & MATTR-25",
       "headline": "Exp1198 (v15.265.0): Within-Paragraph Progression Drift Audit of Long Currier B Paragraphs (>80 Words): Early / Mid / Late Thirds Trajectory of Bigram Burstiness Density, k/(k+t) Ratio",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1199,
+      "exp_id": "Exp1199",
+      "script": "src/exp1199_kt_same_line_marginal_position_control_and_150dpi_x_matched_ink.py",
+      "result_json": "results/exp1199_kt_same_line_marginal_position_control_and_150dpi_x_matched_ink.json",
+      "figure": "Fig. 386",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Marginal-Position Control for Same-Line k->t Order & 150-dpi x-Coordinate-Matched Ink Audit",
+      "headline": "Exp1199 — Marginal-Position Control for Same-Line k->t Order & 150-dpi x-Coordinate-Matched Ink Audit. Directly dissects two open findings from Exp1196 on real MS 408 (ZERO synthetic model expansion)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1200,
+      "exp_id": "Exp1200",
+      "script": "src/exp1200_aba_internal_morphology_and_repeat_lag_curve_vs_15c_latin.py",
+      "result_json": "results/exp1200_aba_internal_morphology_and_repeat_lag_curve_vs_15c_latin.json",
+      "figure": "Fig. 386",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Internal Morphology of A-B-A 3-Word Palindromes & Exact-Repeat Lag Curve (lag=1..4) vs 15th-Century Latin",
+      "headline": "Exp1200 — Internal Morphology of A-B-A 3-Word Palindromes & Exact-Repeat Lag Curve (lag=1..4) vs 15th-Century Latin. Directly dissects Exp1197's finding that MS 408 A-B-A 3-word palindromes (11.23/1k, Balneo Q13 18.06/1k)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1201,
+      "exp_id": "Exp1201",
+      "script": "src/exp1201_stars_q20_h3_vertical_kt_drift_and_all18_r1_progression.py",
+      "result_json": "results/exp1201_stars_q20_h3_vertical_kt_drift_and_all18_r1_progression.json",
+      "figure": "Fig. 386",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Dissection of the Stars Q20 / H3 Vertical Paragraph k/(k+t) Rise & All-18 R1 Prefix Vertical Progression",
+      "headline": "Exp1201 — Dissection of the Stars Q20 / H3 Vertical Paragraph k/(k+t) Rise & All-18 R1 Prefix Vertical Progression. Directly dissects the sole localized vertical drift found in Exp1198 (Stars Q20 k/(k+t) rising",
       "fdr_tests": []
     }
   ]

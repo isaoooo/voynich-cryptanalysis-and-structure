@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1198,
-  "n_edges": 1811,
+  "n_nodes": 1201,
+  "n_edges": 1815,
   "status_counts": {
     "refuted": 48,
-    "supported": 1046,
+    "supported": 1049,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1421,
+    "derived_from": 1425,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -40449,6 +40449,11 @@
           "exp_id": "Exp1185",
           "exp_num": 1185,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1200",
+          "exp_num": 1200,
+          "relation": "derived_from"
         }
       ]
     },
@@ -40943,7 +40948,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1199",
+          "exp_num": 1199,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1197",
@@ -40971,7 +40982,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1200",
+          "exp_num": 1200,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1198",
@@ -41001,6 +41018,87 @@
         {
           "exp_id": "Exp1195",
           "exp_num": 1195,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1201",
+          "exp_num": 1201,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1199",
+      "exp_num": 1199,
+      "title": "Marginal-Position Control for Same-Line k->t Order & 150-dpi x-Coordinate-Matched Ink Audit",
+      "headline": "Exp1199 — Marginal-Position Control for Same-Line k->t Order & 150-dpi x-Coordinate-Matched Ink Audit. Directly dissects two open findings from Exp1196 on real MS 408 (ZERO synthetic model expansion)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 386",
+      "script": "src/exp1199_kt_same_line_marginal_position_control_and_150dpi_x_matched_ink.py",
+      "parents": [
+        {
+          "exp_id": "Exp1196",
+          "exp_num": 1196,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1200",
+      "exp_num": 1200,
+      "title": "Internal Morphology of A-B-A 3-Word Palindromes & Exact-Repeat Lag Curve (lag=1..4) vs 15th-Century Latin",
+      "headline": "Exp1200 — Internal Morphology of A-B-A 3-Word Palindromes & Exact-Repeat Lag Curve (lag=1..4) vs 15th-Century Latin. Directly dissects Exp1197's finding that MS 408 A-B-A 3-word palindromes (11.23/1k, Balneo Q13 18.06/1k)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 386",
+      "script": "src/exp1200_aba_internal_morphology_and_repeat_lag_curve_vs_15c_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp1181",
+          "exp_num": 1181,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1197",
+          "exp_num": 1197,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1201",
+      "exp_num": 1201,
+      "title": "Dissection of the Stars Q20 / H3 Vertical Paragraph k/(k+t) Rise & All-18 R1 Prefix Vertical Progression",
+      "headline": "Exp1201 — Dissection of the Stars Q20 / H3 Vertical Paragraph k/(k+t) Rise & All-18 R1 Prefix Vertical Progression. Directly dissects the sole localized vertical drift found in Exp1198 (Stars Q20 k/(k+t) rising",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 386",
+      "script": "src/exp1201_stars_q20_h3_vertical_kt_drift_and_all18_r1_progression.py",
+      "parents": [
+        {
+          "exp_id": "Exp1198",
+          "exp_num": 1198,
           "relation": "derived_from"
         }
       ],
@@ -57146,6 +57244,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1181",
+      "target": "Exp1200",
+      "source_num": 1181,
+      "target_num": 1200,
+      "relation": "derived_from",
+      "note": "Cited in Exp1200 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1182",
       "target": "Exp1185",
       "source_num": 1182,
@@ -57305,6 +57412,33 @@
       "target_num": 1198,
       "relation": "derived_from",
       "note": "Cited in Exp1198 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1196",
+      "target": "Exp1199",
+      "source_num": 1196,
+      "target_num": 1199,
+      "relation": "derived_from",
+      "note": "Cited in Exp1199 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1197",
+      "target": "Exp1200",
+      "source_num": 1197,
+      "target_num": 1200,
+      "relation": "derived_from",
+      "note": "Cited in Exp1200 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1198",
+      "target": "Exp1201",
+      "source_num": 1198,
+      "target_num": 1201,
+      "relation": "derived_from",
+      "note": "Cited in Exp1201 docstring",
       "evidence_source": "docstring"
     }
   ]

@@ -33408,6 +33408,127 @@ def build_fig385_exp1196_1198(r1196: dict, r1197: dict, r1198: dict) -> str:
     lines.append('</svg>')
     return "\n".join(lines) + "\n"
 
+
+def build_fig386_exp1199_1201(r1199: dict, r1200: dict, r1201: dict) -> str:
+    w, h = 1040, 440
+    lines = _svg_header(
+        w,
+        h,
+        "Fig. 386 — Marginal k->t & 150-dpi x-Matched Ink (Exp1199), Lag 1-4 Curve vs 15c Latin (Exp1200) & Q20 folio_y Drift (Exp1201)",
+    )
+    lines.append('  <text x="24" y="32" class="title">Fig. 386 — Marginal k-&gt;t &amp; x-Matched Ink (Exp1199), Lag 1-4 vs 15c Latin (Exp1200) &amp; Q20 folio_y Drift (Exp1201)</text>')
+    lines.append('  <text x="24" y="50" class="note">Zero synthetic expansion: x-matching wipes t-darkness (p=0.35); MS408 lacks Latin lag1 suppression (z=+0.5 vs -14.7); Q20 drift is folio_y qot-/ot- drop.</text>')
+
+    # Panel A: Exp1199 Marginal-Position Control & 150-dpi x-Matched Ink
+    lines.append('  <rect x="20" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="34" y="86" class="subtitle">A. Exp1199: Marginal Control &amp; x-Ink</text>')
+    lines.append('  <text x="34" y="102" class="axis" style="font-size:9.3px">Same-line k-&gt;t: Obs (blue) vs (L,i) Null (gray)</text>')
+    p1 = r1199["part1_marginal_position_control"]
+    rows_a = [
+        ("Full All", p1["Full_Prose"]["all_lags"]["k_before_t_pct"], p1["Full_Prose"]["all_lags"]["marginal_null_mean_pct"], "+1.6pp z=+4.1"),
+        ("CurB All", p1["Currier_B"]["all_lags"]["k_before_t_pct"], p1["Currier_B"]["all_lags"]["marginal_null_mean_pct"], "+1.6pp z=+3.5"),
+        ("CurA All", p1["Currier_A"]["all_lags"]["k_before_t_pct"], p1["Currier_A"]["all_lags"]["marginal_null_mean_pct"], "+1.4pp NS"),
+        ("ZL==IT", p1["ZL_IT_Unanimous"]["all_lags"]["k_before_t_pct"], p1["ZL_IT_Unanimous"]["all_lags"]["marginal_null_mean_pct"], "+2.9pp z=+5.0"),
+        ("PosMatch", r1199["part1B_exact_position_matched_kt_words"]["all_lags"]["k_before_t_pct"], 50.0, "p=0.18 NS"),
+    ]
+    y0 = 118
+    for lbl, ov, nv, tag in rows_a:
+        bo = max(2.0, ((ov - 40.0) / 30.0) * 120.0)
+        bn = max(2.0, ((nv - 40.0) / 30.0) * 120.0)
+        lines.append(f'  <text x="34" y="{y0+12}" class="axis" style="font-size:9.0px">{lbl}</text>')
+        lines.append(f'  <rect x="96" y="{y0}" width="{bo:.1f}" height="9" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <rect x="96" y="{y0+11}" width="{bn:.1f}" height="7" rx="2" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{102+max(bo,bn):.1f}" y="{y0+11}" class="axis" style="font-size:8.6px">{ov:.1f}% ({tag})</text>')
+        y0 += 29
+
+    p2 = r1199["part2_150dpi_x_matched_ink_audit"]
+    xm = p2["part2B_x_matched_same_folio_kt_pairs"]["metrics"]
+    lines.append('  <line x1="34" y1="270" x2="328" y2="270" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="34" y="288" class="axis" style="font-size:9.2px;font-weight:700">150-dpi Ink Resolved (136 mapped folios):</text>')
+    lines.append(f'  <text x="34" y="306" class="axis" style="font-size:9.0px;fill:#b91c1c">Rightward rel_x gradient: r=+0.138 (p=1e-50)</text>')
+    lines.append(f'  <text x="34" y="324" class="axis" style="font-size:9.0px;fill:#0f766e">x-matched (940 pairs): dDark={xm["ink_darkness_below_bg"]["delta_t_minus_k"]:+.2f} (p=0.35 NS)</text>')
+    lines.append(f'  <text x="34" y="342" class="axis" style="font-size:9.0px">Top ascender dens: {xm["top_ascender_density"]["delta_t_minus_k"]:+.4f} (p=0.35 NS)</text>')
+    lines.append('  <text x="34" y="362" class="axis" style="font-size:9.0px">Reversal: k&lt;t +6.18 (p=2e-6) vs t&lt;k -1.53 (NS)</text>')
+    lines.append('  <text x="34" y="384" class="axis" style="font-size:9.0px">t-darkness was an x-position artifact!</text>')
+
+    # Panel B: Exp1200 Exact-Repeat Lag Curve (lag 1..4) vs 15c Latin
+    lines.append('  <rect x="358" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="372" y="86" class="subtitle">B. Exp1200: Repeat Lag 1-4 vs 15c Latin</text>')
+    lines.append('  <text x="372" y="102" class="axis" style="font-size:9.3px">First-return repeat rate / 1k windows (lag 1..4)</text>')
+    lc = r1200["part2_repeat_lag_curves_vs_15c_latin"]
+    # Draw clean grouped bars for lag 1..4: MS408 (orange), Balneo (red), CREMMA (gray), Alphita (slate)
+    x_base = 398
+    y_bot = 252
+    h_max = 128.0
+    v_max = 20.0
+    lines.append(f'  <line x1="386" y1="{y_bot}" x2="664" y2="{y_bot}" stroke="#64748b"/>')
+    series = [
+        ("MS408_Full_Prose", "#f97316", "MS408"),
+        ("Balneo_Q13", "#dc2626", "Balneo"),
+        ("Alphita_15c_Physical_Lines", "#64748b", "Alphita"),
+        ("CREMMA_15c_Physical_Lines", "#94a3b8", "CREMMA"),
+    ]
+    for k in range(1, 5):
+        gx = x_base + (k - 1) * 68
+        lines.append(f'  <text x="{gx+14}" y="{y_bot+14}" class="axis" style="font-size:9.0px">Lag {k}</text>')
+        for si, (key, col, _) in enumerate(series):
+            val = lc[key][f"lag{k}"]["rate_per_1k_first_return"]
+            bh = max(2.0, (val / v_max) * h_max)
+            bx = gx + si * 13
+            by = y_bot - bh
+            lines.append(f'  <rect x="{bx}" y="{by:.1f}" width="11" height="{bh:.1f}" rx="2" fill="{col}"/>')
+    # Compact legend
+    lx = 374
+    for _, col, nm in series:
+        lines.append(f'  <rect x="{lx}" y="110" width="8" height="8" rx="1" fill="{col}"/>')
+        lines.append(f'  <text x="{lx+11}" y="118" class="axis" style="font-size:8.4px">{nm}</text>')
+        lx += 72
+
+    lines.append('  <line x1="372" y1="274" x2="666" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="372" y="292" class="axis" style="font-size:9.2px;font-weight:700">Sharp Divergence at Lag 1 vs Lag 2:</text>')
+    lines.append('  <text x="372" y="310" class="axis" style="font-size:9.0px;fill:#c2410c">MS408: L1 9.7 (z=+0.5), L2 11.2 (z=+3.4*)</text>')
+    lines.append('  <text x="372" y="328" class="axis" style="font-size:9.0px;fill:#b91c1c">Balneo: L1 12.1 (z=-1.2), L2 18.1 (z=+3.1*)</text>')
+    lines.append('  <text x="372" y="346" class="axis" style="font-size:9.0px">CREMMA: L1 0.9 (z=-14.7!), L3 7.8, L4 8.6</text>')
+    lines.append('  <text x="372" y="364" class="axis" style="font-size:9.0px">Alphita: L1 0.9 (z=-16.2!), L3 11.2 (z=+6.9)</text>')
+    lines.append('  <text x="372" y="384" class="axis" style="font-size:9.0px">ABA morph: len(A) 4.35 &lt; B 4.71 (p=.013)</text>')
+
+    # Panel C: Exp1201 Stars Q20 / H3 Vertical Drift Dissection
+    lines.append('  <rect x="696" y="64" width="324" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="710" y="86" class="subtitle">C. Exp1201: Q20/H3 Vertical k/(k+t)</text>')
+    lines.append('  <text x="710" y="102" class="axis" style="font-size:9.3px">Spearman r vs vertical y_rel (FDR * q&lt;0.05)</text>')
+    sq = r1201["part1_2_body_only_progression"]["Stars_Q20_Long_ExclP0"]
+    bq = r1201["part1_2_body_only_progression"]["Balneo_Q13_Long_ExclP0"]
+    rows_c = [
+        ("Q20 t-rate", sq["core_kt_rates"]["t_word_per100"]["spearman_r"], "#dc2626", "p=1.8e-5*"),
+        ("Q20 qot-", sq["kt_subfamilies"]["qot_fam"]["spearman_r"], "#ef4444", "q=.0008*"),
+        ("Q20 ot-", sq["kt_subfamilies"]["ot_fam"]["spearman_r"], "#f97316", "q=.0062*"),
+        ("Q20 k-rate", sq["core_kt_rates"]["k_word_per100"]["spearman_r"], "#2563eb", "p=.026"),
+        ("Q20 part_y", sq["partial_yrel_controlling_folio_y"]["partial_spearman_r"], "#94a3b8", "p=.38 NS"),
+        ("Q13 qok-", bq["all18_r1_prefixes"]["qok"]["spearman_r"], "#0d9488", "q=.0003*"),
+    ]
+    x_zero = 842.0
+    lines.append(f'  <line x1="{x_zero}" y1="114" x2="{x_zero}" y2="262" stroke="#64748b" stroke-dasharray="2,2"/>')
+    y0 = 118
+    for lbl, rv, col, tag in rows_c:
+        bw = max(2.0, abs(rv) / 0.20 * 64.0)
+        bx = x_zero if rv >= 0 else x_zero - bw
+        lines.append(f'  <text x="710" y="{y0+12}" class="axis" style="font-size:9.0px">{lbl}</text>')
+        lines.append(f'  <rect x="{bx:.1f}" y="{y0}" width="{bw:.1f}" height="14" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="912" y="{y0+12}" class="axis" style="font-size:8.6px">{rv:+.3f} {tag}</text>')
+        y0 += 24
+
+    lines.append('  <line x1="710" y1="274" x2="1006" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="710" y="292" class="axis" style="font-size:9.2px;font-weight:700">Resolved: Page folio_y qot-/ot- Drop:</text>')
+    lines.append('  <text x="710" y="310" class="axis" style="font-size:9.0px;fill:#b91c1c">t-words drop 19.1-&gt;15.5/100w (p=1.8e-5)</text>')
+    lines.append('  <text x="710" y="328" class="axis" style="font-size:9.0px">Driven by qot- (-0.121) &amp; ot- (-0.099)</text>')
+    lines.append('  <text x="710" y="346" class="axis" style="font-size:9.0px;fill:#1d4ed8">Controlling folio_y: y_rel VANISHES (p=.38)</text>')
+    lines.append('  <text x="710" y="364" class="axis" style="font-size:9.0px">Q20 R1 FDR: ot, qo, da fall (3/18)</text>')
+    lines.append('  <text x="710" y="384" class="axis" style="font-size:9.0px">Balneo R1 FDR: qo/qok/ch fall, o/a rise (5/18)</text>')
+
+    lines.append('  <text x="24" y="428" class="note">Voynich MS 408 (v15.266.0 / Exp1199-Exp1201) — Zero synthetic model expansion; 0 historical plaintext words claimed.</text>')
+    lines.append('</svg>')
+    return "\n".join(lines) + "\n"
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -34595,6 +34716,9 @@ def generate_figures() -> list[Path]:
     r1196 = json.loads((RESULTS_DIR / "exp1196_kt_minimal_pair_position_context_same_line_order_and_150dpi_ink.json").read_text(encoding="utf-8"))
     r1197 = json.loads((RESULTS_DIR / "exp1197_aba_3word_palindrome_catalog_15c_latin_and_nonoverlap_ab_ba_audit.json").read_text(encoding="utf-8"))
     r1198 = json.loads((RESULTS_DIR / "exp1198_long_currierB_paragraph_progression_drift_burst_kt_and_ttr.json").read_text(encoding="utf-8"))
+    r1199 = json.loads((RESULTS_DIR / "exp1199_kt_same_line_marginal_position_control_and_150dpi_x_matched_ink.json").read_text(encoding="utf-8"))
+    r1200 = json.loads((RESULTS_DIR / "exp1200_aba_internal_morphology_and_repeat_lag_curve_vs_15c_latin.json").read_text(encoding="utf-8"))
+    r1201 = json.loads((RESULTS_DIR / "exp1201_stars_q20_h3_vertical_kt_drift_and_all18_r1_progression.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -34982,6 +35106,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig383_exp1190_1192_r2_glyph_gradient_currierB_unigram_burst_and_ab_ba_osc.svg", build_fig383_exp1190_1192(r1190, r1191, r1192)),
         (FIGURES_DIR / "fig384_exp1193_1195_kt_minpairs_aba_osc_and_long_para_burst.svg", build_fig384_exp1193_1195(r1193, r1194, r1195)),
         (FIGURES_DIR / "fig385_exp1196_1198_kt_order_aba_latin_and_long_para_stationarity.svg", build_fig385_exp1196_1198(r1196, r1197, r1198)),
+        (FIGURES_DIR / "fig386_exp1199_1201_kt_marginal_xink_lagcurve_and_q20_folioy.svg", build_fig386_exp1199_1201(r1199, r1200, r1201)),
     ]
     written = []
     for path, content in outputs:
