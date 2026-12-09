@@ -1,0 +1,417 @@
+{
+  "experiment": "Exp1189",
+  "title": "Balneo Q13 Mid-Page P0 Substitute Paragraph-Initiation Marker Audit & Final Closure of P0 Decorative-Layout Investigation",
+  "prior_art_delta_vs_Exp540_Exp543": "Exp540 audited global P0 internal slot anatomy/W0-removal and Exp543 audited global P0_W1_END p/f stripping vs own-body echo; Exp1189 specifically audits what replaces p/f on Balneo Q13 Mid-Page P0 (n=19, where p/f plunges to 4.03%) across k/t gallows, W0 onsets, preceding line length, @L* illustration/label breaks, and verified 150-dpi margins/gaps, closing the P0 layout line of inquiry.",
+  "cohorts": {
+    "Balneo_Q13_PageTop_P0": {
+      "n_lines": 19,
+      "W0_pf_pct": 47.37,
+      "W0_kt_pct": 52.63,
+      "W0_any_gallows_pct": 94.74,
+      "W0_initial_kt_pct": 31.58,
+      "W0_initial_pf_pct": 47.37,
+      "W1_END_pf_pct": 26.95,
+      "W1_END_kt_pct": 40.43,
+      "W0_onset_pct": {
+        "p/f": 47.37,
+        "k/t": 31.58,
+        "qo-": 5.26,
+        "s/sh-": 0.0,
+        "ch-": 0.0,
+        "o-": 5.26,
+        "d-": 0.0,
+        "other": 10.53
+      },
+      "mean_line_len": 8.42,
+      "mean_prev_line_len": null,
+      "prev_short_le4_pct": null,
+      "after_nonprose_illust_pct": 31.58,
+      "top8_W0_words": [
+        [
+          "kchedykary",
+          1
+        ],
+        [
+          "pchedar",
+          1
+        ],
+        [
+          "polarar",
+          1
+        ],
+        [
+          "poldarais",
+          1
+        ],
+        [
+          "qetedy",
+          1
+        ],
+        [
+          "tshedor",
+          1
+        ],
+        [
+          "ykedy",
+          1
+        ],
+        [
+          "torain",
+          1
+        ]
+      ]
+    },
+    "Balneo_Q13_MidPage_P0": {
+      "n_lines": 19,
+      "W0_pf_pct": 10.53,
+      "W0_kt_pct": 73.68,
+      "W0_any_gallows_pct": 84.21,
+      "W0_initial_kt_pct": 26.32,
+      "W0_initial_pf_pct": 10.53,
+      "W1_END_pf_pct": 4.03,
+      "W1_END_kt_pct": 50.81,
+      "W0_onset_pct": {
+        "p/f": 10.53,
+        "k/t": 26.32,
+        "qo-": 26.32,
+        "s/sh-": 15.79,
+        "ch-": 0.0,
+        "o-": 15.79,
+        "d-": 5.26,
+        "other": 0.0
+      },
+      "mean_line_len": 7.53,
+      "mean_prev_line_len": 6.84,
+      "prev_short_le4_pct": 26.32,
+      "after_nonprose_illust_pct": 52.63,
+      "top8_W0_words": [
+        [
+          "sal",
+          1
+        ],
+        [
+          "sor",
+          1
+        ],
+        [
+          "dl",
+          1
+        ],
+        [
+          "qokchdy",
+          1
+        ],
+        [
+          "qokeed",
+          1
+        ],
+        [
+          "qokedy",
+          1
+        ],
+        [
+          "tolsheor",
+          1
+        ],
+        [
+          "kolkedy",
+          1
+        ]
+      ]
+    },
+    "Balneo_Q13_Body_P1plus": {
+      "n_lines": 707,
+      "W0_pf_pct": 8.2,
+      "W0_kt_pct": 41.3,
+      "W0_any_gallows_pct": 48.66,
+      "W0_initial_kt_pct": 5.8,
+      "W0_initial_pf_pct": 7.78,
+      "W1_END_pf_pct": 1.86,
+      "W1_END_kt_pct": 47.49,
+      "W0_onset_pct": {
+        "p/f": 7.78,
+        "k/t": 5.8,
+        "qo-": 25.46,
+        "s/sh-": 21.92,
+        "ch-": 2.69,
+        "o-": 8.2,
+        "d-": 13.72,
+        "other": 14.43
+      },
+      "mean_line_len": 8.32,
+      "mean_prev_line_len": 8.43,
+      "prev_short_le4_pct": 5.66,
+      "after_nonprose_illust_pct": 0.14,
+      "top8_W0_words": [
+        [
+          "sol",
+          23
+        ],
+        [
+          "qokeedy",
+          22
+        ],
+        [
+          "qokain",
+          21
+        ],
+        [
+          "daiin",
+          17
+        ],
+        [
+          "dshedy",
+          16
+        ],
+        [
+          "qokeey",
+          14
+        ],
+        [
+          "qokedy",
+          14
+        ],
+        [
+          "qol",
+          14
+        ]
+      ]
+    },
+    "Other_CurrierB_MidPage_P0": {
+      "n_lines": 10,
+      "W0_pf_pct": 40.0,
+      "W0_kt_pct": 60.0,
+      "W0_any_gallows_pct": 100.0,
+      "W0_initial_kt_pct": 40.0,
+      "W0_initial_pf_pct": 40.0,
+      "W1_END_pf_pct": 19.72,
+      "W1_END_kt_pct": 32.39,
+      "W0_onset_pct": {
+        "p/f": 40.0,
+        "k/t": 40.0,
+        "qo-": 0.0,
+        "s/sh-": 0.0,
+        "ch-": 0.0,
+        "o-": 20.0,
+        "d-": 0.0,
+        "other": 0.0
+      },
+      "mean_line_len": 8.1,
+      "mean_prev_line_len": 4.5,
+      "prev_short_le4_pct": 60.0,
+      "after_nonprose_illust_pct": 0.0,
+      "top8_W0_words": [
+        [
+          "pcheo",
+          1
+        ],
+        [
+          "pchedeey",
+          1
+        ],
+        [
+          "otchs",
+          1
+        ],
+        [
+          "okees",
+          1
+        ],
+        [
+          "tchol",
+          1
+        ],
+        [
+          "tshdey",
+          1
+        ],
+        [
+          "tshedal",
+          1
+        ],
+        [
+          "toeeedchy",
+          1
+        ]
+      ]
+    }
+  },
+  "balneo_mid_p0_vs_body_tests": {
+    "W0_has_kt": {
+      "n1": [
+        14,
+        19
+      ],
+      "n2": [
+        292,
+        707
+      ],
+      "OR": 3.979,
+      "p": 0.007846
+    },
+    "W0_initial_kt": {
+      "n1": [
+        5,
+        19
+      ],
+      "n2": [
+        41,
+        707
+      ],
+      "OR": 5.801,
+      "p": 0.00488
+    },
+    "W0_initial_pf": {
+      "n1": [
+        2,
+        19
+      ],
+      "n2": [
+        55,
+        707
+      ],
+      "OR": 1.395,
+      "p": 0.6553
+    },
+    "W0_any_gallows": {
+      "n1": [
+        16,
+        19
+      ],
+      "n2": [
+        344,
+        707
+      ],
+      "OR": 5.628,
+      "p": 0.002119
+    },
+    "W0_qo_onset": {
+      "n1": [
+        5,
+        19
+      ],
+      "n2": [
+        180,
+        707
+      ],
+      "OR": 1.046,
+      "p": 1.0
+    },
+    "W0_s_sh_onset": {
+      "n1": [
+        3,
+        19
+      ],
+      "n2": [
+        155,
+        707
+      ],
+      "OR": 0.668,
+      "p": 0.7782
+    },
+    "prev_line_short_le4": {
+      "n1": [
+        5,
+        19
+      ],
+      "n2": [
+        40,
+        707
+      ],
+      "OR": 5.955,
+      "p": 0.004423
+    },
+    "after_nonprose_illust_label": {
+      "n1": [
+        10,
+        19
+      ],
+      "n2": [
+        1,
+        707
+      ],
+      "OR": 784.444,
+      "p": 9.537e-17
+    }
+  },
+  "balneo_mid_vs_top_kt_tests": {
+    "W0_has_kt_mid_vs_top": {
+      "n1": [
+        14,
+        19
+      ],
+      "n2": [
+        10,
+        19
+      ],
+      "OR": 2.52,
+      "p": 0.3133
+    },
+    "W0_initial_kt_mid_vs_top": {
+      "n1": [
+        5,
+        19
+      ],
+      "n2": [
+        6,
+        19
+      ],
+      "OR": 0.774,
+      "p": 1.0
+    }
+  },
+  "prev_line_len_mid_vs_body_mw_p": 0.01953,
+  "part5_150dpi_balneo_ink_audit": {
+    "local_150dpi_available": true,
+    "verified_balneo_folios_n": 8,
+    "excluded_unmapped_balneo_folios_n": 0,
+    "n_mid_p0_measured": 19,
+    "n_body_lines_measured": 296,
+    "gap_whitespace_mid_vs_body": [
+      0.5817,
+      0.6057,
+      0.1688
+    ],
+    "left_margin_norm_mid_vs_body": [
+      0.0025,
+      0.003,
+      0.6276
+    ]
+  },
+  "summary": {
+    "balneo_mid_vs_top_vs_body_W0_kt_pct": [
+      73.68,
+      52.63,
+      41.3
+    ],
+    "balneo_mid_vs_top_vs_body_W0_init_kt_pct": [
+      26.32,
+      31.58,
+      5.8
+    ],
+    "balneo_mid_vs_body_prev_short_pct_and_p": [
+      26.32,
+      5.66,
+      0.004423
+    ],
+    "balneo_mid_vs_body_after_illust_pct_and_p": [
+      52.63,
+      0.14,
+      9.537e-17
+    ],
+    "balneo_mid_vs_body_prev_len_mean_and_p": [
+      6.84,
+      8.43,
+      0.01953
+    ],
+    "detected_substitute_drivers": [
+      "ILLUST_OR_LABEL_BREAK",
+      "SHORT_PRECEDING_LINE",
+      "W0_INITIAL_KT_GALLOWS",
+      "W0_KT_GALLOWS"
+    ],
+    "p0_decorative_layout_investigation_status": "CLOSED",
+    "verdict": "BALNEO_MID_P0_REPLACES_PF_WITH_ILLUST_OR_LABEL_BREAK_AND_SHORT_PRECEDING_LINE_AND_W0_INITIAL_KT_GALLOWS_AND_W0_KT_GALLOWS_CLOSING_P0_LAYOUT_AUDIT"
+  },
+  "historical_plaintext_words_claimed": 0
+}

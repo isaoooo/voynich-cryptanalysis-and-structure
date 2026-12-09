@@ -1,0 +1,721 @@
+{
+  "experiment": "Exp1188",
+  "title": "Forward-vs-Reverse Directional Asymmetry, Within-Paragraph Burstiness & Currier A vs B Structural Contrast Across Pure-98 Formulaic Chains",
+  "data_provenance": {
+    "source_files": [
+      "data/ZL3b-n.txt",
+      "data/transcriptions/IT2a-n.txt"
+    ],
+    "n_pure_chains": 98
+  },
+  "by_cohort": {
+    "All_Pure98": {
+      "n_chains": 98,
+      "total_fwd_occ": 767,
+      "total_rev_occ": 409,
+      "pooled_fwd_share_pct": 65.22,
+      "pooled_fwd_to_rev_ratio": 1.88,
+      "mean_asym_index": 0.43,
+      "strict_oneway_n_and_pct": [
+        15,
+        15.31
+      ],
+      "binom_sig_asym_n_and_pct": [
+        29,
+        29.59
+      ],
+      "unan_pooled_fwd_rev_and_pct": [
+        323,
+        193,
+        62.6
+      ],
+      "within_para_repeat_obs_pct": 24.51,
+      "within_para_repeat_null_pct": 10.57,
+      "within_para_repeat_excess_ratio": 2.32,
+      "within_para_repeat_z": 9.73,
+      "within_para_repeat_perm_p": 0.002,
+      "mean_folio_hhi": 0.1786,
+      "mean_max_folio_share_pct": 23.06
+    },
+    "Currier_A_20": {
+      "n_chains": 20,
+      "total_fwd_occ": 140,
+      "total_rev_occ": 78,
+      "pooled_fwd_share_pct": 64.22,
+      "pooled_fwd_to_rev_ratio": 1.79,
+      "mean_asym_index": 0.3701,
+      "strict_oneway_n_and_pct": [
+        1,
+        5.0
+      ],
+      "binom_sig_asym_n_and_pct": [
+        3,
+        15.0
+      ],
+      "unan_pooled_fwd_rev_and_pct": [
+        63,
+        39,
+        61.76
+      ],
+      "within_para_repeat_obs_pct": 8.57,
+      "within_para_repeat_null_pct": 5.71,
+      "within_para_repeat_excess_ratio": 1.5,
+      "within_para_repeat_z": 1.06,
+      "within_para_repeat_perm_p": 0.2196,
+      "mean_folio_hhi": 0.1719,
+      "mean_max_folio_share_pct": 20.7
+    },
+    "Currier_B_66": {
+      "n_chains": 66,
+      "total_fwd_occ": 535,
+      "total_rev_occ": 295,
+      "pooled_fwd_share_pct": 64.46,
+      "pooled_fwd_to_rev_ratio": 1.81,
+      "mean_asym_index": 0.4277,
+      "strict_oneway_n_and_pct": [
+        11,
+        16.67
+      ],
+      "binom_sig_asym_n_and_pct": [
+        21,
+        31.82
+      ],
+      "unan_pooled_fwd_rev_and_pct": [
+        231,
+        143,
+        61.76
+      ],
+      "within_para_repeat_obs_pct": 31.03,
+      "within_para_repeat_null_pct": 12.83,
+      "within_para_repeat_excess_ratio": 2.42,
+      "within_para_repeat_z": 9.73,
+      "within_para_repeat_perm_p": 0.002,
+      "mean_folio_hhi": 0.1862,
+      "mean_max_folio_share_pct": 24.98
+    },
+    "Shared_AB_12": {
+      "n_chains": 12,
+      "total_fwd_occ": 92,
+      "total_rev_occ": 36,
+      "pooled_fwd_share_pct": 71.88,
+      "pooled_fwd_to_rev_ratio": 2.56,
+      "mean_asym_index": 0.5426,
+      "strict_oneway_n_and_pct": [
+        3,
+        25.0
+      ],
+      "binom_sig_asym_n_and_pct": [
+        5,
+        41.67
+      ],
+      "unan_pooled_fwd_rev_and_pct": [
+        29,
+        11,
+        72.5
+      ],
+      "within_para_repeat_obs_pct": 10.87,
+      "within_para_repeat_null_pct": 5.68,
+      "within_para_repeat_excess_ratio": 1.91,
+      "within_para_repeat_z": 1.55,
+      "within_para_repeat_perm_p": 0.1098,
+      "mean_folio_hhi": 0.1478,
+      "mean_max_folio_share_pct": 16.47
+    },
+    "Currier_B_Superframe_edy_to_qo": {
+      "n_chains": 33,
+      "total_fwd_occ": 310,
+      "total_rev_occ": 191,
+      "pooled_fwd_share_pct": 61.88,
+      "pooled_fwd_to_rev_ratio": 1.62,
+      "mean_asym_index": 0.308,
+      "strict_oneway_n_and_pct": [
+        3,
+        9.09
+      ],
+      "binom_sig_asym_n_and_pct": [
+        9,
+        27.27
+      ],
+      "unan_pooled_fwd_rev_and_pct": [
+        144,
+        90,
+        61.54
+      ],
+      "within_para_repeat_obs_pct": 34.84,
+      "within_para_repeat_null_pct": 14.99,
+      "within_para_repeat_excess_ratio": 2.32,
+      "within_para_repeat_z": 7.45,
+      "within_para_repeat_perm_p": 0.0033,
+      "mean_folio_hhi": 0.1686,
+      "mean_max_folio_share_pct": 23.42
+    },
+    "Currier_A_daiin_or_chor_frame": {
+      "n_chains": 16,
+      "total_fwd_occ": 116,
+      "total_rev_occ": 71,
+      "pooled_fwd_share_pct": 62.03,
+      "pooled_fwd_to_rev_ratio": 1.63,
+      "mean_asym_index": 0.3223,
+      "strict_oneway_n_and_pct": [
+        1,
+        6.25
+      ],
+      "binom_sig_asym_n_and_pct": [
+        2,
+        12.5
+      ],
+      "unan_pooled_fwd_rev_and_pct": [
+        52,
+        36,
+        59.09
+      ],
+      "within_para_repeat_obs_pct": 8.62,
+      "within_para_repeat_null_pct": 5.91,
+      "within_para_repeat_excess_ratio": 1.46,
+      "within_para_repeat_z": 0.83,
+      "within_para_repeat_perm_p": 0.2724,
+      "mean_folio_hhi": 0.1671,
+      "mean_max_folio_share_pct": 20.34
+    }
+  },
+  "currier_A_vs_B_contrast_tests": {
+    "asym_index_mw_p": 0.549,
+    "strict_oneway_B_vs_A_OR_and_p": [
+      3.8,
+      0.2799
+    ],
+    "same_para_repeat_mw_p": 0.004035,
+    "folio_hhi_mw_p": 0.3555
+  },
+  "top15_most_bursty_chains": [
+    {
+      "pair": "shey qokain",
+      "dialect": "Currier_B",
+      "fwd": 17,
+      "rev": 6,
+      "asym_index": 0.4783,
+      "strict_oneway": false,
+      "binom_p": 0.01734,
+      "unan_fwd_rev": [
+        8,
+        5
+      ],
+      "n_active_paras": 8,
+      "occ_per_active_para": 2.125,
+      "same_para_repeat_pct": 82.35,
+      "folio_hhi": 0.1626,
+      "max_folio_share_pct": 23.53,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "qokain okain",
+      "dialect": "Currier_B",
+      "fwd": 5,
+      "rev": 3,
+      "asym_index": 0.25,
+      "strict_oneway": false,
+      "binom_p": 0.3633,
+      "unan_fwd_rev": [
+        1,
+        1
+      ],
+      "n_active_paras": 3,
+      "occ_per_active_para": 1.667,
+      "same_para_repeat_pct": 80.0,
+      "folio_hhi": 0.36,
+      "max_folio_share_pct": 40.0,
+      "is_b_superframe": false,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "qotal shedy",
+      "dialect": "Currier_B",
+      "fwd": 6,
+      "rev": 2,
+      "asym_index": 0.5,
+      "strict_oneway": false,
+      "binom_p": 0.1445,
+      "unan_fwd_rev": [
+        2,
+        0
+      ],
+      "n_active_paras": 4,
+      "occ_per_active_para": 1.5,
+      "same_para_repeat_pct": 66.67,
+      "folio_hhi": 0.2778,
+      "max_folio_share_pct": 33.33,
+      "is_b_superframe": false,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "qokedy qokeedy",
+      "dialect": "Currier_B",
+      "fwd": 14,
+      "rev": 12,
+      "asym_index": 0.0769,
+      "strict_oneway": false,
+      "binom_p": 0.4225,
+      "unan_fwd_rev": [
+        8,
+        7
+      ],
+      "n_active_paras": 9,
+      "occ_per_active_para": 1.556,
+      "same_para_repeat_pct": 64.29,
+      "folio_hhi": 0.1327,
+      "max_folio_share_pct": 21.43,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "chedy qokeey",
+      "dialect": "Currier_B",
+      "fwd": 19,
+      "rev": 6,
+      "asym_index": 0.52,
+      "strict_oneway": false,
+      "binom_p": 0.007317,
+      "unan_fwd_rev": [
+        6,
+        3
+      ],
+      "n_active_paras": 12,
+      "occ_per_active_para": 1.583,
+      "same_para_repeat_pct": 63.16,
+      "folio_hhi": 0.108,
+      "max_folio_share_pct": 21.05,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "qokain chedy",
+      "dialect": "Currier_B",
+      "fwd": 13,
+      "rev": 18,
+      "asym_index": -0.1613,
+      "strict_oneway": false,
+      "binom_p": 0.8595,
+      "unan_fwd_rev": [
+        7,
+        9
+      ],
+      "n_active_paras": 9,
+      "occ_per_active_para": 1.444,
+      "same_para_repeat_pct": 61.54,
+      "folio_hhi": 0.1243,
+      "max_folio_share_pct": 15.38,
+      "is_b_superframe": false,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "qokain ol",
+      "dialect": "Currier_B",
+      "fwd": 12,
+      "rev": 0,
+      "asym_index": 1.0,
+      "strict_oneway": true,
+      "binom_p": 0.0002441,
+      "unan_fwd_rev": [
+        6,
+        0
+      ],
+      "n_active_paras": 8,
+      "occ_per_active_para": 1.5,
+      "same_para_repeat_pct": 58.33,
+      "folio_hhi": 0.1528,
+      "max_folio_share_pct": 25.0,
+      "is_b_superframe": false,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "shedy qokedy",
+      "dialect": "Currier_B",
+      "fwd": 21,
+      "rev": 9,
+      "asym_index": 0.4,
+      "strict_oneway": false,
+      "binom_p": 0.02139,
+      "unan_fwd_rev": [
+        14,
+        5
+      ],
+      "n_active_paras": 14,
+      "occ_per_active_para": 1.5,
+      "same_para_repeat_pct": 52.38,
+      "folio_hhi": 0.093,
+      "max_folio_share_pct": 14.29,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "shey qokey",
+      "dialect": "Currier_B",
+      "fwd": 8,
+      "rev": 1,
+      "asym_index": 0.7778,
+      "strict_oneway": false,
+      "binom_p": 0.01953,
+      "unan_fwd_rev": [
+        4,
+        0
+      ],
+      "n_active_paras": 6,
+      "occ_per_active_para": 1.333,
+      "same_para_repeat_pct": 50.0,
+      "folio_hhi": 0.1875,
+      "max_folio_share_pct": 25.0,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "chol shol",
+      "dialect": "Currier_A",
+      "fwd": 8,
+      "rev": 4,
+      "asym_index": 0.3333,
+      "strict_oneway": false,
+      "binom_p": 0.1938,
+      "unan_fwd_rev": [
+        4,
+        1
+      ],
+      "n_active_paras": 5,
+      "occ_per_active_para": 1.6,
+      "same_para_repeat_pct": 50.0,
+      "folio_hhi": 0.3125,
+      "max_folio_share_pct": 50.0,
+      "is_b_superframe": false,
+      "is_a_daiin_or_chor": true
+    },
+    {
+      "pair": "qokeedy qotedy",
+      "dialect": "Currier_B",
+      "fwd": 6,
+      "rev": 5,
+      "asym_index": 0.0909,
+      "strict_oneway": false,
+      "binom_p": 0.5,
+      "unan_fwd_rev": [
+        2,
+        2
+      ],
+      "n_active_paras": 4,
+      "occ_per_active_para": 1.5,
+      "same_para_repeat_pct": 50.0,
+      "folio_hhi": 0.3333,
+      "max_folio_share_pct": 50.0,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "chedy qol",
+      "dialect": "Currier_B",
+      "fwd": 13,
+      "rev": 15,
+      "asym_index": -0.0714,
+      "strict_oneway": false,
+      "binom_p": 0.7142,
+      "unan_fwd_rev": [
+        9,
+        8
+      ],
+      "n_active_paras": 10,
+      "occ_per_active_para": 1.3,
+      "same_para_repeat_pct": 46.15,
+      "folio_hhi": 0.1124,
+      "max_folio_share_pct": 15.38,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "qokedy shedy",
+      "dialect": "Currier_B",
+      "fwd": 9,
+      "rev": 21,
+      "asym_index": -0.4,
+      "strict_oneway": false,
+      "binom_p": 0.9919,
+      "unan_fwd_rev": [
+        5,
+        14
+      ],
+      "n_active_paras": 7,
+      "occ_per_active_para": 1.286,
+      "same_para_repeat_pct": 44.44,
+      "folio_hhi": 0.1605,
+      "max_folio_share_pct": 22.22,
+      "is_b_superframe": false,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "okain chey",
+      "dialect": "Currier_B",
+      "fwd": 7,
+      "rev": 1,
+      "asym_index": 0.75,
+      "strict_oneway": false,
+      "binom_p": 0.03516,
+      "unan_fwd_rev": [
+        1,
+        0
+      ],
+      "n_active_paras": 5,
+      "occ_per_active_para": 1.4,
+      "same_para_repeat_pct": 42.86,
+      "folio_hhi": 0.2653,
+      "max_folio_share_pct": 42.86,
+      "is_b_superframe": false,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "shedy qokaiin",
+      "dialect": "Currier_B",
+      "fwd": 17,
+      "rev": 9,
+      "asym_index": 0.3077,
+      "strict_oneway": false,
+      "binom_p": 0.08432,
+      "unan_fwd_rev": [
+        8,
+        6
+      ],
+      "n_active_paras": 13,
+      "occ_per_active_para": 1.308,
+      "same_para_repeat_pct": 41.18,
+      "folio_hhi": 0.1142,
+      "max_folio_share_pct": 23.53,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    }
+  ],
+  "top10_most_reversible_chains": [
+    {
+      "pair": "qokedy shedy",
+      "dialect": "Currier_B",
+      "fwd": 9,
+      "rev": 21,
+      "asym_index": -0.4,
+      "strict_oneway": false,
+      "binom_p": 0.9919,
+      "unan_fwd_rev": [
+        5,
+        14
+      ],
+      "n_active_paras": 7,
+      "occ_per_active_para": 1.286,
+      "same_para_repeat_pct": 44.44,
+      "folio_hhi": 0.1605,
+      "max_folio_share_pct": 22.22,
+      "is_b_superframe": false,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "cthy daiin",
+      "dialect": "Currier_A",
+      "fwd": 7,
+      "rev": 11,
+      "asym_index": -0.2222,
+      "strict_oneway": false,
+      "binom_p": 0.8811,
+      "unan_fwd_rev": [
+        5,
+        6
+      ],
+      "n_active_paras": 7,
+      "occ_per_active_para": 1.0,
+      "same_para_repeat_pct": 0.0,
+      "folio_hhi": 0.1429,
+      "max_folio_share_pct": 14.29,
+      "is_b_superframe": false,
+      "is_a_daiin_or_chor": true
+    },
+    {
+      "pair": "qokain chedy",
+      "dialect": "Currier_B",
+      "fwd": 13,
+      "rev": 18,
+      "asym_index": -0.1613,
+      "strict_oneway": false,
+      "binom_p": 0.8595,
+      "unan_fwd_rev": [
+        7,
+        9
+      ],
+      "n_active_paras": 9,
+      "occ_per_active_para": 1.444,
+      "same_para_repeat_pct": 61.54,
+      "folio_hhi": 0.1243,
+      "max_folio_share_pct": 15.38,
+      "is_b_superframe": false,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "shedy qokal",
+      "dialect": "Currier_B",
+      "fwd": 9,
+      "rev": 12,
+      "asym_index": -0.1429,
+      "strict_oneway": false,
+      "binom_p": 0.8083,
+      "unan_fwd_rev": [
+        5,
+        4
+      ],
+      "n_active_paras": 9,
+      "occ_per_active_para": 1.0,
+      "same_para_repeat_pct": 0.0,
+      "folio_hhi": 0.1111,
+      "max_folio_share_pct": 11.11,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "qokedy chedy",
+      "dialect": "Currier_B",
+      "fwd": 10,
+      "rev": 13,
+      "asym_index": -0.1304,
+      "strict_oneway": false,
+      "binom_p": 0.7976,
+      "unan_fwd_rev": [
+        7,
+        6
+      ],
+      "n_active_paras": 9,
+      "occ_per_active_para": 1.111,
+      "same_para_repeat_pct": 20.0,
+      "folio_hhi": 0.14,
+      "max_folio_share_pct": 20.0,
+      "is_b_superframe": false,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "qokeey okeey",
+      "dialect": "Currier_B",
+      "fwd": 7,
+      "rev": 9,
+      "asym_index": -0.125,
+      "strict_oneway": false,
+      "binom_p": 0.7728,
+      "unan_fwd_rev": [
+        3,
+        5
+      ],
+      "n_active_paras": 6,
+      "occ_per_active_para": 1.167,
+      "same_para_repeat_pct": 28.57,
+      "folio_hhi": 0.1837,
+      "max_folio_share_pct": 28.57,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "shedy qol",
+      "dialect": "Currier_B",
+      "fwd": 8,
+      "rev": 10,
+      "asym_index": -0.1111,
+      "strict_oneway": false,
+      "binom_p": 0.7597,
+      "unan_fwd_rev": [
+        2,
+        4
+      ],
+      "n_active_paras": 7,
+      "occ_per_active_para": 1.143,
+      "same_para_repeat_pct": 25.0,
+      "folio_hhi": 0.1562,
+      "max_folio_share_pct": 25.0,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "qotedy qokeedy",
+      "dialect": "Currier_B",
+      "fwd": 5,
+      "rev": 6,
+      "asym_index": -0.0909,
+      "strict_oneway": false,
+      "binom_p": 0.7256,
+      "unan_fwd_rev": [
+        2,
+        2
+      ],
+      "n_active_paras": 5,
+      "occ_per_active_para": 1.0,
+      "same_para_repeat_pct": 0.0,
+      "folio_hhi": 0.2,
+      "max_folio_share_pct": 20.0,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "qokeedy qokedy",
+      "dialect": "Currier_B",
+      "fwd": 12,
+      "rev": 14,
+      "asym_index": -0.0769,
+      "strict_oneway": false,
+      "binom_p": 0.7214,
+      "unan_fwd_rev": [
+        7,
+        8
+      ],
+      "n_active_paras": 11,
+      "occ_per_active_para": 1.091,
+      "same_para_repeat_pct": 16.67,
+      "folio_hhi": 0.0972,
+      "max_folio_share_pct": 16.67,
+      "is_b_superframe": true,
+      "is_a_daiin_or_chor": false
+    },
+    {
+      "pair": "ain ar",
+      "dialect": "Shared_AB",
+      "fwd": 6,
+      "rev": 7,
+      "asym_index": -0.0769,
+      "strict_oneway": false,
+      "binom_p": 0.7095,
+      "unan_fwd_rev": [
+        1,
+        1
+      ],
+      "n_active_paras": 6,
+      "occ_per_active_para": 1.0,
+      "same_para_repeat_pct": 0.0,
+      "folio_hhi": 0.1667,
+      "max_folio_share_pct": 16.67,
+      "is_b_superframe": false,
+      "is_a_daiin_or_chor": false
+    }
+  ],
+  "summary": {
+    "all_pooled_fwd_share_pct_and_ratio": [
+      65.22,
+      1.88
+    ],
+    "all_strict_oneway_pct": 15.31,
+    "currierA_vs_B_fwd_share_pct": [
+      64.22,
+      64.46
+    ],
+    "currierA_vs_B_oneway_pct_and_p": [
+      5.0,
+      16.67,
+      0.2799
+    ],
+    "all_within_para_repeat_obs_null_z": [
+      24.51,
+      10.57,
+      9.73
+    ],
+    "currierA_vs_B_within_para_repeat_pct": [
+      8.57,
+      31.03
+    ],
+    "verdict": "DIRECTIONAL_PURE98_WITH_MODEST_OR_DIALECT_SPECIFIC_BURSTINESS"
+  },
+  "historical_plaintext_words_claimed": 0
+}

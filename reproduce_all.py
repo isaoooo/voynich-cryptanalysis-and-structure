@@ -1202,6 +1202,9 @@ from exp1183_p0_pf_gallows_spatial_kt_mapping_and_150dpi_top_margin_audit import
 from exp1184_r1_vs_r3_orthogonal_interior_gradient_and_r2_stem_sharing import run_exp1184
 from exp1185_pure98_formulaic_chains_syntactic_frame_context_and_ngrams import run_exp1185
 from exp1186_currierB_h2_p0_page_top_pf_section_and_blank_gap_audit import run_exp1186
+from exp1187_r1_r2_r3_3d_additive_position_matrix_and_interaction_audit import run_exp1187
+from exp1188_pure98_forward_reverse_asymmetry_burstiness_and_dialect_split import run_exp1188
+from exp1189_balneo_q13_mid_p0_substitute_markers_and_p0_layout_closure import run_exp1189
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2415,6 +2418,9 @@ def main():
     r1184 = run_exp1184()
     r1185 = run_exp1185()
     r1186 = run_exp1186()
+    r1187 = run_exp1187()
+    r1188 = run_exp1188()
+    r1189 = run_exp1189()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3841,6 +3847,12 @@ def main():
             "exp1185_trigrams_ge3_n": r1185["summary"]["n_trigrams_ge3_and_expansion_pct"][0],
             "exp1186_balneo_top_vs_mid_or": r1186["summary"]["section_top_vs_mid_W1_pf_pct_HA_HB_Balneo_Stars"][2][2],
             "exp1186_h1_vs_h2_pitch_p": r1186["summary"]["h1_vs_h2_pitch_p"],
+            "exp1187_additive_share_pct": r1187["summary"]["additive_share_of_full_r2_pct"],
+            "exp1187_all18_concordance_pct": r1187["summary"]["all18_matched_r2_concordance_pct_and_r"][0],
+            "exp1188_all_fwd_share_pct": r1188["summary"]["all_pooled_fwd_share_pct_and_ratio"][0],
+            "exp1188_currierB_burst_pct": r1188["summary"]["currierA_vs_B_within_para_repeat_pct"][1],
+            "exp1189_balneo_mid_after_illust_pct": r1189["summary"]["balneo_mid_vs_body_after_illust_pct_and_p"][0],
+            "exp1189_balneo_mid_w0_kt_pct": r1189["summary"]["balneo_mid_vs_top_vs_body_W0_kt_pct"][0],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

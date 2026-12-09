@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1186,
-  "n_edges": 1792,
+  "n_nodes": 1189,
+  "n_edges": 1797,
   "status_counts": {
     "refuted": 48,
-    "supported": 1034,
+    "supported": 1037,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1402,
+    "derived_from": 1407,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -18078,6 +18078,11 @@
           "exp_id": "Exp675",
           "exp_num": 675,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1189",
+          "exp_num": 1189,
+          "relation": "derived_from"
         }
       ]
     },
@@ -18244,6 +18249,11 @@
         {
           "exp_id": "Exp1183",
           "exp_num": 1183,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1189",
+          "exp_num": 1189,
           "relation": "derived_from"
         }
       ]
@@ -40532,7 +40542,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1187",
+          "exp_num": 1187,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1185",
@@ -40560,7 +40576,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1188",
+          "exp_num": 1188,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1186",
@@ -40580,6 +40602,92 @@
         {
           "exp_id": "Exp1183",
           "exp_num": 1183,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1189",
+          "exp_num": 1189,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1187",
+      "exp_num": 1187,
+      "title": "Full 18-R1 x Shared-R2 x R3 3D Additive Interior-Position Shift Matrix & R1xR3 Nonlinear Interaction Audit",
+      "headline": "Exp1187 (v15.262.0): Full 18-R1 x Shared-R2 x R3 3D Additive Interior-Position Shift Matrix & R1xR3 Nonlinear Interaction Audit on MS 408 (Full Prose & ZL==IT Unanimous).",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 382",
+      "script": "src/exp1187_r1_r2_r3_3d_additive_position_matrix_and_interaction_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1184",
+          "exp_num": 1184,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1188",
+      "exp_num": 1188,
+      "title": "Forward-vs-Reverse Directional Asymmetry, Within-Paragraph Burstiness & Currier A vs B Structural Contrast Across Pure-98 Formulaic Chains",
+      "headline": "Exp1188 (v15.262.0): Forward-vs-Reverse Directional Asymmetry, Within-Paragraph Burstiness & Currier A (20) vs Currier B (66) Structural Contrast Across the Pure-98 Formulaic Chains.",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 382",
+      "script": "src/exp1188_pure98_forward_reverse_asymmetry_burstiness_and_dialect_split.py",
+      "parents": [
+        {
+          "exp_id": "Exp1185",
+          "exp_num": 1185,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1189",
+      "exp_num": 1189,
+      "title": "Balneo Q13 Mid-Page P0 Substitute Paragraph-Initiation Marker Audit & Final Closure of P0 Decorative-Layout Investigation",
+      "headline": "Exp1189 (v15.262.0): Balneo Q13 Mid-Page P0 Substitute Paragraph-Initiation Marker Audit & Final Closure of the P0 Decorative-Layout Line of Inquiry.",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 382",
+      "script": "src/exp1189_balneo_q13_mid_p0_substitute_markers_and_p0_layout_closure.py",
+      "parents": [
+        {
+          "exp_id": "Exp540",
+          "exp_num": 540,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp543",
+          "exp_num": 543,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1186",
+          "exp_num": 1186,
           "relation": "derived_from"
         }
       ],
@@ -47950,6 +48058,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp540",
+      "target": "Exp1189",
+      "source_num": 540,
+      "target_num": 1189,
+      "relation": "derived_from",
+      "note": "Cited in Exp1189 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp541",
       "target": "Exp542",
       "source_num": 541,
@@ -48028,6 +48145,15 @@
       "target_num": 1183,
       "relation": "derived_from",
       "note": "Cited in Exp1183 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp543",
+      "target": "Exp1189",
+      "source_num": 543,
+      "target_num": 1189,
+      "relation": "derived_from",
+      "note": "Cited in Exp1189 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -56713,6 +56839,33 @@
       "target_num": 1186,
       "relation": "derived_from",
       "note": "Cited in Exp1186 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1184",
+      "target": "Exp1187",
+      "source_num": 1184,
+      "target_num": 1187,
+      "relation": "derived_from",
+      "note": "Cited in Exp1187 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1185",
+      "target": "Exp1188",
+      "source_num": 1185,
+      "target_num": 1188,
+      "relation": "derived_from",
+      "note": "Cited in Exp1188 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1186",
+      "target": "Exp1189",
+      "source_num": 1186,
+      "target_num": 1189,
+      "relation": "derived_from",
+      "note": "Cited in Exp1189 docstring",
       "evidence_source": "docstring"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1186,
+  "n_experiments_indexed": 1189,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32430,6 +32430,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Section-by-Section, Inter-Paragraph Boundary & 150-dpi Line-Pitch Audit of Currier B / H2 Page-Top P0 p/f Concentration",
       "headline": "Exp1186 (v15.261.0): Section-by-Section & Inter-Paragraph Physical-Gap Decomposition of Currier B / H2 Page-Top P0 p/f 3.3-3.9x Concentration vs Currier A / H1 Flatness.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1187,
+      "exp_id": "Exp1187",
+      "script": "src/exp1187_r1_r2_r3_3d_additive_position_matrix_and_interaction_audit.py",
+      "result_json": "results/exp1187_r1_r2_r3_3d_additive_position_matrix_and_interaction_audit.json",
+      "figure": "Fig. 382",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Full 18-R1 x Shared-R2 x R3 3D Additive Interior-Position Shift Matrix & R1xR3 Nonlinear Interaction Audit",
+      "headline": "Exp1187 (v15.262.0): Full 18-R1 x Shared-R2 x R3 3D Additive Interior-Position Shift Matrix & R1xR3 Nonlinear Interaction Audit on MS 408 (Full Prose & ZL==IT Unanimous).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1188,
+      "exp_id": "Exp1188",
+      "script": "src/exp1188_pure98_forward_reverse_asymmetry_burstiness_and_dialect_split.py",
+      "result_json": "results/exp1188_pure98_forward_reverse_asymmetry_burstiness_and_dialect_split.json",
+      "figure": "Fig. 382",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Forward-vs-Reverse Directional Asymmetry, Within-Paragraph Burstiness & Currier A vs B Structural Contrast Across Pure-98 Formulaic Chains",
+      "headline": "Exp1188 (v15.262.0): Forward-vs-Reverse Directional Asymmetry, Within-Paragraph Burstiness & Currier A (20) vs Currier B (66) Structural Contrast Across the Pure-98 Formulaic Chains.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1189,
+      "exp_id": "Exp1189",
+      "script": "src/exp1189_balneo_q13_mid_p0_substitute_markers_and_p0_layout_closure.py",
+      "result_json": "results/exp1189_balneo_q13_mid_p0_substitute_markers_and_p0_layout_closure.json",
+      "figure": "Fig. 382",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Balneo Q13 Mid-Page P0 Substitute Paragraph-Initiation Marker Audit & Final Closure of P0 Decorative-Layout Investigation",
+      "headline": "Exp1189 (v15.262.0): Balneo Q13 Mid-Page P0 Substitute Paragraph-Initiation Marker Audit & Final Closure of the P0 Decorative-Layout Line of Inquiry.",
       "fdr_tests": []
     }
   ]

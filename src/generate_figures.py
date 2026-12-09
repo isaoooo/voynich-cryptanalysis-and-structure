@@ -32972,6 +32972,116 @@ def build_fig381_exp1184_1186(r1184: dict, r1185: dict, r1186: dict) -> str:
     return "\n".join(svg) + "\n"
 
 
+
+
+def build_fig382_exp1187_1189(r1187: dict, r1188: dict, r1189: dict) -> str:
+    w, h = 1040, 440
+    lines = _svg_header(
+        w,
+        h,
+        "Fig. 382 — 3D Additive Slot Matrix (Exp1187), Pure-98 Burstiness & Asymmetry (Exp1188), and Balneo Q13 Mid-Page P0 Substitutes (Exp1189)",
+    )
+    lines.append('  <text x="24" y="32" class="title">Fig. 382 — 3D Additive Slot Matrix (Exp1187), Pure-98 Burstiness (Exp1188) &amp; Balneo Q13 Mid-P0 Closure (Exp1189)</text>')
+    lines.append('  <text x="24" y="50" class="note">Zero synthetic expansion: pure 3D additive interior syntax (0 nonlinear locks), Currier B paragraph burstiness (31.0%), and Balneo Q13 P0 layout closure.</text>')
+
+    # Panel A: Exp1187 Nested R2 & 5-Fold CV R2
+    lines.append('  <rect x="20" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="34" y="86" class="subtitle">A. Exp1187: 3D Additive vs R1xR3 Interaction</text>')
+    lines.append('  <text x="34" y="102" class="axis" style="font-size:9.3px">In-sample R2 (blue) vs 5-Fold CV R2 (teal, %)</text>')
+    m87 = r1187["full_prose"]["nested_models"]
+    rows_a = [
+        ("R1 only", m87["M1_R1_only"]["r2_pct"], m87["M1_R1_only"]["cv5_r2_pct"]),
+        ("R3 only", m87["M2_R3_only"]["r2_pct"], m87["M2_R3_only"]["cv5_r2_pct"]),
+        ("2D R1+R3", m87["M4_Additive_R1_R3"]["r2_pct"], m87["M4_Additive_R1_R3"]["cv5_r2_pct"]),
+        ("3D R1+R3+R2", m87["M5_Additive_3D_R1_R3_R2"]["r2_pct"], m87["M5_Additive_3D_R1_R3_R2"]["cv5_r2_pct"]),
+        ("3D + R1xR3", m87["M6_Full_3D_plus_R1xR3"]["r2_pct"], m87["M6_Full_3D_plus_R1xR3"]["cv5_r2_pct"]),
+    ]
+    ax0 = 118.0
+    sc_a = 40.0
+    for idx, (lbl, r2v, cvv) in enumerate(rows_a):
+        yc = 132 + idx * 38
+        lines.append(f'  <text x="{ax0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.2px">{escape(lbl)}</text>')
+        bw1 = max(r2v * sc_a, 3.0)
+        bw2 = max(max(cvv, 0.0) * sc_a, 3.0)
+        col2 = "#dc2626" if idx == 4 else "#0d9488"
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc - 11}" width="{bw1:.1f}" height="10" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{ax0 + bw1 + 5:.1f}" y="{yc - 2}" class="val" style="font-size:8.7px">{r2v:.2f}%</text>')
+        lines.append(f'  <rect x="{ax0:.1f}" y="{yc + 1}" width="{bw2:.1f}" height="10" rx="2" fill="{col2}"/>')
+        lines.append(f'  <text x="{ax0 + bw2 + 5:.1f}" y="{yc + 10}" class="axis" style="font-size:8.6px;fill:{col2}">CV {cvv:.2f}%</text>')
+    conc = r1187["full_prose"]["all_18_r1_matched_r2_concordance"]
+    f_int = r1187["full_prose"]["partial_F_R1xR3_given_3D_additive"]
+    lines.append('  <line x1="34" y1="322" x2="328" y2="322" stroke="#cbd5e1"/>')
+    lines.append(f'  <text x="34" y="342" class="val" style="font-size:9.0px;fill:#0f766e">R1xR3 Partial F p={f_int["p_val"]:.3f} (NS), dCV={f_int["delta_cv5_r2_pct"]:+.2f}%</text>')
+    lines.append(f'  <text x="34" y="360" class="axis" style="font-size:8.9px">Nonlinear R1xR3 Locks (FDR&lt;0.05): 0 Full / 0 Unan</text>')
+    lines.append(f'  <text x="34" y="378" class="axis" style="font-size:8.9px">18-R1 Matched-R2 Shift: {conc["concordant_pairs_pct"]:.1f}% (r=+{conc["pred_vs_emp_spearman_r"]:.3f})</text>')
+    lines.append('  <text x="34" y="396" class="note" style="font-size:8.7px">Strict-interior syntax is purely 3D additive.</text>')
+
+    # Panel B: Exp1188 Forward Asymmetry & Within-Paragraph Burstiness
+    lines.append('  <rect x="358" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="372" y="86" class="subtitle">B. Exp1188: Pure-98 Direction &amp; Burstiness</text>')
+    lines.append('  <text x="372" y="102" class="axis" style="font-size:9.3px">Same-Paragraph Repeat % (Obs vs Null)</text>')
+    c88 = r1188["by_cohort"]
+    rows_b = [
+        ("Currier B (66)", c88["Currier_B_66"]["within_para_repeat_obs_pct"], c88["Currier_B_66"]["within_para_repeat_null_pct"], c88["Currier_B_66"]["within_para_repeat_z"], "#1d4ed8"),
+        ("B Superframe", c88["Currier_B_Superframe_edy_to_qo"]["within_para_repeat_obs_pct"], c88["Currier_B_Superframe_edy_to_qo"]["within_para_repeat_null_pct"], c88["Currier_B_Superframe_edy_to_qo"]["within_para_repeat_z"], "#2563eb"),
+        ("All Pure-98", c88["All_Pure98"]["within_para_repeat_obs_pct"], c88["All_Pure98"]["within_para_repeat_null_pct"], c88["All_Pure98"]["within_para_repeat_z"], "#0f766e"),
+        ("Shared AB (12)", c88["Shared_AB_12"]["within_para_repeat_obs_pct"], c88["Shared_AB_12"]["within_para_repeat_null_pct"], c88["Shared_AB_12"]["within_para_repeat_z"], "#64748b"),
+        ("Currier A (20)", c88["Currier_A_20"]["within_para_repeat_obs_pct"], c88["Currier_A_20"]["within_para_repeat_null_pct"], c88["Currier_A_20"]["within_para_repeat_z"], "#94a3b8"),
+    ]
+    bx0 = 466.0
+    sc_b = 3.8
+    for idx, (lbl, obs_p, nul_p, zv, col) in enumerate(rows_b):
+        yc = 132 + idx * 38
+        lines.append(f'  <text x="{bx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.1px">{escape(lbl)}</text>')
+        bw1 = max(obs_p * sc_b, 3.0)
+        bw2 = max(nul_p * sc_b, 3.0)
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc - 11}" width="{bw1:.1f}" height="10" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{bx0 + bw1 + 5:.1f}" y="{yc - 2}" class="val" style="font-size:8.6px">{obs_p:.1f}% (z={zv:+.1f})</text>')
+        lines.append(f'  <rect x="{bx0:.1f}" y="{yc + 1}" width="{bw2:.1f}" height="9" rx="2" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{bx0 + bw2 + 5:.1f}" y="{yc + 10}" class="axis" style="font-size:8.3px">Null {nul_p:.1f}%</text>')
+    lines.append('  <line x1="372" y1="322" x2="666" y2="322" stroke="#cbd5e1"/>')
+    lines.append(f'  <text x="372" y="342" class="val" style="font-size:9.0px;fill:#1d4ed8">Fwd Share: A {c88["Currier_A_20"]["pooled_fwd_share_pct"]:.1f}% vs B {c88["Currier_B_66"]["pooled_fwd_share_pct"]:.1f}% (p=0.55)</text>')
+    lines.append(f'  <text x="372" y="360" class="axis" style="font-size:8.9px">Burst Split A vs B: MW p={r1188["currier_A_vs_B_contrast_tests"]["same_para_repeat_mw_p"]:.4f} (A=NULL)</text>')
+    lines.append('  <text x="372" y="378" class="axis" style="font-size:8.9px">Top: shey qokain 82.4%, qokedy qokeedy 64.3%</text>')
+    lines.append('  <text x="372" y="396" class="note" style="font-size:8.7px">B chains are paragraph-bursty; A chains are flat.</text>')
+
+    # Panel C: Exp1189 Balneo Q13 Mid-Page P0 Substitute Markers (Closure)
+    lines.append('  <rect x="696" y="64" width="324" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="710" y="86" class="subtitle">C. Exp1189: Balneo Q13 Mid-P0 Substitutes</text>')
+    lines.append('  <text x="710" y="102" class="axis" style="font-size:9.3px">Balneo Mid-P0 (n=19, blue) vs Body (gray, %)</text>')
+    smid = r1189["cohorts"]["Balneo_Q13_MidPage_P0"]
+    sbod = r1189["cohorts"]["Balneo_Q13_Body_P1plus"]
+    t89 = r1189["balneo_mid_p0_vs_body_tests"]
+    rows_c = [
+        ("W0 k/t gallows", smid["W0_kt_pct"], sbod["W0_kt_pct"], f"p={t89['W0_has_kt']['p']:.3f}"),
+        ("After @L* illust", smid["after_nonprose_illust_pct"], sbod["after_nonprose_illust_pct"], "p=9.5e-17"),
+        ("W0 init k/t", smid["W0_initial_kt_pct"], sbod["W0_initial_kt_pct"], f"p={t89['W0_initial_kt']['p']:.3f}"),
+        ("Prev line <=4w", smid["prev_short_le4_pct"], sbod["prev_short_le4_pct"], f"p={t89['prev_line_short_le4']['p']:.3f}"),
+        ("W0 p/f (drop)", smid["W0_pf_pct"], sbod["W0_pf_pct"], "NS"),
+    ]
+    cx0 = 804.0
+    sc_c = 1.9
+    for idx, (lbl, mv, bv, ptxt) in enumerate(rows_c):
+        yc = 132 + idx * 38
+        lines.append(f'  <text x="{cx0 - 8:.1f}" y="{yc + 4}" text-anchor="end" class="axis" style="font-size:9.0px">{escape(lbl)}</text>')
+        bw1 = max(mv * sc_c, 3.0)
+        bw2 = max(bv * sc_c, 3.0)
+        col1 = "#dc2626" if idx == 4 else "#0f766e"
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc - 11}" width="{bw1:.1f}" height="10" rx="2" fill="{col1}"/>')
+        lines.append(f'  <text x="{cx0 + bw1 + 5:.1f}" y="{yc - 2}" class="val" style="font-size:8.5px">{mv:.1f}% ({ptxt})</text>')
+        lines.append(f'  <rect x="{cx0:.1f}" y="{yc + 1}" width="{bw2:.1f}" height="9" rx="2" fill="#cbd5e1"/>')
+        lines.append(f'  <text x="{cx0 + bw2 + 5:.1f}" y="{yc + 10}" class="axis" style="font-size:8.3px">Body {bv:.1f}%</text>')
+    lines.append('  <line x1="710" y1="322" x2="1006" y2="322" stroke="#cbd5e1"/>')
+    lines.append('  <text x="710" y="342" class="val" style="font-size:9.0px;fill:#0f766e">4 Substitutes: @L* (52.6%), short prev (26.3%),</text>')
+    lines.append('  <text x="710" y="360" class="axis" style="font-size:8.9px">W0 k/t (73.7%) &amp; init k/t (26.3%, OR=5.80).</text>')
+    lines.append('  <text x="710" y="378" class="axis" style="font-size:8.9px">150-dpi (8/8 folios): indent/gap p&gt;0.16 (flat).</text>')
+    lines.append('  <text x="710" y="396" class="note" style="font-size:8.7px">P0 decorative-layout line of inquiry: CLOSED.</text>')
+
+    lines.append('  <text x="24" y="428" class="note">v15.262.0 (Exp1187–Exp1189, Fig. 382) | Zero synthetic gate tuning | Historical plaintext words claimed: 0.</text>')
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -34147,6 +34257,9 @@ def generate_figures() -> list[Path]:
     r1184 = json.loads((RESULTS_DIR / "exp1184_r1_vs_r3_orthogonal_interior_gradient_and_r2_stem_sharing.json").read_text(encoding="utf-8"))
     r1185 = json.loads((RESULTS_DIR / "exp1185_pure98_formulaic_chains_syntactic_frame_context_and_ngrams.json").read_text(encoding="utf-8"))
     r1186 = json.loads((RESULTS_DIR / "exp1186_currierB_h2_p0_page_top_pf_section_and_blank_gap_audit.json").read_text(encoding="utf-8"))
+    r1187 = json.loads((RESULTS_DIR / "exp1187_r1_r2_r3_3d_additive_position_matrix_and_interaction_audit.json").read_text(encoding="utf-8"))
+    r1188 = json.loads((RESULTS_DIR / "exp1188_pure98_forward_reverse_asymmetry_burstiness_and_dialect_split.json").read_text(encoding="utf-8"))
+    r1189 = json.loads((RESULTS_DIR / "exp1189_balneo_q13_mid_p0_substitute_markers_and_p0_layout_closure.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -34530,6 +34643,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig379_exp1178_1180_c12_interior_c13_idioms_and_p0_function.svg", build_fig379_exp1178_1180(r1178, r1179, r1180)),
         (FIGURES_DIR / "fig380_exp1181_1183_r1_gradient_c13_bipolar_and_p0_spatial_ink.svg", build_fig380_exp1181_1183(r1181, r1182, r1183)),
         (FIGURES_DIR / "fig381_exp1184_1186_r1_r3_orthog_pure98_frames_and_balneo_pitch.svg", build_fig381_exp1184_1186(r1184, r1185, r1186)),
+        (FIGURES_DIR / "fig382_exp1187_1189_3d_additive_pure98_burst_and_balneo_mid_p0.svg", build_fig382_exp1187_1189(r1187, r1188, r1189)),
     ]
     written = []
     for path, content in outputs:

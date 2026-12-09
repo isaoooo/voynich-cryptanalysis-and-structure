@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 440" width="1040" height="440" role="img" aria-label="Fig. 382 — 3D Additive Slot Matrix (Exp1187), Pure-98 Burstiness &amp; Asymmetry (Exp1188), and Balneo Q13 Mid-Page P0 Substitutes (Exp1189)">
+  <title>Fig. 382 — 3D Additive Slot Matrix (Exp1187), Pure-98 Burstiness &amp; Asymmetry (Exp1188), and Balneo Q13 Mid-Page P0 Substitutes (Exp1189)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="1038" height="438" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="24" y="32" class="title">Fig. 382 — 3D Additive Slot Matrix (Exp1187), Pure-98 Burstiness (Exp1188) &amp; Balneo Q13 Mid-P0 Closure (Exp1189)</text>
+  <text x="24" y="50" class="note">Zero synthetic expansion: pure 3D additive interior syntax (0 nonlinear locks), Currier B paragraph burstiness (31.0%), and Balneo Q13 P0 layout closure.</text>
+  <rect x="20" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="34" y="86" class="subtitle">A. Exp1187: 3D Additive vs R1xR3 Interaction</text>
+  <text x="34" y="102" class="axis" style="font-size:9.3px">In-sample R2 (blue) vs 5-Fold CV R2 (teal, %)</text>
+  <text x="110.0" y="136" text-anchor="end" class="axis" style="font-size:9.2px">R1 only</text>
+  <rect x="118.0" y="121" width="74.2" height="10" rx="2" fill="#2563eb"/>
+  <text x="197.2" y="130" class="val" style="font-size:8.7px">1.85%</text>
+  <rect x="118.0" y="133" width="67.9" height="10" rx="2" fill="#0d9488"/>
+  <text x="190.9" y="142" class="axis" style="font-size:8.6px;fill:#0d9488">CV 1.70%</text>
+  <text x="110.0" y="174" text-anchor="end" class="axis" style="font-size:9.2px">R3 only</text>
+  <rect x="118.0" y="159" width="15.3" height="10" rx="2" fill="#2563eb"/>
+  <text x="138.3" y="168" class="val" style="font-size:8.7px">0.38%</text>
+  <rect x="118.0" y="171" width="9.0" height="10" rx="2" fill="#0d9488"/>
+  <text x="132.0" y="180" class="axis" style="font-size:8.6px;fill:#0d9488">CV 0.23%</text>
+  <text x="110.0" y="212" text-anchor="end" class="axis" style="font-size:9.2px">2D R1+R3</text>
+  <rect x="118.0" y="197" width="90.7" height="10" rx="2" fill="#2563eb"/>
+  <text x="213.7" y="206" class="val" style="font-size:8.7px">2.27%</text>
+  <rect x="118.0" y="209" width="79.1" height="10" rx="2" fill="#0d9488"/>
+  <text x="202.1" y="218" class="axis" style="font-size:8.6px;fill:#0d9488">CV 1.98%</text>
+  <text x="110.0" y="250" text-anchor="end" class="axis" style="font-size:9.2px">3D R1+R3+R2</text>
+  <rect x="118.0" y="235" width="131.6" height="10" rx="2" fill="#2563eb"/>
+  <text x="254.6" y="244" class="val" style="font-size:8.7px">3.29%</text>
+  <rect x="118.0" y="247" width="87.1" height="10" rx="2" fill="#0d9488"/>
+  <text x="210.1" y="256" class="axis" style="font-size:8.6px;fill:#0d9488">CV 2.18%</text>
+  <text x="110.0" y="288" text-anchor="end" class="axis" style="font-size:9.2px">3D + R1xR3</text>
+  <rect x="118.0" y="273" width="161.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="284.4" y="282" class="val" style="font-size:8.7px">4.04%</text>
+  <rect x="118.0" y="285" width="59.8" height="10" rx="2" fill="#dc2626"/>
+  <text x="182.8" y="294" class="axis" style="font-size:8.6px;fill:#dc2626">CV 1.50%</text>
+  <line x1="34" y1="322" x2="328" y2="322" stroke="#cbd5e1"/>
+  <text x="34" y="342" class="val" style="font-size:9.0px;fill:#0f766e">R1xR3 Partial F p=0.084 (NS), dCV=-0.68%</text>
+  <text x="34" y="360" class="axis" style="font-size:8.9px">Nonlinear R1xR3 Locks (FDR&lt;0.05): 0 Full / 0 Unan</text>
+  <text x="34" y="378" class="axis" style="font-size:8.9px">18-R1 Matched-R2 Shift: 91.1% (r=+0.684)</text>
+  <text x="34" y="396" class="note" style="font-size:8.7px">Strict-interior syntax is purely 3D additive.</text>
+  <rect x="358" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="372" y="86" class="subtitle">B. Exp1188: Pure-98 Direction &amp; Burstiness</text>
+  <text x="372" y="102" class="axis" style="font-size:9.3px">Same-Paragraph Repeat % (Obs vs Null)</text>
+  <text x="458.0" y="136" text-anchor="end" class="axis" style="font-size:9.1px">Currier B (66)</text>
+  <rect x="466.0" y="121" width="117.9" height="10" rx="2" fill="#1d4ed8"/>
+  <text x="588.9" y="130" class="val" style="font-size:8.6px">31.0% (z=+9.7)</text>
+  <rect x="466.0" y="133" width="48.8" height="9" rx="2" fill="#cbd5e1"/>
+  <text x="519.8" y="142" class="axis" style="font-size:8.3px">Null 12.8%</text>
+  <text x="458.0" y="174" text-anchor="end" class="axis" style="font-size:9.1px">B Superframe</text>
+  <rect x="466.0" y="159" width="132.4" height="10" rx="2" fill="#2563eb"/>
+  <text x="603.4" y="168" class="val" style="font-size:8.6px">34.8% (z=+7.5)</text>
+  <rect x="466.0" y="171" width="57.0" height="9" rx="2" fill="#cbd5e1"/>
+  <text x="528.0" y="180" class="axis" style="font-size:8.3px">Null 15.0%</text>
+  <text x="458.0" y="212" text-anchor="end" class="axis" style="font-size:9.1px">All Pure-98</text>
+  <rect x="466.0" y="197" width="93.1" height="10" rx="2" fill="#0f766e"/>
+  <text x="564.1" y="206" class="val" style="font-size:8.6px">24.5% (z=+9.7)</text>
+  <rect x="466.0" y="209" width="40.2" height="9" rx="2" fill="#cbd5e1"/>
+  <text x="511.2" y="218" class="axis" style="font-size:8.3px">Null 10.6%</text>
+  <text x="458.0" y="250" text-anchor="end" class="axis" style="font-size:9.1px">Shared AB (12)</text>
+  <rect x="466.0" y="235" width="41.3" height="10" rx="2" fill="#64748b"/>
+  <text x="512.3" y="244" class="val" style="font-size:8.6px">10.9% (z=+1.6)</text>
+  <rect x="466.0" y="247" width="21.6" height="9" rx="2" fill="#cbd5e1"/>
+  <text x="492.6" y="256" class="axis" style="font-size:8.3px">Null 5.7%</text>
+  <text x="458.0" y="288" text-anchor="end" class="axis" style="font-size:9.1px">Currier A (20)</text>
+  <rect x="466.0" y="273" width="32.6" height="10" rx="2" fill="#94a3b8"/>
+  <text x="503.6" y="282" class="val" style="font-size:8.6px">8.6% (z=+1.1)</text>
+  <rect x="466.0" y="285" width="21.7" height="9" rx="2" fill="#cbd5e1"/>
+  <text x="492.7" y="294" class="axis" style="font-size:8.3px">Null 5.7%</text>
+  <line x1="372" y1="322" x2="666" y2="322" stroke="#cbd5e1"/>
+  <text x="372" y="342" class="val" style="font-size:9.0px;fill:#1d4ed8">Fwd Share: A 64.2% vs B 64.5% (p=0.55)</text>
+  <text x="372" y="360" class="axis" style="font-size:8.9px">Burst Split A vs B: MW p=0.0040 (A=NULL)</text>
+  <text x="372" y="378" class="axis" style="font-size:8.9px">Top: shey qokain 82.4%, qokedy qokeedy 64.3%</text>
+  <text x="372" y="396" class="note" style="font-size:8.7px">B chains are paragraph-bursty; A chains are flat.</text>
+  <rect x="696" y="64" width="324" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="710" y="86" class="subtitle">C. Exp1189: Balneo Q13 Mid-P0 Substitutes</text>
+  <text x="710" y="102" class="axis" style="font-size:9.3px">Balneo Mid-P0 (n=19, blue) vs Body (gray, %)</text>
+  <text x="796.0" y="136" text-anchor="end" class="axis" style="font-size:9.0px">W0 k/t gallows</text>
+  <rect x="804.0" y="121" width="140.0" height="10" rx="2" fill="#0f766e"/>
+  <text x="949.0" y="130" class="val" style="font-size:8.5px">73.7% (p=0.008)</text>
+  <rect x="804.0" y="133" width="78.5" height="9" rx="2" fill="#cbd5e1"/>
+  <text x="887.5" y="142" class="axis" style="font-size:8.3px">Body 41.3%</text>
+  <text x="796.0" y="174" text-anchor="end" class="axis" style="font-size:9.0px">After @L* illust</text>
+  <rect x="804.0" y="159" width="100.0" height="10" rx="2" fill="#0f766e"/>
+  <text x="909.0" y="168" class="val" style="font-size:8.5px">52.6% (p=9.5e-17)</text>
+  <rect x="804.0" y="171" width="3.0" height="9" rx="2" fill="#cbd5e1"/>
+  <text x="812.0" y="180" class="axis" style="font-size:8.3px">Body 0.1%</text>
+  <text x="796.0" y="212" text-anchor="end" class="axis" style="font-size:9.0px">W0 init k/t</text>
+  <rect x="804.0" y="197" width="50.0" height="10" rx="2" fill="#0f766e"/>
+  <text x="859.0" y="206" class="val" style="font-size:8.5px">26.3% (p=0.005)</text>
+  <rect x="804.0" y="209" width="11.0" height="9" rx="2" fill="#cbd5e1"/>
+  <text x="820.0" y="218" class="axis" style="font-size:8.3px">Body 5.8%</text>
+  <text x="796.0" y="250" text-anchor="end" class="axis" style="font-size:9.0px">Prev line &lt;=4w</text>
+  <rect x="804.0" y="235" width="50.0" height="10" rx="2" fill="#0f766e"/>
+  <text x="859.0" y="244" class="val" style="font-size:8.5px">26.3% (p=0.004)</text>
+  <rect x="804.0" y="247" width="10.8" height="9" rx="2" fill="#cbd5e1"/>
+  <text x="819.8" y="256" class="axis" style="font-size:8.3px">Body 5.7%</text>
+  <text x="796.0" y="288" text-anchor="end" class="axis" style="font-size:9.0px">W0 p/f (drop)</text>
+  <rect x="804.0" y="273" width="20.0" height="10" rx="2" fill="#dc2626"/>
+  <text x="829.0" y="282" class="val" style="font-size:8.5px">10.5% (NS)</text>
+  <rect x="804.0" y="285" width="15.6" height="9" rx="2" fill="#cbd5e1"/>
+  <text x="824.6" y="294" class="axis" style="font-size:8.3px">Body 8.2%</text>
+  <line x1="710" y1="322" x2="1006" y2="322" stroke="#cbd5e1"/>
+  <text x="710" y="342" class="val" style="font-size:9.0px;fill:#0f766e">4 Substitutes: @L* (52.6%), short prev (26.3%),</text>
+  <text x="710" y="360" class="axis" style="font-size:8.9px">W0 k/t (73.7%) &amp; init k/t (26.3%, OR=5.80).</text>
+  <text x="710" y="378" class="axis" style="font-size:8.9px">150-dpi (8/8 folios): indent/gap p&gt;0.16 (flat).</text>
+  <text x="710" y="396" class="note" style="font-size:8.7px">P0 decorative-layout line of inquiry: CLOSED.</text>
+  <text x="24" y="428" class="note">v15.262.0 (Exp1187–Exp1189, Fig. 382) | Zero synthetic gate tuning | Historical plaintext words claimed: 0.</text>
+</svg>
