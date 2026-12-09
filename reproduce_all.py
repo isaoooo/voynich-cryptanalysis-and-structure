@@ -1136,6 +1136,9 @@ from exp1117_cross_section_7sections_window_matched_fp8_and_hapax_h2_map import 
 from exp1118_twotier_core_hapax_8of8_calibrated_wfsa_vs_high_hapax_hybrids import run_exp1118
 from exp1119_ms408_core_minimal_dfa_dawg_mdl_vs_natural_languages import run_exp1119
 from exp1120_multilingual_core_hapax_cliff_and_q20_novel_trigram_origins import run_exp1120
+from exp1121_paleo_1glyph_and_non_eva_minimal_dfa_topology_audit import run_exp1121
+from exp1122_nonling_notation_and_external_generators_dfa_and_h2_cliff import run_exp1122
+from exp1123_pure_midline_fp8_and_twolayer_boundary_8of8_final_showdown import run_exp1123
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2283,6 +2286,9 @@ def main():
     r1118 = run_exp1118()
     r1119 = run_exp1119()
     r1120 = run_exp1120()
+    r1121 = run_exp1121()
+    r1122 = run_exp1122()
+    r1123 = run_exp1123()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3613,6 +3619,9 @@ def main():
             "exp1118_all8_and_twotier_passers": len(r1118["summary"]["non_ms408_all_8_and_twotier_passers"]),
             "exp1119_ms408_q20_core_min_dfa_states": r1119["summary"]["ms408_q20_dfa_states"],
             "exp1120_pure_clean_midline_h2_bits": r1120["summary"]["pure_clean_midline_survival"]["h2_all"],
+            "exp1121_paleo_1glyph_q20_min_dfa_states": r1121["summary"]["paleo_1glyph_q20_states"],
+            "exp1122_naibbe_pliny_paleo_min_dfa_states": r1122["summary"]["naibbe_paleo_dfa_states"],
+            "exp1123_all8_and_twotier_passers": len(r1123["summary"]["non_ms408_all_8_and_twotier_passers"]),
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

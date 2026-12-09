@@ -1,16 +1,16 @@
 {
-  "version": "15.239.0",
+  "version": "15.240.0",
   "is_dag_verified": true,
-  "n_nodes": 1120,
-  "n_edges": 1692,
+  "n_nodes": 1123,
+  "n_edges": 1700,
   "status_counts": {
     "refuted": 48,
-    "supported": 968,
+    "supported": 971,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1305,
+    "derived_from": 1313,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -5230,6 +5230,11 @@
           "exp_id": "Exp162",
           "exp_num": 162,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1122",
+          "exp_num": 1122,
+          "relation": "derived_from"
         }
       ]
     },
@@ -31861,7 +31866,18 @@
           "relation": "narrows"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1121",
+          "exp_num": 1121,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1122",
+          "exp_num": 1122,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp936",
@@ -38189,6 +38205,11 @@
           "exp_id": "Exp1120",
           "exp_num": 1120,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1123",
+          "exp_num": 1123,
+          "relation": "derived_from"
         }
       ]
     },
@@ -38298,7 +38319,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1121",
+          "exp_num": 1121,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1122",
+          "exp_num": 1122,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1120",
@@ -38319,6 +38351,111 @@
         {
           "exp_id": "Exp1115",
           "exp_num": 1115,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1122",
+          "exp_num": 1122,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1123",
+          "exp_num": 1123,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1121",
+      "exp_num": 1121,
+      "title": "Paleographic 1-Glyph Collapse & Non-EVA (FG, CD) Minimal DFA Confound Audit + Lattice Topology",
+      "headline": "Exp1121: Paleographic 1-Glyph Collapse & Independent Non-EVA Transcriptions (FG, CD) Minimal DFA (DAWG) Confound Audit + Minimal DFA Lattice Topology Anatomy",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 360",
+      "script": "src/exp1121_paleo_1glyph_and_non_eva_minimal_dfa_topology_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp935",
+          "exp_num": 935,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1119",
+          "exp_num": 1119,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1122",
+      "exp_num": 1122,
+      "title": "Real Non-Linguistic Notation/Code & Official External Generators (Timm-Schinner, Greshko Naibbe) on Minimal DFA (Raw + Paleo 1-Glyph) & Core-vs-Hapax h2 Cliff",
+      "headline": "Exp1122: Real Non-Linguistic Notation/Code Corpora & Official External Generators (Timm-Schinner Official, Greshko Naibbe Official) on Exact Exp1119 Minimal DFA",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 360",
+      "script": "src/exp1122_nonling_notation_and_external_generators_dfa_and_h2_cliff.py",
+      "parents": [
+        {
+          "exp_id": "Exp157",
+          "exp_num": 157,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp935",
+          "exp_num": 935,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1119",
+          "exp_num": 1119,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1120",
+          "exp_num": 1120,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1123",
+      "exp_num": 1123,
+      "title": "Pure Clean Mid-Line FP8 & Boundary-Boost Decomposition + Two-Layer Boundary Architecture Final 8/8 & Two-Tier Showdown",
+      "headline": "Exp1123: Pure Clean Mid-Line FP8 & Boundary-Boost Decomposition + Two-Layer Boundary Architecture (Low-h2 Mid-Line Body + Dedicated P0/W0/Wlast Slots)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 360",
+      "script": "src/exp1123_pure_midline_fp8_and_twolayer_boundary_8of8_final_showdown.py",
+      "parents": [
+        {
+          "exp_id": "Exp1115",
+          "exp_num": 1115,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1120",
+          "exp_num": 1120,
           "relation": "derived_from"
         }
       ],
@@ -40539,6 +40676,15 @@
       "relation": "synthesizes",
       "note": "Unified 128/240 real notation vs natural language map",
       "evidence_source": "curated"
+    },
+    {
+      "source": "Exp157",
+      "target": "Exp1122",
+      "source_num": 157,
+      "target_num": 1122,
+      "relation": "derived_from",
+      "note": "Cited in Exp1122 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp158",
@@ -51071,6 +51217,24 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp935",
+      "target": "Exp1121",
+      "source_num": 935,
+      "target_num": 1121,
+      "relation": "derived_from",
+      "note": "Cited in Exp1121 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp935",
+      "target": "Exp1122",
+      "source_num": 935,
+      "target_num": 1122,
+      "relation": "derived_from",
+      "note": "Cited in Exp1122 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp937",
       "target": "Exp938",
       "source_num": 937,
@@ -53546,12 +53710,57 @@
       "evidence_source": "curated"
     },
     {
+      "source": "Exp1115",
+      "target": "Exp1123",
+      "source_num": 1115,
+      "target_num": 1123,
+      "relation": "derived_from",
+      "note": "Cited in Exp1123 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1116",
       "target": "Exp1118",
       "source_num": 1116,
       "target_num": 1118,
       "relation": "derived_from",
       "note": "[Two-Tier (Core Low h2 x Hapax High h2) 8/8 Final Boundary Test: Calibrated Zero-Plaintext WFSA vs High-Hapax Real-Corpus Hybrids] Explicitly logs Exp1116 WFSA_Free failures (FP1 afZ=0.78<=0.85, FP3 c2=0.11<1.25, FP5 std=2.41>2.20) and tests 3 calibrated zero-plaintext WFSA + 8 high-hapax real-language surface-form hybrids (Finnish, Turkish, Ancient Greek, Old Slavonic). 0/11 pass FP8, 0/11 pass 8/8, and 0/11 pass 8/8+TwoTier (Core<=1.45, Hapax>=2.00, Gap>=+0.60); 3/11 pass Two-Tier (WFSA_OpenTail 1.42/2.31, WFSA_TightCore 1.41/2.30, Hybrid_AncGreek_TwoTier 1.45/2.33 with OpenRec=99.6%/MI=99.9%), and Hybrid_OldSlav_TwoTier reaches 6/7 [FPPPPPP] (h2=1.84, C3=81.0%, OpenRec=99.5%, MI=99.9%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1119",
+      "target": "Exp1121",
+      "source_num": 1119,
+      "target_num": 1121,
+      "relation": "derived_from",
+      "note": "[Paleographic 1-Glyph Collapse & Non-EVA (FG/Currier) Minimal DFA Confound Elimination + Lattice Topology] Refutes the EVA digraph confound: under exact post-collapse length-histogram matching, MS 408 Core remains 2.22x smaller than alphabetic natural languages in Paleo 1-Glyph (|Q|=104 vs 221-249, Pinyin 130), 2.15x in FG Non-EVA (|Q|=91 vs 187-210, Pinyin 121), and 1.87x in Currier CD (|Q|=88 vs 155-179, Pinyin 108). Topology shows sharp bottleneck concentration (Top3 share 62-70% vs 30-37%), suffix>prefix confluence (1.22 vs 0.89-0.99), and higher in-degree (3.19-3.37 vs 1.98-2.25)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1119",
+      "target": "Exp1122",
+      "source_num": 1119,
+      "target_num": 1122,
+      "relation": "derived_from",
+      "note": "[Non-Linguistic Notation Corpora & External Voynich Generators under Minimal DFA & Core-vs-Hapax h2 Cliff] Audits disk provenance honestly (ABC Music and SMILES raw texts absent on disk, not fabricated). Real non-linguistic code/notation explodes in Minimal DFA (Python |Q|=404, Unihan 398, LaTeX 426 vs MS408 119); official external Voynich generators come closer (Timm-Schinner |Q|=158/Paleo 131, Naibbe Pliny |Q|=156/Paleo 123) yet remain +18% to +33% above MS408 (119/104) and miss Hapax (54.3% / 61.2% vs 68.6%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1120",
+      "target": "Exp1122",
+      "source_num": 1120,
+      "target_num": 1122,
+      "relation": "derived_from",
+      "note": "Cited in Exp1122 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1120",
+      "target": "Exp1123",
+      "source_num": 1120,
+      "target_num": 1123,
+      "relation": "derived_from",
+      "note": "[Pure Clean Mid-Line FP8 & Two-Layer Boundary Architecture 8/8 Final Showdown] Part 1 proves Pure Clean Mid-Line (N=4,919) passes FP8 on its own (h2=1.55, beta=0.774, Hapax=62.8%, Core=1.21/Hapax=1.97) while boundaries add +0.211b h2, +0.0226 beta, and +8.86 pp Hapax at matched W=4,919. Part 2 tests Two-Layer Boundary Architecture equally on zero-plaintext WFSA vs meaningful hybrids: WFSA_Std becomes the FIRST non-MS408 model to pass FP8+TwoTier simultaneously (5/7, h2=1.79, beta=0.793, Hapax=86.2%), and Hybrid_OldSlav becomes the FIRST 7/7 meaningful hybrid (OpenRec=99.6%, MI=99.9%), yet 0/6 pass all 8/8+TwoTier simultaneously",
       "evidence_source": "curated"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "version": "15.239.0",
+  "version": "15.240.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1308,6 +1308,9 @@
     "exp1118_all8_and_twotier_passers": 0,
     "exp1119_ms408_q20_core_min_dfa_states": 119,
     "exp1120_pure_clean_midline_h2_bits": 1.552,
+    "exp1121_paleo_1glyph_q20_min_dfa_states": 104,
+    "exp1122_naibbe_pliny_paleo_min_dfa_states": 123,
+    "exp1123_all8_and_twotier_passers": 0,
     "audit_positive_claims_surviving_bh_fdr_005": 1331
   }
 }

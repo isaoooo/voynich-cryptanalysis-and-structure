@@ -1,6 +1,6 @@
 {
-  "version": "15.239.0",
-  "n_experiments_indexed": 1120,
+  "version": "15.240.0",
+  "n_experiments_indexed": 1123,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31357,6 +31357,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Multilingual Core vs Hapax Length-Matched h2 Cliff (W=10,291) & Origin Anatomy of MS 408 Q20's 837 Novel Character 3-Grams",
       "headline": "Exp1120: Multilingual Direct Comparison of the Core vs Hapax Length-Matched h2 Cliff (W=10,291 Unified Window) + Direct Origin Anatomy of MS 408 Q20's 837 Novel Hapax 3-Grams.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1121,
+      "exp_id": "Exp1121",
+      "script": "src/exp1121_paleo_1glyph_and_non_eva_minimal_dfa_topology_audit.py",
+      "result_json": "results/exp1121_paleo_1glyph_and_non_eva_minimal_dfa_topology_audit.json",
+      "figure": "Fig. 360",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Paleographic 1-Glyph Collapse & Non-EVA (FG, CD) Minimal DFA Confound Audit + Lattice Topology",
+      "headline": "Exp1121: Paleographic 1-Glyph Collapse & Independent Non-EVA Transcriptions (FG, CD) Minimal DFA (DAWG) Confound Audit + Minimal DFA Lattice Topology Anatomy",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1122,
+      "exp_id": "Exp1122",
+      "script": "src/exp1122_nonling_notation_and_external_generators_dfa_and_h2_cliff.py",
+      "result_json": "results/exp1122_nonling_notation_and_external_generators_dfa_and_h2_cliff.json",
+      "figure": "Fig. 360",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Real Non-Linguistic Notation/Code & Official External Generators (Timm-Schinner, Greshko Naibbe) on Minimal DFA (Raw + Paleo 1-Glyph) & Core-vs-Hapax h2 Cliff",
+      "headline": "Exp1122: Real Non-Linguistic Notation/Code Corpora & Official External Generators (Timm-Schinner Official, Greshko Naibbe Official) on Exact Exp1119 Minimal DFA",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1123,
+      "exp_id": "Exp1123",
+      "script": "src/exp1123_pure_midline_fp8_and_twolayer_boundary_8of8_final_showdown.py",
+      "result_json": "results/exp1123_pure_midline_fp8_and_twolayer_boundary_8of8_final_showdown.json",
+      "figure": "Fig. 360",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Pure Clean Mid-Line FP8 & Boundary-Boost Decomposition + Two-Layer Boundary Architecture Final 8/8 & Two-Tier Showdown",
+      "headline": "Exp1123: Pure Clean Mid-Line FP8 & Boundary-Boost Decomposition + Two-Layer Boundary Architecture (Low-h2 Mid-Line Body + Dedicated P0/W0/Wlast Slots)",
       "fdr_tests": []
     }
   ]

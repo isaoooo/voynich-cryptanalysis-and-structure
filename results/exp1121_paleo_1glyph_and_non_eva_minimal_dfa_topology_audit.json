@@ -1,0 +1,2650 @@
+{
+  "experiment": "Exp1121",
+  "title": "Paleographic 1-Glyph Collapse & Non-EVA (FG, CD) Minimal DFA Confound Audit + Lattice Topology",
+  "part1_and_part2_regimes": {
+    "1A_Q20_RawEVA": {
+      "n_target_types": 332,
+      "total_chars": 1662,
+      "mean_word_len": 5.006,
+      "length_histogram": {
+        "1": 5,
+        "2": 14,
+        "3": 38,
+        "4": 59,
+        "5": 87,
+        "6": 73,
+        "7": 43,
+        "8": 12,
+        "9": 1
+      },
+      "target_dfa_states": 119,
+      "natlang_5_mean_states": 289.6,
+      "alphabetic_4_mean_states": 323.5,
+      "ratio_alphabetic4_over_target": 2.718,
+      "ratio_pinyin_over_target": 1.294,
+      "target_mdl_b_per_type": 12.95,
+      "natlang_5_mean_mdl": 26.03,
+      "systems": {
+        "MS408_Q20_RawEVA": {
+          "n_types": 332,
+          "total_chars": 1662,
+          "avg_len": 5.006,
+          "alphabet_size": 18,
+          "trie_states": 671,
+          "trie_edges": 670,
+          "min_dfa_states": 119,
+          "min_dfa_edges": 332,
+          "avg_branching": 2.814,
+          "trie_to_dfa_compression": 5.639,
+          "chars_per_dfa_state": 13.966,
+          "mdl_total_bits": 4298.0,
+          "mdl_bits_per_type": 12.95,
+          "mdl_bits_per_char": 2.586,
+          "raw_bits_per_char": 4.17,
+          "mdl_ratio_vs_raw": 0.62,
+          "trie_fwd_nodes": 671,
+          "trie_rev_nodes": 504,
+          "prefix_merge_savings": 0.5969,
+          "suffix_merge_savings": 0.6974,
+          "suffix_to_prefix_merge_ratio": 1.1683,
+          "width_by_depth": [
+            1,
+            12,
+            35,
+            36,
+            27,
+            6,
+            2
+          ],
+          "peak_width": 36,
+          "peak_depth": 3,
+          "mean_in_deg_nonstart": 2.814,
+          "max_in_deg": 96,
+          "mean_out_deg_nonterminal": 2.814,
+          "max_out_deg": 12,
+          "n_interior_bottleneck_ge10pct": 9,
+          "n_interior_bottleneck_ge20pct": 2,
+          "top3_interior_path_share_sum": 0.6235,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 1,
+              "path_share": 0.2289,
+              "depth": 2
+            },
+            {
+              "state_id": 86,
+              "path_share": 0.2199,
+              "depth": 1
+            },
+            {
+              "state_id": 62,
+              "path_share": 0.1747,
+              "depth": 1
+            },
+            {
+              "state_id": 61,
+              "path_share": 0.1747,
+              "depth": 2
+            },
+            {
+              "state_id": 111,
+              "path_share": 0.1717,
+              "depth": 1
+            }
+          ]
+        },
+        "Ctrl_CharShuffled": {
+          "n_types": 332,
+          "total_chars": 1662,
+          "avg_len": 5.006,
+          "alphabet_size": 18,
+          "trie_states": 1115,
+          "trie_edges": 1114,
+          "min_dfa_states": 455,
+          "min_dfa_edges": 758,
+          "avg_branching": 1.67,
+          "trie_to_dfa_compression": 2.451,
+          "chars_per_dfa_state": 3.653,
+          "mdl_total_bits": 12241.5,
+          "mdl_bits_per_type": 36.87,
+          "mdl_bits_per_char": 7.366,
+          "raw_bits_per_char": 4.17,
+          "mdl_ratio_vs_raw": 1.766,
+          "trie_fwd_nodes": 1115,
+          "trie_rev_nodes": 1098,
+          "prefix_merge_savings": 0.3297,
+          "suffix_merge_savings": 0.34,
+          "suffix_to_prefix_merge_ratio": 1.031,
+          "width_by_depth": [
+            1,
+            18,
+            140,
+            174,
+            92,
+            23,
+            6,
+            1
+          ],
+          "peak_width": 174,
+          "peak_depth": 3,
+          "mean_in_deg_nonstart": 1.67,
+          "max_in_deg": 57,
+          "mean_out_deg_nonterminal": 1.67,
+          "max_out_deg": 18,
+          "n_interior_bottleneck_ge10pct": 5,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3434,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 1,
+              "path_share": 0.1175,
+              "depth": 2
+            },
+            {
+              "state_id": 187,
+              "path_share": 0.1145,
+              "depth": 1
+            },
+            {
+              "state_id": 62,
+              "path_share": 0.1114,
+              "depth": 1
+            },
+            {
+              "state_id": 13,
+              "path_share": 0.1084,
+              "depth": 3
+            },
+            {
+              "state_id": 372,
+              "path_share": 0.1024,
+              "depth": 1
+            }
+          ]
+        },
+        "Synth_Core3Gram_WFSA": {
+          "n_types": 332,
+          "total_chars": 1662,
+          "avg_len": 5.006,
+          "alphabet_size": 17,
+          "trie_states": 640,
+          "trie_edges": 639,
+          "min_dfa_states": 99,
+          "min_dfa_edges": 299,
+          "avg_branching": 3.051,
+          "trie_to_dfa_compression": 6.465,
+          "chars_per_dfa_state": 16.788,
+          "mdl_total_bits": 3716.2,
+          "mdl_bits_per_type": 11.19,
+          "mdl_bits_per_char": 2.236,
+          "raw_bits_per_char": 4.087,
+          "mdl_ratio_vs_raw": 0.547,
+          "trie_fwd_nodes": 640,
+          "trie_rev_nodes": 486,
+          "prefix_merge_savings": 0.6155,
+          "suffix_merge_savings": 0.7082,
+          "suffix_to_prefix_merge_ratio": 1.1505,
+          "width_by_depth": [
+            1,
+            12,
+            29,
+            31,
+            20,
+            6
+          ],
+          "peak_width": 31,
+          "peak_depth": 3,
+          "mean_in_deg_nonstart": 3.051,
+          "max_in_deg": 95,
+          "mean_out_deg_nonterminal": 3.051,
+          "max_out_deg": 12,
+          "n_interior_bottleneck_ge10pct": 10,
+          "n_interior_bottleneck_ge20pct": 4,
+          "top3_interior_path_share_sum": 0.6506,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 77,
+              "path_share": 0.2259,
+              "depth": 1
+            },
+            {
+              "state_id": 1,
+              "path_share": 0.2229,
+              "depth": 2
+            },
+            {
+              "state_id": 58,
+              "path_share": 0.2018,
+              "depth": 1
+            },
+            {
+              "state_id": 57,
+              "path_share": 0.2018,
+              "depth": 2
+            },
+            {
+              "state_id": 97,
+              "path_share": 0.1536,
+              "depth": 1
+            }
+          ]
+        },
+        "UD_Latin_Medieval": {
+          "n_types": 332,
+          "total_chars": 1662,
+          "avg_len": 5.006,
+          "alphabet_size": 20,
+          "trie_states": 806,
+          "trie_edges": 805,
+          "min_dfa_states": 309,
+          "min_dfa_edges": 571,
+          "avg_branching": 1.854,
+          "trie_to_dfa_compression": 2.608,
+          "chars_per_dfa_state": 5.379,
+          "mdl_total_bits": 8857.1,
+          "mdl_bits_per_type": 26.68,
+          "mdl_bits_per_char": 5.329,
+          "raw_bits_per_char": 4.322,
+          "mdl_ratio_vs_raw": 1.233,
+          "trie_fwd_nodes": 806,
+          "trie_rev_nodes": 953,
+          "prefix_merge_savings": 0.5156,
+          "suffix_merge_savings": 0.4272,
+          "suffix_to_prefix_merge_ratio": 0.8285,
+          "width_by_depth": [
+            1,
+            20,
+            78,
+            108,
+            68,
+            25,
+            8,
+            1
+          ],
+          "peak_width": 108,
+          "peak_depth": 3,
+          "mean_in_deg_nonstart": 1.854,
+          "max_in_deg": 105,
+          "mean_out_deg_nonterminal": 1.854,
+          "max_out_deg": 20,
+          "n_interior_bottleneck_ge10pct": 3,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3404,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 307,
+              "path_share": 0.1295,
+              "depth": 1
+            },
+            {
+              "state_id": 23,
+              "path_share": 0.1054,
+              "depth": 2
+            },
+            {
+              "state_id": 79,
+              "path_share": 0.1054,
+              "depth": 1
+            },
+            {
+              "state_id": 4,
+              "path_share": 0.0904,
+              "depth": 4
+            },
+            {
+              "state_id": 249,
+              "path_share": 0.0904,
+              "depth": 1
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "UD_Old_Italian": {
+          "n_types": 332,
+          "total_chars": 1662,
+          "avg_len": 5.006,
+          "alphabet_size": 27,
+          "trie_states": 905,
+          "trie_edges": 904,
+          "min_dfa_states": 322,
+          "min_dfa_edges": 594,
+          "avg_branching": 1.85,
+          "trie_to_dfa_compression": 2.811,
+          "chars_per_dfa_state": 5.161,
+          "mdl_total_bits": 9642.9,
+          "mdl_bits_per_type": 29.04,
+          "mdl_bits_per_char": 5.802,
+          "raw_bits_per_char": 4.755,
+          "mdl_ratio_vs_raw": 1.22,
+          "trie_fwd_nodes": 905,
+          "trie_rev_nodes": 907,
+          "prefix_merge_savings": 0.4561,
+          "suffix_merge_savings": 0.4549,
+          "suffix_to_prefix_merge_ratio": 0.9974,
+          "width_by_depth": [
+            1,
+            21,
+            85,
+            121,
+            68,
+            21,
+            3,
+            2
+          ],
+          "peak_width": 121,
+          "peak_depth": 3,
+          "mean_in_deg_nonstart": 1.85,
+          "max_in_deg": 92,
+          "mean_out_deg_nonterminal": 1.85,
+          "max_out_deg": 21,
+          "n_interior_bottleneck_ge10pct": 3,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.4127,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 15,
+              "path_share": 0.1657,
+              "depth": 3
+            },
+            {
+              "state_id": 5,
+              "path_share": 0.1325,
+              "depth": 3
+            },
+            {
+              "state_id": 8,
+              "path_share": 0.1145,
+              "depth": 2
+            },
+            {
+              "state_id": 287,
+              "path_share": 0.0994,
+              "depth": 1
+            },
+            {
+              "state_id": 92,
+              "path_share": 0.0964,
+              "depth": 1
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "UD_German": {
+          "n_types": 332,
+          "total_chars": 1662,
+          "avg_len": 5.006,
+          "alphabet_size": 28,
+          "trie_states": 913,
+          "trie_edges": 912,
+          "min_dfa_states": 351,
+          "min_dfa_edges": 598,
+          "avg_branching": 1.709,
+          "trie_to_dfa_compression": 2.601,
+          "chars_per_dfa_state": 4.735,
+          "mdl_total_bits": 9987.2,
+          "mdl_bits_per_type": 30.08,
+          "mdl_bits_per_char": 6.009,
+          "raw_bits_per_char": 4.807,
+          "mdl_ratio_vs_raw": 1.25,
+          "trie_fwd_nodes": 913,
+          "trie_rev_nodes": 908,
+          "prefix_merge_savings": 0.4513,
+          "suffix_merge_savings": 0.4543,
+          "suffix_to_prefix_merge_ratio": 1.0067,
+          "width_by_depth": [
+            1,
+            23,
+            98,
+            132,
+            69,
+            24,
+            4
+          ],
+          "peak_width": 132,
+          "peak_depth": 3,
+          "mean_in_deg_nonstart": 1.709,
+          "max_in_deg": 71,
+          "mean_out_deg_nonterminal": 1.709,
+          "max_out_deg": 23,
+          "n_interior_bottleneck_ge10pct": 3,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3705,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 4,
+              "path_share": 0.1416,
+              "depth": 3
+            },
+            {
+              "state_id": 117,
+              "path_share": 0.1175,
+              "depth": 1
+            },
+            {
+              "state_id": 304,
+              "path_share": 0.1114,
+              "depth": 1
+            },
+            {
+              "state_id": 64,
+              "path_share": 0.0843,
+              "depth": 1
+            },
+            {
+              "state_id": 5,
+              "path_share": 0.0783,
+              "depth": 3
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "UD_Finnish": {
+          "n_types": 332,
+          "total_chars": 1662,
+          "avg_len": 5.006,
+          "alphabet_size": 22,
+          "trie_states": 914,
+          "trie_edges": 913,
+          "min_dfa_states": 312,
+          "min_dfa_edges": 584,
+          "avg_branching": 1.878,
+          "trie_to_dfa_compression": 2.929,
+          "chars_per_dfa_state": 5.327,
+          "mdl_total_bits": 9166.3,
+          "mdl_bits_per_type": 27.61,
+          "mdl_bits_per_char": 5.515,
+          "raw_bits_per_char": 4.459,
+          "mdl_ratio_vs_raw": 1.237,
+          "trie_fwd_nodes": 914,
+          "trie_rev_nodes": 924,
+          "prefix_merge_savings": 0.4507,
+          "suffix_merge_savings": 0.4446,
+          "suffix_to_prefix_merge_ratio": 0.9866,
+          "width_by_depth": [
+            1,
+            18,
+            87,
+            114,
+            64,
+            20,
+            7,
+            1
+          ],
+          "peak_width": 114,
+          "peak_depth": 3,
+          "mean_in_deg_nonstart": 1.878,
+          "max_in_deg": 61,
+          "mean_out_deg_nonterminal": 1.878,
+          "max_out_deg": 19,
+          "n_interior_bottleneck_ge10pct": 5,
+          "n_interior_bottleneck_ge20pct": 1,
+          "top3_interior_path_share_sum": 0.4759,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 3,
+              "path_share": 0.238,
+              "depth": 2
+            },
+            {
+              "state_id": 98,
+              "path_share": 0.1205,
+              "depth": 1
+            },
+            {
+              "state_id": 17,
+              "path_share": 0.1175,
+              "depth": 2
+            },
+            {
+              "state_id": 1,
+              "path_share": 0.1054,
+              "depth": 2
+            },
+            {
+              "state_id": 191,
+              "path_share": 0.1054,
+              "depth": 1
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "ZH_Bencao_Pinyin_1to2Char": {
+          "n_types": 332,
+          "total_chars": 1662,
+          "avg_len": 5.006,
+          "alphabet_size": 23,
+          "trie_states": 786,
+          "trie_edges": 785,
+          "min_dfa_states": 154,
+          "min_dfa_edges": 398,
+          "avg_branching": 2.601,
+          "trie_to_dfa_compression": 5.104,
+          "chars_per_dfa_state": 10.792,
+          "mdl_total_bits": 5552.6,
+          "mdl_bits_per_type": 16.72,
+          "mdl_bits_per_char": 3.341,
+          "raw_bits_per_char": 4.524,
+          "mdl_ratio_vs_raw": 0.739,
+          "trie_fwd_nodes": 786,
+          "trie_rev_nodes": 680,
+          "prefix_merge_savings": 0.5277,
+          "suffix_merge_savings": 0.5915,
+          "suffix_to_prefix_merge_ratio": 1.1209,
+          "width_by_depth": [
+            1,
+            20,
+            47,
+            52,
+            25,
+            7,
+            2
+          ],
+          "peak_width": 52,
+          "peak_depth": 3,
+          "mean_in_deg_nonstart": 2.601,
+          "max_in_deg": 48,
+          "mean_out_deg_nonterminal": 2.601,
+          "max_out_deg": 20,
+          "n_interior_bottleneck_ge10pct": 6,
+          "n_interior_bottleneck_ge20pct": 2,
+          "top3_interior_path_share_sum": 0.7681,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 3,
+              "path_share": 0.3464,
+              "depth": 2
+            },
+            {
+              "state_id": 13,
+              "path_share": 0.2741,
+              "depth": 2
+            },
+            {
+              "state_id": 29,
+              "path_share": 0.1476,
+              "depth": 1
+            },
+            {
+              "state_id": 73,
+              "path_share": 0.1446,
+              "depth": 1
+            },
+            {
+              "state_id": 28,
+              "path_share": 0.1386,
+              "depth": 2
+            }
+          ],
+          "exact_hist_match": true
+        }
+      }
+    },
+    "1A_Q20_Paleo1Glyph": {
+      "n_target_types": 332,
+      "total_chars": 1413,
+      "mean_word_len": 4.256,
+      "length_histogram": {
+        "1": 5,
+        "2": 19,
+        "3": 66,
+        "4": 102,
+        "5": 84,
+        "6": 48,
+        "7": 8
+      },
+      "target_dfa_states": 104,
+      "natlang_5_mean_states": 210.6,
+      "alphabetic_4_mean_states": 230.75,
+      "ratio_alphabetic4_over_target": 2.219,
+      "ratio_pinyin_over_target": 1.25,
+      "target_mdl_b_per_type": 12.79,
+      "natlang_5_mean_mdl": 20.85,
+      "systems": {
+        "MS408_Q20_Paleo1Glyph": {
+          "n_types": 332,
+          "total_chars": 1413,
+          "avg_len": 4.256,
+          "alphabet_size": 22,
+          "trie_states": 617,
+          "trie_edges": 616,
+          "min_dfa_states": 104,
+          "min_dfa_edges": 329,
+          "avg_branching": 3.194,
+          "trie_to_dfa_compression": 5.933,
+          "chars_per_dfa_state": 13.587,
+          "mdl_total_bits": 4246.0,
+          "mdl_bits_per_type": 12.79,
+          "mdl_bits_per_char": 3.005,
+          "raw_bits_per_char": 4.459,
+          "mdl_ratio_vs_raw": 0.674,
+          "trie_fwd_nodes": 617,
+          "trie_rev_nodes": 442,
+          "prefix_merge_savings": 0.564,
+          "suffix_merge_savings": 0.6879,
+          "suffix_to_prefix_merge_ratio": 1.2196,
+          "width_by_depth": [
+            1,
+            13,
+            47,
+            33,
+            8,
+            2
+          ],
+          "peak_width": 47,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 3.194,
+          "max_in_deg": 98,
+          "mean_out_deg_nonterminal": 3.194,
+          "max_out_deg": 13,
+          "n_interior_bottleneck_ge10pct": 7,
+          "n_interior_bottleneck_ge20pct": 2,
+          "top3_interior_path_share_sum": 0.6235,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 3,
+              "path_share": 0.2289,
+              "depth": 2
+            },
+            {
+              "state_id": 67,
+              "path_share": 0.2199,
+              "depth": 1
+            },
+            {
+              "state_id": 43,
+              "path_share": 0.1747,
+              "depth": 1
+            },
+            {
+              "state_id": 42,
+              "path_share": 0.1747,
+              "depth": 2
+            },
+            {
+              "state_id": 102,
+              "path_share": 0.1717,
+              "depth": 1
+            }
+          ]
+        },
+        "Ctrl_CharShuffled": {
+          "n_types": 332,
+          "total_chars": 1413,
+          "avg_len": 4.256,
+          "alphabet_size": 22,
+          "trie_states": 884,
+          "trie_edges": 883,
+          "min_dfa_states": 328,
+          "min_dfa_edges": 620,
+          "avg_branching": 1.896,
+          "trie_to_dfa_compression": 2.695,
+          "chars_per_dfa_state": 4.308,
+          "mdl_total_bits": 9758.3,
+          "mdl_bits_per_type": 29.39,
+          "mdl_bits_per_char": 6.906,
+          "raw_bits_per_char": 4.459,
+          "mdl_ratio_vs_raw": 1.549,
+          "trie_fwd_nodes": 884,
+          "trie_rev_nodes": 898,
+          "prefix_merge_savings": 0.3751,
+          "suffix_merge_savings": 0.3652,
+          "suffix_to_prefix_merge_ratio": 0.9736,
+          "width_by_depth": [
+            1,
+            21,
+            140,
+            127,
+            36,
+            3
+          ],
+          "peak_width": 140,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 1.896,
+          "max_in_deg": 82,
+          "mean_out_deg_nonterminal": 1.896,
+          "max_out_deg": 21,
+          "n_interior_bottleneck_ge10pct": 3,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3614,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 145,
+              "path_share": 0.1386,
+              "depth": 1
+            },
+            {
+              "state_id": 47,
+              "path_share": 0.1175,
+              "depth": 1
+            },
+            {
+              "state_id": 279,
+              "path_share": 0.1054,
+              "depth": 1
+            },
+            {
+              "state_id": 17,
+              "path_share": 0.0994,
+              "depth": 2
+            },
+            {
+              "state_id": 3,
+              "path_share": 0.0843,
+              "depth": 2
+            }
+          ]
+        },
+        "Synth_Core3Gram_WFSA": {
+          "n_types": 332,
+          "total_chars": 1413,
+          "avg_len": 4.256,
+          "alphabet_size": 21,
+          "trie_states": 602,
+          "trie_edges": 601,
+          "min_dfa_states": 88,
+          "min_dfa_edges": 299,
+          "avg_branching": 3.437,
+          "trie_to_dfa_compression": 6.841,
+          "chars_per_dfa_state": 16.057,
+          "mdl_total_bits": 3725.1,
+          "mdl_bits_per_type": 11.22,
+          "mdl_bits_per_char": 2.636,
+          "raw_bits_per_char": 4.392,
+          "mdl_ratio_vs_raw": 0.6,
+          "trie_fwd_nodes": 602,
+          "trie_rev_nodes": 420,
+          "prefix_merge_savings": 0.5747,
+          "suffix_merge_savings": 0.7035,
+          "suffix_to_prefix_merge_ratio": 1.2241,
+          "width_by_depth": [
+            1,
+            13,
+            44,
+            22,
+            7,
+            1
+          ],
+          "peak_width": 44,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 3.437,
+          "max_in_deg": 92,
+          "mean_out_deg_nonterminal": 3.437,
+          "max_out_deg": 13,
+          "n_interior_bottleneck_ge10pct": 7,
+          "n_interior_bottleneck_ge20pct": 2,
+          "top3_interior_path_share_sum": 0.6235,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 3,
+              "path_share": 0.2199,
+              "depth": 2
+            },
+            {
+              "state_id": 58,
+              "path_share": 0.2139,
+              "depth": 1
+            },
+            {
+              "state_id": 40,
+              "path_share": 0.1898,
+              "depth": 1
+            },
+            {
+              "state_id": 39,
+              "path_share": 0.1898,
+              "depth": 2
+            },
+            {
+              "state_id": 86,
+              "path_share": 0.1717,
+              "depth": 1
+            }
+          ]
+        },
+        "UD_Latin_Medieval": {
+          "n_types": 332,
+          "total_chars": 1413,
+          "avg_len": 4.256,
+          "alphabet_size": 20,
+          "trie_states": 674,
+          "trie_edges": 673,
+          "min_dfa_states": 228,
+          "min_dfa_edges": 484,
+          "avg_branching": 2.132,
+          "trie_to_dfa_compression": 2.956,
+          "chars_per_dfa_state": 6.197,
+          "mdl_total_bits": 7112.4,
+          "mdl_bits_per_type": 21.42,
+          "mdl_bits_per_char": 5.034,
+          "raw_bits_per_char": 4.322,
+          "mdl_ratio_vs_raw": 1.165,
+          "trie_fwd_nodes": 674,
+          "trie_rev_nodes": 757,
+          "prefix_merge_savings": 0.5237,
+          "suffix_merge_savings": 0.465,
+          "suffix_to_prefix_merge_ratio": 0.8878,
+          "width_by_depth": [
+            1,
+            20,
+            84,
+            87,
+            32,
+            4
+          ],
+          "peak_width": 87,
+          "peak_depth": 3,
+          "mean_in_deg_nonstart": 2.132,
+          "max_in_deg": 116,
+          "mean_out_deg_nonterminal": 2.132,
+          "max_out_deg": 20,
+          "n_interior_bottleneck_ge10pct": 2,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3163,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 226,
+              "path_share": 0.1205,
+              "depth": 1
+            },
+            {
+              "state_id": 58,
+              "path_share": 0.1024,
+              "depth": 1
+            },
+            {
+              "state_id": 142,
+              "path_share": 0.0934,
+              "depth": 1
+            },
+            {
+              "state_id": 179,
+              "path_share": 0.0904,
+              "depth": 1
+            },
+            {
+              "state_id": 21,
+              "path_share": 0.0813,
+              "depth": 1
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "UD_Old_Italian": {
+          "n_types": 332,
+          "total_chars": 1413,
+          "avg_len": 4.256,
+          "alphabet_size": 27,
+          "trie_states": 713,
+          "trie_edges": 712,
+          "min_dfa_states": 225,
+          "min_dfa_edges": 493,
+          "avg_branching": 2.201,
+          "trie_to_dfa_compression": 3.169,
+          "chars_per_dfa_state": 6.28,
+          "mdl_total_bits": 7503.0,
+          "mdl_bits_per_type": 22.6,
+          "mdl_bits_per_char": 5.31,
+          "raw_bits_per_char": 4.755,
+          "mdl_ratio_vs_raw": 1.117,
+          "trie_fwd_nodes": 713,
+          "trie_rev_nodes": 739,
+          "prefix_merge_savings": 0.4961,
+          "suffix_merge_savings": 0.4777,
+          "suffix_to_prefix_merge_ratio": 0.9629,
+          "width_by_depth": [
+            1,
+            21,
+            83,
+            85,
+            30,
+            5
+          ],
+          "peak_width": 85,
+          "peak_depth": 3,
+          "mean_in_deg_nonstart": 2.201,
+          "max_in_deg": 112,
+          "mean_out_deg_nonterminal": 2.201,
+          "max_out_deg": 21,
+          "n_interior_bottleneck_ge10pct": 1,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3373,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 21,
+              "path_share": 0.1416,
+              "depth": 3
+            },
+            {
+              "state_id": 7,
+              "path_share": 0.0994,
+              "depth": 2
+            },
+            {
+              "state_id": 32,
+              "path_share": 0.0964,
+              "depth": 1
+            },
+            {
+              "state_id": 10,
+              "path_share": 0.0934,
+              "depth": 2
+            },
+            {
+              "state_id": 102,
+              "path_share": 0.0904,
+              "depth": 1
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "UD_German": {
+          "n_types": 332,
+          "total_chars": 1413,
+          "avg_len": 4.256,
+          "alphabet_size": 28,
+          "trie_states": 725,
+          "trie_edges": 724,
+          "min_dfa_states": 249,
+          "min_dfa_edges": 491,
+          "avg_branching": 1.98,
+          "trie_to_dfa_compression": 2.912,
+          "chars_per_dfa_state": 5.675,
+          "mdl_total_bits": 7727.4,
+          "mdl_bits_per_type": 23.28,
+          "mdl_bits_per_char": 5.469,
+          "raw_bits_per_char": 4.807,
+          "mdl_ratio_vs_raw": 1.138,
+          "trie_fwd_nodes": 725,
+          "trie_rev_nodes": 764,
+          "prefix_merge_savings": 0.4876,
+          "suffix_merge_savings": 0.46,
+          "suffix_to_prefix_merge_ratio": 0.9434,
+          "width_by_depth": [
+            1,
+            24,
+            104,
+            90,
+            26,
+            4
+          ],
+          "peak_width": 104,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 1.98,
+          "max_in_deg": 88,
+          "mean_out_deg_nonterminal": 1.98,
+          "max_out_deg": 24,
+          "n_interior_bottleneck_ge10pct": 2,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3012,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 224,
+              "path_share": 0.1054,
+              "depth": 1
+            },
+            {
+              "state_id": 96,
+              "path_share": 0.1054,
+              "depth": 1
+            },
+            {
+              "state_id": 16,
+              "path_share": 0.0904,
+              "depth": 3
+            },
+            {
+              "state_id": 47,
+              "path_share": 0.0904,
+              "depth": 1
+            },
+            {
+              "state_id": 15,
+              "path_share": 0.0753,
+              "depth": 2
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "UD_Finnish": {
+          "n_types": 332,
+          "total_chars": 1413,
+          "avg_len": 4.256,
+          "alphabet_size": 22,
+          "trie_states": 744,
+          "trie_edges": 743,
+          "min_dfa_states": 221,
+          "min_dfa_edges": 496,
+          "avg_branching": 2.255,
+          "trie_to_dfa_compression": 3.367,
+          "chars_per_dfa_state": 6.394,
+          "mdl_total_bits": 7295.4,
+          "mdl_bits_per_type": 21.97,
+          "mdl_bits_per_char": 5.163,
+          "raw_bits_per_char": 4.459,
+          "mdl_ratio_vs_raw": 1.158,
+          "trie_fwd_nodes": 744,
+          "trie_rev_nodes": 748,
+          "prefix_merge_savings": 0.4742,
+          "suffix_merge_savings": 0.4713,
+          "suffix_to_prefix_merge_ratio": 0.994,
+          "width_by_depth": [
+            1,
+            18,
+            89,
+            88,
+            24,
+            1
+          ],
+          "peak_width": 89,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.255,
+          "max_in_deg": 93,
+          "mean_out_deg_nonterminal": 2.255,
+          "max_out_deg": 19,
+          "n_interior_bottleneck_ge10pct": 2,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3735,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 5,
+              "path_share": 0.1566,
+              "depth": 2
+            },
+            {
+              "state_id": 67,
+              "path_share": 0.1175,
+              "depth": 1
+            },
+            {
+              "state_id": 113,
+              "path_share": 0.0994,
+              "depth": 1
+            },
+            {
+              "state_id": 2,
+              "path_share": 0.0964,
+              "depth": 2
+            },
+            {
+              "state_id": 1,
+              "path_share": 0.0964,
+              "depth": 2
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "ZH_Bencao_Pinyin_1to2Char": {
+          "n_types": 332,
+          "total_chars": 1413,
+          "avg_len": 4.256,
+          "alphabet_size": 23,
+          "trie_states": 649,
+          "trie_edges": 648,
+          "min_dfa_states": 130,
+          "min_dfa_edges": 368,
+          "avg_branching": 2.853,
+          "trie_to_dfa_compression": 4.992,
+          "chars_per_dfa_state": 10.869,
+          "mdl_total_bits": 4974.9,
+          "mdl_bits_per_type": 14.98,
+          "mdl_bits_per_char": 3.521,
+          "raw_bits_per_char": 4.524,
+          "mdl_ratio_vs_raw": 0.778,
+          "trie_fwd_nodes": 649,
+          "trie_rev_nodes": 606,
+          "prefix_merge_savings": 0.5414,
+          "suffix_merge_savings": 0.5718,
+          "suffix_to_prefix_merge_ratio": 1.0562,
+          "width_by_depth": [
+            1,
+            20,
+            51,
+            45,
+            12,
+            1
+          ],
+          "peak_width": 51,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.853,
+          "max_in_deg": 63,
+          "mean_out_deg_nonterminal": 2.853,
+          "max_out_deg": 20,
+          "n_interior_bottleneck_ge10pct": 7,
+          "n_interior_bottleneck_ge20pct": 1,
+          "top3_interior_path_share_sum": 0.497,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 3,
+              "path_share": 0.2078,
+              "depth": 2
+            },
+            {
+              "state_id": 13,
+              "path_share": 0.1506,
+              "depth": 2
+            },
+            {
+              "state_id": 25,
+              "path_share": 0.1386,
+              "depth": 1
+            },
+            {
+              "state_id": 63,
+              "path_share": 0.1355,
+              "depth": 1
+            },
+            {
+              "state_id": 24,
+              "path_share": 0.1295,
+              "depth": 2
+            }
+          ],
+          "exact_hist_match": true
+        }
+      }
+    },
+    "1B_Q20_FG_NonEVA": {
+      "n_target_types": 302,
+      "total_chars": 1222,
+      "mean_word_len": 4.046,
+      "length_histogram": {
+        "1": 5,
+        "2": 19,
+        "3": 65,
+        "4": 113,
+        "5": 69,
+        "6": 30,
+        "7": 1
+      },
+      "target_dfa_states": 91,
+      "natlang_5_mean_states": 180.4,
+      "alphabetic_4_mean_states": 195.25,
+      "ratio_alphabetic4_over_target": 2.146,
+      "ratio_pinyin_over_target": 1.33,
+      "target_mdl_b_per_type": 11.94,
+      "natlang_5_mean_mdl": 19.95,
+      "systems": {
+        "MS408_Q20_FG_NonEVA": {
+          "n_types": 302,
+          "total_chars": 1222,
+          "avg_len": 4.046,
+          "alphabet_size": 17,
+          "trie_states": 493,
+          "trie_edges": 492,
+          "min_dfa_states": 91,
+          "min_dfa_edges": 296,
+          "avg_branching": 3.289,
+          "trie_to_dfa_compression": 5.418,
+          "chars_per_dfa_state": 13.429,
+          "mdl_total_bits": 3606.7,
+          "mdl_bits_per_type": 11.94,
+          "mdl_bits_per_char": 2.951,
+          "raw_bits_per_char": 4.087,
+          "mdl_ratio_vs_raw": 0.722,
+          "trie_fwd_nodes": 493,
+          "trie_rev_nodes": 410,
+          "prefix_merge_savings": 0.5974,
+          "suffix_merge_savings": 0.6653,
+          "suffix_to_prefix_merge_ratio": 1.1137,
+          "width_by_depth": [
+            1,
+            11,
+            40,
+            30,
+            8,
+            1
+          ],
+          "peak_width": 40,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 3.289,
+          "max_in_deg": 107,
+          "mean_out_deg_nonterminal": 3.289,
+          "max_out_deg": 12,
+          "n_interior_bottleneck_ge10pct": 5,
+          "n_interior_bottleneck_ge20pct": 1,
+          "top3_interior_path_share_sum": 0.702,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 61,
+              "path_share": 0.3742,
+              "depth": 1
+            },
+            {
+              "state_id": 3,
+              "path_share": 0.1689,
+              "depth": 2
+            },
+            {
+              "state_id": 19,
+              "path_share": 0.1589,
+              "depth": 1
+            },
+            {
+              "state_id": 58,
+              "path_share": 0.1391,
+              "depth": 2
+            },
+            {
+              "state_id": 47,
+              "path_share": 0.1159,
+              "depth": 2
+            }
+          ]
+        },
+        "Ctrl_CharShuffled": {
+          "n_types": 302,
+          "total_chars": 1222,
+          "avg_len": 4.046,
+          "alphabet_size": 17,
+          "trie_states": 679,
+          "trie_edges": 678,
+          "min_dfa_states": 217,
+          "min_dfa_edges": 468,
+          "avg_branching": 2.167,
+          "trie_to_dfa_compression": 3.129,
+          "chars_per_dfa_state": 5.631,
+          "mdl_total_bits": 6667.2,
+          "mdl_bits_per_type": 22.08,
+          "mdl_bits_per_char": 5.456,
+          "raw_bits_per_char": 4.087,
+          "mdl_ratio_vs_raw": 1.335,
+          "trie_fwd_nodes": 679,
+          "trie_rev_nodes": 693,
+          "prefix_merge_savings": 0.4452,
+          "suffix_merge_savings": 0.4337,
+          "suffix_to_prefix_merge_ratio": 0.9743,
+          "width_by_depth": [
+            1,
+            15,
+            102,
+            85,
+            14
+          ],
+          "peak_width": 102,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.167,
+          "max_in_deg": 90,
+          "mean_out_deg_nonterminal": 2.167,
+          "max_out_deg": 15,
+          "n_interior_bottleneck_ge10pct": 4,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.4437,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 77,
+              "path_share": 0.1656,
+              "depth": 1
+            },
+            {
+              "state_id": 203,
+              "path_share": 0.1623,
+              "depth": 1
+            },
+            {
+              "state_id": 1,
+              "path_share": 0.1159,
+              "depth": 3
+            },
+            {
+              "state_id": 135,
+              "path_share": 0.1126,
+              "depth": 1
+            },
+            {
+              "state_id": 151,
+              "path_share": 0.0993,
+              "depth": 1
+            }
+          ]
+        },
+        "UD_Latin_Medieval": {
+          "n_types": 302,
+          "total_chars": 1222,
+          "avg_len": 4.046,
+          "alphabet_size": 20,
+          "trie_states": 592,
+          "trie_edges": 591,
+          "min_dfa_states": 197,
+          "min_dfa_edges": 432,
+          "avg_branching": 2.204,
+          "trie_to_dfa_compression": 3.005,
+          "chars_per_dfa_state": 6.203,
+          "mdl_total_bits": 6222.1,
+          "mdl_bits_per_type": 20.6,
+          "mdl_bits_per_char": 5.092,
+          "raw_bits_per_char": 4.322,
+          "mdl_ratio_vs_raw": 1.178,
+          "trie_fwd_nodes": 592,
+          "trie_rev_nodes": 643,
+          "prefix_merge_savings": 0.5164,
+          "suffix_merge_savings": 0.4746,
+          "suffix_to_prefix_merge_ratio": 0.9192,
+          "width_by_depth": [
+            1,
+            20,
+            82,
+            78,
+            15,
+            1
+          ],
+          "peak_width": 82,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.204,
+          "max_in_deg": 115,
+          "mean_out_deg_nonterminal": 2.204,
+          "max_out_deg": 20,
+          "n_interior_bottleneck_ge10pct": 2,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3146,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 195,
+              "path_share": 0.1126,
+              "depth": 1
+            },
+            {
+              "state_id": 47,
+              "path_share": 0.1026,
+              "depth": 1
+            },
+            {
+              "state_id": 158,
+              "path_share": 0.0993,
+              "depth": 1
+            },
+            {
+              "state_id": 122,
+              "path_share": 0.0993,
+              "depth": 1
+            },
+            {
+              "state_id": 17,
+              "path_share": 0.0795,
+              "depth": 1
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "UD_Old_Italian": {
+          "n_types": 302,
+          "total_chars": 1222,
+          "avg_len": 4.046,
+          "alphabet_size": 27,
+          "trie_states": 609,
+          "trie_edges": 608,
+          "min_dfa_states": 187,
+          "min_dfa_edges": 432,
+          "avg_branching": 2.323,
+          "trie_to_dfa_compression": 3.257,
+          "chars_per_dfa_state": 6.535,
+          "mdl_total_bits": 6400.3,
+          "mdl_bits_per_type": 21.19,
+          "mdl_bits_per_char": 5.238,
+          "raw_bits_per_char": 4.755,
+          "mdl_ratio_vs_raw": 1.102,
+          "trie_fwd_nodes": 609,
+          "trie_rev_nodes": 635,
+          "prefix_merge_savings": 0.5025,
+          "suffix_merge_savings": 0.4812,
+          "suffix_to_prefix_merge_ratio": 0.9577,
+          "width_by_depth": [
+            1,
+            21,
+            82,
+            67,
+            15,
+            1
+          ],
+          "peak_width": 82,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.323,
+          "max_in_deg": 112,
+          "mean_out_deg_nonterminal": 2.323,
+          "max_out_deg": 21,
+          "n_interior_bottleneck_ge10pct": 2,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3245,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 3,
+              "path_share": 0.1325,
+              "depth": 3
+            },
+            {
+              "state_id": 6,
+              "path_share": 0.1026,
+              "depth": 2
+            },
+            {
+              "state_id": 185,
+              "path_share": 0.0894,
+              "depth": 1
+            },
+            {
+              "state_id": 9,
+              "path_share": 0.0894,
+              "depth": 2
+            },
+            {
+              "state_id": 25,
+              "path_share": 0.0894,
+              "depth": 1
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "UD_German": {
+          "n_types": 302,
+          "total_chars": 1222,
+          "avg_len": 4.046,
+          "alphabet_size": 29,
+          "trie_states": 627,
+          "trie_edges": 626,
+          "min_dfa_states": 210,
+          "min_dfa_edges": 436,
+          "avg_branching": 2.086,
+          "trie_to_dfa_compression": 2.986,
+          "chars_per_dfa_state": 5.819,
+          "mdl_total_bits": 6721.9,
+          "mdl_bits_per_type": 22.26,
+          "mdl_bits_per_char": 5.501,
+          "raw_bits_per_char": 4.858,
+          "mdl_ratio_vs_raw": 1.132,
+          "trie_fwd_nodes": 627,
+          "trie_rev_nodes": 655,
+          "prefix_merge_savings": 0.4877,
+          "suffix_merge_savings": 0.4648,
+          "suffix_to_prefix_merge_ratio": 0.953,
+          "width_by_depth": [
+            1,
+            25,
+            103,
+            72,
+            8,
+            1
+          ],
+          "peak_width": 103,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.086,
+          "max_in_deg": 91,
+          "mean_out_deg_nonterminal": 2.086,
+          "max_out_deg": 25,
+          "n_interior_bottleneck_ge10pct": 2,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.298,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 190,
+              "path_share": 0.1026,
+              "depth": 1
+            },
+            {
+              "state_id": 80,
+              "path_share": 0.1026,
+              "depth": 1
+            },
+            {
+              "state_id": 38,
+              "path_share": 0.0927,
+              "depth": 1
+            },
+            {
+              "state_id": 13,
+              "path_share": 0.0828,
+              "depth": 3
+            },
+            {
+              "state_id": 22,
+              "path_share": 0.0795,
+              "depth": 3
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "UD_Finnish": {
+          "n_types": 302,
+          "total_chars": 1222,
+          "avg_len": 4.046,
+          "alphabet_size": 22,
+          "trie_states": 643,
+          "trie_edges": 642,
+          "min_dfa_states": 187,
+          "min_dfa_edges": 434,
+          "avg_branching": 2.333,
+          "trie_to_dfa_compression": 3.439,
+          "chars_per_dfa_state": 6.535,
+          "mdl_total_bits": 6243.7,
+          "mdl_bits_per_type": 20.67,
+          "mdl_bits_per_char": 5.109,
+          "raw_bits_per_char": 4.459,
+          "mdl_ratio_vs_raw": 1.146,
+          "trie_fwd_nodes": 643,
+          "trie_rev_nodes": 646,
+          "prefix_merge_savings": 0.4746,
+          "suffix_merge_savings": 0.4722,
+          "suffix_to_prefix_merge_ratio": 0.9948,
+          "width_by_depth": [
+            1,
+            18,
+            87,
+            68,
+            13
+          ],
+          "peak_width": 87,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.333,
+          "max_in_deg": 86,
+          "mean_out_deg_nonterminal": 2.333,
+          "max_out_deg": 19,
+          "n_interior_bottleneck_ge10pct": 6,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3675,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 5,
+              "path_share": 0.1358,
+              "depth": 2
+            },
+            {
+              "state_id": 54,
+              "path_share": 0.1192,
+              "depth": 1
+            },
+            {
+              "state_id": 96,
+              "path_share": 0.1126,
+              "depth": 1
+            },
+            {
+              "state_id": 2,
+              "path_share": 0.106,
+              "depth": 2
+            },
+            {
+              "state_id": 1,
+              "path_share": 0.106,
+              "depth": 2
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "ZH_Bencao_Pinyin_1to2Char": {
+          "n_types": 302,
+          "total_chars": 1222,
+          "avg_len": 4.046,
+          "alphabet_size": 23,
+          "trie_states": 566,
+          "trie_edges": 565,
+          "min_dfa_states": 121,
+          "min_dfa_edges": 338,
+          "avg_branching": 2.817,
+          "trie_to_dfa_compression": 4.678,
+          "chars_per_dfa_state": 10.099,
+          "mdl_total_bits": 4543.3,
+          "mdl_bits_per_type": 15.04,
+          "mdl_bits_per_char": 3.718,
+          "raw_bits_per_char": 4.524,
+          "mdl_ratio_vs_raw": 0.822,
+          "trie_fwd_nodes": 566,
+          "trie_rev_nodes": 533,
+          "prefix_merge_savings": 0.5376,
+          "suffix_merge_savings": 0.5646,
+          "suffix_to_prefix_merge_ratio": 1.0502,
+          "width_by_depth": [
+            1,
+            20,
+            51,
+            40,
+            8,
+            1
+          ],
+          "peak_width": 51,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.817,
+          "max_in_deg": 66,
+          "mean_out_deg_nonterminal": 2.817,
+          "max_out_deg": 20,
+          "n_interior_bottleneck_ge10pct": 7,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.4371,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 3,
+              "path_share": 0.1656,
+              "depth": 2
+            },
+            {
+              "state_id": 59,
+              "path_share": 0.1391,
+              "depth": 1
+            },
+            {
+              "state_id": 15,
+              "path_share": 0.1325,
+              "depth": 2
+            },
+            {
+              "state_id": 22,
+              "path_share": 0.1325,
+              "depth": 1
+            },
+            {
+              "state_id": 58,
+              "path_share": 0.1258,
+              "depth": 2
+            }
+          ],
+          "exact_hist_match": true
+        }
+      }
+    },
+    "1C_CDFolios_CurrierCD": {
+      "n_target_types": 374,
+      "total_chars": 1243,
+      "mean_word_len": 3.324,
+      "length_histogram": {
+        "1": 14,
+        "2": 55,
+        "3": 146,
+        "4": 116,
+        "5": 41,
+        "6": 2
+      },
+      "target_dfa_states": 88,
+      "natlang_5_mean_states": 153.0,
+      "alphabetic_4_mean_states": 164.25,
+      "ratio_alphabetic4_over_target": 1.866,
+      "ratio_pinyin_over_target": 1.227,
+      "target_mdl_b_per_type": 9.85,
+      "natlang_5_mean_mdl": 16.68,
+      "systems": {
+        "MS408_CDFolios_CurrierCD": {
+          "n_types": 374,
+          "total_chars": 1243,
+          "avg_len": 3.324,
+          "alphabet_size": 22,
+          "trie_states": 437,
+          "trie_edges": 436,
+          "min_dfa_states": 88,
+          "min_dfa_edges": 293,
+          "avg_branching": 3.368,
+          "trie_to_dfa_compression": 4.966,
+          "chars_per_dfa_state": 14.125,
+          "mdl_total_bits": 3685.3,
+          "mdl_bits_per_type": 9.85,
+          "mdl_bits_per_char": 2.965,
+          "raw_bits_per_char": 4.459,
+          "mdl_ratio_vs_raw": 0.665,
+          "trie_fwd_nodes": 437,
+          "trie_rev_nodes": 427,
+          "prefix_merge_savings": 0.6492,
+          "suffix_merge_savings": 0.6573,
+          "suffix_to_prefix_merge_ratio": 1.0124,
+          "width_by_depth": [
+            1,
+            15,
+            43,
+            28,
+            1
+          ],
+          "peak_width": 43,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 3.368,
+          "max_in_deg": 125,
+          "mean_out_deg_nonterminal": 3.368,
+          "max_out_deg": 16,
+          "n_interior_bottleneck_ge10pct": 4,
+          "n_interior_bottleneck_ge20pct": 1,
+          "top3_interior_path_share_sum": 0.6337,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 66,
+              "path_share": 0.3316,
+              "depth": 1
+            },
+            {
+              "state_id": 33,
+              "path_share": 0.1845,
+              "depth": 1
+            },
+            {
+              "state_id": 1,
+              "path_share": 0.1176,
+              "depth": 2
+            },
+            {
+              "state_id": 5,
+              "path_share": 0.1123,
+              "depth": 2
+            },
+            {
+              "state_id": 11,
+              "path_share": 0.0989,
+              "depth": 1
+            }
+          ]
+        },
+        "Ctrl_CharShuffled": {
+          "n_types": 374,
+          "total_chars": 1243,
+          "avg_len": 3.324,
+          "alphabet_size": 22,
+          "trie_states": 609,
+          "trie_edges": 608,
+          "min_dfa_states": 162,
+          "min_dfa_edges": 450,
+          "avg_branching": 2.795,
+          "trie_to_dfa_compression": 3.759,
+          "chars_per_dfa_state": 7.673,
+          "mdl_total_bits": 6204.5,
+          "mdl_bits_per_type": 16.59,
+          "mdl_bits_per_char": 4.992,
+          "raw_bits_per_char": 4.459,
+          "mdl_ratio_vs_raw": 1.119,
+          "trie_fwd_nodes": 609,
+          "trie_rev_nodes": 584,
+          "prefix_merge_savings": 0.5109,
+          "suffix_merge_savings": 0.531,
+          "suffix_to_prefix_merge_ratio": 1.0394,
+          "width_by_depth": [
+            1,
+            21,
+            89,
+            47,
+            4
+          ],
+          "peak_width": 89,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.795,
+          "max_in_deg": 146,
+          "mean_out_deg_nonterminal": 2.795,
+          "max_out_deg": 21,
+          "n_interior_bottleneck_ge10pct": 3,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.4278,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 147,
+              "path_share": 0.1604,
+              "depth": 1
+            },
+            {
+              "state_id": 80,
+              "path_share": 0.1604,
+              "depth": 1
+            },
+            {
+              "state_id": 11,
+              "path_share": 0.107,
+              "depth": 2
+            },
+            {
+              "state_id": 122,
+              "path_share": 0.0909,
+              "depth": 1
+            },
+            {
+              "state_id": 35,
+              "path_share": 0.0909,
+              "depth": 1
+            }
+          ]
+        },
+        "UD_Latin_Medieval": {
+          "n_types": 279,
+          "total_chars": 1001,
+          "avg_len": 3.588,
+          "alphabet_size": 20,
+          "trie_states": 472,
+          "trie_edges": 471,
+          "min_dfa_states": 158,
+          "min_dfa_edges": 375,
+          "avg_branching": 2.389,
+          "trie_to_dfa_compression": 2.987,
+          "chars_per_dfa_state": 6.335,
+          "mdl_total_bits": 5211.6,
+          "mdl_bits_per_type": 18.68,
+          "mdl_bits_per_char": 5.206,
+          "raw_bits_per_char": 4.322,
+          "mdl_ratio_vs_raw": 1.205,
+          "trie_fwd_nodes": 472,
+          "trie_rev_nodes": 516,
+          "prefix_merge_savings": 0.5295,
+          "suffix_merge_savings": 0.4855,
+          "suffix_to_prefix_merge_ratio": 0.917,
+          "width_by_depth": [
+            1,
+            19,
+            77,
+            56,
+            5
+          ],
+          "peak_width": 77,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.389,
+          "max_in_deg": 133,
+          "mean_out_deg_nonterminal": 2.389,
+          "max_out_deg": 19,
+          "n_interior_bottleneck_ge10pct": 2,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3082,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 102,
+              "path_share": 0.1075,
+              "depth": 1
+            },
+            {
+              "state_id": 38,
+              "path_share": 0.1039,
+              "depth": 1
+            },
+            {
+              "state_id": 156,
+              "path_share": 0.0968,
+              "depth": 1
+            },
+            {
+              "state_id": 125,
+              "path_share": 0.0968,
+              "depth": 1
+            },
+            {
+              "state_id": 15,
+              "path_share": 0.0824,
+              "depth": 1
+            }
+          ],
+          "exact_hist_match": false
+        },
+        "UD_Old_Italian": {
+          "n_types": 368,
+          "total_chars": 1237,
+          "avg_len": 3.361,
+          "alphabet_size": 27,
+          "trie_states": 571,
+          "trie_edges": 570,
+          "min_dfa_states": 155,
+          "min_dfa_edges": 437,
+          "avg_branching": 2.838,
+          "trie_to_dfa_compression": 3.684,
+          "chars_per_dfa_state": 7.981,
+          "mdl_total_bits": 6157.7,
+          "mdl_bits_per_type": 16.73,
+          "mdl_bits_per_char": 4.978,
+          "raw_bits_per_char": 4.755,
+          "mdl_ratio_vs_raw": 1.047,
+          "trie_fwd_nodes": 571,
+          "trie_rev_nodes": 579,
+          "prefix_merge_savings": 0.5392,
+          "suffix_merge_savings": 0.5327,
+          "suffix_to_prefix_merge_ratio": 0.988,
+          "width_by_depth": [
+            1,
+            21,
+            87,
+            41,
+            5
+          ],
+          "peak_width": 87,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.838,
+          "max_in_deg": 170,
+          "mean_out_deg_nonterminal": 2.838,
+          "max_out_deg": 21,
+          "n_interior_bottleneck_ge10pct": 0,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.2663,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 49,
+              "path_share": 0.0951,
+              "depth": 1
+            },
+            {
+              "state_id": 153,
+              "path_share": 0.087,
+              "depth": 1
+            },
+            {
+              "state_id": 19,
+              "path_share": 0.0842,
+              "depth": 1
+            },
+            {
+              "state_id": 126,
+              "path_share": 0.0761,
+              "depth": 1
+            },
+            {
+              "state_id": 109,
+              "path_share": 0.0734,
+              "depth": 1
+            }
+          ],
+          "exact_hist_match": false
+        },
+        "UD_German": {
+          "n_types": 374,
+          "total_chars": 1243,
+          "avg_len": 3.324,
+          "alphabet_size": 28,
+          "trie_states": 619,
+          "trie_edges": 618,
+          "min_dfa_states": 179,
+          "min_dfa_edges": 464,
+          "avg_branching": 2.607,
+          "trie_to_dfa_compression": 3.458,
+          "chars_per_dfa_state": 6.944,
+          "mdl_total_bits": 6751.7,
+          "mdl_bits_per_type": 18.05,
+          "mdl_bits_per_char": 5.432,
+          "raw_bits_per_char": 4.807,
+          "mdl_ratio_vs_raw": 1.13,
+          "trie_fwd_nodes": 619,
+          "trie_rev_nodes": 640,
+          "prefix_merge_savings": 0.5028,
+          "suffix_merge_savings": 0.4859,
+          "suffix_to_prefix_merge_ratio": 0.9664,
+          "width_by_depth": [
+            1,
+            26,
+            112,
+            37,
+            3
+          ],
+          "peak_width": 112,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.607,
+          "max_in_deg": 151,
+          "mean_out_deg_nonterminal": 2.607,
+          "max_out_deg": 26,
+          "n_interior_bottleneck_ge10pct": 0,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.2299,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 162,
+              "path_share": 0.0829,
+              "depth": 1
+            },
+            {
+              "state_id": 64,
+              "path_share": 0.0749,
+              "depth": 1
+            },
+            {
+              "state_id": 150,
+              "path_share": 0.0722,
+              "depth": 1
+            },
+            {
+              "state_id": 34,
+              "path_share": 0.0695,
+              "depth": 3
+            },
+            {
+              "state_id": 32,
+              "path_share": 0.0695,
+              "depth": 1
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "UD_Finnish": {
+          "n_types": 374,
+          "total_chars": 1243,
+          "avg_len": 3.324,
+          "alphabet_size": 26,
+          "trie_states": 607,
+          "trie_edges": 606,
+          "min_dfa_states": 165,
+          "min_dfa_edges": 454,
+          "avg_branching": 2.768,
+          "trie_to_dfa_compression": 3.679,
+          "chars_per_dfa_state": 7.533,
+          "mdl_total_bits": 6427.9,
+          "mdl_bits_per_type": 17.19,
+          "mdl_bits_per_char": 5.171,
+          "raw_bits_per_char": 4.7,
+          "mdl_ratio_vs_raw": 1.1,
+          "trie_fwd_nodes": 607,
+          "trie_rev_nodes": 644,
+          "prefix_merge_savings": 0.5125,
+          "suffix_merge_savings": 0.4827,
+          "suffix_to_prefix_merge_ratio": 0.9419,
+          "width_by_depth": [
+            1,
+            24,
+            102,
+            36,
+            2
+          ],
+          "peak_width": 102,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.768,
+          "max_in_deg": 154,
+          "mean_out_deg_nonterminal": 2.768,
+          "max_out_deg": 25,
+          "n_interior_bottleneck_ge10pct": 1,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.2861,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 47,
+              "path_share": 0.1043,
+              "depth": 1
+            },
+            {
+              "state_id": 81,
+              "path_share": 0.0936,
+              "depth": 1
+            },
+            {
+              "state_id": 150,
+              "path_share": 0.0882,
+              "depth": 1
+            },
+            {
+              "state_id": 100,
+              "path_share": 0.0856,
+              "depth": 1
+            },
+            {
+              "state_id": 59,
+              "path_share": 0.0749,
+              "depth": 1
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "ZH_Bencao_Pinyin_1to2Char": {
+          "n_types": 374,
+          "total_chars": 1243,
+          "avg_len": 3.324,
+          "alphabet_size": 23,
+          "trie_states": 561,
+          "trie_edges": 560,
+          "min_dfa_states": 108,
+          "min_dfa_edges": 369,
+          "avg_branching": 3.449,
+          "trie_to_dfa_compression": 5.194,
+          "chars_per_dfa_state": 11.509,
+          "mdl_total_bits": 4764.9,
+          "mdl_bits_per_type": 12.74,
+          "mdl_bits_per_char": 3.833,
+          "raw_bits_per_char": 4.524,
+          "mdl_ratio_vs_raw": 0.847,
+          "trie_fwd_nodes": 561,
+          "trie_rev_nodes": 530,
+          "prefix_merge_savings": 0.5495,
+          "suffix_merge_savings": 0.5744,
+          "suffix_to_prefix_merge_ratio": 1.0454,
+          "width_by_depth": [
+            1,
+            21,
+            57,
+            28,
+            1
+          ],
+          "peak_width": 57,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 3.449,
+          "max_in_deg": 109,
+          "mean_out_deg_nonterminal": 3.449,
+          "max_out_deg": 21,
+          "n_interior_bottleneck_ge10pct": 3,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3449,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 10,
+              "path_share": 0.123,
+              "depth": 2
+            },
+            {
+              "state_id": 55,
+              "path_share": 0.1176,
+              "depth": 1
+            },
+            {
+              "state_id": 16,
+              "path_share": 0.1043,
+              "depth": 1
+            },
+            {
+              "state_id": 54,
+              "path_share": 0.0963,
+              "depth": 2
+            },
+            {
+              "state_id": 15,
+              "path_share": 0.0882,
+              "depth": 2
+            }
+          ],
+          "exact_hist_match": true
+        }
+      }
+    },
+    "1C_CDFolios_ZLPaleo": {
+      "n_target_types": 489,
+      "total_chars": 1970,
+      "mean_word_len": 4.029,
+      "length_histogram": {
+        "1": 9,
+        "2": 37,
+        "3": 115,
+        "4": 160,
+        "5": 116,
+        "6": 42,
+        "7": 10
+      },
+      "target_dfa_states": 127,
+      "natlang_5_mean_states": 246.0,
+      "alphabetic_4_mean_states": 270.25,
+      "ratio_alphabetic4_over_target": 2.128,
+      "ratio_pinyin_over_target": 1.173,
+      "target_mdl_b_per_type": 12.73,
+      "natlang_5_mean_mdl": 18.85,
+      "systems": {
+        "MS408_CDFolios_ZLPaleo": {
+          "n_types": 489,
+          "total_chars": 1970,
+          "avg_len": 4.029,
+          "alphabet_size": 26,
+          "trie_states": 853,
+          "trie_edges": 852,
+          "min_dfa_states": 127,
+          "min_dfa_edges": 470,
+          "avg_branching": 3.73,
+          "trie_to_dfa_compression": 6.717,
+          "chars_per_dfa_state": 15.512,
+          "mdl_total_bits": 6224.8,
+          "mdl_bits_per_type": 12.73,
+          "mdl_bits_per_char": 3.16,
+          "raw_bits_per_char": 4.7,
+          "mdl_ratio_vs_raw": 0.672,
+          "trie_fwd_nodes": 853,
+          "trie_rev_nodes": 577,
+          "prefix_merge_savings": 0.5675,
+          "suffix_merge_savings": 0.7076,
+          "suffix_to_prefix_merge_ratio": 1.2469,
+          "width_by_depth": [
+            1,
+            20,
+            57,
+            40,
+            8,
+            1
+          ],
+          "peak_width": 57,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 3.73,
+          "max_in_deg": 151,
+          "mean_out_deg_nonterminal": 3.73,
+          "max_out_deg": 20,
+          "n_interior_bottleneck_ge10pct": 7,
+          "n_interior_bottleneck_ge20pct": 1,
+          "top3_interior_path_share_sum": 0.5685,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 2,
+              "path_share": 0.2393,
+              "depth": 1
+            },
+            {
+              "state_id": 80,
+              "path_share": 0.1861,
+              "depth": 1
+            },
+            {
+              "state_id": 125,
+              "path_share": 0.1431,
+              "depth": 1
+            },
+            {
+              "state_id": 59,
+              "path_share": 0.1411,
+              "depth": 1
+            },
+            {
+              "state_id": 58,
+              "path_share": 0.1411,
+              "depth": 2
+            }
+          ]
+        },
+        "Ctrl_CharShuffled": {
+          "n_types": 489,
+          "total_chars": 1970,
+          "avg_len": 4.029,
+          "alphabet_size": 26,
+          "trie_states": 1151,
+          "trie_edges": 1150,
+          "min_dfa_states": 373,
+          "min_dfa_edges": 796,
+          "avg_branching": 2.14,
+          "trie_to_dfa_compression": 3.086,
+          "chars_per_dfa_state": 5.282,
+          "mdl_total_bits": 12688.4,
+          "mdl_bits_per_type": 25.95,
+          "mdl_bits_per_char": 6.441,
+          "raw_bits_per_char": 4.7,
+          "mdl_ratio_vs_raw": 1.37,
+          "trie_fwd_nodes": 1151,
+          "trie_rev_nodes": 1146,
+          "prefix_merge_savings": 0.4162,
+          "suffix_merge_savings": 0.4188,
+          "suffix_to_prefix_merge_ratio": 1.0061,
+          "width_by_depth": [
+            1,
+            24,
+            159,
+            149,
+            34,
+            6
+          ],
+          "peak_width": 159,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.14,
+          "max_in_deg": 135,
+          "mean_out_deg_nonterminal": 2.14,
+          "max_out_deg": 24,
+          "n_interior_bottleneck_ge10pct": 3,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3885,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 48,
+              "path_share": 0.1391,
+              "depth": 1
+            },
+            {
+              "state_id": 167,
+              "path_share": 0.1329,
+              "depth": 1
+            },
+            {
+              "state_id": 3,
+              "path_share": 0.1166,
+              "depth": 2
+            },
+            {
+              "state_id": 27,
+              "path_share": 0.092,
+              "depth": 2
+            },
+            {
+              "state_id": 235,
+              "path_share": 0.0838,
+              "depth": 1
+            }
+          ]
+        },
+        "UD_Latin_Medieval": {
+          "n_types": 448,
+          "total_chars": 1862,
+          "avg_len": 4.156,
+          "alphabet_size": 20,
+          "trie_states": 831,
+          "trie_edges": 830,
+          "min_dfa_states": 258,
+          "min_dfa_edges": 592,
+          "avg_branching": 2.304,
+          "trie_to_dfa_compression": 3.221,
+          "chars_per_dfa_state": 7.217,
+          "mdl_total_bits": 8692.4,
+          "mdl_bits_per_type": 19.4,
+          "mdl_bits_per_char": 4.668,
+          "raw_bits_per_char": 4.322,
+          "mdl_ratio_vs_raw": 1.08,
+          "trie_fwd_nodes": 831,
+          "trie_rev_nodes": 947,
+          "prefix_merge_savings": 0.5542,
+          "suffix_merge_savings": 0.4919,
+          "suffix_to_prefix_merge_ratio": 0.8876,
+          "width_by_depth": [
+            1,
+            20,
+            95,
+            106,
+            29,
+            6,
+            1
+          ],
+          "peak_width": 106,
+          "peak_depth": 3,
+          "mean_in_deg_nonstart": 2.304,
+          "max_in_deg": 150,
+          "mean_out_deg_nonterminal": 2.304,
+          "max_out_deg": 20,
+          "n_interior_bottleneck_ge10pct": 1,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.2991,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 256,
+              "path_share": 0.1138,
+              "depth": 1
+            },
+            {
+              "state_id": 160,
+              "path_share": 0.0938,
+              "depth": 1
+            },
+            {
+              "state_id": 60,
+              "path_share": 0.0915,
+              "depth": 1
+            },
+            {
+              "state_id": 199,
+              "path_share": 0.0781,
+              "depth": 1
+            },
+            {
+              "state_id": 24,
+              "path_share": 0.0714,
+              "depth": 1
+            }
+          ],
+          "exact_hist_match": false
+        },
+        "UD_Old_Italian": {
+          "n_types": 488,
+          "total_chars": 1969,
+          "avg_len": 4.035,
+          "alphabet_size": 27,
+          "trie_states": 908,
+          "trie_edges": 907,
+          "min_dfa_states": 259,
+          "min_dfa_edges": 635,
+          "avg_branching": 2.461,
+          "trie_to_dfa_compression": 3.506,
+          "chars_per_dfa_state": 7.602,
+          "mdl_total_bits": 9614.1,
+          "mdl_bits_per_type": 19.7,
+          "mdl_bits_per_char": 4.883,
+          "raw_bits_per_char": 4.755,
+          "mdl_ratio_vs_raw": 1.027,
+          "trie_fwd_nodes": 908,
+          "trie_rev_nodes": 940,
+          "prefix_merge_savings": 0.5394,
+          "suffix_merge_savings": 0.5231,
+          "suffix_to_prefix_merge_ratio": 0.9699,
+          "width_by_depth": [
+            1,
+            21,
+            95,
+            105,
+            32,
+            4,
+            1
+          ],
+          "peak_width": 105,
+          "peak_depth": 3,
+          "mean_in_deg_nonstart": 2.461,
+          "max_in_deg": 179,
+          "mean_out_deg_nonterminal": 2.461,
+          "max_out_deg": 21,
+          "n_interior_bottleneck_ge10pct": 1,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.2951,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 20,
+              "path_share": 0.1127,
+              "depth": 2
+            },
+            {
+              "state_id": 33,
+              "path_share": 0.0963,
+              "depth": 1
+            },
+            {
+              "state_id": 110,
+              "path_share": 0.0861,
+              "depth": 1
+            },
+            {
+              "state_id": 73,
+              "path_share": 0.084,
+              "depth": 1
+            },
+            {
+              "state_id": 10,
+              "path_share": 0.082,
+              "depth": 3
+            }
+          ],
+          "exact_hist_match": false
+        },
+        "UD_German": {
+          "n_types": 489,
+          "total_chars": 1970,
+          "avg_len": 4.029,
+          "alphabet_size": 30,
+          "trie_states": 980,
+          "trie_edges": 979,
+          "min_dfa_states": 293,
+          "min_dfa_edges": 659,
+          "avg_branching": 2.257,
+          "trie_to_dfa_compression": 3.345,
+          "chars_per_dfa_state": 6.724,
+          "mdl_total_bits": 10378.6,
+          "mdl_bits_per_type": 21.22,
+          "mdl_bits_per_char": 5.268,
+          "raw_bits_per_char": 4.907,
+          "mdl_ratio_vs_raw": 1.074,
+          "trie_fwd_nodes": 980,
+          "trie_rev_nodes": 1014,
+          "prefix_merge_savings": 0.503,
+          "suffix_merge_savings": 0.4858,
+          "suffix_to_prefix_merge_ratio": 0.9657,
+          "width_by_depth": [
+            1,
+            25,
+            133,
+            110,
+            20,
+            4
+          ],
+          "peak_width": 133,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.257,
+          "max_in_deg": 133,
+          "mean_out_deg_nonterminal": 2.257,
+          "max_out_deg": 25,
+          "n_interior_bottleneck_ge10pct": 1,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.2658,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 111,
+              "path_share": 0.1002,
+              "depth": 1
+            },
+            {
+              "state_id": 259,
+              "path_share": 0.0879,
+              "depth": 1
+            },
+            {
+              "state_id": 19,
+              "path_share": 0.0777,
+              "depth": 3
+            },
+            {
+              "state_id": 51,
+              "path_share": 0.0736,
+              "depth": 1
+            },
+            {
+              "state_id": 17,
+              "path_share": 0.0675,
+              "depth": 2
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "UD_Finnish": {
+          "n_types": 489,
+          "total_chars": 1970,
+          "avg_len": 4.029,
+          "alphabet_size": 26,
+          "trie_states": 958,
+          "trie_edges": 957,
+          "min_dfa_states": 271,
+          "min_dfa_edges": 661,
+          "avg_branching": 2.448,
+          "trie_to_dfa_compression": 3.535,
+          "chars_per_dfa_state": 7.269,
+          "mdl_total_bits": 10008.9,
+          "mdl_bits_per_type": 20.47,
+          "mdl_bits_per_char": 5.081,
+          "raw_bits_per_char": 4.7,
+          "mdl_ratio_vs_raw": 1.081,
+          "trie_fwd_nodes": 958,
+          "trie_rev_nodes": 1020,
+          "prefix_merge_savings": 0.5142,
+          "suffix_merge_savings": 0.4827,
+          "suffix_to_prefix_merge_ratio": 0.9388,
+          "width_by_depth": [
+            1,
+            22,
+            109,
+            109,
+            29,
+            1
+          ],
+          "peak_width": 109,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 2.448,
+          "max_in_deg": 158,
+          "mean_out_deg_nonterminal": 2.448,
+          "max_out_deg": 25,
+          "n_interior_bottleneck_ge10pct": 3,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.3231,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 11,
+              "path_share": 0.1125,
+              "depth": 2
+            },
+            {
+              "state_id": 81,
+              "path_share": 0.1104,
+              "depth": 1
+            },
+            {
+              "state_id": 143,
+              "path_share": 0.1002,
+              "depth": 1
+            },
+            {
+              "state_id": 172,
+              "path_share": 0.092,
+              "depth": 1
+            },
+            {
+              "state_id": 17,
+              "path_share": 0.0879,
+              "depth": 3
+            }
+          ],
+          "exact_hist_match": true
+        },
+        "ZH_Bencao_Pinyin_1to2Char": {
+          "n_types": 489,
+          "total_chars": 1970,
+          "avg_len": 4.029,
+          "alphabet_size": 23,
+          "trie_states": 852,
+          "trie_edges": 851,
+          "min_dfa_states": 149,
+          "min_dfa_edges": 489,
+          "avg_branching": 3.304,
+          "trie_to_dfa_compression": 5.718,
+          "chars_per_dfa_state": 13.221,
+          "mdl_total_bits": 6574.4,
+          "mdl_bits_per_type": 13.44,
+          "mdl_bits_per_char": 3.337,
+          "raw_bits_per_char": 4.524,
+          "mdl_ratio_vs_raw": 0.738,
+          "trie_fwd_nodes": 852,
+          "trie_rev_nodes": 808,
+          "prefix_merge_savings": 0.568,
+          "suffix_merge_savings": 0.5904,
+          "suffix_to_prefix_merge_ratio": 1.0393,
+          "width_by_depth": [
+            1,
+            21,
+            65,
+            47,
+            15
+          ],
+          "peak_width": 65,
+          "peak_depth": 2,
+          "mean_in_deg_nonstart": 3.304,
+          "max_in_deg": 95,
+          "mean_out_deg_nonterminal": 3.304,
+          "max_out_deg": 21,
+          "n_interior_bottleneck_ge10pct": 6,
+          "n_interior_bottleneck_ge20pct": 0,
+          "top3_interior_path_share_sum": 0.4274,
+          "top5_interior_bottlenecks": [
+            {
+              "state_id": 3,
+              "path_share": 0.1595,
+              "depth": 2
+            },
+            {
+              "state_id": 77,
+              "path_share": 0.1391,
+              "depth": 1
+            },
+            {
+              "state_id": 29,
+              "path_share": 0.1288,
+              "depth": 1
+            },
+            {
+              "state_id": 76,
+              "path_share": 0.1227,
+              "depth": 2
+            },
+            {
+              "state_id": 12,
+              "path_share": 0.1186,
+              "depth": 2
+            }
+          ],
+          "exact_hist_match": true
+        }
+      }
+    }
+  },
+  "summary": {
+    "eva_q20_states": 119,
+    "eva_q20_alphabetic4_ratio": 2.718,
+    "paleo_1glyph_q20_n_types": 332,
+    "paleo_1glyph_q20_fge5_n_types": 332,
+    "paleo_1glyph_q20_states": 104,
+    "paleo_1glyph_q20_mean_len": 4.256,
+    "paleo_1glyph_alphabetic4_ratio": 2.219,
+    "paleo_1glyph_pinyin_ratio": 1.25,
+    "paleo_1glyph_survives_confound": true,
+    "fg_q20_n_types": 302,
+    "fg_q20_states": 91,
+    "fg_q20_alphabetic4_ratio": 2.146,
+    "fg_survives_confound": true,
+    "cd_n_types": 374,
+    "cd_states": 88,
+    "cd_alphabetic4_ratio": 1.866,
+    "cd_survives_confound": true,
+    "verdict": "CONFOUND_REFUTED_COMPRESSION_IS_PALEOGRAPHIC_AND_TRANSCRIPTION_INVARIANT"
+  },
+  "historical_plaintext_words_claimed": 0
+}

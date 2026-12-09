@@ -1,0 +1,940 @@
+{
+  "experiment": "Exp1122",
+  "title": "Real Non-Linguistic Notation/Code & Official External Generators (Timm-Schinner, Greshko Naibbe) on Minimal DFA (Raw + Paleo 1-Glyph) & Core-vs-Hapax h2 Cliff",
+  "provenance_audit_missing_raw_files": {
+    "Real_Nottingham_ABC_Music": {
+      "raw_file_on_disk": false,
+      "summary_only_source": "data/ms408_colab_gpu_v710_phase8_suite.json",
+      "sha256_16": "63bf6e94fcdf6f1d",
+      "n_chars": 50000,
+      "exp157_bpc": 2.0059,
+      "exp157_eff_rank": 20.602
+    },
+    "Real_SMILES_Chemical_Notation": {
+      "raw_file_on_disk": false,
+      "summary_only_source": "data/ms408_colab_gpu_v710_phase8_suite.json",
+      "sha256_16": "9b69e8e7d54c73fc",
+      "n_chars": 21821,
+      "exp157_bpc": 1.9674,
+      "exp157_eff_rank": 11.598
+    }
+  },
+  "part1a_raw_eva_hist_minimal_dfa": {
+    "MS408_StarsQ20_Real": {
+      "n_types": 332,
+      "total_chars": 1662,
+      "avg_len": 5.006,
+      "alphabet_size": 18,
+      "trie_states": 671,
+      "trie_edges": 670,
+      "min_dfa_states": 119,
+      "min_dfa_edges": 332,
+      "avg_branching": 2.814,
+      "trie_to_dfa_compression": 5.639,
+      "chars_per_dfa_state": 13.966,
+      "mdl_total_bits": 4298.0,
+      "mdl_bits_per_type": 12.95,
+      "mdl_bits_per_char": 2.586,
+      "raw_bits_per_char": 4.17,
+      "mdl_ratio_vs_raw": 0.62,
+      "trie_fwd_nodes": 671,
+      "trie_rev_nodes": 504,
+      "prefix_merge_savings": 0.5969,
+      "suffix_merge_savings": 0.6974,
+      "suffix_to_prefix_merge_ratio": 1.1683,
+      "width_by_depth": [
+        1,
+        12,
+        35,
+        36,
+        27,
+        6,
+        2
+      ],
+      "peak_width": 36,
+      "peak_depth": 3,
+      "mean_in_deg_nonstart": 2.814,
+      "max_in_deg": 96,
+      "mean_out_deg_nonterminal": 2.814,
+      "max_out_deg": 12,
+      "n_interior_bottleneck_ge10pct": 9,
+      "n_interior_bottleneck_ge20pct": 2,
+      "top3_interior_path_share_sum": 0.6235,
+      "top5_interior_bottlenecks": [
+        {
+          "state_id": 1,
+          "path_share": 0.2289,
+          "depth": 2
+        },
+        {
+          "state_id": 86,
+          "path_share": 0.2199,
+          "depth": 1
+        },
+        {
+          "state_id": 62,
+          "path_share": 0.1747,
+          "depth": 1
+        },
+        {
+          "state_id": 61,
+          "path_share": 0.1747,
+          "depth": 2
+        },
+        {
+          "state_id": 111,
+          "path_share": 0.1717,
+          "depth": 1
+        }
+      ],
+      "source_class": "MS408_GroundTruth",
+      "exact_hist_match": true,
+      "total_corpus_tokens": 10291
+    },
+    "ExtGen_TimmSchinner_Official": {
+      "n_types": 329,
+      "total_chars": 1659,
+      "avg_len": 5.043,
+      "alphabet_size": 18,
+      "trie_states": 652,
+      "trie_edges": 651,
+      "min_dfa_states": 158,
+      "min_dfa_edges": 371,
+      "avg_branching": 2.363,
+      "trie_to_dfa_compression": 4.127,
+      "chars_per_dfa_state": 10.5,
+      "mdl_total_bits": 5085.9,
+      "mdl_bits_per_type": 15.46,
+      "mdl_bits_per_char": 3.066,
+      "raw_bits_per_char": 4.17,
+      "mdl_ratio_vs_raw": 0.735,
+      "trie_fwd_nodes": 652,
+      "trie_rev_nodes": 576,
+      "prefix_merge_savings": 0.6076,
+      "suffix_merge_savings": 0.6534,
+      "suffix_to_prefix_merge_ratio": 1.0754,
+      "width_by_depth": [
+        1,
+        12,
+        38,
+        48,
+        32,
+        18,
+        8,
+        1
+      ],
+      "peak_width": 48,
+      "peak_depth": 3,
+      "mean_in_deg_nonstart": 2.363,
+      "max_in_deg": 83,
+      "mean_out_deg_nonterminal": 2.363,
+      "max_out_deg": 12,
+      "n_interior_bottleneck_ge10pct": 6,
+      "n_interior_bottleneck_ge20pct": 2,
+      "top3_interior_path_share_sum": 0.693,
+      "top5_interior_bottlenecks": [
+        {
+          "state_id": 135,
+          "path_share": 0.2705,
+          "depth": 1
+        },
+        {
+          "state_id": 134,
+          "path_share": 0.2644,
+          "depth": 2
+        },
+        {
+          "state_id": 156,
+          "path_share": 0.1581,
+          "depth": 1
+        },
+        {
+          "state_id": 77,
+          "path_share": 0.155,
+          "depth": 1
+        },
+        {
+          "state_id": 17,
+          "path_share": 0.1155,
+          "depth": 3
+        }
+      ],
+      "source_class": "External_Generator",
+      "exact_hist_match": false,
+      "total_corpus_tokens": 10832
+    },
+    "ExtGen_Greshko_Naibbe_Pliny": {
+      "n_types": 328,
+      "total_chars": 1658,
+      "avg_len": 5.055,
+      "alphabet_size": 18,
+      "trie_states": 728,
+      "trie_edges": 727,
+      "min_dfa_states": 156,
+      "min_dfa_edges": 410,
+      "avg_branching": 2.645,
+      "trie_to_dfa_compression": 4.667,
+      "chars_per_dfa_state": 10.628,
+      "mdl_total_bits": 5515.4,
+      "mdl_bits_per_type": 16.82,
+      "mdl_bits_per_char": 3.327,
+      "raw_bits_per_char": 4.17,
+      "mdl_ratio_vs_raw": 0.798,
+      "trie_fwd_nodes": 728,
+      "trie_rev_nodes": 542,
+      "prefix_merge_savings": 0.5615,
+      "suffix_merge_savings": 0.6737,
+      "suffix_to_prefix_merge_ratio": 1.1998,
+      "width_by_depth": [
+        1,
+        13,
+        46,
+        51,
+        26,
+        17,
+        2
+      ],
+      "peak_width": 51,
+      "peak_depth": 3,
+      "mean_in_deg_nonstart": 2.645,
+      "max_in_deg": 119,
+      "mean_out_deg_nonterminal": 2.645,
+      "max_out_deg": 13,
+      "n_interior_bottleneck_ge10pct": 6,
+      "n_interior_bottleneck_ge20pct": 2,
+      "top3_interior_path_share_sum": 0.6951,
+      "top5_interior_bottlenecks": [
+        {
+          "state_id": 102,
+          "path_share": 0.2835,
+          "depth": 1
+        },
+        {
+          "state_id": 1,
+          "path_share": 0.2774,
+          "depth": 2
+        },
+        {
+          "state_id": 73,
+          "path_share": 0.1341,
+          "depth": 1
+        },
+        {
+          "state_id": 72,
+          "path_share": 0.1341,
+          "depth": 2
+        },
+        {
+          "state_id": 6,
+          "path_share": 0.1067,
+          "depth": 4
+        }
+      ],
+      "source_class": "External_Generator",
+      "exact_hist_match": false,
+      "total_corpus_tokens": 33750
+    },
+    "Real_Python_Code_Notation": {
+      "n_types": 332,
+      "total_chars": 1662,
+      "avg_len": 5.006,
+      "alphabet_size": 26,
+      "trie_states": 1035,
+      "trie_edges": 1034,
+      "min_dfa_states": 404,
+      "min_dfa_edges": 684,
+      "avg_branching": 1.697,
+      "trie_to_dfa_compression": 2.562,
+      "chars_per_dfa_state": 4.114,
+      "mdl_total_bits": 11462.3,
+      "mdl_bits_per_type": 34.52,
+      "mdl_bits_per_char": 6.897,
+      "raw_bits_per_char": 4.7,
+      "mdl_ratio_vs_raw": 1.467,
+      "trie_fwd_nodes": 1035,
+      "trie_rev_nodes": 1049,
+      "prefix_merge_savings": 0.3779,
+      "suffix_merge_savings": 0.3694,
+      "suffix_to_prefix_merge_ratio": 0.9777,
+      "width_by_depth": [
+        1,
+        24,
+        121,
+        152,
+        78,
+        23,
+        5
+      ],
+      "peak_width": 152,
+      "peak_depth": 3,
+      "mean_in_deg_nonstart": 1.697,
+      "max_in_deg": 59,
+      "mean_out_deg_nonterminal": 1.697,
+      "max_out_deg": 24,
+      "n_interior_bottleneck_ge10pct": 4,
+      "n_interior_bottleneck_ge20pct": 0,
+      "top3_interior_path_share_sum": 0.3705,
+      "top5_interior_bottlenecks": [
+        {
+          "state_id": 11,
+          "path_share": 0.1325,
+          "depth": 2
+        },
+        {
+          "state_id": 119,
+          "path_share": 0.1235,
+          "depth": 1
+        },
+        {
+          "state_id": 43,
+          "path_share": 0.1145,
+          "depth": 2
+        },
+        {
+          "state_id": 21,
+          "path_share": 0.1084,
+          "depth": 2
+        },
+        {
+          "state_id": 363,
+          "path_share": 0.0994,
+          "depth": 1
+        }
+      ],
+      "source_class": "Real_NonLing_Notation",
+      "exact_hist_match": true,
+      "total_corpus_tokens": 27774
+    },
+    "Real_Unihan_Phonetic_Notation": {
+      "n_types": 332,
+      "total_chars": 1662,
+      "avg_len": 5.006,
+      "alphabet_size": 36,
+      "trie_states": 1074,
+      "trie_edges": 1073,
+      "min_dfa_states": 398,
+      "min_dfa_edges": 692,
+      "avg_branching": 1.743,
+      "trie_to_dfa_compression": 2.698,
+      "chars_per_dfa_state": 4.176,
+      "mdl_total_bits": 12025.5,
+      "mdl_bits_per_type": 36.22,
+      "mdl_bits_per_char": 7.236,
+      "raw_bits_per_char": 5.17,
+      "mdl_ratio_vs_raw": 1.4,
+      "trie_fwd_nodes": 1074,
+      "trie_rev_nodes": 1022,
+      "prefix_merge_savings": 0.3544,
+      "suffix_merge_savings": 0.3857,
+      "suffix_to_prefix_merge_ratio": 1.0883,
+      "width_by_depth": [
+        1,
+        28,
+        124,
+        151,
+        69,
+        22,
+        3
+      ],
+      "peak_width": 151,
+      "peak_depth": 3,
+      "mean_in_deg_nonstart": 1.743,
+      "max_in_deg": 54,
+      "mean_out_deg_nonterminal": 1.743,
+      "max_out_deg": 28,
+      "n_interior_bottleneck_ge10pct": 2,
+      "n_interior_bottleneck_ge20pct": 0,
+      "top3_interior_path_share_sum": 0.3675,
+      "top5_interior_bottlenecks": [
+        {
+          "state_id": 31,
+          "path_share": 0.1446,
+          "depth": 3
+        },
+        {
+          "state_id": 133,
+          "path_share": 0.1235,
+          "depth": 1
+        },
+        {
+          "state_id": 352,
+          "path_share": 0.0994,
+          "depth": 1
+        },
+        {
+          "state_id": 24,
+          "path_share": 0.0934,
+          "depth": 2
+        },
+        {
+          "state_id": 29,
+          "path_share": 0.0843,
+          "depth": 2
+        }
+      ],
+      "source_class": "Real_NonLing_Notation",
+      "exact_hist_match": true,
+      "total_corpus_tokens": 80003
+    },
+    "Real_LaTeX_Markup_Notation": {
+      "n_types": 332,
+      "total_chars": 1662,
+      "avg_len": 5.006,
+      "alphabet_size": 26,
+      "trie_states": 1037,
+      "trie_edges": 1036,
+      "min_dfa_states": 426,
+      "min_dfa_edges": 707,
+      "avg_branching": 1.664,
+      "trie_to_dfa_compression": 2.434,
+      "chars_per_dfa_state": 3.901,
+      "mdl_total_bits": 11950.2,
+      "mdl_bits_per_type": 35.99,
+      "mdl_bits_per_char": 7.19,
+      "raw_bits_per_char": 4.7,
+      "mdl_ratio_vs_raw": 1.53,
+      "trie_fwd_nodes": 1037,
+      "trie_rev_nodes": 1091,
+      "prefix_merge_savings": 0.3767,
+      "suffix_merge_savings": 0.3442,
+      "suffix_to_prefix_merge_ratio": 0.9137,
+      "width_by_depth": [
+        1,
+        25,
+        126,
+        168,
+        78,
+        25,
+        3
+      ],
+      "peak_width": 168,
+      "peak_depth": 3,
+      "mean_in_deg_nonstart": 1.664,
+      "max_in_deg": 61,
+      "mean_out_deg_nonterminal": 1.664,
+      "max_out_deg": 25,
+      "n_interior_bottleneck_ge10pct": 2,
+      "n_interior_bottleneck_ge20pct": 0,
+      "top3_interior_path_share_sum": 0.3253,
+      "top5_interior_bottlenecks": [
+        {
+          "state_id": 1,
+          "path_share": 0.1145,
+          "depth": 2
+        },
+        {
+          "state_id": 17,
+          "path_share": 0.1145,
+          "depth": 4
+        },
+        {
+          "state_id": 122,
+          "path_share": 0.0964,
+          "depth": 1
+        },
+        {
+          "state_id": 375,
+          "path_share": 0.0873,
+          "depth": 1
+        },
+        {
+          "state_id": 59,
+          "path_share": 0.0843,
+          "depth": 3
+        }
+      ],
+      "source_class": "Real_NonLing_Notation",
+      "exact_hist_match": true,
+      "total_corpus_tokens": 7303
+    },
+    "Synth_Alfonsine_Ephemeris": {
+      "n_types": 198,
+      "total_chars": 987,
+      "avg_len": 4.985,
+      "alphabet_size": 23,
+      "trie_states": 414,
+      "trie_edges": 413,
+      "min_dfa_states": 124,
+      "min_dfa_edges": 297,
+      "avg_branching": 2.415,
+      "trie_to_dfa_compression": 3.339,
+      "chars_per_dfa_state": 7.96,
+      "mdl_total_bits": 4101.4,
+      "mdl_bits_per_type": 20.71,
+      "mdl_bits_per_char": 4.155,
+      "raw_bits_per_char": 4.524,
+      "mdl_ratio_vs_raw": 0.919,
+      "trie_fwd_nodes": 414,
+      "trie_rev_nodes": 649,
+      "prefix_merge_savings": 0.5816,
+      "suffix_merge_savings": 0.3435,
+      "suffix_to_prefix_merge_ratio": 0.5906,
+      "width_by_depth": [
+        1,
+        14,
+        29,
+        20,
+        41,
+        19
+      ],
+      "peak_width": 41,
+      "peak_depth": 4,
+      "mean_in_deg_nonstart": 2.415,
+      "max_in_deg": 70,
+      "mean_out_deg_nonterminal": 2.415,
+      "max_out_deg": 14,
+      "n_interior_bottleneck_ge10pct": 6,
+      "n_interior_bottleneck_ge20pct": 0,
+      "top3_interior_path_share_sum": 0.4697,
+      "top5_interior_bottlenecks": [
+        {
+          "state_id": 55,
+          "path_share": 0.1869,
+          "depth": 1
+        },
+        {
+          "state_id": 24,
+          "path_share": 0.1465,
+          "depth": 1
+        },
+        {
+          "state_id": 2,
+          "path_share": 0.1364,
+          "depth": 4
+        },
+        {
+          "state_id": 83,
+          "path_share": 0.1313,
+          "depth": 1
+        },
+        {
+          "state_id": 99,
+          "path_share": 0.1263,
+          "depth": 1
+        }
+      ],
+      "source_class": "Synthetic_Notation",
+      "exact_hist_match": false,
+      "total_corpus_tokens": 25000
+    }
+  },
+  "part1b_paleo_1glyph_hist_minimal_dfa": {
+    "MS408_Q20_Paleo1Glyph": {
+      "n_types": 332,
+      "total_chars": 1413,
+      "avg_len": 4.256,
+      "alphabet_size": 22,
+      "trie_states": 617,
+      "trie_edges": 616,
+      "min_dfa_states": 104,
+      "min_dfa_edges": 329,
+      "avg_branching": 3.194,
+      "trie_to_dfa_compression": 5.933,
+      "chars_per_dfa_state": 13.587,
+      "mdl_total_bits": 4246.0,
+      "mdl_bits_per_type": 12.79,
+      "mdl_bits_per_char": 3.005,
+      "raw_bits_per_char": 4.459,
+      "mdl_ratio_vs_raw": 0.674,
+      "trie_fwd_nodes": 617,
+      "trie_rev_nodes": 442,
+      "prefix_merge_savings": 0.564,
+      "suffix_merge_savings": 0.6879,
+      "suffix_to_prefix_merge_ratio": 1.2196,
+      "width_by_depth": [
+        1,
+        13,
+        47,
+        33,
+        8,
+        2
+      ],
+      "peak_width": 47,
+      "peak_depth": 2,
+      "mean_in_deg_nonstart": 3.194,
+      "max_in_deg": 98,
+      "mean_out_deg_nonterminal": 3.194,
+      "max_out_deg": 13,
+      "n_interior_bottleneck_ge10pct": 7,
+      "n_interior_bottleneck_ge20pct": 2,
+      "top3_interior_path_share_sum": 0.6235,
+      "top5_interior_bottlenecks": [
+        {
+          "state_id": 3,
+          "path_share": 0.2289,
+          "depth": 2
+        },
+        {
+          "state_id": 67,
+          "path_share": 0.2199,
+          "depth": 1
+        },
+        {
+          "state_id": 43,
+          "path_share": 0.1747,
+          "depth": 1
+        },
+        {
+          "state_id": 42,
+          "path_share": 0.1747,
+          "depth": 2
+        },
+        {
+          "state_id": 102,
+          "path_share": 0.1717,
+          "depth": 1
+        }
+      ],
+      "source_class": "MS408_GroundTruth",
+      "exact_hist_match": true
+    },
+    "ExtGen_TimmSchinner_Paleo1G": {
+      "n_types": 329,
+      "total_chars": 1410,
+      "avg_len": 4.286,
+      "alphabet_size": 20,
+      "trie_states": 606,
+      "trie_edges": 605,
+      "min_dfa_states": 131,
+      "min_dfa_edges": 352,
+      "avg_branching": 2.708,
+      "trie_to_dfa_compression": 4.626,
+      "chars_per_dfa_state": 10.763,
+      "mdl_total_bits": 4703.5,
+      "mdl_bits_per_type": 14.3,
+      "mdl_bits_per_char": 3.336,
+      "raw_bits_per_char": 4.322,
+      "mdl_ratio_vs_raw": 0.772,
+      "trie_fwd_nodes": 606,
+      "trie_rev_nodes": 470,
+      "prefix_merge_savings": 0.5709,
+      "suffix_merge_savings": 0.6674,
+      "suffix_to_prefix_merge_ratio": 1.1689,
+      "width_by_depth": [
+        1,
+        14,
+        46,
+        46,
+        19,
+        5
+      ],
+      "peak_width": 46,
+      "peak_depth": 2,
+      "mean_in_deg_nonstart": 2.708,
+      "max_in_deg": 75,
+      "mean_out_deg_nonterminal": 2.708,
+      "max_out_deg": 14,
+      "n_interior_bottleneck_ge10pct": 4,
+      "n_interior_bottleneck_ge20pct": 1,
+      "top3_interior_path_share_sum": 0.5866,
+      "top5_interior_bottlenecks": [
+        {
+          "state_id": 129,
+          "path_share": 0.2432,
+          "depth": 1
+        },
+        {
+          "state_id": 58,
+          "path_share": 0.1824,
+          "depth": 1
+        },
+        {
+          "state_id": 88,
+          "path_share": 0.1611,
+          "depth": 1
+        },
+        {
+          "state_id": 14,
+          "path_share": 0.1216,
+          "depth": 2
+        },
+        {
+          "state_id": 5,
+          "path_share": 0.0973,
+          "depth": 2
+        }
+      ],
+      "source_class": "External_Generator",
+      "exact_hist_match": false
+    },
+    "ExtGen_Naibbe_Pliny_Paleo1G": {
+      "n_types": 328,
+      "total_chars": 1409,
+      "avg_len": 4.296,
+      "alphabet_size": 22,
+      "trie_states": 665,
+      "trie_edges": 664,
+      "min_dfa_states": 123,
+      "min_dfa_edges": 387,
+      "avg_branching": 3.172,
+      "trie_to_dfa_compression": 5.407,
+      "chars_per_dfa_state": 11.455,
+      "mdl_total_bits": 5092.0,
+      "mdl_bits_per_type": 15.52,
+      "mdl_bits_per_char": 3.614,
+      "raw_bits_per_char": 4.459,
+      "mdl_ratio_vs_raw": 0.81,
+      "trie_fwd_nodes": 665,
+      "trie_rev_nodes": 486,
+      "prefix_merge_savings": 0.5287,
+      "suffix_merge_savings": 0.6558,
+      "suffix_to_prefix_merge_ratio": 1.2403,
+      "width_by_depth": [
+        1,
+        16,
+        58,
+        32,
+        13,
+        3
+      ],
+      "peak_width": 58,
+      "peak_depth": 2,
+      "mean_in_deg_nonstart": 3.172,
+      "max_in_deg": 112,
+      "mean_out_deg_nonterminal": 3.172,
+      "max_out_deg": 16,
+      "n_interior_bottleneck_ge10pct": 5,
+      "n_interior_bottleneck_ge20pct": 2,
+      "top3_interior_path_share_sum": 0.6829,
+      "top5_interior_bottlenecks": [
+        {
+          "state_id": 68,
+          "path_share": 0.2774,
+          "depth": 1
+        },
+        {
+          "state_id": 1,
+          "path_share": 0.2622,
+          "depth": 2
+        },
+        {
+          "state_id": 43,
+          "path_share": 0.1433,
+          "depth": 1
+        },
+        {
+          "state_id": 42,
+          "path_share": 0.1433,
+          "depth": 2
+        },
+        {
+          "state_id": 6,
+          "path_share": 0.1372,
+          "depth": 3
+        }
+      ],
+      "source_class": "External_Generator",
+      "exact_hist_match": false
+    }
+  },
+  "part2_w10291_core_vs_hapax_h2_cliff": {
+    "MS408_StarsQ20_Real": {
+      "source_class": "MS408_GroundTruth",
+      "n_tokens_eval": 10291,
+      "h2_all": 1.765,
+      "h2_core": 1.392,
+      "h2_hapax": 2.191,
+      "raw_gap_hapax_minus_core": 0.799,
+      "lm_h2_core": 0.917,
+      "lm_h2_hapax": 2.022,
+      "lm_gap": 1.105,
+      "gs_core": 1.471,
+      "gs_hapax": 2.341,
+      "gs_gap": 0.87,
+      "hapax_core3gram_closure_pct": 81.02,
+      "hapax_type_pct": 68.64,
+      "heaps_beta": 0.7975,
+      "n_novel_core3grams": 837
+    },
+    "MS408_Q20_Paleo1Glyph": {
+      "source_class": "MS408_GroundTruth_Paleo",
+      "n_tokens_eval": 10291,
+      "h2_all": 1.985,
+      "h2_core": 1.558,
+      "h2_hapax": 2.441,
+      "raw_gap_hapax_minus_core": 0.883,
+      "lm_h2_core": 0.956,
+      "lm_h2_hapax": 2.17,
+      "lm_gap": 1.214,
+      "gs_core": 1.658,
+      "gs_hapax": 2.628,
+      "gs_gap": 0.97,
+      "hapax_core3gram_closure_pct": 73.76,
+      "hapax_type_pct": 68.64,
+      "heaps_beta": 0.7975,
+      "n_novel_core3grams": 1278
+    },
+    "ExtGen_TimmSchinner_Official": {
+      "source_class": "External_Generator",
+      "n_tokens_eval": 10291,
+      "h2_all": 1.825,
+      "h2_core": 1.54,
+      "h2_hapax": 2.215,
+      "raw_gap_hapax_minus_core": 0.675,
+      "lm_h2_core": 1.044,
+      "lm_h2_hapax": 1.97,
+      "lm_gap": 0.926,
+      "gs_core": 1.597,
+      "gs_hapax": 2.415,
+      "gs_gap": 0.818,
+      "hapax_core3gram_closure_pct": 84.02,
+      "hapax_type_pct": 54.28,
+      "heaps_beta": 0.7692,
+      "n_novel_core3grams": 419
+    },
+    "ExtGen_TimmSchinner_Paleo1G": {
+      "source_class": "External_Generator_Paleo",
+      "n_tokens_eval": 10291,
+      "h2_all": 2.043,
+      "h2_core": 1.73,
+      "h2_hapax": 2.402,
+      "raw_gap_hapax_minus_core": 0.672,
+      "lm_h2_core": 1.173,
+      "lm_h2_hapax": 2.087,
+      "lm_gap": 0.914,
+      "gs_core": 1.802,
+      "gs_hapax": 2.648,
+      "gs_gap": 0.846,
+      "hapax_core3gram_closure_pct": 79.52,
+      "hapax_type_pct": 54.28,
+      "heaps_beta": 0.7692,
+      "n_novel_core3grams": 616
+    },
+    "ExtGen_Greshko_Naibbe_Pliny": {
+      "source_class": "External_Generator",
+      "n_tokens_eval": 10291,
+      "h2_all": 1.828,
+      "h2_core": 1.32,
+      "h2_hapax": 2.13,
+      "raw_gap_hapax_minus_core": 0.81,
+      "lm_h2_core": 0.85,
+      "lm_h2_hapax": 1.937,
+      "lm_gap": 1.087,
+      "gs_core": 1.468,
+      "gs_hapax": 2.286,
+      "gs_gap": 0.818,
+      "hapax_core3gram_closure_pct": 76.33,
+      "hapax_type_pct": 61.23,
+      "heaps_beta": 0.7827,
+      "n_novel_core3grams": 649
+    },
+    "ExtGen_Naibbe_Pliny_Paleo1G": {
+      "source_class": "External_Generator_Paleo",
+      "n_tokens_eval": 10291,
+      "h2_all": 2.045,
+      "h2_core": 1.453,
+      "h2_hapax": 2.378,
+      "raw_gap_hapax_minus_core": 0.925,
+      "lm_h2_core": 0.881,
+      "lm_h2_hapax": 2.072,
+      "lm_gap": 1.191,
+      "gs_core": 1.629,
+      "gs_hapax": 2.584,
+      "gs_gap": 0.955,
+      "hapax_core3gram_closure_pct": 67.32,
+      "hapax_type_pct": 61.23,
+      "heaps_beta": 0.7827,
+      "n_novel_core3grams": 1026
+    },
+    "Real_Python_Code_Notation": {
+      "source_class": "Real_NonLing_Notation",
+      "n_tokens_eval": 10291,
+      "h2_all": 2.603,
+      "h2_core": 2.331,
+      "h2_hapax": 2.546,
+      "raw_gap_hapax_minus_core": 0.215,
+      "lm_h2_core": 1.102,
+      "lm_h2_hapax": 1.522,
+      "lm_gap": 0.42,
+      "gs_core": 2.428,
+      "gs_hapax": 3.413,
+      "gs_gap": 0.985,
+      "hapax_core3gram_closure_pct": 66.81,
+      "hapax_type_pct": 40.67,
+      "heaps_beta": 0.5482,
+      "n_novel_core3grams": 821
+    },
+    "Real_Unihan_Phonetic_Notation": {
+      "source_class": "Real_NonLing_Notation",
+      "n_tokens_eval": 10291,
+      "h2_all": 2.093,
+      "h2_core": 1.353,
+      "h2_hapax": 2.758,
+      "raw_gap_hapax_minus_core": 1.405,
+      "lm_h2_core": 0.742,
+      "lm_h2_hapax": 2.047,
+      "lm_gap": 1.305,
+      "gs_core": 1.528,
+      "gs_hapax": 3.504,
+      "gs_gap": 1.976,
+      "hapax_core3gram_closure_pct": 41.7,
+      "hapax_type_pct": 64.93,
+      "heaps_beta": 0.7744,
+      "n_novel_core3grams": 2240
+    },
+    "Real_LaTeX_Markup_Notation": {
+      "source_class": "Real_NonLing_Notation",
+      "n_tokens_eval": 7303,
+      "h2_all": 2.201,
+      "h2_core": 1.552,
+      "h2_hapax": 2.627,
+      "raw_gap_hapax_minus_core": 1.075,
+      "lm_h2_core": 0.978,
+      "lm_h2_hapax": 1.718,
+      "lm_gap": 0.74,
+      "gs_core": 1.724,
+      "gs_hapax": 3.251,
+      "gs_gap": 1.527,
+      "hapax_core3gram_closure_pct": 62.4,
+      "hapax_type_pct": 50.41,
+      "heaps_beta": 1.4498,
+      "n_novel_core3grams": 1169
+    },
+    "Synth_Alfonsine_Ephemeris": {
+      "source_class": "Synthetic_Notation",
+      "n_tokens_eval": 10291,
+      "h2_all": 1.838,
+      "h2_core": 1.765,
+      "h2_hapax": 1.418,
+      "raw_gap_hapax_minus_core": -0.347,
+      "lm_h2_core": 0.0,
+      "lm_h2_hapax": 0.0,
+      "lm_gap": 0.0,
+      "gs_core": 1.791,
+      "gs_hapax": 2.738,
+      "gs_gap": 0.947,
+      "hapax_core3gram_closure_pct": 46.75,
+      "hapax_type_pct": 47.96,
+      "heaps_beta": 0.4775,
+      "n_novel_core3grams": 273
+    }
+  },
+  "summary": {
+    "abc_smiles_raw_on_disk": false,
+    "ms408_eva_dfa_states": 119,
+    "timm_eva_dfa_states": 158,
+    "naibbe_eva_dfa_states": 156,
+    "python_dfa_states": 404,
+    "unihan_dfa_states": 398,
+    "latex_dfa_states": 426,
+    "ms408_paleo_dfa_states": 104,
+    "timm_paleo_dfa_states": 131,
+    "naibbe_paleo_dfa_states": 123,
+    "ms408_h2_core_hapax": [
+      1.765,
+      1.392,
+      2.191
+    ],
+    "timm_h2_core_hapax": [
+      1.825,
+      1.54,
+      2.215
+    ],
+    "naibbe_h2_core_hapax": [
+      1.828,
+      1.32,
+      2.13
+    ]
+  },
+  "historical_plaintext_words_claimed": 0
+}
