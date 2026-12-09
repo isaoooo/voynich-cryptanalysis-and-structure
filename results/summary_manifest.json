@@ -1,5 +1,5 @@
 {
-  "version": "15.240.0",
+  "version": "15.241.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1311,6 +1311,9 @@
     "exp1121_paleo_1glyph_q20_min_dfa_states": 104,
     "exp1122_naibbe_pliny_paleo_min_dfa_states": 123,
     "exp1123_all8_and_twotier_passers": 0,
+    "exp1124_cremma_atomic1g_paleo_min_dfa_states": 279,
+    "exp1125_alphita_clean_paleo_min_dfa_states": 266,
+    "exp1126_ms408_vs_cremma_blind_bg_r": 0.4873,
     "audit_positive_claims_surviving_bh_fdr_005": 1331
   }
 }

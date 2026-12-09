@@ -30848,6 +30848,10 @@ def build_fig360_exp1121_1123(r1121: dict, r1122: dict, r1123: dict) -> str:
     return (FIGURES_DIR / "fig360_exp1121_1123_paleo_dfa_nonling_and_twolayer_final_showdown.svg").read_text(encoding="utf-8")
 
 
+def build_fig361_exp1124_1126(r1124: dict, r1125: dict, r1126: dict) -> str:
+    return (FIGURES_DIR / "fig361_exp1124_1126_external_15c_cremma_alphita_abc_qap_and_hybrid.svg").read_text(encoding="utf-8")
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31960,6 +31964,9 @@ def generate_figures() -> list[Path]:
     r1121 = json.loads((RESULTS_DIR / "exp1121_paleo_1glyph_and_non_eva_minimal_dfa_topology_audit.json").read_text(encoding="utf-8"))
     r1122 = json.loads((RESULTS_DIR / "exp1122_nonling_notation_and_external_generators_dfa_and_h2_cliff.json").read_text(encoding="utf-8"))
     r1123 = json.loads((RESULTS_DIR / "exp1123_pure_midline_fp8_and_twolayer_boundary_8of8_final_showdown.json").read_text(encoding="utf-8"))
+    r1124 = json.loads((RESULTS_DIR / "exp1124_cremma_medieval_latin_diplomatic_vs_ms408_dfa_and_fp8.json").read_text(encoding="utf-8"))
+    r1125 = json.loads((RESULTS_DIR / "exp1125_alphita_glossary_and_nottingham_abc_raw_dfa_and_fp8.json").read_text(encoding="utf-8"))
+    r1126 = json.loads((RESULTS_DIR / "exp1126_cremma_abbrev_positional_qap_and_alphita_twolayer_hybrid.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -32322,6 +32329,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig358_exp1115_1117_hapax_h2_pinning_trigram_showdown_and_7sec_map.svg", build_fig358_exp1115_1117(r1115, r1116, r1117)),
         (FIGURES_DIR / "fig359_exp1118_1120_twotier_showdown_minimal_dfa_and_multilingual_cliff.svg", build_fig359_exp1118_1120(r1118, r1119, r1120)),
         (FIGURES_DIR / "fig360_exp1121_1123_paleo_dfa_nonling_and_twolayer_final_showdown.svg", build_fig360_exp1121_1123(r1121, r1122, r1123)),
+        (FIGURES_DIR / "fig361_exp1124_1126_external_15c_cremma_alphita_abc_qap_and_hybrid.svg", build_fig361_exp1124_1126(r1124, r1125, r1126)),
     ]
     written = []
     for path, content in outputs:

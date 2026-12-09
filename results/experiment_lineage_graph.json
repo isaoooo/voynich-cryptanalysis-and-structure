@@ -1,16 +1,16 @@
 {
-  "version": "15.240.0",
+  "version": "15.241.0",
   "is_dag_verified": true,
-  "n_nodes": 1123,
-  "n_edges": 1700,
+  "n_nodes": 1126,
+  "n_edges": 1704,
   "status_counts": {
     "refuted": 48,
-    "supported": 971,
+    "supported": 974,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1313,
+    "derived_from": 1317,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -38393,7 +38393,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1124",
+          "exp_num": 1124,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1122",
@@ -38431,7 +38437,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1125",
+          "exp_num": 1125,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1123",
@@ -38456,6 +38468,92 @@
         {
           "exp_id": "Exp1120",
           "exp_num": 1120,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1126",
+          "exp_num": 1126,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1124",
+      "exp_num": 1124,
+      "title": "Unexpanded 15c Medieval Latin Abbreviations (CREMMA-Medieval-LAT) vs MS 408 on Minimal DFA, h2 Floor & FP8",
+      "headline": "Exp1124 (v15.241.0, Phase 4 External 15th-Century Primary Sources) Unexpanded Medieval Latin Manuscript Abbreviations (CREMMA-Medieval-LAT Alto-XML)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 361",
+      "script": "src/exp1124_cremma_medieval_latin_diplomatic_vs_ms408_dfa_and_fp8.py",
+      "parents": [
+        {
+          "exp_id": "Exp1121",
+          "exp_num": 1121,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1126",
+          "exp_num": 1126,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1125",
+      "exp_num": 1125,
+      "title": "Real Medieval Medical Glossary (Alphita), 1498 Ricettario PDF Audit & Real Nottingham ABC Raw Music on Minimal DFA & FP8",
+      "headline": "Exp1125 (v15.241.0, Phase 4 External 15th-Century Primary Sources) Real Medieval Medical Glossary (Alphita), 1498 Ricettario Fiorentino PDF Provenance Audit,",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 361",
+      "script": "src/exp1125_alphita_glossary_and_nottingham_abc_raw_dfa_and_fp8.py",
+      "parents": [
+        {
+          "exp_id": "Exp1122",
+          "exp_num": 1122,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1126",
+      "exp_num": 1126,
+      "title": "Direct 15c Unexpanded Abbreviation (CREMMA) Positional/Bigram QAP & Alphita/CREMMA Two-Layer Boundary Hybrid Showdown",
+      "headline": "Exp1126 (v15.241.0, Phase 4 External 15th-Century Primary Sources) Part 1: Direct Positional & Intra-Word Bigram Transition QAP/Hungarian Alignment",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 361",
+      "script": "src/exp1126_cremma_abbrev_positional_qap_and_alphita_twolayer_hybrid.py",
+      "parents": [
+        {
+          "exp_id": "Exp1123",
+          "exp_num": 1123,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1124",
+          "exp_num": 1124,
           "relation": "derived_from"
         }
       ],
@@ -53761,6 +53859,42 @@
       "target_num": 1123,
       "relation": "derived_from",
       "note": "[Pure Clean Mid-Line FP8 & Two-Layer Boundary Architecture 8/8 Final Showdown] Part 1 proves Pure Clean Mid-Line (N=4,919) passes FP8 on its own (h2=1.55, beta=0.774, Hapax=62.8%, Core=1.21/Hapax=1.97) while boundaries add +0.211b h2, +0.0226 beta, and +8.86 pp Hapax at matched W=4,919. Part 2 tests Two-Layer Boundary Architecture equally on zero-plaintext WFSA vs meaningful hybrids: WFSA_Std becomes the FIRST non-MS408 model to pass FP8+TwoTier simultaneously (5/7, h2=1.79, beta=0.793, Hapax=86.2%), and Hybrid_OldSlav becomes the FIRST 7/7 meaningful hybrid (OpenRec=99.6%, MI=99.9%), yet 0/6 pass all 8/8+TwoTier simultaneously",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1121",
+      "target": "Exp1124",
+      "source_num": 1121,
+      "target_num": 1124,
+      "relation": "derived_from",
+      "note": "[Phase 4 Batch 1: CREMMA-Medieval-LAT Diplomatic Unexpanded Latin vs MS 408 Minimal DFA & FP8] Tests real 15c unexpanded medieval Latin abbreviations (121 deduplicated chocomufin Alto-XML folios, 58,755 tokens, 40,102 non-ASCII abbreviation marks) against MS 408 under exact length-histogram matching: diplomatic abbreviation INCREASES Minimal DFA states (EVA-hist 396/Atomic1G 391 vs Expanded UD Latin 316 vs MS 408 119; Paleo-hist 271/Atomic1G 279 vs UD Latin 233 vs MS 408 104, 2.61-2.68x larger) and raises h2 (3.00/3.08 vs UD Latin 2.31 vs MS 408 1.76; FP8=False)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1122",
+      "target": "Exp1125",
+      "source_num": 1122,
+      "target_num": 1125,
+      "relation": "derived_from",
+      "note": "[Phase 4 Batch 1: Medieval Alphita Medical/Botanical Glossary & Real Nottingham ABC Raw Notation DFA & FP8] Audits real Mowat 1887 Alphita glossary (49,162 cleaned Latin tokens) and real Nottingham ABC_cleaned (1,034 unique tunes) while honestly excluding image-scan-only 1498 Ricettario Fiorentino PDF (/Page=349, /Font=0, BT_Tj=0). Alphita (|Q|=366/Paleo 266, h2=2.97, beta=0.865, Hapax=74.2%) and ABC BarTokens (|Q|=344/Paleo 245, h2=2.87, beta=0.898) remain 2.36-3.08x larger than MS 408 and fail FP8, while ABC NoteTokens collapse to a closed vocabulary (|Q|=29, h2=2.00, beta=0.348, Hapax=18.8%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1123",
+      "target": "Exp1126",
+      "source_num": 1123,
+      "target_num": 1126,
+      "relation": "derived_from",
+      "note": "Cited in Exp1126 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1124",
+      "target": "Exp1126",
+      "source_num": 1124,
+      "target_num": 1126,
+      "relation": "derived_from",
+      "note": "[Phase 4 Batch 1: Blind Odd->Even Positional/Bigram QAP on CREMMA Diplomatic Abbreviations & Real 15c Two-Layer Hybrids] Part 1 shows blind QAP between MS 408 Paleo1G and CREMMA Atomic1G (BlindBG r=+0.4873, z=+7.16) barely differs from expanded UD Latin (+0.4582, z=+6.84) and remains far below positive control CREMMA vs UD Latin (+0.8073, z=+7.36). Part 2 proves real 15c CREMMA & UD Latin Two-Layer Boundary Hybrids are the FIRST meaningful real-corpus hybrids to pass FP8 (CREMMA h2=1.82, beta=0.830, Hapax=73.4%, OpenRec=91.5%, MI=97.6%, DFA|Q|=139), yet fail 7FP (3/7) and TwoTier (0/3 pass 8/8+TT)",
       "evidence_source": "curated"
     }
   ]

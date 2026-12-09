@@ -1139,6 +1139,9 @@ from exp1120_multilingual_core_hapax_cliff_and_q20_novel_trigram_origins import 
 from exp1121_paleo_1glyph_and_non_eva_minimal_dfa_topology_audit import run_exp1121
 from exp1122_nonling_notation_and_external_generators_dfa_and_h2_cliff import run_exp1122
 from exp1123_pure_midline_fp8_and_twolayer_boundary_8of8_final_showdown import run_exp1123
+from exp1124_cremma_medieval_latin_diplomatic_vs_ms408_dfa_and_fp8 import run_exp1124
+from exp1125_alphita_glossary_and_nottingham_abc_raw_dfa_and_fp8 import run_exp1125
+from exp1126_cremma_abbrev_positional_qap_and_alphita_twolayer_hybrid import run_exp1126
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2289,6 +2292,9 @@ def main():
     r1121 = run_exp1121()
     r1122 = run_exp1122()
     r1123 = run_exp1123()
+    r1124 = run_exp1124()
+    r1125 = run_exp1125()
+    r1126 = run_exp1126()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3622,6 +3628,9 @@ def main():
             "exp1121_paleo_1glyph_q20_min_dfa_states": r1121["summary"]["paleo_1glyph_q20_states"],
             "exp1122_naibbe_pliny_paleo_min_dfa_states": r1122["summary"]["naibbe_paleo_dfa_states"],
             "exp1123_all8_and_twotier_passers": len(r1123["summary"]["non_ms408_all_8_and_twotier_passers"]),
+            "exp1124_cremma_atomic1g_paleo_min_dfa_states": r1124["summary"]["paleo_hist_cremma_atomic_q"],
+            "exp1125_alphita_clean_paleo_min_dfa_states": r1125["summary"]["paleo_hist_alphita_clean_q"],
+            "exp1126_ms408_vs_cremma_blind_bg_r": r1126["summary"]["ms408_vs_cremma_blind_bg_r"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

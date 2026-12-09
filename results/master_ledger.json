@@ -1,6 +1,6 @@
 {
-  "version": "15.240.0",
-  "n_experiments_indexed": 1123,
+  "version": "15.241.0",
+  "n_experiments_indexed": 1126,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31405,6 +31405,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Pure Clean Mid-Line FP8 & Boundary-Boost Decomposition + Two-Layer Boundary Architecture Final 8/8 & Two-Tier Showdown",
       "headline": "Exp1123: Pure Clean Mid-Line FP8 & Boundary-Boost Decomposition + Two-Layer Boundary Architecture (Low-h2 Mid-Line Body + Dedicated P0/W0/Wlast Slots)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1124,
+      "exp_id": "Exp1124",
+      "script": "src/exp1124_cremma_medieval_latin_diplomatic_vs_ms408_dfa_and_fp8.py",
+      "result_json": "results/exp1124_cremma_medieval_latin_diplomatic_vs_ms408_dfa_and_fp8.json",
+      "figure": "Fig. 361",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Unexpanded 15c Medieval Latin Abbreviations (CREMMA-Medieval-LAT) vs MS 408 on Minimal DFA, h2 Floor & FP8",
+      "headline": "Exp1124 (v15.241.0, Phase 4 External 15th-Century Primary Sources) Unexpanded Medieval Latin Manuscript Abbreviations (CREMMA-Medieval-LAT Alto-XML)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1125,
+      "exp_id": "Exp1125",
+      "script": "src/exp1125_alphita_glossary_and_nottingham_abc_raw_dfa_and_fp8.py",
+      "result_json": "results/exp1125_alphita_glossary_and_nottingham_abc_raw_dfa_and_fp8.json",
+      "figure": "Fig. 361",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Real Medieval Medical Glossary (Alphita), 1498 Ricettario PDF Audit & Real Nottingham ABC Raw Music on Minimal DFA & FP8",
+      "headline": "Exp1125 (v15.241.0, Phase 4 External 15th-Century Primary Sources) Real Medieval Medical Glossary (Alphita), 1498 Ricettario Fiorentino PDF Provenance Audit,",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1126,
+      "exp_id": "Exp1126",
+      "script": "src/exp1126_cremma_abbrev_positional_qap_and_alphita_twolayer_hybrid.py",
+      "result_json": "results/exp1126_cremma_abbrev_positional_qap_and_alphita_twolayer_hybrid.json",
+      "figure": "Fig. 361",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Direct 15c Unexpanded Abbreviation (CREMMA) Positional/Bigram QAP & Alphita/CREMMA Two-Layer Boundary Hybrid Showdown",
+      "headline": "Exp1126 (v15.241.0, Phase 4 External 15th-Century Primary Sources) Part 1: Direct Positional & Intra-Word Bigram Transition QAP/Hungarian Alignment",
       "fdr_tests": []
     }
   ]
