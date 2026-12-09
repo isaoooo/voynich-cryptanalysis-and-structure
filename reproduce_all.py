@@ -1169,6 +1169,9 @@ from exp1150_herbalB_botanical_coupling_and_label_alphita_lev1 import run_exp115
 from exp1151_label_exclusive_compound_decomposition_audit import run_exp1151
 from exp1152_pharma_lc_jar_visual_shelf_and_structure_audit import run_exp1152
 from exp1153_balneoQ13_herbalB_superfamily_bifolio_and_burst_audit import run_exp1153
+from exp1154_deep_irreducible_82_transcriber_glyph_and_ink_audit import run_exp1154
+from exp1155_pharma_lc_own_folio_lf_proximity_decomposition import run_exp1155
+from exp1156_within_paragraph_burst_lag_and_15c_cremma_alphita import run_exp1156
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2349,6 +2352,9 @@ def main():
     r1151 = run_exp1151()
     r1152 = run_exp1152()
     r1153 = run_exp1153()
+    r1154 = run_exp1154()
+    r1155 = run_exp1155()
+    r1156 = run_exp1156()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3712,6 +3718,9 @@ def main():
             "exp1151_L_excl_deep_irreducible_count": r1151["summary"]["irreducible_strict_and_deep_counts"][1],
             "exp1152_pharma_lc_verified_visual_mantel_p": r1152["summary"]["visual_mantel_r_p_verified"][1],
             "exp1153_balneoQ13_paradedup_p": r1153["summary"]["BalneoQ13_raw_vs_paradedup_maxShare_z_p"][4],
+            "exp1154_strict_clean_consensus_survivors_n": r1154["summary"]["survivors_cascade_82_to_noITNormB_to_noUncert_to_strictClean"][3],
+            "exp1155_prose_residualized_lc_lf_p": r1155["summary"]["ch7_prose_residualized_lc_lf_z_p"][1],
+            "exp1156_cremma_vs_q20_lag1_z_cremma": r1156["external_15c_midfreq_content_5_50"]["CREMMA_Medieval_LAT"]["lag1_pct_obs_vs_null_z_p"][2],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

@@ -31824,6 +31824,103 @@ def build_fig370_exp1151_1153(r1151: dict, r1152: dict, r1153: dict) -> str:
     return "\n".join(parts)
 
 
+
+
+def build_fig371_exp1154_1156(r1154: dict, r1155: dict, r1156: dict) -> str:
+    """3-panel publication SVG for Exp1154-1156 (v15.251.0)."""
+    W, H = 960, 400
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
+        '<rect x="0" y="0" width="960" height="400" fill="#ffffff"/>',
+        '<text x="480" y="24" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="bold" fill="#111827">Fig. 371 (Exp1154-Exp1156, v15.251.0): Deep-82 @L Forensics, Pharma @Lc-@Lf Control &amp; 15c Latin Lag-1 Burst Polarity</text>',
+    ]
+
+    # Panel A: Exp1154 Survivor Cascade & IT Agreement
+    parts.append('<rect x="18" y="42" width="298" height="338" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>')
+    parts.append('<text x="167" y="62" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#0f172a">A. Exp1154: Deep-82 Cascade &amp; Ink</text>')
+
+    casc = r1154["summary"]["survivors_cascade_82_to_noITNormB_to_noUncert_to_strictClean"]
+    labels_a = ["Deep-82 Raw", "-IT/-NormB", "-ZL [a:b]/*", "Clean ZL==IT"]
+    colors_a = ["#475569", "#2563eb", "#0891b2", "#059669"]
+    for i, (lb, val, col) in enumerate(zip(labels_a, casc, colors_a)):
+        y = 84 + i * 36
+        bw = (val / 82.0) * 165.0
+        parts.append(f'<text x="26" y="{y+15}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#1e293b">{lb}</text>')
+        parts.append(f'<rect x="108" y="{y}" width="{bw:.1f}" height="20" rx="3" fill="{col}"/>')
+        parts.append(f'<text x="{112+bw:.1f}" y="{y+14}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#0f172a">{val}</text>')
+
+    it_ag = r1154["summary"]["it_exact_folio_agree_pct_deep82_vs_decomp155_vs_shared_p"]
+    ink_c = r1154["summary"]["ink_contrast_deep_vs_ctrl_p"]
+    parts.append('<line x1="28" y1="234" x2="306" y2="234" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    parts.append(f'<text x="28" y="254" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">IT Exact Agree: Shared {it_ag[2]:.1f}% &gt; Decomp {it_ag[1]:.1f}%</text>')
+    parts.append(f'<text x="28" y="270" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">  &gt; Deep-82 {it_ag[0]:.1f}% (IT recovers 15/60 = 25.0%)</text>')
+    parts.append(f'<text x="28" y="290" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#334155">ZL [a:b] uncert: 12.2% vs 4.6% (p=0.051)</text>')
+    parts.append(f'<text x="28" y="310" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#0f172a" font-weight="bold">150-dpi Contrast (7 mapped folios):</text>')
+    parts.append(f'<text x="28" y="326" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#b91c1c">  Deep-82 {ink_c[0]:.1f} vs Ctrl {ink_c[1]:.1f} (MW p={ink_c[2]:.4f})</text>')
+    parts.append('<text x="28" y="348" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#059669" font-weight="bold">Pharma @Lc clean survivors: 4/11</text>')
+    parts.append('<text x="28" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#475569">koeeorain, ofyskydal, opaloiiry, porshols</text>')
+
+    # Panel B: Exp1155 Pharma @Lc <-> Own-Folio @Lf Decomposition
+    parts.append('<rect x="331" y="42" width="298" height="338" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>')
+    parts.append('<text x="480" y="62" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#0f172a">B. Exp1155: @Lc-@Lf Proximity Decomp</text>')
+
+    s55 = r1155["summary"]
+    ch_rows = [
+        ("Raw EVA Lev", s55["ch1_raw_lc_lf_z_p"][0], s55["ch1_raw_lc_lf_z_p"][1]),
+        ("o-Stripped", s55["ch2_o_stripped_lc_lf_z_p"][0], s55["ch2_o_stripped_lc_lf_z_p"][1]),
+        ("Stem-Only", s55["ch3_stem_only_lc_lf_z_p"][0], s55["ch3_stem_only_lc_lf_z_p"][1]),
+        ("Prefix JSD", s55["ch4_prefix_jsd_z_p"][0], s55["ch4_prefix_jsd_z_p"][1]),
+        ("Own @P Pref", r1155["channels"]["ch6_own_folio_prose_P_prefix_jsd"]["z_proximity_1000x"], r1155["channels"]["ch6_own_folio_prose_P_prefix_jsd"]["perm_p_1000x"]),
+        ("@P-Resid @Lf", s55["ch7_prose_residualized_lc_lf_z_p"][0], s55["ch7_prose_residualized_lc_lf_z_p"][1]),
+    ]
+    x_zero = 465.0
+    scale_z = 36.0
+    parts.append(f'<line x1="{x_zero}" y1="76" x2="{x_zero}" y2="296" stroke="#94a3b8" stroke-width="1"/>')
+    parts.append(f'<line x1="{x_zero + 1.96*scale_z:.1f}" y1="76" x2="{x_zero + 1.96*scale_z:.1f}" y2="296" stroke="#ef4444" stroke-dasharray="3,3" stroke-width="1"/>')
+    for i, (lb, zv, pv) in enumerate(ch_rows):
+        y = 84 + i * 34
+        bw = max(2.0, abs(zv) * scale_z)
+        bx = x_zero if zv >= 0 else x_zero - bw
+        col = "#d97706" if pv < 0.05 else "#64748b"
+        if lb == "@P-Resid @Lf":
+            col = "#dc2626"
+        parts.append(f'<text x="340" y="{y+14}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#1e293b">{lb}</text>')
+        parts.append(f'<rect x="{bx:.1f}" y="{y}" width="{bw:.1f}" height="18" rx="3" fill="{col}"/>')
+        parts.append(f'<text x="{bx+bw+4:.1f}" y="{y+13}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#0f172a">z={zv:+.2f} (p={pv:.3f})</text>')
+    parts.append('<text x="340" y="320" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#dc2626">LOFO Jackknife: only 1/12 folios p&lt;0.05</text>')
+    parts.append('<text x="340" y="338" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#334155">Own-folio @P prose absorbs signal:</text>')
+    parts.append('<text x="340" y="354" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#334155">  Residualized @Lc-@Lf NULL (p=0.221)</text>')
+
+    # Panel C: Exp1156 Within-Paragraph Lag-1 Repeat Polarity vs 15c Latin
+    parts.append('<rect x="644" y="42" width="298" height="338" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>')
+    parts.append('<text x="793" y="62" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#0f172a">C. Exp1156: Lag-1 Repeat vs 15c Latin</text>')
+
+    mf = r1156["ms408_midfreq_content_5_50"]
+    ex = r1156["external_15c_midfreq_content_5_50"]
+    c_rows = [
+        ("MS408 Q20", mf["Q20"]["lag1_pct_obs_vs_null_z_p"][0], mf["Q20"]["lag1_pct_obs_vs_null_z_p"][2], "#2563eb"),
+        ("MS408 HerbB", mf["HerbalB"]["lag1_pct_obs_vs_null_z_p"][0], mf["HerbalB"]["lag1_pct_obs_vs_null_z_p"][2], "#3b82f6"),
+        ("MS408 HerbA", mf["HerbalA"]["lag1_pct_obs_vs_null_z_p"][0], mf["HerbalA"]["lag1_pct_obs_vs_null_z_p"][2], "#60a5fa"),
+        ("MS408 Balneo", mf["BalneoQ13"]["lag1_pct_obs_vs_null_z_p"][0], mf["BalneoQ13"]["lag1_pct_obs_vs_null_z_p"][2], "#0284c7"),
+        ("15c Alphita", ex["Alphita_Medical_Glossary"]["lag1_pct_obs_vs_null_z_p"][0], ex["Alphita_Medical_Glossary"]["lag1_pct_obs_vs_null_z_p"][2], "#dc2626"),
+        ("15c CREMMA", ex["CREMMA_Medieval_LAT"]["lag1_pct_obs_vs_null_z_p"][0], ex["CREMMA_Medieval_LAT"]["lag1_pct_obs_vs_null_z_p"][2], "#991b1b"),
+    ]
+    for i, (lb, pct, zv, col) in enumerate(c_rows):
+        y = 84 + i * 34
+        bw = (pct / 8.5) * 125.0
+        parts.append(f'<text x="652" y="{y+14}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#1e293b">{lb}</text>')
+        parts.append(f'<rect x="742" y="{y}" width="{max(3.0, bw):.1f}" height="18" rx="3" fill="{col}"/>')
+        parts.append(f'<text x="{746+max(3.0, bw):.1f}" y="{y+13}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#0f172a">{pct:.2f}% (z={zv:+.1f})</text>')
+
+    parts.append('<line x1="654" y1="296" x2="932" y2="296" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    parts.append('<text x="654" y="315" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#0f172a">Opposite Lag-1 Polarity (Mid-Freq 5..50):</text>')
+    parts.append('<text x="654" y="331" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#1d4ed8">MS408: ABOVE null (4.1-7.6%, Q20 z=+3.2)</text>')
+    parts.append('<text x="654" y="347" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#b91c1c">15c Latin: ANTI-REPEAT (0.4-1.4%, z=-3.9/-4.8)</text>')
+    parts.append('<text x="654" y="363" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#475569">Super-stems diffuse within para (p=0.21/0.27)</text>')
+    parts.append('</svg>')
+    return "\n".join(parts) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -32966,6 +33063,9 @@ def generate_figures() -> list[Path]:
     r1151 = json.loads((RESULTS_DIR / "exp1151_label_exclusive_compound_decomposition_audit.json").read_text(encoding="utf-8"))
     r1152 = json.loads((RESULTS_DIR / "exp1152_pharma_lc_jar_visual_shelf_and_structure_audit.json").read_text(encoding="utf-8"))
     r1153 = json.loads((RESULTS_DIR / "exp1153_balneoQ13_herbalB_superfamily_bifolio_and_burst_audit.json").read_text(encoding="utf-8"))
+    r1154 = json.loads((RESULTS_DIR / "exp1154_deep_irreducible_82_transcriber_glyph_and_ink_audit.json").read_text(encoding="utf-8"))
+    r1155 = json.loads((RESULTS_DIR / "exp1155_pharma_lc_own_folio_lf_proximity_decomposition.json").read_text(encoding="utf-8"))
+    r1156 = json.loads((RESULTS_DIR / "exp1156_within_paragraph_burst_lag_and_15c_cremma_alphita.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -33338,6 +33438,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig368_exp1145_1147_irreducible_stems_alphita_and_botanical_mantel.svg", build_fig368_exp1145_1147(r1145, r1146, r1147)),
         (FIGURES_DIR / "fig369_exp1148_1150_lev1_superfamilies_labels_and_herbalB.svg", build_fig369_exp1148_1150(r1148, r1149, r1150)),
         (FIGURES_DIR / "fig370_exp1151_1153_label_compounds_pharma_lc_and_balneo_burst.svg", build_fig370_exp1151_1153(r1151, r1152, r1153)),
+        (FIGURES_DIR / "fig371_exp1154_1156_deep82_lc_lf_decomp_and_lag_burst.svg", build_fig371_exp1154_1156(r1154, r1155, r1156)),
     ]
     written = []
     for path, content in outputs:

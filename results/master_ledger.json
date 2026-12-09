@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1153,
+  "n_experiments_indexed": 1156,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31892,6 +31892,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Physical Decomposition of BalneoQ13 (z=+4.68) & HerbalB (z=+3.18) Super-Stem Folio Specificity: Burstiness, r/v, Bifolio & Quire Audit",
       "headline": "Exp1153 (v15.250.0): Physical Decomposition of Surviving Super-Stem Folio Specificity in BalneoQ13 (z=+4.68) and HerbalB (z=+3.18) — Within-Paragraph Burstiness, Same-Leaf r/v,",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1154,
+      "exp_id": "Exp1154",
+      "script": "src/exp1154_deep_irreducible_82_transcriber_glyph_and_ink_audit.py",
+      "result_json": "results/exp1154_deep_irreducible_82_transcriber_glyph_and_ink_audit.json",
+      "figure": "Fig. 371",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Forensic Anatomy of the 82 Deep-Irreducible @L-Exclusive Stems: Cross-Transcriber Consensus, Rare-Glyph Normalization & Verified 150-dpi Ink Legibility",
+      "headline": "Exp1154 (v15.251.0): Forensic Anatomy of the 82 Deep-Irreducible @L-Exclusive Stems Cross-Transcriber Consensus (ZL/IT/FG/CD), Rare/Alien Glyph Normalization & Verified",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1155,
+      "exp_id": "Exp1155",
+      "script": "src/exp1155_pharma_lc_own_folio_lf_proximity_decomposition.py",
+      "result_json": "results/exp1155_pharma_lc_own_folio_lf_proximity_decomposition.json",
+      "figure": "Fig. 371",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Precision Decomposition of Pharma @Lc <-> Own-Folio @Lf Borderline Proximity: Prefix, Stem, Bigram, @P Prose Control & LOFO Jackknife",
+      "headline": "Exp1155 (v15.251.0): Precision Decomposition of Pharma @Lc <-> Own-Folio @Lf Borderline Proximity (Exp1152 uncorrected p=0.04695) — Controlling for Folio @P Prose",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1156,
+      "exp_id": "Exp1156",
+      "script": "src/exp1156_within_paragraph_burst_lag_and_15c_cremma_alphita.py",
+      "result_json": "results/exp1156_within_paragraph_burst_lag_and_15c_cremma_alphita.json",
+      "figure": "Fig. 371",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Physical Mechanism of Within-Paragraph Repeat Burstiness: Lag Decay (1..5), Same-Line vs Adjacent-Line, P0 Header Share & Real 15c CREMMA/Alphita Benchmark",
+      "headline": "Exp1156 (v15.251.0): Physical Mechanism of Within-Paragraph Repeat Burstiness Word-Lag Decay (lag=1..5), Same-Line vs Adjacent-Line Distribution, P0 Gallows-Header",
       "fdr_tests": []
     }
   ]

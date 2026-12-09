@@ -1,5 +1,5 @@
 {
-  "version": "15.250.0",
+  "version": "15.251.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1341,6 +1341,9 @@
     "exp1150_all_L_exclusive_lev1_vs_alphita_p": 0.36634,
     "exp1151_L_excl_deep_irreducible_count": 82,
     "exp1152_pharma_lc_verified_visual_mantel_p": 0.9955,
-    "exp1153_balneoQ13_paradedup_p": 0.22677
+    "exp1153_balneoQ13_paradedup_p": 0.22677,
+    "exp1154_strict_clean_consensus_survivors_n": 31,
+    "exp1155_prose_residualized_lc_lf_p": 0.22078,
+    "exp1156_cremma_vs_q20_lag1_z_cremma": -3.915
   }
 }

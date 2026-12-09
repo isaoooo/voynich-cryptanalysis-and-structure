@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1153,
-  "n_edges": 1742,
+  "n_nodes": 1156,
+  "n_edges": 1746,
   "status_counts": {
     "refuted": 48,
-    "supported": 1001,
+    "supported": 1004,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1355,
+    "derived_from": 1359,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -38886,6 +38886,11 @@
           "exp_id": "Exp1149",
           "exp_num": 1149,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1154",
+          "exp_num": 1154,
+          "relation": "derived_from"
         }
       ]
     },
@@ -39400,7 +39405,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1154",
+          "exp_num": 1154,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1152",
@@ -39423,7 +39434,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1155",
+          "exp_num": 1155,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1153",
@@ -39444,6 +39461,86 @@
         {
           "exp_id": "Exp1148",
           "exp_num": 1148,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1156",
+          "exp_num": 1156,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1154",
+      "exp_num": 1154,
+      "title": "Forensic Anatomy of the 82 Deep-Irreducible @L-Exclusive Stems: Cross-Transcriber Consensus, Rare-Glyph Normalization & Verified 150-dpi Ink Legibility",
+      "headline": "Exp1154 (v15.251.0): Forensic Anatomy of the 82 Deep-Irreducible @L-Exclusive Stems Cross-Transcriber Consensus (ZL/IT/FG/CD), Rare/Alien Glyph Normalization & Verified",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 371",
+      "script": "src/exp1154_deep_irreducible_82_transcriber_glyph_and_ink_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1136",
+          "exp_num": 1136,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1151",
+          "exp_num": 1151,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1155",
+      "exp_num": 1155,
+      "title": "Precision Decomposition of Pharma @Lc <-> Own-Folio @Lf Borderline Proximity: Prefix, Stem, Bigram, @P Prose Control & LOFO Jackknife",
+      "headline": "Exp1155 (v15.251.0): Precision Decomposition of Pharma @Lc <-> Own-Folio @Lf Borderline Proximity (Exp1152 uncorrected p=0.04695) — Controlling for Folio @P Prose",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 371",
+      "script": "src/exp1155_pharma_lc_own_folio_lf_proximity_decomposition.py",
+      "parents": [
+        {
+          "exp_id": "Exp1152",
+          "exp_num": 1152,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1156",
+      "exp_num": 1156,
+      "title": "Physical Mechanism of Within-Paragraph Repeat Burstiness: Lag Decay (1..5), Same-Line vs Adjacent-Line, P0 Header Share & Real 15c CREMMA/Alphita Benchmark",
+      "headline": "Exp1156 (v15.251.0): Physical Mechanism of Within-Paragraph Repeat Burstiness Word-Lag Decay (lag=1..5), Same-Line vs Adjacent-Line Distribution, P0 Gallows-Header",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 371",
+      "script": "src/exp1156_within_paragraph_burst_lag_and_15c_cremma_alphita.py",
+      "parents": [
+        {
+          "exp_id": "Exp1153",
+          "exp_num": 1153,
           "relation": "derived_from"
         }
       ],
@@ -54941,6 +55038,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1136",
+      "target": "Exp1154",
+      "source_num": 1136,
+      "target_num": 1154,
+      "relation": "derived_from",
+      "note": "Cited in Exp1154 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1137",
       "target": "Exp1139",
       "source_num": 1137,
@@ -55127,6 +55233,33 @@
       "target_num": 1151,
       "relation": "derived_from",
       "note": "Cited in Exp1151 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1151",
+      "target": "Exp1154",
+      "source_num": 1151,
+      "target_num": 1154,
+      "relation": "derived_from",
+      "note": "Cited in Exp1154 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1152",
+      "target": "Exp1155",
+      "source_num": 1152,
+      "target_num": 1155,
+      "relation": "derived_from",
+      "note": "Cited in Exp1155 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1153",
+      "target": "Exp1156",
+      "source_num": 1153,
+      "target_num": 1156,
+      "relation": "derived_from",
+      "note": "Cited in Exp1156 docstring",
       "evidence_source": "docstring"
     }
   ]
