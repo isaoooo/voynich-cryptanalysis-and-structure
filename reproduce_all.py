@@ -1196,6 +1196,9 @@ from exp1177_c4_dialect_split_19gate_and_fp8_holdout_diagnostic import run_exp11
 from exp1178_c12_interior_positional_slot_syntax_vs_15c_latin import run_exp1178
 from exp1179_c13_supra_domino_idiom_catalog_and_15c_latin_formulaic import run_exp1179
 from exp1180_p0_paragraph_first_line_c8_hapax_gallows_and_function_audit import run_exp1180
+from exp1181_r1_18prefix_relative_position_gradient_chains_and_invariance import run_exp1181
+from exp1182_c13_158idioms_word_splitting_artifact_vs_true_formulaic_chains import run_exp1182
+from exp1183_p0_pf_gallows_spatial_kt_mapping_and_150dpi_top_margin_audit import run_exp1183
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2403,6 +2406,9 @@ def main():
     r1178 = run_exp1178()
     r1179 = run_exp1179()
     r1180 = run_exp1180()
+    r1181 = run_exp1181()
+    r1182 = run_exp1182()
+    r1183 = run_exp1183()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3817,6 +3823,12 @@ def main():
             "exp1179_ms408_idiom_cov_pct": r1179["summary"]["ms408_full_n_idioms_and_cov_pct"][1],
             "exp1180_p0_w0_hapax_pct": r1180["summary"]["full_hapax_P0W0_P0rest_BodyW0_BodyRest"][0],
             "exp1180_own_vs_other_delta_pp": r1180["summary"]["own_vs_other_delta_pp_and_p_ALL_PF_NONPF"][0][0],
+            "exp1181_r1_currier_ab_r": r1181["summary"]["currier_A_vs_B_r"],
+            "exp1181_r1_1d_chain_agree_pct": r1181["summary"]["all_pairs_sig_chains_and_1d_agreement"][2],
+            "exp1182_true_pure_idiom_types": r1182["summary"]["true_pure_types_and_token_share_pct"][0],
+            "exp1182_split_artifact_types": r1182["summary"]["artifact_types_and_token_share_pct"][0],
+            "exp1183_top_vs_mid_w1_or": r1183["summary"]["page_top_vs_mid_W1_END_pf_pct_and_OR_p"][2],
+            "exp1183_kt_exclusive_p": r1183["summary"]["kt_exclusive_OR_and_p"][1],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

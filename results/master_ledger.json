@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1180,
+  "n_experiments_indexed": 1183,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32333,6 +32333,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Lexical, Morphological & Functional Dissection of Paragraph First Line P0 (C8 Hapax Spike + Zero d-Drop)",
       "headline": "Exp1180 (v15.259.0): Lexical, Morphological & Functional Dissection of Paragraph First Line P0 (Gate C8 Hapax Spike + Exp1176 Zero d-Drop) — Header/Title vs Decorative Opening Line?",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1181,
+      "exp_id": "Exp1181",
+      "script": "src/exp1181_r1_18prefix_relative_position_gradient_chains_and_invariance.py",
+      "result_json": "results/exp1181_r1_18prefix_relative_position_gradient_chains_and_invariance.json",
+      "figure": "Fig. 380",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "R1 18-Prefix Strict-Interior Relative-Position Gradient, Directed Left-to-Right Chains & Cross-Cohort Invariance",
+      "headline": "Exp1181 (v15.260.0): R1 18-Prefix Strict-Interior Relative-Position Gradient, Left-to-Right Directed Transition Chains & Cross-Cohort (Currier A/B, Scribes H1/H2/H3,",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1182,
+      "exp_id": "Exp1182",
+      "script": "src/exp1182_c13_158idioms_word_splitting_artifact_vs_true_formulaic_chains.py",
+      "result_json": "results/exp1182_c13_158idioms_word_splitting_artifact_vs_true_formulaic_chains.json",
+      "figure": "Fig. 380",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Bipolar Decomposition of All 158 Gate-C13 Supra-Domino Idioms: Word-Splitting Artifacts vs True Currier A/B Formulaic Chains",
+      "headline": "Exp1182 (v15.260.0): Bipolar Decomposition of the 158 Gate-C13 Supra-Domino Idioms Word-Splitting Artifacts (s aiin, or aiin, o l) vs True Currier A/B Formulaic 2-Word Chains",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1183,
+      "exp_id": "Exp1183",
+      "script": "src/exp1183_p0_pf_gallows_spatial_kt_mapping_and_150dpi_top_margin_audit.py",
+      "result_json": "results/exp1183_p0_pf_gallows_spatial_kt_mapping_and_150dpi_top_margin_audit.json",
+      "figure": "Fig. 380",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Spatial Page-Top vs Mid-Page P0 p/f Diffusion, p<->k vs f<->t Substitution Specificity & 150-dpi Top-Margin Ascender Audit",
+      "headline": "Exp1183 (v15.260.0): Spatial, Morphological & 150-dpi Top-Margin Physical Audit of P0 p/f Gallows 6.7x Diffusion — Page-Top P0 vs Mid-Page P0, p<->k vs f<->t Substitution",
       "fdr_tests": []
     }
   ]

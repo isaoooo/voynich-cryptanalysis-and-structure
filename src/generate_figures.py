@@ -32774,6 +32774,102 @@ def build_fig379_exp1178_1180(r1178: dict, r1179: dict, r1180: dict) -> str:
     return "\n".join(svg) + "\n"
 
 
+
+def build_fig380_exp1181_1183(r1181: dict, r1182: dict, r1183: dict) -> str:
+    """Fig. 380 (v15.260.0): 3-panel synthesis of Exp1181-Exp1183."""
+    W, H = 980, 410
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+        '<rect width="100%" height="100%" fill="#fafbfc"/>',
+        '<text x="490" y="28" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14.5" font-weight="bold" fill="#111827">Fig. 380 (v15.260.0): R1 Prefix Gradient, C13 Bipolar Idiom Split &amp; P0 p/f Spatial-Ink Audit</text>',
+        '<text x="490" y="46" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.0" fill="#4b5563">Exp1181: 12/18 R1 gradient (A/B r=0.85, 97.1% 1D) | Exp1182: 98 true chains vs 39 split artifacts | Exp1183: B/H2 page-top 3.9x</text>',
+    ]
+
+    # Panel A: Exp1181
+    ax, ay, aw, ah = 20, 62, 304, 326
+    svg.append(f'<rect x="{ax}" y="{ay}" width="{aw}" height="{ah}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{ax+12}" y="{ay+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#1e3a8a">A. Exp1181: R1 Interior Gradient</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Mean strict-interior rel-pos (Early -&gt; Late)</text>')
+
+    rk = r1181["r1_interior_ranking"]
+    sel_a = rk[:3] + [rk[len(rk)//2]] + rk[-3:]
+    bar_x = ax + 78
+    bar_max_w = 158
+    for i, row in enumerate(sel_a):
+        y = ay + 56 + i * 33
+        val = row["mean_rel_pos"]
+        bw = max(2.0, bar_max_w * min(val / 0.70, 1.0))
+        col = "#2563eb" if val < 0.48 else ("#64748b" if val < 0.53 else "#dc2626")
+        lbl = f"{row['r1_prefix']} (n={row['n_interior']})"
+        svg.append(f'<text x="{bar_x-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bar_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bar_x+bar_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">{val:.3f}</text>')
+    s81 = r1181["summary"]
+    svg.append(f'<text x="{ax+12}" y="{ay+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">Currier A/B r={s81["currier_A_vs_B_r"]:.3f}; Odd/Even r={s81["odd_even_and_unan_r"][0]:.3f}</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#1e40af">70/147 dir chains (97.1% agree with 1D gradient)</text>')
+
+    # Panel B: Exp1182
+    bx, by, bw_box, bh = 338, 62, 304, 326
+    svg.append(f'<rect x="{bx}" y="{by}" width="{bw_box}" height="{bh}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{bx+12}" y="{by+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#065f46">B. Exp1182: 158 Idioms Split</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Split Artifacts (39) vs True 2-Word Chains (98)</text>')
+
+    s82 = r1182["summary"]
+    metrics_b = [
+        ("True Tok Share", s82["true_pure_types_and_token_share_pct"][1], f"{s82['true_pure_types_and_token_share_pct'][1]:.1f}%", "#059669"),
+        ("Artifact Share", s82["artifact_types_and_token_share_pct"][1], f"{s82['artifact_types_and_token_share_pct'][1]:.1f}%", "#dc2626"),
+        ("Artifact Comma", s82["comma_pct_artifact_vs_true_vs_bg"][0], f"{s82['comma_pct_artifact_vs_true_vs_bg'][0]:.1f}%", "#ea580c"),
+        ("True Comma", s82["comma_pct_artifact_vs_true_vs_bg"][1], f"{s82['comma_pct_artifact_vs_true_vs_bg'][1]:.1f}%", "#10b981"),
+        ("Art. IT-Fused", s82["it_fused_1word_pct_artifact_vs_true"][0], f"{s82['it_fused_1word_pct_artifact_vs_true'][0]:.1f}%", "#b91c1c"),
+        ("True IT-2Word", s82["it_2word_agree_pct_artifact_vs_true"][1], f"{s82['it_2word_agree_pct_artifact_vs_true'][1]:.1f}%", "#2563eb"),
+        ("Art. IT-2Word", s82["it_2word_agree_pct_artifact_vs_true"][0], f"{s82['it_2word_agree_pct_artifact_vs_true'][0]:.1f}%", "#94a3b8"),
+    ]
+    bx_bar = bx + 106
+    b_max_w = 132
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_b):
+        y = by + 56 + i * 33
+        bw = max(2.0, b_max_w * min(val / 100.0, 1.0))
+        svg.append(f'<text x="{bx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{b_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bx_bar+b_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">True 98: A=20, B=66, Shared=12 (0.0% IT-fused)</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#b91c1c">Comma p=6.9e-24; IT-fused p=6.5e-24 (bg 7.9%)</text>')
+
+    # Panel C: Exp1183
+    cx, cy, cw, ch = 656, 62, 304, 326
+    svg.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{cx+12}" y="{cy+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#7c2d12">C. Exp1183: P0 p/f Spatial &amp; k/t</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">W1..end p/f (%) Page-Top vs Mid &amp; k/t swap</text>')
+
+    sp = r1183["part1_page_top_vs_mid_page_spatial"]
+    s83 = r1183["summary"]
+    metrics_c = [
+        ("B Top P0 p/f", sp["Currier_B"]["page_top_W1_END_pf_pct"], f"{sp['Currier_B']['page_top_W1_END_pf_pct']:.1f}%", "#dc2626", 75.0),
+        ("B Mid P0 p/f", sp["Currier_B"]["mid_page_W1_END_pf_pct"], f"{sp['Currier_B']['mid_page_W1_END_pf_pct']:.1f}%", "#f97316", 75.0),
+        ("A Top P0 p/f", sp["Currier_A"]["page_top_W1_END_pf_pct"], f"{sp['Currier_A']['page_top_W1_END_pf_pct']:.1f}%", "#2563eb", 75.0),
+        ("A Mid P0 p/f", sp["Currier_A"]["mid_page_W1_END_pf_pct"], f"{sp['Currier_A']['mid_page_W1_END_pf_pct']:.1f}%", "#60a5fa", 75.0),
+        ("p -&gt; k / t hit", s83["p_hit_k_t_strip_pct"][0], f"{s83['p_hit_k_t_strip_pct'][0]:.0f}/{s83['p_hit_k_t_strip_pct'][1]:.0f}%", "#7c3aed", 75.0),
+        ("f -&gt; k / t hit", s83["f_hit_k_t_strip_pct"][0], f"{s83['f_hit_k_t_strip_pct'][0]:.0f}/{s83['f_hit_k_t_strip_pct'][1]:.0f}%", "#a855f7", 75.0),
+        ("p/f Strip hit", s83["p_hit_k_t_strip_pct"][2], f"{s83['p_hit_k_t_strip_pct'][2]:.1f}%", "#059669", 75.0),
+    ]
+    cx_bar = cx + 102
+    c_max_w = 132
+    for i, (lbl, val, vtxt, col, denom) in enumerate(metrics_c):
+        y = cy + 56 + i * 33
+        bw = max(2.0, c_max_w * min(val / denom, 1.0))
+        svg.append(f'<text x="{cx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{c_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{cx_bar+c_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#065f46">B/H2 top OR=3.34/3.91 vs A flat; k/t spec p=0.39</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#1e40af">150-dpi (133 mapped): top asc p=4.4e-24 (hi/lo ns)</text>')
+
+    svg.append('</svg>')
+    return "\n".join(svg) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -33943,6 +34039,9 @@ def generate_figures() -> list[Path]:
     r1178 = json.loads((RESULTS_DIR / "exp1178_c12_interior_positional_slot_syntax_vs_15c_latin.json").read_text(encoding="utf-8"))
     r1179 = json.loads((RESULTS_DIR / "exp1179_c13_supra_domino_idiom_catalog_and_15c_latin_formulaic.json").read_text(encoding="utf-8"))
     r1180 = json.loads((RESULTS_DIR / "exp1180_p0_paragraph_first_line_c8_hapax_gallows_and_function_audit.json").read_text(encoding="utf-8"))
+    r1181 = json.loads((RESULTS_DIR / "exp1181_r1_18prefix_relative_position_gradient_chains_and_invariance.json").read_text(encoding="utf-8"))
+    r1182 = json.loads((RESULTS_DIR / "exp1182_c13_158idioms_word_splitting_artifact_vs_true_formulaic_chains.json").read_text(encoding="utf-8"))
+    r1183 = json.loads((RESULTS_DIR / "exp1183_p0_pf_gallows_spatial_kt_mapping_and_150dpi_top_margin_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -34324,6 +34423,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig377_exp1172_1174_wrap_7of7_closure_dialect_split_and_all_r1_prefixes.svg", build_fig377_exp1172_1174(r1172, r1173, r1174)),
         (FIGURES_DIR / "fig378_exp1175_1177_h2_outlier_d_drop_context_and_19gate_fp8_holdout.svg", build_fig378_exp1175_1177(r1175, r1176, r1177)),
         (FIGURES_DIR / "fig379_exp1178_1180_c12_interior_c13_idioms_and_p0_function.svg", build_fig379_exp1178_1180(r1178, r1179, r1180)),
+        (FIGURES_DIR / "fig380_exp1181_1183_r1_gradient_c13_bipolar_and_p0_spatial_ink.svg", build_fig380_exp1181_1183(r1181, r1182, r1183)),
     ]
     written = []
     for path, content in outputs:

@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1180,
-  "n_edges": 1782,
+  "n_nodes": 1183,
+  "n_edges": 1787,
   "status_counts": {
     "refuted": 48,
-    "supported": 1028,
+    "supported": 1031,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1392,
+    "derived_from": 1397,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -18240,6 +18240,11 @@
           "exp_id": "Exp552",
           "exp_num": 552,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1183",
+          "exp_num": 1183,
+          "relation": "derived_from"
         }
       ]
     },
@@ -18275,7 +18280,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1183",
+          "exp_num": 1183,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp545",
@@ -40315,7 +40326,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1181",
+          "exp_num": 1181,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1179",
@@ -40339,7 +40356,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1182",
+          "exp_num": 1182,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1180",
@@ -40364,6 +40387,92 @@
         {
           "exp_id": "Exp1177",
           "exp_num": 1177,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1183",
+          "exp_num": 1183,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1181",
+      "exp_num": 1181,
+      "title": "R1 18-Prefix Strict-Interior Relative-Position Gradient, Directed Left-to-Right Chains & Cross-Cohort Invariance",
+      "headline": "Exp1181 (v15.260.0): R1 18-Prefix Strict-Interior Relative-Position Gradient, Left-to-Right Directed Transition Chains & Cross-Cohort (Currier A/B, Scribes H1/H2/H3,",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 380",
+      "script": "src/exp1181_r1_18prefix_relative_position_gradient_chains_and_invariance.py",
+      "parents": [
+        {
+          "exp_id": "Exp1178",
+          "exp_num": 1178,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1182",
+      "exp_num": 1182,
+      "title": "Bipolar Decomposition of All 158 Gate-C13 Supra-Domino Idioms: Word-Splitting Artifacts vs True Currier A/B Formulaic Chains",
+      "headline": "Exp1182 (v15.260.0): Bipolar Decomposition of the 158 Gate-C13 Supra-Domino Idioms Word-Splitting Artifacts (s aiin, or aiin, o l) vs True Currier A/B Formulaic 2-Word Chains",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 380",
+      "script": "src/exp1182_c13_158idioms_word_splitting_artifact_vs_true_formulaic_chains.py",
+      "parents": [
+        {
+          "exp_id": "Exp1179",
+          "exp_num": 1179,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1183",
+      "exp_num": 1183,
+      "title": "Spatial Page-Top vs Mid-Page P0 p/f Diffusion, p<->k vs f<->t Substitution Specificity & 150-dpi Top-Margin Ascender Audit",
+      "headline": "Exp1183 (v15.260.0): Spatial, Morphological & 150-dpi Top-Margin Physical Audit of P0 p/f Gallows 6.7x Diffusion — Page-Top P0 vs Mid-Page P0, p<->k vs f<->t Substitution",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 380",
+      "script": "src/exp1183_p0_pf_gallows_spatial_kt_mapping_and_150dpi_top_margin_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp543",
+          "exp_num": 543,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp544",
+          "exp_num": 544,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1180",
+          "exp_num": 1180,
           "relation": "derived_from"
         }
       ],
@@ -47803,6 +47912,24 @@
       "target_num": 552,
       "relation": "derived_from",
       "note": "Cited in Exp552 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp543",
+      "target": "Exp1183",
+      "source_num": 543,
+      "target_num": 1183,
+      "relation": "derived_from",
+      "note": "Cited in Exp1183 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp544",
+      "target": "Exp1183",
+      "source_num": 544,
+      "target_num": 1183,
+      "relation": "derived_from",
+      "note": "Cited in Exp1183 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -56407,6 +56534,33 @@
       "target_num": 1180,
       "relation": "derived_from",
       "note": "Cited in Exp1180 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1178",
+      "target": "Exp1181",
+      "source_num": 1178,
+      "target_num": 1181,
+      "relation": "derived_from",
+      "note": "Cited in Exp1181 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1179",
+      "target": "Exp1182",
+      "source_num": 1179,
+      "target_num": 1182,
+      "relation": "derived_from",
+      "note": "Cited in Exp1182 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1180",
+      "target": "Exp1183",
+      "source_num": 1180,
+      "target_num": 1183,
+      "relation": "derived_from",
+      "note": "Cited in Exp1183 docstring",
       "evidence_source": "docstring"
     }
   ]
