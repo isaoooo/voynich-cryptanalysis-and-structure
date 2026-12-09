@@ -1,6 +1,6 @@
 {
-  "version": "15.237.0",
-  "n_experiments_indexed": 1114,
+  "version": "15.238.0",
+  "n_experiments_indexed": 1117,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31260,6 +31260,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Final Showdown: Real-Corpus Meaningful Hybrid vs Zero-Plaintext Productive 5-Dial + 2-Stem Compound + d=1 Variant Generator vs MS 408 on Unified FP8+ Hapax Anatomy Scorecard",
       "headline": "Exp1114: Final Showdown — Does FP8 Force Meaningful Open-Class Vocabulary? Real-Corpus Meaningful Hybrid (Exp1113) vs Strongest Zero-Plaintext Productive 5-Dial +",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1115,
+      "exp_id": "Exp1115",
+      "script": "src/exp1115_ms408_hapax_h2_pinning_3factor_anatomy.py",
+      "result_json": "results/exp1115_ms408_hapax_h2_pinning_3factor_anatomy.json",
+      "figure": "Fig. 358",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Direct 3-Factor Anatomy of MS 408 Q20's h2=1.76 Pinning Mechanism Under a 68.6% Hapax Tail (Band & Length-Matched h2, Core 2/3-Gram Closure, Word-Position Slot h2)",
+      "headline": "Exp1115: Direct 3-Factor Anatomy of MS 408 Q20's h2=1.76 Pinning Mechanism Under a 68.6% Hapax Tail — MS 408 vs Exp1114 Hybrids (4) & Zero-Plaintext Generators (4).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1116,
+      "exp_id": "Exp1116",
+      "script": "src/exp1116_trigram_closed_automaton_vs_hybrid_8of8_showdown.py",
+      "result_json": "results/exp1116_trigram_closed_automaton_vs_hybrid_8of8_showdown.json",
+      "figure": "Fig. 358",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Core-3-Gram-Closed & Core-Pinned Showdown: Zero-Plaintext Productive Automata vs Real-Corpus Meaningful Hybrids on All 8 Fingerprints + Hapax Anatomy + Open-Noun MI/Recall",
+      "headline": "Exp1116: Core-3-Gram-Closed & Core-Pinned Showdown — Can Zero-Plaintext Productive Automata OR Real-Corpus Meaningful Hybrids Break 8/8 (7 Hard Fingerprints + FP8)?",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1117,
+      "exp_id": "Exp1117",
+      "script": "src/exp1117_cross_section_7sections_window_matched_fp8_and_hapax_h2_map.py",
+      "result_json": "results/exp1117_cross_section_7sections_window_matched_fp8_and_hapax_h2_map.json",
+      "figure": "Fig. 358",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Cross-Manuscript 7-Section & Currier A/B Window-Matched FP8 + Hapax h2 3-Factor Anatomy Map (W=2,500 & W=5,000)",
+      "headline": "Exp1117: Cross-Manuscript 7-Section & Currier A/B Window-Matched FP8 + Hapax h2 3-Factor Anatomy Map (W=2,500 & W=5,000).",
       "fdr_tests": []
     }
   ]

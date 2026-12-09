@@ -1130,6 +1130,9 @@ from exp1111_reversible_hmax_phase_transition_and_eighth_fingerprint import run_
 from exp1112_corpora_full_inventory_and_multilingual_fp8_map import run_exp1112
 from exp1113_real_corpus_closed_frame_open_noun_hybrid_fp8 import run_exp1113
 from exp1114_fp8_meaningful_hybrid_vs_zero_plaintext_productive_generator import run_exp1114
+from exp1115_ms408_hapax_h2_pinning_3factor_anatomy import run_exp1115
+from exp1116_trigram_closed_automaton_vs_hybrid_8of8_showdown import run_exp1116
+from exp1117_cross_section_7sections_window_matched_fp8_and_hapax_h2_map import run_exp1117
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2271,6 +2274,9 @@ def main():
     r1112 = run_exp1112()
     r1113 = run_exp1113()
     r1114 = run_exp1114()
+    r1115 = run_exp1115()
+    r1116 = run_exp1116()
+    r1117 = run_exp1117()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3595,6 +3601,9 @@ def main():
             "exp1112_real_corpora_fp8_passers": len(r1112["fp8_double_paradox_verdict"]["raw_surface_passers"]) + len(r1112["fp8_double_paradox_verdict"]["ud_lemma_passers"]) + len(r1112["fp8_double_paradox_verdict"]["opt3b_encoded_passers"]),
             "exp1113_hybrid_all8fp_passers": len(r1113["summary"]["all_8_fp_passers"]),
             "exp1114_nonling_leafcache_heaps_beta": r1114["showdown_scorecard"]["NonLing_Prod5Dial_Comp_d1_LeafCache"]["fp8"]["heaps_beta"],
+            "exp1115_ms408_core_h2_bits": r1115["contender_anatomy"]["MS408_StarsQ20_Real"]["factor1_band_and_length"]["h2_core_self"],
+            "exp1116_h2_le_185_passers": len(r1116["summary"]["non_ms408_h2_le_185_passers"]),
+            "exp1117_currierB_fp8_blocks": r1117["currier_AB_2500_blocks"]["Currier_B_AllP"]["fp8_pass_blocks"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

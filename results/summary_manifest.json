@@ -1,5 +1,5 @@
 {
-  "version": "15.237.0",
+  "version": "15.238.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1302,6 +1302,9 @@
     "exp1111_ms408_heaps_beta": 0.797,
     "exp1112_real_corpora_fp8_passers": 0,
     "exp1113_hybrid_all8fp_passers": 0,
-    "exp1114_nonling_leafcache_heaps_beta": 0.8221
+    "exp1114_nonling_leafcache_heaps_beta": 0.8221,
+    "exp1115_ms408_core_h2_bits": 1.392,
+    "exp1116_h2_le_185_passers": 9,
+    "exp1117_currierB_fp8_blocks": 8
   }
 }

@@ -30836,6 +30836,10 @@ def build_fig357_exp1112_1114(r1112: dict, r1113: dict, r1114: dict) -> str:
     return (FIGURES_DIR / "fig357_exp1112_1114_multilingual_fp8_hybrid_and_productive_showdown.svg").read_text(encoding="utf-8")
 
 
+def build_fig358_exp1115_1117(r1115: dict, r1116: dict, r1117: dict) -> str:
+    return (FIGURES_DIR / "fig358_exp1115_1117_hapax_h2_pinning_trigram_showdown_and_7sec_map.svg").read_text(encoding="utf-8")
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31939,6 +31943,9 @@ def generate_figures() -> list[Path]:
     r1112 = json.loads((RESULTS_DIR / "exp1112_corpora_full_inventory_and_multilingual_fp8_map.json").read_text(encoding="utf-8"))
     r1113 = json.loads((RESULTS_DIR / "exp1113_real_corpus_closed_frame_open_noun_hybrid_fp8.json").read_text(encoding="utf-8"))
     r1114 = json.loads((RESULTS_DIR / "exp1114_fp8_meaningful_hybrid_vs_zero_plaintext_productive_generator.json").read_text(encoding="utf-8"))
+    r1115 = json.loads((RESULTS_DIR / "exp1115_ms408_hapax_h2_pinning_3factor_anatomy.json").read_text(encoding="utf-8"))
+    r1116 = json.loads((RESULTS_DIR / "exp1116_trigram_closed_automaton_vs_hybrid_8of8_showdown.json").read_text(encoding="utf-8"))
+    r1117 = json.loads((RESULTS_DIR / "exp1117_cross_section_7sections_window_matched_fp8_and_hapax_h2_map.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -32298,6 +32305,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig355_exp1106_1108_linebreak_3layer_coupled_capacity_and_q13_ln_spatial.svg", build_fig355_exp1106_1108(r1106, r1107, r1108)),
         (FIGURES_DIR / "fig356_exp1109_1111_visual_ink_bifolium_5dial_atomic_and_hmax_fp8.svg", build_fig356_exp1109_1111(r1109, r1110, r1111)),
         (FIGURES_DIR / "fig357_exp1112_1114_multilingual_fp8_hybrid_and_productive_showdown.svg", build_fig357_exp1112_1114(r1112, r1113, r1114)),
+        (FIGURES_DIR / "fig358_exp1115_1117_hapax_h2_pinning_trigram_showdown_and_7sec_map.svg", build_fig358_exp1115_1117(r1115, r1116, r1117)),
     ]
     written = []
     for path, content in outputs:
