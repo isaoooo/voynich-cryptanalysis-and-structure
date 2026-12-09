@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1189,
-  "n_edges": 1797,
+  "n_nodes": 1192,
+  "n_edges": 1800,
   "status_counts": {
     "refuted": 48,
-    "supported": 1037,
+    "supported": 1040,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1407,
+    "derived_from": 1410,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -40634,7 +40634,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1190",
+          "exp_num": 1190,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1188",
@@ -40657,7 +40663,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1191",
+          "exp_num": 1191,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1192",
+          "exp_num": 1192,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1189",
@@ -40688,6 +40705,75 @@
         {
           "exp_id": "Exp1186",
           "exp_num": 1186,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1190",
+      "exp_num": 1190,
+      "title": "Independent Additive Gradient gamma(R2) of Shared Stems: Ranking, Length/Glyph Proxy Control & Cross-Dialect/Scribe/ZL==IT Invariance",
+      "headline": "Exp1190 (v15.263.0): Independent Additive Gradient gamma(R2) of Shared Stems Strict-Interior Position Ranking, Length/Glyph Proxy vs True Lexical Slot Control,",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 383",
+      "script": "src/exp1190_r2_stem_independent_additive_gradient_anatomy_and_invariance.py",
+      "parents": [
+        {
+          "exp_id": "Exp1187",
+          "exp_num": 1187,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1191",
+      "exp_num": 1191,
+      "title": "Currier B Pure-98 Within-Paragraph Burstiness: Section/Folio Decomposition & Strict Within-Paragraph Unigram-Frequency Control",
+      "headline": "Exp1191 (v15.263.0): Section/Folio Decomposition & Unigram-Frequency Control of Currier B Pure-98 Formulaic Chain Within-Paragraph Burstiness (31.03%).",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 383",
+      "script": "src/exp1191_currierB_pure98_paragraph_burstiness_section_and_unigram_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp1188",
+          "exp_num": 1188,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1192",
+      "exp_num": 1192,
+      "title": "Reversible Bidirectional Pure-98 Pairs (w1 w2 vs w2 w1): Line-Position Shift, R1-Gradient Interference, Flanking-Context Divergence & Same-Paragraph Oscillation",
+      "headline": "Exp1192 (v15.263.0): Reversible Bidirectional Pure-98 Pairs (w1 w2 vs w2 w1) Line-Relative Position Shift, R1-Gradient Interference, Flanking-Context Divergence",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 383",
+      "script": "src/exp1192_pure98_reversible_bidirectional_pairs_position_shift_and_r1_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1188",
+          "exp_num": 1188,
           "relation": "derived_from"
         }
       ],
@@ -56866,6 +56952,33 @@
       "target_num": 1189,
       "relation": "derived_from",
       "note": "Cited in Exp1189 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1187",
+      "target": "Exp1190",
+      "source_num": 1187,
+      "target_num": 1190,
+      "relation": "derived_from",
+      "note": "Cited in Exp1190 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1188",
+      "target": "Exp1191",
+      "source_num": 1188,
+      "target_num": 1191,
+      "relation": "derived_from",
+      "note": "Cited in Exp1191 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1188",
+      "target": "Exp1192",
+      "source_num": 1188,
+      "target_num": 1192,
+      "relation": "derived_from",
+      "note": "Cited in Exp1192 docstring",
       "evidence_source": "docstring"
     }
   ]

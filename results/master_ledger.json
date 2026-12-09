@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1189,
+  "n_experiments_indexed": 1192,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32479,6 +32479,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Balneo Q13 Mid-Page P0 Substitute Paragraph-Initiation Marker Audit & Final Closure of P0 Decorative-Layout Investigation",
       "headline": "Exp1189 (v15.262.0): Balneo Q13 Mid-Page P0 Substitute Paragraph-Initiation Marker Audit & Final Closure of the P0 Decorative-Layout Line of Inquiry.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1190,
+      "exp_id": "Exp1190",
+      "script": "src/exp1190_r2_stem_independent_additive_gradient_anatomy_and_invariance.py",
+      "result_json": "results/exp1190_r2_stem_independent_additive_gradient_anatomy_and_invariance.json",
+      "figure": "Fig. 383",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Independent Additive Gradient gamma(R2) of Shared Stems: Ranking, Length/Glyph Proxy Control & Cross-Dialect/Scribe/ZL==IT Invariance",
+      "headline": "Exp1190 (v15.263.0): Independent Additive Gradient gamma(R2) of Shared Stems Strict-Interior Position Ranking, Length/Glyph Proxy vs True Lexical Slot Control,",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1191,
+      "exp_id": "Exp1191",
+      "script": "src/exp1191_currierB_pure98_paragraph_burstiness_section_and_unigram_control.py",
+      "result_json": "results/exp1191_currierB_pure98_paragraph_burstiness_section_and_unigram_control.json",
+      "figure": "Fig. 383",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Currier B Pure-98 Within-Paragraph Burstiness: Section/Folio Decomposition & Strict Within-Paragraph Unigram-Frequency Control",
+      "headline": "Exp1191 (v15.263.0): Section/Folio Decomposition & Unigram-Frequency Control of Currier B Pure-98 Formulaic Chain Within-Paragraph Burstiness (31.03%).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1192,
+      "exp_id": "Exp1192",
+      "script": "src/exp1192_pure98_reversible_bidirectional_pairs_position_shift_and_r1_audit.py",
+      "result_json": "results/exp1192_pure98_reversible_bidirectional_pairs_position_shift_and_r1_audit.json",
+      "figure": "Fig. 383",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Reversible Bidirectional Pure-98 Pairs (w1 w2 vs w2 w1): Line-Position Shift, R1-Gradient Interference, Flanking-Context Divergence & Same-Paragraph Oscillation",
+      "headline": "Exp1192 (v15.263.0): Reversible Bidirectional Pure-98 Pairs (w1 w2 vs w2 w1) Line-Relative Position Shift, R1-Gradient Interference, Flanking-Context Divergence",
       "fdr_tests": []
     }
   ]

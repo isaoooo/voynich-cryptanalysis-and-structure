@@ -1205,6 +1205,9 @@ from exp1186_currierB_h2_p0_page_top_pf_section_and_blank_gap_audit import run_e
 from exp1187_r1_r2_r3_3d_additive_position_matrix_and_interaction_audit import run_exp1187
 from exp1188_pure98_forward_reverse_asymmetry_burstiness_and_dialect_split import run_exp1188
 from exp1189_balneo_q13_mid_p0_substitute_markers_and_p0_layout_closure import run_exp1189
+from exp1190_r2_stem_independent_additive_gradient_anatomy_and_invariance import run_exp1190
+from exp1191_currierB_pure98_paragraph_burstiness_section_and_unigram_control import run_exp1191
+from exp1192_pure98_reversible_bidirectional_pairs_position_shift_and_r1_audit import run_exp1192
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2421,6 +2424,9 @@ def main():
     r1187 = run_exp1187()
     r1188 = run_exp1188()
     r1189 = run_exp1189()
+    r1190 = run_exp1190()
+    r1191 = run_exp1191()
+    r1192 = run_exp1192()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3853,6 +3859,12 @@ def main():
             "exp1188_currierB_burst_pct": r1188["summary"]["currierA_vs_B_within_para_repeat_pct"][1],
             "exp1189_balneo_mid_after_illust_pct": r1189["summary"]["balneo_mid_vs_body_after_illust_pct_and_p"][0],
             "exp1189_balneo_mid_w0_kt_pct": r1189["summary"]["balneo_mid_vs_top_vs_body_W0_kt_pct"][0],
+            "exp1190_glyph_proxy_share_pct": r1190["summary"]["proxy_vs_lexical_share_pct"][0],
+            "exp1190_currier_ab_gamma_r": r1190["summary"]["currier_A_vs_B_r_and_p"][0],
+            "exp1191_unigram_ctrl_repeat_z": r1191["summary"]["unigram_ctrl_allB_obs_vs_null_repeat_pct_z_p"][2],
+            "exp1191_unigram_ctrl_hits_ratio": r1191["summary"]["unigram_ctrl_allB_hits_obs_vs_null_ratio_z"][2],
+            "exp1192_same_para_osc_pct": r1192["summary"]["same_para_AB_BA_osc_obs_null_z_p"][0],
+            "exp1192_delta_alpha_asym_r": r1192["summary"]["delta_alpha_vs_asym_r_and_p"][0],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

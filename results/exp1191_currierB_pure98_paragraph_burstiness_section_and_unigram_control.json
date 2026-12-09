@@ -1,0 +1,268 @@
+{
+  "experiment": "Exp1191",
+  "title": "Currier B Pure-98 Within-Paragraph Burstiness: Section/Folio Decomposition & Strict Within-Paragraph Unigram-Frequency Control",
+  "part1_section_and_folio_decomposition": {
+    "by_section": {
+      "Currier_B_All": {
+        "n_occ": 525,
+        "n_active_chains": 66,
+        "obs_repeat_occ": 166,
+        "obs_repeat_pct": 31.62,
+        "null_repeat_pct": 12.74,
+        "null_sd": 1.98,
+        "z": 9.53,
+        "p_emp": 0.002,
+        "n_multihit_cells": 73
+      },
+      "Balneo_Q13": {
+        "n_occ": 263,
+        "n_active_chains": 56,
+        "obs_repeat_occ": 94,
+        "obs_repeat_pct": 35.74,
+        "null_repeat_pct": 23.98,
+        "null_sd": 3.2,
+        "z": 3.68,
+        "p_emp": 0.002,
+        "n_multihit_cells": 41
+      },
+      "Stars_Q20": {
+        "n_occ": 181,
+        "n_active_chains": 59,
+        "obs_repeat_occ": 59,
+        "obs_repeat_pct": 32.6,
+        "null_repeat_pct": 14.4,
+        "null_sd": 3.48,
+        "z": 5.24,
+        "p_emp": 0.002,
+        "n_multihit_cells": 26
+      },
+      "Herbal_B": {
+        "n_occ": 41,
+        "n_active_chains": 27,
+        "obs_repeat_occ": 6,
+        "obs_repeat_pct": 14.63,
+        "null_repeat_pct": 3.21,
+        "null_sd": 3.67,
+        "z": 3.11,
+        "p_emp": 0.02196,
+        "n_multihit_cells": 3
+      },
+      "Currier_B_excl_Balneo_Q13": {
+        "n_occ": 262,
+        "n_active_chains": 66,
+        "obs_repeat_occ": 72,
+        "obs_repeat_pct": 27.48,
+        "null_repeat_pct": 9.39,
+        "null_sd": 2.36,
+        "z": 7.67,
+        "p_emp": 0.002,
+        "n_multihit_cells": 32
+      },
+      "Currier_B_excl_Top3_Folios": {
+        "n_occ": 453,
+        "n_active_chains": 66,
+        "obs_repeat_occ": 122,
+        "obs_repeat_pct": 26.93,
+        "null_repeat_pct": 11.39,
+        "null_sd": 2.01,
+        "z": 7.72,
+        "p_emp": 0.002,
+        "n_multihit_cells": 55
+      }
+    },
+    "top5_bursty_folios": [
+      {
+        "folio": "f111v",
+        "section": "Stars_Q20",
+        "repeat_occ": 18,
+        "total_pureB_occ": 28
+      },
+      {
+        "folio": "f84v",
+        "section": "Balneo_Q13",
+        "repeat_occ": 13,
+        "total_pureB_occ": 21
+      },
+      {
+        "folio": "f75r",
+        "section": "Balneo_Q13",
+        "repeat_occ": 13,
+        "total_pureB_occ": 23
+      },
+      {
+        "folio": "f116r",
+        "section": "Stars_Q20",
+        "repeat_occ": 11,
+        "total_pureB_occ": 22
+      },
+      {
+        "folio": "f77v",
+        "section": "Balneo_Q13",
+        "repeat_occ": 10,
+        "total_pureB_occ": 20
+      }
+    ]
+  },
+  "part2_within_paragraph_unigram_frequency_control": {
+    "Currier_B_All": {
+      "obs_total_hits": 525,
+      "unigram_null_total_hits_mean": 161.91,
+      "total_hits_ratio_obs_over_null": 3.243,
+      "total_hits_z": 32.48,
+      "total_hits_p": 0.00249,
+      "obs_repeat_pct": 31.62,
+      "unigram_null_repeat_pct_mean": 14.06,
+      "unigram_null_repeat_pct_sd": 3.82,
+      "repeat_pct_excess_pp": 17.56,
+      "repeat_pct_ratio_obs_over_null": 2.249,
+      "repeat_pct_z": 4.6,
+      "repeat_pct_p": 0.00249,
+      "obs_multihit_cells": 73,
+      "unigram_null_multihit_cells_mean": 10.86,
+      "multihit_cells_z": 19.85,
+      "multihit_cells_p": 0.00249
+    },
+    "Balneo_Q13": {
+      "obs_total_hits": 263,
+      "unigram_null_total_hits_mean": 93.7,
+      "total_hits_ratio_obs_over_null": 2.807,
+      "total_hits_z": 18.22,
+      "total_hits_p": 0.00249,
+      "obs_repeat_pct": 35.74,
+      "unigram_null_repeat_pct_mean": 16.48,
+      "unigram_null_repeat_pct_sd": 5.32,
+      "repeat_pct_excess_pp": 19.26,
+      "repeat_pct_ratio_obs_over_null": 2.169,
+      "repeat_pct_z": 3.62,
+      "repeat_pct_p": 0.00249,
+      "obs_multihit_cells": 41,
+      "unigram_null_multihit_cells_mean": 7.36,
+      "multihit_cells_z": 13.11,
+      "multihit_cells_p": 0.00249
+    },
+    "Stars_Q20": {
+      "obs_total_hits": 181,
+      "unigram_null_total_hits_mean": 47.76,
+      "total_hits_ratio_obs_over_null": 3.79,
+      "total_hits_z": 21.61,
+      "total_hits_p": 0.00249,
+      "obs_repeat_pct": 32.6,
+      "unigram_null_repeat_pct_mean": 13.53,
+      "unigram_null_repeat_pct_sd": 6.87,
+      "repeat_pct_excess_pp": 19.07,
+      "repeat_pct_ratio_obs_over_null": 2.409,
+      "repeat_pct_z": 2.78,
+      "repeat_pct_p": 0.00499,
+      "obs_multihit_cells": 26,
+      "unigram_null_multihit_cells_mean": 3.09,
+      "multihit_cells_z": 13.88,
+      "multihit_cells_p": 0.00249
+    },
+    "Herbal_B": {
+      "obs_total_hits": 41,
+      "unigram_null_total_hits_mean": 10.38,
+      "total_hits_ratio_obs_over_null": 3.95,
+      "total_hits_z": 9.4,
+      "total_hits_p": 0.00249,
+      "obs_repeat_pct": 14.63,
+      "unigram_null_repeat_pct_mean": 1.41,
+      "unigram_null_repeat_pct_sd": 4.88,
+      "repeat_pct_excess_pp": 13.22,
+      "repeat_pct_ratio_obs_over_null": 10.379,
+      "repeat_pct_z": 2.71,
+      "repeat_pct_p": 0.05237,
+      "obs_multihit_cells": 3,
+      "unigram_null_multihit_cells_mean": 0.09,
+      "multihit_cells_z": 9.7,
+      "multihit_cells_p": 0.00249
+    },
+    "Currier_B_excl_Balneo_Q13": {
+      "obs_total_hits": 262,
+      "unigram_null_total_hits_mean": 69.29,
+      "total_hits_ratio_obs_over_null": 3.781,
+      "total_hits_z": 24.36,
+      "total_hits_p": 0.00249,
+      "obs_repeat_pct": 27.48,
+      "unigram_null_repeat_pct_mean": 11.19,
+      "unigram_null_repeat_pct_sd": 5.21,
+      "repeat_pct_excess_pp": 16.29,
+      "repeat_pct_ratio_obs_over_null": 2.456,
+      "repeat_pct_z": 3.13,
+      "repeat_pct_p": 0.00249,
+      "obs_multihit_cells": 32,
+      "unigram_null_multihit_cells_mean": 3.72,
+      "multihit_cells_z": 15.3,
+      "multihit_cells_p": 0.00249
+    },
+    "Currier_B_ZL_IT_Unanimous": {
+      "obs_total_hits": 229,
+      "unigram_null_total_hits_mean": 79.89,
+      "total_hits_ratio_obs_over_null": 2.866,
+      "total_hits_z": 18.04,
+      "total_hits_p": 0.00249,
+      "obs_repeat_pct": 20.96,
+      "unigram_null_repeat_pct_mean": 8.43,
+      "unigram_null_repeat_pct_sd": 4.54,
+      "repeat_pct_excess_pp": 12.53,
+      "repeat_pct_ratio_obs_over_null": 2.486,
+      "repeat_pct_z": 2.76,
+      "repeat_pct_p": 0.00748,
+      "obs_multihit_cells": 22,
+      "unigram_null_multihit_cells_mean": 3.31,
+      "multihit_cells_z": 10.26,
+      "multihit_cells_p": 0.00249
+    }
+  },
+  "summary": {
+    "section_obs_vs_null_repeat_pct_Balneo_Stars_HerbalB_ExclBalneo": [
+      [
+        35.74,
+        23.98,
+        3.68,
+        0.002
+      ],
+      [
+        32.6,
+        14.4,
+        5.24,
+        0.002
+      ],
+      [
+        14.63,
+        3.21,
+        3.11,
+        0.02196
+      ],
+      [
+        27.48,
+        9.39,
+        7.67,
+        0.002
+      ]
+    ],
+    "unigram_ctrl_allB_obs_vs_null_repeat_pct_z_p": [
+      31.62,
+      14.06,
+      4.6,
+      0.00249
+    ],
+    "unigram_ctrl_allB_hits_obs_vs_null_ratio_z": [
+      525,
+      161.91,
+      3.243,
+      32.48
+    ],
+    "unigram_ctrl_Balneo_vs_Stars_repeat_z_p": [
+      [
+        3.62,
+        0.00249
+      ],
+      [
+        2.78,
+        0.00499
+      ]
+    ],
+    "verdict": "GENUINE_BIGRAM_SPECIFIC_BURSTINESS_ACROSS_CURRIER_B_SECTIONS"
+  },
+  "historical_plaintext_words_claimed": 0
+}

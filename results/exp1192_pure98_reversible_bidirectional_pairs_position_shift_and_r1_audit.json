@@ -1,0 +1,339 @@
+{
+  "experiment": "Exp1192",
+  "title": "Reversible Bidirectional Pure-98 Pairs (w1 w2 vs w2 w1): Line-Position Shift, R1-Gradient Interference, Flanking-Context Divergence & Same-Paragraph Oscillation",
+  "part1_position_and_margin_shift": {
+    "All_83_Reversible": {
+      "n_pairs": 83,
+      "fwd_n": 673,
+      "rev_n": 409,
+      "fwd_mid_pos_mean": 0.5135,
+      "rev_mid_pos_mean": 0.4873,
+      "delta_rev_minus_fwd_pooled": -0.0262,
+      "mw_all_pos_p": 0.11070838578195752,
+      "paired_mean_diff_rev_minus_fwd": -0.0241,
+      "paired_wilcoxon_p": 0.14067268068406802,
+      "fwd_strict_int_mean": 0.4991,
+      "rev_strict_int_mean": 0.4776,
+      "mw_strict_int_p": 0.3045943164421475,
+      "fwd_w0_pct": 5.65,
+      "rev_w0_pct": 8.8,
+      "w0_fisher_p": 0.06173254506455591,
+      "fwd_wend_pct": 9.21,
+      "rev_wend_pct": 9.29,
+      "wend_fisher_p": 1.0
+    },
+    "Core_Rev_ge3": {
+      "n_pairs": 53,
+      "fwd_n": 482,
+      "rev_n": 367,
+      "fwd_mid_pos_mean": 0.5148,
+      "rev_mid_pos_mean": 0.4853,
+      "delta_rev_minus_fwd_pooled": -0.0295,
+      "mw_all_pos_p": 0.10490820754526888,
+      "paired_mean_diff_rev_minus_fwd": -0.0328,
+      "paired_wilcoxon_p": 0.09427882333847692,
+      "fwd_strict_int_mean": 0.4922,
+      "rev_strict_int_mean": 0.4733,
+      "mw_strict_int_p": 0.4105440748543281,
+      "fwd_w0_pct": 4.36,
+      "rev_w0_pct": 8.72,
+      "w0_fisher_p": 0.010070570323157235,
+      "fwd_wend_pct": 9.54,
+      "rev_wend_pct": 9.54,
+      "wend_fisher_p": 1.0
+    },
+    "Core_Rev_ge5": {
+      "n_pairs": 34,
+      "fwd_n": 343,
+      "rev_n": 298,
+      "fwd_mid_pos_mean": 0.519,
+      "rev_mid_pos_mean": 0.486,
+      "delta_rev_minus_fwd_pooled": -0.033,
+      "mw_all_pos_p": 0.11447072601360757,
+      "paired_mean_diff_rev_minus_fwd": -0.0399,
+      "paired_wilcoxon_p": 0.08113619292721826,
+      "fwd_strict_int_mean": 0.4805,
+      "rev_strict_int_mean": 0.4672,
+      "mw_strict_int_p": 0.6211453338066757,
+      "fwd_w0_pct": 3.79,
+      "rev_w0_pct": 8.39,
+      "w0_fisher_p": 0.018084778018098026,
+      "fwd_wend_pct": 11.66,
+      "rev_wend_pct": 10.4,
+      "wend_fisher_p": 0.7052946502271514
+    },
+    "ZL_IT_Unanimous_Reversible": {
+      "n_pairs": 60,
+      "fwd_n": 240,
+      "rev_n": 187,
+      "fwd_mid_pos_mean": 0.529,
+      "rev_mid_pos_mean": 0.4887,
+      "delta_rev_minus_fwd_pooled": -0.0403,
+      "mw_all_pos_p": 0.10966614818395685,
+      "paired_mean_diff_rev_minus_fwd": -0.0679,
+      "paired_wilcoxon_p": 0.06624297897726684,
+      "fwd_strict_int_mean": 0.513,
+      "rev_strict_int_mean": 0.4752,
+      "mw_strict_int_p": 0.2591867674375372,
+      "fwd_w0_pct": 5.83,
+      "rev_w0_pct": 9.63,
+      "w0_fisher_p": 0.14404715646878144,
+      "fwd_wend_pct": 11.25,
+      "rev_wend_pct": 10.7,
+      "wend_fisher_p": 0.8776037687084525
+    }
+  },
+  "part2_r1_gradient_interference": {
+    "same_R1_n_pairs": 11,
+    "same_R1_pooled_fwd_share_pct": 62.5,
+    "same_R1_mean_asym": 0.4113,
+    "cross_R1_n_pairs": 87,
+    "cross_R1_pooled_fwd_share_pct": 65.6,
+    "cross_R1_mean_asym": 0.4324,
+    "same_vs_cross_asym_mw_p": 0.812698036856556,
+    "same_vs_cross_pooled_fisher_p": 0.4568775606813929,
+    "delta_alpha_vs_asym_spearman_r": 0.0125,
+    "delta_alpha_vs_asym_p": 0.9027348225750026,
+    "gradient_concordant_rev_pairs_pos_shift": {
+      "n_pairs": 45,
+      "fwd_n": 384,
+      "rev_n": 209,
+      "fwd_mid_pos_mean": 0.4973,
+      "rev_mid_pos_mean": 0.4712,
+      "delta_rev_minus_fwd_pooled": -0.0262,
+      "mw_all_pos_p": 0.23878581127724086,
+      "paired_mean_diff_rev_minus_fwd": -0.0315,
+      "paired_wilcoxon_p": 0.13428458031188484,
+      "fwd_strict_int_mean": 0.4795,
+      "rev_strict_int_mean": 0.4621,
+      "mw_strict_int_p": 0.5934781536318656,
+      "fwd_w0_pct": 5.21,
+      "rev_w0_pct": 10.53,
+      "w0_fisher_p": 0.019032487483894286,
+      "fwd_wend_pct": 7.81,
+      "rev_wend_pct": 9.57,
+      "wend_fisher_p": 0.536289661862173
+    },
+    "gradient_discordant_rev_pairs_pos_shift": {
+      "n_pairs": 29,
+      "fwd_n": 212,
+      "rev_n": 146,
+      "fwd_mid_pos_mean": 0.5397,
+      "rev_mid_pos_mean": 0.4861,
+      "delta_rev_minus_fwd_pooled": -0.0536,
+      "mw_all_pos_p": 0.05005685533777681,
+      "paired_mean_diff_rev_minus_fwd": -0.0379,
+      "paired_wilcoxon_p": 0.25600792095065117,
+      "fwd_strict_int_mean": 0.5299,
+      "rev_strict_int_mean": 0.4666,
+      "mw_strict_int_p": 0.05987720487505499,
+      "fwd_w0_pct": 6.13,
+      "rev_w0_pct": 6.85,
+      "w0_fisher_p": 0.8283218964664755,
+      "fwd_wend_pct": 11.32,
+      "rev_wend_pct": 8.22,
+      "wend_fisher_p": 0.37564845993952756
+    }
+  },
+  "part3_flanking_context_and_oscillation": {
+    "left_R1_JSD_obs_vs_null_p": [
+      0.014,
+      0.0131,
+      0.3591
+    ],
+    "right_R1_JSD_obs_vs_null_p": [
+      0.0201,
+      0.0135,
+      0.08978
+    ],
+    "left_word_JSD_obs_vs_null_p": [
+      0.3197,
+      0.3535,
+      1.0
+    ],
+    "right_word_JSD_obs_vs_null_p": [
+      0.2821,
+      0.3551,
+      1.0
+    ],
+    "same_para_AB_BA_oscillation": {
+      "obs_co_para_rev_occ": 139,
+      "tot_rev_occ": 409,
+      "obs_pct": 33.99,
+      "null_pct": 12.73,
+      "z": 12.19,
+      "p_emp": 0.00249
+    },
+    "top_reversible_pairs_rev_ge4": [
+      {
+        "pair": "chedy qokain",
+        "fwd": 18,
+        "rev": 13,
+        "same_r1": false,
+        "rev_co_para_pct": 84.6,
+        "fwd_pos": 0.563,
+        "rev_pos": 0.509
+      },
+      {
+        "pair": "qokain chedy",
+        "fwd": 13,
+        "rev": 18,
+        "same_r1": false,
+        "rev_co_para_pct": 61.1,
+        "fwd_pos": 0.509,
+        "rev_pos": 0.563
+      },
+      {
+        "pair": "qokedy shedy",
+        "fwd": 9,
+        "rev": 21,
+        "same_r1": false,
+        "rev_co_para_pct": 38.1,
+        "fwd_pos": 0.441,
+        "rev_pos": 0.409
+      },
+      {
+        "pair": "shedy qokedy",
+        "fwd": 21,
+        "rev": 9,
+        "same_r1": false,
+        "rev_co_para_pct": 55.6,
+        "fwd_pos": 0.409,
+        "rev_pos": 0.441
+      },
+      {
+        "pair": "chedy qol",
+        "fwd": 13,
+        "rev": 15,
+        "same_r1": false,
+        "rev_co_para_pct": 53.3,
+        "fwd_pos": 0.563,
+        "rev_pos": 0.501
+      },
+      {
+        "pair": "qokedy qokeedy",
+        "fwd": 14,
+        "rev": 12,
+        "same_r1": true,
+        "rev_co_para_pct": 33.3,
+        "fwd_pos": 0.471,
+        "rev_pos": 0.556
+      },
+      {
+        "pair": "qokeedy qokedy",
+        "fwd": 12,
+        "rev": 14,
+        "same_r1": true,
+        "rev_co_para_pct": 57.1,
+        "fwd_pos": 0.556,
+        "rev_pos": 0.471
+      },
+      {
+        "pair": "shedy qokaiin",
+        "fwd": 17,
+        "rev": 9,
+        "same_r1": false,
+        "rev_co_para_pct": 55.6,
+        "fwd_pos": 0.469,
+        "rev_pos": 0.418
+      },
+      {
+        "pair": "chedy qokeey",
+        "fwd": 19,
+        "rev": 6,
+        "same_r1": false,
+        "rev_co_para_pct": 33.3,
+        "fwd_pos": 0.567,
+        "rev_pos": 0.463
+      },
+      {
+        "pair": "qokedy chedy",
+        "fwd": 10,
+        "rev": 13,
+        "same_r1": false,
+        "rev_co_para_pct": 30.8,
+        "fwd_pos": 0.589,
+        "rev_pos": 0.436
+      },
+      {
+        "pair": "shey qokain",
+        "fwd": 17,
+        "rev": 6,
+        "same_r1": false,
+        "rev_co_para_pct": 33.3,
+        "fwd_pos": 0.44,
+        "rev_pos": 0.49
+      },
+      {
+        "pair": "shedy qokal",
+        "fwd": 9,
+        "rev": 12,
+        "same_r1": false,
+        "rev_co_para_pct": 41.7,
+        "fwd_pos": 0.496,
+        "rev_pos": 0.423
+      },
+      {
+        "pair": "shedy qokeedy",
+        "fwd": 15,
+        "rev": 6,
+        "same_r1": false,
+        "rev_co_para_pct": 33.3,
+        "fwd_pos": 0.474,
+        "rev_pos": 0.36
+      },
+      {
+        "pair": "cthy daiin",
+        "fwd": 7,
+        "rev": 11,
+        "same_r1": false,
+        "rev_co_para_pct": 9.1,
+        "fwd_pos": 0.563,
+        "rev_pos": 0.732
+      },
+      {
+        "pair": "daiin cthy",
+        "fwd": 11,
+        "rev": 7,
+        "same_r1": false,
+        "rev_co_para_pct": 14.3,
+        "fwd_pos": 0.732,
+        "rev_pos": 0.563
+      }
+    ]
+  },
+  "summary": {
+    "n_reversible_all_ge3_ge5": [
+      83,
+      53,
+      34
+    ],
+    "all83_fwd_vs_rev_mid_pos_mw_p_wilc_p": [
+      0.5135,
+      0.4873,
+      0.11071,
+      0.14067
+    ],
+    "same_vs_cross_R1_fwd_share_pct_and_p": [
+      62.5,
+      65.6,
+      0.45688
+    ],
+    "delta_alpha_vs_asym_r_and_p": [
+      0.0125,
+      0.90273
+    ],
+    "flanking_R1_JSD_left_right_p": [
+      0.3591,
+      0.08978
+    ],
+    "same_para_AB_BA_osc_obs_null_z_p": [
+      33.99,
+      12.73,
+      12.19,
+      0.00249
+    ],
+    "verdict": "LOCAL_LEXICAL_PAIR_OSCILLATION_IN_SAME_INTERIOR_SLOT_INDEPENDENT_OF_R1_GRADIENT"
+  },
+  "historical_plaintext_words_claimed": 0
+}

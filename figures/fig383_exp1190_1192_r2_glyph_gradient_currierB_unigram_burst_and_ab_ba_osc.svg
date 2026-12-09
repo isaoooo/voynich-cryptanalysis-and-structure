@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 440" width="1040" height="440" role="img" aria-label="Fig. 383 — R2 Glyph Gradient (Exp1190), Currier B Unigram-Controlled Burstiness (Exp1191) &amp; Reversible Pair Oscillation (Exp1192)">
+  <title>Fig. 383 — R2 Glyph Gradient (Exp1190), Currier B Unigram-Controlled Burstiness (Exp1191) &amp; Reversible Pair Oscillation (Exp1192)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="1038" height="438" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="24" y="32" class="title">Fig. 383 — R2 Glyph Gradient (Exp1190), Currier B Unigram-Controlled Burst (Exp1191) &amp; A-B/B-A Oscillation (Exp1192)</text>
+  <text x="24" y="50" class="note">Zero synthetic expansion: gamma(R2) is 57.6% k/e vs t/r glyph gradient; Currier B burst survives unigram shuffle (z=+4.60); reversible pairs oscillate in-slot (z=+12.19).</text>
+  <rect x="20" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="34" y="86" class="subtitle">A. Exp1190: gamma(R2) Proxy vs Identity</text>
+  <text x="34" y="102" class="axis" style="font-size:9.3px">Token-level 5-Fold CV R2 (%) &amp; top glyph r</text>
+  <text x="34" y="131" class="axis" style="font-size:9.5px">R1+R3</text>
+  <rect x="106" y="118" width="108.9" height="18" rx="3" fill="#64748b"/>
+  <text x="220.9" y="131" class="axis" style="font-size:9.2px">1.98%</text>
+  <text x="34" y="159" class="axis" style="font-size:9.5px">+len(R2)</text>
+  <rect x="106" y="146" width="107.9" height="18" rx="3" fill="#94a3b8"/>
+  <text x="219.9" y="159" class="axis" style="font-size:9.2px">1.96%</text>
+  <text x="34" y="187" class="axis" style="font-size:9.5px">+14Glyphs</text>
+  <rect x="106" y="174" width="146.2" height="18" rx="3" fill="#0d9488"/>
+  <text x="258.2" y="187" class="axis" style="font-size:9.2px">2.66%</text>
+  <text x="34" y="215" class="axis" style="font-size:9.5px">+R2_ID</text>
+  <rect x="106" y="202" width="118.7" height="18" rx="3" fill="#2563eb"/>
+  <text x="230.7" y="215" class="axis" style="font-size:9.2px">2.16%</text>
+  <text x="34" y="243" class="axis" style="font-size:9.5px">+14G+R2</text>
+  <rect x="106" y="230" width="132.9" height="18" rx="3" fill="#7c3aed"/>
+  <text x="244.9" y="243" class="axis" style="font-size:9.2px">2.42%</text>
+  <line x1="34" y1="266" x2="328" y2="266" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="34" y="284" class="axis" style="font-size:9.3px;font-weight:700">Stem-level gamma(R2) drivers (n=96 stems):</text>
+  <text x="34" y="302" class="axis" style="font-size:9.2px">Back-locked: has_t r=+0.421 (p=1.96e-5)</text>
+  <text x="34" y="318" class="axis" style="font-size:9.2px">Front-locked: has_e r=-0.321, has_k r=-0.284</text>
+  <text x="34" y="334" class="axis" style="font-size:9.2px">Length len_r2: r=-0.163 (p=0.112 NS)</text>
+  <text x="34" y="354" class="axis" style="font-size:9.2px;fill:#0f766e">Proxy 14-glyph share: 57.55% (best CV5=2.66%)</text>
+  <text x="34" y="372" class="axis" style="font-size:9.2px">Invariance: ZL==IT r=+0.758 (84.7% sign)</text>
+  <text x="34" y="390" class="axis" style="font-size:9.2px">Currier A vs B: r=+0.435 (p=4.66e-4)</text>
+  <rect x="358" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="372" y="86" class="subtitle">B. Exp1191: Unigram-Controlled Burstiness</text>
+  <text x="372" y="102" class="axis" style="font-size:9.3px">Within-para repeat %: Obs (blue) vs Unigram Null (gray)</text>
+  <text x="372" y="131" class="axis" style="font-size:9.3px">All CurB</text>
+  <rect x="440" y="118" width="124.2" height="10" rx="2" fill="#2563eb"/>
+  <rect x="440" y="130" width="55.2" height="9" rx="2" fill="#94a3b8"/>
+  <text x="570.2" y="128" class="axis" style="font-size:8.9px">31.6% (z=+4.6)</text>
+  <text x="372" y="165" class="axis" style="font-size:9.3px">BalneoQ13</text>
+  <rect x="440" y="152" width="140.4" height="10" rx="2" fill="#2563eb"/>
+  <rect x="440" y="164" width="64.7" height="9" rx="2" fill="#94a3b8"/>
+  <text x="586.4" y="162" class="axis" style="font-size:8.9px">35.7% (z=+3.6)</text>
+  <text x="372" y="199" class="axis" style="font-size:9.3px">StarsQ20</text>
+  <rect x="440" y="186" width="128.1" height="10" rx="2" fill="#2563eb"/>
+  <rect x="440" y="198" width="53.2" height="9" rx="2" fill="#94a3b8"/>
+  <text x="574.1" y="196" class="axis" style="font-size:8.9px">32.6% (z=+2.8)</text>
+  <text x="372" y="233" class="axis" style="font-size:9.3px">ExclBaln</text>
+  <rect x="440" y="220" width="108.0" height="10" rx="2" fill="#2563eb"/>
+  <rect x="440" y="232" width="44.0" height="9" rx="2" fill="#94a3b8"/>
+  <text x="554.0" y="230" class="axis" style="font-size:8.9px">27.5% (z=+3.1)</text>
+  <text x="372" y="267" class="axis" style="font-size:9.3px">ZL==IT B</text>
+  <rect x="440" y="254" width="82.3" height="10" rx="2" fill="#2563eb"/>
+  <rect x="440" y="266" width="33.1" height="9" rx="2" fill="#94a3b8"/>
+  <text x="528.3" y="264" class="axis" style="font-size:8.9px">21.0% (z=+2.8)</text>
+  <line x1="372" y1="296" x2="666" y2="296" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="372" y="314" class="axis" style="font-size:9.3px;font-weight:700">Exact word-multiset shuffle (400x/para):</text>
+  <text x="372" y="332" class="axis" style="font-size:9.2px">Total hits: 525 vs 161.9 null (3.24x, z=+32.5)</text>
+  <text x="372" y="350" class="axis" style="font-size:9.2px;fill:#1d4ed8">Repeat excess: 31.6% vs 14.1% (z=+4.60, p=0.0025)</text>
+  <text x="372" y="368" class="axis" style="font-size:9.2px">Excl. Top-3 folios: 26.9% vs 11.4% (z=+7.72)</text>
+  <text x="372" y="388" class="axis" style="font-size:9.2px">Genuine pan-Currier-B bigram burstiness.</text>
+  <rect x="696" y="64" width="324" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="710" y="86" class="subtitle">C. Exp1192: Reversible Pairs (n=83)</text>
+  <text x="710" y="102" class="axis" style="font-size:9.3px">Forward w1 w2 vs Reverse w2 w1 slot &amp; oscillation</text>
+  <text x="710" y="130" class="axis" style="font-size:9.2px">Fwd pos</text>
+  <rect x="774" y="118" width="93.1" height="15" rx="3" fill="#2563eb"/>
+  <text x="873.1" y="130" class="axis" style="font-size:8.9px">0.513</text>
+  <text x="710" y="156" class="axis" style="font-size:9.2px">Rev pos</text>
+  <rect x="774" y="144" width="88.3" height="15" rx="3" fill="#60a5fa"/>
+  <text x="868.3" y="156" class="axis" style="font-size:8.9px">0.487 (p=0.11)</text>
+  <text x="710" y="182" class="axis" style="font-size:9.2px">SameR1%</text>
+  <rect x="774" y="170" width="113.3" height="15" rx="3" fill="#0d9488"/>
+  <text x="893.3" y="182" class="axis" style="font-size:8.9px">62.5%</text>
+  <text x="710" y="208" class="axis" style="font-size:9.2px">CrossR1%</text>
+  <rect x="774" y="196" width="118.9" height="15" rx="3" fill="#14b8a6"/>
+  <text x="898.9" y="208" class="axis" style="font-size:8.9px">65.6% (p=0.46)</text>
+  <text x="710" y="234" class="axis" style="font-size:9.2px">AB/BA Obs</text>
+  <rect x="774" y="222" width="61.6" height="15" rx="3" fill="#dc2626"/>
+  <text x="841.6" y="234" class="axis" style="font-size:8.9px">34.0% (z=+12.2)</text>
+  <text x="710" y="260" class="axis" style="font-size:9.2px">AB/BA Nul</text>
+  <rect x="774" y="248" width="23.1" height="15" rx="3" fill="#94a3b8"/>
+  <text x="803.1" y="260" class="axis" style="font-size:8.9px">12.7% null</text>
+  <line x1="710" y1="282" x2="1006" y2="282" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="710" y="300" class="axis" style="font-size:9.3px;font-weight:700">Verdict: In-slot local pair oscillation</text>
+  <text x="710" y="318" class="axis" style="font-size:9.2px">Paired Wilcoxon pos shift: p=0.141 (NS)</text>
+  <text x="710" y="336" class="axis" style="font-size:9.2px">Flanking R1 JSD: L p=0.359, R p=0.090 (NS)</text>
+  <text x="710" y="354" class="axis" style="font-size:9.2px">R1 delta_alpha vs asym: r=+0.013 (p=0.903)</text>
+  <text x="710" y="372" class="axis" style="font-size:9.2px;fill:#b91c1c">Same-para AB/BA co-occur: 34.0% vs 12.7%</text>
+  <text x="710" y="390" class="axis" style="font-size:9.2px">e.g. chedy qokain (18:13): 84.6% same-para</text>
+  <text x="24" y="428" class="note">Voynich MS 408 (v15.263.0 / Exp1190-Exp1192) — Zero synthetic model expansion; 0 historical plaintext words claimed.</text>
+</svg>
