@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360">
+<rect x="0" y="0" width="920" height="360" fill="#ffffff"/>
+<text x="16" y="22" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="bold" fill="#0f172a">Fig. 357 (Exp1112-1114): Multilingual FP8 Map, Real-Corpus Hybrids &amp; Zero-Plaintext Productive Showdown</text>
+<text x="16" y="37" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#475569">FP8 Double Paradox (h2 &lt;= 1.85 AND Hapax &gt;= 60% AND Heaps beta &gt;= 0.75): 0/18 Raw, 0/13 Lemma, 0/18 Opt3b, 0/12 Hybrids, 0/4 Zero-Plaintext pass</text>
+<rect x="12" y="48" width="290" height="300" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="22" y="66" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#1e293b">A. Exp1112: 18 Real Corpora (W10k)</text>
+<rect x="314" y="48" width="292" height="300" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="324" y="66" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#1e293b">B. Exp1113: 6 Real Hybrids (Det vs Var)</text>
+<rect x="618" y="48" width="290" height="300" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="628" y="66" font-family="Helvetica,Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#1e293b">C. Exp1114: Hybrid vs Zero-Plaintext</text>
+<rect x="46.0" y="86.0" width="27.1" height="61.5" fill="#dcfce7" stroke="#16a34a" stroke-dasharray="3,2" stroke-width="1"/>
+<text x="77.1" y="97.0" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#15803d">FP8 zone</text>
+<line x1="46" y1="286" x2="286" y2="286" stroke="#64748b" stroke-width="1"/>
+<line x1="46" y1="86" x2="46" y2="286" stroke="#64748b" stroke-width="1"/>
+<line x1="46.0" y1="286" x2="46.0" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="46.0" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">1.5</text>
+<line x1="84.7" y1="286" x2="84.7" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="84.7" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">2.0</text>
+<line x1="123.4" y1="286" x2="123.4" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="123.4" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">2.5</text>
+<line x1="162.1" y1="286" x2="162.1" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="162.1" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">3.0</text>
+<line x1="200.8" y1="286" x2="200.8" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="200.8" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">3.5</text>
+<line x1="239.5" y1="286" x2="239.5" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="239.5" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">4.0</text>
+<line x1="278.3" y1="286" x2="278.3" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="278.3" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">4.5</text>
+<line x1="43" y1="270.6" x2="46" y2="270.6" stroke="#64748b" stroke-width="1"/>
+<text x="41" y="273.6" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">20%</text>
+<line x1="43" y1="209.1" x2="46" y2="209.1" stroke="#64748b" stroke-width="1"/>
+<text x="41" y="212.1" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">40%</text>
+<line x1="43" y1="147.5" x2="46" y2="147.5" stroke="#64748b" stroke-width="1"/>
+<text x="41" y="150.5" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">60%</text>
+<line x1="43" y1="86.0" x2="46" y2="86.0" stroke="#64748b" stroke-width="1"/>
+<text x="41" y="89.0" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">80%</text>
+<text x="166.0" y="311" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#334155">Conditional Entropy h2 (bits)</text>
+<circle cx="197.4" cy="182.2" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="194.4" y="179.1" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="92.1" cy="186.8" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="238.5" cy="207.8" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="235.7" y="205.0" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="89.3" cy="197.3" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="150.7" cy="95.3" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="137.4" y="137.0" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="107.0" cy="242.9" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="127.9" cy="128.6" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="114.3" y="131.7" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="100.9" cy="148.0" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="125.5" cy="146.7" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="103.0" y="200.5" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="100.3" cy="158.1" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="131.3" cy="110.3" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="97.5" y="174.2" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="102.0" cy="153.3" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="148.1" cy="135.0" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="137.9" y="168.8" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="101.7" cy="149.5" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="131.4" cy="130.1" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="103.1" y="162.3" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="101.3" cy="149.2" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="109.1" cy="165.6" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="90.3" y="201.7" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="96.2" cy="178.9" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="152.4" cy="133.6" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="146.6" y="149.2" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="103.4" cy="163.7" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="134.4" cy="110.4" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="87.3" y="190.3" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="103.8" cy="156.1" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="152.3" cy="86.0" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="149.7" y="139.4" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="108.2" cy="260.9" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="118.3" cy="173.3" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<rect x="115.5" y="170.5" width="5.6" height="5.6" fill="#0d9488" fill-opacity="0.80"/>
+<circle cx="99.5" cy="183.2" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="133.5" cy="134.1" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<circle cx="101.9" cy="170.4" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="283.8" cy="222.5" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<circle cx="92.4" cy="210.6" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="258.3" cy="224.1" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<circle cx="90.7" cy="206.8" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="272.1" cy="220.0" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<circle cx="91.8" cy="208.6" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="262.8" cy="233.1" r="3.2" fill="#3b82f6" fill-opacity="0.78"/>
+<circle cx="88.5" cy="213.9" r="3.0" fill="#f97316" fill-opacity="0.85"/>
+<circle cx="66.5" cy="121.0" r="5.5" fill="#dc2626" stroke="#1e293b" stroke-width="1.2"/>
+<text x="74.5" y="124.0" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#b91c1c">MS408 (1.76, 68.6%)</text>
+<circle cx="24" cy="332" r="3.2" fill="#3b82f6"/><text x="31" y="335" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#334155">Raw(18)</text>
+<rect x="74" y="329" width="5.6" height="5.6" fill="#0d9488"/><text x="83" y="335" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#334155">Lemma(13)</text>
+<circle cx="138" cy="332" r="3.0" fill="#f97316"/><text x="145" y="335" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#334155">Opt3b(18)</text>
+<circle cx="198" cy="332" r="4.0" fill="#dc2626" stroke="#1e293b" stroke-width="0.8"/><text x="206" y="335" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#b91c1c">MS408</text>
+<line x1="430.7" y1="82" x2="430.7" y2="294" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="2,2"/>
+<line x1="450.3" y1="82" x2="450.3" y2="294" stroke="#16a34a" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="430.7" y="79" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="7.5" fill="#b91c1c">1.76</text>
+<text x="460.3" y="79" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="7.5" fill="#15803d">1.85</text>
+<text x="390" y="103" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#1e293b">Latin Med</text>
+<rect x="396" y="92" width="69.7" height="9" rx="2" fill="#2563eb"/>
+<text x="468.7" y="99.5" font-family="Helvetica,Arial,sans-serif" font-size="7.2" fill="#1e3a8a">1.92 (38%)</text>
+<rect x="396" y="103" width="76.7" height="9" rx="2" fill="#f59e0b"/>
+<text x="475.7" y="110.5" font-family="Helvetica,Arial,sans-serif" font-size="7.2" fill="#92400e">1.95 (44%)</text>
+<text x="390" y="136" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#1e293b">Old Italian</text>
+<rect x="396" y="125" width="83.4" height="9" rx="2" fill="#2563eb"/>
+<text x="482.4" y="132.5" font-family="Helvetica,Arial,sans-serif" font-size="7.2" fill="#1e3a8a">1.98 (49%)</text>
+<rect x="396" y="136" width="86.2" height="9" rx="2" fill="#f59e0b"/>
+<text x="485.2" y="143.5" font-family="Helvetica,Arial,sans-serif" font-size="7.2" fill="#92400e">2.00 (55%)</text>
+<text x="390" y="169" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#1e293b">Anc Greek</text>
+<rect x="396" y="158" width="74.3" height="9" rx="2" fill="#2563eb"/>
+<text x="473.3" y="165.5" font-family="Helvetica,Arial,sans-serif" font-size="7.2" fill="#1e3a8a">1.94 (45%)</text>
+<rect x="396" y="169" width="83.2" height="9" rx="2" fill="#f59e0b"/>
+<text x="482.2" y="176.5" font-family="Helvetica,Arial,sans-serif" font-size="7.2" fill="#92400e">1.98 (54%)</text>
+<text x="390" y="202" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#1e293b">German</text>
+<rect x="396" y="191" width="86.0" height="9" rx="2" fill="#2563eb"/>
+<text x="485.0" y="198.5" font-family="Helvetica,Arial,sans-serif" font-size="7.2" fill="#1e3a8a">2.00 (55%)</text>
+<rect x="396" y="202" width="94.7" height="9" rx="2" fill="#f59e0b"/>
+<text x="493.7" y="209.5" font-family="Helvetica,Arial,sans-serif" font-size="7.2" fill="#92400e">2.04 (61%)</text>
+<text x="390" y="235" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#1e293b">Shanghan</text>
+<rect x="396" y="224" width="102.1" height="9" rx="2" fill="#2563eb"/>
+<text x="501.1" y="231.5" font-family="Helvetica,Arial,sans-serif" font-size="7.2" fill="#1e3a8a">2.07 (40%)</text>
+<rect x="396" y="235" width="108.8" height="9" rx="2" fill="#f59e0b"/>
+<text x="507.8" y="242.5" font-family="Helvetica,Arial,sans-serif" font-size="7.2" fill="#92400e">2.10 (53%)</text>
+<text x="390" y="268" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#1e293b">Bencao</text>
+<rect x="396" y="257" width="109.7" height="9" rx="2" fill="#2563eb"/>
+<text x="508.7" y="264.5" font-family="Helvetica,Arial,sans-serif" font-size="7.2" fill="#1e3a8a">2.10 (40%)</text>
+<rect x="396" y="268" width="116.2" height="9" rx="2" fill="#f59e0b"/>
+<text x="515.2" y="275.5" font-family="Helvetica,Arial,sans-serif" font-size="7.2" fill="#92400e">2.13 (56%)</text>
+<line x1="396" y1="294" x2="548" y2="294" stroke="#64748b" stroke-width="1"/>
+<text x="396.0" y="307" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">1.6</text>
+<text x="439.4" y="307" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">1.8</text>
+<text x="482.9" y="307" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">2.0</text>
+<text x="526.3" y="307" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">2.2</text>
+<rect x="326" y="328" width="9" height="7" rx="1.5" fill="#2563eb"/><text x="338" y="335" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#334155">Det_Bij (Rec 100%)</text>
+<rect x="436" y="328" width="9" height="7" rx="1.5" fill="#f59e0b"/><text x="448" y="335" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#334155">Scribal_d1 (Rec 97-98%)</text>
+<rect x="656.0" y="86.0" width="85.8" height="68.8" fill="#dcfce7" stroke="#16a34a" stroke-dasharray="3,2" stroke-width="1"/>
+<text x="744.8" y="97.0" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#15803d">FP8 zone</text>
+<line x1="656" y1="286" x2="892" y2="286" stroke="#64748b" stroke-width="1"/>
+<line x1="656" y1="86" x2="656" y2="286" stroke="#64748b" stroke-width="1"/>
+<line x1="677.5" y1="286" x2="677.5" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="677.5" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">1.7</text>
+<line x1="720.4" y1="286" x2="720.4" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="720.4" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">1.8</text>
+<line x1="763.3" y1="286" x2="763.3" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="763.3" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">1.9</text>
+<line x1="806.2" y1="286" x2="806.2" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="806.2" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">2.0</text>
+<line x1="849.1" y1="286" x2="849.1" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="849.1" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">2.1</text>
+<line x1="892.0" y1="286" x2="892.0" y2="289" stroke="#64748b" stroke-width="1"/>
+<text x="892.0" y="299" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">2.2</text>
+<line x1="653" y1="279.8" x2="656" y2="279.8" stroke="#64748b" stroke-width="1"/>
+<text x="651" y="282.8" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">0.55</text>
+<line x1="653" y1="217.2" x2="656" y2="217.2" stroke="#64748b" stroke-width="1"/>
+<text x="651" y="220.2" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">0.65</text>
+<line x1="653" y1="154.8" x2="656" y2="154.8" stroke="#64748b" stroke-width="1"/>
+<text x="651" y="157.8" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">0.75</text>
+<line x1="653" y1="92.2" x2="656" y2="92.2" stroke="#64748b" stroke-width="1"/>
+<text x="651" y="95.2" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#475569">0.85</text>
+<text x="774.0" y="311" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#334155">h2 (bits) vs Heaps beta</text>
+<circle cx="705.3" cy="125.1" r="5.5" fill="#dc2626" stroke="#1e293b" stroke-width="0.9"/>
+<text x="712.3" y="121.1" font-family="Helvetica,Arial,sans-serif" font-size="7.5" fill="#dc2626" font-weight="bold">MS408</text>
+<rect x="785.5" y="208.4" width="7" height="7" fill="#2563eb" stroke="#1e293b" stroke-width="0.8"/>
+<text x="755.0" y="206.9" font-family="Helvetica,Arial,sans-serif" font-size="7.5" fill="#2563eb" font-weight="normal">It_Det</text>
+<rect x="811.3" y="190.2" width="7" height="7" fill="#2563eb" stroke="#1e293b" stroke-width="0.8"/>
+<text x="780.8" y="189.8" font-family="Helvetica,Arial,sans-serif" font-size="7.5" fill="#2563eb" font-weight="normal">De_d1</text>
+<rect x="861.9" y="132.1" width="7" height="7" fill="#2563eb" stroke="#1e293b" stroke-width="0.8"/>
+<text x="831.4" y="145.6" font-family="Helvetica,Arial,sans-serif" font-size="7.5" fill="#2563eb" font-weight="normal">Zh_d1</text>
+<rect x="752.9" y="264.1" width="7" height="7" fill="#2563eb" stroke="#1e293b" stroke-width="0.8"/>
+<text x="762.4" y="270.6" font-family="Helvetica,Arial,sans-serif" font-size="7.5" fill="#2563eb" font-weight="normal">It_LowH2</text>
+<circle cx="789.9" cy="182.7" r="4.0" fill="#9333ea" stroke="#1e293b" stroke-width="0.9"/>
+<text x="761.9" y="177.7" font-family="Helvetica,Arial,sans-serif" font-size="7.5" fill="#9333ea" font-weight="normal">Volv</text>
+<circle cx="813.9" cy="131.9" r="4.0" fill="#9333ea" stroke="#1e293b" stroke-width="0.9"/>
+<text x="775.9" y="133.9" font-family="Helvetica,Arial,sans-serif" font-size="7.5" fill="#9333ea" font-weight="normal">Prod5D</text>
+<circle cx="848.2" cy="124.8" r="4.0" fill="#9333ea" stroke="#1e293b" stroke-width="0.9"/>
+<text x="800.2" y="134.8" font-family="Helvetica,Arial,sans-serif" font-size="7.5" fill="#9333ea" font-weight="normal">NoCache</text>
+<circle cx="852.1" cy="109.7" r="4.0" fill="#7e22ce" stroke="#1e293b" stroke-width="0.9"/>
+<text x="798.1" y="104.7" font-family="Helvetica,Arial,sans-serif" font-size="7.5" fill="#7e22ce" font-weight="bold">LeafCache</text>
+<rect x="628" y="328" width="7" height="7" fill="#2563eb"/><text x="638" y="335" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#334155">Hybrid(4)</text>
+<circle cx="696" cy="332" r="3.8" fill="#9333ea"/><text x="703" y="335" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#334155">Zero-Plaintext(4)</text>
+<circle cx="792" cy="332" r="4.0" fill="#dc2626" stroke="#1e293b" stroke-width="0.8"/><text x="799" y="335" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#b91c1c">MS408</text>
+</svg>

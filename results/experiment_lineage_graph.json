@@ -1,18 +1,18 @@
 {
-  "version": "15.236.0",
+  "version": "15.237.0",
   "is_dag_verified": true,
-  "n_nodes": 1111,
-  "n_edges": 1679,
+  "n_nodes": 1114,
+  "n_edges": 1684,
   "status_counts": {
     "refuted": 48,
-    "supported": 959,
+    "supported": 962,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1295,
+    "derived_from": 1297,
     "refutes": 25,
-    "synthesizes": 294,
+    "synthesizes": 297,
     "narrows": 65
   },
   "theme_labels_ja": {
@@ -37988,6 +37988,11 @@
           "exp_id": "Exp1111",
           "exp_num": 1111,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1114",
+          "exp_num": 1114,
+          "relation": "synthesizes"
         }
       ]
     },
@@ -38020,6 +38025,109 @@
           "exp_id": "Exp1110",
           "exp_num": 1110,
           "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1112",
+          "exp_num": 1112,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1114",
+          "exp_num": 1114,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp1112",
+      "exp_num": 1112,
+      "title": "Full Inventory of local_data/corpora_full/ & Multilingual FP8 Double-Paradox Map (Raw Surface vs UD Lemma vs Opt3b Across N=5,000 & N=10,291)",
+      "headline": "Exp1112: Full Inventory of local_data/corpora_full/ & Multilingual FP8 Double-Paradox Map (Raw Surface vs UD Lemma vs Opt3b_StemFirst_Coupled across Unified N=5,000 & Q20 N=10,291 Windows).",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 357",
+      "script": "src/exp1112_corpora_full_inventory_and_multilingual_fp8_map.py",
+      "parents": [
+        {
+          "exp_id": "Exp1111",
+          "exp_num": 1111,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1113",
+          "exp_num": 1113,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1113",
+      "exp_num": 1113,
+      "title": "Real-Corpus Closed-Frame + Open-Noun/PROPN Hybrid Hypothesis on All 8 Fingerprints (UD POS-Split 4 Languages + Classical Chinese Medical Texts)",
+      "headline": "Exp1113: Real-Corpus \"Closed-Frame + Open-Noun/PROPN Hybrid\" Hypothesis on All 8 Fingerprints (UD POS-Split Medieval Latin / Old Italian / Ancient Greek / German + Classical Chinese Medical",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 357",
+      "script": "src/exp1113_real_corpus_closed_frame_open_noun_hybrid_fp8.py",
+      "parents": [
+        {
+          "exp_id": "Exp1112",
+          "exp_num": 1112,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1114",
+          "exp_num": 1114,
+          "relation": "synthesizes"
+        }
+      ]
+    },
+    {
+      "id": "Exp1114",
+      "exp_num": 1114,
+      "title": "Final Showdown: Real-Corpus Meaningful Hybrid vs Zero-Plaintext Productive 5-Dial + 2-Stem Compound + d=1 Variant Generator vs MS 408 on Unified FP8+ Hapax Anatomy Scorecard",
+      "headline": "Exp1114: Final Showdown — Does FP8 Force Meaningful Open-Class Vocabulary? Real-Corpus Meaningful Hybrid (Exp1113) vs Strongest Zero-Plaintext Productive 5-Dial +",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 357",
+      "script": "src/exp1114_fp8_meaningful_hybrid_vs_zero_plaintext_productive_generator.py",
+      "parents": [
+        {
+          "exp_id": "Exp1110",
+          "exp_num": 1110,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1111",
+          "exp_num": 1111,
+          "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1113",
+          "exp_num": 1113,
+          "relation": "synthesizes"
         }
       ],
       "children": []
@@ -53136,6 +53244,51 @@
       "relation": "derived_from",
       "note": "Cited in Exp1111 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1110",
+      "target": "Exp1114",
+      "source_num": 1110,
+      "target_num": 1114,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1114 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1111",
+      "target": "Exp1112",
+      "source_num": 1111,
+      "target_num": 1112,
+      "relation": "derived_from",
+      "note": "[corpora_full/ Complete Inventory & 18-Corpus Multilingual FP8 Double-Paradox Map] Full audit of 24 files in local_data/corpora_full/ (13 non-empty UD CoNLL-U, 3 Celsus XML combined N=313,026, 4 Classical Chinese medical texts, 2 lookup tables, plus 2 empty/stub files old_french.conllu 0 toks and celsus_de_medicina.xml 2 toks). Across all 18 real historical corpora on W1 (N=5,000) and W2 (N=10,291), FP8 Double-Paradox passers (h2<=1.85 AND Hapax>=60% AND Heaps beta>=0.75) are 0/18 Raw_Surface (h2=2.30-4.52), 0/13 UD_Lemma (h2=2.04-3.93), and 0/18 Opt3b_Encoded (h2=2.05-2.30, 7FP=2/7-4/7, Dec=71-100%) vs MS 408 (h2=1.76, Heaps=0.797, Hapax=68.6%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1111",
+      "target": "Exp1114",
+      "source_num": 1111,
+      "target_num": 1114,
+      "relation": "synthesizes",
+      "note": "Cited in Exp1114 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1112",
+      "target": "Exp1113",
+      "source_num": 1112,
+      "target_num": 1113,
+      "relation": "derived_from",
+      "note": "[Real-Corpus Closed-Frame + Open-Noun/PROPN Hybrid FP8 Test] Across 6 real historical corpora (UD_latin_medieval, UD_italian_old, UD_greek_ancient, UD_german, ZH_bencao_gangmu, ZH_shanghan_lun) under Det_Bijective and Scribal_d1_Var modes, open-class nouns/PROPN survive with OpenRec=96.5-100.0% (d<=1: 100.0%) and OpenMI=98.3-100.0%, and Det Old Italian / Var German hit 6/7 [PPPPFPP], YET 0/12 pass FP8 or 8/8 because open-class vocabulary systematically lifts h2 to 1.92-2.13 bits (above 1.85 threshold; only Var German reaches Hapax=61.2% at h2=2.04)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1113",
+      "target": "Exp1114",
+      "source_num": 1113,
+      "target_num": 1114,
+      "relation": "synthesizes",
+      "note": "[FP8 Final Showdown: Meaningful Real-Corpus Hybrids vs Zero-Plaintext Productive Generators + Hapax Anatomy] Direct head-to-head on MS408_StarsQ20_Real (7/7, h2=1.76, beta=0.797, Hapax=68.6%, d1=39.0%, Cmp=28.1%, Lev3_MC=2.07x, At=2.56x) vs 4 Meaningful Hybrids vs 4 Zero-Plaintext Productive 5-dial+2-stem+d1+LeafCache generators. NonLing_Prod5Dial_Comp_d1_LeafCache reproduces Heaps beta=0.822, Hapax=64.6%, and Exp1110 multi-cell Rare_Lev3+=2.00x WITHOUT any plaintext, proving those three alone do NOT force meaningful open-class vocabulary; YET 0/8 contenders pass FP8 (h2=1.88-2.14 vs MS408 1.76), pinpointing the core unsolved paradox: how MS 408 maintains 68.6% hapax types while keeping h2=1.76",
+      "evidence_source": "curated"
     }
   ]
 }

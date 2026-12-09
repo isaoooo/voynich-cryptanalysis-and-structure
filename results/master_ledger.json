@@ -1,6 +1,6 @@
 {
-  "version": "15.236.0",
-  "n_experiments_indexed": 1111,
+  "version": "15.237.0",
+  "n_experiments_indexed": 1114,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31211,6 +31211,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Reversible (>=95%) Plaintext Entropy Ceiling H_max on 7 Hard Fingerprints & Candidate 8th Discriminating Fingerprint (Low-Entropy Records vs Non-Linguistic Generators vs MS 408)",
       "headline": "Exp1111: Final Internal-Statistics Phase Transition — Exact Reversible (>=95%) Plaintext Entropy Ceiling H_max for 7/7 Hard Fingerprints & Candidate 8th Discriminating Fingerprint",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1112,
+      "exp_id": "Exp1112",
+      "script": "src/exp1112_corpora_full_inventory_and_multilingual_fp8_map.py",
+      "result_json": "results/exp1112_corpora_full_inventory_and_multilingual_fp8_map.json",
+      "figure": "Fig. 357",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Full Inventory of local_data/corpora_full/ & Multilingual FP8 Double-Paradox Map (Raw Surface vs UD Lemma vs Opt3b Across N=5,000 & N=10,291)",
+      "headline": "Exp1112: Full Inventory of local_data/corpora_full/ & Multilingual FP8 Double-Paradox Map (Raw Surface vs UD Lemma vs Opt3b_StemFirst_Coupled across Unified N=5,000 & Q20 N=10,291 Windows).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1113,
+      "exp_id": "Exp1113",
+      "script": "src/exp1113_real_corpus_closed_frame_open_noun_hybrid_fp8.py",
+      "result_json": "results/exp1113_real_corpus_closed_frame_open_noun_hybrid_fp8.json",
+      "figure": "Fig. 357",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Real-Corpus Closed-Frame + Open-Noun/PROPN Hybrid Hypothesis on All 8 Fingerprints (UD POS-Split 4 Languages + Classical Chinese Medical Texts)",
+      "headline": "Exp1113: Real-Corpus \"Closed-Frame + Open-Noun/PROPN Hybrid\" Hypothesis on All 8 Fingerprints (UD POS-Split Medieval Latin / Old Italian / Ancient Greek / German + Classical Chinese Medical",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1114,
+      "exp_id": "Exp1114",
+      "script": "src/exp1114_fp8_meaningful_hybrid_vs_zero_plaintext_productive_generator.py",
+      "result_json": "results/exp1114_fp8_meaningful_hybrid_vs_zero_plaintext_productive_generator.json",
+      "figure": "Fig. 357",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Final Showdown: Real-Corpus Meaningful Hybrid vs Zero-Plaintext Productive 5-Dial + 2-Stem Compound + d=1 Variant Generator vs MS 408 on Unified FP8+ Hapax Anatomy Scorecard",
+      "headline": "Exp1114: Final Showdown — Does FP8 Force Meaningful Open-Class Vocabulary? Real-Corpus Meaningful Hybrid (Exp1113) vs Strongest Zero-Plaintext Productive 5-Dial +",
       "fdr_tests": []
     }
   ]

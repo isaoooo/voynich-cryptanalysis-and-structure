@@ -1,5 +1,5 @@
 {
-  "version": "15.236.0",
+  "version": "15.237.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1299,6 +1299,9 @@
     "exp1108_q13_ln_nearest_para_raw_hits": 1,
     "exp1109_arch1_vert_centroid_t3b_r": 0.287,
     "exp1110_pure_atomic_multiword_cell_z": 0.41,
-    "exp1111_ms408_heaps_beta": 0.797
+    "exp1111_ms408_heaps_beta": 0.797,
+    "exp1112_real_corpora_fp8_passers": 0,
+    "exp1113_hybrid_all8fp_passers": 0,
+    "exp1114_nonling_leafcache_heaps_beta": 0.8221
   }
 }
