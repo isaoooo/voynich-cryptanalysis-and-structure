@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1192,
-  "n_edges": 1800,
+  "n_nodes": 1195,
+  "n_edges": 1805,
   "status_counts": {
     "refuted": 48,
-    "supported": 1040,
+    "supported": 1043,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1410,
+    "derived_from": 1415,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -40673,6 +40673,11 @@
           "exp_id": "Exp1192",
           "exp_num": 1192,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1195",
+          "exp_num": 1195,
+          "relation": "derived_from"
         }
       ]
     },
@@ -40731,7 +40736,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1193",
+          "exp_num": 1193,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1191",
@@ -40754,7 +40765,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1194",
+          "exp_num": 1194,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1195",
+          "exp_num": 1195,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1192",
@@ -40774,6 +40796,93 @@
         {
           "exp_id": "Exp1188",
           "exp_num": 1188,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1194",
+          "exp_num": 1194,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1193",
+      "exp_num": 1193,
+      "title": "Whole-Word vs 3-Slot (R1/R2/R3) Unified Anatomy of the k/e (Front) vs t/r (Back) Glyph Positional Gradient & Exact 1-Char k<->t Minimal-Pair Contrast",
+      "headline": "Exp1193 (v15.264.0): Whole-Word vs 3-Slot (R1/R2/R3) Unified Anatomy of the k/e (Front) vs t/r (Back) Glyph Positional Gradient & Exact 1-Character k<->t Minimal-Pair Contrast.",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 384",
+      "script": "src/exp1193_ke_vs_tr_whole_word_3slot_gradient_and_kt_minimal_pairs.py",
+      "parents": [
+        {
+          "exp_id": "Exp1190",
+          "exp_num": 1190,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1194",
+      "exp_num": 1194,
+      "title": "Line-Distance Distribution (Delta-Line), Vertical Column Alignment & Paragraph-Span Geometry of Currier B Pure-98 Repeats & A-B/B-A Oscillations",
+      "headline": "Exp1194 (v15.264.0): Line-Distance Distribution (Delta-Line), Vertical Column Alignment & Within-Paragraph Cluster Geometry of Currier B Pure-98 Bigram Repeats & A-B / B-A Oscillations.",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 384",
+      "script": "src/exp1194_currierB_ab_ba_oscillation_line_distance_and_vertical_alignment.py",
+      "parents": [
+        {
+          "exp_id": "Exp1191",
+          "exp_num": 1191,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1192",
+          "exp_num": 1192,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1195",
+      "exp_num": 1195,
+      "title": "Currier B vs Currier A Bigram Burstiness Dissociation: Paragraph-Length Control, TTR Control, Scribe H2 vs H3 Split & Bursty-Chain Morphology",
+      "headline": "Exp1195 (v15.264.0): Why Does Currier B Exhibit Bigram-Specific Paragraph Burstiness While Currier A Is Null? — Paragraph-Length Control, Lexical-Diversity (TTR) Control, Scribe H2 vs H3",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 384",
+      "script": "src/exp1195_currierB_vs_A_burstiness_length_ttr_scribe_and_morphology_control.py",
+      "parents": [
+        {
+          "exp_id": "Exp1188",
+          "exp_num": 1188,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1191",
+          "exp_num": 1191,
           "relation": "derived_from"
         }
       ],
@@ -56979,6 +57088,51 @@
       "target_num": 1192,
       "relation": "derived_from",
       "note": "Cited in Exp1192 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1188",
+      "target": "Exp1195",
+      "source_num": 1188,
+      "target_num": 1195,
+      "relation": "derived_from",
+      "note": "Cited in Exp1195 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1190",
+      "target": "Exp1193",
+      "source_num": 1190,
+      "target_num": 1193,
+      "relation": "derived_from",
+      "note": "Cited in Exp1193 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1191",
+      "target": "Exp1194",
+      "source_num": 1191,
+      "target_num": 1194,
+      "relation": "derived_from",
+      "note": "Cited in Exp1194 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1191",
+      "target": "Exp1195",
+      "source_num": 1191,
+      "target_num": 1195,
+      "relation": "derived_from",
+      "note": "Cited in Exp1195 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1192",
+      "target": "Exp1194",
+      "source_num": 1192,
+      "target_num": 1194,
+      "relation": "derived_from",
+      "note": "Cited in Exp1194 docstring",
       "evidence_source": "docstring"
     }
   ]

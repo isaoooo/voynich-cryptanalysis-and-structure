@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1192,
+  "n_experiments_indexed": 1195,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32527,6 +32527,56 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Reversible Bidirectional Pure-98 Pairs (w1 w2 vs w2 w1): Line-Position Shift, R1-Gradient Interference, Flanking-Context Divergence & Same-Paragraph Oscillation",
       "headline": "Exp1192 (v15.263.0): Reversible Bidirectional Pure-98 Pairs (w1 w2 vs w2 w1) Line-Relative Position Shift, R1-Gradient Interference, Flanking-Context Divergence",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1193,
+      "exp_id": "Exp1193",
+      "script": "src/exp1193_ke_vs_tr_whole_word_3slot_gradient_and_kt_minimal_pairs.py",
+      "result_json": "results/exp1193_ke_vs_tr_whole_word_3slot_gradient_and_kt_minimal_pairs.json",
+      "figure": "Fig. 384",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Whole-Word vs 3-Slot (R1/R2/R3) Unified Anatomy of the k/e (Front) vs t/r (Back) Glyph Positional Gradient & Exact 1-Char k<->t Minimal-Pair Contrast",
+      "headline": "Exp1193 (v15.264.0): Whole-Word vs 3-Slot (R1/R2/R3) Unified Anatomy of the k/e (Front) vs t/r (Back) Glyph Positional Gradient & Exact 1-Character k<->t Minimal-Pair Contrast.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1194,
+      "exp_id": "Exp1194",
+      "script": "src/exp1194_currierB_ab_ba_oscillation_line_distance_and_vertical_alignment.py",
+      "result_json": "results/exp1194_currierB_ab_ba_oscillation_line_distance_and_vertical_alignment.json",
+      "figure": "Fig. 384",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Line-Distance Distribution (Delta-Line), Vertical Column Alignment & Paragraph-Span Geometry of Currier B Pure-98 Repeats & A-B/B-A Oscillations",
+      "headline": "Exp1194 (v15.264.0): Line-Distance Distribution (Delta-Line), Vertical Column Alignment & Within-Paragraph Cluster Geometry of Currier B Pure-98 Bigram Repeats & A-B / B-A Oscillations.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1195,
+      "exp_id": "Exp1195",
+      "script": "src/exp1195_currierB_vs_A_burstiness_length_ttr_scribe_and_morphology_control.py",
+      "result_json": "results/exp1195_currierB_vs_A_burstiness_length_ttr_scribe_and_morphology_control.json",
+      "figure": "Fig. 384",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Currier B vs Currier A Bigram Burstiness Dissociation: Paragraph-Length Control, TTR Control, Scribe H2 vs H3 Split & Bursty-Chain Morphology",
+      "headline": "Exp1195 (v15.264.0): Why Does Currier B Exhibit Bigram-Specific Paragraph Burstiness While Currier A Is Null? — Paragraph-Length Control, Lexical-Diversity (TTR) Control, Scribe H2 vs H3",
       "fdr_tests": []
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "version": "15.263.0",
+  "version": "15.264.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1446,6 +1446,12 @@
     "exp1191_unigram_ctrl_hits_ratio": 3.243,
     "exp1192_same_para_osc_pct": 33.99,
     "exp1192_delta_alpha_asym_r": 0.0125,
+    "exp1193_kt_minpairs_conc_pct": 75.22,
+    "exp1193_wholeword_cv5_pct": 2.6926,
+    "exp1194_osc_d0_pct": 28.23,
+    "exp1194_osc_d0_aba_overlap": 32,
+    "exp1195_len_gt80_B_repeat_z": 4.79,
+    "exp1195_len20_80_B_repeat_pct": 0.0,
     "audit_positive_claims_surviving_bh_fdr_005": 1331
   }
 }

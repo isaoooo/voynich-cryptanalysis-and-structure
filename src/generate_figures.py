@@ -33188,6 +33188,117 @@ def build_fig383_exp1190_1192(r1190: dict, r1191: dict, r1192: dict) -> str:
     lines.append('</svg>')
     return "\n".join(lines) + "\n"
 
+
+def build_fig384_exp1193_1195(r1193: dict, r1194: dict, r1195: dict) -> str:
+    w, h = 1040, 440
+    lines = _svg_header(
+        w,
+        h,
+        "Fig. 384 — Cross-Slot k->t Minimal Pairs (Exp1193), Same-Chain vs A-B-A Geometry (Exp1194) & Long-Paragraph Burst Regime (Exp1195)",
+    )
+    lines.append('  <text x="24" y="32" class="title">Fig. 384 — Cross-Slot k-&gt;t Minimal Pairs (Exp1193), A-B-A vs Uniform Diffusion (Exp1194) &amp; Long-Para Regime (Exp1195)</text>')
+    lines.append('  <text x="24" y="50" class="note">Zero synthetic expansion: 1-char k-&gt;t shifts right 75.2% (p=8.79e-8); A-B/B-A spikes at d0 via 32/35 ABA palindromes; burstiness turns on only at &gt;80w.</text>')
+
+    # Panel A: Exp1193 k->t Minimal Pairs & Whole-Word CV5
+    lines.append('  <rect x="20" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="34" y="86" class="subtitle">A. Exp1193: 1-Char k-&gt;t Minimal Pairs</text>')
+    lines.append('  <text x="34" y="102" class="axis" style="font-size:9.3px">Rightward shift concordance (%) &amp; mean delta</text>')
+    kt = r1193["part2_kt_minimal_pairs"]
+    rows_a = [
+        ("Full (113)", kt["Full_Prose"]["concordance_pct"], "#0d9488", f'75.2% (+0.063)'),
+        ("R1 (53)", kt["Full_Prose"]["by_slot"]["R1_prefix"]["concordance_pct"], "#14b8a6", f'75.5% (+0.047)'),
+        ("R2 (60)", kt["Full_Prose"]["by_slot"]["R2_stem"]["concordance_pct"], "#0f766e", f'75.0% (+0.077)'),
+        ("ZL==IT(51)", kt["ZL_IT_Unanimous"]["concordance_pct"], "#2563eb", f'70.6% (+0.071)'),
+        ("CurB (78)", kt["Currier_B"]["concordance_pct"], "#3b82f6", f'71.8% (+0.059)'),
+        ("e->o (53)", r1193["part3_companion_minimal_pair_controls"]["e_to_o"]["concordance_pct"], "#94a3b8", f'50.9% (p=0.80)'),
+    ]
+    y0 = 118
+    for lbl, val, col, tag in rows_a:
+        bw = max(2.0, (val / 100.0) * 140.0)
+        lines.append(f'  <text x="34" y="{y0+12}" class="axis" style="font-size:9.1px">{lbl}</text>')
+        lines.append(f'  <rect x="102" y="{y0}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{108+bw:.1f}" y="{y0+12}" class="axis" style="font-size:8.9px">{tag}</text>')
+        y0 += 25
+
+    cv = r1193["part1_nested_cv5_models"]
+    lines.append('  <line x1="34" y1="274" x2="328" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="34" y="292" class="axis" style="font-size:9.3px;font-weight:700">Whole-word vs Slot CV5 R2 (%):</text>')
+    lines.append(f'  <text x="34" y="310" class="axis" style="font-size:9.1px">WholeWord 12G+Len: {cv["M_WholeWord_12Glyphs_plus_Len"]["cv5_r2_pct"]:.2f}% (beats R1+R3!)</text>')
+    lines.append(f'  <text x="34" y="328" class="axis" style="font-size:9.1px">R1+R3 ID only: {cv["M_R1_plus_R3_Identity"]["cv5_r2_pct"]:.2f}% | +R2G: {cv["M_R1_R3_plus_R2_12Glyphs"]["cv5_r2_pct"]:.2f}%</text>')
+    lines.append('  <text x="34" y="348" class="axis" style="font-size:9.1px">Top pairs: okaiin->otaiin (+0.128),</text>')
+    lines.append('  <text x="34" y="366" class="axis" style="font-size:9.1px">okain->otain (+0.109), qokedy->qotedy (+0.059)</text>')
+    lines.append('  <text x="34" y="388" class="axis" style="font-size:9.1px;fill:#0f766e">CurA 65.1% (p=0.012) &amp; CurB 71.8% (p=4.7e-5)</text>')
+
+    # Panel B: Exp1194 Line-Distance Double Dissociation
+    lines.append('  <rect x="358" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="372" y="86" class="subtitle">B. Exp1194: Delta-Line Double Dissociation</text>')
+    lines.append('  <text x="372" y="102" class="axis" style="font-size:9.3px">Same-chain (blue) vs A-B/B-A Osc (red) vs Null (gray)</text>')
+    sa = r1194["part1_same_chain_repeats_geometry"]["Currier_B_All"]["delta_line_bins"]
+    oa = r1194["part2_ab_ba_oscillation_geometry"]["Currier_B_All"]["delta_line_bins"]
+    rows_b = [
+        ("d0 SameLn", sa["d0_same_line"]["obs_pct"], oa["d0_same_line"]["obs_pct"], sa["d0_same_line"]["null_pct"]),
+        ("d1 AdjLn", sa["d1_adj_line"]["obs_pct"], oa["d1_adj_line"]["obs_pct"], sa["d1_adj_line"]["null_pct"]),
+        ("d2 Lag2", sa["d2_lag2"]["obs_pct"], oa["d2_lag2"]["obs_pct"], sa["d2_lag2"]["null_pct"]),
+        ("d3+ Far", sa["d3p_far"]["obs_pct"], oa["d3p_far"]["obs_pct"], sa["d3p_far"]["null_pct"]),
+    ]
+    y0 = 118
+    for lbl, sv, ov, nv in rows_b:
+        bs = max(2.0, (sv / 95.0) * 155.0)
+        bo = max(2.0, (ov / 95.0) * 155.0)
+        bn = max(2.0, (nv / 95.0) * 155.0)
+        lines.append(f'  <text x="372" y="{y0+16}" class="axis" style="font-size:9.1px">{lbl}</text>')
+        lines.append(f'  <rect x="438" y="{y0}" width="{bs:.1f}" height="8" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <text x="{443+bs:.1f}" y="{y0+7}" class="axis" style="font-size:8.4px">{sv:.1f}%</text>')
+        lines.append(f'  <rect x="438" y="{y0+10}" width="{bo:.1f}" height="8" rx="2" fill="#dc2626"/>')
+        lines.append(f'  <text x="{443+bo:.1f}" y="{y0+17}" class="axis" style="font-size:8.4px">{ov:.1f}%</text>')
+        lines.append(f'  <rect x="438" y="{y0+20}" width="{bn:.1f}" height="6" rx="2" fill="#94a3b8"/>')
+        y0 += 38
+
+    lines.append('  <line x1="372" y1="278" x2="666" y2="278" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="372" y="296" class="axis" style="font-size:9.3px;font-weight:700">Sharp Spatial Double Dissociation:</text>')
+    lines.append('  <text x="372" y="314" class="axis" style="font-size:9.1px;fill:#1d4ed8">Same-chain (n=115): uniform across para</text>')
+    lines.append('  <text x="372" y="330" class="axis" style="font-size:9.1px">d0 z=+0.55, d1 z=-0.20, d3+ 85.2% vs 86.4%</text>')
+    lines.append('  <text x="372" y="350" class="axis" style="font-size:9.1px;fill:#b91c1c">A-B/B-A (n=124): d0 28.2% vs 2.6% (z=+18.1)</text>')
+    lines.append('  <text x="372" y="368" class="axis" style="font-size:9.1px">32/35 (91.4%) of d0 are A-B-A palindromes!</text>')
+    lines.append('  <text x="372" y="388" class="axis" style="font-size:9.1px">Adj-line column alignment Osc: z=+0.21 (NS)</text>')
+
+    # Panel C: Exp1195 Length / TTR / Scribe Control
+    lines.append('  <rect x="696" y="64" width="324" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="710" y="86" class="subtitle">C. Exp1195: Why Currier B vs A Splits</text>')
+    lines.append('  <text x="710" y="102" class="axis" style="font-size:9.3px">Unigram-controlled repeat %: Obs (blue) vs Null</text>')
+    p1 = r1195["part1_paragraph_length_control"]
+    p2 = r1195["part2_ttr_control"]
+    p3 = r1195["part3_scribe_H2_vs_H3"]
+    rows_c = [
+        ("A 20-80w", p1["Currier_A_Len20_80_UnigramCtrl"]["obs_repeat_pct"], p1["Currier_A_Len20_80_UnigramCtrl"]["unigram_null_repeat_pct_mean"], "z=-0.1 NS"),
+        ("B 20-80w", p1["Currier_B_Len20_80_UnigramCtrl"]["obs_repeat_pct"], p1["Currier_B_Len20_80_UnigramCtrl"]["unigram_null_repeat_pct_mean"], "0.0% NS"),
+        ("B >80w", p1["Currier_B_Len_gt80_UnigramCtrl"]["obs_repeat_pct"], p1["Currier_B_Len_gt80_UnigramCtrl"]["unigram_null_repeat_pct_mean"], "z=+4.8**"),
+        ("B Hi-TTR", p2["Currier_B_High_TTR_Diverse"]["obs_repeat_pct"], p2["Currier_B_High_TTR_Diverse"]["unigram_null_repeat_pct_mean"], "0.0% NS"),
+        ("B H2", p3["Currier_B_H2_UnigramCtrl"]["obs_repeat_pct"], p3["Currier_B_H2_UnigramCtrl"]["unigram_null_repeat_pct_mean"], "z=+3.5**"),
+        ("B H3", p3["Currier_B_H3_UnigramCtrl"]["obs_repeat_pct"], p3["Currier_B_H3_UnigramCtrl"]["unigram_null_repeat_pct_mean"], "z=+2.8**"),
+    ]
+    y0 = 118
+    for lbl, ov, nv, tag in rows_c:
+        bo = max(2.0, (ov / 40.0) * 145.0)
+        bn = max(2.0, (nv / 40.0) * 145.0)
+        lines.append(f'  <text x="710" y="{y0+12}" class="axis" style="font-size:9.1px">{lbl}</text>')
+        lines.append(f'  <rect x="772" y="{y0}" width="{bo:.1f}" height="9" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <rect x="772" y="{y0+11}" width="{bn:.1f}" height="7" rx="2" fill="#94a3b8"/>')
+        lines.append(f'  <text x="{778+max(bo,bn):.1f}" y="{y0+11}" class="axis" style="font-size:8.8px">{ov:.1f}% ({tag})</text>')
+        y0 += 27
+
+    lines.append('  <line x1="710" y1="286" x2="1006" y2="286" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="710" y="304" class="axis" style="font-size:9.3px;font-weight:700">Resolved: Long-Paragraph Regime Effect</text>')
+    lines.append('  <text x="710" y="322" class="axis" style="font-size:9.1px">Mean para: CurA 77.7w vs CurB 204.8w (p=7.8e-10)</text>')
+    lines.append('  <text x="710" y="340" class="axis" style="font-size:9.1px">Matched 20-80w &amp; Hi-TTR B: BOTH 0.0% (NULL)</text>')
+    lines.append('  <text x="710" y="358" class="axis" style="font-size:9.1px;fill:#1d4ed8">Burstiness turns on only at &gt;80w / Low-TTR</text>')
+    lines.append('  <text x="710" y="376" class="axis" style="font-size:9.1px">Identical across Scribes H2 (31.9%) &amp; H3 (32.4%)</text>')
+    lines.append('  <text x="710" y="394" class="axis" style="font-size:9.1px">Superframe share: Bursty 40.5% vs Non 16.7%</text>')
+
+    lines.append('  <text x="24" y="428" class="note">Voynich MS 408 (v15.264.0 / Exp1193-Exp1195) — Zero synthetic model expansion; 0 historical plaintext words claimed.</text>')
+    lines.append('</svg>')
+    return "\n".join(lines) + "\n"
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -34369,6 +34480,9 @@ def generate_figures() -> list[Path]:
     r1190 = json.loads((RESULTS_DIR / "exp1190_r2_stem_independent_additive_gradient_anatomy_and_invariance.json").read_text(encoding="utf-8"))
     r1191 = json.loads((RESULTS_DIR / "exp1191_currierB_pure98_paragraph_burstiness_section_and_unigram_control.json").read_text(encoding="utf-8"))
     r1192 = json.loads((RESULTS_DIR / "exp1192_pure98_reversible_bidirectional_pairs_position_shift_and_r1_audit.json").read_text(encoding="utf-8"))
+    r1193 = json.loads((RESULTS_DIR / "exp1193_ke_vs_tr_whole_word_3slot_gradient_and_kt_minimal_pairs.json").read_text(encoding="utf-8"))
+    r1194 = json.loads((RESULTS_DIR / "exp1194_currierB_ab_ba_oscillation_line_distance_and_vertical_alignment.json").read_text(encoding="utf-8"))
+    r1195 = json.loads((RESULTS_DIR / "exp1195_currierB_vs_A_burstiness_length_ttr_scribe_and_morphology_control.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -34754,6 +34868,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig381_exp1184_1186_r1_r3_orthog_pure98_frames_and_balneo_pitch.svg", build_fig381_exp1184_1186(r1184, r1185, r1186)),
         (FIGURES_DIR / "fig382_exp1187_1189_3d_additive_pure98_burst_and_balneo_mid_p0.svg", build_fig382_exp1187_1189(r1187, r1188, r1189)),
         (FIGURES_DIR / "fig383_exp1190_1192_r2_glyph_gradient_currierB_unigram_burst_and_ab_ba_osc.svg", build_fig383_exp1190_1192(r1190, r1191, r1192)),
+        (FIGURES_DIR / "fig384_exp1193_1195_kt_minpairs_aba_osc_and_long_para_burst.svg", build_fig384_exp1193_1195(r1193, r1194, r1195)),
     ]
     written = []
     for path, content in outputs:

@@ -1208,6 +1208,9 @@ from exp1189_balneo_q13_mid_p0_substitute_markers_and_p0_layout_closure import r
 from exp1190_r2_stem_independent_additive_gradient_anatomy_and_invariance import run_exp1190
 from exp1191_currierB_pure98_paragraph_burstiness_section_and_unigram_control import run_exp1191
 from exp1192_pure98_reversible_bidirectional_pairs_position_shift_and_r1_audit import run_exp1192
+from exp1193_ke_vs_tr_whole_word_3slot_gradient_and_kt_minimal_pairs import run_exp1193
+from exp1194_currierB_ab_ba_oscillation_line_distance_and_vertical_alignment import run_exp1194
+from exp1195_currierB_vs_A_burstiness_length_ttr_scribe_and_morphology_control import run_exp1195
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2427,6 +2430,9 @@ def main():
     r1190 = run_exp1190()
     r1191 = run_exp1191()
     r1192 = run_exp1192()
+    r1193 = run_exp1193()
+    r1194 = run_exp1194()
+    r1195 = run_exp1195()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3865,6 +3871,12 @@ def main():
             "exp1191_unigram_ctrl_hits_ratio": r1191["summary"]["unigram_ctrl_allB_hits_obs_vs_null_ratio_z"][2],
             "exp1192_same_para_osc_pct": r1192["summary"]["same_para_AB_BA_osc_obs_null_z_p"][0],
             "exp1192_delta_alpha_asym_r": r1192["summary"]["delta_alpha_vs_asym_r_and_p"][0],
+            "exp1193_kt_minpairs_conc_pct": r1193["summary"]["kt_minpairs_full_n_conc_delta_p"][1],
+            "exp1193_wholeword_cv5_pct": r1193["summary"]["cv5_WholeWord_SlotGlyphs_R1R3_R1R3R2G"][0],
+            "exp1194_osc_d0_pct": r1194["summary"]["osc_ab_ba_n_d0_d1_d2_d3p_obs_vs_null"]["d0"][0],
+            "exp1194_osc_d0_aba_overlap": r1194["summary"]["osc_d0_aba_overlap_vs_nonoverlap"][0],
+            "exp1195_len_gt80_B_repeat_z": r1195["summary"]["len_gt80_B_obs_null_z_p"][2],
+            "exp1195_len20_80_B_repeat_pct": r1195["summary"]["len20_80_unigram_ctrl_A_vs_B_obs_null_z_p"][1][0],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
