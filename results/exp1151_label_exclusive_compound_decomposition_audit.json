@@ -1,0 +1,1590 @@
+{
+  "experiment": "Exp1151",
+  "title": "Internal Anatomy of @L-Exclusive Long Words (456 Types): 2-Word Prose Compounds vs Irreducible Stems",
+  "data_provenance": {
+    "ms408": "[REAL-MS408] ZL3b-n.txt all 226 folios (456 @L-exclusive types, 40 Pharma @Lc types)",
+    "alphita": "[REAL-EXTERNAL-15C] local_data/external_15c/alphita_glossary.txt (length-matched 100x)"
+  },
+  "canonical_prose_boundary_sets": {
+    "canonical_finals_top6": [
+      "l",
+      "m",
+      "n",
+      "o",
+      "r",
+      "y"
+    ],
+    "canonical_inits_top8": [
+      "a",
+      "c",
+      "d",
+      "l",
+      "o",
+      "q",
+      "s",
+      "y"
+    ]
+  },
+  "groups": {
+    "All_L_Exclusive_456": {
+      "n_types": 456,
+      "mean_eva_len": 6.614,
+      "pct_2word_prose_f1": 62.72,
+      "n_2word_prose_f1": 286,
+      "pct_2word_prose_f5": 33.99,
+      "n_2word_prose_f5": 155,
+      "pct_2word_prose_f10": 22.37,
+      "pct_1char_prefix_plus_prose_f1": 19.96,
+      "pct_o_prefix_plus_prose_f1": 8.33,
+      "pct_o_prefix_plus_prose_f5": 2.41,
+      "pct_lev1_from_prose_f1": 63.6,
+      "pct_lev1_from_prose_f5": 29.39,
+      "n_irreducible_strict_no2w_no1char": 145,
+      "pct_irreducible_strict": 31.8,
+      "n_irreducible_deep_no2w_no1char_nolev1": 82,
+      "pct_irreducible_deep": 17.98,
+      "boundary_validity_f5": {
+        "n_splits": 155,
+        "mean_split_bll": -4.9663,
+        "mean_internal_bll": -8.6009,
+        "delta_split_minus_internal_bll": 3.6346,
+        "pct_canonical_boundary_split": 76.77,
+        "pct_canonical_boundary_internal": 32.77
+      },
+      "rows_sample": [
+        {
+          "word": "adairy",
+          "eva_len": 6,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "dairy"
+        },
+        {
+          "word": "adashgasain",
+          "eva_len": 11,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "aiinod",
+          "eva_len": 6,
+          "split_f1": "aiin+od",
+          "split_f5": "aiin+od",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "aiirod"
+        },
+        {
+          "word": "aiky",
+          "eva_len": 4,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "aky"
+        },
+        {
+          "word": "ainaly",
+          "eva_len": 6,
+          "split_f1": "ain+aly",
+          "split_f5": "ain+aly",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "airaly"
+        },
+        {
+          "word": "ainam",
+          "eva_len": 5,
+          "split_f1": "ain+am",
+          "split_f5": "ain+am",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "airam"
+        },
+        {
+          "word": "alals",
+          "eva_len": 5,
+          "split_f1": "al+als",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "alal"
+        },
+        {
+          "word": "alaly",
+          "eva_len": 5,
+          "split_f1": "al+aly",
+          "split_f5": "al+aly",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "alal"
+        },
+        {
+          "word": "alcphy",
+          "eva_len": 6,
+          "split_f1": "al+cphy",
+          "split_f5": "al+cphy",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "alchy"
+        },
+        {
+          "word": "alif",
+          "eva_len": 4,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "aloly",
+          "eva_len": 5,
+          "split_f1": "al+oly",
+          "split_f5": "al+oly",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "loly"
+        },
+        {
+          "word": "aloy",
+          "eva_len": 4,
+          "split_f1": "al+oy",
+          "split_f5": "al+oy",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "loy"
+        },
+        {
+          "word": "aora",
+          "eva_len": 4,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "araly",
+          "eva_len": 5,
+          "split_f1": "ar+aly",
+          "split_f5": "ar+aly",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "raly"
+        },
+        {
+          "word": "ararchodaiin",
+          "eva_len": 12,
+          "split_f1": "arar+chodaiin",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "araydy",
+          "eva_len": 6,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "archol",
+          "eva_len": 6,
+          "split_f1": "ar+chol",
+          "split_f5": "ar+chol",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "rchol"
+        },
+        {
+          "word": "ardas",
+          "eva_len": 5,
+          "split_f1": "ar+das",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "aro",
+          "eva_len": 3,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "ro"
+        },
+        {
+          "word": "c",
+          "eva_len": 1,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "a"
+        },
+        {
+          "word": "cfair",
+          "eva_len": 5,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "ofair"
+        },
+        {
+          "word": "chalsain",
+          "eva_len": 8,
+          "split_f1": "chal+sain",
+          "split_f5": "chal+sain",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "chalkain"
+        },
+        {
+          "word": "chardaiindy",
+          "eva_len": 11,
+          "split_f1": "char+daiindy",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "chdaiirdainy",
+          "eva_len": 12,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "chealpy",
+          "eva_len": 7,
+          "split_f1": "cheal+py",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "chealy"
+        },
+        {
+          "word": "chefy",
+          "eva_len": 5,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "chey"
+        },
+        {
+          "word": "cheoepy",
+          "eva_len": 7,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "cheopy"
+        },
+        {
+          "word": "cheoetey",
+          "eva_len": 8,
+          "split_f1": "cheoet+ey",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "choetey"
+        },
+        {
+          "word": "cheosdy",
+          "eva_len": 7,
+          "split_f1": "cheos+dy",
+          "split_f5": "cheos+dy",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "cheody"
+        },
+        {
+          "word": "cheosy",
+          "eva_len": 6,
+          "split_f1": "cheo+sy",
+          "split_f5": "cheo+sy",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "chosy"
+        }
+      ]
+    },
+    "Pharma_Lc_All_40": {
+      "n_types": 40,
+      "mean_eva_len": 6.85,
+      "pct_2word_prose_f1": 70.0,
+      "n_2word_prose_f1": 28,
+      "pct_2word_prose_f5": 42.5,
+      "n_2word_prose_f5": 17,
+      "pct_2word_prose_f10": 22.5,
+      "pct_1char_prefix_plus_prose_f1": 17.5,
+      "pct_o_prefix_plus_prose_f1": 12.5,
+      "pct_o_prefix_plus_prose_f5": 5.0,
+      "pct_lev1_from_prose_f1": 50.0,
+      "pct_lev1_from_prose_f5": 27.5,
+      "n_irreducible_strict_no2w_no1char": 11,
+      "pct_irreducible_strict": 27.5,
+      "n_irreducible_deep_no2w_no1char_nolev1": 11,
+      "pct_irreducible_deep": 27.5,
+      "boundary_validity_f5": {
+        "n_splits": 17,
+        "mean_split_bll": -5.1396,
+        "mean_internal_bll": -7.9796,
+        "delta_split_minus_internal_bll": 2.84,
+        "pct_canonical_boundary_split": 76.47,
+        "pct_canonical_boundary_internal": 34.71
+      },
+      "rows_sample": [
+        {
+          "word": "choeesy",
+          "eva_len": 7,
+          "split_f1": "cho+eesy",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "cheesy"
+        },
+        {
+          "word": "daarod",
+          "eva_len": 6,
+          "split_f1": "daar+od",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "darod"
+        },
+        {
+          "word": "daramdal",
+          "eva_len": 8,
+          "split_f1": "daram+dal",
+          "split_f5": "daram+dal",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "darolaly",
+          "eva_len": 8,
+          "split_f1": "dar+olaly",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "ddardsh",
+          "eva_len": 7,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "dindy",
+          "eva_len": 5,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "keoraiiin",
+          "eva_len": 9,
+          "split_f1": "keor+aiiin",
+          "split_f5": "keor+aiiin",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "kodaiig",
+          "eva_len": 7,
+          "split_f1": "ko+daiig",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "kodaiin"
+        },
+        {
+          "word": "koeeorain",
+          "eva_len": 9,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "korainy",
+          "eva_len": 7,
+          "split_f1": "kor+ainy",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "korain"
+        },
+        {
+          "word": "loeekadag",
+          "eva_len": 9,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "odory",
+          "eva_len": 5,
+          "split_f1": "od+ory",
+          "split_f5": "od+ory",
+          "is_o_plus_prose_f1": true,
+          "lev1_prose_f1": "dory"
+        },
+        {
+          "word": "ofyskydal",
+          "eva_len": 9,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "okain",
+          "eva_len": 5,
+          "split_f1": "ok+ain",
+          "split_f5": "ok+ain",
+          "is_o_plus_prose_f1": true,
+          "lev1_prose_f1": "kain"
+        },
+        {
+          "word": "okalyd",
+          "eva_len": 6,
+          "split_f1": "okal+yd",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "okaly"
+        },
+        {
+          "word": "okaradag",
+          "eva_len": 8,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "okaramy",
+          "eva_len": 7,
+          "split_f1": "okar+amy",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "okaram"
+        },
+        {
+          "word": "okchshy",
+          "eva_len": 7,
+          "split_f1": "okch+shy",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "okolaly",
+          "eva_len": 7,
+          "split_f1": "okol+aly",
+          "split_f5": "okol+aly",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "okoldody",
+          "eva_len": 8,
+          "split_f1": "okol+dody",
+          "split_f5": "okol+dody",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "okolky",
+          "eva_len": 6,
+          "split_f1": "okol+ky",
+          "split_f5": "okol+ky",
+          "is_o_plus_prose_f1": true,
+          "lev1_prose_f1": "kolky"
+        },
+        {
+          "word": "okoraldy",
+          "eva_len": 8,
+          "split_f1": "okor+aldy",
+          "split_f5": "okor+aldy",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "okrolda",
+          "eva_len": 7,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "opaloiiry",
+          "eva_len": 9,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "oparal",
+          "eva_len": 6,
+          "split_f1": "opar+al",
+          "split_f5": "opar+al",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "oaral"
+        },
+        {
+          "word": "oralas",
+          "eva_len": 6,
+          "split_f1": "oral+as",
+          "split_f5": "oral+as",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "oralar"
+        },
+        {
+          "word": "osheal",
+          "eva_len": 6,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": true,
+          "lev1_prose_f1": "sheal"
+        },
+        {
+          "word": "otaldy",
+          "eva_len": 6,
+          "split_f1": "otal+dy",
+          "split_f5": "otal+dy",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "otaly"
+        },
+        {
+          "word": "otoldy",
+          "eva_len": 6,
+          "split_f1": "otol+dy",
+          "split_f5": "otol+dy",
+          "is_o_plus_prose_f1": true,
+          "lev1_prose_f1": "toldy"
+        },
+        {
+          "word": "otoram",
+          "eva_len": 6,
+          "split_f1": "otor+am",
+          "split_f5": "otor+am",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "oforam"
+        }
+      ]
+    },
+    "Pharma_Lc_Exclusive_36": {
+      "n_types": 36,
+      "mean_eva_len": 7.0,
+      "pct_2word_prose_f1": 66.67,
+      "n_2word_prose_f1": 24,
+      "pct_2word_prose_f5": 36.11,
+      "n_2word_prose_f5": 13,
+      "pct_2word_prose_f10": 16.67,
+      "pct_1char_prefix_plus_prose_f1": 13.89,
+      "pct_o_prefix_plus_prose_f1": 8.33,
+      "pct_o_prefix_plus_prose_f5": 2.78,
+      "pct_lev1_from_prose_f1": 44.44,
+      "pct_lev1_from_prose_f5": 19.44,
+      "n_irreducible_strict_no2w_no1char": 11,
+      "pct_irreducible_strict": 30.56,
+      "n_irreducible_deep_no2w_no1char_nolev1": 11,
+      "pct_irreducible_deep": 30.56,
+      "boundary_validity_f5": {
+        "n_splits": 13,
+        "mean_split_bll": -4.762,
+        "mean_internal_bll": -7.8159,
+        "delta_split_minus_internal_bll": 3.0539,
+        "pct_canonical_boundary_split": 84.62,
+        "pct_canonical_boundary_internal": 37.69
+      },
+      "rows_sample": [
+        {
+          "word": "choeesy",
+          "eva_len": 7,
+          "split_f1": "cho+eesy",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "cheesy"
+        },
+        {
+          "word": "daarod",
+          "eva_len": 6,
+          "split_f1": "daar+od",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "darod"
+        },
+        {
+          "word": "daramdal",
+          "eva_len": 8,
+          "split_f1": "daram+dal",
+          "split_f5": "daram+dal",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "darolaly",
+          "eva_len": 8,
+          "split_f1": "dar+olaly",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "ddardsh",
+          "eva_len": 7,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "dindy",
+          "eva_len": 5,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "keoraiiin",
+          "eva_len": 9,
+          "split_f1": "keor+aiiin",
+          "split_f5": "keor+aiiin",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "kodaiig",
+          "eva_len": 7,
+          "split_f1": "ko+daiig",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "kodaiin"
+        },
+        {
+          "word": "koeeorain",
+          "eva_len": 9,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "korainy",
+          "eva_len": 7,
+          "split_f1": "kor+ainy",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "korain"
+        },
+        {
+          "word": "loeekadag",
+          "eva_len": 9,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "odory",
+          "eva_len": 5,
+          "split_f1": "od+ory",
+          "split_f5": "od+ory",
+          "is_o_plus_prose_f1": true,
+          "lev1_prose_f1": "dory"
+        },
+        {
+          "word": "ofyskydal",
+          "eva_len": 9,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "okalyd",
+          "eva_len": 6,
+          "split_f1": "okal+yd",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "okaly"
+        },
+        {
+          "word": "okaradag",
+          "eva_len": 8,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "okaramy",
+          "eva_len": 7,
+          "split_f1": "okar+amy",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "okaram"
+        },
+        {
+          "word": "okchshy",
+          "eva_len": 7,
+          "split_f1": "okch+shy",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "okolaly",
+          "eva_len": 7,
+          "split_f1": "okol+aly",
+          "split_f5": "okol+aly",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "okoldody",
+          "eva_len": 8,
+          "split_f1": "okol+dody",
+          "split_f5": "okol+dody",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "okolky",
+          "eva_len": 6,
+          "split_f1": "okol+ky",
+          "split_f5": "okol+ky",
+          "is_o_plus_prose_f1": true,
+          "lev1_prose_f1": "kolky"
+        },
+        {
+          "word": "okoraldy",
+          "eva_len": 8,
+          "split_f1": "okor+aldy",
+          "split_f5": "okor+aldy",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "okrolda",
+          "eva_len": 7,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "opaloiiry",
+          "eva_len": 9,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "oparal",
+          "eva_len": 6,
+          "split_f1": "opar+al",
+          "split_f5": "opar+al",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "oaral"
+        },
+        {
+          "word": "oralas",
+          "eva_len": 6,
+          "split_f1": "oral+as",
+          "split_f5": "oral+as",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "oralar"
+        },
+        {
+          "word": "osheal",
+          "eva_len": 6,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": true,
+          "lev1_prose_f1": "sheal"
+        },
+        {
+          "word": "otoram",
+          "eva_len": 6,
+          "split_f1": "otor+am",
+          "split_f5": "otor+am",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "oforam"
+        },
+        {
+          "word": "otorchety",
+          "eva_len": 9,
+          "split_f1": "otor+chety",
+          "split_f5": "otor+chety",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "porshols",
+          "eva_len": 8,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "soaimy",
+          "eva_len": 6,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        }
+      ]
+    },
+    "Pharma_Lf_Exclusive": {
+      "n_types": 94,
+      "mean_eva_len": 6.819,
+      "pct_2word_prose_f1": 68.09,
+      "n_2word_prose_f1": 64,
+      "pct_2word_prose_f5": 36.17,
+      "n_2word_prose_f5": 34,
+      "pct_2word_prose_f10": 26.6,
+      "pct_1char_prefix_plus_prose_f1": 21.28,
+      "pct_o_prefix_plus_prose_f1": 6.38,
+      "pct_o_prefix_plus_prose_f5": 0.0,
+      "pct_lev1_from_prose_f1": 56.38,
+      "pct_lev1_from_prose_f5": 24.47,
+      "n_irreducible_strict_no2w_no1char": 27,
+      "pct_irreducible_strict": 28.72,
+      "n_irreducible_deep_no2w_no1char_nolev1": 15,
+      "pct_irreducible_deep": 15.96,
+      "boundary_validity_f5": {
+        "n_splits": 34,
+        "mean_split_bll": -4.9179,
+        "mean_internal_bll": -8.0441,
+        "delta_split_minus_internal_bll": 3.1262,
+        "pct_canonical_boundary_split": 76.47,
+        "pct_canonical_boundary_internal": 32.68
+      },
+      "rows_sample": [
+        {
+          "word": "aiky",
+          "eva_len": 4,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "aky"
+        },
+        {
+          "word": "aloly",
+          "eva_len": 5,
+          "split_f1": "al+oly",
+          "split_f5": "al+oly",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "loly"
+        },
+        {
+          "word": "aora",
+          "eva_len": 4,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "ararchodaiin",
+          "eva_len": 12,
+          "split_f1": "arar+chodaiin",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "aro",
+          "eva_len": 3,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "ro"
+        },
+        {
+          "word": "chalsain",
+          "eva_len": 8,
+          "split_f1": "chal+sain",
+          "split_f5": "chal+sain",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "chalkain"
+        },
+        {
+          "word": "chardaiindy",
+          "eva_len": 11,
+          "split_f1": "char+daiindy",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "cheosdy",
+          "eva_len": 7,
+          "split_f1": "cheos+dy",
+          "split_f5": "cheos+dy",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "cheody"
+        },
+        {
+          "word": "cheotchy",
+          "eva_len": 8,
+          "split_f1": "cheo+tchy",
+          "split_f5": "cheo+tchy",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "chotchy"
+        },
+        {
+          "word": "cheyet",
+          "eva_len": 6,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "cheet"
+        },
+        {
+          "word": "cheys",
+          "eva_len": 5,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "ches"
+        },
+        {
+          "word": "chockhia",
+          "eva_len": 8,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "chofary",
+          "eva_len": 7,
+          "split_f1": "chof+ary",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "chofaly"
+        },
+        {
+          "word": "chokaro",
+          "eva_len": 7,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "chokar"
+        },
+        {
+          "word": "chosaroshol",
+          "eva_len": 11,
+          "split_f1": "chosar+oshol",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "ctharal",
+          "eva_len": 7,
+          "split_f1": "cthar+al",
+          "split_f5": "cthar+al",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "ctharad"
+        },
+        {
+          "word": "daiiinc",
+          "eva_len": 7,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "daiiin"
+        },
+        {
+          "word": "daiisaly",
+          "eva_len": 8,
+          "split_f1": "daiis+aly",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "dakocth",
+          "eva_len": 7,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "dalsy",
+          "eva_len": 5,
+          "split_f1": "dal+sy",
+          "split_f5": "dal+sy",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "alsy"
+        },
+        {
+          "word": "dararda",
+          "eva_len": 7,
+          "split_f1": "darar+da",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "darary",
+          "eva_len": 6,
+          "split_f1": "dar+ary",
+          "split_f5": "dar+ary",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "arary"
+        },
+        {
+          "word": "darcheor",
+          "eva_len": 8,
+          "split_f1": "dar+cheor",
+          "split_f5": "dar+cheor",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "darchor"
+        },
+        {
+          "word": "darshody",
+          "eva_len": 8,
+          "split_f1": "dar+shody",
+          "split_f5": "dar+shody",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "daseky",
+          "eva_len": 6,
+          "split_f1": "das+eky",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "dokor",
+          "eva_len": 5,
+          "split_f1": "do+kor",
+          "split_f5": "do+kor",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "okor"
+        },
+        {
+          "word": "dolary",
+          "eva_len": 6,
+          "split_f1": "dol+ary",
+          "split_f5": "dol+ary",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "dalary"
+        },
+        {
+          "word": "dykaran",
+          "eva_len": 7,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "dykchal",
+          "eva_len": 7,
+          "split_f1": "dy+kchal",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "dytolg",
+          "eva_len": 6,
+          "split_f1": "dy+tolg",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        }
+      ]
+    },
+    "Zodiac_Lz_Exclusive": {
+      "n_types": 139,
+      "mean_eva_len": 6.59,
+      "pct_2word_prose_f1": 65.47,
+      "n_2word_prose_f1": 91,
+      "pct_2word_prose_f5": 43.88,
+      "n_2word_prose_f5": 61,
+      "pct_2word_prose_f10": 27.34,
+      "pct_1char_prefix_plus_prose_f1": 15.83,
+      "pct_o_prefix_plus_prose_f1": 7.19,
+      "pct_o_prefix_plus_prose_f5": 2.16,
+      "pct_lev1_from_prose_f1": 72.66,
+      "pct_lev1_from_prose_f5": 30.94,
+      "n_irreducible_strict_no2w_no1char": 42,
+      "pct_irreducible_strict": 30.22,
+      "n_irreducible_deep_no2w_no1char_nolev1": 20,
+      "pct_irreducible_deep": 14.39,
+      "boundary_validity_f5": {
+        "n_splits": 61,
+        "mean_split_bll": -4.9696,
+        "mean_internal_bll": -8.749,
+        "delta_split_minus_internal_bll": 3.7794,
+        "pct_canonical_boundary_split": 80.33,
+        "pct_canonical_boundary_internal": 32.08
+      },
+      "rows_sample": [
+        {
+          "word": "aiinod",
+          "eva_len": 6,
+          "split_f1": "aiin+od",
+          "split_f5": "aiin+od",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "aiirod"
+        },
+        {
+          "word": "ainaly",
+          "eva_len": 6,
+          "split_f1": "ain+aly",
+          "split_f5": "ain+aly",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "airaly"
+        },
+        {
+          "word": "ainam",
+          "eva_len": 5,
+          "split_f1": "ain+am",
+          "split_f5": "ain+am",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "airam"
+        },
+        {
+          "word": "alals",
+          "eva_len": 5,
+          "split_f1": "al+als",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "alal"
+        },
+        {
+          "word": "alaly",
+          "eva_len": 5,
+          "split_f1": "al+aly",
+          "split_f5": "al+aly",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "alal"
+        },
+        {
+          "word": "alcphy",
+          "eva_len": 6,
+          "split_f1": "al+cphy",
+          "split_f5": "al+cphy",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "alchy"
+        },
+        {
+          "word": "alif",
+          "eva_len": 4,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "araly",
+          "eva_len": 5,
+          "split_f1": "ar+aly",
+          "split_f5": "ar+aly",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "raly"
+        },
+        {
+          "word": "araydy",
+          "eva_len": 6,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "chdaiirdainy",
+          "eva_len": 12,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "chealpy",
+          "eva_len": 7,
+          "split_f1": "cheal+py",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "chealy"
+        },
+        {
+          "word": "chefy",
+          "eva_len": 5,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "chey"
+        },
+        {
+          "word": "cheoepy",
+          "eva_len": 7,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "cheopy"
+        },
+        {
+          "word": "cheoetey",
+          "eva_len": 8,
+          "split_f1": "cheoet+ey",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "choetey"
+        },
+        {
+          "word": "cheosy",
+          "eva_len": 6,
+          "split_f1": "cheo+sy",
+          "split_f5": "cheo+sy",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "chosy"
+        },
+        {
+          "word": "chfaly",
+          "eva_len": 6,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "chaly"
+        },
+        {
+          "word": "choleey",
+          "eva_len": 7,
+          "split_f1": "chol+eey",
+          "split_f5": "chol+eey",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "choeey"
+        },
+        {
+          "word": "dalshey",
+          "eva_len": 7,
+          "split_f1": "dal+shey",
+          "split_f5": "dal+shey",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "alshey"
+        },
+        {
+          "word": "deeal",
+          "eva_len": 5,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "eeal"
+        },
+        {
+          "word": "dolaram",
+          "eva_len": 7,
+          "split_f1": "dol+aram",
+          "split_f5": "dol+aram",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        },
+        {
+          "word": "eeed",
+          "eva_len": 4,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "eee"
+        },
+        {
+          "word": "eeeody",
+          "eva_len": 6,
+          "split_f1": "eee+ody",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "eeody"
+        },
+        {
+          "word": "eeesaly",
+          "eva_len": 7,
+          "split_f1": "eees+aly",
+          "split_f5": "eees+aly",
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "eeesal"
+        },
+        {
+          "word": "eery",
+          "eva_len": 4,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "eey"
+        },
+        {
+          "word": "fydy",
+          "eva_len": 4,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "ydy"
+        },
+        {
+          "word": "laly",
+          "eva_len": 4,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "aly"
+        },
+        {
+          "word": "oalcheg",
+          "eva_len": 7,
+          "split_f1": "oal+cheg",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": "okalcheg"
+        },
+        {
+          "word": "ocham",
+          "eva_len": 5,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": true,
+          "lev1_prose_f1": "cham"
+        },
+        {
+          "word": "octho",
+          "eva_len": 5,
+          "split_f1": null,
+          "split_f5": null,
+          "is_o_plus_prose_f1": true,
+          "lev1_prose_f1": "ctho"
+        },
+        {
+          "word": "odairan",
+          "eva_len": 7,
+          "split_f1": "odair+an",
+          "split_f5": null,
+          "is_o_plus_prose_f1": false,
+          "lev1_prose_f1": null
+        }
+      ]
+    }
+  },
+  "controls": {
+    "Prose_Long_LenMatched_100x": {
+      "pct_2word_prose_f1_mean_sd": [
+        71.8,
+        1.77
+      ],
+      "pct_2word_prose_f5_mean_sd": [
+        43.48,
+        2.41
+      ],
+      "delta_bll_mean": 3.7146,
+      "pct_canonical_split_vs_internal": [
+        54.37,
+        21.83
+      ]
+    },
+    "PositiveCtrl_Random2WordProseConcat": {
+      "n_words": 440,
+      "pct_2word_prose_f1": 100.0,
+      "pct_2word_prose_f5": 100.0,
+      "detected_split_delta_bll": 3.624,
+      "true_split_delta_bll": 3.5352,
+      "true_canonical_split_vs_internal": [
+        69.77,
+        31.72
+      ]
+    },
+    "Real15c_Alphita_LenMatched_100x": {
+      "n_alphita_vocab_types": 27087,
+      "pct_2word_alphita_f1_mean_sd": [
+        48.59,
+        2.04
+      ],
+      "pct_2word_alphita_f5_mean_sd": [
+        12.62,
+        1.35
+      ]
+    }
+  },
+  "z_scores": {
+    "L_excl_vs_ProseLong_f1_z": -5.12,
+    "L_excl_vs_ProseLong_f5_z": -3.94,
+    "L_excl_vs_Alphita_f1_z": 6.91,
+    "L_excl_vs_Alphita_f5_z": 15.85
+  },
+  "irreducible_residual_catalog": {
+    "n_strict_no2w_no1char": 145,
+    "pct_strict": 31.8,
+    "n_deep_no2w_no1char_nolev1": 82,
+    "pct_deep": 17.98,
+    "lev_stats_irred_strict_paleo": {
+      "n_types": 142,
+      "mean_word_len": 6.085,
+      "lev1_has_nb_pct": 11.97,
+      "lev1_mean_deg": 0.141,
+      "lev2_has_nb_pct": 44.37,
+      "lev2_mean_deg": 1.211,
+      "lev1_giant_comp_pct": 2.11
+    },
+    "lev_stats_irred_deep_paleo": {
+      "n_types": 82,
+      "mean_word_len": 6.988,
+      "lev1_has_nb_pct": 0.0,
+      "lev1_mean_deg": 0.0,
+      "lev2_has_nb_pct": 7.32,
+      "lev2_mean_deg": 0.073,
+      "lev1_giant_comp_pct": 1.22
+    },
+    "lev_stats_decomp_f5_paleo": {
+      "n_types": 155,
+      "mean_word_len": 6.232,
+      "lev1_has_nb_pct": 33.55,
+      "lev1_mean_deg": 0.426,
+      "lev2_has_nb_pct": 85.81,
+      "lev2_mean_deg": 3.832,
+      "lev1_giant_comp_pct": 3.23
+    },
+    "alien_glyph_pct_deep_vs_decomp_f5": [
+      15.85,
+      0.65
+    ],
+    "irreducible_deep_words_list": [
+      "adashgasain",
+      "alif",
+      "aora",
+      "araydy",
+      "chdaiirdainy",
+      "chockhia",
+      "dakocth",
+      "damamm",
+      "dchesykchy",
+      "dchetay",
+      "ddardsh",
+      "ddsschx",
+      "deeeoskol",
+      "depcheky",
+      "dindy",
+      "doaro",
+      "dolchsody",
+      "dtedg",
+      "dykaran",
+      "echkalal",
+      "kochardy",
+      "koeeorain",
+      "koleearol",
+      "lashalg",
+      "loeekadag",
+      "lokedshs",
+      "ochodare",
+      "ockhosam",
+      "oeedaly",
+      "oeoedu",
+      "ofaom",
+      "ofchdamy",
+      "ofchdysd",
+      "ofcheesy",
+      "ofdaj",
+      "ofodady",
+      "ofsholdy",
+      "ofyskydal",
+      "okaradag",
+      "okchdldlo",
+      "okeeeeor",
+      "oklairdy",
+      "okrolda",
+      "olfsheoral",
+      "opaefchdy",
+      "opaloiiry",
+      "oparairdly",
+      "opchosam",
+      "opocphor",
+      "opoiiinoin",
+      "opokchosody",
+      "oraeep",
+      "osarsheeeo",
+      "otaike",
+      "otakaizan",
+      "otalef",
+      "otarodlayorory",
+      "otdordy",
+      "oteeary",
+      "oteesed",
+      "otodeeodor",
+      "otoloaram",
+      "otykchs",
+      "porshols",
+      "saeeasa",
+      "sairojam",
+      "saloiinsheol",
+      "sasoldal",
+      "soaimy",
+      "sochorcfhy",
+      "sodch",
+      "soeedoy",
+      "sofam",
+      "soleesos",
+      "sororl",
+      "soshxor",
+      "sydarary",
+      "ydekam",
+      "yfary",
+      "ypsharal",
+      "ytarem",
+      "ytcheodytor"
+    ],
+    "pharma_lc_irreducible_deep_words": [
+      "ddardsh",
+      "dindy",
+      "koeeorain",
+      "loeekadag",
+      "ofyskydal",
+      "okaradag",
+      "okrolda",
+      "opaloiiry",
+      "porshols",
+      "soaimy",
+      "sodch"
+    ]
+  },
+  "summary": {
+    "L_excl_n_types": 456,
+    "L_excl_2word_f1_and_f5_pct": [
+      62.72,
+      33.99
+    ],
+    "ProseLong_ctrl_2word_f1_and_f5_pct": [
+      71.8,
+      43.48
+    ],
+    "Alphita_15c_ctrl_2word_f1_and_f5_pct": [
+      48.59,
+      12.62
+    ],
+    "PosCtrl_2word_f5_pct": 100.0,
+    "L_excl_vs_ProseLong_f5_z": -3.94,
+    "L_excl_vs_Alphita_f5_z": 15.85,
+    "L_excl_o_prefix_plus_prose_f1_pct": 8.33,
+    "L_excl_lev1_from_prose_f1_pct": 63.6,
+    "boundary_delta_bll_L_excl_vs_ProseLong_vs_PosCtrl": [
+      3.6346,
+      3.7146,
+      3.5352
+    ],
+    "Pharma_Lc_40_2word_f1_f5_and_deep_irred_pct": [
+      70.0,
+      42.5,
+      27.5
+    ],
+    "irreducible_strict_and_deep_counts": [
+      145,
+      82
+    ],
+    "irreducible_deep_paleo_lev1_pct": 0.0,
+    "alien_glyph_pct_deep_vs_decomp_f5": [
+      15.85,
+      0.65
+    ],
+    "verdict": "MIXED_PROSE_COMPOUND_AND_O_PREFIX_DERIVATION_WITH_IRREDUCIBLE_RESIDUAL"
+  },
+  "historical_plaintext_words_claimed": 0
+}

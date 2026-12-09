@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1150,
+  "n_experiments_indexed": 1153,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31843,6 +31843,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Herbal B Irreducible Stems vs 150-dpi Botanical Illustrations & @L Diagram Labels vs 15c Alphita Lev=1 Density",
       "headline": "Exp1150 (v15.249.0): Herbal B Irreducible Stems vs 150-dpi Botanical Illustrations + @L Labels vs 15c Alphita Lev=1 Density. Two decisive probes",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1151,
+      "exp_id": "Exp1151",
+      "script": "src/exp1151_label_exclusive_compound_decomposition_audit.py",
+      "result_json": "results/exp1151_label_exclusive_compound_decomposition_audit.json",
+      "figure": "Fig. 370",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Internal Anatomy of @L-Exclusive Long Words (456 Types): 2-Word Prose Compounds vs Irreducible Stems",
+      "headline": "Exp1151 (v15.250.0): Internal Anatomy of @L-Exclusive Long Words (456 Types) 2-Word Prose Compound Decomposition, Boundary Validity & Irreducible Stem Catalog.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1152,
+      "exp_id": "Exp1152",
+      "script": "src/exp1152_pharma_lc_jar_visual_shelf_and_structure_audit.py",
+      "result_json": "results/exp1152_pharma_lc_jar_visual_shelf_and_structure_audit.json",
+      "figure": "Fig. 370",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Pharma @Lc Jar Labels (40 Types): Verified 150-dpi Visual/Pigment Band Audit, Shelf-Row Position & @Lf Coupling",
+      "headline": "Exp1152 (v15.250.0): Pharma @Lc Jar Labels (40 Types Across 12 Folios) Verified 150-dpi Visual/Pigment Band Audit, Vertical Shelf-Row Position & @Lf Coupling.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1153,
+      "exp_id": "Exp1153",
+      "script": "src/exp1153_balneoQ13_herbalB_superfamily_bifolio_and_burst_audit.py",
+      "result_json": "results/exp1153_balneoQ13_herbalB_superfamily_bifolio_and_burst_audit.json",
+      "figure": "Fig. 370",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Physical Decomposition of BalneoQ13 (z=+4.68) & HerbalB (z=+3.18) Super-Stem Folio Specificity: Burstiness, r/v, Bifolio & Quire Audit",
+      "headline": "Exp1153 (v15.250.0): Physical Decomposition of Surviving Super-Stem Folio Specificity in BalneoQ13 (z=+4.68) and HerbalB (z=+3.18) — Within-Paragraph Burstiness, Same-Leaf r/v,",
       "fdr_tests": []
     }
   ]

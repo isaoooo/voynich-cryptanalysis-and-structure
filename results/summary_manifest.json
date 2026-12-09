@@ -1,5 +1,5 @@
 {
-  "version": "15.249.0",
+  "version": "15.250.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1338,6 +1338,9 @@
     "exp1147_irred_all_partial_mantel_p": 0.9798,
     "exp1148_herbalA_superfam_partial_mantel_p": 0.9778,
     "exp1149_label_exclusive_type_pct": 53.33,
-    "exp1150_all_L_exclusive_lev1_vs_alphita_p": 0.36634
+    "exp1150_all_L_exclusive_lev1_vs_alphita_p": 0.36634,
+    "exp1151_L_excl_deep_irreducible_count": 82,
+    "exp1152_pharma_lc_verified_visual_mantel_p": 0.9955,
+    "exp1153_balneoQ13_paradedup_p": 0.22677
   }
 }

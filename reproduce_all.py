@@ -1166,6 +1166,9 @@ from exp1147_herbalA_irreducible_stems_vs_raw_botanical_illustrations import run
 from exp1148_irreducible_stem_lev1_superfamily_and_botanical_retest import run_exp1148
 from exp1149_diagram_label_reuse_network_and_prose_transfer import run_exp1149
 from exp1150_herbalB_botanical_coupling_and_label_alphita_lev1 import run_exp1150
+from exp1151_label_exclusive_compound_decomposition_audit import run_exp1151
+from exp1152_pharma_lc_jar_visual_shelf_and_structure_audit import run_exp1152
+from exp1153_balneoQ13_herbalB_superfamily_bifolio_and_burst_audit import run_exp1153
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2343,6 +2346,9 @@ def main():
     r1148 = run_exp1148()
     r1149 = run_exp1149()
     r1150 = run_exp1150()
+    r1151 = run_exp1151()
+    r1152 = run_exp1152()
+    r1153 = run_exp1153()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3703,6 +3709,9 @@ def main():
             "exp1148_herbalA_superfam_partial_mantel_p": r1148["summary"]["HerbalA_all_superfam_partial_mantel_r_p"][1],
             "exp1149_label_exclusive_type_pct": r1149["summary"]["label_exclusive_type_and_token_pct"][0],
             "exp1150_all_L_exclusive_lev1_vs_alphita_p": r1150["summary"]["All_L_Exclusive_Paleo_vs_Alphita_Lev1_pct"][3],
+            "exp1151_L_excl_deep_irreducible_count": r1151["summary"]["irreducible_strict_and_deep_counts"][1],
+            "exp1152_pharma_lc_verified_visual_mantel_p": r1152["summary"]["visual_mantel_r_p_verified"][1],
+            "exp1153_balneoQ13_paradedup_p": r1153["summary"]["BalneoQ13_raw_vs_paradedup_maxShare_z_p"][4],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

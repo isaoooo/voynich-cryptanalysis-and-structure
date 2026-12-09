@@ -31711,6 +31711,119 @@ def build_fig369_exp1148_1150(r1148: dict, r1149: dict, r1150: dict) -> str:
     return "\n".join(parts)
 
 
+def build_fig370_exp1151_1153(r1151: dict, r1152: dict, r1153: dict) -> str:
+    """Fig. 370 (Exp1151-1153, v15.250.0): @L-Exclusive Compound Anatomy, Pharma @Lc Visual/Shelf Audit & BalneoQ13/HerbalB Burst Decomposition."""
+    s51 = r1151["summary"]
+    g51 = r1151["groups"]
+    s52 = r1152["summary"]
+    c52 = r1152["within_folio_clustering_and_lf_coupling"]
+    s53 = r1153["summary"]
+    sec53 = r1153["sections"]
+
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500">',
+        '<rect x="0" y="0" width="920" height="500" fill="#fbfbfa"/>',
+        '<text x="24" y="28" font-family="Helvetica,Arial,sans-serif" font-size="12.8" font-weight="bold" fill="#18222f">Fig. 370 (v15.250.0): @L-Exclusive Compounds (Exp1151), Pharma @Lc Jars (Exp1152) &amp; Burstiness Collapse (Exp1153)</text>',
+        '<text x="24" y="45" font-family="Helvetica,Arial,sans-serif" font-size="9.8" fill="#4c5b6b">82 deep-irreducible @L stems (24.4x alien) | Pharma @Lc independent of 150-dpi jars &amp; shelf row | Para-dedup erases all 4 sections&apos; folio z</text>',
+    ]
+
+    # Panel A (Left): Exp1151 2-Word Prose Decomposition & 82 Deep-Irreducible Residual
+    parts.append('<rect x="20" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="32" y="78" font-family="Helvetica,Arial,sans-serif" font-size="10.8" font-weight="bold" fill="#18222f">A. @L-Exclusive Anatomy (Exp1151)</text>')
+    parts.append('<text x="32" y="94" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">2-Word Prose Split Rate % (f&gt;=1 top, f&gt;=5 bottom)</text>')
+
+    a_rows = [
+        ("PosCtrl 2w Concat", 100.0, s51["PosCtrl_2word_f5_pct"], "#27ae60"),
+        ("Prose Long Ctrl", s51["ProseLong_ctrl_2word_f1_and_f5_pct"][0], s51["ProseLong_ctrl_2word_f1_and_f5_pct"][1], "#2980b9"),
+        ("Pharma @Lc (40)", g51["Pharma_Lc_All_40"]["pct_2word_prose_f1"], g51["Pharma_Lc_All_40"]["pct_2word_prose_f5"], "#c0392b"),
+        ("All @L-Excl (456)", s51["L_excl_2word_f1_and_f5_pct"][0], s51["L_excl_2word_f1_and_f5_pct"][1], "#d35400"),
+        ("15c Alphita Ctrl", s51["Alphita_15c_ctrl_2word_f1_and_f5_pct"][0], s51["Alphita_15c_ctrl_2word_f1_and_f5_pct"][1], "#7f8c8d"),
+    ]
+    ay0 = 108
+    for idx, (lbl, p1, p5, col) in enumerate(a_rows):
+        y = ay0 + idx * 45
+        bw1 = (p1 / 100.0) * 145.0
+        bw5 = (p5 / 100.0) * 145.0
+        parts.append(f'<text x="32" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#18222f">{lbl}</text>')
+        parts.append(f'<rect x="32" y="{y+14}" width="{bw1:.1f}" height="9" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{37+bw1:.1f}" y="{y+22}" font-family="Helvetica,Arial,sans-serif" font-size="7.9" fill="#18222f">f&gt;=1: {p1:.1f}%</text>')
+        parts.append(f'<rect x="32" y="{y+26}" width="{bw5:.1f}" height="9" rx="2" fill="#aab7b8"/>')
+        parts.append(f'<text x="{37+bw5:.1f}" y="{y+34}" font-family="Helvetica,Arial,sans-serif" font-size="7.9" fill="#566573">f&gt;=5: {p5:.1f}%</text>')
+
+    parts.append('<rect x="30" y="342" width="266" height="126" rx="4" fill="#fef5e7" stroke="#f5cba7" stroke-width="1"/>')
+    parts.append('<text x="38" y="358" font-family="Helvetica,Arial,sans-serif" font-size="8.7" font-weight="bold" fill="#935116">82 Deep-Irreducible @L Stems (18.0%)</text>')
+    parts.append(f'<text x="38" y="374" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">f&gt;=5 vs Alphita z=+{s51["L_excl_vs_Alphita_f5_z"]:.1f} | vs Prose z={s51["L_excl_vs_ProseLong_f5_z"]:+.2f}</text>')
+    parts.append(f'<text x="38" y="389" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">Split dBLL: @L +{s51["boundary_delta_bll_L_excl_vs_ProseLong_vs_PosCtrl"][0]:.2f} vs Prose +{s51["boundary_delta_bll_L_excl_vs_ProseLong_vs_PosCtrl"][1]:.2f}</text>')
+    parts.append(f'<text x="38" y="404" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">Lev=1 from Prose: {s51["L_excl_lev1_from_prose_f1_pct"]:.1f}% | o-+Prose: {s51["L_excl_o_prefix_plus_prose_f1_pct"]:.1f}%</text>')
+    parts.append(f'<text x="38" y="420" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#922b21">Deep 82 (excl 2w, 1ch, Lev=1):</text>')
+    parts.append(f'<text x="38" y="436" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">Internal Paleo Lev=1 = {s51["irreducible_deep_paleo_lev1_pct"]:.1f}% (0 neighbors!)</text>')
+    parts.append(f'<text x="38" y="452" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#922b21">Alien glyphs: {s51["alien_glyph_pct_deep_vs_decomp_f5"][0]:.1f}% vs {s51["alien_glyph_pct_deep_vs_decomp_f5"][1]:.2f}% (24.4x!)</text>')
+
+    # Panel B (Center): Exp1152 Pharma @Lc 40 Jars Audit
+    parts.append('<rect x="316" y="58" width="288" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="328" y="78" font-family="Helvetica,Arial,sans-serif" font-size="10.8" font-weight="bold" fill="#18222f">B. Pharma @Lc 40 Jars (Exp1152)</text>')
+    parts.append('<text x="328" y="94" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">12 @Lc folios (40 jars) | Verified 150-dpi: 3f (11 jars)</text>')
+    parts.append('<text x="328" y="108" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">4 Independent Structural &amp; Visual Coupling Tests</text>')
+
+    b_cards = [
+        ("1. 150-dpi Jar Pigment/Area (3f, n=11)", f'Mantel r={s52["visual_mantel_r_p_verified"][0]:+.3f} (p={s52["visual_mantel_r_p_verified"][1]:.4f}) | FDR 0/7', "#eaf2f8", "#a9cce3", "#1b4f72"),
+        ("2. Vertical Shelf Row 0..1 (12f, n=40)", f'EVA len r={s52["shelf_pos_eva_len_r_p"][0]:+.3f} (p={s52["shelf_pos_eva_len_r_p"][1]:.4f}) | FDR 0/7', "#f4f6f7", "#d5dbdb", "#2c3e50"),
+        ("3. Same-Folio @Lc Clustering (n=40)", f'In {c52["within_folio_mean_norm_lev"]:.3f} vs Out {c52["between_folio_mean_norm_lev"]:.3f} (z={c52["z_score_1000x"]:+.2f}, p={c52["perm_p_1000x"]:.3f})', "#f4f6f7", "#d5dbdb", "#2c3e50"),
+        ("4. Local @Lc &lt;-&gt; Own-Folio @Lf (n=40)", f'Min Lev {c52["lc_to_own_folio_lf_mean_min_lev"]:.3f} vs {c52["lc_to_shuf_folio_lf_null_mean"]:.3f} (z=+{c52["lc_to_lf_z_1000x"]:.2f}, p={c52["lc_to_lf_perm_p_1000x"]:.3f})', "#fef9e7", "#f9e79f", "#7d6608"),
+    ]
+    by0 = 122
+    for idx, (hdr, detail, bg, bd, fg) in enumerate(b_cards):
+        y = by0 + idx * 54
+        parts.append(f'<rect x="326" y="{y}" width="268" height="46" rx="4" fill="{bg}" stroke="{bd}" stroke-width="1"/>')
+        parts.append(f'<text x="334" y="{y+17}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="{fg}">{hdr}</text>')
+        parts.append(f'<text x="334" y="{y+34}" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">{detail}</text>')
+
+    parts.append('<rect x="326" y="342" width="268" height="126" rx="4" fill="#fdedec" stroke="#f5b7b1" stroke-width="1"/>')
+    parts.append('<text x="334" y="358" font-family="Helvetica,Arial,sans-serif" font-size="8.7" font-weight="bold" fill="#922b21">Honest Physical Scan Inventory</text>')
+    parts.append('<text x="334" y="374" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">Verified folio_pdf_map.json: f88r, f99r, f99v</text>')
+    parts.append('<text x="334" y="389" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">9 unmapped @Lc folios excluded (zero guessing)</text>')
+    parts.append('<text x="334" y="406" font-family="Helvetica,Arial,sans-serif" font-size="8.3" font-weight="bold" fill="#922b21">Pharma @Lc Internal Structure:</text>')
+    parts.append('<text x="334" y="422" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">2-word prose (f&gt;=1): 70.0% (28/40)</text>')
+    parts.append('<text x="334" y="437" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">Deep-irreducible: 27.5% (11/40 jars)</text>')
+    parts.append('<text x="334" y="452" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">Borderline @Lc&lt;-&gt;@Lf (p=0.047) -&gt; Exp1155</text>')
+
+    # Panel C (Right): Exp1153 BalneoQ13 & HerbalB Super-Stem Specificity Collapse After Para-Dedup
+    parts.append('<rect x="614" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="626" y="78" font-family="Helvetica,Arial,sans-serif" font-size="10.8" font-weight="bold" fill="#18222f">C. Burstiness Collapse (Exp1153)</text>')
+    parts.append('<text x="626" y="94" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#4c5b6b">Folio-Specificity z: Raw Tokens vs Para-Dedup</text>')
+    parts.append('<text x="626" y="108" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">1,000x Paragraph-to-Folio Shuffle Null</text>')
+
+    c_rows = [
+        ("BalneoQ13 (23f)", sec53["BalneoQ13"]["paragraph_burst_decomposition"]["raw_z"], sec53["BalneoQ13"]["paragraph_burst_decomposition"]["para_dedup_z_1000x"], "83.2% burst", "#117a65"),
+        ("HerbalB (9f)", sec53["HerbalB"]["paragraph_burst_decomposition"]["raw_z"], sec53["HerbalB"]["paragraph_burst_decomposition"]["para_dedup_z_1000x"], "76.5% burst", "#c0392b"),
+        ("HerbalA (18f)", sec53["HerbalA"]["paragraph_burst_decomposition"]["raw_z"], sec53["HerbalA"]["paragraph_burst_decomposition"]["para_dedup_z_1000x"], "p=0.155 ns", "#b9770e"),
+        ("Stars Q20 (35f)", sec53["Q20"]["paragraph_burst_decomposition"]["raw_z"], sec53["Q20"]["paragraph_burst_decomposition"]["para_dedup_z_1000x"], "p=0.654 ns", "#1f618d"),
+    ]
+    cy0 = 124
+    z_max = 5.2
+    for idx, (lbl, rz, dz, tag, col) in enumerate(c_rows):
+        y = cy0 + idx * 54
+        bw_r = max(2.0, (max(0.0, rz) / z_max) * 140.0)
+        bw_d = max(2.0, (max(0.0, dz) / z_max) * 140.0)
+        parts.append(f'<text x="626" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" font-weight="bold" fill="#18222f">{lbl} <tspan font-weight="normal" fill="#566573">({tag})</tspan></text>')
+        parts.append(f'<rect x="626" y="{y+15}" width="{bw_r:.1f}" height="10" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{631+bw_r:.1f}" y="{y+23}" font-family="Helvetica,Arial,sans-serif" font-size="8.0" fill="#18222f">Raw z={rz:+.2f}</text>')
+        parts.append(f'<rect x="626" y="{y+28}" width="{bw_d:.1f}" height="10" rx="2" fill="#aab7b8"/>')
+        parts.append(f'<text x="{631+bw_d:.1f}" y="{y+36}" font-family="Helvetica,Arial,sans-serif" font-size="8.0" fill="#566573">Dedup z={dz:+.2f} ns</text>')
+
+    parts.append('<rect x="624" y="342" width="266" height="126" rx="4" fill="#e8f8f5" stroke="#a3e4d7" stroke-width="1"/>')
+    parts.append('<text x="632" y="358" font-family="Helvetica,Arial,sans-serif" font-size="8.7" font-weight="bold" fill="#0e6251">ALL 4 Sections NULL After Para-Dedup!</text>')
+    parts.append(f'<text x="632" y="374" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">BalneoQ13: p={s53["BalneoQ13_raw_vs_paradedup_maxShare_z_p"][4]:.3f} | r/v z={s53["BalneoQ13_same_leaf_rv_z_p"][0]:+.2f} (NS)</text>')
+    parts.append(f'<text x="632" y="389" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">Q13 Bifolio z={s53["BalneoQ13_conjoint_bifolio_z_p"][0]:+.2f} | Order r={s53["BalneoQ13_folio_order_mantel_r_p"][0]:+.3f}</text>')
+    parts.append(f'<text x="632" y="404" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">HerbalB: p={s53["HerbalB_raw_vs_paradedup_maxShare_z_p"][4]:.3f} | r/v z={s53["HerbalB_same_leaf_rv_z_p"][0]:+.2f} (NS)</text>')
+    parts.append(f'<text x="632" y="419" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">HerbalB Quire z={s53["HerbalB_same_quire_z_p"][0]:+.2f} | Order r={s53["HerbalB_folio_order_mantel_r_p"][0]:+.3f}</text>')
+    parts.append('<text x="632" y="436" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#0e6251">Verdict: Zero Cross-Para Folio Lock!</text>')
+    parts.append('<text x="632" y="452" font-family="Helvetica,Arial,sans-serif" font-size="8.1" fill="#4c5b6b">Driven purely by within-para repeat bursts</text>')
+
+    parts.append('</svg>')
+    return "\n".join(parts)
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -32850,6 +32963,9 @@ def generate_figures() -> list[Path]:
     r1148 = json.loads((RESULTS_DIR / "exp1148_irreducible_stem_lev1_superfamily_and_botanical_retest.json").read_text(encoding="utf-8"))
     r1149 = json.loads((RESULTS_DIR / "exp1149_diagram_label_reuse_network_and_prose_transfer.json").read_text(encoding="utf-8"))
     r1150 = json.loads((RESULTS_DIR / "exp1150_herbalB_botanical_coupling_and_label_alphita_lev1.json").read_text(encoding="utf-8"))
+    r1151 = json.loads((RESULTS_DIR / "exp1151_label_exclusive_compound_decomposition_audit.json").read_text(encoding="utf-8"))
+    r1152 = json.loads((RESULTS_DIR / "exp1152_pharma_lc_jar_visual_shelf_and_structure_audit.json").read_text(encoding="utf-8"))
+    r1153 = json.loads((RESULTS_DIR / "exp1153_balneoQ13_herbalB_superfamily_bifolio_and_burst_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -33221,6 +33337,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig367_exp1142_1144_circular_ctrl_87herbal_and_2stage_wall.svg", build_fig367_exp1142_1144(r1142, r1143, r1144)),
         (FIGURES_DIR / "fig368_exp1145_1147_irreducible_stems_alphita_and_botanical_mantel.svg", build_fig368_exp1145_1147(r1145, r1146, r1147)),
         (FIGURES_DIR / "fig369_exp1148_1150_lev1_superfamilies_labels_and_herbalB.svg", build_fig369_exp1148_1150(r1148, r1149, r1150)),
+        (FIGURES_DIR / "fig370_exp1151_1153_label_compounds_pharma_lc_and_balneo_burst.svg", build_fig370_exp1151_1153(r1151, r1152, r1153)),
     ]
     written = []
     for path, content in outputs:

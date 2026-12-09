@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1150,
-  "n_edges": 1738,
+  "n_nodes": 1153,
+  "n_edges": 1742,
   "status_counts": {
     "refuted": 48,
-    "supported": 998,
+    "supported": 1001,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1351,
+    "derived_from": 1355,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -10338,6 +10338,11 @@
         {
           "exp_id": "Exp312",
           "exp_num": 312,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1152",
+          "exp_num": 1152,
           "relation": "derived_from"
         }
       ]
@@ -39288,7 +39293,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1153",
+          "exp_num": 1153,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1149",
@@ -39311,7 +39322,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1151",
+          "exp_num": 1151,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1150",
@@ -39346,6 +39363,87 @@
         {
           "exp_id": "Exp1147",
           "exp_num": 1147,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1151",
+          "exp_num": 1151,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1151",
+      "exp_num": 1151,
+      "title": "Internal Anatomy of @L-Exclusive Long Words (456 Types): 2-Word Prose Compounds vs Irreducible Stems",
+      "headline": "Exp1151 (v15.250.0): Internal Anatomy of @L-Exclusive Long Words (456 Types) 2-Word Prose Compound Decomposition, Boundary Validity & Irreducible Stem Catalog.",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 370",
+      "script": "src/exp1151_label_exclusive_compound_decomposition_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1149",
+          "exp_num": 1149,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1150",
+          "exp_num": 1150,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1152",
+      "exp_num": 1152,
+      "title": "Pharma @Lc Jar Labels (40 Types): Verified 150-dpi Visual/Pigment Band Audit, Shelf-Row Position & @Lf Coupling",
+      "headline": "Exp1152 (v15.250.0): Pharma @Lc Jar Labels (40 Types Across 12 Folios) Verified 150-dpi Visual/Pigment Band Audit, Vertical Shelf-Row Position & @Lf Coupling.",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 370",
+      "script": "src/exp1152_pharma_lc_jar_visual_shelf_and_structure_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp309",
+          "exp_num": 309,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1153",
+      "exp_num": 1153,
+      "title": "Physical Decomposition of BalneoQ13 (z=+4.68) & HerbalB (z=+3.18) Super-Stem Folio Specificity: Burstiness, r/v, Bifolio & Quire Audit",
+      "headline": "Exp1153 (v15.250.0): Physical Decomposition of Surviving Super-Stem Folio Specificity in BalneoQ13 (z=+4.68) and HerbalB (z=+3.18) — Within-Paragraph Burstiness, Same-Leaf r/v,",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 370",
+      "script": "src/exp1153_balneoQ13_herbalB_superfamily_bifolio_and_burst_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1148",
+          "exp_num": 1148,
           "relation": "derived_from"
         }
       ],
@@ -43581,6 +43679,15 @@
       "target_num": 312,
       "relation": "derived_from",
       "note": "Cited in Exp312 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp309",
+      "target": "Exp1152",
+      "source_num": 309,
+      "target_num": 1152,
+      "relation": "derived_from",
+      "note": "Cited in Exp1152 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -54993,6 +55100,33 @@
       "target_num": 1150,
       "relation": "derived_from",
       "note": "Cited in Exp1150 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1148",
+      "target": "Exp1153",
+      "source_num": 1148,
+      "target_num": 1153,
+      "relation": "derived_from",
+      "note": "Cited in Exp1153 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1149",
+      "target": "Exp1151",
+      "source_num": 1149,
+      "target_num": 1151,
+      "relation": "derived_from",
+      "note": "Cited in Exp1151 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1150",
+      "target": "Exp1151",
+      "source_num": 1150,
+      "target_num": 1151,
+      "relation": "derived_from",
+      "note": "Cited in Exp1151 docstring",
       "evidence_source": "docstring"
     }
   ]
