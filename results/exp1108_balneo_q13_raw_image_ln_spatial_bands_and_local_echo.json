@@ -1,0 +1,387 @@
+{
+  "experiment": "Exp1108",
+  "title": "Balneological Q13 All 20 Pages Raw-Image Spatial Localization of Individual @Ln Nymph Labels, Visual Bands & Local Prose Echo",
+  "ocr_mismatches": 0,
+  "n_pages_verified": 20,
+  "pdf_page_range": [
+    136,
+    155
+  ],
+  "n_ln_tokens": 63,
+  "n_ln_blob_matched": 25,
+  "part2_visual_band_and_green_audit": {
+    "median_local_green_frac": 0.0173,
+    "band_stats": {
+      "Upper_Pool": {
+        "n": 32,
+        "mean_len": 5.031,
+        "m_rate": 0.0,
+        "r18_sw_mean": -0.125,
+        "local_green_mean": 0.0588
+      },
+      "Middle_Pipe": {
+        "n": 15,
+        "mean_len": 4.4,
+        "m_rate": 0.0,
+        "r18_sw_mean": -0.4667,
+        "local_green_mean": 0.0351
+      },
+      "Lower_Pool": {
+        "n": 16,
+        "mean_len": 5.688,
+        "m_rate": 0.0,
+        "r18_sw_mean": 0.0625,
+        "local_green_mean": 0.0957
+      }
+    },
+    "kruskal_across_3_bands": {
+      "word_len": {
+        "H": 9.011,
+        "p": 0.011045
+      },
+      "ends_m": {
+        "H": 0.0,
+        "p": 1.0
+      },
+      "r18_sw": {
+        "H": 3.047,
+        "p": 0.21794
+      }
+    },
+    "mw_green_high_vs_low": {
+      "word_len": {
+        "hi_mean": 5.0968,
+        "lo_mean": 5.0,
+        "p": 0.55166
+      },
+      "ends_m": {
+        "hi_mean": 0.0,
+        "lo_mean": 0.0,
+        "p": 1.0
+      },
+      "r18_sw": {
+        "hi_mean": -0.1935,
+        "lo_mean": -0.125,
+        "p": 0.7408
+      }
+    },
+    "within_folio_jsd_perm": {
+      "Upper_vs_Lower_RawWord": {
+        "n0": 32,
+        "n1": 16,
+        "jsd_obs": 0.04187,
+        "jsd_null": 0.03924,
+        "z": 0.49,
+        "p": 0.26091
+      },
+      "Upper_vs_Lower_NoAE": {
+        "n0": 32,
+        "n1": 16,
+        "jsd_obs": 0.04503,
+        "jsd_null": 0.0375,
+        "z": 0.91,
+        "p": 0.16361
+      },
+      "Upper_vs_Lower_NoAEOYI": {
+        "n0": 32,
+        "n1": 16,
+        "jsd_obs": 0.05143,
+        "jsd_null": 0.04486,
+        "z": 0.75,
+        "p": 0.17328
+      },
+      "GreenHigh_vs_Low_RawWord": {
+        "n0": 32,
+        "n1": 31,
+        "jsd_obs": 0.04797,
+        "jsd_null": 0.04142,
+        "z": 0.63,
+        "p": 0.26658
+      },
+      "GreenHigh_vs_Low_NoAE": {
+        "n0": 32,
+        "n1": 31,
+        "jsd_obs": 0.03358,
+        "jsd_null": 0.03765,
+        "z": -0.35,
+        "p": 0.63745
+      },
+      "GreenHigh_vs_Low_NoAEOYI": {
+        "n0": 32,
+        "n1": 31,
+        "jsd_obs": 0.02105,
+        "jsd_null": 0.03813,
+        "z": -1.69,
+        "p": 0.96601
+      }
+    }
+  },
+  "part3_local_prose_echo": {
+    "Raw_Word": {
+      "n_ln_evaluated": 63,
+      "nearest_para_hits": 1,
+      "nearest_para_rate": 0.0159,
+      "freq_matched_nearest_null": 0.85,
+      "freq_matched_nearest_ratio": 1.179,
+      "p_freq_matched_nearest": 0.5964,
+      "cross_folio_nearest_null": 1.21,
+      "cross_folio_nearest_ratio": 0.824,
+      "p_cross_folio_nearest": 0.73027,
+      "same_page_hits": 13,
+      "same_page_rate": 0.2063,
+      "freq_matched_page_null": 13.86,
+      "freq_matched_page_ratio": 0.938,
+      "p_freq_matched_page": 0.72527,
+      "cross_folio_page_null": 13.7,
+      "cross_folio_page_ratio": 0.949,
+      "p_cross_folio_page": 0.71429,
+      "multi_para_nearest_rate": 0.0159,
+      "multi_para_distant_same_page_rate": 0.0276
+    },
+    "NoAE_Skeleton": {
+      "n_ln_evaluated": 63,
+      "nearest_para_hits": 3,
+      "nearest_para_rate": 0.0476,
+      "freq_matched_nearest_null": 1.18,
+      "freq_matched_nearest_ratio": 2.549,
+      "p_freq_matched_nearest": 0.10989,
+      "cross_folio_nearest_null": 1.78,
+      "cross_folio_nearest_ratio": 1.686,
+      "p_cross_folio_nearest": 0.24775,
+      "same_page_hits": 20,
+      "same_page_rate": 0.3175,
+      "freq_matched_page_null": 17.55,
+      "freq_matched_page_ratio": 1.139,
+      "p_freq_matched_page": 0.2038,
+      "cross_folio_page_null": 19.42,
+      "cross_folio_page_ratio": 1.03,
+      "p_cross_folio_page": 0.47253,
+      "multi_para_nearest_rate": 0.0476,
+      "multi_para_distant_same_page_rate": 0.0354
+    }
+  },
+  "spot_check_pages": [
+    {
+      "folio": "f75v",
+      "pdf_page": 137,
+      "n_ln_ivtff": 20,
+      "n_blobs_detected": 11,
+      "green_frac_total": 0.0098,
+      "green_by_y_bands": [
+        0.0056,
+        0.0226,
+        0.0029
+      ],
+      "prose_row_frac": 0.8669
+    },
+    {
+      "folio": "f80r",
+      "pdf_page": 146,
+      "n_ln_ivtff": 10,
+      "n_blobs_detected": 0,
+      "green_frac_total": 0.0104,
+      "green_by_y_bands": [
+        0.0004,
+        0.034,
+        0.0001
+      ],
+      "prose_row_frac": 0.8813
+    },
+    {
+      "folio": "f82r",
+      "pdf_page": 150,
+      "n_ln_ivtff": 8,
+      "n_blobs_detected": 11,
+      "green_frac_total": 0.0484,
+      "green_by_y_bands": [
+        0.0041,
+        0.0018,
+        0.1363
+      ],
+      "prose_row_frac": 0.8724
+    },
+    {
+      "folio": "f84r",
+      "pdf_page": 154,
+      "n_ln_ivtff": 11,
+      "n_blobs_detected": 10,
+      "green_frac_total": 0.0613,
+      "green_by_y_bands": [
+        0.1022,
+        0.0775,
+        0.0037
+      ],
+      "prose_row_frac": 0.853
+    }
+  ],
+  "spot_check_labels": [
+    {
+      "folio": "f75v",
+      "pdf_page": 137,
+      "lno": 18,
+      "word": "okshy",
+      "x_norm": 0.827,
+      "y_norm": 0.0606,
+      "band": "Upper_Pool",
+      "local_green_frac": 0.0002,
+      "matched_blob": true
+    },
+    {
+      "folio": "f75v",
+      "pdf_page": 137,
+      "lno": 19,
+      "word": "saral",
+      "x_norm": 0.7576,
+      "y_norm": 0.0597,
+      "band": "Upper_Pool",
+      "local_green_frac": 0.0033,
+      "matched_blob": true
+    },
+    {
+      "folio": "f75v",
+      "pdf_page": 137,
+      "lno": 20,
+      "word": "dokal",
+      "x_norm": 0.5688,
+      "y_norm": 0.0508,
+      "band": "Upper_Pool",
+      "local_green_frac": 0.0021,
+      "matched_blob": true
+    },
+    {
+      "folio": "f75v",
+      "pdf_page": 137,
+      "lno": 21,
+      "word": "darol",
+      "x_norm": 0.6949,
+      "y_norm": 0.0424,
+      "band": "Upper_Pool",
+      "local_green_frac": 0.0037,
+      "matched_blob": true
+    },
+    {
+      "folio": "f75v",
+      "pdf_page": 137,
+      "lno": 22,
+      "word": "daldy",
+      "x_norm": 0.5,
+      "y_norm": 0.3143,
+      "band": "Upper_Pool",
+      "local_green_frac": 0.0115,
+      "matched_blob": false
+    },
+    {
+      "folio": "f75v",
+      "pdf_page": 137,
+      "lno": 23,
+      "word": "dal",
+      "x_norm": 0.5,
+      "y_norm": 0.3286,
+      "band": "Upper_Pool",
+      "local_green_frac": 0.0116,
+      "matched_blob": false
+    }
+  ],
+  "ocr_log": [
+    {
+      "folio": "f75r",
+      "pdf_page": 136,
+      "ocr_header": "75r"
+    },
+    {
+      "folio": "f75v",
+      "pdf_page": 137,
+      "ocr_header": "75v"
+    },
+    {
+      "folio": "f76r",
+      "pdf_page": 138,
+      "ocr_header": "76r"
+    },
+    {
+      "folio": "f76v",
+      "pdf_page": 139,
+      "ocr_header": "76v"
+    },
+    {
+      "folio": "f77r",
+      "pdf_page": 140,
+      "ocr_header": "77r"
+    },
+    {
+      "folio": "f77v",
+      "pdf_page": 141,
+      "ocr_header": "TIv [ID:1006213]"
+    },
+    {
+      "folio": "f78r",
+      "pdf_page": 142,
+      "ocr_header": "78r"
+    },
+    {
+      "folio": "f78v",
+      "pdf_page": 143,
+      "ocr_header": "78v"
+    },
+    {
+      "folio": "f79r",
+      "pdf_page": 144,
+      "ocr_header": "79r"
+    },
+    {
+      "folio": "f79v",
+      "pdf_page": 145,
+      "ocr_header": "79v"
+    },
+    {
+      "folio": "f80r",
+      "pdf_page": 146,
+      "ocr_header": "80r"
+    },
+    {
+      "folio": "f80v",
+      "pdf_page": 147,
+      "ocr_header": "80v"
+    },
+    {
+      "folio": "f81r",
+      "pdf_page": 148,
+      "ocr_header": "81r"
+    },
+    {
+      "folio": "f81v",
+      "pdf_page": 149,
+      "ocr_header": "81v"
+    },
+    {
+      "folio": "f82r",
+      "pdf_page": 150,
+      "ocr_header": "82r"
+    },
+    {
+      "folio": "f82v",
+      "pdf_page": 151,
+      "ocr_header": "82v"
+    },
+    {
+      "folio": "f83r",
+      "pdf_page": 152,
+      "ocr_header": "83r"
+    },
+    {
+      "folio": "f83v",
+      "pdf_page": 153,
+      "ocr_header": "83v"
+    },
+    {
+      "folio": "f84r",
+      "pdf_page": 154,
+      "ocr_header": "84r"
+    },
+    {
+      "folio": "f84v",
+      "pdf_page": 155,
+      "ocr_header": "84v"
+    }
+  ]
+}

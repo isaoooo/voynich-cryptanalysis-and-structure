@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 450" width="1280" height="450" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1280" height="450" fill="#ffffff"/>
+  <text x="640" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">Fig. 355 (v15.235.0): 3-Layer Line-Break Audit (Exp1106), Coupled Stem Capacity &amp; Encoders (Exp1107), and Q13 Raw-Image @Ln Spatial Audit (Exp1108)</text>
+
+  <!-- Panel A: Exp1106 -->
+  <g transform="translate(20, 44)">
+    <rect width="400" height="388" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="200" y="22" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">A. Exp1106: Mid-Paragraph Line-Break 3-Layer Audit</text>
+    <text x="200" y="38" text-anchor="middle" font-size="10" fill="#475569">Rare c=2 Cross-Line Adj Ratio (Obs/Null) &amp; Affix MI Retention (%)</text>
+
+    <!-- Chart A1: Rare c=2 Adjacent-Line Ratio -->
+    <text x="16" y="60" font-size="10.5" font-weight="bold" fill="#1e293b">Layer 3: Rare c=2 Word Recurrence (Adj-Line Obs/Null)</text>
+    <line x1="145" y1="68" x2="145" y2="232" stroke="#94a3b8" stroke-width="1"/>
+    <!-- Null line at 1.0x -> x = 145 + 1.0 * 110 = 255 -->
+    <line x1="255" y1="68" x2="255" y2="232" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="255" y="244" text-anchor="middle" font-size="9" fill="#64748b">1.0x (Null)</text>
+    <text x="145" y="244" text-anchor="middle" font-size="9" fill="#64748b">0.0x</text>
+    <text x="365" y="244" text-anchor="middle" font-size="9" fill="#64748b">2.0x</text>
+
+    <!-- Bars (scale: 1.0x = 110px) -->
+    <text x="140" y="84" text-anchor="end" font-size="9.5" fill="#0f172a">MS408 Stars Q20</text>
+    <rect x="145" y="74" width="90" height="13" fill="#2563eb" rx="2"/>
+    <text x="240" y="84" font-size="9" font-weight="bold" fill="#1d4ed8">0.82x (Same 1.29x)</text>
+
+    <text x="140" y="104" text-anchor="end" font-size="9.5" fill="#0f172a">MS408 Balneo Q13</text>
+    <rect x="145" y="94" width="99" height="13" fill="#2563eb" rx="2"/>
+    <text x="249" y="104" font-size="9" fill="#1d4ed8">0.90x (Same 1.33x)</text>
+
+    <text x="140" y="124" text-anchor="end" font-size="9.5" fill="#0f172a">MS408 Herbal-A</text>
+    <rect x="145" y="114" width="99" height="13" fill="#2563eb" rx="2"/>
+    <text x="249" y="124" font-size="9" fill="#1d4ed8">0.90x (Same 1.54x*)</text>
+
+    <text x="140" y="144" text-anchor="end" font-size="9.5" fill="#0f172a">Dante Inferno (Verse)</text>
+    <rect x="145" y="134" width="89" height="13" fill="#7c3aed" rx="2"/>
+    <text x="239" y="144" font-size="9" fill="#6d28d9">0.81x (Same 1.69x*)</text>
+
+    <text x="140" y="168" text-anchor="end" font-size="9.5" fill="#0f172a">Celsus Latin (Prose)</text>
+    <rect x="145" y="158" width="143" height="13" fill="#dc2626" rx="2"/>
+    <text x="293" y="168" font-size="9" font-weight="bold" fill="#b91c1c">1.30x*</text>
+
+    <text x="140" y="188" text-anchor="end" font-size="9.5" fill="#0f172a">Shennong (Clause)</text>
+    <rect x="145" y="178" width="137" height="13" fill="#dc2626" rx="2"/>
+    <text x="287" y="188" font-size="9" font-weight="bold" fill="#b91c1c">1.24x*</text>
+
+    <text x="140" y="208" text-anchor="end" font-size="9.5" fill="#0f172a">Shanghan (Clause)</text>
+    <rect x="145" y="198" width="191" height="13" fill="#dc2626" rx="2"/>
+    <text x="341" y="208" font-size="9" font-weight="bold" fill="#b91c1c">1.74x*</text>
+
+    <!-- Summary box for Layer 1 & Layer 2 -->
+    <rect x="14" y="258" width="372" height="116" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="24" y="276" font-size="10" font-weight="bold" fill="#0f172a">3-Layer Decomposition Across Mid-Paragraph Line Breaks</text>
+    <text x="24" y="294" font-size="9.5" fill="#1e293b">• Layer 1 (Boundary Affix MI): Q20 -1.1%, Q13 1.3%, Herbal-B -30.7%</text>
+    <text x="32" y="308" font-size="9" fill="#475569">vs Celsus 105.1%, OldItal 101.7%, Shennong 97.2%, Dante -12.9%</text>
+    <text x="24" y="326" font-size="9.5" fill="#1e293b">• Layer 2 (Adj-Line Affix AR1): Q20 Right +0.049 (z=+2.27, p=.015)</text>
+    <text x="32" y="340" font-size="9" fill="#475569">Q13 Right +0.070 (z=+2.29) &amp; Left +0.064 (z=+2.04) — weak drift only</text>
+    <text x="24" y="358" font-size="9.5" font-weight="bold" fill="#1d4ed8">→ MS 408 matches verse/unit line-reset, NOT running prose carry-over</text>
+  </g>
+
+  <!-- Panel B: Exp1107 -->
+  <g transform="translate(440, 44)">
+    <rect width="400" height="388" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="200" y="22" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">B. Exp1107: Conditional Stem Capacity &amp; Coupled Encoders</text>
+    <text x="200" y="38" text-anchor="middle" font-size="10" fill="#475569">Q20 Stem Entropy Drop (bits/word) &amp; 7-Fingerprint Score (/7)</text>
+
+    <!-- Top: Entropy Waterfall -->
+    <text x="16" y="60" font-size="10.5" font-weight="bold" fill="#1e293b">Part 1: Stars Q20 Stem Payload H(Stem | Context) [bits]</text>
+    <line x1="138" y1="68" x2="138" y2="178" stroke="#94a3b8" stroke-width="1"/>
+    <!-- scale: 10 bits = 220px (22px/bit) -->
+    <text x="133" y="83" text-anchor="end" font-size="9.5" fill="#0f172a">H(Word)</text>
+    <rect x="138" y="73" width="215" height="13" fill="#64748b" rx="2"/>
+    <text x="357" y="83" font-size="9" fill="#334155">9.79b</text>
+
+    <text x="133" y="103" text-anchor="end" font-size="9.5" fill="#0f172a">H(Stem)</text>
+    <rect x="138" y="93" width="145" height="13" fill="#3b82f6" rx="2"/>
+    <text x="287" y="103" font-size="9" fill="#1d4ed8">6.58b</text>
+
+    <text x="133" y="123" text-anchor="end" font-size="9.5" fill="#0f172a">H(St | R18)</text>
+    <rect x="138" y="113" width="98" height="13" fill="#2563eb" rx="2"/>
+    <text x="240" y="123" font-size="9" fill="#1d4ed8">4.47b (MM)</text>
+
+    <text x="133" y="143" text-anchor="end" font-size="9.5" fill="#0f172a">H(St | L,R)</text>
+    <rect x="138" y="133" width="63" height="13" fill="#1d4ed8" rx="2"/>
+    <text x="205" y="143" font-size="9" fill="#1e40af">2.85b (MM) / OOS 4.84b</text>
+
+    <text x="133" y="163" text-anchor="end" font-size="9.5" font-weight="bold" fill="#b91c1c">H(St | L,R,Slot)</text>
+    <rect x="138" y="153" width="54" height="13" fill="#dc2626" rx="2"/>
+    <text x="196" y="163" font-size="9" font-weight="bold" fill="#b91c1c">2.44b (MM) / OOS 4.77b</text>
+
+    <!-- Bottom: Part 2 & Part 3 Score Table -->
+    <rect x="14" y="188" width="372" height="186" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="24" y="206" font-size="10" font-weight="bold" fill="#0f172a">Parts 2–3: Coupled Encoders (0/8) &amp; Low-H Records vs 7-FP</text>
+
+    <text x="24" y="224" font-size="9" font-weight="bold" fill="#475569">System (Type)</text>
+    <text x="218" y="224" font-size="9" font-weight="bold" fill="#475569">Score</text>
+    <text x="262" y="224" font-size="9" font-weight="bold" fill="#475569">Dec%</text>
+    <text x="312" y="224" font-size="9" font-weight="bold" fill="#475569">h2</text>
+    <text x="348" y="224" font-size="9" font-weight="bold" fill="#475569">FP5</text>
+    <line x1="20" y1="229" x2="380" y2="229" stroke="#e2e8f0"/>
+
+    <text x="24" y="244" font-size="9" font-weight="bold" fill="#0f172a">MS408 Stars Q20 (Real)</text>
+    <text x="218" y="244" font-size="9" font-weight="bold" fill="#15803d">7/7</text>
+    <text x="262" y="244" font-size="9" fill="#334155">—</text>
+    <text x="312" y="244" font-size="9" font-weight="bold" fill="#15803d">1.76</text>
+    <text x="348" y="244" font-size="9" font-weight="bold" fill="#15803d">PASS</text>
+
+    <text x="24" y="262" font-size="9" fill="#1e293b">4-Lang Opt3a FrameFirst (4)</text>
+    <text x="218" y="262" font-size="9" fill="#b91c1c">4–5/7</text>
+    <text x="262" y="262" font-size="9" fill="#b91c1c">48–57%</text>
+    <text x="312" y="262" font-size="9" fill="#b91c1c">2.10</text>
+    <text x="348" y="262" font-size="9" fill="#b91c1c">FAIL</text>
+
+    <text x="24" y="280" font-size="9" fill="#1e293b">4-Lang Opt3b StemFirst (4)</text>
+    <text x="218" y="280" font-size="9" fill="#b91c1c">3–4/7</text>
+    <text x="262" y="280" font-size="9" fill="#15803d">94–100%</text>
+    <text x="312" y="280" font-size="9" fill="#b91c1c">2.07–2.23</text>
+    <text x="348" y="280" font-size="9" fill="#b91c1c">FAIL</text>
+
+    <text x="24" y="298" font-size="9" fill="#1e293b">Tangtou Gejue ZH (Real)</text>
+    <text x="218" y="298" font-size="9" fill="#b91c1c">2/7</text>
+    <text x="262" y="298" font-size="9" fill="#15803d">100%</text>
+    <text x="312" y="298" font-size="9" fill="#b91c1c">2.06</text>
+    <text x="348" y="298" font-size="9" fill="#b91c1c">FAIL</text>
+
+    <text x="24" y="316" font-size="9" fill="#1e293b">Apothecary Dosage (Bench)</text>
+    <text x="218" y="316" font-size="9" fill="#d97706">4/7</text>
+    <text x="262" y="316" font-size="9" fill="#15803d">100%</text>
+    <text x="312" y="316" font-size="9" fill="#15803d">1.82</text>
+    <text x="348" y="316" font-size="9" fill="#15803d">PASS</text>
+
+    <text x="24" y="334" font-size="9" fill="#1e293b">Ephemeris / Computus (Bench)</text>
+    <text x="218" y="334" font-size="9" fill="#d97706">3–4/7</text>
+    <text x="262" y="334" font-size="9" fill="#15803d">100%</text>
+    <text x="312" y="334" font-size="9" fill="#15803d">1.79</text>
+    <text x="348" y="334" font-size="9" fill="#b91c1c">len&lt;4.5</text>
+
+    <text x="24" y="352" font-size="9" fill="#1e293b">Coupled Markov (Bench, NoText)</text>
+    <text x="218" y="352" font-size="9" fill="#d97706">5/7</text>
+    <text x="262" y="352" font-size="9" fill="#64748b">—</text>
+    <text x="312" y="352" font-size="9" fill="#b91c1c">1.92</text>
+    <text x="348" y="352" font-size="9" fill="#b91c1c">FAIL</text>
+
+    <text x="24" y="368" font-size="8.8" font-weight="bold" fill="#b91c1c">→ Coupled tables still fail 7/7; only H&lt;=5.4b records pass h2&lt;=1.85</text>
+  </g>
+
+  <!-- Panel C: Exp1108 -->
+  <g transform="translate(860, 44)">
+    <rect width="400" height="388" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="200" y="22" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">C. Exp1108: Q13 Raw-Image @Ln Spatial Bands &amp; Echo</text>
+    <text x="200" y="38" text-anchor="middle" font-size="10" fill="#475569">20/20 Pages OCR-Verified (0 Mismatches), 63 @Ln Tokens (8 Folios)</text>
+
+    <!-- Visual Band Bars -->
+    <text x="16" y="60" font-size="10.5" font-weight="bold" fill="#1e293b">Part 2: @Ln Word Length &amp; Local Green by Visual Band</text>
+    <line x1="115" y1="68" x2="115" y2="148" stroke="#94a3b8" stroke-width="1"/>
+    <!-- Scale: 6 chars = 180px (30px/char) -->
+    <text x="110" y="86" text-anchor="end" font-size="9.5" fill="#0f172a">Upper Pool (32)</text>
+    <rect x="115" y="75" width="151" height="15" fill="#10b981" rx="2"/>
+    <text x="272" y="86" font-size="9" fill="#047857">5.03c | Grn 5.9%</text>
+
+    <text x="110" y="111" text-anchor="end" font-size="9.5" fill="#0f172a">Middle Pipe (15)</text>
+    <rect x="115" y="100" width="132" height="15" fill="#f59e0b" rx="2"/>
+    <text x="253" y="111" font-size="9" fill="#b45309">4.40c | Grn 3.5%</text>
+
+    <text x="110" y="136" text-anchor="end" font-size="9.5" fill="#0f172a">Lower Pool (16)</text>
+    <rect x="115" y="125" width="171" height="15" fill="#059669" rx="2"/>
+    <text x="292" y="136" font-size="9" fill="#065f46">5.69c | Grn 9.6%</text>
+
+    <text x="16" y="164" font-size="9" fill="#475569">Kruskal 3-Band: len H=9.01 (p=.011), -m 0/63 (p=1.0), R18_SW p=.218</text>
+    <text x="16" y="178" font-size="9" fill="#475569">Green Hi vs Lo MW: 0/3 NULL (p=.552, 1.0, .741)</text>
+    <text x="16" y="192" font-size="9" font-weight="bold" fill="#1e293b">Within-Folio 3,000x Perm JSD (Upper/Lower &amp; Green): 0/6 NULL</text>
+    <text x="22" y="206" font-size="8.8" fill="#475569">Upper vs Lower: Raw p=.261, NoAE p=.164, NoAEOYI p=.173</text>
+    <text x="22" y="219" font-size="8.8" fill="#475569">Green Hi vs Lo: Raw p=.267, NoAE p=.637, NoAEOYI p=.966</text>
+
+    <!-- Part 3: Local Echo Box -->
+    <rect x="14" y="234" width="372" height="140" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="24" y="252" font-size="10" font-weight="bold" fill="#0f172a">Part 3: @Ln Reappearance in Nearest Same-Page @P (0/4 NULL)</text>
+
+    <text x="24" y="274" font-size="9.5" font-weight="bold" fill="#1e293b">Raw Word (n=63):</text>
+    <text x="32" y="290" font-size="9" fill="#334155">• Nearest @P: 1/63 (1.59%) vs FreqMatch 0.85 (1.18x, p=.596)</text>
+    <text x="32" y="304" font-size="9" fill="#334155">• Same-Page: 13/63 (20.6%) vs FreqMatch 13.86 (0.94x, p=.725)</text>
+
+    <text x="24" y="324" font-size="9.5" font-weight="bold" fill="#1e293b">NoAE Consonant Skeleton (n=63):</text>
+    <text x="32" y="340" font-size="9" fill="#334155">• Nearest @P: 3/63 (4.76%) vs FreqMatch 1.18 (2.55x, p=.110 NS)</text>
+    <text x="32" y="354" font-size="9" fill="#334155">• Same-Page: 20/63 (31.7%) vs FreqMatch 17.55 (1.14x, p=.204 NS)</text>
+
+    <text x="24" y="369" font-size="8.8" font-weight="bold" fill="#047857">→ @Ln vocabulary is NOT spatially anchored to pool band, green, or nearest @P</text>
+  </g>
+</svg>

@@ -1,6 +1,6 @@
 {
   "version": "15.68.0",
-  "n_experiments_indexed": 1105,
+  "n_experiments_indexed": 1108,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31019,6 +31019,104 @@
       "title": "Zero-Loophole Proof: Optimal Reversible Codebooks Across 4 Languages vs 7 Hard Fingerprints & MS 408 Pure-Stem Shannon Capacity",
       "headline": "Exp1105 (Layer-4 Zero-Loophole Proof — Optimal Reversible Codebooks Across 4 Languages vs 7 Hard Fingerprints & Shannon Capacity Ceiling of MS 408's Low-h2 Pure Stem Space)",
       "fdr_tests": []
+    },
+    {
+      "exp_num": 1106,
+      "exp_id": "Exp1106",
+      "script": "src/exp1106_mid_paragraph_linebreak_3layer_autonomous_unit_audit.py",
+      "result_json": "results/exp1106_mid_paragraph_linebreak_3layer_autonomous_unit_audit.json",
+      "figure": "Fig. 355",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (2/2)",
+      "title": "3-Layer Mid-Paragraph Line-Break Audit (Boundary MI, Affix AR(1), Rare-Word Locality): Autonomous 1-Line Record vs Continuous Text",
+      "headline": "Exp1106 (Layer-4 Direct Audit — \"1 Line = Autonomous Record Unit\" vs Continuous Text with Boundary Reset: 3-Layer Mid-Paragraph Line-Break Decomposition vs 6 Real-Language Controls)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1106_q20_rare_c2_adj_line_null",
+          "role": "null_control",
+          "raw_p": 0.96407,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1106_q20_right_mode_adj_line_ar1",
+          "role": "positive_claim",
+          "raw_p": 0.014985,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1106_shanghan_rare_c2_adj_line_pos_ctrl",
+          "role": "positive_claim",
+          "raw_p": 0.001996,
+          "survives_fdr_005": true
+        }
+      ]
+    },
+    {
+      "exp_num": 1107,
+      "exp_id": "Exp1107",
+      "script": "src/exp1107_conditional_stem_capacity_coupled_encoder_and_low_entropy_records.py",
+      "result_json": "results/exp1107_conditional_stem_capacity_coupled_encoder_and_low_entropy_records.json",
+      "figure": "Fig. 355",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Conditional Stem Capacity H(Stem|L18,R18,Slot), Coupled-Table 4-Language Loophole Closure & Low-Entropy Structured Record Showdown",
+      "headline": "Exp1107 (Layer-4 Closure of the Final Reversible Loophole — True Conditional Stem Capacity H(Stem | Left-18, Right-18, Slot), Coupled-Table Attested-Word Encoders Across 4 Languages,",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1108,
+      "exp_id": "Exp1108",
+      "script": "src/exp1108_balneo_q13_raw_image_ln_spatial_bands_and_local_echo.py",
+      "result_json": "results/exp1108_balneo_q13_raw_image_ln_spatial_bands_and_local_echo.json",
+      "figure": "Fig. 355",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Primary positive claim(s) survive BH-FDR < 0.05 (1/1)",
+      "title": "Balneological Q13 All 20 Pages Raw-Image Spatial Localization of Individual @Ln Nymph Labels, Visual Bands & Local Prose Echo",
+      "headline": "Exp1108 (Untapped Raw-Image Spatial Localization Audit — Balneological Q13 All 20 Pages p134-p153 OCR-Verified Individual @Ln Nymph Label Coordinates, Visual Zones & Local Prose Echo)",
+      "fdr_tests": [
+        {
+          "test_id": "exp1108_balneo_q13_ln_3band_wordlen_kruskal",
+          "role": "positive_claim",
+          "raw_p": 0.011045,
+          "survives_fdr_005": true
+        },
+        {
+          "test_id": "exp1108_balneo_q13_ln_upper_vs_lower_noae_jsd_null",
+          "role": "null_control",
+          "raw_p": 0.16361,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1108_balneo_q13_ln_green_hi_vs_lo_noae_jsd_null",
+          "role": "null_control",
+          "raw_p": 0.63745,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1108_balneo_q13_ln_nearest_para_raw_echo_null",
+          "role": "null_control",
+          "raw_p": 0.5964,
+          "survives_fdr_005": false
+        },
+        {
+          "test_id": "exp1108_balneo_q13_ln_nearest_para_noae_echo_null",
+          "role": "null_control",
+          "raw_p": 0.10989,
+          "survives_fdr_005": false
+        }
+      ]
     }
   ]
 }

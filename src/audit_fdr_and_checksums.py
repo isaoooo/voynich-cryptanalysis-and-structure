@@ -973,6 +973,9 @@ def run_fdr_and_integrity_audit() -> dict:
     r1103 = load("exp1103_raw_image_line_width_indent_and_interior_length_gradient.json")
     r1104 = load("exp1104_lz_vs_ls_bench_gallows_m_and_l_suffix_closure.json")
     r1105 = load("exp1105_optimal_reversible_codebooks_4langs_vs_seven_fingerprints.json")
+    r1106 = load("exp1106_mid_paragraph_linebreak_3layer_autonomous_unit_audit.json")
+    r1107 = load("exp1107_conditional_stem_capacity_coupled_encoder_and_low_entropy_records.json")
+    r1108 = load("exp1108_balneo_q13_raw_image_ln_spatial_bands_and_local_echo.json")
 
     tests = [
         ("exp3B_r_vs_l_to_a_folio_wilcoxon", "positive_claim", float(r3["3B_r_vs_l_and_bonferroni280"]["folio_clustered_wilcoxon"]["wilcoxon_p"])),
@@ -2884,6 +2887,14 @@ def run_fdr_and_integrity_audit() -> dict:
         ("exp1104_raw_final_l_lz_vs_ls_null", "null_control", float(r1104["part1_positional_anatomy"]["p_fisher_raw_final_l_lz_vs_ls"])),
         ("exp1104_c4_no_bg_m_finall_folio_block", "positive_claim", float(r1104["part2_complete_ablation_ladder"]["C4_DropCHSHBG_NoM_NoFinalL_NoAEOYI"]["folio_block_perm"]["p_perm"])),
         ("exp1104_c4_no_bg_m_finall_zodiac_decl_null", "null_control", float(r1104["part2_complete_ablation_ladder"]["C4_DropCHSHBG_NoM_NoFinalL_NoAEOYI"]["zodiac_decl_p"])),
+        ("exp1106_q20_rare_c2_adj_line_null", "null_control", float(r1106["results_by_corpus"]["MS408_StarsQ20"]["layer3_rare_recurrence_raw"]["c2_exact_in_para"]["p_adj"])),
+        ("exp1106_q20_right_mode_adj_line_ar1", "positive_claim", float(r1106["results_by_corpus"]["MS408_StarsQ20"]["layer2_within_para_line_ar1"]["right_mode"]["p"])),
+        ("exp1106_shanghan_rare_c2_adj_line_pos_ctrl", "positive_claim", float(r1106["results_by_corpus"]["Clause_ShanghanLun_ZH"]["layer3_rare_recurrence_raw"]["c2_exact_in_para"]["p_adj"])),
+        ("exp1108_balneo_q13_ln_3band_wordlen_kruskal", "positive_claim", float(r1108["part2_visual_band_and_green_audit"]["kruskal_across_3_bands"]["word_len"]["p"])),
+        ("exp1108_balneo_q13_ln_upper_vs_lower_noae_jsd_null", "null_control", float(r1108["part2_visual_band_and_green_audit"]["within_folio_jsd_perm"]["Upper_vs_Lower_NoAE"]["p"])),
+        ("exp1108_balneo_q13_ln_green_hi_vs_lo_noae_jsd_null", "null_control", float(r1108["part2_visual_band_and_green_audit"]["within_folio_jsd_perm"]["GreenHigh_vs_Low_NoAE"]["p"])),
+        ("exp1108_balneo_q13_ln_nearest_para_raw_echo_null", "null_control", float(r1108["part3_local_prose_echo"]["Raw_Word"]["p_freq_matched_nearest"])),
+        ("exp1108_balneo_q13_ln_nearest_para_noae_echo_null", "null_control", float(r1108["part3_local_prose_echo"]["NoAE_Skeleton"]["p_freq_matched_nearest"])),
     ]
 
     def _assign_claim_family(tid: str) -> str:

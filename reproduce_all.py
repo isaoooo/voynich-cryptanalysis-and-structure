@@ -1121,6 +1121,9 @@ from exp1102_reversible_high_fidelity_encoders_vs_seven_fingerprints import run_
 from exp1103_raw_image_line_width_indent_and_interior_length_gradient import run_exp1103
 from exp1104_lz_vs_ls_bench_gallows_m_and_l_suffix_closure import run_exp1104
 from exp1105_optimal_reversible_codebooks_4langs_vs_seven_fingerprints import run_exp1105
+from exp1106_mid_paragraph_linebreak_3layer_autonomous_unit_audit import run_exp1106
+from exp1107_conditional_stem_capacity_coupled_encoder_and_low_entropy_records import run_exp1107
+from exp1108_balneo_q13_raw_image_ln_spatial_bands_and_local_echo import run_exp1108
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2253,6 +2256,9 @@ def main():
     r1103 = run_exp1103()
     r1104 = run_exp1104()
     r1105 = run_exp1105()
+    r1106 = run_exp1106()
+    r1107 = run_exp1107()
+    r1108 = run_exp1108()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3568,6 +3574,9 @@ def main():
             "exp1103_q20_raw_indent_vs_w0_len_r": r1103["part2_raw_image_width_and_indent"]["StarsQ20"]["correlations"]["indent_vs_w0_len"]["r"],
             "exp1104_c4_zodiac_decl_rho": r1104["part2_complete_ablation_ladder"]["C4_DropCHSHBG_NoM_NoFinalL_NoAEOYI"]["zodiac_decl_rho"],
             "exp1105_best_optimal_codebook_score_out_of_7": max(v["scorecard"]["score_out_of_7"] for v in r1105["codebook_results"].values()),
+            "exp1106_q20_rare_c2_adj_ratio": r1106["results_by_corpus"]["MS408_StarsQ20"]["layer3_rare_recurrence_raw"]["c2_exact_in_para"]["adj_ratio"],
+            "exp1107_q20_h_stem_given_lrs_mm_bits": r1107["part1_conditional_stem_capacity"]["MS408_StarsQ20"]["H_stem_given_L18_R18_Slot"]["H_miller_madow_bits"],
+            "exp1108_q13_ln_nearest_para_raw_hits": r1108["part3_local_prose_echo"]["Raw_Word"]["nearest_para_hits"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
