@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1156,
+  "n_experiments_indexed": 1159,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31940,6 +31940,56 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Physical Mechanism of Within-Paragraph Repeat Burstiness: Lag Decay (1..5), Same-Line vs Adjacent-Line, P0 Header Share & Real 15c CREMMA/Alphita Benchmark",
       "headline": "Exp1156 (v15.251.0): Physical Mechanism of Within-Paragraph Repeat Burstiness Word-Lag Decay (lag=1..5), Same-Line vs Adjacent-Line Distribution, P0 Gallows-Header",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1157,
+      "exp_id": "Exp1157",
+      "script": "src/exp1157_clean31_prose_independent_labels_volvelle_dfa_and_reuse_audit.py",
+      "result_json": "results/exp1157_clean31_prose_independent_labels_volvelle_dfa_and_reuse_audit.json",
+      "figure": "Fig. 372",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Anatomy of the 31 Strict Clean Consensus Prose-Independent @L Survivors: K*=108 Volvelle, DFA-104 Reachability & Reuse Audit",
+      "headline": "Exp1157 (v15.252.0): Anatomy of the 31 Strict Clean Consensus Prose-Independent @L Survivors (Exp1154) — 3-Part Prose Decomposition, K*=108 3-Ring Volvelle &",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1158,
+      "exp_id": "Exp1158",
+      "script": "src/exp1158_lag1_adjacent_repeat_scribes_line_position_and_comma_audit.py",
+      "result_json": "results/exp1158_lag1_adjacent_repeat_scribes_line_position_and_comma_audit.json",
+      "figure": "Fig. 372",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Lag=1 Adjacent Content-Word Repeat Excess Dissection: Exact vs Lev=1, Davis Scribes H1-H5, Line Position & Comma vs Clear Space",
+      "headline": "Exp1158 (v15.252.0): Forensic Dissection of MS 408's Lag=1 Adjacent Content-Word Repeat Excess (vs 15th-Century Latin Anti-Repeat Polarity) — Exact vs Lev=1,",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1159,
+      "exp_id": "Exp1159",
+      "script": "src/exp1159_all522_loci_zl_it_disagreement_map_and_cropped_label_ink_audit.py",
+      "result_json": "results/exp1159_all522_loci_zl_it_disagreement_map_and_cropped_label_ink_audit.json",
+      "figure": "Fig. 372",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Full-Codex All-522 @L Loci ZL vs IT Disagreement Map (Prose-Collapse Audit) & Cropped Label-Zone 150-dpi Raw Ink Legibility Audit",
+      "headline": "Exp1159 (v15.252.0): Full-Codex ZL vs IT Cross-Transcriber Disagreement Map Across All 522 @L Loci (Prose-Collapse Audit) & Cropped Label-Zone 150-dpi Raw",
       "fdr_tests": []
     }
   ]

@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1156,
-  "n_edges": 1746,
+  "n_nodes": 1159,
+  "n_edges": 1751,
   "status_counts": {
     "refuted": 48,
-    "supported": 1004,
+    "supported": 1007,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1359,
+    "derived_from": 1364,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -38686,6 +38686,11 @@
           "exp_id": "Exp1138",
           "exp_num": 1138,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1157",
+          "exp_num": 1157,
+          "relation": "derived_from"
         }
       ]
     },
@@ -39410,6 +39415,11 @@
           "exp_id": "Exp1154",
           "exp_num": 1154,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1157",
+          "exp_num": 1157,
+          "relation": "derived_from"
         }
       ]
     },
@@ -39498,7 +39508,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1157",
+          "exp_num": 1157,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1159",
+          "exp_num": 1159,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1155",
@@ -39541,6 +39562,93 @@
         {
           "exp_id": "Exp1153",
           "exp_num": 1153,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1158",
+          "exp_num": 1158,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1157",
+      "exp_num": 1157,
+      "title": "Anatomy of the 31 Strict Clean Consensus Prose-Independent @L Survivors: K*=108 Volvelle, DFA-104 Reachability & Reuse Audit",
+      "headline": "Exp1157 (v15.252.0): Anatomy of the 31 Strict Clean Consensus Prose-Independent @L Survivors (Exp1154) — 3-Part Prose Decomposition, K*=108 3-Ring Volvelle &",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 372",
+      "script": "src/exp1157_clean31_prose_independent_labels_volvelle_dfa_and_reuse_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1129",
+          "exp_num": 1129,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1151",
+          "exp_num": 1151,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1154",
+          "exp_num": 1154,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1158",
+      "exp_num": 1158,
+      "title": "Lag=1 Adjacent Content-Word Repeat Excess Dissection: Exact vs Lev=1, Davis Scribes H1-H5, Line Position & Comma vs Clear Space",
+      "headline": "Exp1158 (v15.252.0): Forensic Dissection of MS 408's Lag=1 Adjacent Content-Word Repeat Excess (vs 15th-Century Latin Anti-Repeat Polarity) — Exact vs Lev=1,",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 372",
+      "script": "src/exp1158_lag1_adjacent_repeat_scribes_line_position_and_comma_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1156",
+          "exp_num": 1156,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1159",
+      "exp_num": 1159,
+      "title": "Full-Codex All-522 @L Loci ZL vs IT Disagreement Map (Prose-Collapse Audit) & Cropped Label-Zone 150-dpi Raw Ink Legibility Audit",
+      "headline": "Exp1159 (v15.252.0): Full-Codex ZL vs IT Cross-Transcriber Disagreement Map Across All 522 @L Loci (Prose-Collapse Audit) & Cropped Label-Zone 150-dpi Raw",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 372",
+      "script": "src/exp1159_all522_loci_zl_it_disagreement_map_and_cropped_label_ink_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1154",
+          "exp_num": 1154,
           "relation": "derived_from"
         }
       ],
@@ -54993,6 +55101,15 @@
       "evidence_source": "theme_chain"
     },
     {
+      "source": "Exp1129",
+      "target": "Exp1157",
+      "source_num": 1129,
+      "target_num": 1157,
+      "relation": "derived_from",
+      "note": "Cited in Exp1157 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1132",
       "target": "Exp1133",
       "source_num": 1132,
@@ -55245,6 +55362,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1151",
+      "target": "Exp1157",
+      "source_num": 1151,
+      "target_num": 1157,
+      "relation": "derived_from",
+      "note": "Cited in Exp1157 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1152",
       "target": "Exp1155",
       "source_num": 1152,
@@ -55260,6 +55386,33 @@
       "target_num": 1156,
       "relation": "derived_from",
       "note": "Cited in Exp1156 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1154",
+      "target": "Exp1157",
+      "source_num": 1154,
+      "target_num": 1157,
+      "relation": "derived_from",
+      "note": "Cited in Exp1157 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1154",
+      "target": "Exp1159",
+      "source_num": 1154,
+      "target_num": 1159,
+      "relation": "derived_from",
+      "note": "Cited in Exp1159 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1156",
+      "target": "Exp1158",
+      "source_num": 1156,
+      "target_num": 1158,
+      "relation": "derived_from",
+      "note": "Cited in Exp1158 docstring",
       "evidence_source": "docstring"
     }
   ]

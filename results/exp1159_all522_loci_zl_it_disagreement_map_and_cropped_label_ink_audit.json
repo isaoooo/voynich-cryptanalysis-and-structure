@@ -1,0 +1,961 @@
+{
+  "experiment": "Exp1159",
+  "title": "Full-Codex All-522 @L Loci ZL vs IT Disagreement Map (Prose-Collapse Audit) & Cropped Label-Zone 150-dpi Raw Ink Legibility Audit",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt",
+      "[REPO-LOCAL] data/transcriptions/IT2a-n.txt",
+      "[LOCAL-PDF-150DPI] local_data/folio_pdf_map.json + verified mapped 150-dpi JPEGs only"
+    ],
+    "unmapped_policy": "[UNMAPPED-EXCLUDED] Unmapped folios excluded without guessing"
+  },
+  "part1_all522_zl_it_disagreement": {
+    "total_zl_label_loci": 980,
+    "total_zl_label_folios": 55,
+    "it_exact_locus_aligned_n": 835,
+    "it_exact_locus_coverage_pct": 85.2,
+    "exact_locus_agree_n": 571,
+    "exact_locus_agree_pct": 68.38,
+    "exact_locus_disagree_pct": 31.62,
+    "mean_norm_lev_aligned": 0.0907,
+    "symmetric_prose_collapse": {
+      "zl_excl_tokens_aligned": 375,
+      "zl_excl_disagree_n": 125,
+      "zl_excl_disagree_pct": 33.33,
+      "zl_excl_disagree_it_collapses_n": 104,
+      "zl_excl_disagree_it_collapses_pct": 83.2,
+      "collapse_modes": {
+        "lev1_prose_f1": 21,
+        "2word_prose_f1": 40,
+        "exact_prose": 41,
+        "1char_plus_prose": 2
+      },
+      "zl_prose_tokens_aligned": 549,
+      "zl_prose_disagree_n": 135,
+      "zl_prose_disagree_pct": 24.59,
+      "zl_prose_disagree_it_breaks_to_excl_n": 62,
+      "zl_prose_disagree_it_breaks_to_excl_pct": 45.93
+    },
+    "by_section": {
+      "Z": {
+        "zl_loci": 299,
+        "it_aligned_loci": 299,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 62.88,
+        "disagree_pct": 37.12,
+        "mean_norm_lev": 0.103
+      },
+      "P": {
+        "zl_loci": 234,
+        "it_aligned_loci": 231,
+        "it_coverage_pct": 98.72,
+        "exact_agree_pct": 73.16,
+        "disagree_pct": 26.84,
+        "mean_norm_lev": 0.088
+      },
+      "?": {
+        "zl_loci": 136,
+        "it_aligned_loci": 0,
+        "it_coverage_pct": 0.0,
+        "exact_agree_pct": null,
+        "disagree_pct": null,
+        "mean_norm_lev": null
+      },
+      "A": {
+        "zl_loci": 115,
+        "it_aligned_loci": 115,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 63.48,
+        "disagree_pct": 36.52,
+        "mean_norm_lev": 0.0994
+      },
+      "B": {
+        "zl_loci": 104,
+        "it_aligned_loci": 104,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 76.92,
+        "disagree_pct": 23.08,
+        "mean_norm_lev": 0.0679
+      },
+      "T": {
+        "zl_loci": 51,
+        "it_aligned_loci": 50,
+        "it_coverage_pct": 98.04,
+        "exact_agree_pct": 84.0,
+        "disagree_pct": 16.0,
+        "mean_norm_lev": 0.0684
+      },
+      "C": {
+        "zl_loci": 35,
+        "it_aligned_loci": 33,
+        "it_coverage_pct": 94.29,
+        "exact_agree_pct": 51.52,
+        "disagree_pct": 48.48,
+        "mean_norm_lev": 0.0779
+      },
+      "H": {
+        "zl_loci": 6,
+        "it_aligned_loci": 3,
+        "it_coverage_pct": 50.0,
+        "exact_agree_pct": 66.67,
+        "disagree_pct": 33.33,
+        "mean_norm_lev": 0.0417
+      }
+    },
+    "by_ltype": {
+      "&Lz": {
+        "zl_loci": 270,
+        "it_aligned_loci": 270,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 63.33,
+        "disagree_pct": 36.67,
+        "mean_norm_lev": 0.102
+      },
+      "@Lf": {
+        "zl_loci": 193,
+        "it_aligned_loci": 193,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 75.13,
+        "disagree_pct": 24.87,
+        "mean_norm_lev": 0.0778
+      },
+      "@L0": {
+        "zl_loci": 136,
+        "it_aligned_loci": 19,
+        "it_coverage_pct": 13.97,
+        "exact_agree_pct": 68.42,
+        "disagree_pct": 31.58,
+        "mean_norm_lev": 0.0808
+      },
+      "+L0": {
+        "zl_loci": 74,
+        "it_aligned_loci": 55,
+        "it_coverage_pct": 74.32,
+        "exact_agree_pct": 83.64,
+        "disagree_pct": 16.36,
+        "mean_norm_lev": 0.0599
+      },
+      "@Ls": {
+        "zl_loci": 59,
+        "it_aligned_loci": 59,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 74.58,
+        "disagree_pct": 25.42,
+        "mean_norm_lev": 0.0878
+      },
+      "&L0": {
+        "zl_loci": 44,
+        "it_aligned_loci": 44,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 47.73,
+        "disagree_pct": 52.27,
+        "mean_norm_lev": 0.1188
+      },
+      "@Lc": {
+        "zl_loci": 36,
+        "it_aligned_loci": 33,
+        "it_coverage_pct": 91.67,
+        "exact_agree_pct": 60.61,
+        "disagree_pct": 39.39,
+        "mean_norm_lev": 0.1453
+      },
+      "@Ln": {
+        "zl_loci": 30,
+        "it_aligned_loci": 30,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 76.67,
+        "disagree_pct": 23.33,
+        "mean_norm_lev": 0.0801
+      },
+      "@Lz": {
+        "zl_loci": 29,
+        "it_aligned_loci": 29,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 58.62,
+        "disagree_pct": 41.38,
+        "mean_norm_lev": 0.113
+      },
+      "@Lt": {
+        "zl_loci": 27,
+        "it_aligned_loci": 27,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 59.26,
+        "disagree_pct": 40.74,
+        "mean_norm_lev": 0.1197
+      },
+      "=Ln": {
+        "zl_loci": 15,
+        "it_aligned_loci": 15,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 66.67,
+        "disagree_pct": 33.33,
+        "mean_norm_lev": 0.0784
+      },
+      "+Ln": {
+        "zl_loci": 13,
+        "it_aligned_loci": 13,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 92.31,
+        "disagree_pct": 7.69,
+        "mean_norm_lev": 0.0192
+      },
+      "&Ls": {
+        "zl_loci": 11,
+        "it_aligned_loci": 11,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 45.45,
+        "disagree_pct": 54.55,
+        "mean_norm_lev": 0.0841
+      },
+      "=Lt": {
+        "zl_loci": 8,
+        "it_aligned_loci": 8,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 100.0,
+        "disagree_pct": 0.0,
+        "mean_norm_lev": 0.0
+      },
+      "@La": {
+        "zl_loci": 6,
+        "it_aligned_loci": 4,
+        "it_coverage_pct": 66.67,
+        "exact_agree_pct": 50.0,
+        "disagree_pct": 50.0,
+        "mean_norm_lev": 0.0486
+      },
+      "=L0": {
+        "zl_loci": 6,
+        "it_aligned_loci": 5,
+        "it_coverage_pct": 83.33,
+        "exact_agree_pct": 100.0,
+        "disagree_pct": 0.0,
+        "mean_norm_lev": 0.0
+      },
+      "+Lt": {
+        "zl_loci": 6,
+        "it_aligned_loci": 6,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 100.0,
+        "disagree_pct": 0.0,
+        "mean_norm_lev": 0.0
+      },
+      "+Lc": {
+        "zl_loci": 4,
+        "it_aligned_loci": 4,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 75.0,
+        "disagree_pct": 25.0,
+        "mean_norm_lev": 0.125
+      },
+      "@Lp": {
+        "zl_loci": 3,
+        "it_aligned_loci": 2,
+        "it_coverage_pct": 66.67,
+        "exact_agree_pct": 50.0,
+        "disagree_pct": 50.0,
+        "mean_norm_lev": 0.0625
+      },
+      "@Lx": {
+        "zl_loci": 3,
+        "it_aligned_loci": 1,
+        "it_coverage_pct": 33.33,
+        "exact_agree_pct": 0.0,
+        "disagree_pct": 100.0,
+        "mean_norm_lev": 0.3214
+      },
+      "+Ls": {
+        "zl_loci": 3,
+        "it_aligned_loci": 3,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 33.33,
+        "disagree_pct": 66.67,
+        "mean_norm_lev": 0.1222
+      },
+      "=Ls": {
+        "zl_loci": 2,
+        "it_aligned_loci": 2,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 50.0,
+        "disagree_pct": 50.0,
+        "mean_norm_lev": 0.1
+      },
+      "+La": {
+        "zl_loci": 1,
+        "it_aligned_loci": 1,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 0.0,
+        "disagree_pct": 100.0,
+        "mean_norm_lev": 0.1818
+      },
+      "+Lf": {
+        "zl_loci": 1,
+        "it_aligned_loci": 1,
+        "it_coverage_pct": 100.0,
+        "exact_agree_pct": 100.0,
+        "disagree_pct": 0.0,
+        "mean_norm_lev": 0.0
+      }
+    },
+    "top10_disagree_folios": [
+      {
+        "folio": "f72v3",
+        "section": "Z",
+        "zl_loci": 30,
+        "it_aligned": 30,
+        "disagree_n": 18,
+        "disagree_pct": 60.0,
+        "mean_norm_lev": 0.1819,
+        "zl_excl_disagree": 8,
+        "it_collapse_prose": 8
+      },
+      {
+        "folio": "f57v",
+        "section": "C",
+        "zl_loci": 5,
+        "it_aligned": 5,
+        "disagree_n": 3,
+        "disagree_pct": 60.0,
+        "mean_norm_lev": 0.1333,
+        "zl_excl_disagree": 2,
+        "it_collapse_prose": 2
+      },
+      {
+        "folio": "f102v1",
+        "section": "P",
+        "zl_loci": 10,
+        "it_aligned": 9,
+        "disagree_n": 5,
+        "disagree_pct": 55.56,
+        "mean_norm_lev": 0.1565,
+        "zl_excl_disagree": 4,
+        "it_collapse_prose": 2
+      },
+      {
+        "folio": "f67r2",
+        "section": "A",
+        "zl_loci": 39,
+        "it_aligned": 39,
+        "disagree_n": 20,
+        "disagree_pct": 51.28,
+        "mean_norm_lev": 0.1045,
+        "zl_excl_disagree": 7,
+        "it_collapse_prose": 5
+      },
+      {
+        "folio": "f82r",
+        "section": "B",
+        "zl_loci": 12,
+        "it_aligned": 12,
+        "disagree_n": 6,
+        "disagree_pct": 50.0,
+        "mean_norm_lev": 0.0929,
+        "zl_excl_disagree": 3,
+        "it_collapse_prose": 3
+      },
+      {
+        "folio": "f72r3",
+        "section": "Z",
+        "zl_loci": 30,
+        "it_aligned": 30,
+        "disagree_n": 14,
+        "disagree_pct": 46.67,
+        "mean_norm_lev": 0.1217,
+        "zl_excl_disagree": 11,
+        "it_collapse_prose": 8
+      },
+      {
+        "folio": "f72v2",
+        "section": "Z",
+        "zl_loci": 30,
+        "it_aligned": 30,
+        "disagree_n": 14,
+        "disagree_pct": 46.67,
+        "mean_norm_lev": 0.1502,
+        "zl_excl_disagree": 8,
+        "it_collapse_prose": 7
+      },
+      {
+        "folio": "f70v1",
+        "section": "Z",
+        "zl_loci": 15,
+        "it_aligned": 15,
+        "disagree_n": 7,
+        "disagree_pct": 46.67,
+        "mean_norm_lev": 0.0587,
+        "zl_excl_disagree": 4,
+        "it_collapse_prose": 3
+      },
+      {
+        "folio": "f89v2",
+        "section": "P",
+        "zl_loci": 15,
+        "it_aligned": 15,
+        "disagree_n": 7,
+        "disagree_pct": 46.67,
+        "mean_norm_lev": 0.1541,
+        "zl_excl_disagree": 4,
+        "it_collapse_prose": 4
+      },
+      {
+        "folio": "f69r",
+        "section": "C",
+        "zl_loci": 22,
+        "it_aligned": 22,
+        "disagree_n": 10,
+        "disagree_pct": 45.45,
+        "mean_norm_lev": 0.0694,
+        "zl_excl_disagree": 4,
+        "it_collapse_prose": 4
+      }
+    ]
+  },
+  "part2_cropped_label_zone_150dpi_ink": {
+    "local_150dpi_available": true,
+    "verified_mapped_label_folios_n": 18,
+    "unmapped_label_folios_excluded_n": 37,
+    "verified_mapped_folios_list": [
+      "f100r",
+      "f100v",
+      "f17r",
+      "f41v",
+      "f49v",
+      "f65r",
+      "f77r",
+      "f77v",
+      "f78r",
+      "f81v",
+      "f82r",
+      "f82v",
+      "f83r",
+      "f83v",
+      "f84r",
+      "f88r",
+      "f99r",
+      "f99v"
+    ],
+    "within_folio_label_vs_prose_zone": {
+      "contrast_p95_p05": {
+        "n_paired_folios": 18,
+        "label_zone_mean": 52.2502,
+        "prose_zone_mean": 89.9409,
+        "delta_label_minus_prose": -37.6907,
+        "wilcoxon_p": 8e-06
+      },
+      "ink_darkness_below_bg": {
+        "n_paired_folios": 18,
+        "label_zone_mean": 57.8845,
+        "prose_zone_mean": 64.3799,
+        "delta_label_minus_prose": -6.4954,
+        "wilcoxon_p": 0.006577
+      },
+      "ink_edge_sharpness": {
+        "n_paired_folios": 18,
+        "label_zone_mean": 45.5251,
+        "prose_zone_mean": 43.6576,
+        "delta_label_minus_prose": 1.8676,
+        "wilcoxon_p": 0.34655
+      },
+      "faint_to_strong_ratio": {
+        "n_paired_folios": 18,
+        "label_zone_mean": 3.9602,
+        "prose_zone_mean": 0.8293,
+        "delta_label_minus_prose": 3.1309,
+        "wilcoxon_p": 8e-06
+      }
+    },
+    "across_folio_label_zone_vs_disagree_spearman": {
+      "contrast_p95_p05": {
+        "n_folios": 13,
+        "spearman_rho": 0.511,
+        "spearman_p": 0.074329
+      },
+      "ink_darkness_below_bg": {
+        "n_folios": 13,
+        "spearman_rho": 0.511,
+        "spearman_p": 0.074329
+      },
+      "ink_edge_sharpness": {
+        "n_folios": 13,
+        "spearman_rho": 0.5714,
+        "spearman_p": 0.041342
+      },
+      "faint_to_strong_ratio": {
+        "n_folios": 13,
+        "spearman_rho": -0.2747,
+        "spearman_p": 0.363675
+      }
+    },
+    "high_vs_low_disagree_label_zone_mw": {
+      "contrast_p95_p05": {
+        "high_disagree_n": 7,
+        "low_disagree_n": 6,
+        "high_disagree_mean": 54.1342,
+        "low_disagree_mean": 49.4573,
+        "mw_p": 0.294872
+      },
+      "ink_darkness_below_bg": {
+        "high_disagree_n": 7,
+        "low_disagree_n": 6,
+        "high_disagree_mean": 58.8519,
+        "low_disagree_mean": 53.3241,
+        "mw_p": 0.365967
+      },
+      "ink_edge_sharpness": {
+        "high_disagree_n": 7,
+        "low_disagree_n": 6,
+        "high_disagree_mean": 50.2919,
+        "low_disagree_mean": 42.4049,
+        "mw_p": 0.180653
+      },
+      "faint_to_strong_ratio": {
+        "high_disagree_n": 7,
+        "low_disagree_n": 6,
+        "high_disagree_mean": 3.2382,
+        "low_disagree_mean": 4.8499,
+        "mw_p": 0.5338
+      }
+    },
+    "per_mapped_folio": [
+      {
+        "folio": "f100r",
+        "pdf_page": 176,
+        "section": "P",
+        "zl_loci": 17,
+        "it_aligned": 17,
+        "disagree_pct": 11.76,
+        "mean_norm_lev": 0.0235,
+        "label_zone": {
+          "n_tiles": 25,
+          "contrast_p95_p05": 43.3727,
+          "ink_darkness_below_bg": 52.2207,
+          "ink_edge_sharpness": 46.6554,
+          "faint_to_strong_ratio": 2.539
+        },
+        "prose_zone": {
+          "n_tiles": 27,
+          "contrast_p95_p05": 92.2102,
+          "ink_darkness_below_bg": 68.4567,
+          "ink_edge_sharpness": 36.7577,
+          "faint_to_strong_ratio": 1.1849
+        }
+      },
+      {
+        "folio": "f100v",
+        "pdf_page": 178,
+        "section": "P",
+        "zl_loci": 13,
+        "it_aligned": 13,
+        "disagree_pct": 23.08,
+        "mean_norm_lev": 0.0303,
+        "label_zone": {
+          "n_tiles": 18,
+          "contrast_p95_p05": 40.9771,
+          "ink_darkness_below_bg": 49.7356,
+          "ink_edge_sharpness": 40.2765,
+          "faint_to_strong_ratio": 4.8886
+        },
+        "prose_zone": {
+          "n_tiles": 44,
+          "contrast_p95_p05": 84.2983,
+          "ink_darkness_below_bg": 64.3479,
+          "ink_edge_sharpness": 26.9861,
+          "faint_to_strong_ratio": 0.7086
+        }
+      },
+      {
+        "folio": "f17r",
+        "pdf_page": 32,
+        "section": "H",
+        "zl_loci": 1,
+        "it_aligned": 0,
+        "disagree_pct": null,
+        "mean_norm_lev": null,
+        "label_zone": {
+          "n_tiles": 21,
+          "contrast_p95_p05": 40.7765,
+          "ink_darkness_below_bg": 50.3265,
+          "ink_edge_sharpness": 29.7633,
+          "faint_to_strong_ratio": 7.3931
+        },
+        "prose_zone": {
+          "n_tiles": 30,
+          "contrast_p95_p05": 80.2371,
+          "ink_darkness_below_bg": 59.6641,
+          "ink_edge_sharpness": 32.0665,
+          "faint_to_strong_ratio": 1.1329
+        }
+      },
+      {
+        "folio": "f41v",
+        "pdf_page": 81,
+        "section": "H",
+        "zl_loci": 1,
+        "it_aligned": 1,
+        "disagree_pct": 100.0,
+        "mean_norm_lev": 0.125,
+        "label_zone": {
+          "n_tiles": 5,
+          "contrast_p95_p05": 79.4978,
+          "ink_darkness_below_bg": 82.6343,
+          "ink_edge_sharpness": 43.3,
+          "faint_to_strong_ratio": 1.8152
+        },
+        "prose_zone": {
+          "n_tiles": 36,
+          "contrast_p95_p05": 98.5407,
+          "ink_darkness_below_bg": 70.2587,
+          "ink_edge_sharpness": 37.4116,
+          "faint_to_strong_ratio": 0.6226
+        }
+      },
+      {
+        "folio": "f49v",
+        "pdf_page": 97,
+        "section": "H",
+        "zl_loci": 1,
+        "it_aligned": 1,
+        "disagree_pct": 0.0,
+        "mean_norm_lev": 0.0,
+        "label_zone": {
+          "n_tiles": 18,
+          "contrast_p95_p05": 58.9704,
+          "ink_darkness_below_bg": 72.0606,
+          "ink_edge_sharpness": 43.6874,
+          "faint_to_strong_ratio": 2.9582
+        },
+        "prose_zone": {
+          "n_tiles": 45,
+          "contrast_p95_p05": 91.1581,
+          "ink_darkness_below_bg": 69.1133,
+          "ink_edge_sharpness": 34.705,
+          "faint_to_strong_ratio": 0.8789
+        }
+      },
+      {
+        "folio": "f65r",
+        "pdf_page": 116,
+        "section": "H",
+        "zl_loci": 1,
+        "it_aligned": 1,
+        "disagree_pct": 0.0,
+        "mean_norm_lev": 0.0,
+        "label_zone": {
+          "n_tiles": 26,
+          "contrast_p95_p05": 25.9902,
+          "ink_darkness_below_bg": 44.4837,
+          "ink_edge_sharpness": 46.6971,
+          "faint_to_strong_ratio": 6.0508
+        },
+        "prose_zone": {
+          "n_tiles": 2,
+          "contrast_p95_p05": 91.1838,
+          "ink_darkness_below_bg": 69.4984,
+          "ink_edge_sharpness": 39.7349,
+          "faint_to_strong_ratio": 1.5132
+        }
+      },
+      {
+        "folio": "f77r",
+        "pdf_page": 138,
+        "section": "B",
+        "zl_loci": 6,
+        "it_aligned": 6,
+        "disagree_pct": 16.67,
+        "mean_norm_lev": 0.0167,
+        "label_zone": {
+          "n_tiles": 3,
+          "contrast_p95_p05": 82.571,
+          "ink_darkness_below_bg": 62.0838,
+          "ink_edge_sharpness": 51.3867,
+          "faint_to_strong_ratio": 11.0219
+        },
+        "prose_zone": {
+          "n_tiles": 36,
+          "contrast_p95_p05": 102.3149,
+          "ink_darkness_below_bg": 70.8196,
+          "ink_edge_sharpness": 68.9915,
+          "faint_to_strong_ratio": 0.6764
+        }
+      },
+      {
+        "folio": "f77v",
+        "pdf_page": 139,
+        "section": "B",
+        "zl_loci": 8,
+        "it_aligned": 8,
+        "disagree_pct": 37.5,
+        "mean_norm_lev": 0.1721,
+        "label_zone": {
+          "n_tiles": 9,
+          "contrast_p95_p05": 68.104,
+          "ink_darkness_below_bg": 65.9194,
+          "ink_edge_sharpness": 62.8402,
+          "faint_to_strong_ratio": 0.802
+        },
+        "prose_zone": {
+          "n_tiles": 41,
+          "contrast_p95_p05": 92.688,
+          "ink_darkness_below_bg": 67.8798,
+          "ink_edge_sharpness": 66.4914,
+          "faint_to_strong_ratio": 0.6931
+        }
+      },
+      {
+        "folio": "f78r",
+        "pdf_page": 140,
+        "section": "B",
+        "zl_loci": 6,
+        "it_aligned": 6,
+        "disagree_pct": 33.33,
+        "mean_norm_lev": 0.2333,
+        "label_zone": {
+          "n_tiles": 5,
+          "contrast_p95_p05": 46.2323,
+          "ink_darkness_below_bg": 57.8709,
+          "ink_edge_sharpness": 55.6539,
+          "faint_to_strong_ratio": 3.813
+        },
+        "prose_zone": {
+          "n_tiles": 51,
+          "contrast_p95_p05": 90.775,
+          "ink_darkness_below_bg": 63.2456,
+          "ink_edge_sharpness": 57.4575,
+          "faint_to_strong_ratio": 0.7566
+        }
+      },
+      {
+        "folio": "f81v",
+        "pdf_page": 147,
+        "section": "B",
+        "zl_loci": 1,
+        "it_aligned": 1,
+        "disagree_pct": 100.0,
+        "mean_norm_lev": 0.1818,
+        "label_zone": {
+          "n_tiles": 6,
+          "contrast_p95_p05": 59.5856,
+          "ink_darkness_below_bg": 60.5073,
+          "ink_edge_sharpness": 49.5315,
+          "faint_to_strong_ratio": 1.3003
+        },
+        "prose_zone": {
+          "n_tiles": 60,
+          "contrast_p95_p05": 82.5007,
+          "ink_darkness_below_bg": 59.2922,
+          "ink_edge_sharpness": 53.7797,
+          "faint_to_strong_ratio": 0.966
+        }
+      },
+      {
+        "folio": "f82r",
+        "pdf_page": 148,
+        "section": "B",
+        "zl_loci": 12,
+        "it_aligned": 12,
+        "disagree_pct": 50.0,
+        "mean_norm_lev": 0.0929,
+        "label_zone": {
+          "n_tiles": 9,
+          "contrast_p95_p05": 47.9784,
+          "ink_darkness_below_bg": 59.4343,
+          "ink_edge_sharpness": 45.5961,
+          "faint_to_strong_ratio": 3.3453
+        },
+        "prose_zone": {
+          "n_tiles": 45,
+          "contrast_p95_p05": 92.8751,
+          "ink_darkness_below_bg": 61.5047,
+          "ink_edge_sharpness": 41.0501,
+          "faint_to_strong_ratio": 0.6522
+        }
+      },
+      {
+        "folio": "f82v",
+        "pdf_page": 149,
+        "section": "B",
+        "zl_loci": 11,
+        "it_aligned": 11,
+        "disagree_pct": 18.18,
+        "mean_norm_lev": 0.0253,
+        "label_zone": {
+          "n_tiles": 12,
+          "contrast_p95_p05": 56.4541,
+          "ink_darkness_below_bg": 61.3564,
+          "ink_edge_sharpness": 48.3712,
+          "faint_to_strong_ratio": 1.9733
+        },
+        "prose_zone": {
+          "n_tiles": 40,
+          "contrast_p95_p05": 95.1016,
+          "ink_darkness_below_bg": 69.0044,
+          "ink_edge_sharpness": 51.322,
+          "faint_to_strong_ratio": 0.5662
+        }
+      },
+      {
+        "folio": "f83r",
+        "pdf_page": 150,
+        "section": "B",
+        "zl_loci": 4,
+        "it_aligned": 4,
+        "disagree_pct": 25.0,
+        "mean_norm_lev": 0.0312,
+        "label_zone": {
+          "n_tiles": 10,
+          "contrast_p95_p05": 65.1777,
+          "ink_darkness_below_bg": 61.8873,
+          "ink_edge_sharpness": 52.4164,
+          "faint_to_strong_ratio": 1.6448
+        },
+        "prose_zone": {
+          "n_tiles": 58,
+          "contrast_p95_p05": 96.795,
+          "ink_darkness_below_bg": 61.9592,
+          "ink_edge_sharpness": 51.8576,
+          "faint_to_strong_ratio": 0.6345
+        }
+      },
+      {
+        "folio": "f83v",
+        "pdf_page": 151,
+        "section": "B",
+        "zl_loci": 4,
+        "it_aligned": 4,
+        "disagree_pct": 0.0,
+        "mean_norm_lev": 0.0,
+        "label_zone": {
+          "n_tiles": 4,
+          "contrast_p95_p05": 37.6492,
+          "ink_darkness_below_bg": 50.8159,
+          "ink_edge_sharpness": 41.1837,
+          "faint_to_strong_ratio": 2.5425
+        },
+        "prose_zone": {
+          "n_tiles": 58,
+          "contrast_p95_p05": 89.7061,
+          "ink_darkness_below_bg": 63.1265,
+          "ink_edge_sharpness": 52.8146,
+          "faint_to_strong_ratio": 0.6343
+        }
+      },
+      {
+        "folio": "f84r",
+        "pdf_page": 152,
+        "section": "B",
+        "zl_loci": 13,
+        "it_aligned": 13,
+        "disagree_pct": 30.77,
+        "mean_norm_lev": 0.1179,
+        "label_zone": {
+          "n_tiles": 6,
+          "contrast_p95_p05": 62.2554,
+          "ink_darkness_below_bg": 56.0281,
+          "ink_edge_sharpness": 49.6723,
+          "faint_to_strong_ratio": 2.5424
+        },
+        "prose_zone": {
+          "n_tiles": 55,
+          "contrast_p95_p05": 99.5804,
+          "ink_darkness_below_bg": 64.7631,
+          "ink_edge_sharpness": 58.2398,
+          "faint_to_strong_ratio": 0.8816
+        }
+      },
+      {
+        "folio": "f88r",
+        "pdf_page": 160,
+        "section": "P",
+        "zl_loci": 15,
+        "it_aligned": 15,
+        "disagree_pct": 6.67,
+        "mean_norm_lev": 0.0167,
+        "label_zone": {
+          "n_tiles": 26,
+          "contrast_p95_p05": 43.0082,
+          "ink_darkness_below_bg": 51.892,
+          "ink_edge_sharpness": 36.2223,
+          "faint_to_strong_ratio": 6.1591
+        },
+        "prose_zone": {
+          "n_tiles": 14,
+          "contrast_p95_p05": 71.4299,
+          "ink_darkness_below_bg": 50.979,
+          "ink_edge_sharpness": 20.2222,
+          "faint_to_strong_ratio": 0.8855
+        }
+      },
+      {
+        "folio": "f99r",
+        "pdf_page": 174,
+        "section": "P",
+        "zl_loci": 34,
+        "it_aligned": 34,
+        "disagree_pct": 26.47,
+        "mean_norm_lev": 0.0966,
+        "label_zone": {
+          "n_tiles": 13,
+          "contrast_p95_p05": 48.2145,
+          "ink_darkness_below_bg": 61.0876,
+          "ink_edge_sharpness": 45.5881,
+          "faint_to_strong_ratio": 5.631
+        },
+        "prose_zone": {
+          "n_tiles": 52,
+          "contrast_p95_p05": 91.0673,
+          "ink_darkness_below_bg": 68.6638,
+          "ink_edge_sharpness": 34.5552,
+          "faint_to_strong_ratio": 0.902
+        }
+      },
+      {
+        "folio": "f99v",
+        "pdf_page": 175,
+        "section": "P",
+        "zl_loci": 25,
+        "it_aligned": 25,
+        "disagree_pct": 16.0,
+        "mean_norm_lev": 0.0281,
+        "label_zone": {
+          "n_tiles": 10,
+          "contrast_p95_p05": 33.6887,
+          "ink_darkness_below_bg": 41.5757,
+          "ink_edge_sharpness": 30.6102,
+          "faint_to_strong_ratio": 4.8636
+        },
+        "prose_zone": {
+          "n_tiles": 36,
+          "contrast_p95_p05": 76.4747,
+          "ink_darkness_below_bg": 56.2606,
+          "ink_edge_sharpness": 21.3926,
+          "faint_to_strong_ratio": 0.638
+        }
+      }
+    ]
+  },
+  "summary": {
+    "total_zl_loci_and_it_aligned": [
+      980,
+      835
+    ],
+    "exact_locus_agree_and_disagree_pct": [
+      68.38,
+      31.62
+    ],
+    "zl_excl_disagree_it_collapse_n_pct": [
+      104,
+      83.2
+    ],
+    "zl_prose_disagree_it_break_n_pct": [
+      62,
+      45.93
+    ],
+    "verified_mapped_and_excluded_folios": [
+      18,
+      37
+    ],
+    "within_folio_label_vs_prose_contrast_p": 8e-06,
+    "within_folio_label_vs_prose_sharpness_p": 0.34655,
+    "verdict": "TRANSCRIBER_DISAGREEMENT_HEAVILY_INFLATES_LABEL_EXCLUSIVES_AND_CROPPED_LABEL_ZONES_ARE_SIGNIFICANTLY_FAINTER"
+  },
+  "historical_plaintext_words_claimed": 0
+}

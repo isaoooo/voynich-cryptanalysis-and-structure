@@ -1,0 +1,1186 @@
+{
+  "experiment": "Exp1157",
+  "title": "Anatomy of the 31 Strict Clean Consensus Prose-Independent @L Survivors: K*=108 Volvelle, DFA-104 Reachability & Reuse Audit",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt",
+      "[REPO-LOCAL] results/exp1154_deep_irreducible_82_transcriber_glyph_and_ink_audit.json",
+      "[REPO-LOCAL] results/exp1151_label_exclusive_compound_decomposition_audit.json"
+    ],
+    "volvelle_spec": "K*=108 (18 R1 x 72 R2 x 18 R3) trained on @P prose tokens",
+    "dfa_spec": "Q20 Paleo 1-Glyph Minimal DFA-104 (Exp1129)"
+  },
+  "cohorts": {
+    "clean_31_survivors": {
+      "n_types": 31,
+      "mean_eva_len": 7.871,
+      "mean_paleo_len": 7.129,
+      "mean_r2_stem_len": 5.677,
+      "r1_prefix_hit_pct": 87.1,
+      "r3_suffix_hit_pct": 58.06,
+      "r1_and_r3_frame_hit_pct": 48.39,
+      "r2_stem_exact_pct": 0.0,
+      "r2_stem_lev_le1_pct": 6.45,
+      "volvelle108_exact_pct": 0.0,
+      "volvelle108_2part_pct": 32.26,
+      "dfa104_exact_pct": 0.0,
+      "dfa104_mean_prefix_cov": 0.3063,
+      "dfa104_mean_bigram_legality": 0.7748,
+      "prose_paleo_mean_bigram_legality": 0.9871,
+      "per_word": [
+        {
+          "word": "araydy",
+          "eva_len": 6,
+          "paleo": "araydy",
+          "paleo_len": 6,
+          "r1_pre": "a",
+          "r2_stem": "ray",
+          "r3_suf": "dy",
+          "r2_min_lev": 1,
+          "volvelle108_exact": false,
+          "volvelle108_2part": true,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.5,
+          "dfa104_bigram_legality": 0.6,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f70v1"
+          ],
+          "ltypes": [
+            "&Lz"
+          ],
+          "sections": [
+            "Z"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "dakocth",
+          "eva_len": 7,
+          "paleo": "dakoT",
+          "paleo_len": 5,
+          "r1_pre": "da",
+          "r2_stem": "kocth",
+          "r3_suf": "",
+          "r2_min_lev": 2,
+          "volvelle108_exact": false,
+          "volvelle108_2part": true,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.4,
+          "dfa104_bigram_legality": 0.5,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f100r"
+          ],
+          "ltypes": [
+            "@Lf"
+          ],
+          "sections": [
+            "P"
+          ],
+          "scribes": [
+            "H1"
+          ]
+        },
+        {
+          "word": "damamm",
+          "eva_len": 6,
+          "paleo": "damamm",
+          "paleo_len": 6,
+          "r1_pre": "da",
+          "r2_stem": "mamm",
+          "r3_suf": "",
+          "r2_min_lev": 2,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.5,
+          "dfa104_bigram_legality": 0.6,
+          "prose_paleo_bigram_legality": 0.8,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f67v1"
+          ],
+          "ltypes": [
+            "@L0"
+          ],
+          "sections": [
+            "A"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "doaro",
+          "eva_len": 5,
+          "paleo": "doaro",
+          "paleo_len": 5,
+          "r1_pre": "d",
+          "r2_stem": "oaro",
+          "r3_suf": "",
+          "r2_min_lev": 2,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.4,
+          "dfa104_bigram_legality": 1.0,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f68r3"
+          ],
+          "ltypes": [
+            "@Ls"
+          ],
+          "sections": [
+            "A"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "kochardy",
+          "eva_len": 8,
+          "paleo": "koCardy",
+          "paleo_len": 7,
+          "r1_pre": "",
+          "r2_stem": "kochar",
+          "r3_suf": "dy",
+          "r2_min_lev": 3,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.1429,
+          "dfa104_bigram_legality": 0.6667,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f67v1"
+          ],
+          "ltypes": [
+            "&L0"
+          ],
+          "sections": [
+            "A"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "koeeorain",
+          "eva_len": 9,
+          "paleo": "koEorain",
+          "paleo_len": 8,
+          "r1_pre": "",
+          "r2_stem": "koeeor",
+          "r3_suf": "ain",
+          "r2_min_lev": 2,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.125,
+          "dfa104_bigram_legality": 1.0,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f89v1"
+          ],
+          "ltypes": [
+            "@Lc"
+          ],
+          "sections": [
+            "P"
+          ],
+          "scribes": [
+            "H1"
+          ]
+        },
+        {
+          "word": "koleearol",
+          "eva_len": 9,
+          "paleo": "kolEarol",
+          "paleo_len": 8,
+          "r1_pre": "",
+          "r2_stem": "koleear",
+          "r3_suf": "ol",
+          "r2_min_lev": 4,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.125,
+          "dfa104_bigram_legality": 0.7143,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f99v"
+          ],
+          "ltypes": [
+            "@Lf"
+          ],
+          "sections": [
+            "P"
+          ],
+          "scribes": [
+            "H1"
+          ]
+        },
+        {
+          "word": "ochodare",
+          "eva_len": 8,
+          "paleo": "oCodare",
+          "paleo_len": 7,
+          "r1_pre": "o",
+          "r2_stem": "chodare",
+          "r3_suf": "",
+          "r2_min_lev": 4,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.1429,
+          "dfa104_bigram_legality": 0.6667,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f67v1"
+          ],
+          "ltypes": [
+            "&L0"
+          ],
+          "sections": [
+            "A"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "ockhosam",
+          "eva_len": 8,
+          "paleo": "oKosam",
+          "paleo_len": 6,
+          "r1_pre": "o",
+          "r2_stem": "ckhosam",
+          "r3_suf": "",
+          "r2_min_lev": 4,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.1667,
+          "dfa104_bigram_legality": 0.8,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f67v1"
+          ],
+          "ltypes": [
+            "&L0"
+          ],
+          "sections": [
+            "A"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "oeedaly",
+          "eva_len": 7,
+          "paleo": "oEdaly",
+          "paleo_len": 6,
+          "r1_pre": "o",
+          "r2_stem": "eedal",
+          "r3_suf": "y",
+          "r2_min_lev": 2,
+          "volvelle108_exact": false,
+          "volvelle108_2part": true,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.1667,
+          "dfa104_bigram_legality": 1.0,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f72v2"
+          ],
+          "ltypes": [
+            "&Lz"
+          ],
+          "sections": [
+            "Z"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "ofchdysd",
+          "eva_len": 8,
+          "paleo": "ofCdysd",
+          "paleo_len": 7,
+          "r1_pre": "o",
+          "r2_stem": "fchdysd",
+          "r3_suf": "",
+          "r2_min_lev": 4,
+          "volvelle108_exact": false,
+          "volvelle108_2part": true,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.1429,
+          "dfa104_bigram_legality": 0.6667,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f72v2"
+          ],
+          "ltypes": [
+            "&Lz"
+          ],
+          "sections": [
+            "Z"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "ofcheesy",
+          "eva_len": 8,
+          "paleo": "ofCEsy",
+          "paleo_len": 6,
+          "r1_pre": "o",
+          "r2_stem": "fchees",
+          "r3_suf": "y",
+          "r2_min_lev": 3,
+          "volvelle108_exact": false,
+          "volvelle108_2part": true,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.1667,
+          "dfa104_bigram_legality": 0.8,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f73v"
+          ],
+          "ltypes": [
+            "&Lz"
+          ],
+          "sections": [
+            "Z"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "ofsholdy",
+          "eva_len": 8,
+          "paleo": "ofSoldy",
+          "paleo_len": 7,
+          "r1_pre": "o",
+          "r2_stem": "fshol",
+          "r3_suf": "dy",
+          "r2_min_lev": 3,
+          "volvelle108_exact": false,
+          "volvelle108_2part": true,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.1429,
+          "dfa104_bigram_legality": 0.8333,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f72r3"
+          ],
+          "ltypes": [
+            "&Lz"
+          ],
+          "sections": [
+            "Z"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "ofyskydal",
+          "eva_len": 9,
+          "paleo": "ofyskydal",
+          "paleo_len": 9,
+          "r1_pre": "o",
+          "r2_stem": "fyskyd",
+          "r3_suf": "al",
+          "r2_min_lev": 5,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.1111,
+          "dfa104_bigram_legality": 0.5,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f88r"
+          ],
+          "ltypes": [
+            "@Lc"
+          ],
+          "sections": [
+            "P"
+          ],
+          "scribes": [
+            "H1"
+          ]
+        },
+        {
+          "word": "okchdldlo",
+          "eva_len": 9,
+          "paleo": "okCdldlo",
+          "paleo_len": 8,
+          "r1_pre": "ok",
+          "r2_stem": "chdldlo",
+          "r3_suf": "",
+          "r2_min_lev": 4,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.375,
+          "dfa104_bigram_legality": 1.0,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f78r"
+          ],
+          "ltypes": [
+            "@Lt"
+          ],
+          "sections": [
+            "B"
+          ],
+          "scribes": [
+            "H2"
+          ]
+        },
+        {
+          "word": "oklairdy",
+          "eva_len": 8,
+          "paleo": "oklairdy",
+          "paleo_len": 8,
+          "r1_pre": "ok",
+          "r2_stem": "lair",
+          "r3_suf": "dy",
+          "r2_min_lev": 2,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.25,
+          "dfa104_bigram_legality": 0.8571,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f72r2"
+          ],
+          "ltypes": [
+            "&Lz"
+          ],
+          "sections": [
+            "Z"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "olfsheoral",
+          "eva_len": 10,
+          "paleo": "olfSeoral",
+          "paleo_len": 9,
+          "r1_pre": "o",
+          "r2_stem": "lfsheor",
+          "r3_suf": "al",
+          "r2_min_lev": 4,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.2222,
+          "dfa104_bigram_legality": 0.75,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f72r3"
+          ],
+          "ltypes": [
+            "&Lz"
+          ],
+          "sections": [
+            "Z"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "opaloiiry",
+          "eva_len": 9,
+          "paleo": "opaloIry",
+          "paleo_len": 8,
+          "r1_pre": "o",
+          "r2_stem": "paloiir",
+          "r3_suf": "y",
+          "r2_min_lev": 5,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.25,
+          "dfa104_bigram_legality": 1.0,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f89v2"
+          ],
+          "ltypes": [
+            "@Lc"
+          ],
+          "sections": [
+            "P"
+          ],
+          "scribes": [
+            "H1"
+          ]
+        },
+        {
+          "word": "oparairdly",
+          "eva_len": 10,
+          "paleo": "oparairdly",
+          "paleo_len": 10,
+          "r1_pre": "o",
+          "r2_stem": "parairdl",
+          "r3_suf": "y",
+          "r2_min_lev": 6,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.2,
+          "dfa104_bigram_legality": 0.8889,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f57v"
+          ],
+          "ltypes": [
+            "@L0"
+          ],
+          "sections": [
+            "C"
+          ],
+          "scribes": [
+            "H1"
+          ]
+        },
+        {
+          "word": "opchosam",
+          "eva_len": 8,
+          "paleo": "opCosam",
+          "paleo_len": 7,
+          "r1_pre": "o",
+          "r2_stem": "pchosam",
+          "r3_suf": "",
+          "r2_min_lev": 4,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.4286,
+          "dfa104_bigram_legality": 1.0,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f89r2"
+          ],
+          "ltypes": [
+            "@Lf"
+          ],
+          "sections": [
+            "P"
+          ],
+          "scribes": [
+            "H1"
+          ]
+        },
+        {
+          "word": "otalef",
+          "eva_len": 6,
+          "paleo": "otalef",
+          "paleo_len": 6,
+          "r1_pre": "ot",
+          "r2_stem": "alef",
+          "r3_suf": "",
+          "r2_min_lev": 2,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.6667,
+          "dfa104_bigram_legality": 0.6,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f72r1"
+          ],
+          "ltypes": [
+            "&Lz"
+          ],
+          "sections": [
+            "Z"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "otdordy",
+          "eva_len": 7,
+          "paleo": "otdordy",
+          "paleo_len": 7,
+          "r1_pre": "ot",
+          "r2_stem": "dor",
+          "r3_suf": "dy",
+          "r2_min_lev": 2,
+          "volvelle108_exact": false,
+          "volvelle108_2part": true,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.2857,
+          "dfa104_bigram_legality": 0.6667,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f88v"
+          ],
+          "ltypes": [
+            "@Lf"
+          ],
+          "sections": [
+            "P"
+          ],
+          "scribes": [
+            "H1"
+          ]
+        },
+        {
+          "word": "oteeary",
+          "eva_len": 7,
+          "paleo": "otEary",
+          "paleo_len": 6,
+          "r1_pre": "ot",
+          "r2_stem": "eear",
+          "r3_suf": "y",
+          "r2_min_lev": 2,
+          "volvelle108_exact": false,
+          "volvelle108_2part": true,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.5,
+          "dfa104_bigram_legality": 0.8,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f72r2"
+          ],
+          "ltypes": [
+            "&Lz"
+          ],
+          "sections": [
+            "Z"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "otodeeodor",
+          "eva_len": 10,
+          "paleo": "otodEodor",
+          "paleo_len": 9,
+          "r1_pre": "ot",
+          "r2_stem": "odeeod",
+          "r3_suf": "or",
+          "r2_min_lev": 3,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.4444,
+          "dfa104_bigram_legality": 0.875,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f102r1"
+          ],
+          "ltypes": [
+            "@Lf"
+          ],
+          "sections": [
+            "P"
+          ],
+          "scribes": [
+            "H1"
+          ]
+        },
+        {
+          "word": "otoloaram",
+          "eva_len": 9,
+          "paleo": "otoloaram",
+          "paleo_len": 9,
+          "r1_pre": "ot",
+          "r2_stem": "oloaram",
+          "r3_suf": "",
+          "r2_min_lev": 5,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.4444,
+          "dfa104_bigram_legality": 1.0,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f71r"
+          ],
+          "ltypes": [
+            "&Lz"
+          ],
+          "sections": [
+            "Z"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "otykchs",
+          "eva_len": 7,
+          "paleo": "otykCs",
+          "paleo_len": 6,
+          "r1_pre": "ot",
+          "r2_stem": "ykchs",
+          "r3_suf": "",
+          "r2_min_lev": 2,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.5,
+          "dfa104_bigram_legality": 0.8,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f68r1"
+          ],
+          "ltypes": [
+            "@Ls"
+          ],
+          "sections": [
+            "A"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "porshols",
+          "eva_len": 8,
+          "paleo": "porSols",
+          "paleo_len": 7,
+          "r1_pre": "",
+          "r2_stem": "porshols",
+          "r3_suf": "",
+          "r2_min_lev": 6,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.2857,
+          "dfa104_bigram_legality": 0.6667,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f102v2"
+          ],
+          "ltypes": [
+            "@Lc"
+          ],
+          "sections": [
+            "P"
+          ],
+          "scribes": [
+            "H1"
+          ]
+        },
+        {
+          "word": "yfary",
+          "eva_len": 5,
+          "paleo": "yfary",
+          "paleo_len": 5,
+          "r1_pre": "y",
+          "r2_stem": "far",
+          "r3_suf": "y",
+          "r2_min_lev": 1,
+          "volvelle108_exact": false,
+          "volvelle108_2part": true,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.2,
+          "dfa104_bigram_legality": 0.5,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f72r3"
+          ],
+          "ltypes": [
+            "&Lz"
+          ],
+          "sections": [
+            "Z"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "ypsharal",
+          "eva_len": 8,
+          "paleo": "ypSaral",
+          "paleo_len": 7,
+          "r1_pre": "y",
+          "r2_stem": "pshar",
+          "r3_suf": "al",
+          "r2_min_lev": 3,
+          "volvelle108_exact": false,
+          "volvelle108_2part": true,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.1429,
+          "dfa104_bigram_legality": 0.6667,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f70v1"
+          ],
+          "ltypes": [
+            "&Lz"
+          ],
+          "sections": [
+            "Z"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        },
+        {
+          "word": "ytarem",
+          "eva_len": 6,
+          "paleo": "ytarem",
+          "paleo_len": 6,
+          "r1_pre": "y",
+          "r2_stem": "tarem",
+          "r3_suf": "",
+          "r2_min_lev": 3,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.6667,
+          "dfa104_bigram_legality": 0.6,
+          "prose_paleo_bigram_legality": 0.8,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f89r2"
+          ],
+          "ltypes": [
+            "@Lf"
+          ],
+          "sections": [
+            "P"
+          ],
+          "scribes": [
+            "H1"
+          ]
+        },
+        {
+          "word": "ytcheodytor",
+          "eva_len": 11,
+          "paleo": "ytCeodytor",
+          "paleo_len": 10,
+          "r1_pre": "y",
+          "r2_stem": "tcheodyt",
+          "r3_suf": "or",
+          "r2_min_lev": 5,
+          "volvelle108_exact": false,
+          "volvelle108_2part": false,
+          "dfa104_exact": false,
+          "dfa104_prefix_cov": 0.4,
+          "dfa104_bigram_legality": 1.0,
+          "prose_paleo_bigram_legality": 1.0,
+          "n_occ": 1,
+          "n_folios": 1,
+          "folios": [
+            "f69r"
+          ],
+          "ltypes": [
+            "&L0"
+          ],
+          "sections": [
+            "C"
+          ],
+          "scribes": [
+            "H4"
+          ]
+        }
+      ]
+    },
+    "decomp_label_excl_ctrl": {
+      "n_types": 359,
+      "mean_eva_len": 6.44,
+      "mean_paleo_len": 5.88,
+      "mean_r2_stem_len": 3.802,
+      "r1_prefix_hit_pct": 91.09,
+      "r3_suffix_hit_pct": 72.14,
+      "r1_and_r3_frame_hit_pct": 66.02,
+      "r2_stem_exact_pct": 11.14,
+      "r2_stem_lev_le1_pct": 49.86,
+      "volvelle108_exact_pct": 11.42,
+      "volvelle108_2part_pct": 80.22,
+      "dfa104_exact_pct": 0.0,
+      "dfa104_mean_prefix_cov": 0.444,
+      "dfa104_mean_bigram_legality": 0.8351,
+      "prose_paleo_mean_bigram_legality": 0.9964,
+      "per_word": []
+    },
+    "prose_shared_label_ctrl": {
+      "n_types": 384,
+      "mean_eva_len": 4.893,
+      "mean_paleo_len": 4.404,
+      "mean_r2_stem_len": 1.958,
+      "r1_prefix_hit_pct": 93.23,
+      "r3_suffix_hit_pct": 75.0,
+      "r1_and_r3_frame_hit_pct": 71.35,
+      "r2_stem_exact_pct": 70.83,
+      "r2_stem_lev_le1_pct": 94.79,
+      "volvelle108_exact_pct": 71.61,
+      "volvelle108_2part_pct": 79.95,
+      "dfa104_exact_pct": 25.78,
+      "dfa104_mean_prefix_cov": 0.6944,
+      "dfa104_mean_bigram_legality": 0.9301,
+      "prose_paleo_mean_bigram_legality": 1.0,
+      "per_word": []
+    },
+    "prose_len_matched_ctrl_n500": {
+      "n_types": 500,
+      "mean_eva_len": 7.258,
+      "mean_paleo_len": 6.06,
+      "mean_r2_stem_len": 3.942,
+      "r1_prefix_hit_pct": 79.6,
+      "r3_suffix_hit_pct": 82.4,
+      "r1_and_r3_frame_hit_pct": 64.4,
+      "r2_stem_exact_pct": 23.4,
+      "r2_stem_lev_le1_pct": 60.6,
+      "volvelle108_exact_pct": 23.6,
+      "volvelle108_2part_pct": 77.0,
+      "dfa104_exact_pct": 2.8,
+      "dfa104_mean_prefix_cov": 0.4355,
+      "dfa104_mean_bigram_legality": 0.8654,
+      "prose_paleo_mean_bigram_legality": 1.0,
+      "per_word": []
+    }
+  },
+  "statistical_comparisons": {
+    "dfa104_bigram_clean31_vs_decomp_mw_p": 0.024261,
+    "prose_paleo_bigram_clean31_vs_prose_mw_p": 0.0,
+    "dfa104_prefix_cov_clean31_vs_decomp_mw_p": 0.000156,
+    "r1_prefix_hit_clean31_vs_prose_fisher_p": 0.485749,
+    "r3_suffix_hit_clean31_vs_prose_fisher_p": 0.003198
+  },
+  "distribution_and_reuse": {
+    "total_occurrences": 31,
+    "unique_folios": 22,
+    "cross_folio_reused_n": 0,
+    "cross_folio_reused_words": [],
+    "by_ltype": {
+      "&Lz": 12,
+      "@Lf": 6,
+      "&L0": 4,
+      "@Lc": 4,
+      "@L0": 2,
+      "@Ls": 2,
+      "@Lt": 1
+    },
+    "ltype_enrichment": {
+      "&Lz": {
+        "clean31_n": 12,
+        "clean31_pct": 38.71,
+        "all_label_pct": 27.7,
+        "ratio": 1.4,
+        "fisher_p": 0.220037
+      },
+      "@Lf": {
+        "clean31_n": 6,
+        "clean31_pct": 19.35,
+        "all_label_pct": 18.08,
+        "ratio": 1.07,
+        "fisher_p": 0.813984
+      },
+      "&L0": {
+        "clean31_n": 4,
+        "clean31_pct": 12.9,
+        "all_label_pct": 7.64,
+        "ratio": 1.69,
+        "fisher_p": 0.289428
+      },
+      "@Lc": {
+        "clean31_n": 4,
+        "clean31_pct": 12.9,
+        "all_label_pct": 2.97,
+        "ratio": 4.35,
+        "fisher_p": 0.011493
+      },
+      "@L0": {
+        "clean31_n": 2,
+        "clean31_pct": 6.45,
+        "all_label_pct": 13.76,
+        "ratio": 0.47,
+        "fisher_p": 0.298282
+      },
+      "@Ls": {
+        "clean31_n": 2,
+        "clean31_pct": 6.45,
+        "all_label_pct": 5.49,
+        "ratio": 1.18,
+        "fisher_p": 0.68569
+      },
+      "@Lt": {
+        "clean31_n": 1,
+        "clean31_pct": 3.23,
+        "all_label_pct": 2.88,
+        "ratio": 1.12,
+        "fisher_p": 0.600603
+      }
+    },
+    "by_section": {
+      "Z": 12,
+      "P": 10,
+      "A": 6,
+      "C": 2,
+      "B": 1
+    },
+    "by_currier": {
+      "?": 20,
+      "A": 10,
+      "B": 1
+    },
+    "by_scribe": {
+      "H4": 19,
+      "H1": 11,
+      "H2": 1
+    },
+    "top_folios": [
+      [
+        "f67v1",
+        4
+      ],
+      [
+        "f72r3",
+        3
+      ],
+      [
+        "f70v1",
+        2
+      ],
+      [
+        "f72v2",
+        2
+      ],
+      [
+        "f72r2",
+        2
+      ],
+      [
+        "f89r2",
+        2
+      ],
+      [
+        "f100r",
+        1
+      ],
+      [
+        "f68r3",
+        1
+      ],
+      [
+        "f89v1",
+        1
+      ],
+      [
+        "f99v",
+        1
+      ]
+    ]
+  },
+  "internal_cohesion": {
+    "mean_min_eva_lev": 4.065,
+    "eva_lev_le1_pct": 0.0,
+    "eva_lev_le2_pct": 6.45,
+    "mean_min_paleo_lev": 3.839,
+    "paleo_lev_le1_pct": 0.0,
+    "paleo_lev_le2_pct": 6.45
+  },
+  "summary": {
+    "n_clean31": 31,
+    "mean_eva_len_clean31_vs_prose": [
+      7.871,
+      7.258
+    ],
+    "r1_r3_frame_hit_pct_clean31": [
+      87.1,
+      58.06,
+      48.39
+    ],
+    "volvelle108_exact_and_2part_pct": [
+      0.0,
+      32.26
+    ],
+    "dfa104_exact_and_bigram_legality": [
+      0.0,
+      0.7748
+    ],
+    "prose_paleo_bigram_legality_clean31_vs_prose": [
+      0.9871,
+      1.0
+    ],
+    "cross_folio_reused_n": 0,
+    "internal_paleo_lev1_pct": 0.0,
+    "verdict": "PERIPHERAL_LONG_PROSE_GRAMMAR_EXTENSIONS_NOT_SEPARATE_SYSTEM"
+  },
+  "historical_plaintext_words_claimed": 0
+}

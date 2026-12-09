@@ -31921,6 +31921,134 @@ def build_fig371_exp1154_1156(r1154: dict, r1155: dict, r1156: dict) -> str:
     return "\n".join(parts) + "\n"
 
 
+
+def build_fig372_exp1157_1159(r1157: dict, r1158: dict, r1159: dict) -> str:
+    """Fig. 372 (v15.252.0): 3-panel synthesis of Exp1157-Exp1159."""
+    W, H = 980, 410
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+        '<rect width="100%" height="100%" fill="#fafbfc"/>',
+        '<text x="490" y="28" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="15" font-weight="bold" fill="#111827">Fig. 372 (v15.252.0): Clean-31 @L Volvelle/DFA Anatomy, Lag=1 Boundary Anatomy &amp; All-L ZL-IT / Cropped Ink Audit</text>',
+        '<text x="490" y="46" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#4b5563">Exp1157: Clean-31 obeys 98.7% prose Paleo bigrams (0/31 reused) | Exp1158: 100% mid-freq exact lag=1 on clear dots (0% wrap) | Exp1159: 83.2% ZL!=IT collapse &amp; fainter label zones (p=8e-6)</text>',
+    ]
+
+    ax, ay, aw, ah = 20, 62, 300, 326
+    svg.append(f'<rect x="{ax}" y="{ay}" width="{aw}" height="{ah}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{ax+12}" y="{ay+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#1e3a8a">A. Exp1157: Clean-31 @L Survivors</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6b7280">ZL==IT unanimous, 0 alien glyphs (n=31)</text>')
+
+    c31 = r1157['cohorts']['clean_31_survivors']
+    metrics_a = [
+        ('Prose Paleo Bigram %', c31['prose_paleo_mean_bigram_legality'] * 100.0, '#2563eb'),
+        ('R1 Prose Prefix %', c31['r1_prefix_hit_pct'], '#3b82f6'),
+        ('DFA-104 Bigram %', c31['dfa104_mean_bigram_legality'] * 100.0, '#60a5fa'),
+        ('R3 Prose Suffix %', c31['r3_suffix_hit_pct'], '#0284c7'),
+        ('2-Part Volvelle-108 %', c31['volvelle108_2part_pct'], '#f59e0b'),
+        ('1-Part Volvelle / DFA %', c31['volvelle108_exact_pct'], '#ef4444'),
+        ('Cross-Folio Reuse %', 0.0, '#dc2626'),
+    ]
+    bar_x = ax + 135
+    bar_max_w = 122
+    for i, (lbl, val, col) in enumerate(metrics_a):
+        y = ay + 62 + i * 33
+        bw = max(2.0, bar_max_w * (val / 100.0)) if val > 0 else 2.0
+        svg.append(f'<text x="{bar_x-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bar_max_w}" height="16" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bw:.1f}" height="16" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bar_x+bar_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#111827">{val:.1f}%</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+306}" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#1e40af">Verdict: Long prose-grammar tail (0/31 reused,</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+318}" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#1e40af">internal Paleo Lev=1 = 0.0%, @Lc 4.35x p=0.011)</text>')
+
+    bx, by, bw_box, bh = 336, 62, 308, 326
+    svg.append(f'<rect x="{bx}" y="{by}" width="{bw_box}" height="{bh}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{bx+12}" y="{by+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#065f46">B. Exp1158: Lag=1 Repeat by Boundary</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6b7280">Mid-freq Exact z=+6.03 | All Lev=1 z=+9.09</text>')
+
+    sep_all = r1158['boundary_and_position_anatomy']['all_prose_words']['by_separator']
+    sep_mid = r1158['boundary_and_position_anatomy']['mid_freq_5_50']['by_separator']
+    groups_b = [
+        ('Clear Dot (.)', sep_all['DOT']['exact_pct'], sep_all['DOT']['lev1_pct'], sep_mid['DOT']['exact_pct']),
+        ('Comma (,)', sep_all['COMMA']['exact_pct'], sep_all['COMMA']['lev1_pct'], sep_mid['COMMA']['exact_pct']),
+        ('Line Wrap', sep_all['WRAP']['exact_pct'], sep_all['WRAP']['lev1_pct'], sep_mid['WRAP']['exact_pct']),
+    ]
+    y_base = by + 230
+    max_h = 148.0
+    max_val = 6.0
+    svg.append(f'<line x1="{bx+34}" y1="{y_base}" x2="{bx+292}" y2="{y_base}" stroke="#9ca3af" stroke-width="1"/>')
+    for tick in (0, 2, 4, 6):
+        ty = y_base - max_h * (tick / max_val)
+        svg.append(f'<line x1="{bx+34}" y1="{ty:.1f}" x2="{bx+292}" y2="{ty:.1f}" stroke="#e5e7eb" stroke-dasharray="2,2"/>')
+        svg.append(f'<text x="{bx+30}" y="{ty+3:.1f}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#6b7280">{tick}%</text>')
+
+    for idx, (glbl, ex_a, l1_a, ex_m) in enumerate(groups_b):
+        gx = bx + 52 + idx * 82
+        vals = [(ex_a, '#059669'), (ex_m, '#10b981'), (l1_a, '#0284c7')]
+        for j, (v, col) in enumerate(vals):
+            bh_v = max(2.0, max_h * (v / max_val)) if v > 0 else 2.0
+            rx = gx + j * 20
+            ry = y_base - bh_v
+            svg.append(f'<rect x="{rx}" y="{ry:.1f}" width="17" height="{bh_v:.1f}" rx="2" fill="{col}"/>')
+            svg.append(f'<text x="{rx+8.5:.1f}" y="{ry-3:.1f}" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="7.6" font-weight="bold" fill="#111827">{v:.2f}</text>')
+        svg.append(f'<text x="{gx+28}" y="{y_base+14}" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#374151">{glbl}</text>')
+
+    leg_y = by + 260
+    svg.append(f'<rect x="{bx+16}" y="{leg_y}" width="10" height="10" rx="2" fill="#059669"/>')
+    svg.append(f'<text x="{bx+30}" y="{leg_y+9}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#374151">All Exact</text>')
+    svg.append(f'<rect x="{bx+92}" y="{leg_y}" width="10" height="10" rx="2" fill="#10b981"/>')
+    svg.append(f'<text x="{bx+106}" y="{leg_y+9}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#374151">Mid Exact (47/47 dot)</text>')
+    svg.append(f'<rect x="{bx+218}" y="{leg_y}" width="10" height="10" rx="2" fill="#0284c7"/>')
+    svg.append(f'<text x="{bx+232}" y="{leg_y+9}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#374151">All Lev=1</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+294}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#065f46">Within-line vs Wrap OR=5.86 (p&lt;1e-10); Comma</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+307}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#065f46">OR=0.30 (p=0.0002). All 5 scribes &gt;1x (chi2 p=0.73)</text>')
+
+    cx, cy, cw, ch = 660, 62, 300, 326
+    svg.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{cx+12}" y="{cy+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#7c2d12">C. Exp1159: All-L ZL-IT &amp; Label Ink</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#6b7280">835 IT-aligned L-loci | 18 verified mapped folios</text>')
+
+    sc = r1159['part1_all522_zl_it_disagreement']['symmetric_prose_collapse']
+    wf = r1159['part2_cropped_label_zone_150dpi_ink']['within_folio_label_vs_prose_zone']
+
+    svg.append(f'<text x="{cx+12}" y="{cy+58}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#374151">1) ZL != IT Asymmetric Collapse to Prose</text>')
+    c_bars = [
+        ('ZL-Excl -&gt; IT Prose', sc['zl_excl_disagree_it_collapses_pct'], '#ea580c'),
+        ('ZL-Prose -&gt; IT Excl', sc['zl_prose_disagree_it_breaks_to_excl_pct'], '#94a3b8'),
+    ]
+    for i, (lbl, val, col) in enumerate(c_bars):
+        y = cy + 68 + i * 26
+        bw_c = 132.0 * (val / 100.0)
+        svg.append(f'<text x="{cx+118}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{cx+124}" y="{y}" width="132" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{cx+124}" y="{y}" width="{bw_c:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{cx+260}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#111827">{val:.1f}%</text>')
+
+    svg.append(f'<text x="{cx+12}" y="{cy+140}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#374151">2) Cropped Label vs Prose Zone (n=18, masked)</text>')
+    ink_rows = [
+        ('Contrast (p=8e-6)', wf['contrast_p95_p05']['label_zone_mean'], wf['contrast_p95_p05']['prose_zone_mean'], 100.0),
+        ('Darkness (p=0.007)', wf['ink_darkness_below_bg']['label_zone_mean'], wf['ink_darkness_below_bg']['prose_zone_mean'], 100.0),
+        ('Faint Ratio (p=8e-6)', wf['faint_to_strong_ratio']['label_zone_mean'] * 20.0, wf['faint_to_strong_ratio']['prose_zone_mean'] * 20.0, 100.0),
+    ]
+    for i, (lbl, lv, pv, scale) in enumerate(ink_rows):
+        y = cy + 152 + i * 44
+        svg.append(f'<text x="{cx+12}" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#374151">{lbl}</text>')
+        lw_b = min(160.0, 160.0 * (lv / scale))
+        pw_b = min(160.0, 160.0 * (pv / scale))
+        lv_txt = f'{lv/20.0:.2f}x' if 'Faint' in lbl else f'{lv:.1f}'
+        pv_txt = f'{pv/20.0:.2f}x' if 'Faint' in lbl else f'{pv:.1f}'
+        svg.append(f'<rect x="{cx+62}" y="{y+15}" width="{lw_b:.1f}" height="10" rx="2" fill="#f97316"/>')
+        svg.append(f'<text x="{cx+58}" y="{y+23}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#9a3412">Label</text>')
+        svg.append(f'<text x="{cx+66+lw_b:.1f}" y="{y+23}" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#9a3412">{lv_txt}</text>')
+        svg.append(f'<rect x="{cx+62}" y="{y+28}" width="{pw_b:.1f}" height="10" rx="2" fill="#475569"/>')
+        svg.append(f'<text x="{cx+58}" y="{y+36}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8" fill="#334155">Prose</text>')
+        svg.append(f'<text x="{cx+66+pw_b:.1f}" y="{y+36}" font-family="Helvetica,Arial,sans-serif" font-size="8.2" font-weight="bold" fill="#334155">{pv_txt}</text>')
+
+    svg.append(f'<text x="{cx+12}" y="{cy+306}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#7c2d12">Label zones: -37.7 contrast, 4.78x fainter ink</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+318}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#7c2d12">(37 unmapped folios excluded without guessing)</text>')
+
+    svg.append('</svg>')
+    return "\n".join(svg)
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -33066,6 +33194,9 @@ def generate_figures() -> list[Path]:
     r1154 = json.loads((RESULTS_DIR / "exp1154_deep_irreducible_82_transcriber_glyph_and_ink_audit.json").read_text(encoding="utf-8"))
     r1155 = json.loads((RESULTS_DIR / "exp1155_pharma_lc_own_folio_lf_proximity_decomposition.json").read_text(encoding="utf-8"))
     r1156 = json.loads((RESULTS_DIR / "exp1156_within_paragraph_burst_lag_and_15c_cremma_alphita.json").read_text(encoding="utf-8"))
+    r1157 = json.loads((RESULTS_DIR / "exp1157_clean31_prose_independent_labels_volvelle_dfa_and_reuse_audit.json").read_text(encoding="utf-8"))
+    r1158 = json.loads((RESULTS_DIR / "exp1158_lag1_adjacent_repeat_scribes_line_position_and_comma_audit.json").read_text(encoding="utf-8"))
+    r1159 = json.loads((RESULTS_DIR / "exp1159_all522_loci_zl_it_disagreement_map_and_cropped_label_ink_audit.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -33439,6 +33570,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig369_exp1148_1150_lev1_superfamilies_labels_and_herbalB.svg", build_fig369_exp1148_1150(r1148, r1149, r1150)),
         (FIGURES_DIR / "fig370_exp1151_1153_label_compounds_pharma_lc_and_balneo_burst.svg", build_fig370_exp1151_1153(r1151, r1152, r1153)),
         (FIGURES_DIR / "fig371_exp1154_1156_deep82_lc_lf_decomp_and_lag_burst.svg", build_fig371_exp1154_1156(r1154, r1155, r1156)),
+        (FIGURES_DIR / "fig372_exp1157_1159_clean31_lag1_boundaries_and_cropped_ink.svg", build_fig372_exp1157_1159(r1157, r1158, r1159)),
     ]
     written = []
     for path, content in outputs:

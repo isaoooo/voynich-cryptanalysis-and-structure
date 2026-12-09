@@ -1,5 +1,5 @@
 {
-  "version": "15.251.0",
+  "version": "15.252.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1344,6 +1344,12 @@
     "exp1153_balneoQ13_paradedup_p": 0.22677,
     "exp1154_strict_clean_consensus_survivors_n": 31,
     "exp1155_prose_residualized_lc_lf_p": 0.22078,
-    "exp1156_cremma_vs_q20_lag1_z_cremma": -3.915
+    "exp1156_cremma_vs_q20_lag1_z_cremma": -3.915,
+    "exp1157_clean31_prose_paleo_bigram_legality": 0.9871,
+    "exp1157_clean31_cross_folio_reused_n": 0,
+    "exp1158_mid_exact_lag1_z": 6.03,
+    "exp1158_all_within_line_vs_wrap_exact_or": 5.864,
+    "exp1159_zl_excl_disagree_it_collapse_pct": 83.2,
+    "exp1159_within_folio_label_vs_prose_contrast_p": 8e-06
   }
 }

@@ -1,0 +1,709 @@
+{
+  "experiment": "Exp1158",
+  "title": "Lag=1 Adjacent Content-Word Repeat Excess Dissection: Exact vs Lev=1, Davis Scribes H1-H5, Line Position & Comma vs Clear Space",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt"
+    ],
+    "n_paragraphs": 262,
+    "n_prose_tokens": 34054,
+    "n_mid_freq_5_50_types": 771,
+    "exp1156_15c_reference": {
+      "CREMMA_15c_mid_lag1_pct_vs_null_z": [
+        0.36,
+        1.01,
+        -3.915
+      ],
+      "Alphita_15c_mid_lag1_pct_vs_null_z": [
+        1.39,
+        5.9,
+        -4.837
+      ]
+    }
+  },
+  "global_lag1_permutation": {
+    "all_prose_words": {
+      "n_eligible_pairs": 33792,
+      "exact_n": 277,
+      "exact_pct": 0.8197,
+      "exact_null_pct": 0.7082,
+      "exact_ratio": 1.16,
+      "exact_z": 2.545,
+      "exact_p": 0.01099,
+      "lev1_n": 1129,
+      "lev1_pct": 3.341,
+      "lev1_null_pct": 2.5635,
+      "lev1_ratio": 1.3,
+      "lev1_z": 9.091,
+      "lev1_p": 0.001
+    },
+    "mid_freq_5_50": {
+      "n_eligible_pairs": 10352,
+      "exact_n": 47,
+      "exact_pct": 0.454,
+      "exact_null_pct": 0.2,
+      "exact_ratio": 2.27,
+      "exact_z": 6.03,
+      "exact_p": 0.001,
+      "lev1_n": 293,
+      "lev1_pct": 2.8304,
+      "lev1_null_pct": 1.8939,
+      "lev1_ratio": 1.49,
+      "lev1_z": 6.858,
+      "lev1_p": 0.001
+    }
+  },
+  "davis_5_scribes": {
+    "per_scribe": {
+      "H1": {
+        "n_paragraphs": 132,
+        "all_words": {
+          "n_eligible_pairs": 9818,
+          "exact_n": 86,
+          "exact_pct": 0.8759,
+          "exact_null_pct": 0.797,
+          "exact_ratio": 1.1,
+          "exact_z": 0.921,
+          "exact_p": 0.1976,
+          "lev1_n": 367,
+          "lev1_pct": 3.738,
+          "lev1_null_pct": 2.6138,
+          "lev1_ratio": 1.43,
+          "lev1_z": 7.441,
+          "lev1_p": 0.002
+        },
+        "mid_freq_5_50": {
+          "n_eligible_pairs": 3056,
+          "exact_n": 13,
+          "exact_pct": 0.4254,
+          "exact_null_pct": 0.2698,
+          "exact_ratio": 1.58,
+          "exact_z": 1.657,
+          "exact_p": 0.07984,
+          "lev1_n": 106,
+          "lev1_pct": 3.4686,
+          "lev1_null_pct": 2.2137,
+          "lev1_ratio": 1.57,
+          "lev1_z": 5.192,
+          "lev1_p": 0.002
+        }
+      },
+      "H2": {
+        "n_paragraphs": 65,
+        "all_words": {
+          "n_eligible_pairs": 10562,
+          "exact_n": 98,
+          "exact_pct": 0.9279,
+          "exact_null_pct": 0.9078,
+          "exact_ratio": 1.02,
+          "exact_z": 0.219,
+          "exact_p": 0.41517,
+          "lev1_n": 353,
+          "lev1_pct": 3.3422,
+          "lev1_null_pct": 3.0349,
+          "lev1_ratio": 1.1,
+          "lev1_z": 1.905,
+          "lev1_p": 0.03194
+        },
+        "mid_freq_5_50": {
+          "n_eligible_pairs": 3102,
+          "exact_n": 17,
+          "exact_pct": 0.548,
+          "exact_null_pct": 0.1969,
+          "exact_ratio": 2.78,
+          "exact_z": 4.435,
+          "exact_p": 0.002,
+          "lev1_n": 76,
+          "lev1_pct": 2.45,
+          "lev1_null_pct": 2.051,
+          "lev1_ratio": 1.19,
+          "lev1_z": 1.619,
+          "lev1_p": 0.05589
+        }
+      },
+      "H3": {
+        "n_paragraphs": 31,
+        "all_words": {
+          "n_eligible_pairs": 11649,
+          "exact_n": 83,
+          "exact_pct": 0.7125,
+          "exact_null_pct": 0.4981,
+          "exact_ratio": 1.43,
+          "exact_z": 3.46,
+          "exact_p": 0.00399,
+          "lev1_n": 355,
+          "lev1_pct": 3.0475,
+          "lev1_null_pct": 2.2076,
+          "lev1_ratio": 1.38,
+          "lev1_z": 6.278,
+          "lev1_p": 0.002
+        },
+        "mid_freq_5_50": {
+          "n_eligible_pairs": 3618,
+          "exact_n": 13,
+          "exact_pct": 0.3593,
+          "exact_null_pct": 0.1399,
+          "exact_ratio": 2.57,
+          "exact_z": 3.448,
+          "exact_p": 0.00798,
+          "lev1_n": 98,
+          "lev1_pct": 2.7087,
+          "lev1_null_pct": 1.5427,
+          "lev1_ratio": 1.76,
+          "lev1_z": 5.719,
+          "lev1_p": 0.002
+        }
+      },
+      "H4": {
+        "n_paragraphs": 26,
+        "all_words": {
+          "n_eligible_pairs": 474,
+          "exact_n": 3,
+          "exact_pct": 0.6329,
+          "exact_null_pct": 0.5599,
+          "exact_ratio": 1.13,
+          "exact_z": 0.22,
+          "exact_p": 0.501,
+          "lev1_n": 16,
+          "lev1_pct": 3.3755,
+          "lev1_null_pct": 2.1025,
+          "lev1_ratio": 1.61,
+          "lev1_z": 2.178,
+          "lev1_p": 0.03194
+        },
+        "mid_freq_5_50": {
+          "n_eligible_pairs": 145,
+          "exact_n": 1,
+          "exact_pct": 0.6897,
+          "exact_null_pct": 0.2731,
+          "exact_ratio": 2.53,
+          "exact_z": 0.965,
+          "exact_p": 0.32535,
+          "lev1_n": 1,
+          "lev1_pct": 0.6897,
+          "lev1_null_pct": 1.3228,
+          "lev1_ratio": 0.52,
+          "lev1_z": -0.676,
+          "lev1_p": 0.86627
+        }
+      },
+      "H5": {
+        "n_paragraphs": 7,
+        "all_words": {
+          "n_eligible_pairs": 829,
+          "exact_n": 4,
+          "exact_pct": 0.4825,
+          "exact_null_pct": 0.4109,
+          "exact_ratio": 1.17,
+          "exact_z": 0.324,
+          "exact_p": 0.43912,
+          "lev1_n": 22,
+          "lev1_pct": 2.6538,
+          "lev1_null_pct": 1.7793,
+          "lev1_ratio": 1.49,
+          "lev1_z": 1.94,
+          "lev1_p": 0.03992
+        },
+        "mid_freq_5_50": {
+          "n_eligible_pairs": 276,
+          "exact_n": 2,
+          "exact_pct": 0.7246,
+          "exact_null_pct": 0.1522,
+          "exact_ratio": 4.76,
+          "exact_z": 2.392,
+          "exact_p": 0.06587,
+          "lev1_n": 5,
+          "lev1_pct": 1.8116,
+          "lev1_null_pct": 1.6101,
+          "lev1_ratio": 1.13,
+          "lev1_z": 0.272,
+          "lev1_p": 0.42914
+        }
+      }
+    },
+    "heterogeneity_chi2_all_exact": [
+      4.895,
+      0.298257
+    ],
+    "heterogeneity_chi2_mid_exact": [
+      2.016,
+      0.732754
+    ],
+    "n_scribes_z_gt_2_all_exact": 1,
+    "n_scribes_z_gt_2_all_lev1": 3
+  },
+  "boundary_and_position_anatomy": {
+    "all_prose_words": {
+      "by_separator": {
+        "DOT": {
+          "n_pairs": 27500,
+          "exact_n": 264,
+          "exact_pct": 0.96,
+          "lev1_n": 935,
+          "lev1_pct": 3.4
+        },
+        "COMMA": {
+          "n_pairs": 2435,
+          "exact_n": 7,
+          "exact_pct": 0.2875,
+          "lev1_n": 125,
+          "lev1_pct": 5.1335
+        },
+        "WRAP": {
+          "n_pairs": 3857,
+          "exact_n": 6,
+          "exact_pct": 0.1556,
+          "lev1_n": 69,
+          "lev1_pct": 1.789
+        }
+      },
+      "by_line_position": {
+        "LINE_INITIAL_0_1": {
+          "n_pairs": 4090,
+          "exact_n": 14,
+          "exact_pct": 0.3423,
+          "lev1_n": 121,
+          "lev1_pct": 2.9584
+        },
+        "LINE_INTERIOR": {
+          "n_pairs": 21813,
+          "exact_n": 235,
+          "exact_pct": 1.0773,
+          "lev1_n": 846,
+          "lev1_pct": 3.8784
+        },
+        "LINE_FINAL_L2_L1": {
+          "n_pairs": 4032,
+          "exact_n": 22,
+          "exact_pct": 0.5456,
+          "lev1_n": 93,
+          "lev1_pct": 2.3065
+        },
+        "LINE_WRAP": {
+          "n_pairs": 3857,
+          "exact_n": 6,
+          "exact_pct": 0.1556,
+          "lev1_n": 69,
+          "lev1_pct": 1.789
+        }
+      },
+      "by_p0_vs_body": {
+        "P0_FIRST_LINE": {
+          "n_pairs": 2090,
+          "exact_n": 6,
+          "exact_pct": 0.2871,
+          "lev1_n": 41,
+          "lev1_pct": 1.9617
+        },
+        "BODY_LINES": {
+          "n_pairs": 31702,
+          "exact_n": 271,
+          "exact_pct": 0.8548,
+          "lev1_n": 1088,
+          "lev1_pct": 3.432
+        }
+      },
+      "comma_vs_dot_exact_or_p": [
+        0.297,
+        0.000201
+      ],
+      "comma_vs_dot_lev1_or_p": [
+        1.537,
+        2.7e-05
+      ],
+      "within_line_vs_wrap_exact_or_p": [
+        5.864,
+        0.0
+      ],
+      "within_line_vs_wrap_lev1_or_p": [
+        2.015,
+        0.0
+      ],
+      "top15_exact_pairs": [
+        [
+          "chol chol",
+          21
+        ],
+        [
+          "qokeedy qokeedy",
+          19
+        ],
+        [
+          "daiin daiin",
+          12
+        ],
+        [
+          "qokedy qokedy",
+          12
+        ],
+        [
+          "qokeey qokeey",
+          12
+        ],
+        [
+          "shedy shedy",
+          9
+        ],
+        [
+          "chedy chedy",
+          9
+        ],
+        [
+          "ol ol",
+          8
+        ],
+        [
+          "chor chor",
+          7
+        ],
+        [
+          "ar ar",
+          7
+        ],
+        [
+          "shol shol",
+          6
+        ],
+        [
+          "okaiin okaiin",
+          6
+        ],
+        [
+          "qol qol",
+          5
+        ],
+        [
+          "or or",
+          5
+        ],
+        [
+          "okeey okeey",
+          5
+        ]
+      ],
+      "top15_lev1_pairs": [
+        [
+          "o->l",
+          19
+        ],
+        [
+          "ar->al",
+          17
+        ],
+        [
+          "qokedy->qokeedy",
+          15
+        ],
+        [
+          "qokeedy->qokedy",
+          11
+        ],
+        [
+          "okeey->qokeey",
+          9
+        ],
+        [
+          "daiin->dain",
+          9
+        ],
+        [
+          "or->ol",
+          9
+        ],
+        [
+          "okeedy->qokeedy",
+          9
+        ],
+        [
+          "qokeey->qokedy",
+          9
+        ],
+        [
+          "qokeedy->qokeey",
+          9
+        ],
+        [
+          "qokeey->qokeedy",
+          9
+        ],
+        [
+          "chor->chol",
+          8
+        ],
+        [
+          "l->s",
+          8
+        ],
+        [
+          "dar->ar",
+          8
+        ],
+        [
+          "or->ar",
+          8
+        ]
+      ]
+    },
+    "mid_freq_5_50": {
+      "by_separator": {
+        "DOT": {
+          "n_pairs": 8536,
+          "exact_n": 47,
+          "exact_pct": 0.5506,
+          "lev1_n": 232,
+          "lev1_pct": 2.7179
+        },
+        "COMMA": {
+          "n_pairs": 629,
+          "exact_n": 0,
+          "exact_pct": 0.0,
+          "lev1_n": 39,
+          "lev1_pct": 6.2003
+        },
+        "WRAP": {
+          "n_pairs": 1187,
+          "exact_n": 0,
+          "exact_pct": 0.0,
+          "lev1_n": 22,
+          "lev1_pct": 1.8534
+        }
+      },
+      "by_line_position": {
+        "LINE_INITIAL_0_1": {
+          "n_pairs": 1399,
+          "exact_n": 3,
+          "exact_pct": 0.2144,
+          "lev1_n": 49,
+          "lev1_pct": 3.5025
+        },
+        "LINE_INTERIOR": {
+          "n_pairs": 6604,
+          "exact_n": 40,
+          "exact_pct": 0.6057,
+          "lev1_n": 203,
+          "lev1_pct": 3.0739
+        },
+        "LINE_FINAL_L2_L1": {
+          "n_pairs": 1162,
+          "exact_n": 4,
+          "exact_pct": 0.3442,
+          "lev1_n": 19,
+          "lev1_pct": 1.6351
+        },
+        "LINE_WRAP": {
+          "n_pairs": 1187,
+          "exact_n": 0,
+          "exact_pct": 0.0,
+          "lev1_n": 22,
+          "lev1_pct": 1.8534
+        }
+      },
+      "by_p0_vs_body": {
+        "P0_FIRST_LINE": {
+          "n_pairs": 559,
+          "exact_n": 2,
+          "exact_pct": 0.3578,
+          "lev1_n": 17,
+          "lev1_pct": 3.0411
+        },
+        "BODY_LINES": {
+          "n_pairs": 9793,
+          "exact_n": 45,
+          "exact_pct": 0.4595,
+          "lev1_n": 276,
+          "lev1_pct": 2.8183
+        }
+      },
+      "comma_vs_dot_exact_or_p": [
+        0.0,
+        0.0748
+      ],
+      "comma_vs_dot_lev1_or_p": [
+        2.366,
+        8e-06
+      ],
+      "within_line_vs_wrap_exact_or_p": [
+        Infinity,
+        0.005075
+      ],
+      "within_line_vs_wrap_lev1_or_p": [
+        1.614,
+        0.031889
+      ],
+      "top15_exact_pairs": [
+        [
+          "cthar cthar",
+          2
+        ],
+        [
+          "ckhey ckhey",
+          2
+        ],
+        [
+          "qokchdy qokchdy",
+          2
+        ],
+        [
+          "qopchedy qopchedy",
+          2
+        ],
+        [
+          "ytaiin ytaiin",
+          2
+        ],
+        [
+          "keey keey",
+          1
+        ],
+        [
+          "chaiin chaiin",
+          1
+        ],
+        [
+          "kchy kchy",
+          1
+        ],
+        [
+          "eedy eedy",
+          1
+        ],
+        [
+          "otchor otchor",
+          1
+        ],
+        [
+          "yty yty",
+          1
+        ],
+        [
+          "choky choky",
+          1
+        ],
+        [
+          "ykeol ykeol",
+          1
+        ],
+        [
+          "qotol qotol",
+          1
+        ],
+        [
+          "sheky sheky",
+          1
+        ]
+      ],
+      "top15_lev1_pairs": [
+        [
+          "ykeey->okeey",
+          4
+        ],
+        [
+          "sh->s",
+          3
+        ],
+        [
+          "chaiin->shaiin",
+          3
+        ],
+        [
+          "kchol->chol",
+          3
+        ],
+        [
+          "tar->ar",
+          3
+        ],
+        [
+          "cthey->chey",
+          2
+        ],
+        [
+          "dchol->chol",
+          2
+        ],
+        [
+          "ychor->chor",
+          2
+        ],
+        [
+          "ky->ty",
+          2
+        ],
+        [
+          "d->y",
+          2
+        ],
+        [
+          "d->s",
+          2
+        ],
+        [
+          "ty->dy",
+          2
+        ],
+        [
+          "daly->dal",
+          2
+        ],
+        [
+          "ychol->chol",
+          2
+        ],
+        [
+          "otchy->tchy",
+          2
+        ]
+      ]
+    }
+  },
+  "summary": {
+    "all_words_exact_pct_vs_null_z": [
+      0.8197,
+      0.7082,
+      2.545,
+      0.01099
+    ],
+    "all_words_lev1_pct_vs_null_z": [
+      3.341,
+      2.5635,
+      9.091,
+      0.001
+    ],
+    "mid_5_50_exact_pct_vs_null_z": [
+      0.454,
+      0.2,
+      6.03,
+      0.001
+    ],
+    "mid_5_50_lev1_pct_vs_null_z": [
+      2.8304,
+      1.8939,
+      6.858,
+      0.001
+    ],
+    "n_scribes_z_gt_2_exact_and_lev1": [
+      1,
+      3
+    ],
+    "all_dot_vs_comma_vs_wrap_exact_pct": [
+      0.96,
+      0.2875,
+      0.1556
+    ],
+    "all_dot_vs_comma_vs_wrap_lev1_pct": [
+      3.4,
+      5.1335,
+      1.789
+    ],
+    "comma_vs_dot_exact_or_p": [
+      0.297,
+      0.000201
+    ],
+    "within_line_vs_wrap_exact_or_p": [
+      5.864,
+      0.0
+    ],
+    "verdict": "SCRIBE_AND_LINE_POSITION_STRUCTURED_LAG1_REPEAT_EXCESS"
+  },
+  "historical_plaintext_words_claimed": 0
+}
