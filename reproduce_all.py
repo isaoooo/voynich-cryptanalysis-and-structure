@@ -1145,6 +1145,9 @@ from exp1126_cremma_abbrev_positional_qap_and_alphita_twolayer_hybrid import run
 from exp1127_cremma_single_ms_and_external_ciphers_tironian_smiles_alfonsine import run_exp1127
 from exp1128_trithemius_one_word_per_char_steganography_attack import run_exp1128
 from exp1129_euro_syllable_split_and_dfa104_decompiled_blueprint import run_exp1129
+from exp1130_positional_numeral_and_apothecary_code_dfa_fp8 import run_exp1130
+from exp1131_f116v_oror_sheey_paradigm_and_zodiac_crib import run_exp1131
+from exp1132_15c_pen_and_paper_dfa104_reverse_engineering import run_exp1132
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2301,6 +2304,9 @@ def main():
     r1127 = run_exp1127()
     r1128 = run_exp1128()
     r1129 = run_exp1129()
+    r1130 = run_exp1130()
+    r1131 = run_exp1131()
+    r1132 = run_exp1132()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3640,6 +3646,9 @@ def main():
             "exp1127_external_fp8_passers_count": r1127["summary"]["external_fp8_passers_count"],
             "exp1128_posctrl_latin_char_acc_pct": r1128["summary"]["posctrl_latin_char_acc_pct"],
             "exp1129_q20_dfa104_forbidden_bigram_pct": r1129["summary"]["q20_dfa104_forbidden_bigram_pct"],
+            "exp1130_numeral_codes_joint_dfa_fp8_passers": r1130["summary_counts"]["joint_dfa_and_fp8_passers"],
+            "exp1131_zodiac_4slot_crib_pooled_or": r1131["part3_zodiac_lz_crib_summary"]["pooled_4slot_odds_ratio"],
+            "exp1132_pen_paper_v4_best_10gate_score": max(x["total_10"] for x in r1132["v4_5seed_stability"]),
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

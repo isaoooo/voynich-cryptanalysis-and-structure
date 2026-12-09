@@ -1,5 +1,5 @@
 {
-  "version": "15.242.0",
+  "version": "15.243.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1317,6 +1317,9 @@
     "exp1127_external_fp8_passers_count": 0,
     "exp1128_posctrl_latin_char_acc_pct": 40.39,
     "exp1129_q20_dfa104_forbidden_bigram_pct": 78.93,
+    "exp1130_numeral_codes_joint_dfa_fp8_passers": 0,
+    "exp1131_zodiac_4slot_crib_pooled_or": 31.519,
+    "exp1132_pen_paper_v4_best_10gate_score": 8,
     "audit_positive_claims_surviving_bh_fdr_005": 1331
   }
 }

@@ -30856,6 +30856,127 @@ def build_fig362_exp1127_1129(r1127: dict, r1128: dict, r1129: dict) -> str:
     return (FIGURES_DIR / "fig362_exp1127_1129_external_ciphers_trithemius_syllable_and_dfa104.svg").read_text(encoding="utf-8")
 
 
+
+def build_fig363_exp1130_1132(r1130: dict, r1131: dict, r1132: dict) -> str:
+    """Fig. 363: v15.243.0 — 3-Direction Showdown: Numerals/Apothecary (Exp1130), f116v/Zodiac Crib (Exp1131) & 15c Pen-and-Paper DFA-104 (Exp1132)."""
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500">',
+        '<rect x="0" y="0" width="920" height="500" fill="#ffffff"/>',
+        '<text x="460" y="24" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="bold" fill="#111827">Fig. 363 (Exp1130-1132, v15.243.0): Numeral Codes, f116v/Zodiac Crib &amp; 15c Pen-and-Paper DFA-104</text>',
+    ]
+
+    # --- Panel A (Left): Exp1130 Minimal DFA |Q| & Forbidden Bigram % ---
+    parts.append('<rect x="14" y="38" width="292" height="448" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>')
+    parts.append('<text x="160" y="57" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#0f172a">A. Exp1130: Numerals &amp; Apothecary vs MS 408</text>')
+    parts.append('<text x="160" y="72" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#475569">All 11 non-ling codes: |Q|=60-119, 0/11 Two-Tier</text>')
+
+    sys_map = {r["system"]: r for r in r1130["systems"]}
+    panel_a_rows = [
+        ("MS408 Paleo1G", sys_map["MS408_Q20_Paleo1G"], "#1d4ed8"),
+        ("A2 Roman Add", sys_map["A2_Roman_MedievalAdditive_Zipf"], "#94a3b8"),
+        ("B2 Apoth Broad", sys_map["B2_Apothecary_15c_BroadCompound"], "#d97706"),
+        ("C1 Base60 Slot", sys_map["C1_Base60_SlotDistinct_Zipf"], "#0d9488"),
+        ("C3 Base12 Slot", sys_map["C3_Base12_SlotDistinct_Zipf"], "#0d9488"),
+        ("D1 Hyb Core+Tl", sys_map["D1_Hybrid_PosCore_FreeTail_Zipf"], "#7c3aed"),
+        ("D2 Hyb Alfons.", sys_map["D2_Hybrid_PosCore_FreeTail_Alfonsine"], "#7c3aed"),
+    ]
+    y0 = 98
+    parts.append('<text x="24" y="88" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#334155">System</text>')
+    parts.append('<text x="142" y="88" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#334155">|Q| / Forb%</text>')
+    parts.append('<text x="234" y="88" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#334155">h2 / FP8/TT</text>')
+    for idx, (lbl, row, col) in enumerate(panel_a_rows):
+        yy = y0 + idx * 48
+        bw = max(8.0, min(92.0, (row["min_dfa_states"] / 130.0) * 84.0))
+        parts.append(f'<text x="24" y="{yy + 10}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" font-weight="bold" fill="#1e293b">{lbl}</text>')
+        parts.append(f'<rect x="24" y="{yy + 16}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{28 + bw:.1f}" y="{yy + 24}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#0f172a">|Q|={row["min_dfa_states"]} ({row["forbidden_bigram_pct"]:.0f}%)</text>')
+        fp8_s = "P" if row["passes_fp8"] else "F"
+        tt_s = "P" if row["passes_twotier"] else "F"
+        parts.append(f'<text x="226" y="{yy + 10}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#334155">h2={row["h2_overall"]:.2f}</text>')
+        parts.append(f'<text x="226" y="{yy + 24}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#475569">FP8:{fp8_s} TT:{tt_s}</text>')
+
+    parts.append('<rect x="22" y="438" width="276" height="40" rx="4" fill="#eff6ff" stroke="#93c5fd"/>')
+    parts.append('<text x="160" y="454" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#1e40af">Verdict: Slot DAG matches |Q| &amp; Forb% (85-86%),</text>')
+    parts.append('<text x="160" y="469" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#1e3a8a">but 0/11 pass Two-Tier &amp; 0/11 pass DFA+FP8.</text>')
+
+    # --- Panel B (Center): Exp1131 f116v Paradigm & Zodiac @Lz Crib ---
+    parts.append('<rect x="314" y="38" width="292" height="448" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>')
+    parts.append('<text x="460" y="57" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#0f172a">B. Exp1131: f116v Paradigm &amp; Zodiac Crib</text>')
+    parts.append('<text x="460" y="72" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#475569">oror.sheey &lt;valsch vbren so nim gaf mich o&gt;</text>')
+
+    op = r1131["part1_oror_paradigm"]
+    sp = r1131["part1_sheey_paradigm"]
+    parts.append('<rect x="324" y="82" width="272" height="82" rx="4" fill="#fef3c7" stroke="#f59e0b"/>')
+    parts.append(f'<text x="332" y="98" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#92400e">oror: f={op["prose_freq"]} ({op["freq_per_10k_prose"]}/10k), H={op["section_dispersion_norm_H"]:.2f}, 80% L_final</text>')
+    parts.append(f'<text x="332" y="114" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#78350f">Full cos={op["mean_top10_ctx_cosine_full"]:.3f}: am, ary, okam, oly, dam</text>')
+    parts.append(f'<text x="332" y="129" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#78350f">Lex cos={op["mean_top10_ctx_cosine_lex"]:.3f} | Role: Rare Noun / Closing Tag</text>')
+    parts.append('<text x="332" y="144" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#92400e">Matches UD_DE/LAT Rare NOUN (0.5-0.8/10k, H=0.3)</text>')
+    parts.append('<text x="332" y="158" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#78350f">Co-occurs with sheey in f112v.10 (sheey okchedy oror)</text>')
+
+    parts.append('<rect x="324" y="172" width="272" height="74" rx="4" fill="#dbeafe" stroke="#3b82f6"/>')
+    parts.append(f'<text x="332" y="188" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#1e40af">sheey: f={sp["prose_freq"]} ({sp["freq_per_10k_prose"]}/10k), H={sp["section_dispersion_norm_H"]:.2f}, 95% L_mid</text>')
+    parts.append(f'<text x="332" y="204" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#1e3a8a">Lex cos={sp["mean_top10_ctx_cosine_lex"]:.3f}: chedy, shedy, shey, cheey, chey</text>')
+    parts.append('<text x="332" y="219" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#1e3a8a">Role: High-Freq Core Verb / Currier B Operator</text>')
+    parts.append('<text x="332" y="234" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#1d4ed8">Matches UD_DE/LAT HighFreq VERB/FUNC (H=0.87-0.93)</text>')
+
+    z = r1131["part3_zodiac_lz_crib_summary"]
+    parts.append(f'<text x="460" y="266" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="bold" fill="#0f172a">Zodiac @Lz 4-Slot V:a&lt;-&gt;V:e Crib (11 frames, OR={z["pooled_4slot_odds_ratio"]:.1f})</text>')
+    parts.append('<text x="460" y="280" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#475569">8/11 canonical, 7/11 pure disjoint; 4-slot V:e share in prose:</text>')
+    tr_secs = [
+        ("Stars Q20 (CurB)", z["prose_transfer_across_sections"]["Stars_Q20"], "#2563eb"),
+        ("Herbal B (CurB)", z["prose_transfer_across_sections"]["Herbal_B"], "#3b82f6"),
+        ("Balneo Q13 (CurB)", z["prose_transfer_across_sections"]["Balneo_Q13"], "#0284c7"),
+        ("Herbal A (CurA)", z["prose_transfer_across_sections"]["Herbal_A"], "#dc2626"),
+    ]
+    for idx, (sn, td, col) in enumerate(tr_secs):
+        yy = 296 + idx * 34
+        bw = max(4.0, (td["frame_e_share_pct"] / 100.0) * 145.0)
+        parts.append(f'<text x="326" y="{yy + 11}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#1e293b">{sn}</text>')
+        parts.append(f'<rect x="424" y="{yy + 2}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{428 + bw:.1f}" y="{yy + 11}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#0f172a">{td["frame_e_share_pct"]:.1f}% (a={td["frame_4slot_a"]},e={td["frame_4slot_e"]})</text>')
+
+    parts.append('<rect x="324" y="438" width="272" height="40" rx="4" fill="#ecfdf5" stroke="#6ee7b7"/>')
+    parts.append('<text x="460" y="454" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#065f46">Currier B prose preserves 50-57% Winter-e share;</text>')
+    parts.append('<text x="460" y="469" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#064e3b">Herbal A stays 0.0% e (7a/0e). Dossier JSON saved.</text>')
+
+    # --- Panel C (Right): Exp1132 15c Pen-and-Paper DFA-104 10-Gate Scorecard ---
+    parts.append('<rect x="614" y="38" width="292" height="448" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>')
+    parts.append('<text x="760" y="57" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#0f172a">C. Exp1132: 15c Pen-and-Paper 10-Gate</text>')
+    parts.append('<text x="760" y="72" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#475569">2-Sheet Zero-Plaintext Chart (158 entries, 8b mem)</text>')
+
+    m_map = {m["model"]: m for m in r1132["scorecard_models"]}
+    panel_c_rows = [
+        ("MS408 Q20 Real", m_map["MS408_Q20_Real"], "#1d4ed8", "10/10"),
+        ("V1 Pure Chart (1sh)", m_map["V1_PureChartOnly"], "#94a3b8", f'{m_map["V1_PureChartOnly"]["total_score_out_of_10"]}/10'),
+        ("V2 +Seam+Bif (1sh)", m_map["V2_ChartPlusLineMemAndBifolium"], "#64748b", f'{m_map["V2_ChartPlusLineMemAndBifolium"]["total_score_out_of_10"]}/10'),
+        ("V3 Uncal 2-Sheet", m_map["V3_Uncalibrated2Sheet_PenAndPaper"], "#d97706", f'{m_map["V3_Uncalibrated2Sheet_PenAndPaper"]["total_score_out_of_10"]}/10'),
+        ("V4 Calib 2-Sheet", m_map["V4_Calibrated2Sheet_DFA104_PenAndPaper"], "#059669", f'{m_map["V4_Calibrated2Sheet_DFA104_PenAndPaper"]["total_score_out_of_10"]}/10 (max 8)'),
+    ]
+    for idx, (lbl, m, col, sc_txt) in enumerate(panel_c_rows):
+        yy = 92 + idx * 54
+        bw = (m["total_score_out_of_10"] / 10.0) * 180.0
+        parts.append(f'<text x="624" y="{yy + 10}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" font-weight="bold" fill="#1e293b">{lbl}</text>')
+        parts.append(f'<text x="896" y="{yy + 10}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="9.2" font-weight="bold" fill="{col}">{sc_txt}</text>')
+        parts.append(f'<rect x="624" y="{yy + 15}" width="180" height="10" rx="2" fill="#e2e8f0"/>')
+        parts.append(f'<rect x="624" y="{yy + 15}" width="{bw:.1f}" height="10" rx="2" fill="{col}"/>')
+        dfa = m["dfa104_metrics"]
+        fp8 = m["fp8_metrics"]
+        parts.append(f'<text x="624" y="{yy + 37}" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#475569">7FP:{m["gates_1_to_7_score"]}/7 |Q|={dfa["paleo_min_dfa_states"]} forb={dfa["forbidden_bigram_pct"]:.0f}% h2={fp8["h2"]:.2f} b={fp8["heaps_beta"]:.2f}</text>')
+
+    parts.append('<rect x="624" y="366" width="272" height="64" rx="4" fill="#fef2f2" stroke="#fca5a5"/>')
+    parts.append('<text x="760" y="382" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#991b1b">Two Exact Walls Remaining (V4: 6-8/10, 0/5 10/10):</text>')
+    parts.append('<text x="632" y="398" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#7f1d1d">1. Finite-chart Heaps saturation: b=0.716-0.745 &lt; 0.75</text>')
+    parts.append('<text x="632" y="413" font-family="Helvetica,Arial,sans-serif" font-size="8.6" fill="#7f1d1d">2. Affix-only AR(1) drift: FP1 afZ=-0.04 vs 1.74</text>')
+    parts.append('<text x="632" y="425" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#991b1b">   (Yet V4 hits DFA-104 |Q|=100-112 &amp; TT 5/5 seeds!)</text>')
+
+    parts.append('<rect x="624" y="438" width="272" height="40" rx="4" fill="#eff6ff" stroke="#93c5fd"/>')
+    parts.append('<text x="760" y="454" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#1e40af">Chart Load: 2 sheets, 158 entries, 44 states,</text>')
+    parts.append('<text x="760" y="469" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#1e3a8a">961.9 spec bits, 8.0 active working-memory bits.</text>')
+
+    parts.append('</svg>')
+    return "\n".join(parts)
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31974,6 +32095,9 @@ def generate_figures() -> list[Path]:
     r1127 = json.loads((RESULTS_DIR / "exp1127_cremma_single_ms_and_external_ciphers_tironian_smiles_alfonsine.json").read_text(encoding="utf-8"))
     r1128 = json.loads((RESULTS_DIR / "exp1128_trithemius_one_word_per_char_steganography_attack.json").read_text(encoding="utf-8"))
     r1129 = json.loads((RESULTS_DIR / "exp1129_euro_syllable_split_and_dfa104_decompiled_blueprint.json").read_text(encoding="utf-8"))
+    r1130 = json.loads((RESULTS_DIR / "exp1130_positional_numeral_and_apothecary_code_dfa_fp8.json").read_text(encoding="utf-8"))
+    r1131 = json.loads((RESULTS_DIR / "exp1131_f116v_oror_sheey_paradigm_and_zodiac_crib.json").read_text(encoding="utf-8"))
+    r1132 = json.loads((RESULTS_DIR / "exp1132_15c_pen_and_paper_dfa104_reverse_engineering.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -32338,6 +32462,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig360_exp1121_1123_paleo_dfa_nonling_and_twolayer_final_showdown.svg", build_fig360_exp1121_1123(r1121, r1122, r1123)),
         (FIGURES_DIR / "fig361_exp1124_1126_external_15c_cremma_alphita_abc_qap_and_hybrid.svg", build_fig361_exp1124_1126(r1124, r1125, r1126)),
         (FIGURES_DIR / "fig362_exp1127_1129_external_ciphers_trithemius_syllable_and_dfa104.svg", build_fig362_exp1127_1129(r1127, r1128, r1129)),
+        (FIGURES_DIR / "fig363_exp1130_1132_numerals_f116v_zodiac_and_pen_paper_dfa104.svg", build_fig363_exp1130_1132(r1130, r1131, r1132)),
     ]
     written = []
     for path, content in outputs:

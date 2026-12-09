@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1129,
+  "n_experiments_indexed": 1132,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31501,6 +31501,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Decompiled Minimal DFA (|Q|=104) Blueprint of MS 408 Q20 Paleo 1-Glyph Core & Cross-Section Skeleton",
       "headline": "Exp1129 (v15.242.0, Phase 4 Batch 2 — Track B Breakthroughs 2 & 3) Part 1 (Breakthrough 2 — \"Space = Syllable Boundary\" European Language Syllabification Showdown)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1130,
+      "exp_id": "Exp1130",
+      "script": "src/exp1130_positional_numeral_and_apothecary_code_dfa_fp8.py",
+      "result_json": "results/exp1130_positional_numeral_and_apothecary_code_dfa_fp8.json",
+      "figure": "Fig. 363",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Positional/Additive Numeral Systems & 15c Medieval Apothecary Weight Codes vs MS 408 on Minimal DFA, Forbidden Bigrams & FP8/Two-Tier",
+      "headline": "Exp1130 (v15.243.0, Phase 4 Batch 3 — Route 1: Positional/Additive Numeral & Medieval Apothecary Code Showdown) Tests whether MS 408's unidirectional Minimal DFA (|Q|=104, 78.93% forbidden glyph bigrams,",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1131,
+      "exp_id": "Exp1131",
+      "script": "src/exp1131_f116v_oror_sheey_paradigm_and_zodiac_crib.py",
+      "result_json": "results/exp1131_f116v_and_zodiac_crib_dossier.json",
+      "figure": "Fig. 363",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "MS 408 External-Contact (f116v oror/sheey) & Zodiac @Lz 4-Slot Minimal-Pair Crib Dossier",
+      "headline": "Exp1131 (v15.243.0, Phase 4 Batch 3 — Route 2: f116v [oror / sheey] Distributional Paradigm & Zodiac @Lz Crib Dossier) Avoids simple frequency/position re-aggregation (Exp274/288/326/371/895) and performs 3 genuinely novel analyses",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1132,
+      "exp_id": "Exp1132",
+      "script": "src/exp1132_15c_pen_and_paper_dfa104_reverse_engineering.py",
+      "result_json": "results/exp1132_15c_pen_and_paper_dfa104_reverse_engineering.json",
+      "figure": "Fig. 363",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "15th-Century Pen-and-Paper Reverse-Engineering of DFA-104 (Zero Plaintext) on Full 10-Gate Unified Scorecard (7FP + FP8 + Two-Tier + DFA-104)",
+      "headline": "Exp1132 (v15.243.0, Phase 4 Batch 3 — Route 3: 15th-Century \"Pen-and-Paper\" Reverse-Engineering of DFA-104 & Full 10-Gate Scorecard) Uses the decompiled Q20 Paleo Minimal DFA blueprint (|Q|=104, 78.93% forbidden bigrams, 5 bottlenecks)",
       "fdr_tests": []
     }
   ]
