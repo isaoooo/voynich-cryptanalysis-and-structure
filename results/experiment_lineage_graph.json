@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1174,
-  "n_edges": 1774,
+  "n_nodes": 1177,
+  "n_edges": 1778,
   "status_counts": {
     "refuted": 48,
-    "supported": 1022,
+    "supported": 1025,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1384,
+    "derived_from": 1388,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -40118,7 +40118,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1177",
+          "exp_num": 1177,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1173",
@@ -40146,7 +40152,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1175",
+          "exp_num": 1175,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1177",
+          "exp_num": 1177,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1174",
@@ -40166,6 +40183,89 @@
         {
           "exp_id": "Exp1170",
           "exp_num": 1170,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1176",
+          "exp_num": 1176,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1175",
+      "exp_num": 1175,
+      "title": "Scribe H2 (Balneo Q13 vs Herbal B) Outlier & Line-Wrap Reset Dissection",
+      "headline": "Exp1175 (v15.258.0): Scribe H2 (Balneo Q13 vs Herbal B) Outlier & Reset Dissection. In Exp1173, Scribe H2 was isolated from H1 (dist=1.300, 5/7) and H3 (dist=1.630, 5/7)",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 378",
+      "script": "src/exp1175_scribe_h2_balneo_q13_outlier_and_reset_dissection.py",
+      "parents": [
+        {
+          "exp_id": "Exp1173",
+          "exp_num": 1173,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1176",
+      "exp_num": 1176,
+      "title": "Clause/Separator-Boundary & Paragraph-Position Audit of d-Prefix-Drop Shortening",
+      "headline": "Exp1176 (v15.258.0): Clause/Separator-Boundary & Paragraph-Position Audit of d-Prefix-Drop Shortening (dar->ar, dol->ol, shedy->shey).",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 378",
+      "script": "src/exp1176_d_prefix_drop_clause_boundary_and_paragraph_position_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1174",
+          "exp_num": 1174,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1177",
+      "exp_num": 1177,
+      "title": "Single-Pass Zero-Tuning External Holdout Audit of C4+DialectSplit on BENCHMARK.md 19-Gate & FP8",
+      "headline": "Exp1177 (v15.258.0): Single-Pass, Zero-Tuning External Holdout Audit of C4+DialectSplit on BENCHMARK.md (19-Gate + 14D Mahalanobis + 6D) & FP8 + Minimal DFA.",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 378",
+      "script": "src/exp1177_c4_dialect_split_19gate_and_fp8_holdout_diagnostic.py",
+      "parents": [
+        {
+          "exp_id": "Exp1172",
+          "exp_num": 1172,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1173",
+          "exp_num": 1173,
           "relation": "derived_from"
         }
       ],
@@ -56137,6 +56237,42 @@
       "target_num": 1173,
       "relation": "derived_from",
       "note": "Cited in Exp1173 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1172",
+      "target": "Exp1177",
+      "source_num": 1172,
+      "target_num": 1177,
+      "relation": "derived_from",
+      "note": "Cited in Exp1177 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1173",
+      "target": "Exp1175",
+      "source_num": 1173,
+      "target_num": 1175,
+      "relation": "derived_from",
+      "note": "Cited in Exp1175 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1173",
+      "target": "Exp1177",
+      "source_num": 1173,
+      "target_num": 1177,
+      "relation": "derived_from",
+      "note": "Cited in Exp1177 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1174",
+      "target": "Exp1176",
+      "source_num": 1174,
+      "target_num": 1176,
+      "relation": "derived_from",
+      "note": "Cited in Exp1176 docstring",
       "evidence_source": "docstring"
     }
   ]

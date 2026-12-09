@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 410" width="980" height="410">
+<rect width="100%" height="100%" fill="#fafbfc"/>
+<text x="490" y="28" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14.5" font-weight="bold" fill="#111827">Fig. 378 (v15.258.0): Scribe H2 Balneo Dissection, d- Drop Position &amp; 19-Gate Holdout</text>
+<text x="490" y="46" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.0" fill="#4b5563">Exp1175: H2 Q13 vs Herbal B split | Exp1176: d- drop 0/0 in P0, 100% at W0 | Exp1177: C4+DialectSplit 10/19 gates (9 walls)</text>
+<rect x="20" y="62" width="304" height="326" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<text x="32" y="84" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#1e3a8a">A. Exp1175: H2 Section Dissection</text>
+<text x="32" y="99" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">7D dist &amp; qok/sh/ch burstiness across cohorts</text>
+<text x="132" y="130" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Q13 qok/sh/ch</text>
+<rect x="138" y="118" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="138" y="118" width="50.2" height="15" rx="3" fill="#dc2626"/>
+<text x="271" y="130" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">39.2%</text>
+<text x="132" y="163" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">HerbalB qok/sh</text>
+<rect x="138" y="151" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="138" y="151" width="35.8" height="15" rx="3" fill="#2563eb"/>
+<text x="271" y="163" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">27.9%</text>
+<text x="132" y="196" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Q13 dRing=1%</text>
+<rect x="138" y="184" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="138" y="184" width="80.9" height="15" rx="3" fill="#ea580c"/>
+<text x="271" y="196" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">63.2%</text>
+<text x="132" y="229" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">H2_All dRing=1%</text>
+<rect x="138" y="217" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="138" y="217" width="123.8" height="15" rx="3" fill="#7c3aed"/>
+<text x="271" y="229" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">96.7%</text>
+<text x="132" y="262" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Base 7D (4/7)</text>
+<rect x="138" y="250" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="138" y="250" width="74.1" height="15" rx="3" fill="#64748b"/>
+<text x="271" y="262" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">1.74</text>
+<text x="132" y="295" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Q13 Split (5/7)</text>
+<rect x="138" y="283" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="138" y="283" width="88.3" height="15" rx="3" fill="#059669"/>
+<text x="271" y="295" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">2.07</text>
+<text x="132" y="328" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Pool Split (5/7)</text>
+<rect x="138" y="316" width="128" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="138" y="316" width="88.9" height="15" rx="3" fill="#10b981"/>
+<text x="271" y="328" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">2.08</text>
+<text x="32" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#065f46">Section split hits 5/7 (up from 4/7); Q13 wrap OR=2.05</text>
+<text x="32" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#1e40af">Pooling inflates H2_All dRing=1 (96.7 vs 63.2/57.0%)</text>
+<rect x="338" y="62" width="304" height="326" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<text x="350" y="84" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#065f46">B. Exp1176: d- Drop Slot Audit</text>
+<text x="350" y="99" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">d- -&gt; bare-stem share (%) by para &amp; line position</text>
+<text x="450" y="130" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">ZL All (23:7)</text>
+<rect x="456" y="118" width="124" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="456" y="118" width="95.1" height="15" rx="3" fill="#2563eb"/>
+<text x="585" y="130" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">76.7%</text>
+<text x="450" y="163" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">P0 Header (0:0)</text>
+<rect x="456" y="151" width="124" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="456" y="151" width="2.0" height="15" rx="3" fill="#94a3b8"/>
+<text x="585" y="163" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">0/0</text>
+<text x="450" y="196" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Non-P0 (23:7)</text>
+<rect x="456" y="184" width="124" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="456" y="184" width="95.1" height="15" rx="3" fill="#059669"/>
+<text x="585" y="196" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">76.7%</text>
+<text x="450" y="229" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">ZL W0 Init (7:0)</text>
+<rect x="456" y="217" width="124" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="456" y="217" width="124.0" height="15" rx="3" fill="#dc2626"/>
+<text x="585" y="229" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">100.0%</text>
+<text x="450" y="262" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">IT2a W0 (6:0)</text>
+<rect x="456" y="250" width="124" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="456" y="250" width="124.0" height="15" rx="3" fill="#ea580c"/>
+<text x="585" y="262" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">100.0%</text>
+<text x="450" y="295" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">ZL Interior (15:7)</text>
+<rect x="456" y="283" width="124" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="456" y="283" width="84.5" height="15" rx="3" fill="#64748b"/>
+<text x="585" y="295" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">68.2%</text>
+<text x="450" y="328" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">ZL DOT (21:7)</text>
+<rect x="456" y="316" width="124" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="456" y="316" width="93.0" height="15" rx="3" fill="#10b981"/>
+<text x="585" y="328" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">75.0%</text>
+<text x="350" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#b91c1c">Zero d- drop in P0; W0 100% in ZL (7:0) &amp; IT2a (6:0)</text>
+<text x="350" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#1e40af">Mean rel_pos: drop=0.393 vs add=0.498</text>
+<rect x="656" y="62" width="304" height="326" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+<text x="668" y="84" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#7c2d12">C. Exp1177: 19-Gate &amp; FP8 Holdout</text>
+<text x="668" y="99" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Zero-tuning holdout (seed=1177): MS408 vs C4+Split</text>
+<text x="768" y="130" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">MS408 Gates</text>
+<rect x="774" y="118" width="120" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="774" y="118" width="120.0" height="15" rx="3" fill="#059669"/>
+<text x="899" y="130" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">19/19</text>
+<text x="768" y="163" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">C4+Split Gates</text>
+<rect x="774" y="151" width="120" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="774" y="151" width="63.2" height="15" rx="3" fill="#d97706"/>
+<text x="899" y="163" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">10/19</text>
+<text x="768" y="196" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">MS408 Hapax%</text>
+<rect x="774" y="184" width="120" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="774" y="184" width="81.6" height="15" rx="3" fill="#2563eb"/>
+<text x="899" y="196" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">68.0%</text>
+<text x="768" y="229" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">C4+Split Hapax%</text>
+<rect x="774" y="217" width="120" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="774" y="217" width="47.4" height="15" rx="3" fill="#dc2626"/>
+<text x="899" y="229" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">39.5%</text>
+<text x="768" y="262" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">MS408 Heaps b</text>
+<rect x="774" y="250" width="120" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="774" y="250" width="86.4" height="15" rx="3" fill="#2563eb"/>
+<text x="899" y="262" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">0.720</text>
+<text x="768" y="295" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">C4+Split Heaps b</text>
+<rect x="774" y="283" width="120" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="774" y="283" width="80.7" height="15" rx="3" fill="#ea580c"/>
+<text x="899" y="295" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">0.673</text>
+<text x="768" y="328" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">Top100 DFA |Q|</text>
+<rect x="774" y="316" width="120" height="15" rx="3" fill="#f3f4f6"/>
+<rect x="774" y="316" width="100.0" height="15" rx="3" fill="#7c3aed"/>
+<text x="899" y="328" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">50 vs 46</text>
+<text x="668" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#065f46">14D=4.30, Maha=12.22; FP8=False</text>
+<text x="668" y="378" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#b91c1c">9 Walls: C2,C4,C6,C7,C8,C9,C12,C13,C17</text>
+</svg>

@@ -1,5 +1,5 @@
 {
-  "version": "15.257.0",
+  "version": "15.258.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1371,15 +1371,51 @@
     "exp1168_unanimous_k108_full_tok_cov_z": 5.72,
     "exp1169_best_boundary3elem_7d_dist": 1.079,
     "exp1169_best_metrics_within_1scale_of_7": 6,
-    "exp1170_h2_initial_minus_d_vs_plus_d": [12, 1],
+    "exp1170_h2_initial_minus_d_vs_plus_d": [
+      12,
+      1
+    ],
     "exp1170_verified_mapped_150dpi_pairs_n": 46,
     "exp1171_unanimous_d1_raw_fisher_p": 0.000269,
-    "exp1171_w_ring_mle_raw_unan_A_vs_B": [0.0, 0.609],
+    "exp1171_w_ring_mle_raw_unan_A_vs_B": [
+      0.0,
+      0.609
+    ],
     "exp1172_best_wrap_suppress_7d_dist": 0.893,
     "exp1172_best_metrics_within_1scale_of_7": 7,
-    "exp1173_full_pooled_vs_split_dist": [1.177, 0.979],
-    "exp1173_scribe_h1_h2_h3_dist": [1.3, 2.068, 1.63],
+    "exp1173_full_pooled_vs_split_dist": [
+      1.177,
+      0.979
+    ],
+    "exp1173_scribe_h1_h2_h3_dist": [
+      1.3,
+      2.068,
+      1.63
+    ],
     "exp1174_zl_non_d_drop_vs_add_p": 0.119413,
-    "exp1174_prefixes_surviving_bh_fdr_h2": ["d"]
+    "exp1174_prefixes_surviving_bh_fdr_h2": [
+      "d"
+    ],
+    "exp1175_h2_balneo_q13_qok_sh_ch_pct": 39.19,
+    "exp1175_h2_base_vs_split_hits": [
+      4,
+      5
+    ],
+    "exp1176_zl_w0_drop_vs_add": {
+      "drop_n": 7,
+      "add_n": 0,
+      "total": 7,
+      "drop_pct": 100.0,
+      "binom_p": 0.015625
+    },
+    "exp1176_zl_p0_drop_vs_add": {
+      "drop_n": 0,
+      "add_n": 0,
+      "total": 0,
+      "drop_pct": 0.0,
+      "binom_p": 1.0
+    },
+    "exp1177_c4_gates_passed_19": 10,
+    "exp1177_c4_14d_dist": 4.305
   }
 }

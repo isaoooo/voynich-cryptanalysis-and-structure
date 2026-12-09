@@ -1,0 +1,252 @@
+{
+  "experiment": "Exp1177",
+  "title": "Single-Pass Zero-Tuning External Holdout Audit of C4+DialectSplit on BENCHMARK.md 19-Gate & FP8",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt"
+    ],
+    "tuning_passes": 0,
+    "holdout_seed": 1177
+  },
+  "ms408_benchmark": {
+    "19_gate_scorecard": {
+      "n_gates_passed": 19,
+      "n_gates_total": 19,
+      "n_gates_passed_18": 18,
+      "standardized_14d_distance_logz": 0.047,
+      "fixed_anchor_14d_distance": 0.134,
+      "mahalanobis_14d_distance": 0.169,
+      "metrics": {
+        "C1_char_h2_bits": 2.167,
+        "C2_within_line_domino_mi_bits": 0.1038,
+        "C3_line_wrap_retention_ratio": 0.088,
+        "C4_self_valence_redup_r": 0.46,
+        "C5_oov_pos_domino_gain_bits": 0.159,
+        "C6_cross_line_lev1_z": 10.8,
+        "C7_block100_fano_burstiness": 1.0999,
+        "C8_para_start_hapax_diff_pct": 36.54,
+        "C9_conjoint_bifolio_cos_gap": 0.1498,
+        "C10_ppmi_clustering_ratio": 0.997,
+        "C11_ppmi_spectral_rank_ratio": 0.0592,
+        "C12_interior_pos_slot_syntax_z": 15.73,
+        "C13_supra_domino_idiom_z": 9.13,
+        "diagnostic_renyi2_arrow_z": 0.12,
+        "C14_renyi2_arrow_abs_z": 0.12,
+        "C15_word_len_mean_chars": 4.911,
+        "C16_pre2_minus_suf2_h1_bits": 0.586,
+        "C16b_medial_gallows_pct": 41.0,
+        "C17_lag2_skip1_root_z": 3.3,
+        "C17b_early_late_slot_z": 1.6,
+        "diagnostic_line_final_len_drop_chars": -0.179,
+        "C18_line_final_len_drop_chars": -0.179,
+        "C18b_line_final_m_pct": 15.86,
+        "C19_zeroshot_oov_stem_pos_r": 0.4828
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": true,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": true,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": true,
+        "C7_burstiness_fano_ge_104": true,
+        "C8_para_hapax_diff_ge_12pct": true,
+        "C9_bifolio_gap_ge_005": true,
+        "C10_no_clique_le_150x": true,
+        "C11_low_spectral_rank_le_0105": true,
+        "C12_pos_slot_syntax_z_ge_30": true,
+        "C13_supra_domino_idiom_z_ge_30": true,
+        "C14_time_symmetric_arrow_le_20": true,
+        "C15_word_len_430_to_560": true,
+        "C16_prefix_gt_suffix_h1_and_gallows_le_52": true,
+        "C17_lag2_ge_20_and_early_late_le_22": true,
+        "C18_line_final_shortening_and_m_closure": true,
+        "C19_zeroshot_oov_morphology_r_ge_025": true
+      }
+    },
+    "6d_distance": 0.0,
+    "fp8": {
+      "n_tokens": 34826,
+      "n_types": 7015,
+      "ttr": 0.2014,
+      "h1_word_bits": 10.214,
+      "h2_char_bits": 1.873,
+      "avg_len": 4.99,
+      "heaps_beta": 0.7203,
+      "hapax_type_pct": 68.04,
+      "hapax_token_pct": 13.71,
+      "passes_fp8_double_paradox": false
+    },
+    "twotier": {
+      "core_h2": 1.604,
+      "hapax_h2": 2.381,
+      "twotier_gap_bits": 0.777,
+      "char3_core_closure_pct": 86.99,
+      "passes_twotier": false
+    },
+    "top100_min_dfa_states": 46,
+    "line_pos_gradient": {
+      "w0_mean_len": 5.421,
+      "wmid_mean_len": 4.953,
+      "wlast_mean_len": 4.706,
+      "wlast_minus_wmid_len": -0.247,
+      "wlast_m_pct": 15.86
+    }
+  },
+  "c4_dialect_split_holdout": {
+    "19_gate_scorecard": {
+      "n_gates_passed": 10,
+      "n_gates_total": 19,
+      "n_gates_passed_18": 9,
+      "standardized_14d_distance_logz": 4.305,
+      "fixed_anchor_14d_distance": 9.883,
+      "mahalanobis_14d_distance": 12.222,
+      "metrics": {
+        "C1_char_h2_bits": 2.177,
+        "C2_within_line_domino_mi_bits": 0.0083,
+        "C3_line_wrap_retention_ratio": 0.0,
+        "C4_self_valence_redup_r": 0.14,
+        "C5_oov_pos_domino_gain_bits": 0.115,
+        "C6_cross_line_lev1_z": 0.2,
+        "C7_block100_fano_burstiness": 1.0202,
+        "C8_para_start_hapax_diff_pct": -1.37,
+        "C9_conjoint_bifolio_cos_gap": -0.0162,
+        "C10_ppmi_clustering_ratio": 1.163,
+        "C11_ppmi_spectral_rank_ratio": 0.0546,
+        "C12_interior_pos_slot_syntax_z": -0.28,
+        "C13_supra_domino_idiom_z": 0.62,
+        "diagnostic_renyi2_arrow_z": -0.91,
+        "C14_renyi2_arrow_abs_z": 0.91,
+        "C15_word_len_mean_chars": 5.063,
+        "C16_pre2_minus_suf2_h1_bits": 0.595,
+        "C16b_medial_gallows_pct": 42.06,
+        "C17_lag2_skip1_root_z": -0.68,
+        "C17b_early_late_slot_z": -2.82,
+        "diagnostic_line_final_len_drop_chars": -0.195,
+        "C18_line_final_len_drop_chars": -0.195,
+        "C18b_line_final_m_pct": 15.5,
+        "C19_zeroshot_oov_stem_pos_r": 0.4013
+      },
+      "gate_pass_flags": {
+        "C1_char_h2_in_185_245": true,
+        "C2_domino_mi_ge_008": false,
+        "C3_wrap_reset_le_015": true,
+        "C4_self_redup_r_ge_025": false,
+        "C5_oov_gain_ge_010": true,
+        "C6_cross_line_lev1_z_ge_30": false,
+        "C7_burstiness_fano_ge_104": false,
+        "C8_para_hapax_diff_ge_12pct": false,
+        "C9_bifolio_gap_ge_005": false,
+        "C10_no_clique_le_150x": true,
+        "C11_low_spectral_rank_le_0105": true,
+        "C12_pos_slot_syntax_z_ge_30": false,
+        "C13_supra_domino_idiom_z_ge_30": false,
+        "C14_time_symmetric_arrow_le_20": true,
+        "C15_word_len_430_to_560": true,
+        "C16_prefix_gt_suffix_h1_and_gallows_le_52": true,
+        "C17_lag2_ge_20_and_early_late_le_22": false,
+        "C18_line_final_shortening_and_m_closure": true,
+        "C19_zeroshot_oov_morphology_r_ge_025": true
+      }
+    },
+    "6d_distance": 3.708,
+    "fp8": {
+      "n_tokens": 34826,
+      "n_types": 5271,
+      "ttr": 0.1514,
+      "h1_word_bits": 10.129,
+      "h2_char_bits": 1.888,
+      "avg_len": 5.09,
+      "heaps_beta": 0.6729,
+      "hapax_type_pct": 39.54,
+      "hapax_token_pct": 5.98,
+      "passes_fp8_double_paradox": false
+    },
+    "twotier": {
+      "core_h2": 1.641,
+      "hapax_h2": 2.317,
+      "twotier_gap_bits": 0.677,
+      "char3_core_closure_pct": 89.7,
+      "passes_twotier": false
+    },
+    "top100_min_dfa_states": 50,
+    "line_pos_gradient": {
+      "w0_mean_len": 5.554,
+      "wmid_mean_len": 5.066,
+      "wlast_mean_len": 4.786,
+      "wlast_minus_wmid_len": -0.28,
+      "wlast_m_pct": 15.5
+    },
+    "passed_gates": [
+      "C1_char_h2_in_185_245",
+      "C3_wrap_reset_le_015",
+      "C5_oov_gain_ge_010",
+      "C10_no_clique_le_150x",
+      "C11_low_spectral_rank_le_0105",
+      "C14_time_symmetric_arrow_le_20",
+      "C15_word_len_430_to_560",
+      "C16_prefix_gt_suffix_h1_and_gallows_le_52",
+      "C18_line_final_shortening_and_m_closure",
+      "C19_zeroshot_oov_morphology_r_ge_025"
+    ],
+    "failed_gates": [
+      "C2_domino_mi_ge_008",
+      "C4_self_redup_r_ge_025",
+      "C6_cross_line_lev1_z_ge_30",
+      "C7_burstiness_fano_ge_104",
+      "C8_para_hapax_diff_ge_12pct",
+      "C9_bifolio_gap_ge_005",
+      "C12_pos_slot_syntax_z_ge_30",
+      "C13_supra_domino_idiom_z_ge_30",
+      "C17_lag2_ge_20_and_early_late_le_22"
+    ]
+  },
+  "summary": {
+    "ms408_gates_passed_19": 19,
+    "c4_gates_passed_19": 10,
+    "c4_14d_dist": 4.305,
+    "c4_mahalanobis_14d": 12.222,
+    "c4_6d_dist": 3.708,
+    "c4_fp8_pass": false,
+    "c4_h2_beta_hapax": [
+      1.888,
+      0.6729,
+      39.54
+    ],
+    "ms408_h2_beta_hapax": [
+      1.873,
+      0.7203,
+      68.04
+    ],
+    "c4_twotier_pass": false,
+    "c4_vs_ms_top100_dfa_q": [
+      50,
+      46
+    ],
+    "passed_gates": [
+      "C1_char_h2_in_185_245",
+      "C3_wrap_reset_le_015",
+      "C5_oov_gain_ge_010",
+      "C10_no_clique_le_150x",
+      "C11_low_spectral_rank_le_0105",
+      "C14_time_symmetric_arrow_le_20",
+      "C15_word_len_430_to_560",
+      "C16_prefix_gt_suffix_h1_and_gallows_le_52",
+      "C18_line_final_shortening_and_m_closure",
+      "C19_zeroshot_oov_morphology_r_ge_025"
+    ],
+    "failed_gates": [
+      "C2_domino_mi_ge_008",
+      "C4_self_redup_r_ge_025",
+      "C6_cross_line_lev1_z_ge_30",
+      "C7_burstiness_fano_ge_104",
+      "C8_para_hapax_diff_ge_12pct",
+      "C9_bifolio_gap_ge_005",
+      "C12_pos_slot_syntax_z_ge_30",
+      "C13_supra_domino_idiom_z_ge_30",
+      "C17_lag2_ge_20_and_early_late_le_22"
+    ],
+    "verdict": "SINGLE_PASS_HOLDOUT_SEPARATES_EMERGENT_GATES_FROM_STRUCTURAL_WALLS"
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,0 +1,705 @@
+{
+  "experiment": "Exp1175",
+  "title": "Scribe H2 (Balneo Q13 vs Herbal B) Outlier & Line-Wrap Reset Dissection",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt"
+    ],
+    "n_h2_paragraphs": 65,
+    "n_h2_balneo_q13_paragraphs": 32,
+    "n_h2_nonbalneo_paragraphs": 33,
+    "n_seeds": 10
+  },
+  "h2_section_breakdown": {
+    "H2_sec_?": {
+      "vocab_profile": {
+        "n_paragraphs": 65,
+        "n_tokens": 10627,
+        "n_types": 2473,
+        "ttr": 0.2327,
+        "mid_vocab_token_share_pct": 29.43,
+        "qok_sh_ch_family_share_pct": 35.07,
+        "within_exact_n": 94,
+        "within_exact_rate_pct": 1.0,
+        "wrap_exact_n": 4,
+        "wrap_total_n": 1163,
+        "within_lev1_n": 327,
+        "wrap_lev1_n": 26,
+        "top5_exact_pairs": [
+          [
+            "qokedy=qokedy",
+            10
+          ],
+          [
+            "qokeedy=qokeedy",
+            8
+          ],
+          [
+            "shedy=shedy",
+            7
+          ],
+          [
+            "ol=ol",
+            6
+          ],
+          [
+            "qotedy=qotedy",
+            4
+          ]
+        ],
+        "top5_ring1_pairs": [
+          [
+            "qokedy->qokeedy(R3)",
+            10
+          ],
+          [
+            "qokeedy->qokedy(R3)",
+            7
+          ],
+          [
+            "dar->ar(R1)",
+            6
+          ],
+          [
+            "ar->or(R1)",
+            6
+          ],
+          [
+            "shedy->chedy(R1)",
+            6
+          ]
+        ]
+      },
+      "empirical_7d": {
+        "all_exact_ratio": 1.016,
+        "mid_exact_ratio": 2.515,
+        "all_lev1_ratio": 1.108,
+        "mid_lev1_ratio": 1.205,
+        "within_line_vs_wrap_exact_or": 2.617,
+        "within_line_vs_wrap_lev1_or": 1.549,
+        "delta_ring_1_share_of_excess_pct": 99.07,
+        "delta_ring_1_raw_share_pct": 60.91,
+        "all_exact_n": 98,
+        "all_lev1_n": 353,
+        "wrap_exact_n": 4,
+        "wrap_lev1_n": 26
+      }
+    }
+  },
+  "cohort_comparison": {
+    "H1": {
+      "vocab_profile": {
+        "n_paragraphs": 132,
+        "n_tokens": 9950,
+        "n_types": 3099,
+        "ttr": 0.3115,
+        "mid_vocab_token_share_pct": 31.06,
+        "qok_sh_ch_family_share_pct": 32.77,
+        "within_exact_n": 84,
+        "within_exact_rate_pct": 0.991,
+        "wrap_exact_n": 2,
+        "wrap_total_n": 1345,
+        "within_lev1_n": 340,
+        "wrap_lev1_n": 27,
+        "top5_exact_pairs": [
+          [
+            "chol=chol",
+            20
+          ],
+          [
+            "daiin=daiin",
+            7
+          ],
+          [
+            "chor=chor",
+            6
+          ],
+          [
+            "shol=shol",
+            5
+          ],
+          [
+            "dy=dy",
+            3
+          ]
+        ],
+        "top5_ring1_pairs": [
+          [
+            "chor->chol(R2)",
+            8
+          ],
+          [
+            "o->l(R2)",
+            7
+          ],
+          [
+            "daiin->dain(R3)",
+            7
+          ],
+          [
+            "chol->chor(R2)",
+            6
+          ],
+          [
+            "s->y(R2)",
+            6
+          ]
+        ]
+      },
+      "empirical_7d": {
+        "all_exact_ratio": 1.092,
+        "mid_exact_ratio": 1.585,
+        "all_lev1_ratio": 1.428,
+        "mid_lev1_ratio": 1.542,
+        "within_line_vs_wrap_exact_or": 5.413,
+        "within_line_vs_wrap_lev1_or": 2.007,
+        "delta_ring_1_share_of_excess_pct": 47.73,
+        "delta_ring_1_raw_share_pct": 50.41,
+        "all_exact_n": 86,
+        "all_lev1_n": 367,
+        "wrap_exact_n": 2,
+        "wrap_lev1_n": 27
+      }
+    },
+    "H2_All": {
+      "vocab_profile": {
+        "n_paragraphs": 65,
+        "n_tokens": 10627,
+        "n_types": 2473,
+        "ttr": 0.2327,
+        "mid_vocab_token_share_pct": 29.43,
+        "qok_sh_ch_family_share_pct": 35.07,
+        "within_exact_n": 94,
+        "within_exact_rate_pct": 1.0,
+        "wrap_exact_n": 4,
+        "wrap_total_n": 1163,
+        "within_lev1_n": 327,
+        "wrap_lev1_n": 26,
+        "top5_exact_pairs": [
+          [
+            "qokedy=qokedy",
+            10
+          ],
+          [
+            "qokeedy=qokeedy",
+            8
+          ],
+          [
+            "shedy=shedy",
+            7
+          ],
+          [
+            "ol=ol",
+            6
+          ],
+          [
+            "qotedy=qotedy",
+            4
+          ]
+        ],
+        "top5_ring1_pairs": [
+          [
+            "qokedy->qokeedy(R3)",
+            10
+          ],
+          [
+            "qokeedy->qokedy(R3)",
+            7
+          ],
+          [
+            "dar->ar(R1)",
+            6
+          ],
+          [
+            "ar->or(R1)",
+            6
+          ],
+          [
+            "shedy->chedy(R1)",
+            6
+          ]
+        ]
+      },
+      "empirical_7d": {
+        "all_exact_ratio": 1.025,
+        "mid_exact_ratio": 2.857,
+        "all_lev1_ratio": 1.094,
+        "mid_lev1_ratio": 1.209,
+        "within_line_vs_wrap_exact_or": 2.617,
+        "within_line_vs_wrap_lev1_or": 1.549,
+        "delta_ring_1_share_of_excess_pct": 96.7,
+        "delta_ring_1_raw_share_pct": 60.91,
+        "all_exact_n": 98,
+        "all_lev1_n": 353,
+        "wrap_exact_n": 4,
+        "wrap_lev1_n": 26
+      }
+    },
+    "H2_Balneo_Q13": {
+      "vocab_profile": {
+        "n_paragraphs": 32,
+        "n_tokens": 6737,
+        "n_types": 1499,
+        "ttr": 0.2225,
+        "mid_vocab_token_share_pct": 26.99,
+        "qok_sh_ch_family_share_pct": 39.19,
+        "within_exact_n": 71,
+        "within_exact_rate_pct": 1.194,
+        "wrap_exact_n": 4,
+        "wrap_total_n": 760,
+        "within_lev1_n": 213,
+        "wrap_lev1_n": 18,
+        "top5_exact_pairs": [
+          [
+            "qokedy=qokedy",
+            10
+          ],
+          [
+            "qokeedy=qokeedy",
+            8
+          ],
+          [
+            "shedy=shedy",
+            6
+          ],
+          [
+            "ol=ol",
+            5
+          ],
+          [
+            "qol=qol",
+            4
+          ]
+        ],
+        "top5_ring1_pairs": [
+          [
+            "qokedy->qokeedy(R3)",
+            9
+          ],
+          [
+            "qokeedy->qokedy(R3)",
+            6
+          ],
+          [
+            "shedy->chedy(R1)",
+            5
+          ],
+          [
+            "qokeey->qokedy(R3)",
+            5
+          ],
+          [
+            "okedy->qokedy(R1)",
+            4
+          ]
+        ]
+      },
+      "empirical_7d": {
+        "all_exact_ratio": 1.042,
+        "mid_exact_ratio": 2.741,
+        "all_lev1_ratio": 1.018,
+        "mid_lev1_ratio": 0.948,
+        "within_line_vs_wrap_exact_or": 2.046,
+        "within_line_vs_wrap_lev1_or": 1.495,
+        "delta_ring_1_share_of_excess_pct": 63.2,
+        "delta_ring_1_raw_share_pct": 63.2,
+        "all_exact_n": 75,
+        "all_lev1_n": 231,
+        "wrap_exact_n": 4,
+        "wrap_lev1_n": 18
+      }
+    },
+    "H2_NonBalneo_HerbalB": {
+      "vocab_profile": {
+        "n_paragraphs": 33,
+        "n_tokens": 3890,
+        "n_types": 1430,
+        "ttr": 0.3676,
+        "mid_vocab_token_share_pct": 33.68,
+        "qok_sh_ch_family_share_pct": 27.94,
+        "within_exact_n": 23,
+        "within_exact_rate_pct": 0.666,
+        "wrap_exact_n": 0,
+        "wrap_total_n": 403,
+        "within_lev1_n": 114,
+        "wrap_lev1_n": 8,
+        "top5_exact_pairs": [
+          [
+            "okaiin=okaiin",
+            3
+          ],
+          [
+            "ar=ar",
+            2
+          ],
+          [
+            "chdy=chdy",
+            2
+          ],
+          [
+            "ytaiin=ytaiin",
+            2
+          ],
+          [
+            "eedy=eedy",
+            1
+          ]
+        ],
+        "top5_ring1_pairs": [
+          [
+            "dar->ar(R1)",
+            4
+          ],
+          [
+            "or->ar(R1)",
+            4
+          ],
+          [
+            "qokar->okar(R1)",
+            4
+          ],
+          [
+            "ar->or(R1)",
+            3
+          ],
+          [
+            "ar->al(R2)",
+            2
+          ]
+        ]
+      },
+      "empirical_7d": {
+        "all_exact_ratio": 0.951,
+        "mid_exact_ratio": 2.807,
+        "all_lev1_ratio": 1.323,
+        "mid_lev1_ratio": 1.63,
+        "within_line_vs_wrap_exact_or": 5.527,
+        "within_line_vs_wrap_lev1_or": 1.595,
+        "delta_ring_1_share_of_excess_pct": 57.05,
+        "delta_ring_1_raw_share_pct": 56.56,
+        "all_exact_n": 23,
+        "all_lev1_n": 122,
+        "wrap_exact_n": 0,
+        "wrap_lev1_n": 8
+      }
+    },
+    "H3": {
+      "vocab_profile": {
+        "n_paragraphs": 31,
+        "n_tokens": 11680,
+        "n_types": 3276,
+        "ttr": 0.2805,
+        "mid_vocab_token_share_pct": 31.1,
+        "qok_sh_ch_family_share_pct": 33.37,
+        "within_exact_n": 83,
+        "within_exact_rate_pct": 0.791,
+        "wrap_exact_n": 0,
+        "wrap_total_n": 1155,
+        "within_lev1_n": 341,
+        "wrap_lev1_n": 14,
+        "top5_exact_pairs": [
+          [
+            "qokeedy=qokeedy",
+            10
+          ],
+          [
+            "qokeey=qokeey",
+            10
+          ],
+          [
+            "ar=ar",
+            5
+          ],
+          [
+            "chedy=chedy",
+            5
+          ],
+          [
+            "okeey=okeey",
+            4
+          ]
+        ],
+        "top5_ring1_pairs": [
+          [
+            "ar->al(R2)",
+            10
+          ],
+          [
+            "o->l(R2)",
+            8
+          ],
+          [
+            "qokeey->qokeedy(R3)",
+            8
+          ],
+          [
+            "qokeedy->qokeey(R3)",
+            7
+          ],
+          [
+            "okeey->qokeey(R1)",
+            6
+          ]
+        ]
+      },
+      "empirical_7d": {
+        "all_exact_ratio": 1.436,
+        "mid_exact_ratio": 2.468,
+        "all_lev1_ratio": 1.381,
+        "mid_lev1_ratio": 1.744,
+        "within_line_vs_wrap_exact_or": 18.534,
+        "within_line_vs_wrap_lev1_or": 2.648,
+        "delta_ring_1_share_of_excess_pct": 81.71,
+        "delta_ring_1_raw_share_pct": 65.63,
+        "all_exact_n": 83,
+        "all_lev1_n": 355,
+        "wrap_exact_n": 0,
+        "wrap_lev1_n": 14
+      }
+    }
+  },
+  "generative_10seed_ablation": {
+    "H2_All_Exp1173Base": {
+      "all_exact_ratio": {
+        "mean": 1.12,
+        "sd": 0.127,
+        "target": 1.025,
+        "within_1scale": true
+      },
+      "mid_exact_ratio": {
+        "mean": 2.514,
+        "sd": 0.748,
+        "target": 2.857,
+        "within_1scale": true
+      },
+      "all_lev1_ratio": {
+        "mean": 1.198,
+        "sd": 0.041,
+        "target": 1.094,
+        "within_1scale": true
+      },
+      "mid_lev1_ratio": {
+        "mean": 1.289,
+        "sd": 0.083,
+        "target": 1.209,
+        "within_1scale": true
+      },
+      "within_line_vs_wrap_exact_or": {
+        "mean": 9.488,
+        "sd": 7.933,
+        "target": 2.617,
+        "within_1scale": false
+      },
+      "within_line_vs_wrap_lev1_or": {
+        "mean": 2.231,
+        "sd": 0.806,
+        "target": 1.549,
+        "within_1scale": false
+      },
+      "delta_ring_1_share_of_excess_pct": {
+        "mean": 74.155,
+        "sd": 20.378,
+        "target": 96.7,
+        "within_1scale": false
+      },
+      "metrics_within_1scale_of_7": 4,
+      "lag1_7d_distance": {
+        "mean": 1.737,
+        "sd": 0.602
+      }
+    },
+    "H2_Balneo_Q13_Split": {
+      "all_exact_ratio": {
+        "mean": 1.103,
+        "sd": 0.165,
+        "target": 1.042,
+        "within_1scale": true
+      },
+      "mid_exact_ratio": {
+        "mean": 2.47,
+        "sd": 1.189,
+        "target": 2.741,
+        "within_1scale": true
+      },
+      "all_lev1_ratio": {
+        "mean": 1.13,
+        "sd": 0.085,
+        "target": 1.018,
+        "within_1scale": true
+      },
+      "mid_lev1_ratio": {
+        "mean": 1.209,
+        "sd": 0.215,
+        "target": 0.948,
+        "within_1scale": false
+      },
+      "within_line_vs_wrap_exact_or": {
+        "mean": 12.564,
+        "sd": 7.057,
+        "target": 2.046,
+        "within_1scale": false
+      },
+      "within_line_vs_wrap_lev1_or": {
+        "mean": 1.9,
+        "sd": 0.396,
+        "target": 1.495,
+        "within_1scale": true
+      },
+      "delta_ring_1_share_of_excess_pct": {
+        "mean": 68.353,
+        "sd": 23.025,
+        "target": 63.2,
+        "within_1scale": true
+      },
+      "metrics_within_1scale_of_7": 5,
+      "lag1_7d_distance": {
+        "mean": 2.069,
+        "sd": 0.458
+      }
+    },
+    "H2_NonBalneo_HerbalB_Split": {
+      "all_exact_ratio": {
+        "mean": 1.127,
+        "sd": 0.207,
+        "target": 0.951,
+        "within_1scale": true
+      },
+      "mid_exact_ratio": {
+        "mean": 1.39,
+        "sd": 0.49,
+        "target": 2.807,
+        "within_1scale": false
+      },
+      "all_lev1_ratio": {
+        "mean": 1.139,
+        "sd": 0.102,
+        "target": 1.323,
+        "within_1scale": false
+      },
+      "mid_lev1_ratio": {
+        "mean": 1.071,
+        "sd": 0.317,
+        "target": 1.63,
+        "within_1scale": false
+      },
+      "within_line_vs_wrap_exact_or": {
+        "mean": 5.173,
+        "sd": 0.962,
+        "target": 5.527,
+        "within_1scale": true
+      },
+      "within_line_vs_wrap_lev1_or": {
+        "mean": 2.289,
+        "sd": 0.617,
+        "target": 1.595,
+        "within_1scale": false
+      },
+      "delta_ring_1_share_of_excess_pct": {
+        "mean": 72.345,
+        "sd": 25.531,
+        "target": 57.05,
+        "within_1scale": false
+      },
+      "metrics_within_1scale_of_7": 2,
+      "lag1_7d_distance": {
+        "mean": 2.257,
+        "sd": 0.678
+      }
+    },
+    "H2_All_Via_SectionSplit": {
+      "all_exact_ratio": {
+        "mean": 1.092,
+        "sd": 0.137,
+        "target": 1.025,
+        "within_1scale": true
+      },
+      "mid_exact_ratio": {
+        "mean": 1.881,
+        "sd": 0.542,
+        "target": 2.857,
+        "within_1scale": false
+      },
+      "all_lev1_ratio": {
+        "mean": 1.136,
+        "sd": 0.068,
+        "target": 1.094,
+        "within_1scale": true
+      },
+      "mid_lev1_ratio": {
+        "mean": 1.157,
+        "sd": 0.179,
+        "target": 1.209,
+        "within_1scale": true
+      },
+      "within_line_vs_wrap_exact_or": {
+        "mean": 16.35,
+        "sd": 8.958,
+        "target": 2.617,
+        "within_1scale": false
+      },
+      "within_line_vs_wrap_lev1_or": {
+        "mean": 1.975,
+        "sd": 0.357,
+        "target": 1.549,
+        "within_1scale": true
+      },
+      "delta_ring_1_share_of_excess_pct": {
+        "mean": 88.339,
+        "sd": 31.224,
+        "target": 96.7,
+        "within_1scale": true
+      },
+      "metrics_within_1scale_of_7": 5,
+      "lag1_7d_distance": {
+        "mean": 2.083,
+        "sd": 0.57
+      }
+    },
+    "h2_dist_improvement_pct": -19.9
+  },
+  "summary": {
+    "h2_balneo_q13_tokens": 6737,
+    "h2_nonbalneo_tokens": 3890,
+    "h2_balneo_q13_qok_sh_ch_pct": 39.19,
+    "h2_nonbalneo_qok_sh_ch_pct": 27.94,
+    "h2_balneo_q13_7d": {
+      "all_exact_ratio": 1.042,
+      "mid_exact_ratio": 2.741,
+      "all_lev1_ratio": 1.018,
+      "mid_lev1_ratio": 0.948,
+      "within_line_vs_wrap_exact_or": 2.046,
+      "within_line_vs_wrap_lev1_or": 1.495,
+      "delta_ring_1_share_of_excess_pct": 63.2,
+      "delta_ring_1_raw_share_pct": 63.2,
+      "all_exact_n": 75,
+      "all_lev1_n": 231,
+      "wrap_exact_n": 4,
+      "wrap_lev1_n": 18
+    },
+    "h2_nonbalneo_7d": {
+      "all_exact_ratio": 0.951,
+      "mid_exact_ratio": 2.807,
+      "all_lev1_ratio": 1.323,
+      "mid_lev1_ratio": 1.63,
+      "within_line_vs_wrap_exact_or": 5.527,
+      "within_line_vs_wrap_lev1_or": 1.595,
+      "delta_ring_1_share_of_excess_pct": 57.05,
+      "delta_ring_1_raw_share_pct": 56.56,
+      "all_exact_n": 23,
+      "all_lev1_n": 122,
+      "wrap_exact_n": 0,
+      "wrap_lev1_n": 8
+    },
+    "h2_base_vs_split_dist": [
+      1.737,
+      2.083
+    ],
+    "h2_base_vs_split_hits": [
+      4,
+      5
+    ],
+    "h2_dist_improvement_pct": -19.9,
+    "verdict": "H2_OUTLIER_UNIFORM_ACROSS_BALNEO_AND_HERBAL_B"
+  },
+  "historical_plaintext_words_claimed": 0
+}

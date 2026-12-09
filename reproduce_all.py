@@ -1190,6 +1190,9 @@ from exp1171_unanimous_currier_ab_delta_ring1_and_wring_divergence import run_ex
 from exp1172_cross_line_wrap_exact_repeat_suppression_and_7of7_closure import run_exp1172
 from exp1173_dialect_split_3elem_hybrid_h1_h2_h3_7d_reproduction import run_exp1173
 from exp1174_all_r1_prefixes_directional_full_to_bare_stem_audit import run_exp1174
+from exp1175_scribe_h2_balneo_q13_outlier_and_reset_dissection import run_exp1175
+from exp1176_d_prefix_drop_clause_boundary_and_paragraph_position_audit import run_exp1176
+from exp1177_c4_dialect_split_19gate_and_fp8_holdout_diagnostic import run_exp1177
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2391,6 +2394,9 @@ def main():
     r1172 = run_exp1172()
     r1173 = run_exp1173()
     r1174 = run_exp1174()
+    r1175 = run_exp1175()
+    r1176 = run_exp1176()
+    r1177 = run_exp1177()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3793,6 +3799,12 @@ def main():
             "exp1173_scribe_h1_h2_h3_dist": r1173["summary"]["scribe_H1_H2_H3_dist"],
             "exp1174_zl_non_d_drop_vs_add_p": r1174["summary"]["zl_non_d_prefixes_drop_vs_add"][2],
             "exp1174_prefixes_surviving_bh_fdr_h2": r1174["summary"]["prefixes_surviving_bh_fdr_h2"],
+            "exp1175_h2_balneo_q13_qok_sh_ch_pct": r1175["summary"]["h2_balneo_q13_qok_sh_ch_pct"],
+            "exp1175_h2_base_vs_split_hits": r1175["summary"]["h2_base_vs_split_hits"],
+            "exp1176_zl_w0_drop_vs_add": r1176["summary"]["zl_by_line_slot"]["W0_INITIAL(0->1)"],
+            "exp1176_zl_p0_drop_vs_add": r1176["summary"]["zl_p0_vs_non_p0"]["P0_FIRST_LINE"],
+            "exp1177_c4_gates_passed_19": r1177["summary"]["c4_gates_passed_19"],
+            "exp1177_c4_14d_dist": r1177["summary"]["c4_14d_dist"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

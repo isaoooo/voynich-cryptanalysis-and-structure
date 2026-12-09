@@ -1,0 +1,817 @@
+{
+  "experiment": "Exp1176",
+  "title": "Clause/Separator-Boundary & Paragraph-Position Audit of d-Prefix-Drop Shortening",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt",
+      "[REPO-LOCAL] data/transcriptions/IT2a-n.txt"
+    ],
+    "n_zl_d_pairs": 30,
+    "n_it_d_pairs": 27
+  },
+  "zl_stratified": {
+    "overall": {
+      "drop_n": 23,
+      "add_n": 7,
+      "total": 30,
+      "drop_pct": 76.67,
+      "binom_p": 0.005223
+    },
+    "by_paragraph_slot": {
+      "P0_FIRST_LINE": {
+        "drop_n": 0,
+        "add_n": 0,
+        "total": 0,
+        "drop_pct": 0.0,
+        "binom_p": 1.0
+      },
+      "PARA_INTERIOR": {
+        "drop_n": 21,
+        "add_n": 6,
+        "total": 27,
+        "drop_pct": 77.78,
+        "binom_p": 0.005925
+      },
+      "PLAST_FINAL_LINE": {
+        "drop_n": 2,
+        "add_n": 1,
+        "total": 3,
+        "drop_pct": 66.67,
+        "binom_p": 1.0
+      }
+    },
+    "p0_vs_non_p0": {
+      "P0_FIRST_LINE": {
+        "drop_n": 0,
+        "add_n": 0,
+        "total": 0,
+        "drop_pct": 0.0,
+        "binom_p": 1.0
+      },
+      "PARA_NON_P0(li>=1)": {
+        "drop_n": 23,
+        "add_n": 7,
+        "total": 30,
+        "drop_pct": 76.67,
+        "binom_p": 0.005223
+      }
+    },
+    "by_line_slot": {
+      "W0_INITIAL(0->1)": {
+        "drop_n": 7,
+        "add_n": 0,
+        "total": 7,
+        "drop_pct": 100.0,
+        "binom_p": 0.015625
+      },
+      "INTERIOR": {
+        "drop_n": 15,
+        "add_n": 7,
+        "total": 22,
+        "drop_pct": 68.18,
+        "binom_p": 0.133801
+      },
+      "WLAST_FINAL(L-2->L-1)": {
+        "drop_n": 1,
+        "add_n": 0,
+        "total": 1,
+        "drop_pct": 100.0,
+        "binom_p": 1.0
+      }
+    },
+    "by_separator": {
+      "DOT": {
+        "drop_n": 21,
+        "add_n": 7,
+        "total": 28,
+        "drop_pct": 75.0,
+        "binom_p": 0.012541
+      },
+      "COMMA": {
+        "drop_n": 2,
+        "add_n": 0,
+        "total": 2,
+        "drop_pct": 100.0,
+        "binom_p": 0.5
+      }
+    },
+    "by_scribe": {
+      "H1": {
+        "drop_n": 7,
+        "add_n": 5,
+        "total": 12,
+        "drop_pct": 58.33,
+        "binom_p": 0.774414
+      },
+      "H2": {
+        "drop_n": 12,
+        "add_n": 1,
+        "total": 13,
+        "drop_pct": 92.31,
+        "binom_p": 0.003418
+      },
+      "H3": {
+        "drop_n": 2,
+        "add_n": 1,
+        "total": 3,
+        "drop_pct": 66.67,
+        "binom_p": 1.0
+      }
+    },
+    "mean_rel_pos_drop_vs_add": [
+      0.393,
+      0.498
+    ]
+  },
+  "it2a_replication": {
+    "overall": {
+      "drop_n": 19,
+      "add_n": 8,
+      "total": 27,
+      "drop_pct": 70.37,
+      "binom_p": 0.052239
+    },
+    "p0_vs_non_p0": {
+      "P0_FIRST_LINE": {
+        "drop_n": 1,
+        "add_n": 0,
+        "total": 1,
+        "drop_pct": 100.0,
+        "binom_p": 1.0
+      },
+      "PARA_NON_P0": {
+        "drop_n": 18,
+        "add_n": 8,
+        "total": 26,
+        "drop_pct": 69.23,
+        "binom_p": 0.075519
+      }
+    },
+    "by_line_slot": {
+      "W0_INITIAL(0->1)": {
+        "drop_n": 6,
+        "add_n": 0,
+        "total": 6,
+        "drop_pct": 100.0,
+        "binom_p": 0.03125
+      },
+      "INTERIOR": {
+        "drop_n": 12,
+        "add_n": 7,
+        "total": 19,
+        "drop_pct": 63.16,
+        "binom_p": 0.359283
+      },
+      "WLAST_FINAL(L-2->L-1)": {
+        "drop_n": 1,
+        "add_n": 1,
+        "total": 2,
+        "drop_pct": 50.0,
+        "binom_p": 1.0
+      }
+    }
+  },
+  "baseline_d_vs_bare_stem_positions": {
+    "d_form_n": 1868,
+    "d_form_mean_rel_pos": 0.558,
+    "d_form_p0_pct": 5.73,
+    "bare_form_n": 2338,
+    "bare_form_mean_rel_pos": 0.525,
+    "bare_form_p0_pct": 4.23
+  },
+  "all_zl_pairs": [
+    {
+      "folio": "f1r",
+      "currier": "A",
+      "scribe": "H1",
+      "section": "?",
+      "dir": "add",
+      "w1": "ain",
+      "w2": "dain",
+      "stem": "ain",
+      "para_line_idx": 17,
+      "para_n_lines": 28,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 6,
+      "line_len": 9,
+      "rel_pos_w1": 0.75,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f5v",
+      "currier": "A",
+      "scribe": "H1",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dchol",
+      "w2": "chol",
+      "stem": "chol",
+      "para_line_idx": 1,
+      "para_n_lines": 6,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 0,
+      "line_len": 7,
+      "rel_pos_w1": 0.0,
+      "line_slot": "W0_INITIAL(0->1)",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f13r",
+      "currier": "A",
+      "scribe": "H1",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dchol",
+      "w2": "chol",
+      "stem": "chol",
+      "para_line_idx": 1,
+      "para_n_lines": 10,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 0,
+      "line_len": 10,
+      "rel_pos_w1": 0.0,
+      "line_slot": "W0_INITIAL(0->1)",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f23r",
+      "currier": "A",
+      "scribe": "H1",
+      "section": "?",
+      "dir": "add",
+      "w1": "ol",
+      "w2": "dol",
+      "stem": "ol",
+      "para_line_idx": 4,
+      "para_n_lines": 11,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 8,
+      "line_len": 11,
+      "rel_pos_w1": 0.8,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f27r",
+      "currier": "A",
+      "scribe": "H1",
+      "section": "?",
+      "dir": "add",
+      "w1": "chy",
+      "w2": "dchy",
+      "stem": "chy",
+      "para_line_idx": 3,
+      "para_n_lines": 13,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 3,
+      "line_len": 7,
+      "rel_pos_w1": 0.5,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f32r",
+      "currier": "A",
+      "scribe": "H1",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dol",
+      "w2": "ol",
+      "stem": "ol",
+      "para_line_idx": 6,
+      "para_n_lines": 19,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 1,
+      "line_len": 4,
+      "rel_pos_w1": 0.333,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f33v",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dar",
+      "w2": "ar",
+      "stem": "ar",
+      "para_line_idx": 7,
+      "para_n_lines": 11,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 0,
+      "line_len": 11,
+      "rel_pos_w1": 0.0,
+      "line_slot": "W0_INITIAL(0->1)",
+      "sep_after_w1": "COMMA"
+    },
+    {
+      "folio": "f34r",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dody",
+      "w2": "ody",
+      "stem": "ody",
+      "para_line_idx": 2,
+      "para_n_lines": 15,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 7,
+      "line_len": 10,
+      "rel_pos_w1": 0.778,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f39r",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dar",
+      "w2": "ar",
+      "stem": "ar",
+      "para_line_idx": 2,
+      "para_n_lines": 16,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 6,
+      "line_len": 10,
+      "rel_pos_w1": 0.667,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f39r",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dchdy",
+      "w2": "chdy",
+      "stem": "chdy",
+      "para_line_idx": 4,
+      "para_n_lines": 16,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 0,
+      "line_len": 3,
+      "rel_pos_w1": 0.0,
+      "line_slot": "W0_INITIAL(0->1)",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f39r",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dar",
+      "w2": "ar",
+      "stem": "ar",
+      "para_line_idx": 6,
+      "para_n_lines": 16,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 6,
+      "line_len": 13,
+      "rel_pos_w1": 0.5,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f39v",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dar",
+      "w2": "ar",
+      "stem": "ar",
+      "para_line_idx": 9,
+      "para_n_lines": 14,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 0,
+      "line_len": 10,
+      "rel_pos_w1": 0.0,
+      "line_slot": "W0_INITIAL(0->1)",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f54r",
+      "currier": "A",
+      "scribe": "H1",
+      "section": "?",
+      "dir": "add",
+      "w1": "ol",
+      "w2": "dol",
+      "stem": "ol",
+      "para_line_idx": 9,
+      "para_n_lines": 12,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 1,
+      "line_len": 11,
+      "rel_pos_w1": 0.1,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f55v",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "add",
+      "w1": "aiin",
+      "w2": "daiin",
+      "stem": "aiin",
+      "para_line_idx": 11,
+      "para_n_lines": 12,
+      "para_slot": "PLAST_FINAL_LINE",
+      "w1_idx": 5,
+      "line_len": 8,
+      "rel_pos_w1": 0.714,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f67r2",
+      "currier": "?",
+      "scribe": "?",
+      "section": "?",
+      "dir": "drop",
+      "w1": "daiin",
+      "w2": "aiin",
+      "stem": "aiin",
+      "para_line_idx": 2,
+      "para_n_lines": 3,
+      "para_slot": "PLAST_FINAL_LINE",
+      "w1_idx": 0,
+      "line_len": 4,
+      "rel_pos_w1": 0.0,
+      "line_slot": "W0_INITIAL(0->1)",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f75v",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dol",
+      "w2": "ol",
+      "stem": "ol",
+      "para_line_idx": 2,
+      "para_n_lines": 15,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 8,
+      "line_len": 13,
+      "rel_pos_w1": 0.667,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f76v",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dshedy",
+      "w2": "shedy",
+      "stem": "shedy",
+      "para_line_idx": 9,
+      "para_n_lines": 41,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 3,
+      "line_len": 10,
+      "rel_pos_w1": 0.333,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f78r",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dor",
+      "w2": "or",
+      "stem": "or",
+      "para_line_idx": 3,
+      "para_n_lines": 41,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 7,
+      "line_len": 9,
+      "rel_pos_w1": 0.875,
+      "line_slot": "WLAST_FINAL(L-2->L-1)",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f78r",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dar",
+      "w2": "ar",
+      "stem": "ar",
+      "para_line_idx": 15,
+      "para_n_lines": 41,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 4,
+      "line_len": 7,
+      "rel_pos_w1": 0.667,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f84r",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dar",
+      "w2": "ar",
+      "stem": "ar",
+      "para_line_idx": 7,
+      "para_n_lines": 10,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 5,
+      "line_len": 8,
+      "rel_pos_w1": 0.714,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f84v",
+      "currier": "B",
+      "scribe": "H2",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dol",
+      "w2": "ol",
+      "stem": "ol",
+      "para_line_idx": 11,
+      "para_n_lines": 39,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 2,
+      "line_len": 13,
+      "rel_pos_w1": 0.167,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f88v",
+      "currier": "A",
+      "scribe": "H1",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dshor",
+      "w2": "shor",
+      "stem": "shor",
+      "para_line_idx": 1,
+      "para_n_lines": 5,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 0,
+      "line_len": 9,
+      "rel_pos_w1": 0.0,
+      "line_slot": "W0_INITIAL(0->1)",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f89r1",
+      "currier": "A",
+      "scribe": "H1",
+      "section": "?",
+      "dir": "add",
+      "w1": "al",
+      "w2": "dal",
+      "stem": "al",
+      "para_line_idx": 3,
+      "para_n_lines": 9,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 1,
+      "line_len": 7,
+      "rel_pos_w1": 0.167,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f89v2",
+      "currier": "A",
+      "scribe": "H1",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dair",
+      "w2": "air",
+      "stem": "air",
+      "para_line_idx": 7,
+      "para_n_lines": 8,
+      "para_slot": "PLAST_FINAL_LINE",
+      "w1_idx": 7,
+      "line_len": 14,
+      "rel_pos_w1": 0.538,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "COMMA"
+    },
+    {
+      "folio": "f102r2",
+      "currier": "A",
+      "scribe": "H1",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dol",
+      "w2": "ol",
+      "stem": "ol",
+      "para_line_idx": 3,
+      "para_n_lines": 5,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 5,
+      "line_len": 12,
+      "rel_pos_w1": 0.455,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f102v2",
+      "currier": "A",
+      "scribe": "H1",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dol",
+      "w2": "ol",
+      "stem": "ol",
+      "para_line_idx": 3,
+      "para_n_lines": 7,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 7,
+      "line_len": 11,
+      "rel_pos_w1": 0.7,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f105v",
+      "currier": "B",
+      "scribe": "H3",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dar",
+      "w2": "ar",
+      "stem": "ar",
+      "para_line_idx": 5,
+      "para_n_lines": 38,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 6,
+      "line_len": 13,
+      "rel_pos_w1": 0.5,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f106v",
+      "currier": "B",
+      "scribe": "H3",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dair",
+      "w2": "air",
+      "stem": "air",
+      "para_line_idx": 39,
+      "para_n_lines": 47,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 5,
+      "line_len": 12,
+      "rel_pos_w1": 0.455,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f107r",
+      "currier": "B",
+      "scribe": "H3",
+      "section": "?",
+      "dir": "add",
+      "w1": "al",
+      "w2": "dal",
+      "stem": "al",
+      "para_line_idx": 35,
+      "para_n_lines": 51,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 5,
+      "line_len": 12,
+      "rel_pos_w1": 0.455,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    },
+    {
+      "folio": "f115r",
+      "currier": "B",
+      "scribe": "?",
+      "section": "?",
+      "dir": "drop",
+      "w1": "dar",
+      "w2": "ar",
+      "stem": "ar",
+      "para_line_idx": 7,
+      "para_n_lines": 45,
+      "para_slot": "PARA_INTERIOR",
+      "w1_idx": 9,
+      "line_len": 14,
+      "rel_pos_w1": 0.692,
+      "line_slot": "INTERIOR",
+      "sep_after_w1": "DOT"
+    }
+  ],
+  "summary": {
+    "zl_overall": {
+      "drop_n": 23,
+      "add_n": 7,
+      "total": 30,
+      "drop_pct": 76.67,
+      "binom_p": 0.005223
+    },
+    "zl_p0_vs_non_p0": {
+      "P0_FIRST_LINE": {
+        "drop_n": 0,
+        "add_n": 0,
+        "total": 0,
+        "drop_pct": 0.0,
+        "binom_p": 1.0
+      },
+      "PARA_NON_P0(li>=1)": {
+        "drop_n": 23,
+        "add_n": 7,
+        "total": 30,
+        "drop_pct": 76.67,
+        "binom_p": 0.005223
+      }
+    },
+    "zl_by_line_slot": {
+      "W0_INITIAL(0->1)": {
+        "drop_n": 7,
+        "add_n": 0,
+        "total": 7,
+        "drop_pct": 100.0,
+        "binom_p": 0.015625
+      },
+      "INTERIOR": {
+        "drop_n": 15,
+        "add_n": 7,
+        "total": 22,
+        "drop_pct": 68.18,
+        "binom_p": 0.133801
+      },
+      "WLAST_FINAL(L-2->L-1)": {
+        "drop_n": 1,
+        "add_n": 0,
+        "total": 1,
+        "drop_pct": 100.0,
+        "binom_p": 1.0
+      }
+    },
+    "zl_by_separator": {
+      "DOT": {
+        "drop_n": 21,
+        "add_n": 7,
+        "total": 28,
+        "drop_pct": 75.0,
+        "binom_p": 0.012541
+      },
+      "COMMA": {
+        "drop_n": 2,
+        "add_n": 0,
+        "total": 2,
+        "drop_pct": 100.0,
+        "binom_p": 0.5
+      }
+    },
+    "it2a_by_line_slot": {
+      "W0_INITIAL(0->1)": {
+        "drop_n": 6,
+        "add_n": 0,
+        "total": 6,
+        "drop_pct": 100.0,
+        "binom_p": 0.03125
+      },
+      "INTERIOR": {
+        "drop_n": 12,
+        "add_n": 7,
+        "total": 19,
+        "drop_pct": 63.16,
+        "binom_p": 0.359283
+      },
+      "WLAST_FINAL(L-2->L-1)": {
+        "drop_n": 1,
+        "add_n": 1,
+        "total": 2,
+        "drop_pct": 50.0,
+        "binom_p": 1.0
+      }
+    },
+    "drop_vs_add_mean_rel_pos": [
+      0.393,
+      0.498
+    ],
+    "verdict": "D_DROP_IS_NON_P0_INTERIOR_AND_POST_W1_AUXILIARY_SWITCH"
+  },
+  "historical_plaintext_words_claimed": 0
+}

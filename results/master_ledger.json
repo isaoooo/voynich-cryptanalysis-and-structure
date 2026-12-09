@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1174,
+  "n_experiments_indexed": 1177,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32232,6 +32232,57 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Generalization Test of Currier B / H2 Short-Slot Switching: Directional Full->Bare-Stem Asymmetry Across All R1 Prefixes",
       "headline": "Exp1174 (v15.257.0): Generalization Test of Currier B / H2 Short-Slot Switching Directional \"Prefixed -> Bare-Stem\" Asymmetry Across ALL R1 Prefixes",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1175,
+      "exp_id": "Exp1175",
+      "script": "src/exp1175_scribe_h2_balneo_q13_outlier_and_reset_dissection.py",
+      "result_json": "results/exp1175_scribe_h2_balneo_q13_outlier_and_reset_dissection.json",
+      "figure": "Fig. 378",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "B_Line_Structure",
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Scribe H2 (Balneo Q13 vs Herbal B) Outlier & Line-Wrap Reset Dissection",
+      "headline": "Exp1175 (v15.258.0): Scribe H2 (Balneo Q13 vs Herbal B) Outlier & Reset Dissection. In Exp1173, Scribe H2 was isolated from H1 (dist=1.300, 5/7) and H3 (dist=1.630, 5/7)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1176,
+      "exp_id": "Exp1176",
+      "script": "src/exp1176_d_prefix_drop_clause_boundary_and_paragraph_position_audit.py",
+      "result_json": "results/exp1176_d_prefix_drop_clause_boundary_and_paragraph_position_audit.json",
+      "figure": "Fig. 378",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Clause/Separator-Boundary & Paragraph-Position Audit of d-Prefix-Drop Shortening",
+      "headline": "Exp1176 (v15.258.0): Clause/Separator-Boundary & Paragraph-Position Audit of d-Prefix-Drop Shortening (dar->ar, dol->ol, shedy->shey).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1177,
+      "exp_id": "Exp1177",
+      "script": "src/exp1177_c4_dialect_split_19gate_and_fp8_holdout_diagnostic.py",
+      "result_json": "results/exp1177_c4_dialect_split_19gate_and_fp8_holdout_diagnostic.json",
+      "figure": "Fig. 378",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Single-Pass Zero-Tuning External Holdout Audit of C4+DialectSplit on BENCHMARK.md 19-Gate & FP8",
+      "headline": "Exp1177 (v15.258.0): Single-Pass, Zero-Tuning External Holdout Audit of C4+DialectSplit on BENCHMARK.md (19-Gate + 14D Mahalanobis + 6D) & FP8 + Minimal DFA.",
       "fdr_tests": []
     }
   ]

@@ -32563,6 +32563,106 @@ def build_fig377_exp1172_1174(r1172: dict, r1173: dict, r1174: dict) -> str:
     return "\n".join(svg) + "\n"
 
 
+def build_fig378_exp1175_1177(r1175: dict, r1176: dict, r1177: dict) -> str:
+    """Fig. 378 (v15.258.0): 3-panel synthesis of Exp1175-Exp1177."""
+    W, H = 980, 410
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+        '<rect width="100%" height="100%" fill="#fafbfc"/>',
+        '<text x="490" y="28" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14.5" font-weight="bold" fill="#111827">Fig. 378 (v15.258.0): Scribe H2 Balneo Dissection, d- Drop Position &amp; 19-Gate Holdout</text>',
+        '<text x="490" y="46" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.0" fill="#4b5563">Exp1175: H2 Q13 vs Herbal B split | Exp1176: d- drop 0/0 in P0, 100% at W0 | Exp1177: C4+DialectSplit 10/19 gates (9 walls)</text>',
+    ]
+
+    # Panel A: Exp1175
+    ax, ay, aw, ah = 20, 62, 304, 326
+    svg.append(f'<rect x="{ax}" y="{ay}" width="{aw}" height="{ah}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{ax+12}" y="{ay+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#1e3a8a">A. Exp1175: H2 Section Dissection</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">7D dist &amp; qok/sh/ch burstiness across cohorts</text>')
+
+    cc = r1175["cohort_comparison"]
+    g75 = r1175["generative_10seed_ablation"]
+    metrics_a = [
+        ("Q13 qok/sh/ch", cc["H2_Balneo_Q13"]["vocab_profile"]["qok_sh_ch_family_share_pct"], f"{cc['H2_Balneo_Q13']['vocab_profile']['qok_sh_ch_family_share_pct']:.1f}%", "#dc2626", 100.0),
+        ("HerbalB qok/sh", cc["H2_NonBalneo_HerbalB"]["vocab_profile"]["qok_sh_ch_family_share_pct"], f"{cc['H2_NonBalneo_HerbalB']['vocab_profile']['qok_sh_ch_family_share_pct']:.1f}%", "#2563eb", 100.0),
+        ("Q13 dRing=1%", cc["H2_Balneo_Q13"]["empirical_7d"]["delta_ring_1_share_of_excess_pct"], f"{cc['H2_Balneo_Q13']['empirical_7d']['delta_ring_1_share_of_excess_pct']:.1f}%", "#ea580c", 100.0),
+        ("H2_All dRing=1%", cc["H2_All"]["empirical_7d"]["delta_ring_1_share_of_excess_pct"], f"{cc['H2_All']['empirical_7d']['delta_ring_1_share_of_excess_pct']:.1f}%", "#7c3aed", 100.0),
+        ("Base 7D (4/7)", g75["H2_All_Exp1173Base"]["lag1_7d_distance"]["mean"] * 33.33, f"{g75['H2_All_Exp1173Base']['lag1_7d_distance']['mean']:.2f}", "#64748b", 100.0),
+        ("Q13 Split (5/7)", g75["H2_Balneo_Q13_Split"]["lag1_7d_distance"]["mean"] * 33.33, f"{g75['H2_Balneo_Q13_Split']['lag1_7d_distance']['mean']:.2f}", "#059669", 100.0),
+        ("Pool Split (5/7)", g75["H2_All_Via_SectionSplit"]["lag1_7d_distance"]["mean"] * 33.33, f"{g75['H2_All_Via_SectionSplit']['lag1_7d_distance']['mean']:.2f}", "#10b981", 100.0),
+    ]
+    bar_x = ax + 118
+    bar_max_w = 128
+    for i, (lbl, val, vtxt, col, denom) in enumerate(metrics_a):
+        y = ay + 56 + i * 33
+        bw = max(2.0, bar_max_w * min(val / denom, 1.0))
+        svg.append(f'<text x="{bar_x-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bar_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bar_x+bar_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#065f46">Section split hits 5/7 (up from 4/7); Q13 wrap OR=2.05</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#1e40af">Pooling inflates H2_All dRing=1 (96.7 vs 63.2/57.0%)</text>')
+
+    # Panel B: Exp1176
+    bx, by, bw_box, bh = 338, 62, 304, 326
+    svg.append(f'<rect x="{bx}" y="{by}" width="{bw_box}" height="{bh}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{bx+12}" y="{by+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#065f46">B. Exp1176: d- Drop Slot Audit</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">d- -&gt; bare-stem share (%) by para &amp; line position</text>')
+
+    zs = r1176["zl_stratified"]
+    it_ls = r1176["it2a_replication"]["by_line_slot"]
+    metrics_b = [
+        ("ZL All (23:7)", zs["overall"]["drop_pct"], f"{zs['overall']['drop_pct']:.1f}%", "#2563eb"),
+        ("P0 Header (0:0)", zs["p0_vs_non_p0"]["P0_FIRST_LINE"]["drop_pct"], "0/0", "#94a3b8"),
+        ("Non-P0 (23:7)", zs["p0_vs_non_p0"]["PARA_NON_P0(li>=1)"]["drop_pct"], f"{zs['p0_vs_non_p0']['PARA_NON_P0(li>=1)']['drop_pct']:.1f}%", "#059669"),
+        ("ZL W0 Init (7:0)", zs["by_line_slot"]["W0_INITIAL(0->1)"]["drop_pct"], "100.0%", "#dc2626"),
+        ("IT2a W0 (6:0)", it_ls["W0_INITIAL(0->1)"]["drop_pct"], "100.0%", "#ea580c"),
+        ("ZL Interior (15:7)", zs["by_line_slot"]["INTERIOR"]["drop_pct"], f"{zs['by_line_slot']['INTERIOR']['drop_pct']:.1f}%", "#64748b"),
+        ("ZL DOT (21:7)", zs["by_separator"]["DOT"]["drop_pct"], f"{zs['by_separator']['DOT']['drop_pct']:.1f}%", "#10b981"),
+    ]
+    bx_bar = bx + 118
+    b_max_w = 124
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_b):
+        y = by + 56 + i * 33
+        bw = max(2.0, b_max_w * min(val / 100.0, 1.0)) if val > 0 else 2.0
+        svg.append(f'<text x="{bx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{b_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bx_bar+b_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#b91c1c">Zero d- drop in P0; W0 100% in ZL (7:0) &amp; IT2a (6:0)</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#1e40af">Mean rel_pos: drop=0.393 vs add=0.498</text>')
+
+    # Panel C: Exp1177
+    cx, cy, cw, ch = 656, 62, 304, 326
+    svg.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{cx+12}" y="{cy+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#7c2d12">C. Exp1177: 19-Gate &amp; FP8 Holdout</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Zero-tuning holdout (seed=1177): MS408 vs C4+Split</text>')
+
+    s77 = r1177["summary"]
+    metrics_c = [
+        ("MS408 Gates", 100.0 * s77["ms408_gates_passed_19"] / 19.0, f"{s77['ms408_gates_passed_19']}/19", "#059669"),
+        ("C4+Split Gates", 100.0 * s77["c4_gates_passed_19"] / 19.0, f"{s77['c4_gates_passed_19']}/19", "#d97706"),
+        ("MS408 Hapax%", s77["ms408_h2_beta_hapax"][2], f"{s77['ms408_h2_beta_hapax'][2]:.1f}%", "#2563eb"),
+        ("C4+Split Hapax%", s77["c4_h2_beta_hapax"][2], f"{s77['c4_h2_beta_hapax'][2]:.1f}%", "#dc2626"),
+        ("MS408 Heaps b", s77["ms408_h2_beta_hapax"][1] * 100.0, f"{s77['ms408_h2_beta_hapax'][1]:.3f}", "#2563eb"),
+        ("C4+Split Heaps b", s77["c4_h2_beta_hapax"][1] * 100.0, f"{s77['c4_h2_beta_hapax'][1]:.3f}", "#ea580c"),
+        ("Top100 DFA |Q|", 100.0 * s77["c4_vs_ms_top100_dfa_q"][0] / 60.0, f"{s77['c4_vs_ms_top100_dfa_q'][0]} vs {s77['c4_vs_ms_top100_dfa_q'][1]}", "#7c3aed"),
+    ]
+    cx_bar = cx + 118
+    c_max_w = 120
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_c):
+        y = cy + 56 + i * 33
+        bw = max(2.0, c_max_w * min(val / 100.0, 1.0))
+        svg.append(f'<text x="{cx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{c_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{cx_bar+c_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#065f46">14D={s77["c4_14d_dist"]:.2f}, Maha={s77["c4_mahalanobis_14d"]:.2f}; FP8=False</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#b91c1c">9 Walls: C2,C4,C6,C7,C8,C9,C12,C13,C17</text>')
+
+    svg.append('</svg>')
+    return "\n".join(svg) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -33726,6 +33826,9 @@ def generate_figures() -> list[Path]:
     r1172 = json.loads((RESULTS_DIR / "exp1172_cross_line_wrap_exact_repeat_suppression_and_7of7_closure.json").read_text(encoding="utf-8"))
     r1173 = json.loads((RESULTS_DIR / "exp1173_dialect_split_3elem_hybrid_h1_h2_h3_7d_reproduction.json").read_text(encoding="utf-8"))
     r1174 = json.loads((RESULTS_DIR / "exp1174_all_r1_prefixes_directional_full_to_bare_stem_audit.json").read_text(encoding="utf-8"))
+    r1175 = json.loads((RESULTS_DIR / "exp1175_scribe_h2_balneo_q13_outlier_and_reset_dissection.json").read_text(encoding="utf-8"))
+    r1176 = json.loads((RESULTS_DIR / "exp1176_d_prefix_drop_clause_boundary_and_paragraph_position_audit.json").read_text(encoding="utf-8"))
+    r1177 = json.loads((RESULTS_DIR / "exp1177_c4_dialect_split_19gate_and_fp8_holdout_diagnostic.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -34105,6 +34208,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig375_exp1166_1168_hybrid_mixing_ratio_d_drift_and_unanimous_audit.svg", build_fig375_exp1166_1168(r1166, r1167, r1168)),
         (FIGURES_DIR / "fig376_exp1169_1171_boundary_hybrid_h2_ddrop_ink_and_currier_ab_split.svg", build_fig376_exp1169_1171(r1169, r1170, r1171)),
         (FIGURES_DIR / "fig377_exp1172_1174_wrap_7of7_closure_dialect_split_and_all_r1_prefixes.svg", build_fig377_exp1172_1174(r1172, r1173, r1174)),
+        (FIGURES_DIR / "fig378_exp1175_1177_h2_outlier_d_drop_context_and_19gate_fp8_holdout.svg", build_fig378_exp1175_1177(r1175, r1176, r1177)),
     ]
     written = []
     for path, content in outputs:

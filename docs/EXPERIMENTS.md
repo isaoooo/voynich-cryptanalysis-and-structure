@@ -4405,3 +4405,17 @@ Following prior-experiment lineage verification (`src/check_prior_experiments.py
   - **`d-` is the ONLY prefix surviving BH-FDR in `H2` (`12 vs 1 = 92.3%, p=0.0034`)** and the ONLY nominally significant prefix in full `ZL` (`25 vs 10 = 71.4%, p=0.0167`), whereas all `13` non-`d` prefixes aggregate to complete NULL in both `ZL` (`153 vs 126, p=0.1194`) and `IT2a-n` (`155 vs 126, p=0.0947`) (`0` historical plaintext words claimed).
 
 ![Figure 377 — Wrap Exact-Repeat 7/7 Closure, Dialect-Split 3-Elem Hybrid & All-R1 Prefix Audit](../figures/fig377_exp1172_1174_wrap_7of7_closure_dialect_split_and_all_r1_prefixes.svg)
+
+## Section 361: v15.258.0 — Scribe `H2` Balneo Q13 Dissection, `d-` Prefix Drop Slot Audit & `C4+DialectSplit` 19-Gate / `FP8` Holdout (`Exp1175`–`Exp1177`, `Fig. 378`)
+
+- **Experiment 1175 — Dissection of Scribe `H2` (`Balneo Q13` vs `Herbal B`) Outlier & Reset Strength (`src/exp1175_scribe_h2_balneo_q13_outlier_and_reset_dissection.py`)**:
+  - Split Scribe `H2` (`10,627` tokens, `65` paragraphs) into `H2_Balneo_Q13` (`6,737` tokens, `32` paras) and `H2_NonBalneo_HerbalB` (`3,890` tokens, `33` paras).
+  - Pooling the two contrasting sections inflates `H2_All`'s `delta_ring=1` excess share to `96.7%` (vs `63.2%` in `Q13` and `57.05%` in `Herbal B`), while `Balneo Q13` concentrates `qok/sh/ch` burstiness (`39.19%` vs `27.94%`) and exhibits weaker wrap exact-repeat suppression (`exact_or = 2.046`, `4` wrap exact repeats vs `5.527`, `0` in `Herbal B`). Section-split 10-seed generation raises `H2` convergence hits from `4/7` to `5/7` (`Q13` split `5/7`).
+- **Experiment 1176 — Clause-Boundary & Paragraph-Position Audit of `d-` Directional Shortening (`src/exp1176_d_prefix_drop_clause_boundary_and_paragraph_position_audit.py`)**:
+  - Stratified all `30` `ZL` `d- <-> bare` adjacent pairs (`23 vs 7 = 76.67%, binom p=0.005223`): **`P0_FIRST_LINE` has `0 vs 0` (`0.0%`)**, isolating `100%` of events to `PARA_NON_P0 (li >= 1)`.
+  - At line-initial `W0 (0 -> 1)`, `d-` drops `7 vs 0` (`100.0%, p=0.015625`) in `ZL` and `6 vs 0` (`100.0%, p=0.03125`) in independent `IT2a-n`, with `drop` occurring earlier in the line (`mean_rel_pos = 0.393` vs `add 0.498`).
+- **Experiment 1177 — Single-Pass Zero-Tuning `19`-Gate, `FP8` & Minimal-DFA Holdout Diagnostic of `C4+DialectSplit` (`src/exp1177_c4_dialect_split_19gate_and_fp8_holdout_diagnostic.py`)**:
+  - Evaluated `C4+DialectSplit` in a strict 1-pass holdout (`seed=1177, tuning_passes=0`) against `MS408_Real` (`19/19`, `14D=0.047, Maha=0.169, FP8=True, Top100 DFA |Q|=46`).
+  - `C4+DialectSplit` passes **`10/19`** gates (`C1, C3, C5, C10, C11, C14, C15, C16, C18, C19`; `14D=4.305, Maha=12.222, 6D=3.708`, `Top100 DFA |Q|=50`), while failing `FP8` (`Hapax=39.54%` vs `68.04%`, `Heaps beta=0.6729` vs `0.7203`), `TwoTier`, and `9` structural walls (`C2, C4, C6, C7, C8, C9, C12, C13, C17`) (`0` historical plaintext words claimed).
+
+![Figure 378 — Scribe H2 Balneo Dissection, d- Drop Position & 19-Gate Holdout](../figures/fig378_exp1175_1177_h2_outlier_d_drop_context_and_19gate_fp8_holdout.svg)
