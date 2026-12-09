@@ -1,0 +1,581 @@
+{
+  "experiment": "Exp1208",
+  "title": "Root Cause of A-A vs A-B-A Lexical Divergence: 1st-Order Markov Loop Expectations, Intervening Word B Role & 15th-Century Latin Comparison",
+  "delta_vs_prior_exp1178_1206": "Exp1197/1200/1206 cataloged A-B-A and proved A-A vs A-B-A share paragraphs/flanking frames yet diverge lexically; Exp1208 newly tests 1st-order Markov 2-step return loops (P(B|A)P(A|B)), dissects B's R1 slot-alternation role, and benchmarks A-B-A word-length & lexical profiles against 15c Latin (CREMMA & Alphita).",
+  "part1_markov1_transition_test": {
+    "ms408_obs_total_aba": 293,
+    "ms408_markov1_expected_total_aba": 146.09,
+    "ms408_aba_oe_vs_markov1": 2.006,
+    "top100_obs_aba_vs_markov1_exp_spearman_r_p": [
+      0.838,
+      1.5775457559686189e-27
+    ],
+    "top100_markov_boost_vs_obs_aba_over_aa_spearman_r_p": [
+      0.2709,
+      0.006414869502462525
+    ],
+    "key_words_markov_table": [
+      {
+        "word": "daiin",
+        "freq": 816,
+        "obs_aa": 11,
+        "unigram_exp_aa": 16.24,
+        "obs_aba": 23,
+        "markov1_exp_aba": 15.39,
+        "aba_oe_vs_markov1": 1.49
+      },
+      {
+        "word": "shedy",
+        "freq": 424,
+        "obs_aa": 9,
+        "unigram_exp_aa": 4.97,
+        "obs_aba": 17,
+        "markov1_exp_aba": 6.27,
+        "aba_oe_vs_markov1": 2.71
+      },
+      {
+        "word": "chedy",
+        "freq": 492,
+        "obs_aa": 9,
+        "unigram_exp_aa": 6.51,
+        "obs_aba": 16,
+        "markov1_exp_aba": 9.55,
+        "aba_oe_vs_markov1": 1.68
+      },
+      {
+        "word": "chey",
+        "freq": 337,
+        "obs_aa": 2,
+        "unigram_exp_aa": 3.1,
+        "obs_aba": 10,
+        "markov1_exp_aba": 4.94,
+        "aba_oe_vs_markov1": 2.03
+      },
+      {
+        "word": "shey",
+        "freq": 268,
+        "obs_aa": 1,
+        "unigram_exp_aa": 1.99,
+        "obs_aba": 9,
+        "markov1_exp_aba": 2.97,
+        "aba_oe_vs_markov1": 3.03
+      },
+      {
+        "word": "chol",
+        "freq": 378,
+        "obs_aa": 25,
+        "unigram_exp_aa": 4.12,
+        "obs_aba": 10,
+        "markov1_exp_aba": 4.52,
+        "aba_oe_vs_markov1": 2.21
+      },
+      {
+        "word": "qokeedy",
+        "freq": 306,
+        "obs_aa": 18,
+        "unigram_exp_aa": 2.67,
+        "obs_aba": 6,
+        "markov1_exp_aba": 4.53,
+        "aba_oe_vs_markov1": 1.32
+      },
+      {
+        "word": "qokedy",
+        "freq": 275,
+        "obs_aa": 17,
+        "unigram_exp_aa": 2.11,
+        "obs_aba": 8,
+        "markov1_exp_aba": 4.08,
+        "aba_oe_vs_markov1": 1.96
+      },
+      {
+        "word": "qokeey",
+        "freq": 303,
+        "obs_aa": 12,
+        "unigram_exp_aa": 2.57,
+        "obs_aba": 10,
+        "markov1_exp_aba": 2.84,
+        "aba_oe_vs_markov1": 3.53
+      },
+      {
+        "word": "ol",
+        "freq": 530,
+        "obs_aa": 8,
+        "unigram_exp_aa": 7.49,
+        "obs_aba": 12,
+        "markov1_exp_aba": 6.67,
+        "aba_oe_vs_markov1": 1.8
+      }
+    ]
+  },
+  "part2_intervening_b_morphology_and_slot_role": {
+    "n_aba": 293,
+    "top8_B_r1": [
+      [
+        "NONE",
+        46
+      ],
+      [
+        "qok",
+        29
+      ],
+      [
+        "che",
+        24
+      ],
+      [
+        "o",
+        21
+      ],
+      [
+        "ch",
+        21
+      ],
+      [
+        "da",
+        19
+      ],
+      [
+        "a",
+        19
+      ],
+      [
+        "qo",
+        19
+      ]
+    ],
+    "top8_A_r1": [
+      [
+        "qok",
+        47
+      ],
+      [
+        "che",
+        33
+      ],
+      [
+        "she",
+        31
+      ],
+      [
+        "NONE",
+        30
+      ],
+      [
+        "da",
+        29
+      ],
+      [
+        "o",
+        24
+      ],
+      [
+        "a",
+        20
+      ],
+      [
+        "ok",
+        15
+      ]
+    ],
+    "top10_r1_triples": [
+      [
+        "che->NONE->che",
+        9
+      ],
+      [
+        "she->qok->she",
+        9
+      ],
+      [
+        "qok->she->qok",
+        8
+      ],
+      [
+        "NONE->NONE->NONE",
+        7
+      ],
+      [
+        "a->a->a",
+        7
+      ],
+      [
+        "qok->NONE->qok",
+        6
+      ],
+      [
+        "da->c->da",
+        5
+      ],
+      [
+        "che->che->che",
+        5
+      ],
+      [
+        "she->qo->she",
+        5
+      ],
+      [
+        "qok->qok->qok",
+        5
+      ]
+    ],
+    "top10_word_triples": [
+      [
+        "chol daiin chol",
+        2
+      ],
+      [
+        "aiin or aiin",
+        2
+      ],
+      [
+        "d aiin d",
+        2
+      ],
+      [
+        "qol chedy qol",
+        2
+      ],
+      [
+        "qokain olshey qokain",
+        2
+      ],
+      [
+        "ar aiin ar",
+        2
+      ],
+      [
+        "qokedy qokeedy qokedy",
+        2
+      ],
+      [
+        "qokedy lchedy qokedy",
+        2
+      ],
+      [
+        "shedy qol shedy",
+        2
+      ],
+      [
+        "shedy qokedy shedy",
+        2
+      ]
+    ],
+    "same_r1_AB_pct_vs_bg_pct": [
+      13.31,
+      11.56
+    ],
+    "mean_abs_r1_pos_diff_AB_vs_bg_p": [
+      0.0349,
+      0.0351,
+      0.7973236487129993
+    ],
+    "front_A_back_B_vs_back_A_front_B": [
+      87,
+      82
+    ]
+  },
+  "part3_15c_latin_aba_profiles": {
+    "MS408": {
+      "corpus": "MS408_Full_Prose",
+      "n_windows": 26099,
+      "n_aba": 293,
+      "rate_per_1k": 11.226,
+      "unique_A_types": 100,
+      "top10_A_share_pct": 42.66,
+      "mean_len_A": 4.348,
+      "mean_len_B": 4.713,
+      "bg_mean_len": 4.959,
+      "len_A_vs_B_mw_p": 0.035409742477892095,
+      "top10_A_words": [
+        [
+          "daiin",
+          23
+        ],
+        [
+          "shedy",
+          17
+        ],
+        [
+          "chedy",
+          16
+        ],
+        [
+          "ol",
+          12
+        ],
+        [
+          "chol",
+          10
+        ],
+        [
+          "chey",
+          10
+        ],
+        [
+          "qokain",
+          10
+        ],
+        [
+          "qokeey",
+          10
+        ],
+        [
+          "shey",
+          9
+        ],
+        [
+          "qokedy",
+          8
+        ]
+      ],
+      "top8_triples": [
+        [
+          "chol daiin chol",
+          2
+        ],
+        [
+          "aiin or aiin",
+          2
+        ],
+        [
+          "d aiin d",
+          2
+        ],
+        [
+          "qol chedy qol",
+          2
+        ],
+        [
+          "qokain olshey qokain",
+          2
+        ],
+        [
+          "ar aiin ar",
+          2
+        ],
+        [
+          "qokedy qokeedy qokedy",
+          2
+        ],
+        [
+          "qokedy lchedy qokedy",
+          2
+        ]
+      ]
+    },
+    "CREMMA_15c": {
+      "corpus": "CREMMA_15c_Physical",
+      "n_windows": 37755,
+      "n_aba": 199,
+      "rate_per_1k": 5.271,
+      "unique_A_types": 111,
+      "top10_A_share_pct": 38.19,
+      "mean_len_A": 3.281,
+      "mean_len_B": 5.452,
+      "bg_mean_len": 4.915,
+      "len_A_vs_B_mw_p": 1.1972456653503877e-19,
+      "top10_A_words": [
+        [
+          "et",
+          14
+        ],
+        [
+          "in",
+          10
+        ],
+        [
+          "aut",
+          9
+        ],
+        [
+          "ẽ",
+          9
+        ],
+        [
+          "uł",
+          7
+        ],
+        [
+          "ad",
+          7
+        ],
+        [
+          "ĩ",
+          6
+        ],
+        [
+          "est",
+          5
+        ],
+        [
+          "sem̃",
+          5
+        ],
+        [
+          "aũ",
+          4
+        ]
+      ],
+      "top8_triples": [
+        [
+          "et filio et",
+          4
+        ],
+        [
+          "et filius et",
+          4
+        ],
+        [
+          "in statu in",
+          2
+        ],
+        [
+          "aĩal nescit aĩal",
+          1
+        ],
+        [
+          "alia infanti alia",
+          1
+        ],
+        [
+          "eã tuetur.in eã",
+          1
+        ],
+        [
+          "alia atq alia",
+          1
+        ],
+        [
+          "minꝰ cupiã minꝰ",
+          1
+        ]
+      ]
+    },
+    "Alphita_15c": {
+      "corpus": "Alphita_15c_Physical",
+      "n_windows": 25211,
+      "n_aba": 219,
+      "rate_per_1k": 8.687,
+      "unique_A_types": 69,
+      "top10_A_share_pct": 61.64,
+      "mean_len_A": 3.333,
+      "mean_len_B": 6.489,
+      "bg_mean_len": 5.334,
+      "len_A_vs_B_mw_p": 4.39558338718525e-43,
+      "top10_A_words": [
+        [
+          "et",
+          75
+        ],
+        [
+          "uel",
+          15
+        ],
+        [
+          "est",
+          7
+        ],
+        [
+          "aut",
+          7
+        ],
+        [
+          "diosc",
+          6
+        ],
+        [
+          "vel",
+          6
+        ],
+        [
+          "oleum",
+          6
+        ],
+        [
+          "xal",
+          5
+        ],
+        [
+          "of",
+          5
+        ],
+        [
+          "idem",
+          3
+        ]
+      ],
+      "top8_triples": [
+        [
+          "diosc iii diosc",
+          3
+        ],
+        [
+          "et pinguia et",
+          3
+        ],
+        [
+          "diosc ii diosc",
+          2
+        ],
+        [
+          "iii diosc iii",
+          2
+        ],
+        [
+          "et tenera et",
+          2
+        ],
+        [
+          "wyrt hzl wyrt",
+          2
+        ],
+        [
+          "nec florem nec",
+          2
+        ],
+        [
+          "et molliora et",
+          2
+        ]
+      ]
+    }
+  },
+  "summary": {
+    "aba_obs_vs_markov1_exp_and_oe": [
+      293,
+      146.09,
+      2.006
+    ],
+    "markov1_predicts_aba_counts_r_p": [
+      0.838,
+      1.5775457559686189e-27
+    ],
+    "markov1_predicts_aba_vs_aa_divergence_r_p": [
+      0.2709,
+      0.006414869502462525
+    ],
+    "front_A_back_B_vs_back_A_front_B": [
+      87,
+      82
+    ],
+    "latin_vs_ms_len_A_vs_B": {
+      "MS408": [
+        4.348,
+        4.713,
+        4.959
+      ],
+      "CREMMA_15c": [
+        3.281,
+        5.452,
+        4.915
+      ],
+      "Alphita_15c": [
+        3.333,
+        6.489,
+        5.334
+      ]
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

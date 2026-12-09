@@ -1,0 +1,621 @@
+{
+  "experiment": "Exp1210",
+  "title": "Near-Repeat (Lev == 1) Lag 1..4 Decay Curve vs 15th-Century Latin & 3-Component Morphological Edit Decomposition (R1 vs R3 vs R2)",
+  "delta_vs_prior_exp387_682_1158_1200": "Exp1158 measured lag=1 overall Lev=1 rate without lag 2..4 or slot edit decomposition and Exp1200 measured exact-repeat (Lev=0) lag 1..4 curves vs 15c Latin; Exp1210 newly maps Lev==1 across lag=1..4 vs CREMMA/Alphita and decomposes MS 408 Lev==1 into R1-only, R3-only, R2-only, and boundary edits against within-line shuffle null.",
+  "part1_lev1_lag1_to_4_vs_15c_latin": {
+    "MS408_Full_Prose": {
+      "n_lines": 4128,
+      "lag1": {
+        "n_pairs": 30200,
+        "obs_lev1": 1117,
+        "rate_per_1k": 36.99,
+        "null_mean": 962.71,
+        "oe": 1.16,
+        "z": 6.31
+      },
+      "lag2": {
+        "n_pairs": 26099,
+        "obs_lev1": 928,
+        "rate_per_1k": 35.56,
+        "null_mean": 837.9,
+        "oe": 1.108,
+        "z": 3.52
+      },
+      "lag3": {
+        "n_pairs": 22067,
+        "obs_lev1": 720,
+        "rate_per_1k": 32.63,
+        "null_mean": 708.87,
+        "oe": 1.016,
+        "z": 0.46
+      },
+      "lag4": {
+        "n_pairs": 18201,
+        "obs_lev1": 583,
+        "rate_per_1k": 32.03,
+        "null_mean": 586.11,
+        "oe": 0.995,
+        "z": -0.14
+      }
+    },
+    "ZL_IT_Unanimous": {
+      "n_lines": 1614,
+      "lag1": {
+        "n_pairs": 10615,
+        "obs_lev1": 386,
+        "rate_per_1k": 36.36,
+        "null_mean": 343.31,
+        "oe": 1.124,
+        "z": 2.86
+      },
+      "lag2": {
+        "n_pairs": 9021,
+        "obs_lev1": 350,
+        "rate_per_1k": 38.8,
+        "null_mean": 293.5,
+        "oe": 1.193,
+        "z": 3.68
+      },
+      "lag3": {
+        "n_pairs": 7466,
+        "obs_lev1": 234,
+        "rate_per_1k": 31.34,
+        "null_mean": 244.5,
+        "oe": 0.957,
+        "z": -0.76
+      },
+      "lag4": {
+        "n_pairs": 6002,
+        "obs_lev1": 190,
+        "rate_per_1k": 31.66,
+        "null_mean": 194.65,
+        "oe": 0.976,
+        "z": -0.38
+      }
+    },
+    "Currier_A": {
+      "n_lines": 1556,
+      "lag1": {
+        "n_pairs": 9472,
+        "obs_lev1": 403,
+        "rate_per_1k": 42.55,
+        "null_mean": 319.52,
+        "oe": 1.261,
+        "z": 5.95
+      },
+      "lag2": {
+        "n_pairs": 7923,
+        "obs_lev1": 280,
+        "rate_per_1k": 35.34,
+        "null_mean": 269.49,
+        "oe": 1.039,
+        "z": 0.72
+      },
+      "lag3": {
+        "n_pairs": 6416,
+        "obs_lev1": 214,
+        "rate_per_1k": 33.35,
+        "null_mean": 219.28,
+        "oe": 0.976,
+        "z": -0.4
+      },
+      "lag4": {
+        "n_pairs": 5007,
+        "obs_lev1": 154,
+        "rate_per_1k": 30.76,
+        "null_mean": 171.71,
+        "oe": 0.897,
+        "z": -1.48
+      }
+    },
+    "Currier_B": {
+      "n_lines": 2467,
+      "lag1": {
+        "n_pairs": 20267,
+        "obs_lev1": 697,
+        "rate_per_1k": 34.39,
+        "null_mean": 635.41,
+        "oe": 1.097,
+        "z": 2.93
+      },
+      "lag2": {
+        "n_pairs": 17815,
+        "obs_lev1": 640,
+        "rate_per_1k": 35.92,
+        "null_mean": 555.62,
+        "oe": 1.152,
+        "z": 3.96
+      },
+      "lag3": {
+        "n_pairs": 15378,
+        "obs_lev1": 499,
+        "rate_per_1k": 32.45,
+        "null_mean": 484.26,
+        "oe": 1.03,
+        "z": 0.76
+      },
+      "lag4": {
+        "n_pairs": 12982,
+        "obs_lev1": 426,
+        "rate_per_1k": 32.81,
+        "null_mean": 409.17,
+        "oe": 1.041,
+        "z": 0.91
+      }
+    },
+    "Balneo_Q13": {
+      "n_lines": 745,
+      "lag1": {
+        "n_pairs": 5439,
+        "obs_lev1": 193,
+        "rate_per_1k": 35.48,
+        "null_mean": 211.99,
+        "oe": 0.91,
+        "z": -1.65
+      },
+      "lag2": {
+        "n_pairs": 4707,
+        "obs_lev1": 220,
+        "rate_per_1k": 46.74,
+        "null_mean": 183.19,
+        "oe": 1.201,
+        "z": 2.95
+      },
+      "lag3": {
+        "n_pairs": 3983,
+        "obs_lev1": 173,
+        "rate_per_1k": 43.43,
+        "null_mean": 155.82,
+        "oe": 1.11,
+        "z": 1.64
+      },
+      "lag4": {
+        "n_pairs": 3268,
+        "obs_lev1": 135,
+        "rate_per_1k": 41.31,
+        "null_mean": 129.01,
+        "oe": 1.046,
+        "z": 0.59
+      }
+    },
+    "Stars_Q20": {
+      "n_lines": 1084,
+      "lag1": {
+        "n_pairs": 9629,
+        "obs_lev1": 324,
+        "rate_per_1k": 33.65,
+        "null_mean": 261.32,
+        "oe": 1.24,
+        "z": 4.41
+      },
+      "lag2": {
+        "n_pairs": 8546,
+        "obs_lev1": 262,
+        "rate_per_1k": 30.66,
+        "null_mean": 234.05,
+        "oe": 1.119,
+        "z": 2.2
+      },
+      "lag3": {
+        "n_pairs": 7466,
+        "obs_lev1": 202,
+        "rate_per_1k": 27.06,
+        "null_mean": 206.18,
+        "oe": 0.98,
+        "z": -0.36
+      },
+      "lag4": {
+        "n_pairs": 6402,
+        "obs_lev1": 186,
+        "rate_per_1k": 29.05,
+        "null_mean": 176.65,
+        "oe": 1.053,
+        "z": 0.8
+      }
+    },
+    "Herbal_A": {
+      "n_lines": 1224,
+      "lag1": {
+        "n_pairs": 6573,
+        "obs_lev1": 309,
+        "rate_per_1k": 47.01,
+        "null_mean": 234.22,
+        "oe": 1.319,
+        "z": 5.78
+      },
+      "lag2": {
+        "n_pairs": 5354,
+        "obs_lev1": 193,
+        "rate_per_1k": 36.05,
+        "null_mean": 192.76,
+        "oe": 1.001,
+        "z": 0.02
+      },
+      "lag3": {
+        "n_pairs": 4174,
+        "obs_lev1": 144,
+        "rate_per_1k": 34.5,
+        "null_mean": 153.7,
+        "oe": 0.937,
+        "z": -0.9
+      },
+      "lag4": {
+        "n_pairs": 3087,
+        "obs_lev1": 101,
+        "rate_per_1k": 32.72,
+        "null_mean": 114.28,
+        "oe": 0.884,
+        "z": -1.41
+      }
+    },
+    "CREMMA_15c_Physical": {
+      "n_lines": 6692,
+      "lag1": {
+        "n_pairs": 44246,
+        "obs_lev1": 340,
+        "rate_per_1k": 7.68,
+        "null_mean": 379.48,
+        "oe": 0.896,
+        "z": -2.25
+      },
+      "lag2": {
+        "n_pairs": 37755,
+        "obs_lev1": 338,
+        "rate_per_1k": 8.95,
+        "null_mean": 334.29,
+        "oe": 1.011,
+        "z": 0.23
+      },
+      "lag3": {
+        "n_pairs": 31390,
+        "obs_lev1": 296,
+        "rate_per_1k": 9.43,
+        "null_mean": 290.7,
+        "oe": 1.018,
+        "z": 0.33
+      },
+      "lag4": {
+        "n_pairs": 25244,
+        "obs_lev1": 278,
+        "rate_per_1k": 11.01,
+        "null_mean": 247.27,
+        "oe": 1.124,
+        "z": 2.0
+      }
+    },
+    "Alphita_15c_Physical": {
+      "n_lines": 3961,
+      "lag1": {
+        "n_pairs": 29101,
+        "obs_lev1": 163,
+        "rate_per_1k": 5.6,
+        "null_mean": 214.16,
+        "oe": 0.761,
+        "z": -4.31
+      },
+      "lag2": {
+        "n_pairs": 25211,
+        "obs_lev1": 229,
+        "rate_per_1k": 9.08,
+        "null_mean": 187.59,
+        "oe": 1.221,
+        "z": 3.41
+      },
+      "lag3": {
+        "n_pairs": 21378,
+        "obs_lev1": 184,
+        "rate_per_1k": 8.61,
+        "null_mean": 161.77,
+        "oe": 1.137,
+        "z": 2.0
+      },
+      "lag4": {
+        "n_pairs": 17625,
+        "obs_lev1": 140,
+        "rate_per_1k": 7.94,
+        "null_mean": 137.44,
+        "oe": 1.019,
+        "z": 0.25
+      }
+    }
+  },
+  "part2_morphological_edit_decomposition": {
+    "R1_prefix_only": {
+      "lags": {
+        "lag1": {
+          "obs": 268,
+          "share_of_lev1_pct": 23.99,
+          "null_mean": 246.69,
+          "oe": 1.086,
+          "z": 1.55
+        },
+        "lag2": {
+          "obs": 240,
+          "share_of_lev1_pct": 25.86,
+          "null_mean": 217.25,
+          "oe": 1.105,
+          "z": 1.83
+        },
+        "lag3": {
+          "obs": 189,
+          "share_of_lev1_pct": 26.25,
+          "null_mean": 186.02,
+          "oe": 1.016,
+          "z": 0.24
+        },
+        "lag4": {
+          "obs": 162,
+          "share_of_lev1_pct": 27.79,
+          "null_mean": 157.16,
+          "oe": 1.031,
+          "z": 0.43
+        }
+      },
+      "top6_lag1_examples": [
+        [
+          "okeey->qokeey",
+          16
+        ],
+        [
+          "ar->or",
+          15
+        ],
+        [
+          "okeedy->qokeedy",
+          11
+        ],
+        [
+          "okedy->qokedy",
+          10
+        ],
+        [
+          "chedy->shedy",
+          10
+        ],
+        [
+          "okaiin->otaiin",
+          8
+        ]
+      ]
+    },
+    "R3_suffix_only": {
+      "lags": {
+        "lag1": {
+          "obs": 157,
+          "share_of_lev1_pct": 14.06,
+          "null_mean": 129.47,
+          "oe": 1.213,
+          "z": 3.2
+        },
+        "lag2": {
+          "obs": 131,
+          "share_of_lev1_pct": 14.12,
+          "null_mean": 111.58,
+          "oe": 1.174,
+          "z": 2.28
+        },
+        "lag3": {
+          "obs": 84,
+          "share_of_lev1_pct": 11.67,
+          "null_mean": 94.09,
+          "oe": 0.893,
+          "z": -1.16
+        },
+        "lag4": {
+          "obs": 79,
+          "share_of_lev1_pct": 13.55,
+          "null_mean": 76.06,
+          "oe": 1.039,
+          "z": 0.34
+        }
+      },
+      "top6_lag1_examples": [
+        [
+          "qokedy->qokeedy",
+          26
+        ],
+        [
+          "qokeedy->qokeey",
+          18
+        ],
+        [
+          "daiin->dain",
+          15
+        ],
+        [
+          "qokedy->qokeey",
+          11
+        ],
+        [
+          "qokeey->qokey",
+          7
+        ],
+        [
+          "qokedy->qokey",
+          6
+        ]
+      ]
+    },
+    "R2_root_only": {
+      "lags": {
+        "lag1": {
+          "obs": 78,
+          "share_of_lev1_pct": 6.98,
+          "null_mean": 65.76,
+          "oe": 1.186,
+          "z": 1.73
+        },
+        "lag2": {
+          "obs": 69,
+          "share_of_lev1_pct": 7.44,
+          "null_mean": 57.42,
+          "oe": 1.202,
+          "z": 1.63
+        },
+        "lag3": {
+          "obs": 42,
+          "share_of_lev1_pct": 5.83,
+          "null_mean": 49.32,
+          "oe": 0.852,
+          "z": -1.13
+        },
+        "lag4": {
+          "obs": 39,
+          "share_of_lev1_pct": 6.69,
+          "null_mean": 41.12,
+          "oe": 0.948,
+          "z": -0.35
+        }
+      },
+      "top6_lag1_examples": [
+        [
+          "ky->ty",
+          3
+        ],
+        [
+          "kchy->tchy",
+          2
+        ],
+        [
+          "qokeeody->qokeody",
+          2
+        ],
+        [
+          "chckhy->chcthy",
+          2
+        ],
+        [
+          "qotedy->qoteedy",
+          2
+        ],
+        [
+          "keeey->keey",
+          2
+        ]
+      ]
+    },
+    "boundary_or_multi": {
+      "lags": {
+        "lag1": {
+          "obs": 614,
+          "share_of_lev1_pct": 54.97,
+          "null_mean": 519.1,
+          "oe": 1.183,
+          "z": 4.84
+        },
+        "lag2": {
+          "obs": 488,
+          "share_of_lev1_pct": 52.59,
+          "null_mean": 450.92,
+          "oe": 1.082,
+          "z": 2.18
+        },
+        "lag3": {
+          "obs": 405,
+          "share_of_lev1_pct": 56.25,
+          "null_mean": 379.68,
+          "oe": 1.067,
+          "z": 1.44
+        },
+        "lag4": {
+          "obs": 303,
+          "share_of_lev1_pct": 51.97,
+          "null_mean": 312.93,
+          "oe": 0.968,
+          "z": -0.57
+        }
+      },
+      "top6_lag1_examples": [
+        [
+          "al->ar",
+          24
+        ],
+        [
+          "l->o",
+          23
+        ],
+        [
+          "ol->or",
+          17
+        ],
+        [
+          "chol->chor",
+          16
+        ],
+        [
+          "chol->shol",
+          12
+        ],
+        [
+          "chedy->lchedy",
+          12
+        ]
+      ]
+    }
+  },
+  "summary": {
+    "ms408_lev1_lag1_to_4_rate_1k": [
+      36.99,
+      35.56,
+      32.63,
+      32.03
+    ],
+    "ms408_lev1_lag1_to_4_z": [
+      6.31,
+      3.52,
+      0.46,
+      -0.14
+    ],
+    "cremma_lev1_lag1_to_4_rate_1k_and_z": [
+      [
+        7.68,
+        8.95,
+        9.43,
+        11.01
+      ],
+      [
+        -2.25,
+        0.23,
+        0.33,
+        2.0
+      ]
+    ],
+    "alphita_lev1_lag1_to_4_rate_1k_and_z": [
+      [
+        5.6,
+        9.08,
+        8.61,
+        7.94
+      ],
+      [
+        -4.31,
+        3.41,
+        2.0,
+        0.25
+      ]
+    ],
+    "lag1_morphological_decomp_share_oe_z": {
+      "R1_prefix_only": [
+        23.99,
+        1.086,
+        1.55
+      ],
+      "R3_suffix_only": [
+        14.06,
+        1.213,
+        3.2
+      ],
+      "R2_root_only": [
+        6.98,
+        1.186,
+        1.73
+      ],
+      "boundary_or_multi": [
+        54.97,
+        1.183,
+        4.84
+      ]
+    }
+  },
+  "historical_plaintext_words_claimed": 0
+}

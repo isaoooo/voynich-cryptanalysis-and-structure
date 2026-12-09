@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1207,
-  "n_edges": 1828,
+  "n_nodes": 1210,
+  "n_edges": 1837,
   "status_counts": {
     "refuted": 48,
-    "supported": 1055,
+    "supported": 1058,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1438,
+    "derived_from": 1447,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -13038,6 +13038,11 @@
           "exp_id": "Exp400",
           "exp_num": 400,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1210",
+          "exp_num": 1210,
+          "relation": "derived_from"
         }
       ]
     },
@@ -19534,6 +19539,11 @@
           "exp_id": "Exp1205",
           "exp_num": 1205,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1209",
+          "exp_num": 1209,
+          "relation": "derived_from"
         }
       ]
     },
@@ -20585,6 +20595,11 @@
         {
           "exp_id": "Exp626",
           "exp_num": 626,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1209",
+          "exp_num": 1209,
           "relation": "derived_from"
         }
       ]
@@ -39716,6 +39731,11 @@
           "exp_id": "Exp1203",
           "exp_num": 1203,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1210",
+          "exp_num": 1210,
+          "relation": "derived_from"
         }
       ]
     },
@@ -40381,6 +40401,11 @@
           "exp_id": "Exp1184",
           "exp_num": 1184,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1208",
+          "exp_num": 1208,
+          "relation": "derived_from"
         }
       ]
     },
@@ -40659,6 +40684,11 @@
         {
           "exp_id": "Exp1189",
           "exp_num": 1189,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1209",
+          "exp_num": 1209,
           "relation": "derived_from"
         }
       ]
@@ -41032,6 +41062,11 @@
           "exp_id": "Exp1206",
           "exp_num": 1206,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1208",
+          "exp_num": 1208,
+          "relation": "derived_from"
         }
       ]
     },
@@ -41134,6 +41169,11 @@
         {
           "exp_id": "Exp1203",
           "exp_num": 1203,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1210",
+          "exp_num": 1210,
           "relation": "derived_from"
         }
       ]
@@ -41318,7 +41358,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1208",
+          "exp_num": 1208,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1207",
@@ -41343,6 +41389,106 @@
         {
           "exp_id": "Exp1193",
           "exp_num": 1193,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1208",
+      "exp_num": 1208,
+      "title": "Root Cause of A-A vs A-B-A Lexical Divergence: 1st-Order Markov Loop Expectations, Intervening Word B Role & 15th-Century Latin Comparison",
+      "headline": "Exp1208 — Root Cause of A-A vs A-B-A Lexical Divergence 1st-Order Markov Transition Expectations, Intervening Word B Morphological Role & 15th-Century Latin Comparison.",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 389",
+      "script": "src/exp1208_aa_vs_aba_lexical_divergence_markov_intervening_b_and_15c_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp1178",
+          "exp_num": 1178,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1197",
+          "exp_num": 1197,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1206",
+          "exp_num": 1206,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1209",
+      "exp_num": 1209,
+      "title": "Closing the folio_y Vertical-Drift Series: 150-dpi Physical Pitch/Ink Vertical Trajectories & Page-Reset Sawtooth Audit (Stars_Q20 vs Balneo_Q13)",
+      "headline": "Exp1209 — Closing the folio_y Vertical-Drift Series 150-dpi Raw-Ink Darkness & Physical Line-Pitch Vertical Trajectories + Quire/Bifolio Reset Audit",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 389",
+      "script": "src/exp1209_folio_y_independent_drifts_150dpi_ink_pitch_and_bifolio_continuity.py",
+      "parents": [
+        {
+          "exp_id": "Exp575",
+          "exp_num": 575,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp606",
+          "exp_num": 606,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1186",
+          "exp_num": 1186,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1210",
+      "exp_num": 1210,
+      "title": "Near-Repeat (Lev == 1) Lag 1..4 Decay Curve vs 15th-Century Latin & 3-Component Morphological Edit Decomposition (R1 vs R3 vs R2)",
+      "headline": "Exp1210 — Near-Repeat (Lev == 1) Lag 1..4 Decay Curve vs 15th-Century Latin (CREMMA & Alphita) & 3-Component Morphological Edit Decomposition (R1 Prefix-Swap vs R3 Suffix-Swap vs R2 Root-Edit).",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 389",
+      "script": "src/exp1210_lev1_near_repeat_lag1_to_4_curve_and_r1_r2_r3_edit_decomposition_vs_15c_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp387",
+          "exp_num": 387,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1158",
+          "exp_num": 1158,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1200",
+          "exp_num": 1200,
           "relation": "derived_from"
         }
       ],
@@ -46742,6 +46888,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp387",
+      "target": "Exp1210",
+      "source_num": 387,
+      "target_num": 1210,
+      "relation": "derived_from",
+      "note": "Cited in Exp1210 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp388",
       "target": "Exp402",
       "source_num": 388,
@@ -49253,6 +49408,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp575",
+      "target": "Exp1209",
+      "source_num": 575,
+      "target_num": 1209,
+      "relation": "derived_from",
+      "note": "Cited in Exp1209 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp576",
       "target": "Exp579",
       "source_num": 576,
@@ -49673,6 +49837,15 @@
       "target_num": 626,
       "relation": "derived_from",
       "note": "Cited in Exp626 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp606",
+      "target": "Exp1209",
+      "source_num": 606,
+      "target_num": 1209,
+      "relation": "derived_from",
+      "note": "Cited in Exp1209 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -57263,6 +57436,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1158",
+      "target": "Exp1210",
+      "source_num": 1158,
+      "target_num": 1210,
+      "relation": "derived_from",
+      "note": "Cited in Exp1210 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1159",
       "target": "Exp1161",
       "source_num": 1159,
@@ -57506,6 +57688,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1178",
+      "target": "Exp1208",
+      "source_num": 1178,
+      "target_num": 1208,
+      "relation": "derived_from",
+      "note": "Cited in Exp1208 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1179",
       "target": "Exp1182",
       "source_num": 1179,
@@ -57611,6 +57802,15 @@
       "target_num": 1189,
       "relation": "derived_from",
       "note": "Cited in Exp1189 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1186",
+      "target": "Exp1209",
+      "source_num": 1186,
+      "target_num": 1209,
+      "relation": "derived_from",
+      "note": "Cited in Exp1209 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -57758,6 +57958,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1197",
+      "target": "Exp1208",
+      "source_num": 1197,
+      "target_num": 1208,
+      "relation": "derived_from",
+      "note": "Cited in Exp1208 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1198",
       "target": "Exp1201",
       "source_num": 1198,
@@ -57785,6 +57994,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1200",
+      "target": "Exp1210",
+      "source_num": 1200,
+      "target_num": 1210,
+      "relation": "derived_from",
+      "note": "Cited in Exp1210 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1201",
       "target": "Exp1202",
       "source_num": 1201,
@@ -57800,6 +58018,15 @@
       "target_num": 1206,
       "relation": "derived_from",
       "note": "Cited in Exp1206 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1206",
+      "target": "Exp1208",
+      "source_num": 1206,
+      "target_num": 1208,
+      "relation": "derived_from",
+      "note": "Cited in Exp1208 docstring",
       "evidence_source": "docstring"
     }
   ]

@@ -1223,6 +1223,9 @@ from exp1204_kt_residual_coupling_simpson_stratified_shuffle_and_r1_pair_decompo
 from exp1205_cross_codex_folio_y_all18_r1_r3_map_and_illustration_layout_control import run_exp1205
 from exp1206_immediate_aa_vs_aba_palindrome_lexical_overlap_context_and_cooccurrence import run_exp1206
 from exp1207_currierB_kt_coupling_r2_stem_control_strict_interior_and_lag_decomposition import run_exp1207
+from exp1208_aa_vs_aba_lexical_divergence_markov_intervening_b_and_15c_latin import run_exp1208
+from exp1209_folio_y_independent_drifts_150dpi_ink_pitch_and_bifolio_continuity import run_exp1209
+from exp1210_lev1_near_repeat_lag1_to_4_curve_and_r1_r2_r3_edit_decomposition_vs_15c_latin import run_exp1210
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2457,6 +2460,9 @@ def main():
     r1205 = run_exp1205()
     r1206 = run_exp1206()
     r1207 = run_exp1207()
+    r1208 = run_exp1208()
+    r1209 = run_exp1209()
+    r1210 = run_exp1210()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3925,6 +3931,12 @@ def main():
             "exp1206_aa_aba_oe_r": r1206["part1_lexical_overlap_and_morphology"]["top100_freq_controlled_oe_spearman_r_p"][0],
             "exp1207_curB_strict_interior_para3_z": r1207["part2_strict_interior_vs_boundary_simpson_control"]["Currier_B"]["strict_interior_shuffles"]["Para_RelPos3Bin"]["all_lags"]["residual_z"],
             "exp1207_curB_same_r2_res_z": r1207["part1_same_vs_diff_r2_stem_control"]["Currier_B"]["same_R2"]["residual_z"],
+            "exp1208_aba_oe_vs_markov1": r1208["part1_markov1_transition_test"]["ms408_aba_oe_vs_markov1"],
+            "exp1208_markov1_divergence_r": r1208["part1_markov1_transition_test"]["top100_markov_boost_vs_obs_aba_over_aa_spearman_r_p"][0],
+            "exp1209_balneo_qok_reset_jump": r1209["part2_sawtooth_reset_vs_quire_continuity"]["Balneo_Q13"]["mean_page_boundary_reset_jump_nextTop_minus_prevBot"],
+            "exp1209_balneo_dark_vs_text_r": r1209["part1_150dpi_vertical_pitch_and_ink"]["Balneo_Q13"]["text_slope_vs_darkness_slope_r_p"][0],
+            "exp1210_ms408_lev1_lag1_z": r1210["part1_lev1_lag1_to_4_vs_15c_latin"]["MS408_Full_Prose"]["lag1"]["z"],
+            "exp1210_balneo_lev1_lag2_z": r1210["part1_lev1_lag1_to_4_vs_15c_latin"]["Balneo_Q13"]["lag2"]["z"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

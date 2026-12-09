@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 440" width="1040" height="440" role="img" aria-label="Fig. 389 — A-B-A 2x Markov-1 Rebound (Exp1208), folio_y Series Close (Exp1209) &amp; Lev=1 Lag 1-4 vs 15c Latin (Exp1210)">
+  <title>Fig. 389 — A-B-A 2x Markov-1 Rebound (Exp1208), folio_y Series Close (Exp1209) &amp; Lev=1 Lag 1-4 vs 15c Latin (Exp1210)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="1038" height="438" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="24" y="32" class="title">Fig. 389 — A-B-A 2x Markov-1 Rebound (Exp1208), folio_y Close (Exp1209) &amp; Lev=1 Lag 1-4 vs 15c Latin (Exp1210)</text>
+  <text x="24" y="50" class="note">Zero synthetic expansion: A-B-A is 2.01x above Markov-1; folio_y physical fatigue refuted (CLOSED); MS408 Lev=1 peaks at lag1 (6x Latin).</text>
+  <rect x="20" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="34" y="86" class="subtitle">A. Exp1208: A-B-A vs Markov-1 &amp; Latin</text>
+  <text x="34" y="102" class="axis" style="font-size:9.1px">Mean word length in A-B-A: A (blue) vs B (orange)</text>
+  <text x="34" y="129" class="axis" style="font-size:8.7px">MS 408</text>
+  <rect x="108" y="116" width="90.1" height="9" rx="2" fill="#2563eb"/>
+  <rect x="108" y="127" width="97.6" height="9" rx="2" fill="#ea580c"/>
+  <text x="211.6" y="130" class="axis" style="font-size:8.2px">4.35/4.71 (+0.36 ch)</text>
+  <text x="34" y="165" class="axis" style="font-size:8.7px">CREMMA 15c</text>
+  <rect x="108" y="152" width="68.0" height="9" rx="2" fill="#2563eb"/>
+  <rect x="108" y="163" width="112.9" height="9" rx="2" fill="#ea580c"/>
+  <text x="226.9" y="166" class="axis" style="font-size:8.2px">3.28/5.45 (+2.17 ch)</text>
+  <text x="34" y="201" class="axis" style="font-size:8.7px">Alphita 15c</text>
+  <rect x="108" y="188" width="69.0" height="9" rx="2" fill="#2563eb"/>
+  <rect x="108" y="199" width="134.4" height="9" rx="2" fill="#ea580c"/>
+  <text x="248.4" y="202" class="axis" style="font-size:8.2px">3.33/6.49 (+3.16 ch)</text>
+  <line x1="34" y1="234" x2="328" y2="234" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="34" y="252" class="axis" style="font-size:9.0px;font-weight:700">1st-Order Markov Loop Test (MS 408):</text>
+  <text x="34" y="270" class="axis" style="font-size:8.6px;fill:#dc2626">Obs A-B-A 293 vs Markov-1 146.1 (O/E=2.01x!)</text>
+  <text x="34" y="287" class="axis" style="font-size:8.6px">Markov-1 predicts counts r=+0.838 (1.6e-27)</text>
+  <text x="34" y="304" class="axis" style="font-size:8.6px">Predicts A-B-A/A-A split r=+0.271 (p=0.0064)</text>
+  <text x="34" y="321" class="axis" style="font-size:8.6px">Symmetric slot bounce: front-&gt;back 87 vs 82</text>
+  <text x="34" y="338" class="axis" style="font-size:8.6px">Latin A=et/in/uel (3.3ch); MS=shedy/daiin</text>
+  <text x="34" y="362" class="axis" style="font-size:8.6px;font-weight:700">Genuine 2-step rebound beyond Markov-1.</text>
+  <rect x="358" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="372" y="86" class="subtitle">B. Exp1209: folio_y 150-dpi Audit (CLOSED)</text>
+  <text x="372" y="102" class="axis" style="font-size:9.1px">Verified Balneo Q13 (19/19) &amp; Herbal A (74/80)</text>
+  <line x1="516.0" y1="112" x2="516.0" y2="262" stroke="#94a3b8" stroke-dasharray="2,2"/>
+  <text x="372" y="126" class="axis" style="font-size:8.5px">Q13 Pitch_y</text>
+  <rect x="516.0" y="115" width="6.9" height="12" rx="2" fill="#94a3b8"/>
+  <text x="528.9" y="125" class="axis" style="font-size:8.2px">+0.038 (p=0.80 NS)</text>
+  <text x="372" y="150" class="axis" style="font-size:8.5px">Q13 Ink_y</text>
+  <rect x="443.4" y="139" width="72.6" height="12" rx="2" fill="#2563eb"/>
+  <text x="522.0" y="149" class="axis" style="font-size:8.2px">-0.404 (p=5e-5*)</text>
+  <text x="372" y="174" class="axis" style="font-size:8.5px">Q13 Txt~Ink</text>
+  <rect x="516.0" y="163" width="6.9" height="12" rx="2" fill="#94a3b8"/>
+  <text x="528.9" y="173" class="axis" style="font-size:8.2px">+0.039 (p=0.88 NS)</text>
+  <text x="372" y="198" class="axis" style="font-size:8.5px">HA Pitch_y</text>
+  <rect x="507.6" y="187" width="8.4" height="12" rx="2" fill="#94a3b8"/>
+  <text x="522.0" y="197" class="axis" style="font-size:8.2px">-0.047 (p=0.88 NS)</text>
+  <text x="372" y="222" class="axis" style="font-size:8.5px">HA Ink_y</text>
+  <rect x="516.0" y="211" width="13.8" height="12" rx="2" fill="#94a3b8"/>
+  <text x="535.8" y="221" class="axis" style="font-size:8.2px">+0.077 (p=0.19 NS)</text>
+  <text x="372" y="246" class="axis" style="font-size:8.5px">HA Txt~Ink</text>
+  <rect x="514.0" y="235" width="2.0" height="12" rx="2" fill="#94a3b8"/>
+  <text x="522.0" y="245" class="axis" style="font-size:8.2px">-0.006 (p=0.96 NS)</text>
+  <line x1="372" y1="274" x2="666" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="372" y="292" class="axis" style="font-size:9.0px;font-weight:700">Page-Reset Sawtooth vs Physical Fatigue:</text>
+  <text x="372" y="310" class="axis" style="font-size:8.6px;fill:#0f766e">Q13 qok+ok: drop -3.81 -&gt; reset +4.01 (p=0.027)</text>
+  <text x="372" y="327" class="axis" style="font-size:8.6px">Q13 text slope != pitch/ink (p=0.13 / 0.88 NS)</text>
+  <text x="372" y="344" class="axis" style="font-size:8.6px">Q20: 0/23 mapped (excl.); reset NS (p=0.68)</text>
+  <text x="372" y="361" class="axis" style="font-size:8.6px">Quire monotonic drift NS (Q13 0.23; Q20 0.32)</text>
+  <text x="372" y="382" class="axis" style="font-size:8.6px;font-weight:700">Physical fatigue refuted; folio_y CLOSED.</text>
+  <rect x="696" y="64" width="324" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="710" y="86" class="subtitle">C. Exp1210: Lev=1 Lag 1-4 vs 15c Latin</text>
+  <text x="710" y="102" class="axis" style="font-size:9.1px">Within-line shuffle z-score at lag 1..4</text>
+  <line x1="856.0" y1="112" x2="856.0" y2="262" stroke="#94a3b8" stroke-dasharray="2,2"/>
+  <text x="710" y="126" class="axis" style="font-size:8.5px">MS408 lag1</text>
+  <rect x="856.0" y="115" width="75.7" height="12" rx="2" fill="#1d4ed8"/>
+  <text x="936.7" y="125" class="axis" style="font-size:8.1px">z=+6.3 (37.0/1k)</text>
+  <text x="710" y="150" class="axis" style="font-size:8.5px">MS408 lag2</text>
+  <rect x="856.0" y="139" width="42.2" height="12" rx="2" fill="#3b82f6"/>
+  <text x="903.2" y="149" class="axis" style="font-size:8.1px">z=+3.5 (35.6/1k)</text>
+  <text x="710" y="174" class="axis" style="font-size:8.5px">HerbalA l1</text>
+  <rect x="856.0" y="163" width="69.4" height="12" rx="2" fill="#0d9488"/>
+  <text x="930.4" y="173" class="axis" style="font-size:8.1px">z=+5.8 (47.0/1k)</text>
+  <text x="710" y="198" class="axis" style="font-size:8.5px">Balneo l2</text>
+  <rect x="856.0" y="187" width="35.4" height="12" rx="2" fill="#7c3aed"/>
+  <text x="896.4" y="197" class="axis" style="font-size:8.1px">z=+3.0 (46.7/1k)</text>
+  <text x="710" y="222" class="axis" style="font-size:8.5px">CREMMA l1</text>
+  <rect x="829.0" y="211" width="27.0" height="12" rx="2" fill="#ea580c"/>
+  <text x="861.0" y="221" class="axis" style="font-size:8.1px">z=-2.2 (7.7/1k)</text>
+  <text x="710" y="246" class="axis" style="font-size:8.5px">Alphita l1</text>
+  <rect x="804.3" y="235" width="51.7" height="12" rx="2" fill="#dc2626"/>
+  <text x="861.0" y="245" class="axis" style="font-size:8.1px">z=-4.3 (5.6/1k)</text>
+  <line x1="710" y1="274" x2="1006" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="710" y="292" class="axis" style="font-size:9.0px;font-weight:700">Morphological Edit Drivers (lag=1):</text>
+  <text x="710" y="310" class="axis" style="font-size:8.6px;fill:#0f766e">R3 suffix swap: O/E=1.213 (z=+3.20*)</text>
+  <text x="710" y="327" class="axis" style="font-size:8.6px;fill:#0f766e">Boundary/end-char: 55.0%, O/E=1.18 (z=+4.84*)</text>
+  <text x="710" y="344" class="axis" style="font-size:8.6px">R1-only (z=+1.55 NS); R2-only (z=+1.73 NS)</text>
+  <text x="710" y="361" class="axis" style="font-size:8.6px">CurA=lag1 burst (z=+6.0); Q13=lag2 (z=+3.0)</text>
+  <text x="710" y="382" class="axis" style="font-size:8.6px;font-weight:700">Stem-fixed suffix/end-char local jitter.</text>
+  <text x="24" y="428" class="note">Sources: results/exp1208_*.json, exp1209_*.json, exp1210_*.json (v15.269.0). Zero historical plaintext words claimed.</text>
+</svg>

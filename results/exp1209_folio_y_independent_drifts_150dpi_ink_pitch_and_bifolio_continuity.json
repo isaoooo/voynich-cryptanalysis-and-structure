@@ -1,0 +1,143 @@
+{
+  "experiment": "Exp1209",
+  "title": "Closing the folio_y Vertical-Drift Series: 150-dpi Physical Pitch/Ink Vertical Trajectories & Page-Reset Sawtooth Audit (Stars_Q20 vs Balneo_Q13)",
+  "delta_vs_prior_exp575_606_1186_1205": "Exp606/1202/1205 mapped text-only vertical curves and Exp1186 measured folio-mean pitch by scribe; Exp1209 newly measures within-folio vertical trajectories of 150-dpi physical line-pitch and ink darkness on strictly verified mapped folios plus page-boundary sawtooth resets to formally CLOSE the folio_y series.",
+  "part1_150dpi_vertical_pitch_and_ink": {
+    "Stars_Q20": {
+      "target_text_metric": "qot_ot_r",
+      "total_section_folios": 23,
+      "verified_mapped_measured_folios": 0,
+      "excluded_unmapped_folios": 23
+    },
+    "Balneo_Q13": {
+      "target_text_metric": "qok_ok_r",
+      "total_section_folios": 19,
+      "verified_mapped_measured_folios": 19,
+      "excluded_unmapped_folios": 0,
+      "median_pitch_px": 51.0,
+      "pitch_vs_y_median_r": 0.0381,
+      "pitch_vs_y_frac_neg_pct": 47.4,
+      "pitch_vs_y_wilcoxon_p": 0.7982521057128906,
+      "darkness_vs_y_median_r": -0.4035,
+      "darkness_vs_y_frac_neg_pct": 94.7,
+      "darkness_vs_y_wilcoxon_p": 5.340576171875e-05,
+      "text_slope_vs_pitch_slope_r_p": [
+        0.3579,
+        0.13246027752463965
+      ],
+      "text_slope_vs_darkness_slope_r_p": [
+        0.0386,
+        0.8753438786249874
+      ]
+    },
+    "Herbal_A": {
+      "target_text_metric": "qot_ot_r",
+      "total_section_folios": 80,
+      "verified_mapped_measured_folios": 74,
+      "excluded_unmapped_folios": 6,
+      "median_pitch_px": 65.75,
+      "pitch_vs_y_median_r": -0.0466,
+      "pitch_vs_y_frac_neg_pct": 54.1,
+      "pitch_vs_y_wilcoxon_p": 0.8817821049874897,
+      "darkness_vs_y_median_r": 0.0768,
+      "darkness_vs_y_frac_neg_pct": 45.9,
+      "darkness_vs_y_wilcoxon_p": 0.19140771551914737,
+      "text_slope_vs_pitch_slope_r_p": [
+        -0.1696,
+        0.14846167927038156
+      ],
+      "text_slope_vs_darkness_slope_r_p": [
+        -0.006,
+        0.9595397361540589
+      ]
+    }
+  },
+  "part2_sawtooth_reset_vs_quire_continuity": {
+    "Stars_Q20": {
+      "n_folios": 23,
+      "metric": "qot_ot",
+      "mean_within_folio_drop_bot_minus_top": -0.74,
+      "within_folio_drop_wilcoxon_p": 0.3446848392486572,
+      "mean_page_boundary_reset_jump_nextTop_minus_prevBot": 0.482,
+      "frac_positive_reset_jumps_pct": 45.5,
+      "reset_jump_wilcoxon_p": 0.6788630485534668,
+      "quire_order_monotonic_r_p": [
+        -0.2154,
+        0.32357621730698904
+      ],
+      "same_leaf_recto_vs_verso_slope_n_r_p": [
+        11,
+        0.3727,
+        0.258925873684222
+      ]
+    },
+    "Balneo_Q13": {
+      "n_folios": 19,
+      "metric": "qok_ok",
+      "mean_within_folio_drop_bot_minus_top": -3.808,
+      "within_folio_drop_wilcoxon_p": 0.00945281982421875,
+      "mean_page_boundary_reset_jump_nextTop_minus_prevBot": 4.006,
+      "frac_positive_reset_jumps_pct": 61.1,
+      "reset_jump_wilcoxon_p": 0.02684783935546875,
+      "quire_order_monotonic_r_p": [
+        0.2877,
+        0.23229760395710108
+      ],
+      "same_leaf_recto_vs_verso_slope_n_r_p": [
+        9,
+        -0.3833,
+        0.3084952723803716
+      ]
+    }
+  },
+  "summary": {
+    "150dpi_stars_q20_n_pitch_dark_textcorr": {
+      "verified_mapped_measured_folios": 0,
+      "excluded_unmapped_folios": 23,
+      "pitch_vs_y_median_r": null,
+      "pitch_vs_y_wilcoxon_p": null,
+      "darkness_vs_y_median_r": null,
+      "darkness_vs_y_wilcoxon_p": null,
+      "text_slope_vs_pitch_slope_r_p": null,
+      "text_slope_vs_darkness_slope_r_p": null
+    },
+    "150dpi_balneo_q13_n_pitch_dark_textcorr": {
+      "verified_mapped_measured_folios": 19,
+      "excluded_unmapped_folios": 0,
+      "pitch_vs_y_median_r": 0.0381,
+      "pitch_vs_y_wilcoxon_p": 0.7982521057128906,
+      "darkness_vs_y_median_r": -0.4035,
+      "darkness_vs_y_wilcoxon_p": 5.340576171875e-05,
+      "text_slope_vs_pitch_slope_r_p": [
+        0.3579,
+        0.13246027752463965
+      ],
+      "text_slope_vs_darkness_slope_r_p": [
+        0.0386,
+        0.8753438786249874
+      ]
+    },
+    "sawtooth_reset_jumps": {
+      "Stars_Q20": {
+        "within_drop": -0.74,
+        "reset_jump": 0.482,
+        "reset_p": 0.6788630485534668,
+        "quire_r_p": [
+          -0.2154,
+          0.32357621730698904
+        ]
+      },
+      "Balneo_Q13": {
+        "within_drop": -3.808,
+        "reset_jump": 4.006,
+        "reset_p": 0.02684783935546875,
+        "quire_r_p": [
+          0.2877,
+          0.23229760395710108
+        ]
+      }
+    },
+    "series_status": "CLOSED"
+  },
+  "historical_plaintext_words_claimed": 0
+}

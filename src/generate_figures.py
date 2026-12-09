@@ -33755,6 +33755,123 @@ def build_fig388_exp1205_1207(r1205: dict, r1206: dict, r1207: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+
+def build_fig389_exp1208_1210(r1208: dict, r1209: dict, r1210: dict) -> str:
+    w, h = 1040, 440
+    lines = _svg_header(
+        w,
+        h,
+        "Fig. 389 — A-B-A 2x Markov-1 Rebound (Exp1208), folio_y Series Close (Exp1209) & Lev=1 Lag 1-4 vs 15c Latin (Exp1210)",
+    )
+    lines.append('  <text x="24" y="32" class="title">Fig. 389 — A-B-A 2x Markov-1 Rebound (Exp1208), folio_y Close (Exp1209) &amp; Lev=1 Lag 1-4 vs 15c Latin (Exp1210)</text>')
+    lines.append('  <text x="24" y="50" class="note">Zero synthetic expansion: A-B-A is 2.01x above Markov-1; folio_y physical fatigue refuted (CLOSED); MS408 Lev=1 peaks at lag1 (6x Latin).</text>')
+
+    # Panel A: Exp1208 A-B-A vs Markov-1 & 15c Latin len(A) vs len(B)
+    lines.append('  <rect x="20" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="34" y="86" class="subtitle">A. Exp1208: A-B-A vs Markov-1 &amp; Latin</text>')
+    lines.append('  <text x="34" y="102" class="axis" style="font-size:9.1px">Mean word length in A-B-A: A (blue) vs B (orange)</text>')
+
+    p3 = r1208["summary"]["latin_vs_ms_len_A_vs_B"]
+    rows_a = [
+        ("MS 408", p3["MS408"][0], p3["MS408"][1], "+0.36 ch"),
+        ("CREMMA 15c", p3["CREMMA_15c"][0], p3["CREMMA_15c"][1], "+2.17 ch"),
+        ("Alphita 15c", p3["Alphita_15c"][0], p3["Alphita_15c"][1], "+3.16 ch"),
+    ]
+    y0 = 116
+    for lbl, la, lb, dtag in rows_a:
+        ba = (la / 7.0) * 145.0
+        bb = (lb / 7.0) * 145.0
+        lines.append(f'  <text x="34" y="{y0+13}" class="axis" style="font-size:8.7px">{lbl}</text>')
+        lines.append(f'  <rect x="108" y="{y0}" width="{ba:.1f}" height="9" rx="2" fill="#2563eb"/>')
+        lines.append(f'  <rect x="108" y="{y0+11}" width="{bb:.1f}" height="9" rx="2" fill="#ea580c"/>')
+        lines.append(f'  <text x="{114+max(ba,bb):.1f}" y="{y0+14}" class="axis" style="font-size:8.2px">{la:.2f}/{lb:.2f} ({dtag})</text>')
+        y0 += 36
+
+    lines.append('  <line x1="34" y1="234" x2="328" y2="234" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="34" y="252" class="axis" style="font-size:9.0px;font-weight:700">1st-Order Markov Loop Test (MS 408):</text>')
+    lines.append('  <text x="34" y="270" class="axis" style="font-size:8.6px;fill:#dc2626">Obs A-B-A 293 vs Markov-1 146.1 (O/E=2.01x!)</text>')
+    lines.append('  <text x="34" y="287" class="axis" style="font-size:8.6px">Markov-1 predicts counts r=+0.838 (1.6e-27)</text>')
+    lines.append('  <text x="34" y="304" class="axis" style="font-size:8.6px">Predicts A-B-A/A-A split r=+0.271 (p=0.0064)</text>')
+    lines.append('  <text x="34" y="321" class="axis" style="font-size:8.6px">Symmetric slot bounce: front-&gt;back 87 vs 82</text>')
+    lines.append('  <text x="34" y="338" class="axis" style="font-size:8.6px">Latin A=et/in/uel (3.3ch); MS=shedy/daiin</text>')
+    lines.append('  <text x="34" y="362" class="axis" style="font-size:8.6px;font-weight:700">Genuine 2-step rebound beyond Markov-1.</text>')
+
+    # Panel B: Exp1209 150-dpi Pitch/Ink vs Text Drift & Sawtooth Reset (CLOSED)
+    lines.append('  <rect x="358" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="372" y="86" class="subtitle">B. Exp1209: folio_y 150-dpi Audit (CLOSED)</text>')
+    lines.append('  <text x="372" y="102" class="axis" style="font-size:9.1px">Verified Balneo Q13 (19/19) &amp; Herbal A (74/80)</text>')
+
+    q13 = r1209["part1_150dpi_vertical_pitch_and_ink"]["Balneo_Q13"]
+    ha = r1209["part1_150dpi_vertical_pitch_and_ink"]["Herbal_A"]
+    rows_b = [
+        ("Q13 Pitch_y", q13["pitch_vs_y_median_r"], "p=0.80 NS", "#94a3b8"),
+        ("Q13 Ink_y", q13["darkness_vs_y_median_r"], "p=5e-5*", "#2563eb"),
+        ("Q13 Txt~Ink", q13["text_slope_vs_darkness_slope_r_p"][0], "p=0.88 NS", "#94a3b8"),
+        ("HA Pitch_y", ha["pitch_vs_y_median_r"], "p=0.88 NS", "#94a3b8"),
+        ("HA Ink_y", ha["darkness_vs_y_median_r"], "p=0.19 NS", "#94a3b8"),
+        ("HA Txt~Ink", ha["text_slope_vs_darkness_slope_r_p"][0], "p=0.96 NS", "#94a3b8"),
+    ]
+    zx = 516.0
+    sc = 180.0
+    lines.append(f'  <line x1="{zx:.1f}" y1="112" x2="{zx:.1f}" y2="262" stroke="#94a3b8" stroke-dasharray="2,2"/>')
+    y0 = 115
+    for lbl, rv, tag, col in rows_b:
+        bw = max(2.0, abs(rv) * sc)
+        bx = zx - bw if rv < 0 else zx
+        lines.append(f'  <text x="372" y="{y0+11}" class="axis" style="font-size:8.5px">{lbl}</text>')
+        lines.append(f'  <rect x="{bx:.1f}" y="{y0}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        tx = zx + 6 if rv < 0 else zx + bw + 6
+        lines.append(f'  <text x="{tx:.1f}" y="{y0+10}" class="axis" style="font-size:8.2px">{rv:+.3f} ({tag})</text>')
+        y0 += 24
+
+    lines.append('  <line x1="372" y1="274" x2="666" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="372" y="292" class="axis" style="font-size:9.0px;font-weight:700">Page-Reset Sawtooth vs Physical Fatigue:</text>')
+    lines.append('  <text x="372" y="310" class="axis" style="font-size:8.6px;fill:#0f766e">Q13 qok+ok: drop -3.81 -&gt; reset +4.01 (p=0.027)</text>')
+    lines.append('  <text x="372" y="327" class="axis" style="font-size:8.6px">Q13 text slope != pitch/ink (p=0.13 / 0.88 NS)</text>')
+    lines.append('  <text x="372" y="344" class="axis" style="font-size:8.6px">Q20: 0/23 mapped (excl.); reset NS (p=0.68)</text>')
+    lines.append('  <text x="372" y="361" class="axis" style="font-size:8.6px">Quire monotonic drift NS (Q13 0.23; Q20 0.32)</text>')
+    lines.append('  <text x="372" y="382" class="axis" style="font-size:8.6px;font-weight:700">Physical fatigue refuted; folio_y CLOSED.</text>')
+
+    # Panel C: Exp1210 Lev=1 Near-Repeat Lag 1..4 vs 15c Latin & Edit Decomp
+    lines.append('  <rect x="696" y="64" width="324" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="710" y="86" class="subtitle">C. Exp1210: Lev=1 Lag 1-4 vs 15c Latin</text>')
+    lines.append('  <text x="710" y="102" class="axis" style="font-size:9.1px">Within-line shuffle z-score at lag 1..4</text>')
+
+    p1 = r1210["part1_lev1_lag1_to_4_vs_15c_latin"]
+    rows_c = [
+        ("MS408 lag1", p1["MS408_Full_Prose"]["lag1"]["z"], "37.0/1k", "#1d4ed8"),
+        ("MS408 lag2", p1["MS408_Full_Prose"]["lag2"]["z"], "35.6/1k", "#3b82f6"),
+        ("HerbalA l1", p1["Herbal_A"]["lag1"]["z"], "47.0/1k", "#0d9488"),
+        ("Balneo l2", p1["Balneo_Q13"]["lag2"]["z"], "46.7/1k", "#7c3aed"),
+        ("CREMMA l1", p1["CREMMA_15c_Physical"]["lag1"]["z"], "7.7/1k", "#ea580c"),
+        ("Alphita l1", p1["Alphita_15c_Physical"]["lag1"]["z"], "5.6/1k", "#dc2626"),
+    ]
+    zxc = 856.0
+    scc = 12.0
+    lines.append(f'  <line x1="{zxc:.1f}" y1="112" x2="{zxc:.1f}" y2="262" stroke="#94a3b8" stroke-dasharray="2,2"/>')
+    y0 = 115
+    for lbl, zv, rtag, col in rows_c:
+        bw = max(3.0, abs(zv) * scc)
+        bx = zxc - bw if zv < 0 else zxc
+        lines.append(f'  <text x="710" y="{y0+11}" class="axis" style="font-size:8.5px">{lbl}</text>')
+        lines.append(f'  <rect x="{bx:.1f}" y="{y0}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        tx = zxc + 5 if zv < 0 else zxc + bw + 5
+        lines.append(f'  <text x="{tx:.1f}" y="{y0+10}" class="axis" style="font-size:8.1px">z={zv:+.1f} ({rtag})</text>')
+        y0 += 24
+
+    lines.append('  <line x1="710" y1="274" x2="1006" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="710" y="292" class="axis" style="font-size:9.0px;font-weight:700">Morphological Edit Drivers (lag=1):</text>')
+    lines.append('  <text x="710" y="310" class="axis" style="font-size:8.6px;fill:#0f766e">R3 suffix swap: O/E=1.213 (z=+3.20*)</text>')
+    lines.append('  <text x="710" y="327" class="axis" style="font-size:8.6px;fill:#0f766e">Boundary/end-char: 55.0%, O/E=1.18 (z=+4.84*)</text>')
+    lines.append('  <text x="710" y="344" class="axis" style="font-size:8.6px">R1-only (z=+1.55 NS); R2-only (z=+1.73 NS)</text>')
+    lines.append('  <text x="710" y="361" class="axis" style="font-size:8.6px">CurA=lag1 burst (z=+6.0); Q13=lag2 (z=+3.0)</text>')
+    lines.append('  <text x="710" y="382" class="axis" style="font-size:8.6px;font-weight:700">Stem-fixed suffix/end-char local jitter.</text>')
+
+    lines.append('  <text x="24" y="428" class="note">Sources: results/exp1208_*.json, exp1209_*.json, exp1210_*.json (v15.269.0). Zero historical plaintext words claimed.</text>')
+    lines.append('</svg>')
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -34951,6 +35068,9 @@ def generate_figures() -> list[Path]:
     r1205 = json.loads((RESULTS_DIR / "exp1205_cross_codex_folio_y_all18_r1_r3_map_and_illustration_layout_control.json").read_text(encoding="utf-8"))
     r1206 = json.loads((RESULTS_DIR / "exp1206_immediate_aa_vs_aba_palindrome_lexical_overlap_context_and_cooccurrence.json").read_text(encoding="utf-8"))
     r1207 = json.loads((RESULTS_DIR / "exp1207_currierB_kt_coupling_r2_stem_control_strict_interior_and_lag_decomposition.json").read_text(encoding="utf-8"))
+    r1208 = json.loads((RESULTS_DIR / "exp1208_aa_vs_aba_lexical_divergence_markov_intervening_b_and_15c_latin.json").read_text(encoding="utf-8"))
+    r1209 = json.loads((RESULTS_DIR / "exp1209_folio_y_independent_drifts_150dpi_ink_pitch_and_bifolio_continuity.json").read_text(encoding="utf-8"))
+    r1210 = json.loads((RESULTS_DIR / "exp1210_lev1_near_repeat_lag1_to_4_curve_and_r1_r2_r3_edit_decomposition_vs_15c_latin.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -35341,6 +35461,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig386_exp1199_1201_kt_marginal_xink_lagcurve_and_q20_folioy.svg", build_fig386_exp1199_1201(r1199, r1200, r1201)),
         (FIGURES_DIR / "fig387_exp1202_1204_folioy_qot_aa_catalog_and_kt_simpson.svg", build_fig387_exp1202_1204(r1202, r1203, r1204)),
         (FIGURES_DIR / "fig388_exp1205_1207_folioy_sawtooth_aa_vs_aba_and_kt_close.svg", build_fig388_exp1205_1207(r1205, r1206, r1207)),
+        (FIGURES_DIR / "fig389_exp1208_1210_aba_markov_folioy_close_and_lev1_lag.svg", build_fig389_exp1208_1210(r1208, r1209, r1210)),
     ]
     written = []
     for path, content in outputs:

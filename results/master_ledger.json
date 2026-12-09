@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1207,
+  "n_experiments_indexed": 1210,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32773,6 +32773,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Closing the k<->t Series: Same-R2-Stem Control, Strict Line-Interior Simpson Shuffle & lag=1 vs lag>=2 Driver Separation in Currier B",
       "headline": "Exp1207 — Closing the k<->t Series: Same-R2-Stem Control, Strict Line-Interior (Excl. W0/Wlast) Simpson-Controlled Shuffle & lag=1 vs lag>=2 Driver Decomposition in Currier B.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1208,
+      "exp_id": "Exp1208",
+      "script": "src/exp1208_aa_vs_aba_lexical_divergence_markov_intervening_b_and_15c_latin.py",
+      "result_json": "results/exp1208_aa_vs_aba_lexical_divergence_markov_intervening_b_and_15c_latin.json",
+      "figure": "Fig. 389",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Root Cause of A-A vs A-B-A Lexical Divergence: 1st-Order Markov Loop Expectations, Intervening Word B Role & 15th-Century Latin Comparison",
+      "headline": "Exp1208 — Root Cause of A-A vs A-B-A Lexical Divergence 1st-Order Markov Transition Expectations, Intervening Word B Morphological Role & 15th-Century Latin Comparison.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1209,
+      "exp_id": "Exp1209",
+      "script": "src/exp1209_folio_y_independent_drifts_150dpi_ink_pitch_and_bifolio_continuity.py",
+      "result_json": "results/exp1209_folio_y_independent_drifts_150dpi_ink_pitch_and_bifolio_continuity.json",
+      "figure": "Fig. 389",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Closing the folio_y Vertical-Drift Series: 150-dpi Physical Pitch/Ink Vertical Trajectories & Page-Reset Sawtooth Audit (Stars_Q20 vs Balneo_Q13)",
+      "headline": "Exp1209 — Closing the folio_y Vertical-Drift Series 150-dpi Raw-Ink Darkness & Physical Line-Pitch Vertical Trajectories + Quire/Bifolio Reset Audit",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1210,
+      "exp_id": "Exp1210",
+      "script": "src/exp1210_lev1_near_repeat_lag1_to_4_curve_and_r1_r2_r3_edit_decomposition_vs_15c_latin.py",
+      "result_json": "results/exp1210_lev1_near_repeat_lag1_to_4_curve_and_r1_r2_r3_edit_decomposition_vs_15c_latin.json",
+      "figure": "Fig. 389",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Near-Repeat (Lev == 1) Lag 1..4 Decay Curve vs 15th-Century Latin & 3-Component Morphological Edit Decomposition (R1 vs R3 vs R2)",
+      "headline": "Exp1210 — Near-Repeat (Lev == 1) Lag 1..4 Decay Curve vs 15th-Century Latin (CREMMA & Alphita) & 3-Component Morphological Edit Decomposition (R1 Prefix-Swap vs R3 Suffix-Swap vs R2 Root-Edit).",
       "fdr_tests": []
     }
   ]
