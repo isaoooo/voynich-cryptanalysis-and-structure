@@ -1184,6 +1184,9 @@ from exp1165_full_codex_zl_it_consensus_vocab_hapax_zipf_and_lev1_audit import r
 from exp1166_minimal_2param_hybrid_line_reset_7d_lag1_mixing_ratio import run_exp1166
 from exp1167_d_indel_drift_position_collapse_and_zl_it_consensus_audit import run_exp1167
 from exp1168_zl_it_unanimous_lines_lag1_delta_ring1_and_k108_coverage_audit import run_exp1168
+from exp1169_boundary_vocab_3elem_hybrid_7d_lag1_convergence import run_exp1169
+from exp1170_currierB_h2_initial_d_drop_paleo_and_150dpi_ink_audit import run_exp1170
+from exp1171_unanimous_currier_ab_delta_ring1_and_wring_divergence import run_exp1171
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2379,6 +2382,9 @@ def main():
     r1166 = run_exp1166()
     r1167 = run_exp1167()
     r1168 = run_exp1168()
+    r1169 = run_exp1169()
+    r1170 = run_exp1170()
+    r1171 = run_exp1171()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3769,6 +3775,12 @@ def main():
             "exp1167_it2a_independent_minus_d_p": r1167["zl_it_consensus_audit"]["it2a_full_prose_independent_check"]["binom_p"],
             "exp1168_unanimous_delta_ring1_excess_pct": r1168["cohorts"]["zl_it_unanimous_lines"]["delta_ring_1_share_of_excess_pct"],
             "exp1168_unanimous_k108_full_tok_cov_z": r1168["line_count_matched_raw_vs_unanimous"]["k108_full_tok_cov"]["z_vs_raw_matched"],
+            "exp1169_best_boundary3elem_7d_dist": r1169["summary"]["best_7d_dist"],
+            "exp1169_best_metrics_within_1scale_of_7": r1169["summary"]["best_metrics_within_1scale_of_7"],
+            "exp1170_h2_initial_minus_d_vs_plus_d": r1170["summary"]["currierB_h2_initial_minus_vs_plus"],
+            "exp1170_verified_mapped_150dpi_pairs_n": r1170["summary"]["verified_mapped_150dpi_pairs_n"],
+            "exp1171_unanimous_d1_raw_fisher_p": r1171["summary"]["unanimous_d1_raw_fisher_p"],
+            "exp1171_w_ring_mle_raw_unan_A_vs_B": r1171["summary"]["w_ring_mle_raw_unan_A_vs_B"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

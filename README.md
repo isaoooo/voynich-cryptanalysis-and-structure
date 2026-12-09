@@ -3,13 +3,13 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24582518.svg)](https://doi.org/10.5281/zenodo.24582518)
 [![CI](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml/badge.svg)](https://github.com/isaoooo/voynich-cryptanalysis-and-structure/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Reproducible](https://img.shields.io/badge/Reproducible-1168%20Experiments%20%2B%20375%20Figures-brightgreen.svg)](reproduce_all.py)
+[![Reproducible](https://img.shields.io/badge/Reproducible-1171%20Experiments%20%2B%20376%20Figures-brightgreen.svg)](reproduce_all.py)
 
-> **Scope & Navigation (`v15.255.0` — 1,168 Experiments / 375 Figures / 22 CSVs / 1,925 Primary Tests)**: *"Partial Keyless Recovery of the Naibbe Cipher"* refers strictly to `exp1`'s keyless recovery on **Greshko's (2025, *Cryptologia*) unmodified official Pliny/Dante Naibbe reference ciphertexts** (used as positive controls), **not** to decipherment of Yale Beinecke MS 408. **Zero historical plaintext words are claimed for MS 408.** See **[RESEARCH_STATE.md](RESEARCH_STATE.md)** for our zero-inflation standing ledger of open holes.
+> **Scope & Navigation (`v15.256.0` — 1,171 Experiments / 376 Figures / 22 CSVs / 1,925 Primary Tests)**: *"Partial Keyless Recovery of the Naibbe Cipher"* refers strictly to `exp1`'s keyless recovery on **Greshko's (2025, *Cryptologia*) unmodified official Pliny/Dante Naibbe reference ciphertexts** (used as positive controls), **not** to decipherment of Yale Beinecke MS 408. **Zero historical plaintext words are claimed for MS 408.** See **[RESEARCH_STATE.md](RESEARCH_STATE.md)** for our zero-inflation standing ledger of open holes.
 >
-> - **[docs/index.html](docs/index.html)**, **[docs/experiment_lineage.html](docs/experiment_lineage.html)**, **[paper/main.tex](paper/main.tex)** & **[docs/PLAIN_GUIDE_JA.md](docs/PLAIN_GUIDE_JA.md)** — Interactive browser explorer, lineage DAG viewer, auto-synced LaTeX report (`paper/references.bib`) & plain-Japanese guide (Ch. 23–355)
-> - **[SUMMARY.md](SUMMARY.md)** & **[EXTERNAL_ARENA.md](EXTERNAL_ARENA.md)** — Bilingual 5-minute executive roadmap (`v15.255.0`) & Standing External Research Arena (`7` models, `exp185`/`exp189B`)
-> - **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)** — Complete 358-section technical catalog (`exp1`–`exp1168`, `Fig. 1`–`Fig. 375`)
+> - **[docs/index.html](docs/index.html)**, **[docs/experiment_lineage.html](docs/experiment_lineage.html)**, **[paper/main.tex](paper/main.tex)** & **[docs/PLAIN_GUIDE_JA.md](docs/PLAIN_GUIDE_JA.md)** — Interactive browser explorer, lineage DAG viewer, auto-synced LaTeX report (`paper/references.bib`) & plain-Japanese guide (Ch. 23–356)
+> - **[SUMMARY.md](SUMMARY.md)** & **[EXTERNAL_ARENA.md](EXTERNAL_ARENA.md)** — Bilingual 5-minute executive roadmap (`v15.256.0`) & Standing External Research Arena (`7` models, `exp185`/`exp189B`)
+> - **[docs/EXPERIMENTS.md](docs/EXPERIMENTS.md)** — Complete 359-section technical catalog (`exp1`–`exp1171`, `Fig. 1`–`Fig. 376`)
 > - **[BENCHMARK.md](BENCHMARK.md)** — Primary Holdout `19`-Gate + `DOF` + Perplexity + `Mahalanobis-14D` (`voynich_bench.py`) & Automated Crib-Screening CLI (`voynich_crib_test.py`)
 > - **[PRIOR_ART_AND_NOVELTY.md](PRIOR_ART_AND_NOVELTY.md)** — Explicit attribution table separating prior Voynich scholarship from original findings
 > - **[data/ms408_stem_role_lexicon.csv](data/ms408_stem_role_lexicon.csv)** & **[data/ms408_stem_hypothesis_ledger.csv](data/ms408_stem_hypothesis_ledger.csv)** — Open `569`-stem role lexicon (`20` cols; `LOQO` out-of-sample coverage `80.0%`) & `6`-state falsifiable hypothesis ledger (`13` cols, hard cap `<= 85/100` absent cribs)
@@ -123,7 +123,7 @@ python3 reproduce_all.py
   title        = {{Partial Keyless Recovery of the Naibbe Cipher and Within-Folio Structural Regularities in the Voynich Manuscript (MS 408)}},
   year         = 2026,
   publisher    = {Zenodo},
-  version      = {15.255.0},
+  version      = {15.256.0},
   doi          = {10.5281/zenodo.24582518},
   url          = {https://doi.org/10.5281/zenodo.24582518}
 }

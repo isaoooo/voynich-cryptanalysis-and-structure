@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1168,
-  "n_edges": 1765,
+  "n_nodes": 1171,
+  "n_edges": 1769,
   "status_counts": {
     "refuted": 48,
-    "supported": 1016,
+    "supported": 1019,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1375,
+    "derived_from": 1379,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -38810,6 +38810,11 @@
           "exp_id": "Exp1166",
           "exp_num": 1166,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1169",
+          "exp_num": 1169,
+          "relation": "derived_from"
         }
       ]
     },
@@ -39914,7 +39919,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1169",
+          "exp_num": 1169,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1167",
@@ -39937,7 +39948,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1170",
+          "exp_num": 1170,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1168",
@@ -39962,6 +39979,86 @@
         {
           "exp_id": "Exp1165",
           "exp_num": 1165,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1171",
+          "exp_num": 1171,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1169",
+      "exp_num": 1169,
+      "title": "3-Element Boundary-Vocabulary Hybrid (Line-Initial w_0 + Line-Final w_last + Local Self-Copy / K*=108 Single-Ring Step + Line-Wrap Reset): Joint 7/7 Convergence Test",
+      "headline": "Exp1169 (v15.256.0): 3-Element Boundary-Vocabulary Hybrid (Line-Initial w_0 + Line-Final w_last + Local Self-Copy / K*=108 Single-Ring Step + Line-Wrap Reset)",
+      "primary_theme": "B_Line_Structure",
+      "primary_theme_ja": "テーマB：1行の仕組み",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 376",
+      "script": "src/exp1169_boundary_vocab_3elem_hybrid_7d_lag1_convergence.py",
+      "parents": [
+        {
+          "exp_id": "Exp1133",
+          "exp_num": 1133,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1166",
+          "exp_num": 1166,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1170",
+      "exp_num": 1170,
+      "title": "Forensic Paleographic & 150-dpi Raw-Ink Physical Audit of Currier B / H2 Initial d-Drop (dar->ar, dol->ol, shedy->shey)",
+      "headline": "Exp1170 (v15.256.0): Forensic Paleographic & 150-dpi Raw-Ink Physical Audit of Currier B / H2 Initial d-Drop (dar->ar 8:0, dol->ol 5:2, shedy->shey 5:0).",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 376",
+      "script": "src/exp1170_currierB_h2_initial_d_drop_paleo_and_150dpi_ink_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1167",
+          "exp_num": 1167,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1171",
+      "exp_num": 1171,
+      "title": "Currier A (H1) vs Currier B (H2/H3) Divergence on ZL==IT Unanimous Lines: delta_ring=1 Excess, R1/R2/R3 Slot Decomposition & Dialect Mixing Ratios w_ring*(A) vs w_ring*(B)",
+      "headline": "Exp1171 (v15.256.0): Currier A (H1) vs Currier B (H2/H3) Divergence on ZL==IT Unanimous Consensus Lines — delta_ring=1 Excess, R1/R2/R3 Ring-Slot Decomposition",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 376",
+      "script": "src/exp1171_unanimous_currier_ab_delta_ring1_and_wring_divergence.py",
+      "parents": [
+        {
+          "exp_id": "Exp1168",
+          "exp_num": 1168,
           "relation": "derived_from"
         }
       ],
@@ -55450,6 +55547,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1133",
+      "target": "Exp1169",
+      "source_num": 1133,
+      "target_num": 1169,
+      "relation": "derived_from",
+      "note": "Cited in Exp1169 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1135",
       "target": "Exp1136",
       "source_num": 1135,
@@ -55852,6 +55958,33 @@
       "target_num": 1168,
       "relation": "derived_from",
       "note": "Cited in Exp1168 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1166",
+      "target": "Exp1169",
+      "source_num": 1166,
+      "target_num": 1169,
+      "relation": "derived_from",
+      "note": "Cited in Exp1169 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1167",
+      "target": "Exp1170",
+      "source_num": 1167,
+      "target_num": 1170,
+      "relation": "derived_from",
+      "note": "Cited in Exp1170 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1168",
+      "target": "Exp1171",
+      "source_num": 1168,
+      "target_num": 1171,
+      "relation": "derived_from",
+      "note": "Cited in Exp1171 docstring",
       "evidence_source": "docstring"
     }
   ]

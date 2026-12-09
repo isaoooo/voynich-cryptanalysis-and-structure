@@ -32362,6 +32362,107 @@ def build_fig375_exp1166_1168(r1166: dict, r1167: dict, r1168: dict) -> str:
     return "\n".join(svg) + "\n"
 
 
+def build_fig376_exp1169_1171(r1169: dict, r1170: dict, r1171: dict) -> str:
+    """Fig. 376 (v15.256.0): 3-panel synthesis of Exp1169-Exp1171."""
+    W, H = 980, 410
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+        '<rect width="100%" height="100%" fill="#fafbfc"/>',
+        '<text x="490" y="28" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="14.5" font-weight="bold" fill="#111827">Fig. 376 (v15.256.0): Boundary 3-Elem Hybrid (6/7), H2 Initial d-Drop 150-dpi Ink &amp; Currier A vs B Ring Split</text>',
+        '<text x="490" y="46" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="10.0" fill="#4b5563">Exp1169: 3-Elem dist=1.08 (-45.6%, 6/7 hit) | Exp1170: H2 d-drop 12:1, 84% on folio, ink p=0.95 | Exp1171: A w*=0.00-0.06 vs B w*=0.37-0.61</text>',
+    ]
+
+    # Panel A: Exp1169
+    ax, ay, aw, ah = 20, 62, 304, 326
+    svg.append(f'<rect x="{ax}" y="{ay}" width="{aw}" height="{ah}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{ax+12}" y="{ay+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#1e3a8a">A. Exp1169: 3-Elem Boundary Hybrid</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">7D dist (lower=better), JSD(w0,wlast)=0.67b</text>')
+
+    m69 = r1169["models_10seed_results"]
+    metrics_a = [
+        ("B3 Bound w=0.50", m69["B3_Boundary3Elem_Hybrid_w050"]["lag1_7d_distance_to_ms408"]["mean"], f"{m69['B3_Boundary3Elem_Hybrid_w050']['lag1_7d_distance_to_ms408']['mean']:.2f}", "#059669"),
+        ("B2 Bound w=0.35", m69["B2_Boundary3Elem_Hybrid_w035"]["lag1_7d_distance_to_ms408"]["mean"], f"{m69['B2_Boundary3Elem_Hybrid_w035']['lag1_7d_distance_to_ms408']['mean']:.2f}", "#10b981"),
+        ("B6 NoLastStep", m69["B6_Boundary3Elem_NoLastStep_w035"]["lag1_7d_distance_to_ms408"]["mean"], f"{m69['B6_Boundary3Elem_NoLastStep_w035']['lag1_7d_distance_to_ms408']['mean']:.2f}", "#2563eb"),
+        ("B4 PureLev1 w=0", m69["B4_Boundary3Elem_PureLev1_w000"]["lag1_7d_distance_to_ms408"]["mean"], f"{m69['B4_Boundary3Elem_PureLev1_w000']['lag1_7d_distance_to_ms408']['mean']:.2f}", "#64748b"),
+        ("B1 Stat w=0.35", m69["B1_Stationary_Hybrid_w035"]["lag1_7d_distance_to_ms408"]["mean"], f"{m69['B1_Stationary_Hybrid_w035']['lag1_7d_distance_to_ms408']['mean']:.2f}", "#d97706"),
+        ("B5 PureRing w=1", m69["B5_Boundary3Elem_PureRing_w100"]["lag1_7d_distance_to_ms408"]["mean"], f"{m69['B5_Boundary3Elem_PureRing_w100']['lag1_7d_distance_to_ms408']['mean']:.2f}", "#ea580c"),
+        ("B0 BoundUnigram", m69["B0_BoundaryUnigram_NoStep"]["lag1_7d_distance_to_ms408"]["mean"], f"{m69['B0_BoundaryUnigram_NoStep']['lag1_7d_distance_to_ms408']['mean']:.2f}", "#94a3b8"),
+    ]
+    bar_x = ax + 114
+    bar_max_w = 132
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_a):
+        y = ay + 56 + i * 33
+        bw = max(2.0, bar_max_w * min(val / 3.0, 1.0))
+        svg.append(f'<text x="{bar_x-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bar_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bar_x}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bar_x+bar_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#065f46">6/7 hit! Lev1 OR=2.28 (MS 2.00); w*=0.338</text>')
+    svg.append(f'<text x="{ax+12}" y="{ay+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#b91c1c">Sole 1/7 gap: Exact OR=2.36 vs MS 5.42</text>')
+
+    # Panel B: Exp1170
+    bx, by, bw_box, bh = 338, 62, 304, 326
+    svg.append(f'<rect x="{bx}" y="{by}" width="{bw_box}" height="{bh}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{bx+12}" y="{by+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#065f46">B. Exp1170: H2 Initial d-Drop Audit</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">46 verified 150-dpi pairs (46 unmapped excl.)</text>')
+
+    pc = r1170["paleographic_context_tests"]
+    ink = r1170["raw_ink_150dpi_audit"]["minus_d_vs_plus_d_crop_comparison"]
+    metrics_b = [
+        ("H2 Init -d %", 100.0 * 12 / 13, "92.3%", "#dc2626"),
+        ("dar-&gt;ar (8:0)", 100.0, "100%", "#ea580c"),
+        ("Folio Attested", pc["within_folio_shorter_word_attestation"]["init_minus_shorter_attested_pct"], f"{pc['within_folio_shorter_word_attestation']['init_minus_shorter_attested_pct']:.1f}%", "#059669"),
+        ("w1 End r/l (-d)", 100.0 * 20 / 25, "80.0%", "#2563eb"),
+        ("w1 End r/l (+d)", 100.0 * 4 / 11, "36.4%", "#94a3b8"),
+        ("Ink Dark -d", ink["ink_darkness_below_bg"]["minus_d_mean"], f"{ink['ink_darkness_below_bg']['minus_d_mean']:.1f}", "#7c3aed"),
+        ("Ink Dark +d", ink["ink_darkness_below_bg"]["plus_d_mean"], f"{ink['ink_darkness_below_bg']['plus_d_mean']:.1f}", "#94a3b8"),
+    ]
+    bx_bar = bx + 114
+    b_max_w = 132
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_b):
+        y = by + 56 + i * 33
+        bw = max(2.0, b_max_w * min(val / 100.0, 1.0))
+        svg.append(f'<text x="{bx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{b_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{bx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{bx_bar+b_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#065f46">Zero ink fading: dark p=0.95, sharp p=0.52</text>')
+    svg.append(f'<text x="{bx+12}" y="{by+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#1e40af">Right-margin crowd NULL (relpos 0.38 vs 0.56)</text>')
+
+    # Panel C: Exp1171
+    cx, cy, cw, ch = 656, 62, 304, 326
+    svg.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="8" fill="#ffffff" stroke="#d1d5db"/>')
+    svg.append(f'<text x="{cx+12}" y="{cy+22}" font-family="Helvetica,Arial,sans-serif" font-size="11.2" font-weight="bold" fill="#7c2d12">C. Exp1171: Currier A vs B Split</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+37}" font-family="Helvetica,Arial,sans-serif" font-size="9.2" fill="#6b7280">Unanimous ZL==IT &amp; Full ZL (dRing=1 &amp; w*)</text>')
+
+    ua = r1171["unanimous_currier_ab"]["Currier_A_global_k108"]
+    ub = r1171["unanimous_currier_ab"]["Currier_B_global_k108"]
+    dm = r1171["dialect_mixing_ratio_estimates"]
+    metrics_c = [
+        ("Unan A dRing1", ua["d1_raw_share_pct"], f"{ua['d1_raw_share_pct']:.1f}%", "#2563eb"),
+        ("Unan B dRing1", ub["d1_raw_share_pct"], f"{ub['d1_raw_share_pct']:.1f}%", "#ea580c"),
+        ("Unan A Exc d1", ua["d1_excess_share_pct"], f"{ua['d1_excess_share_pct']:.1f}%", "#60a5fa"),
+        ("Unan B Exc d1", ub["d1_excess_share_pct"], f"{ub['d1_excess_share_pct']:.1f}%", "#dc2626"),
+        ("Unan w*(A) MLE", 100.0 * dm["unanimous_Currier_A"]["w_ring_mle_from_raw_share"], f"{dm['unanimous_Currier_A']['w_ring_mle_from_raw_share']:.2f}", "#1d4ed8"),
+        ("Unan w*(B) MLE", 100.0 * dm["unanimous_Currier_B"]["w_ring_mle_from_raw_share"], f"{dm['unanimous_Currier_B']['w_ring_mle_from_raw_share']:.2f}", "#059669"),
+        ("Full w*(B) MLE", 100.0 * dm["full_zl_Currier_B"]["w_ring_mle_from_raw_share"], f"{dm['full_zl_Currier_B']['w_ring_mle_from_raw_share']:.2f}", "#10b981"),
+    ]
+    cx_bar = cx + 114
+    c_max_w = 132
+    for i, (lbl, val, vtxt, col) in enumerate(metrics_c):
+        y = cy + 56 + i * 33
+        bw = max(2.0, c_max_w * min(val / 100.0, 1.0))
+        svg.append(f'<text x="{cx_bar-6}" y="{y+12}" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#374151">{lbl}</text>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{c_max_w}" height="15" rx="3" fill="#f3f4f6"/>')
+        svg.append(f'<rect x="{cx_bar}" y="{y}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        svg.append(f'<text x="{cx_bar+c_max_w+5}" y="{y+12}" font-family="Helvetica,Arial,sans-serif" font-size="8.6" font-weight="bold" fill="#111827">{vtxt}</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+302}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#7c2d12">A vs B dRing1 p=0.00027; Slots chi2 p=3e-6</text>')
+    svg.append(f'<text x="{cx+12}" y="{cy+316}" font-family="Helvetica,Arial,sans-serif" font-size="8.7" fill="#065f46">H1 45% -&gt; H2 79% -&gt; H3 96% (A=R2, B=R1/R3)</text>')
+
+    svg.append('</svg>')
+    return "\n".join(svg) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -33519,6 +33620,9 @@ def generate_figures() -> list[Path]:
     r1166 = json.loads((RESULTS_DIR / "exp1166_minimal_2param_hybrid_line_reset_7d_lag1_mixing_ratio.json").read_text(encoding="utf-8"))
     r1167 = json.loads((RESULTS_DIR / "exp1167_d_indel_drift_position_collapse_and_zl_it_consensus_audit.json").read_text(encoding="utf-8"))
     r1168 = json.loads((RESULTS_DIR / "exp1168_zl_it_unanimous_lines_lag1_delta_ring1_and_k108_coverage_audit.json").read_text(encoding="utf-8"))
+    r1169 = json.loads((RESULTS_DIR / "exp1169_boundary_vocab_3elem_hybrid_7d_lag1_convergence.json").read_text(encoding="utf-8"))
+    r1170 = json.loads((RESULTS_DIR / "exp1170_currierB_h2_initial_d_drop_paleo_and_150dpi_ink_audit.json").read_text(encoding="utf-8"))
+    r1171 = json.loads((RESULTS_DIR / "exp1171_unanimous_currier_ab_delta_ring1_and_wring_divergence.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -33896,6 +34000,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig373_exp1160_1162_lev1_ring_step_denoised571_and_clean31_closure.svg", build_fig373_exp1160_1162(r1160, r1161, r1162)),
         (FIGURES_DIR / "fig374_exp1163_1165_lev1_asymmetry_lag1_showdown_and_codex_consensus.svg", build_fig374_exp1163_1165(r1163, r1164, r1165)),
         (FIGURES_DIR / "fig375_exp1166_1168_hybrid_mixing_ratio_d_drift_and_unanimous_audit.svg", build_fig375_exp1166_1168(r1166, r1167, r1168)),
+        (FIGURES_DIR / "fig376_exp1169_1171_boundary_hybrid_h2_ddrop_ink_and_currier_ab_split.svg", build_fig376_exp1169_1171(r1169, r1170, r1171)),
     ]
     written = []
     for path, content in outputs:

@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1168,
+  "n_experiments_indexed": 1171,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32136,6 +32136,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Noise-Free Structural Re-Audit on ZL == IT Unanimous Consensus Lines: Lag=1 Repetition, Line-Wrap Reset OR, delta_ring=1 Excess & K*=108 3-Ring Coverage Bounds",
       "headline": "Exp1168 (v15.255.0): Denoised Structural Re-Audit on Full-Codex ZL == IT Unanimous Consensus Lines (1,614 Lines, 12,229 Tokens) — Lag=1 Repetition,",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1169,
+      "exp_id": "Exp1169",
+      "script": "src/exp1169_boundary_vocab_3elem_hybrid_7d_lag1_convergence.py",
+      "result_json": "results/exp1169_boundary_vocab_3elem_hybrid_7d_lag1_convergence.json",
+      "figure": "Fig. 376",
+      "primary_theme": "B_Line_Structure",
+      "themes": [
+        "B_Line_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "3-Element Boundary-Vocabulary Hybrid (Line-Initial w_0 + Line-Final w_last + Local Self-Copy / K*=108 Single-Ring Step + Line-Wrap Reset): Joint 7/7 Convergence Test",
+      "headline": "Exp1169 (v15.256.0): 3-Element Boundary-Vocabulary Hybrid (Line-Initial w_0 + Line-Final w_last + Local Self-Copy / K*=108 Single-Ring Step + Line-Wrap Reset)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1170,
+      "exp_id": "Exp1170",
+      "script": "src/exp1170_currierB_h2_initial_d_drop_paleo_and_150dpi_ink_audit.py",
+      "result_json": "results/exp1170_currierB_h2_initial_d_drop_paleo_and_150dpi_ink_audit.json",
+      "figure": "Fig. 376",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Forensic Paleographic & 150-dpi Raw-Ink Physical Audit of Currier B / H2 Initial d-Drop (dar->ar, dol->ol, shedy->shey)",
+      "headline": "Exp1170 (v15.256.0): Forensic Paleographic & 150-dpi Raw-Ink Physical Audit of Currier B / H2 Initial d-Drop (dar->ar 8:0, dol->ol 5:2, shedy->shey 5:0).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1171,
+      "exp_id": "Exp1171",
+      "script": "src/exp1171_unanimous_currier_ab_delta_ring1_and_wring_divergence.py",
+      "result_json": "results/exp1171_unanimous_currier_ab_delta_ring1_and_wring_divergence.json",
+      "figure": "Fig. 376",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Currier A (H1) vs Currier B (H2/H3) Divergence on ZL==IT Unanimous Lines: delta_ring=1 Excess, R1/R2/R3 Slot Decomposition & Dialect Mixing Ratios w_ring*(A) vs w_ring*(B)",
+      "headline": "Exp1171 (v15.256.0): Currier A (H1) vs Currier B (H2/H3) Divergence on ZL==IT Unanimous Consensus Lines — delta_ring=1 Excess, R1/R2/R3 Ring-Slot Decomposition",
       "fdr_tests": []
     }
   ]

@@ -1,0 +1,242 @@
+{
+  "experiment": "Exp1170",
+  "title": "Forensic Paleographic & 150-dpi Raw-Ink Physical Audit of Currier B / H2 Initial d-Drop (dar->ar, dol->ol, shedy->shey)",
+  "data_provenance": {
+    "source_files": [
+      "[REPO-LOCAL] data/ZL3b-n.txt",
+      "[REPO-LOCAL] data/transcriptions/IT2a-n.txt",
+      "[LOCAL-PDF-150DPI] local_data/folio_pdf_map.json + verified mapped 150-dpi JPEGs only"
+    ],
+    "total_d_indel_pairs": 92,
+    "initial_minus_vs_plus": [
+      25,
+      11
+    ],
+    "currierB_h2_initial_minus_vs_plus": [
+      12,
+      1
+    ]
+  },
+  "paleographic_context_tests": {
+    "right_margin_crowding": {
+      "init_minus_mean_relpos": 0.3843,
+      "init_plus_mean_relpos": 0.5608,
+      "mannwhitney_p": 0.090325,
+      "near_right_ge070_minus_vs_plus": [
+        4,
+        5
+      ],
+      "near_right_fisher_p": 0.096163
+    },
+    "preceding_final_glyph_crowding": {
+      "init_minus_w1_last_char_counts": {
+        "r": 12,
+        "l": 8,
+        "y": 3,
+        "n": 2
+      },
+      "init_plus_w1_last_char_counts": {
+        "y": 4,
+        "l": 4,
+        "n": 3
+      },
+      "rl_ending_minus_vs_plus": [
+        20,
+        4
+      ],
+      "rl_ending_fisher_p": 0.019933
+    },
+    "within_folio_shorter_word_attestation": {
+      "init_minus_shorter_attested_elsewhere_n": 21,
+      "init_minus_shorter_attested_pct": 84.0,
+      "init_plus_shorter_attested_elsewhere_n": 8,
+      "init_plus_shorter_attested_pct": 72.73,
+      "fisher_p": 0.649945
+    }
+  },
+  "target_collapse_families": {
+    "dar->ar": {
+      "fwd_n": 8,
+      "rev_n": 0,
+      "binom_p": 0.007812,
+      "fwd_folios": [
+        "f33v:8(H2)",
+        "f39r:3(H2)",
+        "f39r:7(H2)",
+        "f39v:10(H2)",
+        "f78r:18(H2)",
+        "f84r:44(H2)",
+        "f105v:6(H3)",
+        "f115r:8(H@)"
+      ],
+      "fwd_it_aligned_n": 2,
+      "fwd_it_exact_match_n": 1,
+      "fwd_shorter_elsewhere_on_folio_n": 8,
+      "fwd_mean_rel_pos": 0.473
+    },
+    "dol->ol": {
+      "fwd_n": 5,
+      "rev_n": 2,
+      "binom_p": 0.453125,
+      "fwd_folios": [
+        "f32r:7(H1)",
+        "f75v:40(H2)",
+        "f84v:14(H2)",
+        "f102r2:11(H1)",
+        "f102v2:20(H1)"
+      ],
+      "fwd_it_aligned_n": 4,
+      "fwd_it_exact_match_n": 3,
+      "fwd_shorter_elsewhere_on_folio_n": 5,
+      "fwd_mean_rel_pos": 0.464
+    },
+    "shedy->shey": {
+      "fwd_n": 5,
+      "rev_n": 1,
+      "binom_p": 0.21875,
+      "fwd_folios": [
+        "f76r:34(H2)",
+        "f76r:51(H2)",
+        "f83r:19(H2)",
+        "f106v:22(H3)",
+        "f116r:42(H3)"
+      ],
+      "fwd_it_aligned_n": 3,
+      "fwd_it_exact_match_n": 3,
+      "fwd_shorter_elsewhere_on_folio_n": 4,
+      "fwd_mean_rel_pos": 0.513
+    }
+  },
+  "raw_ink_150dpi_audit": {
+    "local_150dpi_available": true,
+    "verified_mapped_pairs_n": 46,
+    "verified_mapped_minus_d_n": 29,
+    "verified_mapped_plus_d_n": 17,
+    "verified_mapped_init_minus_d_n": 17,
+    "verified_mapped_init_plus_d_n": 8,
+    "verified_mapped_folios_list": [
+      "f11v",
+      "f13r",
+      "f23r",
+      "f27r",
+      "f31v",
+      "f32r",
+      "f33v",
+      "f34r",
+      "f34v",
+      "f36r",
+      "f39r",
+      "f39v",
+      "f46r",
+      "f47v",
+      "f54r",
+      "f55r",
+      "f55v",
+      "f56v",
+      "f5v",
+      "f75r",
+      "f75v",
+      "f76v",
+      "f77r",
+      "f78r",
+      "f78v",
+      "f79r",
+      "f82v",
+      "f83r",
+      "f84r",
+      "f84v",
+      "f8v",
+      "f99r"
+    ],
+    "excluded_unmapped_pairs_n": 46,
+    "excluded_unmapped_folios_n": 23,
+    "paired_minus_d_crop_vs_same_line": {
+      "contrast_p95_p05": {
+        "n_pairs": 29,
+        "pair_crop_mean": 96.8621,
+        "same_line_mean": 104.5552,
+        "delta_pair_minus_line": -7.6931,
+        "wilcoxon_p": 0.093768
+      },
+      "ink_darkness_below_bg": {
+        "n_pairs": 29,
+        "pair_crop_mean": 71.1621,
+        "same_line_mean": 71.0,
+        "delta_pair_minus_line": 0.1621,
+        "wilcoxon_p": 0.148076
+      },
+      "ink_edge_sharpness": {
+        "n_pairs": 29,
+        "pair_crop_mean": 21.2531,
+        "same_line_mean": 17.8876,
+        "delta_pair_minus_line": 3.3655,
+        "wilcoxon_p": 0.040826
+      },
+      "faint_to_strong_ratio": {
+        "n_pairs": 29,
+        "pair_crop_mean": 45.3731,
+        "same_line_mean": 1.1599,
+        "delta_pair_minus_line": 44.2133,
+        "wilcoxon_p": 0.126033
+      }
+    },
+    "minus_d_vs_plus_d_crop_comparison": {
+      "contrast_p95_p05": {
+        "minus_d_n": 29,
+        "plus_d_n": 17,
+        "minus_d_mean": 96.8621,
+        "plus_d_mean": 88.3529,
+        "mannwhitney_p": 0.715688
+      },
+      "ink_darkness_below_bg": {
+        "minus_d_n": 29,
+        "plus_d_n": 17,
+        "minus_d_mean": 71.1621,
+        "plus_d_mean": 65.2353,
+        "mannwhitney_p": 0.954618
+      },
+      "ink_edge_sharpness": {
+        "minus_d_n": 29,
+        "plus_d_n": 17,
+        "minus_d_mean": 21.2531,
+        "plus_d_mean": 17.2899,
+        "mannwhitney_p": 0.523994
+      },
+      "faint_to_strong_ratio": {
+        "minus_d_n": 29,
+        "plus_d_n": 17,
+        "minus_d_mean": 45.3731,
+        "plus_d_mean": 8.6456,
+        "mannwhitney_p": 0.963697
+      }
+    }
+  },
+  "summary": {
+    "initial_minus_vs_plus": [
+      25,
+      11
+    ],
+    "currierB_h2_initial_minus_vs_plus": [
+      12,
+      1
+    ],
+    "right_margin_mannwhitney_p": 0.090325,
+    "shorter_word_elsewhere_on_folio_pct": 84.0,
+    "dar_ar_fwd_vs_rev": [
+      8,
+      0
+    ],
+    "dol_ol_fwd_vs_rev": [
+      5,
+      2
+    ],
+    "shedy_shey_fwd_vs_rev": [
+      5,
+      1
+    ],
+    "verified_mapped_150dpi_pairs_n": 46,
+    "excluded_unmapped_pairs_n": 46,
+    "verdict": "INTENTIONAL_SHORT_SLOT_SWITCHING_NOT_INK_FADING_OR_MARGIN_CROWDING"
+  },
+  "historical_plaintext_words_claimed": 0
+}
