@@ -31069,6 +31069,136 @@ def build_fig364_exp1133_1135(r1133: dict, r1134: dict, r1135: dict) -> str:
     return "\n".join(parts)
 
 
+
+def build_fig365_exp1136_1138(r1136: dict, r1137: dict, r1138: dict) -> str:
+    """Fig. 365 (Exp1136-1138, v15.245.0): f57v Alien Meta-Alphabet, Zero-Transcription Raw-Image DFA & Currier A/B DFA Rewiring."""
+    s36 = r1136["summary"]
+    sec36 = r1136["clean_audit"]["section_table"]
+    s37 = r1137["summary"]
+    q37_k = r1137["q20_zero_transcription_dfa_by_K"]
+    s38 = r1138["summary"]
+    rw_q2ha = r1138["rewiring_pareto_analysis"]["Q20_into_HerbalA"]["greedy_rewiring_pareto_curve"]
+    rw_ha2q = r1138["rewiring_pareto_analysis"]["HerbalA_into_Q20"]["greedy_rewiring_pareto_curve"]
+
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500">',
+        '<rect x="0" y="0" width="920" height="500" fill="#fbfbfa"/>',
+        '<text x="24" y="28" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="bold" fill="#18222f">Fig. 365 (v15.245.0): f57v Alien Meta-Alphabet (Exp1136), Zero-Transcription Ink DFA (Exp1137) &amp; Currier A/B DFA Rewiring (Exp1138)</text>',
+        '<text x="24" y="45" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#4c5b6b">All-226-folio non-DFA-104 glyph census | Raw 150-dpi ink skeleton zero-transcription Minimal DFA | Minimal edge-rewiring Pareto between Currier A &amp; B</text>',
+    ]
+
+    # Panel A (Left): Exp1136 Alien Glyph Rate per 1k by Section
+    parts.append('<rect x="20" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="32" y="78" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#18222f">A. Non-DFA-104 Alien Glyphs (Exp1136)</text>')
+    parts.append(f'<text x="32" y="94" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4c5b6b">nonP/P OR={s36["clean_nonP_vs_P_OR"]:.2f} (p=3.9e-5), f57v4 OR={s36["clean_f57v_4glyph_OR"]:.2f}</text>')
+    parts.append(f'<text x="32" y="108" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4c5b6b">Scribe-ctrl p={s36["clean_scribe_stratified_p"]:.3f} | 1-glyph OR={s36["clean_standalone_1g_OR"]:.2f}</text>')
+
+    sec_order = [
+        ("Cosmo_f57v", "f57v (4-Ring)", "#c0392b"),
+        ("Herbal_A", "Herbal A", "#2980b9"),
+        ("Astro", "Astro", "#8e44ad"),
+        ("Pharma", "Pharma", "#16a085"),
+        ("Cosmo_Rosettes", "Cosmo/Ros", "#d35400"),
+        ("Herbal_B", "Herbal B", "#2c3e50"),
+        ("Zodiac", "Zodiac", "#7f8c8d"),
+        ("Stars_Q20", "Stars Q20", "#34495e"),
+        ("Balneo_Q13", "Balneo Q13", "#95a5a6"),
+    ]
+    y0 = 132
+    max_rate = 140.0
+    for idx, (sk, lbl, col) in enumerate(sec_order):
+        v = sec36.get(sk, {"alien_rate_per_1k": 0.0, "f57v_4glyph_rate_per_1k": 0.0})
+        rate = v["alien_rate_per_1k"]
+        y = y0 + idx * 32
+        bw = min(150.0, (rate / max_rate) * 150.0)
+        parts.append(f'<text x="32" y="{y+11}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#18222f">{lbl}</text>')
+        parts.append(f'<rect x="114" y="{y}" width="{bw:.1f}" height="15" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{118+bw:.1f}" y="{y+11}" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#18222f">{rate:.1f}/1k</text>')
+
+    parts.append('<rect x="30" y="424" width="266" height="44" rx="4" fill="#fdf2f2" stroke="#e6b0aa" stroke-width="1"/>')
+    parts.append('<text x="38" y="440" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#922b21">f57v v-monopoly: 10/11 (90.9%) on f57v alone</text>')
+    parts.append('<text x="38" y="455" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#4c5b6b">x: f57v(7)+f66r(5)=38.7% | 1-glyph: 4.37% vs 0.85%</text>')
+
+    # Panel B (Center): Exp1137 Raw Image Zero-Transcription Minimal DFA
+    parts.append('<rect x="316" y="58" width="288" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="328" y="78" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#18222f">B. Raw-Image Zero-Trans DFA (Exp1137)</text>')
+    parts.append(f'<text x="328" y="94" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4c5b6b">Q20 12p: {s37["q20_total_components"]:,} CC / {s37["q20_total_words"]:,} words (0 EVA)</text>')
+    parts.append('<text x="328" y="108" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4c5b6b">Real Minimal DFA |Q| vs Within-Word Shuffle Null</text>')
+
+    b_rows = [
+        ("Q20 K=16", q37_k["K=16"]["min_dfa_states"], q37_k["K=16"]["ctrl1_within_word_shuffle_200x"]["mean_dfa_states"], "0.641x (z=-10.1*)"),
+        ("Q20 K=22", q37_k["K=22"]["min_dfa_states"], q37_k["K=22"]["ctrl1_within_word_shuffle_200x"]["mean_dfa_states"], "0.798x (z=-5.2*)"),
+        ("Q20 K=26", q37_k["K=26"]["min_dfa_states"], q37_k["K=26"]["ctrl1_within_word_shuffle_200x"]["mean_dfa_states"], "0.792x (z=-5.1*)"),
+        ("Q20 BlindEven", s37["q20_blind_even_Q"], r1137["q20_strictly_inductive_odd_to_blind_even_K22"]["ctrl1_within_word_shuffle_200x"]["mean_dfa_states"], "0.817x (z=-4.9*)"),
+        ("HerbalA K=22", s37["ha_K22_Q"], r1137["herbalA_zero_transcription_dfa_K22"]["ctrl1_within_word_shuffle_200x"]["mean_dfa_states"], "0.986x (p=0.54 ns)"),
+    ]
+    by0 = 136
+    max_q = 100.0
+    for idx, (lbl, rq, sq, note) in enumerate(b_rows):
+        y = by0 + idx * 54
+        w_r = min(155.0, (rq / max_q) * 155.0)
+        w_s = min(155.0, (sq / max_q) * 155.0)
+        parts.append(f'<text x="328" y="{y}" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#18222f">{lbl}  <tspan font-weight="normal" fill="#4c5b6b">{note}</tspan></text>')
+        parts.append(f'<rect x="328" y="{y+6}" width="{w_r:.1f}" height="12" rx="2" fill="#1f618d"/>')
+        parts.append(f'<text x="{333+w_r:.1f}" y="{y+16}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#1f618d">Real |Q|={rq}</text>')
+        parts.append(f'<rect x="328" y="{y+21}" width="{w_s:.1f}" height="12" rx="2" fill="#aeb6bf"/>')
+        parts.append(f'<text x="{333+w_s:.1f}" y="{y+31}" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#566573">Shuf {sq:.1f}</text>')
+
+    parts.append('<rect x="326" y="424" width="268" height="44" rx="4" fill="#eaf2f8" stroke="#a9cce3" stroke-width="1"/>')
+    parts.append('<text x="334" y="440" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#1b4f72">Physical-ink DFA compression confirmed blind</text>')
+    parts.append('<text x="334" y="455" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#4c5b6b">Forb=72.5-81.0% | HerbalA 12p (1,133w) underpowered</text>')
+
+    # Panel C (Right): Exp1138 Currier A <-> B Minimal Edge Rewiring Pareto Curve
+    parts.append('<rect x="614" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="626" y="78" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#18222f">C. Currier A&lt;-&gt;B Rewiring (Exp1138)</text>')
+    parts.append(f'<text x="626" y="94" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4c5b6b">CurB JSD={s38["within_CurB_mean_jsd_bits"]:.3f}b vs CurA-B JSD={s38["cross_CurAB_mean_jsd_bits"]:.3f}b</text>')
+    parts.append(f'<text x="626" y="108" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4c5b6b">H2-H3 Jacc={s38["Scribe2_vs_Scribe3_sameCurB_jacc_pct"]:.1f}% vs H1-H3 {s38["Scribe1_vs_Scribe3_crossAB_jacc_pct"]:.1f}%</text>')
+
+    # Line chart: k=0..10 acceptance %
+    gx0, gx1, gy0, gy1 = 656.0, 882.0, 134.0, 344.0
+    parts.append(f'<line x1="{gx0}" y1="{gy1}" x2="{gx1}" y2="{gy1}" stroke="#7f8c8d" stroke-width="1"/>')
+    parts.append(f'<line x1="{gx0}" y1="{gy0}" x2="{gx0}" y2="{gy1}" stroke="#7f8c8d" stroke-width="1"/>')
+    for pct in (60, 70, 80, 90, 100):
+        yy = gy1 - ((pct - 55.0) / 45.0) * (gy1 - gy0)
+        parts.append(f'<line x1="{gx0}" y1="{yy:.1f}" x2="{gx1}" y2="{yy:.1f}" stroke="#ecf0f1" stroke-width="1"/>')
+        parts.append(f'<text x="626" y="{yy+3:.1f}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#566573">{pct}%</text>')
+    for k in (0, 2, 5, 8, 10):
+        xx = gx0 + (k / 10.0) * (gx1 - gx0)
+        parts.append(f'<text x="{xx-5:.1f}" y="{gy1+14:.1f}" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#566573">k={k}</text>')
+
+    pts_q2ha = [(0, s38["Q20_into_HerbalA_bigram_base_pct"])] + [(x["k"], x["acceptance_pct"]) for x in rw_q2ha[:10]]
+    pts_ha2q = [(0, s38["HerbalA_into_Q20_bigram_base_pct"])] + [(x["k"], x["acceptance_pct"]) for x in rw_ha2q[:10]]
+
+    def poly_str(pts):
+        out_p = []
+        for k, v in pts:
+            xx = gx0 + (k / 10.0) * (gx1 - gx0)
+            yy = gy1 - ((v - 55.0) / 45.0) * (gy1 - gy0)
+            out_p.append(f"{xx:.1f},{yy:.1f}")
+        return " ".join(out_p)
+
+    parts.append(f'<polyline fill="none" stroke="#c0392b" stroke-width="2.2" points="{poly_str(pts_q2ha)}"/>')
+    parts.append(f'<polyline fill="none" stroke="#2980b9" stroke-width="2.2" points="{poly_str(pts_ha2q)}"/>')
+    for k, v in pts_q2ha:
+        xx = gx0 + (k / 10.0) * (gx1 - gx0)
+        yy = gy1 - ((v - 55.0) / 45.0) * (gy1 - gy0)
+        parts.append(f'<circle cx="{xx:.1f}" cy="{yy:.1f}" r="2.8" fill="#c0392b"/>')
+    for k, v in pts_ha2q:
+        xx = gx0 + (k / 10.0) * (gx1 - gx0)
+        yy = gy1 - ((v - 55.0) / 45.0) * (gy1 - gy0)
+        parts.append(f'<circle cx="{xx:.1f}" cy="{yy:.1f}" r="2.8" fill="#2980b9"/>')
+
+    parts.append('<text x="662" y="376" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#c0392b">Q20 -&gt; Herbal A: 61.8% -&gt; 84.9% (k=5) -&gt; 92.8% (k=10)</text>')
+    parts.append('<text x="662" y="392" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#2980b9">Herbal A -&gt; Q20: 82.6% -&gt; 88.4% (k=5) -&gt; 93.0% (k=10)</text>')
+    parts.append('<text x="626" y="410" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#4c5b6b">Top Q20-&gt;HA edges: #1 e-&gt;d (+8.8pp), l-&gt;k, E-&gt;d, E-&gt;o, r-&gt;a</text>')
+
+    parts.append('<rect x="624" y="424" width="266" height="44" rx="4" fill="#fef9e7" stroke="#f7dc6f" stroke-width="1"/>')
+    parts.append('<text x="632" y="440" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#7d6608">Currier A&lt;-&gt;B = Compact Local Edge Rewiring</text>')
+    parts.append('<text x="632" y="455" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#4c5b6b">10 rewired transitions recover &gt;92.7% both ways</text>')
+
+    parts.append('</svg>')
+    return "\n".join(parts) + "\n"
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -32556,6 +32686,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig362_exp1127_1129_external_ciphers_trithemius_syllable_and_dfa104.svg", build_fig362_exp1127_1129(r1127, r1128, r1129)),
         (FIGURES_DIR / "fig363_exp1130_1132_numerals_f116v_zodiac_and_pen_paper_dfa104.svg", build_fig363_exp1130_1132(r1130, r1131, r1132)),
         (FIGURES_DIR / "fig364_exp1133_1135_v5_closure_stroke_vogt_and_f116v_f57v.svg", build_fig364_exp1133_1135(r1133, r1134, r1135)),
+        (FIGURES_DIR / "fig365_exp1136_1138_alien_glyphs_zero_trans_dfa_and_rewiring.svg", build_fig365_exp1136_1138(r1136, r1137, r1138)),
     ]
     written = []
     for path, content in outputs:

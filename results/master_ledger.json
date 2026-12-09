@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1135,
+  "n_experiments_indexed": 1138,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31598,6 +31598,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Physical Anchor Direct Anatomy: f116v Prescription-Closing Concordance (oror/sheey) & f57v 4-Ring vs Exp1129 DFA-104 Blueprint Mapping",
       "headline": "Exp1135 (v15.244.0 — Physical Anchor Direct Anatomy: f116v Prescription-Closing Concordance & f57v 4-Concentric-Ring vs Exp1129 DFA-104 Decompiled Blueprint Direct Mapping)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1136,
+      "exp_id": "Exp1136",
+      "script": "src/exp1136_f57v_alien_glyphs_and_non_dfa_meta_alphabet_atlas.py",
+      "result_json": "results/exp1136_f57v_alien_glyphs_and_non_dfa_meta_alphabet_atlas.json",
+      "figure": "Fig. 365",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "f57v Alien Glyphs (v, x, c, g) & Non-DFA-104 Meta-Alphabet Atlas Across All 226 Folios",
+      "headline": "Exp1136 (v15.245.0): f57v Alien Glyphs (v, x, c, g) & Non-DFA-104 Meta-Alphabet Atlas Across All 226 Folios. In Exp1135, all four concentric rings of f57v contained alien glyphs outside the Q20 Paleo 1-Glyph",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1137,
+      "exp_id": "Exp1137",
+      "script": "src/exp1137_raw_image_connected_component_skeleton_zero_transcription_dfa.py",
+      "result_json": "results/exp1137_raw_image_connected_component_skeleton_zero_transcription_dfa.json",
+      "figure": "Fig. 365",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Raw High-Resolution Image Connected-Component Stroke-Skeleton Graph Zero-Transcription Minimal DFA Audit",
+      "headline": "Exp1137 (v15.245.0): Raw High-Resolution Image Connected-Component Stroke-Skeleton Graph Zero-Transcription Minimal DFA Audit (Q20 & Herbal A).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1138,
+      "exp_id": "Exp1138",
+      "script": "src/exp1138_cross_section_minimal_dfa_graph_diff_and_rewiring.py",
+      "result_json": "results/exp1138_cross_section_minimal_dfa_graph_diff_and_rewiring.json",
+      "figure": "Fig. 365",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Cross-Section Minimal DFA Graph-Edit Diff & State-Transition Rewiring Anatomy (Currier A vs B & Scribe 1-5)",
+      "headline": "Exp1138 (v15.245.0): Cross-Section Minimal DFA Graph-Edit Diff & State-Transition Rewiring Anatomy (Currier A Herbal A vs Currier B Q20 / Balneo Q13 / Herbal B + Scribe 1-5).",
       "fdr_tests": []
     }
   ]

@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1135,
-  "n_edges": 1715,
+  "n_nodes": 1138,
+  "n_edges": 1718,
   "status_counts": {
     "refuted": 48,
-    "supported": 983,
+    "supported": 986,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1328,
+    "derived_from": 1331,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -38676,6 +38676,11 @@
           "exp_id": "Exp1135",
           "exp_num": 1135,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1138",
+          "exp_num": 1138,
+          "relation": "derived_from"
         }
       ]
     },
@@ -38825,6 +38830,88 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "figure": "Fig. 364",
       "script": "src/exp1135_f116v_concordance_and_f57v_4ring_dfa104_mapping.py",
+      "parents": [
+        {
+          "exp_id": "Exp1129",
+          "exp_num": 1129,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1136",
+          "exp_num": 1136,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1136",
+      "exp_num": 1136,
+      "title": "f57v Alien Glyphs (v, x, c, g) & Non-DFA-104 Meta-Alphabet Atlas Across All 226 Folios",
+      "headline": "Exp1136 (v15.245.0): f57v Alien Glyphs (v, x, c, g) & Non-DFA-104 Meta-Alphabet Atlas Across All 226 Folios. In Exp1135, all four concentric rings of f57v contained alien glyphs outside the Q20 Paleo 1-Glyph",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 365",
+      "script": "src/exp1136_f57v_alien_glyphs_and_non_dfa_meta_alphabet_atlas.py",
+      "parents": [
+        {
+          "exp_id": "Exp1135",
+          "exp_num": 1135,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1137",
+          "exp_num": 1137,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1137",
+      "exp_num": 1137,
+      "title": "Raw High-Resolution Image Connected-Component Stroke-Skeleton Graph Zero-Transcription Minimal DFA Audit",
+      "headline": "Exp1137 (v15.245.0): Raw High-Resolution Image Connected-Component Stroke-Skeleton Graph Zero-Transcription Minimal DFA Audit (Q20 & Herbal A).",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 365",
+      "script": "src/exp1137_raw_image_connected_component_skeleton_zero_transcription_dfa.py",
+      "parents": [
+        {
+          "exp_id": "Exp1136",
+          "exp_num": 1136,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1138",
+      "exp_num": 1138,
+      "title": "Cross-Section Minimal DFA Graph-Edit Diff & State-Transition Rewiring Anatomy (Currier A vs B & Scribe 1-5)",
+      "headline": "Exp1138 (v15.245.0): Cross-Section Minimal DFA Graph-Edit Diff & State-Transition Rewiring Anatomy (Currier A Herbal A vs Currier B Q20 / Balneo Q13 / Herbal B + Scribe 1-5).",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 365",
+      "script": "src/exp1138_cross_section_minimal_dfa_graph_diff_and_rewiring.py",
       "parents": [
         {
           "exp_id": "Exp1129",
@@ -54263,6 +54350,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1129",
+      "target": "Exp1138",
+      "source_num": 1129,
+      "target_num": 1138,
+      "relation": "derived_from",
+      "note": "Sequential progression in A_Cipher_and_Language",
+      "evidence_source": "theme_chain"
+    },
+    {
       "source": "Exp1132",
       "target": "Exp1133",
       "source_num": 1132,
@@ -54270,6 +54366,24 @@
       "relation": "derived_from",
       "note": "Cited in Exp1133 docstring",
       "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1135",
+      "target": "Exp1136",
+      "source_num": 1135,
+      "target_num": 1136,
+      "relation": "derived_from",
+      "note": "Cited in Exp1136 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1136",
+      "target": "Exp1137",
+      "source_num": 1136,
+      "target_num": 1137,
+      "relation": "derived_from",
+      "note": "Sequential progression in F_Illustrations_and_Anchors",
+      "evidence_source": "theme_chain"
     }
   ]
 }

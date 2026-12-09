@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500">
+<rect x="0" y="0" width="920" height="500" fill="#fbfbfa"/>
+<text x="24" y="28" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="bold" fill="#18222f">Fig. 365 (v15.245.0): f57v Alien Meta-Alphabet (Exp1136), Zero-Transcription Ink DFA (Exp1137) &amp; Currier A/B DFA Rewiring (Exp1138)</text>
+<text x="24" y="45" font-family="Helvetica,Arial,sans-serif" font-size="10.5" fill="#4c5b6b">All-226-folio non-DFA-104 glyph census | Raw 150-dpi ink skeleton zero-transcription Minimal DFA | Minimal edge-rewiring Pareto between Currier A &amp; B</text>
+<rect x="20" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>
+<text x="32" y="78" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#18222f">A. Non-DFA-104 Alien Glyphs (Exp1136)</text>
+<text x="32" y="94" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4c5b6b">nonP/P OR=1.56 (p=3.9e-5), f57v4 OR=2.75</text>
+<text x="32" y="108" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4c5b6b">Scribe-ctrl p=0.022 | 1-glyph OR=5.32</text>
+<text x="32" y="143" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#18222f">f57v (4-Ring)</text>
+<rect x="114" y="132" width="144.5" height="15" rx="2" fill="#c0392b"/>
+<text x="262.5" y="143" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#18222f">134.8/1k</text>
+<text x="32" y="175" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#18222f">Herbal A</text>
+<rect x="114" y="164" width="38.6" height="15" rx="2" fill="#2980b9"/>
+<text x="156.6" y="175" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#18222f">36.0/1k</text>
+<text x="32" y="207" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#18222f">Astro</text>
+<rect x="114" y="196" width="35.5" height="15" rx="2" fill="#8e44ad"/>
+<text x="153.5" y="207" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#18222f">33.1/1k</text>
+<text x="32" y="239" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#18222f">Pharma</text>
+<rect x="114" y="228" width="35.3" height="15" rx="2" fill="#16a085"/>
+<text x="153.3" y="239" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#18222f">33.0/1k</text>
+<text x="32" y="271" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#18222f">Cosmo/Ros</text>
+<rect x="114" y="260" width="25.8" height="15" rx="2" fill="#d35400"/>
+<text x="143.8" y="271" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#18222f">24.1/1k</text>
+<text x="32" y="303" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#18222f">Herbal B</text>
+<rect x="114" y="292" width="22.0" height="15" rx="2" fill="#2c3e50"/>
+<text x="140.0" y="303" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#18222f">20.5/1k</text>
+<text x="32" y="335" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#18222f">Zodiac</text>
+<rect x="114" y="324" width="21.6" height="15" rx="2" fill="#7f8c8d"/>
+<text x="139.6" y="335" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#18222f">20.1/1k</text>
+<text x="32" y="367" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#18222f">Stars Q20</text>
+<rect x="114" y="356" width="14.5" height="15" rx="2" fill="#34495e"/>
+<text x="132.5" y="367" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#18222f">13.6/1k</text>
+<text x="32" y="399" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#18222f">Balneo Q13</text>
+<rect x="114" y="388" width="9.1" height="15" rx="2" fill="#95a5a6"/>
+<text x="127.1" y="399" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#18222f">8.5/1k</text>
+<rect x="30" y="424" width="266" height="44" rx="4" fill="#fdf2f2" stroke="#e6b0aa" stroke-width="1"/>
+<text x="38" y="440" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#922b21">f57v v-monopoly: 10/11 (90.9%) on f57v alone</text>
+<text x="38" y="455" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#4c5b6b">x: f57v(7)+f66r(5)=38.7% | 1-glyph: 4.37% vs 0.85%</text>
+<rect x="316" y="58" width="288" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>
+<text x="328" y="78" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#18222f">B. Raw-Image Zero-Trans DFA (Exp1137)</text>
+<text x="328" y="94" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4c5b6b">Q20 12p: 21,484 CC / 3,955 words (0 EVA)</text>
+<text x="328" y="108" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4c5b6b">Real Minimal DFA |Q| vs Within-Word Shuffle Null</text>
+<text x="328" y="136" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#18222f">Q20 K=16  <tspan font-weight="normal" fill="#4c5b6b">0.641x (z=-10.1*)</tspan></text>
+<rect x="328" y="142" width="85.2" height="12" rx="2" fill="#1f618d"/>
+<text x="418.2" y="152" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#1f618d">Real |Q|=55</text>
+<rect x="328" y="157" width="132.9" height="12" rx="2" fill="#aeb6bf"/>
+<text x="465.9" y="167" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#566573">Shuf 85.8</text>
+<text x="328" y="190" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#18222f">Q20 K=22  <tspan font-weight="normal" fill="#4c5b6b">0.798x (z=-5.2*)</tspan></text>
+<rect x="328" y="196" width="71.3" height="12" rx="2" fill="#1f618d"/>
+<text x="404.3" y="206" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#1f618d">Real |Q|=46</text>
+<rect x="328" y="211" width="89.4" height="12" rx="2" fill="#aeb6bf"/>
+<text x="422.4" y="221" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#566573">Shuf 57.7</text>
+<text x="328" y="244" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#18222f">Q20 K=26  <tspan font-weight="normal" fill="#4c5b6b">0.792x (z=-5.1*)</tspan></text>
+<rect x="328" y="250" width="63.5" height="12" rx="2" fill="#1f618d"/>
+<text x="396.6" y="260" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#1f618d">Real |Q|=41</text>
+<rect x="328" y="265" width="80.2" height="12" rx="2" fill="#aeb6bf"/>
+<text x="413.2" y="275" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#566573">Shuf 51.8</text>
+<text x="328" y="298" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#18222f">Q20 BlindEven  <tspan font-weight="normal" fill="#4c5b6b">0.817x (z=-4.9*)</tspan></text>
+<rect x="328" y="304" width="72.8" height="12" rx="2" fill="#1f618d"/>
+<text x="405.9" y="314" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#1f618d">Real |Q|=47</text>
+<rect x="328" y="319" width="89.2" height="12" rx="2" fill="#aeb6bf"/>
+<text x="422.2" y="329" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#566573">Shuf 57.5</text>
+<text x="328" y="352" font-family="Helvetica,Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#18222f">HerbalA K=22  <tspan font-weight="normal" fill="#4c5b6b">0.986x (p=0.54 ns)</tspan></text>
+<rect x="328" y="358" width="41.9" height="12" rx="2" fill="#1f618d"/>
+<text x="374.9" y="368" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#1f618d">Real |Q|=27</text>
+<rect x="328" y="373" width="42.5" height="12" rx="2" fill="#aeb6bf"/>
+<text x="375.5" y="383" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#566573">Shuf 27.4</text>
+<rect x="326" y="424" width="268" height="44" rx="4" fill="#eaf2f8" stroke="#a9cce3" stroke-width="1"/>
+<text x="334" y="440" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#1b4f72">Physical-ink DFA compression confirmed blind</text>
+<text x="334" y="455" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#4c5b6b">Forb=72.5-81.0% | HerbalA 12p (1,133w) underpowered</text>
+<rect x="614" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>
+<text x="626" y="78" font-family="Helvetica,Arial,sans-serif" font-size="11.5" font-weight="bold" fill="#18222f">C. Currier A&lt;-&gt;B Rewiring (Exp1138)</text>
+<text x="626" y="94" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4c5b6b">CurB JSD=0.078b vs CurA-B JSD=0.160b</text>
+<text x="626" y="108" font-family="Helvetica,Arial,sans-serif" font-size="9.5" fill="#4c5b6b">H2-H3 Jacc=81.2% vs H1-H3 65.9%</text>
+<line x1="656.0" y1="344.0" x2="882.0" y2="344.0" stroke="#7f8c8d" stroke-width="1"/>
+<line x1="656.0" y1="134.0" x2="656.0" y2="344.0" stroke="#7f8c8d" stroke-width="1"/>
+<line x1="656.0" y1="320.7" x2="882.0" y2="320.7" stroke="#ecf0f1" stroke-width="1"/>
+<text x="626" y="323.7" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#566573">60%</text>
+<line x1="656.0" y1="274.0" x2="882.0" y2="274.0" stroke="#ecf0f1" stroke-width="1"/>
+<text x="626" y="277.0" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#566573">70%</text>
+<line x1="656.0" y1="227.3" x2="882.0" y2="227.3" stroke="#ecf0f1" stroke-width="1"/>
+<text x="626" y="230.3" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#566573">80%</text>
+<line x1="656.0" y1="180.7" x2="882.0" y2="180.7" stroke="#ecf0f1" stroke-width="1"/>
+<text x="626" y="183.7" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#566573">90%</text>
+<line x1="656.0" y1="134.0" x2="882.0" y2="134.0" stroke="#ecf0f1" stroke-width="1"/>
+<text x="626" y="137.0" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#566573">100%</text>
+<text x="651.0" y="358.0" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#566573">k=0</text>
+<text x="696.2" y="358.0" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#566573">k=2</text>
+<text x="764.0" y="358.0" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#566573">k=5</text>
+<text x="831.8" y="358.0" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#566573">k=8</text>
+<text x="877.0" y="358.0" font-family="Helvetica,Arial,sans-serif" font-size="8.5" fill="#566573">k=10</text>
+<polyline fill="none" stroke="#c0392b" stroke-width="2.2" points="656.0,312.5 678.6,271.8 701.2,252.1 723.8,231.0 746.4,216.9 769.0,204.3 791.6,193.0 814.2,181.8 836.8,176.2 859.4,171.9 882.0,167.7"/>
+<polyline fill="none" stroke="#2980b9" stroke-width="2.2" points="656.0,215.4 678.6,210.0 701.2,204.6 723.8,199.1 746.4,193.7 769.0,188.3 791.6,184.6 814.2,182.9 836.8,173.8 859.4,168.3 882.0,166.6"/>
+<circle cx="656.0" cy="312.5" r="2.8" fill="#c0392b"/>
+<circle cx="678.6" cy="271.8" r="2.8" fill="#c0392b"/>
+<circle cx="701.2" cy="252.1" r="2.8" fill="#c0392b"/>
+<circle cx="723.8" cy="231.0" r="2.8" fill="#c0392b"/>
+<circle cx="746.4" cy="216.9" r="2.8" fill="#c0392b"/>
+<circle cx="769.0" cy="204.3" r="2.8" fill="#c0392b"/>
+<circle cx="791.6" cy="193.0" r="2.8" fill="#c0392b"/>
+<circle cx="814.2" cy="181.8" r="2.8" fill="#c0392b"/>
+<circle cx="836.8" cy="176.2" r="2.8" fill="#c0392b"/>
+<circle cx="859.4" cy="171.9" r="2.8" fill="#c0392b"/>
+<circle cx="882.0" cy="167.7" r="2.8" fill="#c0392b"/>
+<circle cx="656.0" cy="215.4" r="2.8" fill="#2980b9"/>
+<circle cx="678.6" cy="210.0" r="2.8" fill="#2980b9"/>
+<circle cx="701.2" cy="204.6" r="2.8" fill="#2980b9"/>
+<circle cx="723.8" cy="199.1" r="2.8" fill="#2980b9"/>
+<circle cx="746.4" cy="193.7" r="2.8" fill="#2980b9"/>
+<circle cx="769.0" cy="188.3" r="2.8" fill="#2980b9"/>
+<circle cx="791.6" cy="184.6" r="2.8" fill="#2980b9"/>
+<circle cx="814.2" cy="182.9" r="2.8" fill="#2980b9"/>
+<circle cx="836.8" cy="173.8" r="2.8" fill="#2980b9"/>
+<circle cx="859.4" cy="168.3" r="2.8" fill="#2980b9"/>
+<circle cx="882.0" cy="166.6" r="2.8" fill="#2980b9"/>
+<text x="662" y="376" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#c0392b">Q20 -&gt; Herbal A: 61.8% -&gt; 84.9% (k=5) -&gt; 92.8% (k=10)</text>
+<text x="662" y="392" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#2980b9">Herbal A -&gt; Q20: 82.6% -&gt; 88.4% (k=5) -&gt; 93.0% (k=10)</text>
+<text x="626" y="410" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#4c5b6b">Top Q20-&gt;HA edges: #1 e-&gt;d (+8.8pp), l-&gt;k, E-&gt;d, E-&gt;o, r-&gt;a</text>
+<rect x="624" y="424" width="266" height="44" rx="4" fill="#fef9e7" stroke="#f7dc6f" stroke-width="1"/>
+<text x="632" y="440" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="bold" fill="#7d6608">Currier A&lt;-&gt;B = Compact Local Edge Rewiring</text>
+<text x="632" y="455" font-family="Helvetica,Arial,sans-serif" font-size="9" fill="#4c5b6b">10 rewired transitions recover &gt;92.7% both ways</text>
+</svg>

@@ -1,5 +1,5 @@
 {
-  "version": "15.244.0",
+  "version": "15.245.0",
   "mode": "fast_structural_cached_cryptanalysis",
   "runtime_sec": 387.6,
   "headline_summary": {
@@ -1323,6 +1323,9 @@
     "exp1133_pen_paper_v5_max_10gate_score": 9,
     "exp1134_vogt_forward_fp8_passers": 0,
     "exp1135_f57v_dfa104_bijection_perm_p": 0.1418,
-    "audit_positive_claims_surviving_bh_fdr_005": 1331
+    "audit_positive_claims_surviving_bh_fdr_005": 1331,
+    "exp1136_nonP_vs_P_alien_or": 1.556,
+    "exp1137_q20_zero_trans_k22_dfa_q": 46,
+    "exp1138_q20_into_herbalA_k10_rewire_pct": 92.77
   }
 }

@@ -1,0 +1,369 @@
+{
+  "experiment": "Exp1137",
+  "title": "Raw High-Resolution Image Connected-Component Stroke-Skeleton Graph Zero-Transcription Minimal DFA Audit",
+  "physical_extraction_inventory": {
+    "Q20_12pages_p184_p195": {
+      "n_pages_processed": 12,
+      "total_ink_components": 21484,
+      "total_zero_transcription_words": 3955,
+      "mean_skeleton_len_norm": 2.618,
+      "mean_endpoints": 1.914,
+      "mean_branch_junctions": 12.717,
+      "mean_closed_loops": 0.805,
+      "pct_components_with_loop": 55.78,
+      "pct_components_with_junction": 89.35,
+      "per_page_counts": [
+        {
+          "page": "p184.jpg",
+          "n_components": 2141,
+          "n_words": 409
+        },
+        {
+          "page": "p185.jpg",
+          "n_components": 1747,
+          "n_words": 311
+        },
+        {
+          "page": "p186.jpg",
+          "n_components": 1652,
+          "n_words": 339
+        },
+        {
+          "page": "p187.jpg",
+          "n_components": 1597,
+          "n_words": 290
+        },
+        {
+          "page": "p188.jpg",
+          "n_components": 1356,
+          "n_words": 268
+        },
+        {
+          "page": "p189.jpg",
+          "n_components": 1477,
+          "n_words": 192
+        },
+        {
+          "page": "p190.jpg",
+          "n_components": 1730,
+          "n_words": 355
+        },
+        {
+          "page": "p191.jpg",
+          "n_components": 1855,
+          "n_words": 317
+        },
+        {
+          "page": "p192.jpg",
+          "n_components": 1820,
+          "n_words": 344
+        },
+        {
+          "page": "p193.jpg",
+          "n_components": 1856,
+          "n_words": 332
+        },
+        {
+          "page": "p194.jpg",
+          "n_components": 2123,
+          "n_words": 382
+        },
+        {
+          "page": "p195.jpg",
+          "n_components": 2130,
+          "n_words": 416
+        }
+      ]
+    },
+    "HerbalA_12pages_p004_p015": {
+      "n_pages_processed": 12,
+      "total_ink_components": 6589,
+      "total_zero_transcription_words": 1133,
+      "mean_skeleton_len_norm": 2.488,
+      "mean_endpoints": 2.201,
+      "mean_branch_junctions": 10.105,
+      "mean_closed_loops": 0.541,
+      "pct_components_with_loop": 35.57,
+      "pct_components_with_junction": 83.78,
+      "per_page_counts": [
+        {
+          "page": "p004.jpg",
+          "n_components": 1119,
+          "n_words": 190
+        },
+        {
+          "page": "p005.jpg",
+          "n_components": 738,
+          "n_words": 121
+        },
+        {
+          "page": "p006.jpg",
+          "n_components": 531,
+          "n_words": 87
+        },
+        {
+          "page": "p007.jpg",
+          "n_components": 368,
+          "n_words": 51
+        },
+        {
+          "page": "p008.jpg",
+          "n_components": 520,
+          "n_words": 112
+        },
+        {
+          "page": "p009.jpg",
+          "n_components": 476,
+          "n_words": 73
+        },
+        {
+          "page": "p010.jpg",
+          "n_components": 472,
+          "n_words": 77
+        },
+        {
+          "page": "p011.jpg",
+          "n_components": 566,
+          "n_words": 103
+        },
+        {
+          "page": "p012.jpg",
+          "n_components": 308,
+          "n_words": 55
+        },
+        {
+          "page": "p013.jpg",
+          "n_components": 541,
+          "n_words": 100
+        },
+        {
+          "page": "p014.jpg",
+          "n_components": 398,
+          "n_words": 86
+        },
+        {
+          "page": "p015.jpg",
+          "n_components": 552,
+          "n_words": 78
+        }
+      ]
+    }
+  },
+  "q20_zero_transcription_dfa_by_K": {
+    "K=16": {
+      "K_clusters": 16,
+      "n_word_tokens": 3955,
+      "n_unique_word_types": 2922,
+      "n_core_types": 193,
+      "mean_word_len_components": 4.568,
+      "stream_h2_bits": 3.34,
+      "core_h2_bits": 2.718,
+      "min_dfa_states": 55,
+      "min_dfa_edges": 209,
+      "forbidden_bigram_pct": 53.91,
+      "top3_bottleneck_share": 0.461,
+      "ctrl1_within_word_shuffle_200x": {
+        "mean_dfa_states": 85.75,
+        "sd_dfa_states": 3.06,
+        "ratio_real_to_shuffle": 0.641,
+        "z_score": -10.055,
+        "perm_p_smaller": 0.00498,
+        "mean_forbidden_bigram_pct": 46.79
+      },
+      "ctrl2_unigram_iid": {
+        "n_types": 193,
+        "min_dfa_states": 98,
+        "ratio_real_to_iid": 0.561,
+        "forbidden_bigram_pct": 36.33
+      },
+      "ctrl3_uniform_random": {
+        "n_types": 193,
+        "min_dfa_states": 101,
+        "ratio_real_to_uniform": 0.545
+      }
+    },
+    "K=22": {
+      "K_clusters": 22,
+      "n_word_tokens": 3955,
+      "n_unique_word_types": 3227,
+      "n_core_types": 155,
+      "mean_word_len_components": 4.568,
+      "stream_h2_bits": 3.717,
+      "core_h2_bits": 2.816,
+      "min_dfa_states": 46,
+      "min_dfa_edges": 183,
+      "forbidden_bigram_pct": 72.52,
+      "top3_bottleneck_share": 0.361,
+      "ctrl1_within_word_shuffle_200x": {
+        "mean_dfa_states": 57.66,
+        "sd_dfa_states": 2.25,
+        "ratio_real_to_shuffle": 0.798,
+        "z_score": -5.186,
+        "perm_p_smaller": 0.00498,
+        "mean_forbidden_bigram_pct": 68.91
+      },
+      "ctrl2_unigram_iid": {
+        "n_types": 155,
+        "min_dfa_states": 59,
+        "ratio_real_to_iid": 0.78,
+        "forbidden_bigram_pct": 64.88
+      },
+      "ctrl3_uniform_random": {
+        "n_types": 155,
+        "min_dfa_states": 62,
+        "ratio_real_to_uniform": 0.742
+      }
+    },
+    "K=26": {
+      "K_clusters": 26,
+      "n_word_tokens": 3955,
+      "n_unique_word_types": 3337,
+      "n_core_types": 127,
+      "mean_word_len_components": 4.568,
+      "stream_h2_bits": 3.899,
+      "core_h2_bits": 2.695,
+      "min_dfa_states": 41,
+      "min_dfa_edges": 158,
+      "forbidden_bigram_pct": 80.96,
+      "top3_bottleneck_share": 0.354,
+      "ctrl1_within_word_shuffle_200x": {
+        "mean_dfa_states": 51.77,
+        "sd_dfa_states": 2.1,
+        "ratio_real_to_shuffle": 0.792,
+        "z_score": -5.138,
+        "perm_p_smaller": 0.00498,
+        "mean_forbidden_bigram_pct": 78.2
+      },
+      "ctrl2_unigram_iid": {
+        "n_types": 127,
+        "min_dfa_states": 53,
+        "ratio_real_to_iid": 0.774,
+        "forbidden_bigram_pct": 76.0
+      },
+      "ctrl3_uniform_random": {
+        "n_types": 127,
+        "min_dfa_states": 57,
+        "ratio_real_to_uniform": 0.719
+      }
+    }
+  },
+  "q20_strictly_inductive_odd_to_blind_even_K22": {
+    "K_clusters": 22,
+    "n_word_tokens": 1858,
+    "n_unique_word_types": 1627,
+    "n_core_types": 133,
+    "mean_word_len_components": 4.652,
+    "stream_h2_bits": 3.769,
+    "core_h2_bits": 2.799,
+    "min_dfa_states": 47,
+    "min_dfa_edges": 165,
+    "forbidden_bigram_pct": 73.14,
+    "top3_bottleneck_share": 0.331,
+    "ctrl1_within_word_shuffle_200x": {
+      "mean_dfa_states": 57.52,
+      "sd_dfa_states": 2.14,
+      "ratio_real_to_shuffle": 0.817,
+      "z_score": -4.911,
+      "perm_p_smaller": 0.00498,
+      "mean_forbidden_bigram_pct": 70.64
+    },
+    "ctrl2_unigram_iid": {
+      "n_types": 133,
+      "min_dfa_states": 56,
+      "ratio_real_to_iid": 0.839,
+      "forbidden_bigram_pct": 70.04
+    },
+    "ctrl3_uniform_random": {
+      "n_types": 133,
+      "min_dfa_states": 60,
+      "ratio_real_to_uniform": 0.783
+    }
+  },
+  "herbalA_zero_transcription_dfa_K22": {
+    "K_clusters": 22,
+    "n_word_tokens": 1133,
+    "n_unique_word_types": 970,
+    "n_core_types": 96,
+    "mean_word_len_components": 4.294,
+    "stream_h2_bits": 3.799,
+    "core_h2_bits": 2.732,
+    "min_dfa_states": 27,
+    "min_dfa_edges": 117,
+    "forbidden_bigram_pct": 78.91,
+    "top3_bottleneck_share": 0.312,
+    "ctrl1_within_word_shuffle_200x": {
+      "mean_dfa_states": 27.39,
+      "sd_dfa_states": 1.23,
+      "ratio_real_to_shuffle": 0.986,
+      "z_score": -0.317,
+      "perm_p_smaller": 0.53731,
+      "mean_forbidden_bigram_pct": 79.83
+    },
+    "ctrl2_unigram_iid": {
+      "n_types": 96,
+      "min_dfa_states": 29,
+      "ratio_real_to_iid": 0.931,
+      "forbidden_bigram_pct": 77.1
+    },
+    "ctrl3_uniform_random": {
+      "n_types": 96,
+      "min_dfa_states": 32,
+      "ratio_real_to_uniform": 0.844
+    }
+  },
+  "herbalA_cross_projected_from_q20_odd_centroids_K22": {
+    "K_clusters": 22,
+    "n_word_tokens": 1133,
+    "n_unique_word_types": 955,
+    "n_core_types": 99,
+    "mean_word_len_components": 4.294,
+    "stream_h2_bits": 3.819,
+    "core_h2_bits": 2.791,
+    "min_dfa_states": 27,
+    "min_dfa_edges": 122,
+    "forbidden_bigram_pct": 75.25,
+    "top3_bottleneck_share": 0.263,
+    "ctrl1_within_word_shuffle_200x": {
+      "mean_dfa_states": 28.64,
+      "sd_dfa_states": 1.43,
+      "ratio_real_to_shuffle": 0.943,
+      "z_score": -1.149,
+      "perm_p_smaller": 0.23383,
+      "mean_forbidden_bigram_pct": 76.88
+    },
+    "ctrl2_unigram_iid": {
+      "n_types": 99,
+      "min_dfa_states": 33,
+      "ratio_real_to_iid": 0.818,
+      "forbidden_bigram_pct": 74.75
+    },
+    "ctrl3_uniform_random": {
+      "n_types": 99,
+      "min_dfa_states": 32,
+      "ratio_real_to_uniform": 0.844
+    }
+  },
+  "summary": {
+    "q20_total_components": 21484,
+    "q20_total_words": 3955,
+    "ha_total_components": 6589,
+    "ha_total_words": 1133,
+    "q20_K22_min_dfa_Q": 46,
+    "q20_K22_shuffle_mean_Q": 57.66,
+    "q20_K22_ratio_vs_shuffle": 0.798,
+    "q20_K22_shuffle_z": -5.186,
+    "q20_K22_shuffle_p": 0.00498,
+    "q20_K22_ratio_vs_iid": 0.78,
+    "q20_K22_forb_pct": 72.52,
+    "q20_blind_even_Q": 47,
+    "q20_blind_even_ratio_vs_shuffle": 0.817,
+    "q20_blind_even_shuffle_p": 0.00498,
+    "ha_K22_Q": 27,
+    "ha_K22_ratio_vs_shuffle": 0.986,
+    "ha_K22_shuffle_p": 0.53731,
+    "ha_cross_proj_Q": 27,
+    "ha_cross_proj_ratio_vs_shuffle": 0.943,
+    "verdict": "ZERO_TRANSCRIPTION_PHYSICAL_INK_DFA_COMPRESSION_CONFIRMED_BLIND"
+  },
+  "historical_plaintext_words_claimed": 0
+}

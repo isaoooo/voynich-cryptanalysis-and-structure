@@ -1,0 +1,2382 @@
+{
+  "experiment": "Exp1138",
+  "title": "Cross-Section Minimal DFA Graph-Edit Diff & State-Transition Rewiring Anatomy (Currier A vs B & Scribe 1-5)",
+  "section_dfa_blueprints": {
+    "Balneo_Q13_CurB": {
+      "n_tokens": 6240,
+      "n_core_types": 200,
+      "n_states": 56,
+      "n_edges": 195,
+      "forbidden_bigram_pct": 80.05,
+      "top3_bottleneck_share": 0.705,
+      "top3_bottlenecks": [
+        {
+          "rank": 1,
+          "state_id": 1,
+          "bfs_depth": 2,
+          "is_accepting": false,
+          "n_core_words_passing": 59,
+          "pct_of_core_words": 29.5,
+          "in_degree": 22,
+          "out_degree": 1,
+          "top_incoming_glyphs_by_traffic": [
+            [
+              "d",
+              47
+            ],
+            [
+              "k",
+              4
+            ],
+            [
+              "T",
+              4
+            ],
+            [
+              "K",
+              2
+            ],
+            [
+              "t",
+              1
+            ],
+            [
+              "E",
+              1
+            ]
+          ],
+          "top_outgoing_glyphs_by_traffic": [
+            [
+              "y",
+              59
+            ]
+          ],
+          "all_outgoing_glyphs": [
+            "y"
+          ],
+          "sample_core_words_paleo": [
+            "CEdy",
+            "CEky",
+            "CKdy",
+            "CKedy",
+            "CTy",
+            "Cdy",
+            "CeKy",
+            "CeTy"
+          ]
+        },
+        {
+          "rank": 2,
+          "state_id": 38,
+          "bfs_depth": 1,
+          "is_accepting": true,
+          "n_core_words_passing": 46,
+          "pct_of_core_words": 23.0,
+          "in_degree": 1,
+          "out_degree": 6,
+          "top_incoming_glyphs_by_traffic": [
+            [
+              "o",
+              46
+            ]
+          ],
+          "top_outgoing_glyphs_by_traffic": [
+            [
+              "l",
+              18
+            ],
+            [
+              "k",
+              11
+            ],
+            [
+              "t",
+              11
+            ],
+            [
+              "r",
+              3
+            ],
+            [
+              "I",
+              1
+            ],
+            [
+              "p",
+              1
+            ]
+          ],
+          "all_outgoing_glyphs": [
+            "I",
+            "k",
+            "l",
+            "p",
+            "r",
+            "t"
+          ],
+          "sample_core_words_paleo": [
+            "o",
+            "oIn",
+            "okCdy",
+            "okEdy",
+            "okEy",
+            "okaIn",
+            "okain",
+            "okal"
+          ]
+        },
+        {
+          "rank": 3,
+          "state_id": 46,
+          "bfs_depth": 2,
+          "is_accepting": true,
+          "n_core_words_passing": 36,
+          "pct_of_core_words": 18.0,
+          "in_degree": 1,
+          "out_degree": 6,
+          "top_incoming_glyphs_by_traffic": [
+            [
+              "o",
+              36
+            ]
+          ],
+          "top_outgoing_glyphs_by_traffic": [
+            [
+              "k",
+              17
+            ],
+            [
+              "t",
+              10
+            ],
+            [
+              "l",
+              5
+            ],
+            [
+              "E",
+              1
+            ],
+            [
+              "p",
+              1
+            ],
+            [
+              "r",
+              1
+            ]
+          ],
+          "all_outgoing_glyphs": [
+            "E",
+            "k",
+            "l",
+            "p",
+            "r",
+            "t"
+          ],
+          "sample_core_words_paleo": [
+            "qo",
+            "qoEdy",
+            "qokCdy",
+            "qokCedy",
+            "qokCy",
+            "qokEd",
+            "qokEdy",
+            "qokEy"
+          ]
+        }
+      ]
+    },
+    "Herbal_A_CurA": {
+      "n_tokens": 7967,
+      "n_core_types": 258,
+      "n_states": 81,
+      "n_edges": 273,
+      "forbidden_bigram_pct": 84.8,
+      "top3_bottleneck_share": 0.535,
+      "top3_bottlenecks": [
+        {
+          "rank": 1,
+          "state_id": 19,
+          "bfs_depth": 1,
+          "is_accepting": false,
+          "n_core_words_passing": 52,
+          "pct_of_core_words": 20.16,
+          "in_degree": 1,
+          "out_degree": 12,
+          "top_incoming_glyphs_by_traffic": [
+            [
+              "C",
+              52
+            ]
+          ],
+          "top_outgoing_glyphs_by_traffic": [
+            [
+              "o",
+              24
+            ],
+            [
+              "e",
+              10
+            ],
+            [
+              "a",
+              6
+            ],
+            [
+              "k",
+              3
+            ],
+            [
+              "E",
+              2
+            ],
+            [
+              "K",
+              1
+            ],
+            [
+              "T",
+              1
+            ],
+            [
+              "d",
+              1
+            ]
+          ],
+          "all_outgoing_glyphs": [
+            "E",
+            "K",
+            "T",
+            "a",
+            "d",
+            "e",
+            "k",
+            "l",
+            "o",
+            "s",
+            "t",
+            "y"
+          ],
+          "sample_core_words_paleo": [
+            "CEs",
+            "CEy",
+            "CKy",
+            "CTy",
+            "CaIn",
+            "Cain",
+            "Cal",
+            "Cam"
+          ]
+        },
+        {
+          "rank": 2,
+          "state_id": 2,
+          "bfs_depth": 1,
+          "is_accepting": false,
+          "n_core_words_passing": 43,
+          "pct_of_core_words": 16.67,
+          "in_degree": 40,
+          "out_degree": 1,
+          "top_incoming_glyphs_by_traffic": [
+            [
+              "E",
+              10
+            ],
+            [
+              "e",
+              9
+            ],
+            [
+              "d",
+              6
+            ],
+            [
+              "T",
+              5
+            ],
+            [
+              "C",
+              5
+            ],
+            [
+              "K",
+              3
+            ],
+            [
+              "t",
+              2
+            ],
+            [
+              "k",
+              1
+            ]
+          ],
+          "top_outgoing_glyphs_by_traffic": [
+            [
+              "y",
+              43
+            ]
+          ],
+          "all_outgoing_glyphs": [
+            "y"
+          ],
+          "sample_core_words_paleo": [
+            "CKy",
+            "CTy",
+            "Cdy",
+            "Ceky",
+            "Cety",
+            "CkCy",
+            "CkEy",
+            "CoCy"
+          ]
+        },
+        {
+          "rank": 3,
+          "state_id": 58,
+          "bfs_depth": 1,
+          "is_accepting": true,
+          "n_core_words_passing": 43,
+          "pct_of_core_words": 16.67,
+          "in_degree": 1,
+          "out_degree": 10,
+          "top_incoming_glyphs_by_traffic": [
+            [
+              "o",
+              43
+            ]
+          ],
+          "top_outgoing_glyphs_by_traffic": [
+            [
+              "k",
+              14
+            ],
+            [
+              "t",
+              14
+            ],
+            [
+              "d",
+              4
+            ],
+            [
+              "l",
+              3
+            ],
+            [
+              "p",
+              2
+            ],
+            [
+              "I",
+              1
+            ],
+            [
+              "a",
+              1
+            ],
+            [
+              "m",
+              1
+            ]
+          ],
+          "all_outgoing_glyphs": [
+            "I",
+            "a",
+            "d",
+            "k",
+            "l",
+            "m",
+            "p",
+            "r",
+            "s",
+            "t"
+          ],
+          "sample_core_words_paleo": [
+            "o",
+            "oIn",
+            "oaIn",
+            "odaIn",
+            "odal",
+            "odar",
+            "ody",
+            "okCey"
+          ]
+        }
+      ]
+    },
+    "Herbal_B_CurB": {
+      "n_tokens": 3462,
+      "n_core_types": 135,
+      "n_states": 55,
+      "n_edges": 166,
+      "forbidden_bigram_pct": 84.81,
+      "top3_bottleneck_share": 0.785,
+      "top3_bottlenecks": [
+        {
+          "rank": 1,
+          "state_id": 1,
+          "bfs_depth": 1,
+          "is_accepting": false,
+          "n_core_words_passing": 46,
+          "pct_of_core_words": 34.07,
+          "in_degree": 24,
+          "out_degree": 1,
+          "top_incoming_glyphs_by_traffic": [
+            [
+              "d",
+              36
+            ],
+            [
+              "K",
+              3
+            ],
+            [
+              "E",
+              2
+            ],
+            [
+              "k",
+              2
+            ],
+            [
+              "T",
+              1
+            ],
+            [
+              "t",
+              1
+            ],
+            [
+              "e",
+              1
+            ]
+          ],
+          "top_outgoing_glyphs_by_traffic": [
+            [
+              "y",
+              46
+            ]
+          ],
+          "all_outgoing_glyphs": [
+            "y"
+          ],
+          "sample_core_words_paleo": [
+            "CEy",
+            "CKy",
+            "CTy",
+            "CeKy",
+            "Cedy",
+            "Cekedy",
+            "Ceody",
+            "Cety"
+          ]
+        },
+        {
+          "rank": 2,
+          "state_id": 41,
+          "bfs_depth": 1,
+          "is_accepting": true,
+          "n_core_words_passing": 35,
+          "pct_of_core_words": 25.93,
+          "in_degree": 1,
+          "out_degree": 5,
+          "top_incoming_glyphs_by_traffic": [
+            [
+              "o",
+              35
+            ]
+          ],
+          "top_outgoing_glyphs_by_traffic": [
+            [
+              "k",
+              13
+            ],
+            [
+              "t",
+              11
+            ],
+            [
+              "l",
+              5
+            ],
+            [
+              "d",
+              3
+            ],
+            [
+              "r",
+              2
+            ]
+          ],
+          "all_outgoing_glyphs": [
+            "d",
+            "k",
+            "l",
+            "r",
+            "t"
+          ],
+          "sample_core_words_paleo": [
+            "o",
+            "odaIn",
+            "odain",
+            "ody",
+            "okCdy",
+            "okEdy",
+            "okEy",
+            "okaIn"
+          ]
+        },
+        {
+          "rank": 3,
+          "state_id": 12,
+          "bfs_depth": 1,
+          "is_accepting": false,
+          "n_core_words_passing": 25,
+          "pct_of_core_words": 18.52,
+          "in_degree": 1,
+          "out_degree": 9,
+          "top_incoming_glyphs_by_traffic": [
+            [
+              "C",
+              25
+            ]
+          ],
+          "top_outgoing_glyphs_by_traffic": [
+            [
+              "e",
+              12
+            ],
+            [
+              "d",
+              4
+            ],
+            [
+              "o",
+              3
+            ],
+            [
+              "E",
+              1
+            ],
+            [
+              "K",
+              1
+            ],
+            [
+              "T",
+              1
+            ],
+            [
+              "a",
+              1
+            ],
+            [
+              "k",
+              1
+            ]
+          ],
+          "all_outgoing_glyphs": [
+            "E",
+            "K",
+            "T",
+            "a",
+            "d",
+            "e",
+            "k",
+            "o",
+            "y"
+          ],
+          "sample_core_words_paleo": [
+            "CEy",
+            "CKy",
+            "CTy",
+            "Car",
+            "CdaIn",
+            "Cdal",
+            "Cdam",
+            "Cdy"
+          ]
+        }
+      ]
+    },
+    "Stars_Q20_CurB": {
+      "n_tokens": 10291,
+      "n_core_types": 332,
+      "n_states": 104,
+      "n_edges": 329,
+      "forbidden_bigram_pct": 78.93,
+      "top3_bottleneck_share": 0.624,
+      "top3_bottlenecks": [
+        {
+          "rank": 1,
+          "state_id": 1,
+          "bfs_depth": 2,
+          "is_accepting": false,
+          "n_core_words_passing": 76,
+          "pct_of_core_words": 22.89,
+          "in_degree": 40,
+          "out_degree": 1,
+          "top_incoming_glyphs_by_traffic": [
+            [
+              "d",
+              55
+            ],
+            [
+              "e",
+              9
+            ],
+            [
+              "k",
+              4
+            ],
+            [
+              "T",
+              3
+            ],
+            [
+              "K",
+              3
+            ],
+            [
+              "C",
+              2
+            ]
+          ],
+          "top_outgoing_glyphs_by_traffic": [
+            [
+              "y",
+              76
+            ]
+          ],
+          "all_outgoing_glyphs": [
+            "y"
+          ],
+          "sample_core_words_paleo": [
+            "CEdy",
+            "CEey",
+            "CEky",
+            "CEody",
+            "CKey",
+            "CTy",
+            "CeKey",
+            "CeTy"
+          ]
+        },
+        {
+          "rank": 2,
+          "state_id": 76,
+          "bfs_depth": 1,
+          "is_accepting": true,
+          "n_core_words_passing": 73,
+          "pct_of_core_words": 21.99,
+          "in_degree": 1,
+          "out_degree": 9,
+          "top_incoming_glyphs_by_traffic": [
+            [
+              "o",
+              73
+            ]
+          ],
+          "top_outgoing_glyphs_by_traffic": [
+            [
+              "t",
+              26
+            ],
+            [
+              "k",
+              21
+            ],
+            [
+              "l",
+              9
+            ],
+            [
+              "d",
+              4
+            ],
+            [
+              "p",
+              4
+            ],
+            [
+              "r",
+              3
+            ],
+            [
+              "I",
+              2
+            ],
+            [
+              "a",
+              2
+            ]
+          ],
+          "all_outgoing_glyphs": [
+            "I",
+            "a",
+            "d",
+            "k",
+            "l",
+            "m",
+            "p",
+            "r",
+            "t"
+          ],
+          "sample_core_words_paleo": [
+            "o",
+            "oIin",
+            "oIn",
+            "oaIn",
+            "oain",
+            "odaIn",
+            "odain",
+            "odar"
+          ]
+        },
+        {
+          "rank": 3,
+          "state_id": 90,
+          "bfs_depth": 2,
+          "is_accepting": true,
+          "n_core_words_passing": 58,
+          "pct_of_core_words": 17.47,
+          "in_degree": 1,
+          "out_degree": 8,
+          "top_incoming_glyphs_by_traffic": [
+            [
+              "o",
+              58
+            ]
+          ],
+          "top_outgoing_glyphs_by_traffic": [
+            [
+              "k",
+              27
+            ],
+            [
+              "t",
+              18
+            ],
+            [
+              "p",
+              4
+            ],
+            [
+              "d",
+              3
+            ],
+            [
+              "E",
+              2
+            ],
+            [
+              "a",
+              1
+            ],
+            [
+              "f",
+              1
+            ],
+            [
+              "l",
+              1
+            ]
+          ],
+          "all_outgoing_glyphs": [
+            "E",
+            "a",
+            "d",
+            "f",
+            "k",
+            "l",
+            "p",
+            "t"
+          ],
+          "sample_core_words_paleo": [
+            "qo",
+            "qoEdy",
+            "qoEy",
+            "qoaIn",
+            "qodaIn",
+            "qodain",
+            "qody",
+            "qofCedy"
+          ]
+        }
+      ]
+    }
+  },
+  "matched_length_histogram_dfa": {
+    "Balneo_Q13_CurB": {
+      "n_sampled": 200,
+      "exact_hist_match": true,
+      "min_dfa_states": 56,
+      "top3_bottleneck_share": 0.705
+    },
+    "Herbal_A_CurA": {
+      "n_sampled": 200,
+      "exact_hist_match": true,
+      "min_dfa_states": 73,
+      "top3_bottleneck_share": 0.535
+    },
+    "Herbal_B_CurB": {
+      "n_sampled": 200,
+      "exact_hist_match": true,
+      "min_dfa_states": 78,
+      "top3_bottleneck_share": 0.725
+    },
+    "Stars_Q20_CurB": {
+      "n_sampled": 200,
+      "exact_hist_match": true,
+      "min_dfa_states": 66,
+      "top3_bottleneck_share": 0.65
+    }
+  },
+  "pairwise_section_graph_diffs": {
+    "Herbal_A_CurA_vs_Stars_Q20_CurB": {
+      "pair": "Herbal_A_CurA_vs_Stars_Q20_CurB",
+      "edges_a": 95,
+      "edges_b": 102,
+      "shared_edges": 73,
+      "only_in_a": 22,
+      "only_in_b": 29,
+      "graph_edit_distance_edges": 51,
+      "edge_jaccard_pct": 58.87,
+      "interior_bigram_jsd_bits": 0.1982,
+      "boundary_bigram_jsd_bits": 0.1468,
+      "top_edges_only_in_a": [
+        "T->o",
+        "d->S",
+        "o->T",
+        "a->n",
+        "k->S",
+        "T->a"
+      ],
+      "top_edges_only_in_b": [
+        "e->d",
+        "l->k",
+        "E->d",
+        "E->o",
+        "r->a",
+        "E->e"
+      ],
+      "top_flow_shifts_higher_in_b": [
+        {
+          "edge": "d->y",
+          "pct_a": 0.906,
+          "pct_b": 3.954,
+          "delta_pp": 3.048
+        },
+        {
+          "edge": "e->d",
+          "pct_a": 0.0,
+          "pct_b": 2.12,
+          "delta_pp": 2.12
+        },
+        {
+          "edge": "a->i",
+          "pct_a": 0.247,
+          "pct_b": 1.777,
+          "delta_pp": 1.529
+        },
+        {
+          "edge": "^->l",
+          "pct_a": 0.082,
+          "pct_b": 1.605,
+          "delta_pp": 1.522
+        },
+        {
+          "edge": "C->e",
+          "pct_a": 1.647,
+          "pct_b": 2.865,
+          "delta_pp": 1.218
+        },
+        {
+          "edge": "i->n",
+          "pct_a": 0.247,
+          "pct_b": 1.375,
+          "delta_pp": 1.128
+        }
+      ],
+      "top_flow_shifts_higher_in_a": [
+        {
+          "edge": "C->o",
+          "pct_a": 4.283,
+          "pct_b": 0.63,
+          "delta_pp": -3.653
+        },
+        {
+          "edge": "o->r",
+          "pct_a": 2.718,
+          "pct_b": 0.86,
+          "delta_pp": -1.859
+        },
+        {
+          "edge": "^->d",
+          "pct_a": 2.224,
+          "pct_b": 0.573,
+          "delta_pp": -1.651
+        },
+        {
+          "edge": "o->l",
+          "pct_a": 3.048,
+          "pct_b": 1.719,
+          "delta_pp": -1.329
+        },
+        {
+          "edge": "r->$",
+          "pct_a": 3.871,
+          "pct_b": 2.579,
+          "delta_pp": -1.293
+        },
+        {
+          "edge": "^->C",
+          "pct_a": 4.283,
+          "pct_b": 3.266,
+          "delta_pp": -1.017
+        }
+      ]
+    },
+    "Herbal_A_CurA_vs_Balneo_Q13_CurB": {
+      "pair": "Herbal_A_CurA_vs_Balneo_Q13_CurB",
+      "edges_a": 95,
+      "edges_b": 88,
+      "shared_edges": 67,
+      "only_in_a": 28,
+      "only_in_b": 21,
+      "graph_edit_distance_edges": 49,
+      "edge_jaccard_pct": 57.76,
+      "interior_bigram_jsd_bits": 0.2635,
+      "boundary_bigram_jsd_bits": 0.1902,
+      "top_edges_only_in_a": [
+        "o->d",
+        "T->o",
+        "o->m",
+        "y->C",
+        "o->T",
+        "C->k"
+      ],
+      "top_edges_only_in_b": [
+        "e->d",
+        "E->d",
+        "l->k",
+        "l->C",
+        "l->S",
+        "S->K"
+      ],
+      "top_flow_shifts_higher_in_b": [
+        {
+          "edge": "d->y",
+          "pct_a": 0.906,
+          "pct_b": 5.06,
+          "delta_pp": 4.153
+        },
+        {
+          "edge": "e->d",
+          "pct_a": 0.0,
+          "pct_b": 3.571,
+          "delta_pp": 3.571
+        },
+        {
+          "edge": "y->$",
+          "pct_a": 7.331,
+          "pct_b": 10.615,
+          "delta_pp": 3.284
+        },
+        {
+          "edge": "^->l",
+          "pct_a": 0.082,
+          "pct_b": 1.587,
+          "delta_pp": 1.505
+        },
+        {
+          "edge": "E->d",
+          "pct_a": 0.0,
+          "pct_b": 1.19,
+          "delta_pp": 1.19
+        },
+        {
+          "edge": "l->k",
+          "pct_a": 0.0,
+          "pct_b": 1.19,
+          "delta_pp": 1.19
+        }
+      ],
+      "top_flow_shifts_higher_in_a": [
+        {
+          "edge": "C->o",
+          "pct_a": 4.283,
+          "pct_b": 0.099,
+          "delta_pp": -4.184
+        },
+        {
+          "edge": "^->C",
+          "pct_a": 4.283,
+          "pct_b": 2.579,
+          "delta_pp": -1.704
+        },
+        {
+          "edge": "o->d",
+          "pct_a": 1.647,
+          "pct_b": 0.0,
+          "delta_pp": -1.647
+        },
+        {
+          "edge": "o->r",
+          "pct_a": 2.718,
+          "pct_b": 1.091,
+          "delta_pp": -1.627
+        },
+        {
+          "edge": "r->$",
+          "pct_a": 3.871,
+          "pct_b": 2.282,
+          "delta_pp": -1.59
+        },
+        {
+          "edge": "t->C",
+          "pct_a": 1.647,
+          "pct_b": 0.198,
+          "delta_pp": -1.449
+        }
+      ]
+    },
+    "Herbal_A_CurA_vs_Herbal_B_CurB": {
+      "pair": "Herbal_A_CurA_vs_Herbal_B_CurB",
+      "edges_a": 95,
+      "edges_b": 67,
+      "shared_edges": 59,
+      "only_in_a": 36,
+      "only_in_b": 8,
+      "graph_edit_distance_edges": 44,
+      "edge_jaccard_pct": 57.28,
+      "interior_bigram_jsd_bits": 0.2094,
+      "boundary_bigram_jsd_bits": 0.143,
+      "top_edges_only_in_a": [
+        "T->o",
+        "o->I",
+        "o->m",
+        "y->C",
+        "s->o",
+        "o->p"
+      ],
+      "top_edges_only_in_b": [
+        "e->d",
+        "E->d",
+        "e->K",
+        "r->a",
+        "l->a",
+        "l->k"
+      ],
+      "top_flow_shifts_higher_in_b": [
+        {
+          "edge": "d->y",
+          "pct_a": 0.906,
+          "pct_b": 5.838,
+          "delta_pp": 4.932
+        },
+        {
+          "edge": "y->$",
+          "pct_a": 7.331,
+          "pct_b": 10.18,
+          "delta_pp": 2.849
+        },
+        {
+          "edge": "e->d",
+          "pct_a": 0.0,
+          "pct_b": 2.395,
+          "delta_pp": 2.395
+        },
+        {
+          "edge": "k->a",
+          "pct_a": 0.659,
+          "pct_b": 2.695,
+          "delta_pp": 2.036
+        },
+        {
+          "edge": "^->o",
+          "pct_a": 3.542,
+          "pct_b": 5.24,
+          "delta_pp": 1.698
+        },
+        {
+          "edge": "C->d",
+          "pct_a": 0.082,
+          "pct_b": 1.497,
+          "delta_pp": 1.415
+        }
+      ],
+      "top_flow_shifts_higher_in_a": [
+        {
+          "edge": "C->o",
+          "pct_a": 4.283,
+          "pct_b": 0.449,
+          "delta_pp": -3.834
+        },
+        {
+          "edge": "o->l",
+          "pct_a": 3.048,
+          "pct_b": 1.497,
+          "delta_pp": -1.551
+        },
+        {
+          "edge": "l->$",
+          "pct_a": 3.624,
+          "pct_b": 2.096,
+          "delta_pp": -1.529
+        },
+        {
+          "edge": "o->r",
+          "pct_a": 2.718,
+          "pct_b": 1.198,
+          "delta_pp": -1.521
+        },
+        {
+          "edge": "o->$",
+          "pct_a": 1.4,
+          "pct_b": 0.299,
+          "delta_pp": -1.101
+        },
+        {
+          "edge": "t->C",
+          "pct_a": 1.647,
+          "pct_b": 0.599,
+          "delta_pp": -1.049
+        }
+      ]
+    },
+    "Stars_Q20_CurB_vs_Balneo_Q13_CurB": {
+      "pair": "Stars_Q20_CurB_vs_Balneo_Q13_CurB",
+      "edges_a": 102,
+      "edges_b": 88,
+      "shared_edges": 80,
+      "only_in_a": 22,
+      "only_in_b": 8,
+      "graph_edit_distance_edges": 30,
+      "edge_jaccard_pct": 72.73,
+      "interior_bigram_jsd_bits": 0.0879,
+      "boundary_bigram_jsd_bits": 0.0608,
+      "top_edges_only_in_a": [
+        "o->d",
+        "E->o",
+        "E->e",
+        "i->r",
+        "e->a",
+        "y->C"
+      ],
+      "top_edges_only_in_b": [
+        "r->C",
+        "r->S",
+        "d->S",
+        "E->t",
+        "k->S",
+        "K->d"
+      ],
+      "top_flow_shifts_higher_in_b": [
+        {
+          "edge": "y->$",
+          "pct_a": 8.023,
+          "pct_b": 10.615,
+          "delta_pp": 2.592
+        },
+        {
+          "edge": "o->l",
+          "pct_a": 1.719,
+          "pct_b": 4.067,
+          "delta_pp": 2.348
+        },
+        {
+          "edge": "e->d",
+          "pct_a": 2.12,
+          "pct_b": 3.571,
+          "delta_pp": 1.451
+        },
+        {
+          "edge": "d->y",
+          "pct_a": 3.954,
+          "pct_b": 5.06,
+          "delta_pp": 1.105
+        },
+        {
+          "edge": "^->d",
+          "pct_a": 0.573,
+          "pct_b": 1.29,
+          "delta_pp": 0.717
+        },
+        {
+          "edge": "l->y",
+          "pct_a": 0.057,
+          "pct_b": 0.694,
+          "delta_pp": 0.637
+        }
+      ],
+      "top_flow_shifts_higher_in_a": [
+        {
+          "edge": "o->d",
+          "pct_a": 1.49,
+          "pct_b": 0.0,
+          "delta_pp": -1.49
+        },
+        {
+          "edge": "n->$",
+          "pct_a": 3.381,
+          "pct_b": 2.381,
+          "delta_pp": -1.0
+        },
+        {
+          "edge": "a->i",
+          "pct_a": 1.777,
+          "pct_b": 0.893,
+          "delta_pp": -0.884
+        },
+        {
+          "edge": "e->o",
+          "pct_a": 1.203,
+          "pct_b": 0.496,
+          "delta_pp": -0.707
+        },
+        {
+          "edge": "^->C",
+          "pct_a": 3.266,
+          "pct_b": 2.579,
+          "delta_pp": -0.687
+        },
+        {
+          "edge": "I->n",
+          "pct_a": 2.006,
+          "pct_b": 1.389,
+          "delta_pp": -0.617
+        }
+      ]
+    },
+    "Stars_Q20_CurB_vs_Herbal_B_CurB": {
+      "pair": "Stars_Q20_CurB_vs_Herbal_B_CurB",
+      "edges_a": 102,
+      "edges_b": 67,
+      "shared_edges": 63,
+      "only_in_a": 39,
+      "only_in_b": 4,
+      "graph_edit_distance_edges": 43,
+      "edge_jaccard_pct": 59.43,
+      "interior_bigram_jsd_bits": 0.086,
+      "boundary_bigram_jsd_bits": 0.0758,
+      "top_edges_only_in_a": [
+        "E->o",
+        "E->e",
+        "l->C",
+        "o->p",
+        "e->a",
+        "r->o"
+      ],
+      "top_edges_only_in_b": [
+        "e->t",
+        "T->e",
+        "d->S",
+        "y->p"
+      ],
+      "top_flow_shifts_higher_in_b": [
+        {
+          "edge": "y->$",
+          "pct_a": 8.023,
+          "pct_b": 10.18,
+          "delta_pp": 2.157
+        },
+        {
+          "edge": "d->y",
+          "pct_a": 3.954,
+          "pct_b": 5.838,
+          "delta_pp": 1.884
+        },
+        {
+          "edge": "^->d",
+          "pct_a": 0.573,
+          "pct_b": 1.647,
+          "delta_pp": 1.074
+        },
+        {
+          "edge": "^->o",
+          "pct_a": 4.183,
+          "pct_b": 5.24,
+          "delta_pp": 1.056
+        },
+        {
+          "edge": "k->a",
+          "pct_a": 1.719,
+          "pct_b": 2.695,
+          "delta_pp": 0.975
+        },
+        {
+          "edge": "^->y",
+          "pct_a": 0.86,
+          "pct_b": 1.796,
+          "delta_pp": 0.937
+        }
+      ],
+      "top_flow_shifts_higher_in_a": [
+        {
+          "edge": "^->l",
+          "pct_a": 1.605,
+          "pct_b": 0.0,
+          "delta_pp": -1.605
+        },
+        {
+          "edge": "q->o",
+          "pct_a": 3.324,
+          "pct_b": 2.096,
+          "delta_pp": -1.228
+        },
+        {
+          "edge": "^->q",
+          "pct_a": 3.324,
+          "pct_b": 2.096,
+          "delta_pp": -1.228
+        },
+        {
+          "edge": "e->y",
+          "pct_a": 1.547,
+          "pct_b": 0.599,
+          "delta_pp": -0.948
+        },
+        {
+          "edge": "l->k",
+          "pct_a": 1.089,
+          "pct_b": 0.15,
+          "delta_pp": -0.939
+        },
+        {
+          "edge": "l->$",
+          "pct_a": 2.865,
+          "pct_b": 2.096,
+          "delta_pp": -0.77
+        }
+      ]
+    },
+    "Balneo_Q13_CurB_vs_Herbal_B_CurB": {
+      "pair": "Balneo_Q13_CurB_vs_Herbal_B_CurB",
+      "edges_a": 88,
+      "edges_b": 67,
+      "shared_edges": 59,
+      "only_in_a": 29,
+      "only_in_b": 8,
+      "graph_edit_distance_edges": 37,
+      "edge_jaccard_pct": 61.46,
+      "interior_bigram_jsd_bits": 0.1213,
+      "boundary_bigram_jsd_bits": 0.0985,
+      "top_edges_only_in_a": [
+        "l->C",
+        "l->o",
+        "l->S",
+        "K->e",
+        "S->K",
+        "r->o"
+      ],
+      "top_edges_only_in_b": [
+        "o->d",
+        "i->r",
+        "e->t",
+        "T->e",
+        "y->p",
+        "o->s"
+      ],
+      "top_flow_shifts_higher_in_b": [
+        {
+          "edge": "o->d",
+          "pct_a": 0.0,
+          "pct_b": 1.347,
+          "delta_pp": 1.347
+        },
+        {
+          "edge": "^->y",
+          "pct_a": 0.595,
+          "pct_b": 1.796,
+          "delta_pp": 1.201
+        },
+        {
+          "edge": "^->C",
+          "pct_a": 2.579,
+          "pct_b": 3.743,
+          "delta_pp": 1.163
+        },
+        {
+          "edge": "C->d",
+          "pct_a": 0.397,
+          "pct_b": 1.497,
+          "delta_pp": 1.1
+        },
+        {
+          "edge": "r->$",
+          "pct_a": 2.282,
+          "pct_b": 3.293,
+          "delta_pp": 1.012
+        },
+        {
+          "edge": "k->a",
+          "pct_a": 1.786,
+          "pct_b": 2.695,
+          "delta_pp": 0.909
+        }
+      ],
+      "top_flow_shifts_higher_in_a": [
+        {
+          "edge": "o->l",
+          "pct_a": 4.067,
+          "pct_b": 1.497,
+          "delta_pp": -2.57
+        },
+        {
+          "edge": "^->l",
+          "pct_a": 1.587,
+          "pct_b": 0.0,
+          "delta_pp": -1.587
+        },
+        {
+          "edge": "q->o",
+          "pct_a": 3.571,
+          "pct_b": 2.096,
+          "delta_pp": -1.476
+        },
+        {
+          "edge": "^->q",
+          "pct_a": 3.571,
+          "pct_b": 2.096,
+          "delta_pp": -1.476
+        },
+        {
+          "edge": "l->$",
+          "pct_a": 3.472,
+          "pct_b": 2.096,
+          "delta_pp": -1.376
+        },
+        {
+          "edge": "e->d",
+          "pct_a": 3.571,
+          "pct_b": 2.395,
+          "delta_pp": -1.176
+        }
+      ]
+    }
+  },
+  "rewiring_pareto_analysis": {
+    "HerbalA_into_Q20": {
+      "direction": "Herbal_A_CurA_into_Stars_Q20_CurB_DFA",
+      "n_src_core_words": 258,
+      "n_tgt_core_words": 332,
+      "exact_dfa_accepted": 123,
+      "exact_dfa_acceptance_pct": 47.67,
+      "exact_dfa_top10_rejecting_edges": [
+        [
+          "C->o",
+          27
+        ],
+        [
+          "^->T",
+          11
+        ],
+        [
+          "C->y",
+          7
+        ],
+        [
+          "o->r",
+          7
+        ],
+        [
+          "^->K",
+          5
+        ],
+        [
+          "e->y",
+          5
+        ],
+        [
+          "k->C",
+          4
+        ],
+        [
+          "a->n",
+          3
+        ],
+        [
+          "o->I",
+          3
+        ],
+        [
+          "o->T",
+          3
+        ]
+      ],
+      "exact_dfa_rejection_depth_hist": {
+        "0": 22,
+        "1": 17,
+        "2": 52,
+        "3": 29,
+        "4": 15
+      },
+      "bigram_skeleton_base_accepted": 213,
+      "bigram_skeleton_base_pct": 82.56,
+      "total_distinct_missing_edges": 32,
+      "greedy_rewiring_pareto_curve": [
+        {
+          "k": 1,
+          "added_edge": "^->K",
+          "src_words_needing_edge": 5,
+          "accepted_words": 216,
+          "acceptance_pct": 83.72
+        },
+        {
+          "k": 2,
+          "added_edge": "d->S",
+          "src_words_needing_edge": 3,
+          "accepted_words": 219,
+          "acceptance_pct": 84.88
+        },
+        {
+          "k": 3,
+          "added_edge": "o->T",
+          "src_words_needing_edge": 3,
+          "accepted_words": 222,
+          "acceptance_pct": 86.05
+        },
+        {
+          "k": 4,
+          "added_edge": "a->n",
+          "src_words_needing_edge": 3,
+          "accepted_words": 225,
+          "acceptance_pct": 87.21
+        },
+        {
+          "k": 5,
+          "added_edge": "k->S",
+          "src_words_needing_edge": 3,
+          "accepted_words": 228,
+          "acceptance_pct": 88.37
+        },
+        {
+          "k": 6,
+          "added_edge": "K->o",
+          "src_words_needing_edge": 2,
+          "accepted_words": 230,
+          "acceptance_pct": 89.15
+        },
+        {
+          "k": 7,
+          "added_edge": "^->T",
+          "src_words_needing_edge": 11,
+          "accepted_words": 231,
+          "acceptance_pct": 89.53
+        },
+        {
+          "k": 8,
+          "added_edge": "T->o",
+          "src_words_needing_edge": 5,
+          "accepted_words": 236,
+          "acceptance_pct": 91.47
+        },
+        {
+          "k": 9,
+          "added_edge": "T->a",
+          "src_words_needing_edge": 3,
+          "accepted_words": 239,
+          "acceptance_pct": 92.64
+        },
+        {
+          "k": 10,
+          "added_edge": "o->C",
+          "src_words_needing_edge": 1,
+          "accepted_words": 240,
+          "acceptance_pct": 93.02
+        },
+        {
+          "k": 11,
+          "added_edge": "e->t",
+          "src_words_needing_edge": 1,
+          "accepted_words": 241,
+          "acceptance_pct": 93.41
+        },
+        {
+          "k": 12,
+          "added_edge": "s->C",
+          "src_words_needing_edge": 1,
+          "accepted_words": 242,
+          "acceptance_pct": 93.8
+        },
+        {
+          "k": 13,
+          "added_edge": "o->y",
+          "src_words_needing_edge": 1,
+          "accepted_words": 243,
+          "acceptance_pct": 94.19
+        },
+        {
+          "k": 14,
+          "added_edge": "a->$",
+          "src_words_needing_edge": 1,
+          "accepted_words": 244,
+          "acceptance_pct": 94.57
+        },
+        {
+          "k": 15,
+          "added_edge": "S->$",
+          "src_words_needing_edge": 1,
+          "accepted_words": 245,
+          "acceptance_pct": 94.96
+        },
+        {
+          "k": 16,
+          "added_edge": "T->e",
+          "src_words_needing_edge": 1,
+          "accepted_words": 246,
+          "acceptance_pct": 95.35
+        },
+        {
+          "k": 17,
+          "added_edge": "s->y",
+          "src_words_needing_edge": 1,
+          "accepted_words": 247,
+          "acceptance_pct": 95.74
+        },
+        {
+          "k": 18,
+          "added_edge": "C->s",
+          "src_words_needing_edge": 1,
+          "accepted_words": 248,
+          "acceptance_pct": 96.12
+        },
+        {
+          "k": 19,
+          "added_edge": "C->t",
+          "src_words_needing_edge": 1,
+          "accepted_words": 249,
+          "acceptance_pct": 96.51
+        },
+        {
+          "k": 20,
+          "added_edge": "e->$",
+          "src_words_needing_edge": 1,
+          "accepted_words": 250,
+          "acceptance_pct": 96.9
+        }
+      ]
+    },
+    "Q20_into_HerbalA": {
+      "direction": "Stars_Q20_CurB_into_Herbal_A_CurA_DFA",
+      "n_src_core_words": 332,
+      "n_tgt_core_words": 258,
+      "exact_dfa_accepted": 123,
+      "exact_dfa_acceptance_pct": 37.05,
+      "exact_dfa_top10_rejecting_edges": [
+        [
+          "e->d",
+          23
+        ],
+        [
+          "a->i",
+          23
+        ],
+        [
+          "l->k",
+          19
+        ],
+        [
+          "E->d",
+          10
+        ],
+        [
+          "E->o",
+          10
+        ],
+        [
+          "r->a",
+          9
+        ],
+        [
+          "l->C",
+          8
+        ],
+        [
+          "a->l",
+          7
+        ],
+        [
+          "a->r",
+          7
+        ],
+        [
+          "C->e",
+          7
+        ]
+      ],
+      "exact_dfa_rejection_depth_hist": {
+        "1": 47,
+        "2": 76,
+        "3": 46,
+        "4": 37,
+        "5": 3
+      },
+      "bigram_skeleton_base_accepted": 205,
+      "bigram_skeleton_base_pct": 61.75,
+      "total_distinct_missing_edges": 30,
+      "greedy_rewiring_pareto_curve": [
+        {
+          "k": 1,
+          "added_edge": "e->d",
+          "src_words_needing_edge": 37,
+          "accepted_words": 234,
+          "acceptance_pct": 70.48
+        },
+        {
+          "k": 2,
+          "added_edge": "l->k",
+          "src_words_needing_edge": 19,
+          "accepted_words": 248,
+          "acceptance_pct": 74.7
+        },
+        {
+          "k": 3,
+          "added_edge": "E->d",
+          "src_words_needing_edge": 17,
+          "accepted_words": 263,
+          "acceptance_pct": 79.22
+        },
+        {
+          "k": 4,
+          "added_edge": "E->o",
+          "src_words_needing_edge": 10,
+          "accepted_words": 273,
+          "acceptance_pct": 82.23
+        },
+        {
+          "k": 5,
+          "added_edge": "r->a",
+          "src_words_needing_edge": 9,
+          "accepted_words": 282,
+          "acceptance_pct": 84.94
+        },
+        {
+          "k": 6,
+          "added_edge": "E->e",
+          "src_words_needing_edge": 8,
+          "accepted_words": 290,
+          "acceptance_pct": 87.35
+        },
+        {
+          "k": 7,
+          "added_edge": "l->C",
+          "src_words_needing_edge": 8,
+          "accepted_words": 298,
+          "acceptance_pct": 89.76
+        },
+        {
+          "k": 8,
+          "added_edge": "r->o",
+          "src_words_needing_edge": 4,
+          "accepted_words": 302,
+          "acceptance_pct": 90.96
+        },
+        {
+          "k": 9,
+          "added_edge": "l->a",
+          "src_words_needing_edge": 4,
+          "accepted_words": 305,
+          "acceptance_pct": 91.87
+        },
+        {
+          "k": 10,
+          "added_edge": "e->K",
+          "src_words_needing_edge": 3,
+          "accepted_words": 308,
+          "acceptance_pct": 92.77
+        },
+        {
+          "k": 11,
+          "added_edge": "E->k",
+          "src_words_needing_edge": 2,
+          "accepted_words": 310,
+          "acceptance_pct": 93.37
+        },
+        {
+          "k": 12,
+          "added_edge": "o->E",
+          "src_words_needing_edge": 2,
+          "accepted_words": 312,
+          "acceptance_pct": 93.98
+        },
+        {
+          "k": 13,
+          "added_edge": "p->o",
+          "src_words_needing_edge": 2,
+          "accepted_words": 314,
+          "acceptance_pct": 94.58
+        },
+        {
+          "k": 14,
+          "added_edge": "l->S",
+          "src_words_needing_edge": 2,
+          "accepted_words": 316,
+          "acceptance_pct": 95.18
+        },
+        {
+          "k": 15,
+          "added_edge": "k->l",
+          "src_words_needing_edge": 2,
+          "accepted_words": 318,
+          "acceptance_pct": 95.78
+        },
+        {
+          "k": 16,
+          "added_edge": "e->C",
+          "src_words_needing_edge": 1,
+          "accepted_words": 319,
+          "acceptance_pct": 96.08
+        },
+        {
+          "k": 17,
+          "added_edge": "S->K",
+          "src_words_needing_edge": 1,
+          "accepted_words": 320,
+          "acceptance_pct": 96.39
+        },
+        {
+          "k": 18,
+          "added_edge": "k->$",
+          "src_words_needing_edge": 1,
+          "accepted_words": 321,
+          "acceptance_pct": 96.69
+        },
+        {
+          "k": 19,
+          "added_edge": "E->C",
+          "src_words_needing_edge": 1,
+          "accepted_words": 322,
+          "acceptance_pct": 96.99
+        },
+        {
+          "k": 20,
+          "added_edge": "y->S",
+          "src_words_needing_edge": 1,
+          "accepted_words": 323,
+          "acceptance_pct": 97.29
+        }
+      ]
+    },
+    "BalneoQ13_into_Q20": {
+      "direction": "Balneo_Q13_CurB_into_Stars_Q20_CurB_DFA",
+      "n_src_core_words": 200,
+      "n_tgt_core_words": 332,
+      "exact_dfa_accepted": 156,
+      "exact_dfa_acceptance_pct": 78.0,
+      "exact_dfa_top10_rejecting_edges": [
+        [
+          "l->y",
+          6
+        ],
+        [
+          "e->d",
+          2
+        ],
+        [
+          "K->e",
+          2
+        ],
+        [
+          "a->l",
+          2
+        ],
+        [
+          "o->r",
+          2
+        ],
+        [
+          "l->S",
+          2
+        ],
+        [
+          "k->e",
+          2
+        ],
+        [
+          "l->o",
+          2
+        ],
+        [
+          "l->C",
+          2
+        ],
+        [
+          "r->C",
+          2
+        ]
+      ],
+      "exact_dfa_rejection_depth_hist": {
+        "1": 8,
+        "2": 20,
+        "3": 12,
+        "4": 3,
+        "5": 1
+      },
+      "bigram_skeleton_base_accepted": 191,
+      "bigram_skeleton_base_pct": 95.5,
+      "total_distinct_missing_edges": 8,
+      "greedy_rewiring_pareto_curve": [
+        {
+          "k": 1,
+          "added_edge": "r->C",
+          "src_words_needing_edge": 2,
+          "accepted_words": 193,
+          "acceptance_pct": 96.5
+        },
+        {
+          "k": 2,
+          "added_edge": "r->S",
+          "src_words_needing_edge": 1,
+          "accepted_words": 194,
+          "acceptance_pct": 97.0
+        },
+        {
+          "k": 3,
+          "added_edge": "d->S",
+          "src_words_needing_edge": 1,
+          "accepted_words": 195,
+          "acceptance_pct": 97.5
+        },
+        {
+          "k": 4,
+          "added_edge": "E->t",
+          "src_words_needing_edge": 1,
+          "accepted_words": 196,
+          "acceptance_pct": 98.0
+        },
+        {
+          "k": 5,
+          "added_edge": "k->S",
+          "src_words_needing_edge": 1,
+          "accepted_words": 197,
+          "acceptance_pct": 98.5
+        },
+        {
+          "k": 6,
+          "added_edge": "K->d",
+          "src_words_needing_edge": 1,
+          "accepted_words": 198,
+          "acceptance_pct": 99.0
+        },
+        {
+          "k": 7,
+          "added_edge": "s->y",
+          "src_words_needing_edge": 1,
+          "accepted_words": 199,
+          "acceptance_pct": 99.5
+        },
+        {
+          "k": 8,
+          "added_edge": "s->C",
+          "src_words_needing_edge": 1,
+          "accepted_words": 200,
+          "acceptance_pct": 100.0
+        }
+      ]
+    },
+    "HerbalB_into_Q20": {
+      "direction": "Herbal_B_CurB_into_Stars_Q20_CurB_DFA",
+      "n_src_core_words": 135,
+      "n_tgt_core_words": 332,
+      "exact_dfa_accepted": 110,
+      "exact_dfa_acceptance_pct": 81.48,
+      "exact_dfa_top10_rejecting_edges": [
+        [
+          "C->d",
+          3
+        ],
+        [
+          "k->a",
+          2
+        ],
+        [
+          "k->e",
+          2
+        ],
+        [
+          "l->y",
+          2
+        ],
+        [
+          "a->m",
+          1
+        ],
+        [
+          "e->t",
+          1
+        ],
+        [
+          "k->y",
+          1
+        ],
+        [
+          "^->K",
+          1
+        ],
+        [
+          "E->$",
+          1
+        ],
+        [
+          "e->$",
+          1
+        ]
+      ],
+      "exact_dfa_rejection_depth_hist": {
+        "0": 2,
+        "1": 3,
+        "2": 11,
+        "3": 9
+      },
+      "bigram_skeleton_base_accepted": 128,
+      "bigram_skeleton_base_pct": 94.81,
+      "total_distinct_missing_edges": 8,
+      "greedy_rewiring_pareto_curve": [
+        {
+          "k": 1,
+          "added_edge": "d->S",
+          "src_words_needing_edge": 1,
+          "accepted_words": 129,
+          "acceptance_pct": 95.56
+        },
+        {
+          "k": 2,
+          "added_edge": "^->K",
+          "src_words_needing_edge": 1,
+          "accepted_words": 130,
+          "acceptance_pct": 96.3
+        },
+        {
+          "k": 3,
+          "added_edge": "y->p",
+          "src_words_needing_edge": 1,
+          "accepted_words": 131,
+          "acceptance_pct": 97.04
+        },
+        {
+          "k": 4,
+          "added_edge": "e->$",
+          "src_words_needing_edge": 1,
+          "accepted_words": 132,
+          "acceptance_pct": 97.78
+        },
+        {
+          "k": 5,
+          "added_edge": "e->t",
+          "src_words_needing_edge": 1,
+          "accepted_words": 133,
+          "acceptance_pct": 98.52
+        },
+        {
+          "k": 6,
+          "added_edge": "E->$",
+          "src_words_needing_edge": 1,
+          "accepted_words": 134,
+          "acceptance_pct": 99.26
+        },
+        {
+          "k": 7,
+          "added_edge": "T->e",
+          "src_words_needing_edge": 1,
+          "accepted_words": 134,
+          "acceptance_pct": 99.26
+        },
+        {
+          "k": 8,
+          "added_edge": "^->T",
+          "src_words_needing_edge": 1,
+          "accepted_words": 135,
+          "acceptance_pct": 100.0
+        }
+      ]
+    }
+  },
+  "scribe_dfa_summary": {
+    "Scribe_1": {
+      "n_tokens": 10481,
+      "min_freq": 5,
+      "n_core_types": 320,
+      "n_states": 96,
+      "forbidden_bigram_pct": 82.88
+    },
+    "Scribe_2": {
+      "n_tokens": 10806,
+      "min_freq": 5,
+      "n_core_types": 320,
+      "n_states": 91,
+      "forbidden_bigram_pct": 76.19
+    },
+    "Scribe_3": {
+      "n_tokens": 11703,
+      "min_freq": 5,
+      "n_core_types": 367,
+      "n_states": 107,
+      "forbidden_bigram_pct": 75.74
+    },
+    "Scribe_4": {
+      "n_tokens": 503,
+      "min_freq": 2,
+      "n_core_types": 63,
+      "n_states": 39,
+      "forbidden_bigram_pct": 86.7
+    },
+    "Scribe_5": {
+      "n_tokens": 873,
+      "min_freq": 2,
+      "n_core_types": 118,
+      "n_states": 55,
+      "forbidden_bigram_pct": 84.35
+    }
+  },
+  "scribe_pairwise_diffs": {
+    "Scribe_2_vs_Scribe_3": {
+      "edge_jaccard_pct": 81.2,
+      "ged_edges": 22,
+      "boundary_jsd_bits": 0.0314,
+      "top_flow_shifts_higher_in_b": [
+        {
+          "edge": "^->C",
+          "pct_a": 2.244,
+          "pct_b": 3.167,
+          "delta_pp": 0.923
+        },
+        {
+          "edge": "n->$",
+          "pct_a": 2.486,
+          "pct_b": 3.323,
+          "delta_pp": 0.837
+        },
+        {
+          "edge": "o->t",
+          "pct_a": 1.819,
+          "pct_b": 2.544,
+          "delta_pp": 0.725
+        }
+      ],
+      "top_flow_shifts_higher_in_a": [
+        {
+          "edge": "y->$",
+          "pct_a": 10.188,
+          "pct_b": 8.152,
+          "delta_pp": -2.036
+        },
+        {
+          "edge": "o->l",
+          "pct_a": 3.093,
+          "pct_b": 1.869,
+          "delta_pp": -1.224
+        },
+        {
+          "edge": "d->y",
+          "pct_a": 5.033,
+          "pct_b": 3.842,
+          "delta_pp": -1.191
+        }
+      ]
+    },
+    "Scribe_1_vs_Scribe_2": {
+      "edge_jaccard_pct": 65.62,
+      "ged_edges": 44,
+      "boundary_jsd_bits": 0.1398,
+      "top_flow_shifts_higher_in_b": [
+        {
+          "edge": "d->y",
+          "pct_a": 1.226,
+          "pct_b": 5.033,
+          "delta_pp": 3.808
+        },
+        {
+          "edge": "y->$",
+          "pct_a": 6.903,
+          "pct_b": 10.188,
+          "delta_pp": 3.285
+        },
+        {
+          "edge": "e->d",
+          "pct_a": 0.0,
+          "pct_b": 2.911,
+          "delta_pp": 2.911
+        }
+      ],
+      "top_flow_shifts_higher_in_a": [
+        {
+          "edge": "C->o",
+          "pct_a": 3.484,
+          "pct_b": 0.182,
+          "delta_pp": -3.302
+        },
+        {
+          "edge": "^->C",
+          "pct_a": 3.677,
+          "pct_b": 2.244,
+          "delta_pp": -1.434
+        },
+        {
+          "edge": "e->o",
+          "pct_a": 2.194,
+          "pct_b": 0.849,
+          "delta_pp": -1.345
+        }
+      ]
+    },
+    "Scribe_1_vs_Scribe_3": {
+      "edge_jaccard_pct": 65.89,
+      "ged_edges": 44,
+      "boundary_jsd_bits": 0.1202,
+      "top_flow_shifts_higher_in_b": [
+        {
+          "edge": "d->y",
+          "pct_a": 1.226,
+          "pct_b": 3.842,
+          "delta_pp": 2.616
+        },
+        {
+          "edge": "e->d",
+          "pct_a": 0.0,
+          "pct_b": 2.077,
+          "delta_pp": 2.077
+        },
+        {
+          "edge": "^->l",
+          "pct_a": 0.065,
+          "pct_b": 1.506,
+          "delta_pp": 1.441
+        }
+      ],
+      "top_flow_shifts_higher_in_a": [
+        {
+          "edge": "C->o",
+          "pct_a": 3.484,
+          "pct_b": 0.675,
+          "delta_pp": -2.809
+        },
+        {
+          "edge": "o->l",
+          "pct_a": 3.484,
+          "pct_b": 1.869,
+          "delta_pp": -1.615
+        },
+        {
+          "edge": "o->r",
+          "pct_a": 2.516,
+          "pct_b": 1.038,
+          "delta_pp": -1.478
+        }
+      ]
+    },
+    "Scribe_1_vs_Scribe_4": {
+      "edge_jaccard_pct": 43.52,
+      "ged_edges": 61,
+      "boundary_jsd_bits": 0.1437,
+      "top_flow_shifts_higher_in_b": [
+        {
+          "edge": "a->l",
+          "pct_a": 0.774,
+          "pct_b": 3.61,
+          "delta_pp": 2.836
+        },
+        {
+          "edge": "^->a",
+          "pct_a": 0.323,
+          "pct_b": 2.527,
+          "delta_pp": 2.204
+        },
+        {
+          "edge": "l->$",
+          "pct_a": 3.742,
+          "pct_b": 5.776,
+          "delta_pp": 2.034
+        }
+      ],
+      "top_flow_shifts_higher_in_a": [
+        {
+          "edge": "C->o",
+          "pct_a": 3.484,
+          "pct_b": 1.083,
+          "delta_pp": -2.401
+        },
+        {
+          "edge": "q->o",
+          "pct_a": 3.032,
+          "pct_b": 0.722,
+          "delta_pp": -2.31
+        },
+        {
+          "edge": "^->q",
+          "pct_a": 3.032,
+          "pct_b": 0.722,
+          "delta_pp": -2.31
+        }
+      ]
+    },
+    "Scribe_3_vs_Scribe_4": {
+      "edge_jaccard_pct": 42.2,
+      "ged_edges": 63,
+      "boundary_jsd_bits": 0.1558,
+      "top_flow_shifts_higher_in_b": [
+        {
+          "edge": "l->$",
+          "pct_a": 2.804,
+          "pct_b": 5.776,
+          "delta_pp": 2.972
+        },
+        {
+          "edge": "^->d",
+          "pct_a": 0.727,
+          "pct_b": 2.527,
+          "delta_pp": 1.8
+        },
+        {
+          "edge": "a->l",
+          "pct_a": 1.817,
+          "pct_b": 3.61,
+          "delta_pp": 1.793
+        }
+      ],
+      "top_flow_shifts_higher_in_a": [
+        {
+          "edge": "q->o",
+          "pct_a": 3.063,
+          "pct_b": 0.722,
+          "delta_pp": -2.341
+        },
+        {
+          "edge": "^->q",
+          "pct_a": 3.063,
+          "pct_b": 0.722,
+          "delta_pp": -2.341
+        },
+        {
+          "edge": "e->d",
+          "pct_a": 2.077,
+          "pct_b": 0.0,
+          "delta_pp": -2.077
+        }
+      ]
+    }
+  },
+  "summary": {
+    "within_CurB_mean_edge_jaccard_pct": 64.54,
+    "cross_CurAB_mean_edge_jaccard_pct": 57.97,
+    "within_CurB_mean_jsd_bits": 0.0784,
+    "cross_CurAB_mean_jsd_bits": 0.16,
+    "HerbalA_into_Q20_exact_dfa_acc_pct": 47.67,
+    "HerbalA_into_Q20_bigram_base_pct": 82.56,
+    "HerbalA_into_Q20_after_k5_rewire_pct": 88.37,
+    "HerbalA_into_Q20_after_k10_rewire_pct": 93.02,
+    "Q20_into_HerbalA_exact_dfa_acc_pct": 37.05,
+    "Q20_into_HerbalA_bigram_base_pct": 61.75,
+    "Q20_into_HerbalA_after_k5_rewire_pct": 84.94,
+    "Q20_into_HerbalA_after_k10_rewire_pct": 92.77,
+    "Scribe2_vs_Scribe3_sameCurB_jacc_pct": 81.2,
+    "Scribe1_vs_Scribe3_crossAB_jacc_pct": 65.89,
+    "Scribe2_vs_Scribe3_sameCurB_jsd": 0.0314,
+    "Scribe1_vs_Scribe3_crossAB_jsd": 0.1202,
+    "verdict": "CURRIER_AB_IS_COMPACT_LOCAL_TRANSITION_REWIRING_OF_SHARED_DFA_SKELETON"
+  },
+  "historical_plaintext_words_claimed": 0
+}

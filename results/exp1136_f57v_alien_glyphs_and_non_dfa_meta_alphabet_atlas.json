@@ -1,0 +1,2812 @@
+{
+  "experiment": "Exp1136",
+  "title": "f57v Alien Glyphs (v, x, c, g) & Non-DFA-104 Meta-Alphabet Atlas Across All 226 Folios",
+  "dfa104_alphabet_size": 22,
+  "dfa104_alphabet": [
+    "C",
+    "E",
+    "I",
+    "K",
+    "S",
+    "T",
+    "a",
+    "d",
+    "e",
+    "f",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "y"
+  ],
+  "f57v_alien_seed_set": [
+    "c",
+    "g",
+    "v",
+    "x"
+  ],
+  "clean_audit": {
+    "mode": "clean_exclude_uncertain",
+    "n_folios_scanned": 226,
+    "n_folios_with_any_alien": 205,
+    "n_folios_sharing_ge2_f57v_aliens": 53,
+    "n_folios_sharing_ge3_f57v_aliens": 4,
+    "total_tokens": 38190,
+    "total_glyphs": 161563,
+    "total_alien_glyph_occurrences": 870,
+    "total_alien_tokens": 827,
+    "alien_glyph_inventory": {
+      "h": 227,
+      "P": 210,
+      "g": 147,
+      "c": 130,
+      "F": 73,
+      "x": 31,
+      "b": 15,
+      "v": 11,
+      "j": 11,
+      "z": 8,
+      "u": 7
+    },
+    "alien_token_inventory": {
+      "h": 215,
+      "P": 210,
+      "g": 147,
+      "c": 129,
+      "F": 73,
+      "x": 31,
+      "b": 15,
+      "v": 11,
+      "j": 10,
+      "z": 8,
+      "u": 7
+    },
+    "nonP_vs_P_enrichment": {
+      "nonP_alien_tokens": 107,
+      "nonP_total_tokens": 3364,
+      "nonP_rate_per_1k": 31.807,
+      "P_alien_tokens": 720,
+      "P_total_tokens": 34826,
+      "P_rate_per_1k": 20.674,
+      "odds_ratio": 1.556,
+      "fisher_p": 3.894118163769515e-05,
+      "f57v_4glyph_odds_ratio": 2.746,
+      "f57v_4glyph_fisher_p": 4.3003230966289725e-11,
+      "scribe_stratified_perm_5000x": {
+        "obs_rate_diff_nonP_minus_P": 0.011133,
+        "null_mean": 0.006711,
+        "z_score": 2.135,
+        "perm_p": 0.022396
+      }
+    },
+    "positional_anatomy": {
+      "alien_glyph_positions": {
+        "initial": 226,
+        "medial": 445,
+        "final": 161,
+        "standalone_1g": 38
+      },
+      "alien_standalone_1g_pct": 4.37,
+      "std_standalone_1g_pct": 0.85,
+      "standalone_1g_odds_ratio": 5.315,
+      "standalone_1g_fisher_p": 1.355596518901763e-15
+    },
+    "section_table": {
+      "Astro": {
+        "total_tokens": 875,
+        "alien_tokens": 29,
+        "alien_rate_per_1k": 33.143,
+        "f57v_4glyph_tokens": 14,
+        "f57v_4glyph_rate_per_1k": 16.0
+      },
+      "Balneo_Q13": {
+        "total_tokens": 6366,
+        "alien_tokens": 54,
+        "alien_rate_per_1k": 8.483,
+        "f57v_4glyph_tokens": 12,
+        "f57v_4glyph_rate_per_1k": 1.885
+      },
+      "Cosmo_Rosettes": {
+        "total_tokens": 1496,
+        "alien_tokens": 36,
+        "alien_rate_per_1k": 24.064,
+        "f57v_4glyph_tokens": 17,
+        "f57v_4glyph_rate_per_1k": 11.364
+      },
+      "Cosmo_f57v": {
+        "total_tokens": 178,
+        "alien_tokens": 24,
+        "alien_rate_per_1k": 134.831,
+        "f57v_4glyph_tokens": 23,
+        "f57v_4glyph_rate_per_1k": 129.213
+      },
+      "Herbal_A": {
+        "total_tokens": 7994,
+        "alien_tokens": 288,
+        "alien_rate_per_1k": 36.027,
+        "f57v_4glyph_tokens": 123,
+        "f57v_4glyph_rate_per_1k": 15.387
+      },
+      "Herbal_B": {
+        "total_tokens": 3463,
+        "alien_tokens": 71,
+        "alien_rate_per_1k": 20.502,
+        "f57v_4glyph_tokens": 30,
+        "f57v_4glyph_rate_per_1k": 8.663
+      },
+      "Herbal_Other": {
+        "total_tokens": 48,
+        "alien_tokens": 3,
+        "alien_rate_per_1k": 62.5,
+        "f57v_4glyph_tokens": 0,
+        "f57v_4glyph_rate_per_1k": 0.0
+      },
+      "Marginalia_f116v": {
+        "total_tokens": 2,
+        "alien_tokens": 0,
+        "alien_rate_per_1k": 0.0,
+        "f57v_4glyph_tokens": 0,
+        "f57v_4glyph_rate_per_1k": 0.0
+      },
+      "Pharma": {
+        "total_tokens": 2547,
+        "alien_tokens": 84,
+        "alien_rate_per_1k": 32.98,
+        "f57v_4glyph_tokens": 22,
+        "f57v_4glyph_rate_per_1k": 8.638
+      },
+      "Stars_Q20": {
+        "total_tokens": 11586,
+        "alien_tokens": 157,
+        "alien_rate_per_1k": 13.551,
+        "f57v_4glyph_tokens": 48,
+        "f57v_4glyph_rate_per_1k": 4.143
+      },
+      "Text_Only": {
+        "total_tokens": 2344,
+        "alien_tokens": 55,
+        "alien_rate_per_1k": 23.464,
+        "f57v_4glyph_tokens": 17,
+        "f57v_4glyph_rate_per_1k": 7.253
+      },
+      "Zodiac": {
+        "total_tokens": 1291,
+        "alien_tokens": 26,
+        "alien_rate_per_1k": 20.139,
+        "f57v_4glyph_tokens": 12,
+        "f57v_4glyph_rate_per_1k": 9.295
+      }
+    },
+    "locus_table": {
+      "Label_L": {
+        "total_tokens": 1014,
+        "alien_tokens": 41,
+        "alien_rate_per_1k": 40.434,
+        "f57v_4glyph_tokens": 22,
+        "f57v_4glyph_rate_per_1k": 21.696
+      },
+      "Prose_P": {
+        "total_tokens": 34826,
+        "alien_tokens": 720,
+        "alien_rate_per_1k": 20.674,
+        "f57v_4glyph_tokens": 252,
+        "f57v_4glyph_rate_per_1k": 7.236
+      },
+      "Ring_Circle_RC": {
+        "total_tokens": 2350,
+        "alien_tokens": 66,
+        "alien_rate_per_1k": 28.085,
+        "f57v_4glyph_tokens": 44,
+        "f57v_4glyph_rate_per_1k": 18.723
+      }
+    },
+    "scribe_table": {
+      "1": {
+        "prose_P_alien": 377,
+        "prose_P_total": 10481,
+        "prose_P_rate_per_1k": 35.97,
+        "nonP_alien": 35,
+        "nonP_total": 446,
+        "nonP_rate_per_1k": 78.475
+      },
+      "2": {
+        "prose_P_alien": 139,
+        "prose_P_total": 10806,
+        "prose_P_rate_per_1k": 12.863,
+        "nonP_alien": 4,
+        "nonP_total": 322,
+        "nonP_rate_per_1k": 12.422
+      },
+      "3": {
+        "prose_P_alien": 160,
+        "prose_P_total": 11703,
+        "prose_P_rate_per_1k": 13.672,
+        "nonP_alien": 0,
+        "nonP_total": 5,
+        "nonP_rate_per_1k": 0.0
+      },
+      "4": {
+        "prose_P_alien": 18,
+        "prose_P_total": 503,
+        "prose_P_rate_per_1k": 35.785,
+        "nonP_alien": 63,
+        "nonP_total": 2539,
+        "nonP_rate_per_1k": 24.813
+      },
+      "5": {
+        "prose_P_alien": 22,
+        "prose_P_total": 873,
+        "prose_P_rate_per_1k": 25.2,
+        "nonP_alien": 5,
+        "nonP_total": 52,
+        "nonP_rate_per_1k": 96.154
+      },
+      "@": {
+        "prose_P_alien": 4,
+        "prose_P_total": 460,
+        "prose_P_rate_per_1k": 8.696,
+        "nonP_alien": 0,
+        "nonP_total": 0,
+        "nonP_rate_per_1k": 0.0
+      }
+    },
+    "top25_f57v_genealogy_folios": [
+      {
+        "folio": "f57v",
+        "section": "Cosmo_f57v",
+        "scribe": "1",
+        "currier": "?",
+        "total_tokens": 178,
+        "non_p_pct": 100.0,
+        "alien_tokens": 24,
+        "alien_rate_per_1k": 134.83,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g",
+          "v",
+          "x"
+        ],
+        "n_shared_f57v": 4,
+        "jaccard_with_f57v": 0.8,
+        "alien_glyph_counts": {
+          "v": 10,
+          "x": 7,
+          "c": 4,
+          "g": 2,
+          "F": 1
+        }
+      },
+      {
+        "folio": "f66r",
+        "section": "Text_Only",
+        "scribe": "5",
+        "currier": "B",
+        "total_tokens": 345,
+        "non_p_pct": 14.8,
+        "alien_tokens": 13,
+        "alien_rate_per_1k": 37.68,
+        "n_distinct_aliens": 6,
+        "shared_f57v_aliens": [
+          "c",
+          "g",
+          "x"
+        ],
+        "n_shared_f57v": 3,
+        "jaccard_with_f57v": 0.4286,
+        "alien_glyph_counts": {
+          "x": 5,
+          "P": 3,
+          "h": 2,
+          "c": 1,
+          "F": 1,
+          "g": 1
+        }
+      },
+      {
+        "folio": "f55r",
+        "section": "Herbal_B",
+        "scribe": "2",
+        "currier": "B",
+        "total_tokens": 122,
+        "non_p_pct": 0.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 57.38,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g",
+          "x"
+        ],
+        "n_shared_f57v": 3,
+        "jaccard_with_f57v": 0.5,
+        "alien_glyph_counts": {
+          "h": 2,
+          "x": 2,
+          "c": 1,
+          "P": 1,
+          "g": 1
+        }
+      },
+      {
+        "folio": "f111r",
+        "section": "Stars_Q20",
+        "scribe": "3",
+        "currier": "B",
+        "total_tokens": 620,
+        "non_p_pct": 0.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 11.29,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g",
+          "x"
+        ],
+        "n_shared_f57v": 3,
+        "jaccard_with_f57v": 0.6,
+        "alien_glyph_counts": {
+          "h": 3,
+          "x": 2,
+          "c": 1,
+          "g": 1
+        }
+      },
+      {
+        "folio": "f8r",
+        "section": "Herbal_A",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 149,
+        "non_p_pct": 0.0,
+        "alien_tokens": 14,
+        "alien_rate_per_1k": 93.96,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "c": 7,
+          "P": 2,
+          "F": 2,
+          "g": 2,
+          "h": 2
+        }
+      },
+      {
+        "folio": "f70r2",
+        "section": "Cosmo_Rosettes",
+        "scribe": "4",
+        "currier": "?",
+        "total_tokens": 246,
+        "non_p_pct": 58.9,
+        "alien_tokens": 14,
+        "alien_rate_per_1k": 56.91,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "h": 7,
+          "g": 4,
+          "c": 2,
+          "P": 1
+        }
+      },
+      {
+        "folio": "f89r1",
+        "section": "Pharma",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 140,
+        "non_p_pct": 10.7,
+        "alien_tokens": 11,
+        "alien_rate_per_1k": 78.57,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "h": 6,
+          "P": 3,
+          "g": 1,
+          "F": 1,
+          "c": 1
+        }
+      },
+      {
+        "folio": "f99r",
+        "section": "Pharma",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 193,
+        "non_p_pct": 18.1,
+        "alien_tokens": 9,
+        "alien_rate_per_1k": 46.63,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "g": 3,
+          "P": 2,
+          "c": 2,
+          "F": 1,
+          "h": 1
+        }
+      },
+      {
+        "folio": "f105v",
+        "section": "Stars_Q20",
+        "scribe": "3",
+        "currier": "B",
+        "total_tokens": 399,
+        "non_p_pct": 0.0,
+        "alien_tokens": 9,
+        "alien_rate_per_1k": 22.56,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "g",
+          "x"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "h": 6,
+          "x": 2,
+          "g": 1,
+          "u": 1,
+          "P": 1
+        }
+      },
+      {
+        "folio": "f87v",
+        "section": "Herbal_A",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 91,
+        "non_p_pct": 0.0,
+        "alien_tokens": 8,
+        "alien_rate_per_1k": 87.91,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "g": 3,
+          "P": 2,
+          "c": 1,
+          "h": 1,
+          "F": 1
+        }
+      },
+      {
+        "folio": "f23v",
+        "section": "Herbal_A",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 94,
+        "non_p_pct": 0.0,
+        "alien_tokens": 8,
+        "alien_rate_per_1k": 85.11,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "g": 5,
+          "P": 1,
+          "c": 1,
+          "b": 1
+        }
+      },
+      {
+        "folio": "f46r",
+        "section": "Herbal_B",
+        "scribe": "2",
+        "currier": "B",
+        "total_tokens": 162,
+        "non_p_pct": 0.0,
+        "alien_tokens": 8,
+        "alien_rate_per_1k": 49.38,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "x"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "x": 3,
+          "h": 3,
+          "P": 1,
+          "c": 1
+        }
+      },
+      {
+        "folio": "f67r2",
+        "section": "Astro",
+        "scribe": "4",
+        "currier": "?",
+        "total_tokens": 190,
+        "non_p_pct": 33.7,
+        "alien_tokens": 8,
+        "alien_rate_per_1k": 42.11,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "g": 4,
+          "c": 1,
+          "F": 1,
+          "P": 1,
+          "h": 1
+        }
+      },
+      {
+        "folio": "f85r1",
+        "section": "Text_Only",
+        "scribe": "2",
+        "currier": "B",
+        "total_tokens": 346,
+        "non_p_pct": 0.0,
+        "alien_tokens": 8,
+        "alien_rate_per_1k": 23.12,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "P": 6,
+          "h": 2,
+          "c": 1,
+          "g": 1
+        }
+      },
+      {
+        "folio": "f115v",
+        "section": "Stars_Q20",
+        "scribe": "3",
+        "currier": "B",
+        "total_tokens": 408,
+        "non_p_pct": 0.0,
+        "alien_tokens": 8,
+        "alien_rate_per_1k": 19.61,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "x"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "P": 3,
+          "x": 2,
+          "h": 2,
+          "c": 1
+        }
+      },
+      {
+        "folio": "f17r",
+        "section": "Herbal_A",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 79,
+        "non_p_pct": 2.5,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 88.61,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "g": 3,
+          "P": 2,
+          "z": 1,
+          "c": 1
+        }
+      },
+      {
+        "folio": "f57r",
+        "section": "Herbal_B",
+        "scribe": "5",
+        "currier": "B",
+        "total_tokens": 87,
+        "non_p_pct": 0.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 80.46,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "h": 3,
+          "F": 2,
+          "g": 1,
+          "c": 1,
+          "P": 1
+        }
+      },
+      {
+        "folio": "f42v",
+        "section": "Herbal_A",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 114,
+        "non_p_pct": 0.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 61.4,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "c": 3,
+          "g": 1,
+          "P": 1,
+          "b": 1,
+          "h": 1
+        }
+      },
+      {
+        "folio": "f89v1",
+        "section": "Pharma",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 154,
+        "non_p_pct": 5.8,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 45.45,
+        "n_distinct_aliens": 6,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.25,
+        "alien_glyph_counts": {
+          "h": 2,
+          "F": 1,
+          "u": 1,
+          "P": 1,
+          "c": 1,
+          "g": 1
+        }
+      },
+      {
+        "folio": "f39r",
+        "section": "Herbal_B",
+        "scribe": "2",
+        "currier": "B",
+        "total_tokens": 157,
+        "non_p_pct": 0.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 44.59,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "h": 4,
+          "g": 2,
+          "P": 1,
+          "F": 1,
+          "c": 1
+        }
+      },
+      {
+        "folio": "f83r",
+        "section": "Balneo_Q13",
+        "scribe": "2",
+        "currier": "B",
+        "total_tokens": 343,
+        "non_p_pct": 1.2,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 20.41,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "P": 4,
+          "g": 1,
+          "b": 1,
+          "c": 1,
+          "h": 1
+        }
+      },
+      {
+        "folio": "f58r",
+        "section": "Stars_Q20",
+        "scribe": "3",
+        "currier": "A",
+        "total_tokens": 377,
+        "non_p_pct": 0.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 18.57,
+        "n_distinct_aliens": 6,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.25,
+        "alien_glyph_counts": {
+          "P": 2,
+          "c": 1,
+          "g": 1,
+          "z": 1,
+          "h": 1,
+          "F": 1
+        }
+      },
+      {
+        "folio": "f51r",
+        "section": "Herbal_A",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 89,
+        "non_p_pct": 0.0,
+        "alien_tokens": 6,
+        "alien_rate_per_1k": 67.42,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "h": 2,
+          "P": 2,
+          "c": 1,
+          "g": 1
+        }
+      },
+      {
+        "folio": "f104r",
+        "section": "Stars_Q20",
+        "scribe": "3",
+        "currier": "B",
+        "total_tokens": 448,
+        "non_p_pct": 0.0,
+        "alien_tokens": 6,
+        "alien_rate_per_1k": 13.39,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "x"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "P": 2,
+          "h": 2,
+          "c": 1,
+          "x": 1
+        }
+      },
+      {
+        "folio": "f113v",
+        "section": "Stars_Q20",
+        "scribe": "3",
+        "currier": "B",
+        "total_tokens": 499,
+        "non_p_pct": 0.0,
+        "alien_tokens": 6,
+        "alien_rate_per_1k": 12.02,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "g",
+          "x"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "h": 4,
+          "x": 1,
+          "P": 1,
+          "g": 1
+        }
+      }
+    ],
+    "alien_examples": {
+      "P": [
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphar",
+          "paleo": "Par"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphoy",
+          "paleo": "Poy"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphesaiin",
+          "paleo": "PesaIn"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphey",
+          "paleo": "Pey"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphodal",
+          "paleo": "Podal"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphy",
+          "paleo": "Py"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphodaiils",
+          "paleo": "PodaIls"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphealy",
+          "paleo": "Pealy"
+        }
+      ],
+      "F": [
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cfhaiin",
+          "paleo": "FaIn"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cfhoaiin",
+          "paleo": "FoaIn"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cfhol",
+          "paleo": "Fol"
+        },
+        {
+          "folio": "f1v",
+          "locus": "P",
+          "eva": "cfhar",
+          "paleo": "Far"
+        },
+        {
+          "folio": "f3v",
+          "locus": "P",
+          "eva": "cfham",
+          "paleo": "Fam"
+        },
+        {
+          "folio": "f8r",
+          "locus": "P",
+          "eva": "cfhodar",
+          "paleo": "Fodar"
+        },
+        {
+          "folio": "f8r",
+          "locus": "P",
+          "eva": "cfhaiin",
+          "paleo": "FaIn"
+        },
+        {
+          "folio": "f9v",
+          "locus": "P",
+          "eva": "cfhol",
+          "paleo": "Fol"
+        }
+      ],
+      "c": [
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cy",
+          "paleo": "cy"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "ckeo",
+          "paleo": "ckeo"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "daictoy",
+          "paleo": "daictoy"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "dlocto",
+          "paleo": "dlocto"
+        },
+        {
+          "folio": "f2r",
+          "locus": "P",
+          "eva": "cto",
+          "paleo": "cto"
+        },
+        {
+          "folio": "f2r",
+          "locus": "P",
+          "eva": "coaiidy",
+          "paleo": "coaIdy"
+        },
+        {
+          "folio": "f2v",
+          "locus": "P",
+          "eva": "chckom",
+          "paleo": "Cckom"
+        },
+        {
+          "folio": "f4v",
+          "locus": "P",
+          "eva": "cto",
+          "paleo": "cto"
+        }
+      ],
+      "g": [
+        {
+          "folio": "f3r",
+          "locus": "P",
+          "eva": "daimg",
+          "paleo": "daimg"
+        },
+        {
+          "folio": "f3r",
+          "locus": "P",
+          "eva": "chag",
+          "paleo": "Cag"
+        },
+        {
+          "folio": "f3r",
+          "locus": "P",
+          "eva": "dago",
+          "paleo": "dago"
+        },
+        {
+          "folio": "f3r",
+          "locus": "P",
+          "eva": "soleeg",
+          "paleo": "solEg"
+        },
+        {
+          "folio": "f4v",
+          "locus": "P",
+          "eva": "cheog",
+          "paleo": "Ceog"
+        },
+        {
+          "folio": "f5v",
+          "locus": "P",
+          "eva": "ychopordg",
+          "paleo": "yCopordg"
+        },
+        {
+          "folio": "f5v",
+          "locus": "P",
+          "eva": "dairodg",
+          "paleo": "dairodg"
+        },
+        {
+          "folio": "f8r",
+          "locus": "P",
+          "eva": "dairg",
+          "paleo": "dairg"
+        }
+      ],
+      "v": [
+        {
+          "folio": "f3r",
+          "locus": "P",
+          "eva": "vor",
+          "paleo": "vor"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "v",
+          "paleo": "v"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "vs",
+          "paleo": "vs"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "v",
+          "paleo": "v"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "v",
+          "paleo": "v"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "v",
+          "paleo": "v"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "v",
+          "paleo": "v"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "v",
+          "paleo": "v"
+        }
+      ],
+      "b": [
+        {
+          "folio": "f4v",
+          "locus": "P",
+          "eva": "oleeeb",
+          "paleo": "olEeb"
+        },
+        {
+          "folio": "f5r",
+          "locus": "P",
+          "eva": "oteeeb",
+          "paleo": "otEeb"
+        },
+        {
+          "folio": "f7v",
+          "locus": "P",
+          "eva": "choteeeb",
+          "paleo": "CotEeb"
+        },
+        {
+          "folio": "f7v",
+          "locus": "P",
+          "eva": "okshodeeeb",
+          "paleo": "okSodEeb"
+        },
+        {
+          "folio": "f14r",
+          "locus": "P",
+          "eva": "oeeeb",
+          "paleo": "oEeb"
+        },
+        {
+          "folio": "f20r",
+          "locus": "P",
+          "eva": "cheeeb",
+          "paleo": "CEeb"
+        },
+        {
+          "folio": "f22r",
+          "locus": "P",
+          "eva": "ctheeb",
+          "paleo": "TEb"
+        },
+        {
+          "folio": "f23v",
+          "locus": "P",
+          "eva": "cheeb",
+          "paleo": "CEb"
+        }
+      ],
+      "h": [
+        {
+          "folio": "f6r",
+          "locus": "P",
+          "eva": "choithy",
+          "paleo": "Coithy"
+        },
+        {
+          "folio": "f6v",
+          "locus": "P",
+          "eva": "chocthhy",
+          "paleo": "CoThy"
+        },
+        {
+          "folio": "f6v",
+          "locus": "P",
+          "eva": "ithor",
+          "paleo": "ithor"
+        },
+        {
+          "folio": "f7v",
+          "locus": "P",
+          "eva": "chcphhy",
+          "paleo": "CPhy"
+        },
+        {
+          "folio": "f8r",
+          "locus": "P",
+          "eva": "daiiirihy",
+          "paleo": "daIirihy"
+        },
+        {
+          "folio": "f8r",
+          "locus": "P",
+          "eva": "cthaiihar",
+          "paleo": "TaIhar"
+        },
+        {
+          "folio": "f10v",
+          "locus": "P",
+          "eva": "shcthhy",
+          "paleo": "SThy"
+        },
+        {
+          "folio": "f13r",
+          "locus": "P",
+          "eva": "qokhy",
+          "paleo": "qokhy"
+        }
+      ],
+      "j": [
+        {
+          "folio": "f6r",
+          "locus": "P",
+          "eva": "olchaj",
+          "paleo": "olCaj"
+        },
+        {
+          "folio": "f6v",
+          "locus": "P",
+          "eva": "jajy",
+          "paleo": "jajy"
+        },
+        {
+          "folio": "f6v",
+          "locus": "P",
+          "eva": "jajy",
+          "paleo": "jajy"
+        },
+        {
+          "folio": "f24r",
+          "locus": "P",
+          "eva": "cthoj",
+          "paleo": "Toj"
+        },
+        {
+          "folio": "f67r1",
+          "locus": "C",
+          "eva": "chetejy",
+          "paleo": "Cetejy"
+        },
+        {
+          "folio": "f75r",
+          "locus": "P",
+          "eva": "ajy",
+          "paleo": "ajy"
+        },
+        {
+          "folio": "f88r",
+          "locus": "P",
+          "eva": "cheojam",
+          "paleo": "Ceojam"
+        },
+        {
+          "folio": "f96v",
+          "locus": "P",
+          "eva": "osoj",
+          "paleo": "osoj"
+        }
+      ],
+      "u": [
+        {
+          "folio": "f11v",
+          "locus": "P",
+          "eva": "tu",
+          "paleo": "tu"
+        },
+        {
+          "folio": "f35v",
+          "locus": "P",
+          "eva": "chkcheeu",
+          "paleo": "CkCEu"
+        },
+        {
+          "folio": "f89v1",
+          "locus": "P",
+          "eva": "du",
+          "paleo": "du"
+        },
+        {
+          "folio": "f100r",
+          "locus": "P",
+          "eva": "dareu",
+          "paleo": "dareu"
+        },
+        {
+          "folio": "f100v",
+          "locus": "P",
+          "eva": "du",
+          "paleo": "du"
+        },
+        {
+          "folio": "f105v",
+          "locus": "P",
+          "eva": "chckhodu",
+          "paleo": "CKodu"
+        },
+        {
+          "folio": "f108v",
+          "locus": "P",
+          "eva": "teedu",
+          "paleo": "tEdu"
+        }
+      ],
+      "z": [
+        {
+          "folio": "f17r",
+          "locus": "P",
+          "eva": "zepchy",
+          "paleo": "zepCy"
+        },
+        {
+          "folio": "f58r",
+          "locus": "P",
+          "eva": "tazain",
+          "paleo": "tazain"
+        },
+        {
+          "folio": "f68r2",
+          "locus": "C",
+          "eva": "okozy",
+          "paleo": "okozy"
+        },
+        {
+          "folio": "f69v",
+          "locus": "C",
+          "eva": "otaza",
+          "paleo": "otaza"
+        },
+        {
+          "folio": "f70v1",
+          "locus": "C",
+          "eva": "zar",
+          "paleo": "zar"
+        },
+        {
+          "folio": "f70v1",
+          "locus": "L",
+          "eva": "otakaizan",
+          "paleo": "otakaizan"
+        },
+        {
+          "folio": "f85r2",
+          "locus": "P",
+          "eva": "chzs",
+          "paleo": "Czs"
+        },
+        {
+          "folio": "f102r2",
+          "locus": "P",
+          "eva": "azg",
+          "paleo": "azg"
+        }
+      ],
+      "x": [
+        {
+          "folio": "f46r",
+          "locus": "P",
+          "eva": "chepchx",
+          "paleo": "CepCx"
+        },
+        {
+          "folio": "f46r",
+          "locus": "P",
+          "eva": "xor",
+          "paleo": "xor"
+        },
+        {
+          "folio": "f46r",
+          "locus": "P",
+          "eva": "xol",
+          "paleo": "xol"
+        },
+        {
+          "folio": "f55r",
+          "locus": "P",
+          "eva": "xar",
+          "paleo": "xar"
+        },
+        {
+          "folio": "f55r",
+          "locus": "P",
+          "eva": "xaloeees",
+          "paleo": "xaloEes"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "x",
+          "paleo": "x"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "x",
+          "paleo": "x"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "x",
+          "paleo": "x"
+        }
+      ]
+    }
+  },
+  "full_audit_with_uncertain": {
+    "mode": "full_include_uncertain",
+    "n_folios_scanned": 226,
+    "n_folios_with_any_alien": 206,
+    "n_folios_sharing_ge2_f57v_aliens": 53,
+    "n_folios_sharing_ge3_f57v_aliens": 5,
+    "total_tokens": 38444,
+    "total_glyphs": 162541,
+    "total_alien_glyph_occurrences": 900,
+    "total_alien_tokens": 853,
+    "alien_glyph_inventory": {
+      "h": 237,
+      "P": 210,
+      "g": 151,
+      "c": 139,
+      "F": 73,
+      "x": 32,
+      "v": 15,
+      "b": 15,
+      "j": 12,
+      "u": 8,
+      "z": 8
+    },
+    "alien_token_inventory": {
+      "h": 224,
+      "P": 210,
+      "g": 150,
+      "c": 137,
+      "F": 73,
+      "x": 32,
+      "v": 15,
+      "b": 15,
+      "j": 11,
+      "u": 8,
+      "z": 8
+    },
+    "nonP_vs_P_enrichment": {
+      "nonP_alien_tokens": 117,
+      "nonP_total_tokens": 3421,
+      "nonP_rate_per_1k": 34.201,
+      "P_alien_tokens": 736,
+      "P_total_tokens": 35023,
+      "P_rate_per_1k": 21.015,
+      "odds_ratio": 1.65,
+      "fisher_p": 1.803090884243362e-06,
+      "f57v_4glyph_odds_ratio": 2.968,
+      "f57v_4glyph_fisher_p": 1.3574654229978878e-13,
+      "scribe_stratified_perm_5000x": {
+        "obs_rate_diff_nonP_minus_P": 0.013186,
+        "null_mean": 0.007409,
+        "z_score": 2.674,
+        "perm_p": 0.007998
+      }
+    },
+    "positional_anatomy": {
+      "alien_glyph_positions": {
+        "initial": 230,
+        "medial": 460,
+        "final": 167,
+        "standalone_1g": 43
+      },
+      "alien_standalone_1g_pct": 4.78,
+      "std_standalone_1g_pct": 0.85,
+      "standalone_1g_odds_ratio": 5.823,
+      "standalone_1g_fisher_p": 9.049229027633877e-19
+    },
+    "section_table": {
+      "Astro": {
+        "total_tokens": 882,
+        "alien_tokens": 31,
+        "alien_rate_per_1k": 35.147,
+        "f57v_4glyph_tokens": 16,
+        "f57v_4glyph_rate_per_1k": 18.141
+      },
+      "Balneo_Q13": {
+        "total_tokens": 6386,
+        "alien_tokens": 55,
+        "alien_rate_per_1k": 8.613,
+        "f57v_4glyph_tokens": 12,
+        "f57v_4glyph_rate_per_1k": 1.879
+      },
+      "Cosmo_Rosettes": {
+        "total_tokens": 1515,
+        "alien_tokens": 39,
+        "alien_rate_per_1k": 25.743,
+        "f57v_4glyph_tokens": 20,
+        "f57v_4glyph_rate_per_1k": 13.201
+      },
+      "Cosmo_f57v": {
+        "total_tokens": 183,
+        "alien_tokens": 28,
+        "alien_rate_per_1k": 153.005,
+        "f57v_4glyph_tokens": 27,
+        "f57v_4glyph_rate_per_1k": 147.541
+      },
+      "Herbal_A": {
+        "total_tokens": 8050,
+        "alien_tokens": 295,
+        "alien_rate_per_1k": 36.646,
+        "f57v_4glyph_tokens": 124,
+        "f57v_4glyph_rate_per_1k": 15.404
+      },
+      "Herbal_B": {
+        "total_tokens": 3477,
+        "alien_tokens": 71,
+        "alien_rate_per_1k": 20.42,
+        "f57v_4glyph_tokens": 30,
+        "f57v_4glyph_rate_per_1k": 8.628
+      },
+      "Herbal_Other": {
+        "total_tokens": 48,
+        "alien_tokens": 3,
+        "alien_rate_per_1k": 62.5,
+        "f57v_4glyph_tokens": 0,
+        "f57v_4glyph_rate_per_1k": 0.0
+      },
+      "Marginalia_f116v": {
+        "total_tokens": 2,
+        "alien_tokens": 0,
+        "alien_rate_per_1k": 0.0,
+        "f57v_4glyph_tokens": 0,
+        "f57v_4glyph_rate_per_1k": 0.0
+      },
+      "Pharma": {
+        "total_tokens": 2589,
+        "alien_tokens": 87,
+        "alien_rate_per_1k": 33.604,
+        "f57v_4glyph_tokens": 24,
+        "f57v_4glyph_rate_per_1k": 9.27
+      },
+      "Stars_Q20": {
+        "total_tokens": 11642,
+        "alien_tokens": 161,
+        "alien_rate_per_1k": 13.829,
+        "f57v_4glyph_tokens": 50,
+        "f57v_4glyph_rate_per_1k": 4.295
+      },
+      "Text_Only": {
+        "total_tokens": 2356,
+        "alien_tokens": 56,
+        "alien_rate_per_1k": 23.769,
+        "f57v_4glyph_tokens": 18,
+        "f57v_4glyph_rate_per_1k": 7.64
+      },
+      "Zodiac": {
+        "total_tokens": 1314,
+        "alien_tokens": 27,
+        "alien_rate_per_1k": 20.548,
+        "f57v_4glyph_tokens": 12,
+        "f57v_4glyph_rate_per_1k": 9.132
+      }
+    },
+    "locus_table": {
+      "Label_L": {
+        "total_tokens": 1033,
+        "alien_tokens": 42,
+        "alien_rate_per_1k": 40.658,
+        "f57v_4glyph_tokens": 22,
+        "f57v_4glyph_rate_per_1k": 21.297
+      },
+      "Prose_P": {
+        "total_tokens": 35023,
+        "alien_tokens": 736,
+        "alien_rate_per_1k": 21.015,
+        "f57v_4glyph_tokens": 259,
+        "f57v_4glyph_rate_per_1k": 7.395
+      },
+      "Ring_Circle_RC": {
+        "total_tokens": 2388,
+        "alien_tokens": 75,
+        "alien_rate_per_1k": 31.407,
+        "f57v_4glyph_tokens": 52,
+        "f57v_4glyph_rate_per_1k": 21.776
+      }
+    },
+    "scribe_table": {
+      "1": {
+        "prose_P_alien": 387,
+        "prose_P_total": 10577,
+        "prose_P_rate_per_1k": 36.589,
+        "nonP_alien": 39,
+        "nonP_total": 460,
+        "nonP_rate_per_1k": 84.783
+      },
+      "2": {
+        "prose_P_alien": 140,
+        "prose_P_total": 10845,
+        "prose_P_rate_per_1k": 12.909,
+        "nonP_alien": 5,
+        "nonP_total": 326,
+        "nonP_rate_per_1k": 15.337
+      },
+      "3": {
+        "prose_P_alien": 163,
+        "prose_P_total": 11761,
+        "prose_P_rate_per_1k": 13.859,
+        "nonP_alien": 0,
+        "nonP_total": 5,
+        "nonP_rate_per_1k": 0.0
+      },
+      "4": {
+        "prose_P_alien": 19,
+        "prose_P_total": 505,
+        "prose_P_rate_per_1k": 37.624,
+        "nonP_alien": 68,
+        "nonP_total": 2578,
+        "nonP_rate_per_1k": 26.377
+      },
+      "5": {
+        "prose_P_alien": 22,
+        "prose_P_total": 874,
+        "prose_P_rate_per_1k": 25.172,
+        "nonP_alien": 5,
+        "nonP_total": 52,
+        "nonP_rate_per_1k": 96.154
+      },
+      "@": {
+        "prose_P_alien": 5,
+        "prose_P_total": 461,
+        "prose_P_rate_per_1k": 10.846,
+        "nonP_alien": 0,
+        "nonP_total": 0,
+        "nonP_rate_per_1k": 0.0
+      }
+    },
+    "top25_f57v_genealogy_folios": [
+      {
+        "folio": "f57v",
+        "section": "Cosmo_f57v",
+        "scribe": "1",
+        "currier": "?",
+        "total_tokens": 183,
+        "non_p_pct": 100.0,
+        "alien_tokens": 28,
+        "alien_rate_per_1k": 153.01,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g",
+          "v",
+          "x"
+        ],
+        "n_shared_f57v": 4,
+        "jaccard_with_f57v": 0.8,
+        "alien_glyph_counts": {
+          "v": 14,
+          "x": 7,
+          "c": 4,
+          "g": 2,
+          "F": 1
+        }
+      },
+      {
+        "folio": "f66r",
+        "section": "Text_Only",
+        "scribe": "5",
+        "currier": "B",
+        "total_tokens": 345,
+        "non_p_pct": 14.8,
+        "alien_tokens": 13,
+        "alien_rate_per_1k": 37.68,
+        "n_distinct_aliens": 6,
+        "shared_f57v_aliens": [
+          "c",
+          "g",
+          "x"
+        ],
+        "n_shared_f57v": 3,
+        "jaccard_with_f57v": 0.4286,
+        "alien_glyph_counts": {
+          "x": 5,
+          "P": 3,
+          "h": 2,
+          "c": 1,
+          "F": 1,
+          "g": 1
+        }
+      },
+      {
+        "folio": "f55r",
+        "section": "Herbal_B",
+        "scribe": "2",
+        "currier": "B",
+        "total_tokens": 124,
+        "non_p_pct": 0.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 56.45,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g",
+          "x"
+        ],
+        "n_shared_f57v": 3,
+        "jaccard_with_f57v": 0.5,
+        "alien_glyph_counts": {
+          "h": 2,
+          "x": 2,
+          "c": 1,
+          "P": 1,
+          "g": 1
+        }
+      },
+      {
+        "folio": "f111r",
+        "section": "Stars_Q20",
+        "scribe": "3",
+        "currier": "B",
+        "total_tokens": 624,
+        "non_p_pct": 0.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 11.22,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g",
+          "x"
+        ],
+        "n_shared_f57v": 3,
+        "jaccard_with_f57v": 0.6,
+        "alien_glyph_counts": {
+          "h": 3,
+          "x": 2,
+          "c": 1,
+          "g": 1
+        }
+      },
+      {
+        "folio": "f114v",
+        "section": "Stars_Q20",
+        "scribe": "3",
+        "currier": "B",
+        "total_tokens": 376,
+        "non_p_pct": 0.0,
+        "alien_tokens": 6,
+        "alien_rate_per_1k": 15.96,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g",
+          "x"
+        ],
+        "n_shared_f57v": 3,
+        "jaccard_with_f57v": 0.6,
+        "alien_glyph_counts": {
+          "P": 3,
+          "c": 1,
+          "g": 1,
+          "x": 1
+        }
+      },
+      {
+        "folio": "f8r",
+        "section": "Herbal_A",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 151,
+        "non_p_pct": 0.0,
+        "alien_tokens": 14,
+        "alien_rate_per_1k": 92.72,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "c": 7,
+          "P": 2,
+          "F": 2,
+          "g": 2,
+          "h": 2
+        }
+      },
+      {
+        "folio": "f70r2",
+        "section": "Cosmo_Rosettes",
+        "scribe": "4",
+        "currier": "?",
+        "total_tokens": 246,
+        "non_p_pct": 58.9,
+        "alien_tokens": 14,
+        "alien_rate_per_1k": 56.91,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "h": 7,
+          "g": 4,
+          "c": 2,
+          "P": 1
+        }
+      },
+      {
+        "folio": "f89r1",
+        "section": "Pharma",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 141,
+        "non_p_pct": 10.6,
+        "alien_tokens": 11,
+        "alien_rate_per_1k": 78.01,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "h": 6,
+          "P": 3,
+          "g": 1,
+          "F": 1,
+          "c": 1
+        }
+      },
+      {
+        "folio": "f99r",
+        "section": "Pharma",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 194,
+        "non_p_pct": 18.6,
+        "alien_tokens": 9,
+        "alien_rate_per_1k": 46.39,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "g": 3,
+          "P": 2,
+          "c": 2,
+          "F": 1,
+          "h": 1
+        }
+      },
+      {
+        "folio": "f85r1",
+        "section": "Text_Only",
+        "scribe": "2",
+        "currier": "B",
+        "total_tokens": 347,
+        "non_p_pct": 0.0,
+        "alien_tokens": 9,
+        "alien_rate_per_1k": 25.94,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "P": 6,
+          "c": 2,
+          "h": 2,
+          "g": 1
+        }
+      },
+      {
+        "folio": "f105v",
+        "section": "Stars_Q20",
+        "scribe": "3",
+        "currier": "B",
+        "total_tokens": 399,
+        "non_p_pct": 0.0,
+        "alien_tokens": 9,
+        "alien_rate_per_1k": 22.56,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "g",
+          "x"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "h": 6,
+          "x": 2,
+          "g": 1,
+          "u": 1,
+          "P": 1
+        }
+      },
+      {
+        "folio": "f87v",
+        "section": "Herbal_A",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 92,
+        "non_p_pct": 0.0,
+        "alien_tokens": 8,
+        "alien_rate_per_1k": 86.96,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "g": 3,
+          "P": 2,
+          "c": 1,
+          "h": 1,
+          "F": 1
+        }
+      },
+      {
+        "folio": "f23v",
+        "section": "Herbal_A",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 95,
+        "non_p_pct": 0.0,
+        "alien_tokens": 8,
+        "alien_rate_per_1k": 84.21,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "g": 5,
+          "P": 1,
+          "c": 1,
+          "b": 1
+        }
+      },
+      {
+        "folio": "f46r",
+        "section": "Herbal_B",
+        "scribe": "2",
+        "currier": "B",
+        "total_tokens": 163,
+        "non_p_pct": 0.0,
+        "alien_tokens": 8,
+        "alien_rate_per_1k": 49.08,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "x"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "x": 3,
+          "h": 3,
+          "P": 1,
+          "c": 1
+        }
+      },
+      {
+        "folio": "f67r2",
+        "section": "Astro",
+        "scribe": "4",
+        "currier": "?",
+        "total_tokens": 190,
+        "non_p_pct": 33.7,
+        "alien_tokens": 8,
+        "alien_rate_per_1k": 42.11,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "g": 4,
+          "c": 1,
+          "F": 1,
+          "P": 1,
+          "h": 1
+        }
+      },
+      {
+        "folio": "f115v",
+        "section": "Stars_Q20",
+        "scribe": "3",
+        "currier": "B",
+        "total_tokens": 410,
+        "non_p_pct": 0.0,
+        "alien_tokens": 8,
+        "alien_rate_per_1k": 19.51,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "x"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "P": 3,
+          "x": 2,
+          "h": 2,
+          "c": 1
+        }
+      },
+      {
+        "folio": "f17r",
+        "section": "Herbal_A",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 80,
+        "non_p_pct": 2.5,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 87.5,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "g": 3,
+          "P": 2,
+          "z": 1,
+          "c": 1
+        }
+      },
+      {
+        "folio": "f57r",
+        "section": "Herbal_B",
+        "scribe": "5",
+        "currier": "B",
+        "total_tokens": 87,
+        "non_p_pct": 0.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 80.46,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "h": 3,
+          "F": 2,
+          "g": 1,
+          "c": 1,
+          "P": 1
+        }
+      },
+      {
+        "folio": "f68r3",
+        "section": "Astro",
+        "scribe": "4",
+        "currier": "?",
+        "total_tokens": 106,
+        "non_p_pct": 100.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 66.04,
+        "n_distinct_aliens": 4,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.3333,
+        "alien_glyph_counts": {
+          "g": 4,
+          "c": 3,
+          "P": 2,
+          "h": 1
+        }
+      },
+      {
+        "folio": "f42v",
+        "section": "Herbal_A",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 116,
+        "non_p_pct": 0.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 60.34,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "c": 3,
+          "g": 1,
+          "P": 1,
+          "b": 1,
+          "h": 1
+        }
+      },
+      {
+        "folio": "f89v1",
+        "section": "Pharma",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 154,
+        "non_p_pct": 5.8,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 45.45,
+        "n_distinct_aliens": 6,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.25,
+        "alien_glyph_counts": {
+          "h": 2,
+          "F": 1,
+          "u": 1,
+          "P": 1,
+          "c": 1,
+          "g": 1
+        }
+      },
+      {
+        "folio": "f39r",
+        "section": "Herbal_B",
+        "scribe": "2",
+        "currier": "B",
+        "total_tokens": 157,
+        "non_p_pct": 0.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 44.59,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "h": 4,
+          "g": 2,
+          "P": 1,
+          "F": 1,
+          "c": 1
+        }
+      },
+      {
+        "folio": "f83r",
+        "section": "Balneo_Q13",
+        "scribe": "2",
+        "currier": "B",
+        "total_tokens": 345,
+        "non_p_pct": 1.2,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 20.29,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "P": 4,
+          "g": 1,
+          "b": 1,
+          "c": 1,
+          "h": 1
+        }
+      },
+      {
+        "folio": "f58r",
+        "section": "Stars_Q20",
+        "scribe": "3",
+        "currier": "A",
+        "total_tokens": 378,
+        "non_p_pct": 0.0,
+        "alien_tokens": 7,
+        "alien_rate_per_1k": 18.52,
+        "n_distinct_aliens": 6,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.25,
+        "alien_glyph_counts": {
+          "P": 2,
+          "c": 1,
+          "g": 1,
+          "z": 1,
+          "h": 1,
+          "F": 1
+        }
+      },
+      {
+        "folio": "f90v2",
+        "section": "Herbal_A",
+        "scribe": "1",
+        "currier": "A",
+        "total_tokens": 68,
+        "non_p_pct": 0.0,
+        "alien_tokens": 6,
+        "alien_rate_per_1k": 88.24,
+        "n_distinct_aliens": 5,
+        "shared_f57v_aliens": [
+          "c",
+          "g"
+        ],
+        "n_shared_f57v": 2,
+        "jaccard_with_f57v": 0.2857,
+        "alien_glyph_counts": {
+          "h": 2,
+          "F": 1,
+          "P": 1,
+          "c": 1,
+          "g": 1
+        }
+      }
+    ],
+    "alien_examples": {
+      "P": [
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphar",
+          "paleo": "Par"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphoy",
+          "paleo": "Poy"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphesaiin",
+          "paleo": "PesaIn"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphey",
+          "paleo": "Pey"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphodal",
+          "paleo": "Podal"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphy",
+          "paleo": "Py"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphodaiils",
+          "paleo": "PodaIls"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cphealy",
+          "paleo": "Pealy"
+        }
+      ],
+      "F": [
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cfhaiin",
+          "paleo": "FaIn"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cfhoaiin",
+          "paleo": "FoaIn"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cfhol",
+          "paleo": "Fol"
+        },
+        {
+          "folio": "f1v",
+          "locus": "P",
+          "eva": "cfhar",
+          "paleo": "Far"
+        },
+        {
+          "folio": "f3v",
+          "locus": "P",
+          "eva": "cfham",
+          "paleo": "Fam"
+        },
+        {
+          "folio": "f8r",
+          "locus": "P",
+          "eva": "cfhodar",
+          "paleo": "Fodar"
+        },
+        {
+          "folio": "f8r",
+          "locus": "P",
+          "eva": "cfhaiin",
+          "paleo": "FaIn"
+        },
+        {
+          "folio": "f9v",
+          "locus": "P",
+          "eva": "cfhol",
+          "paleo": "Fol"
+        }
+      ],
+      "c": [
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "cy",
+          "paleo": "cy"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "ckeo",
+          "paleo": "ckeo"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "daictoy",
+          "paleo": "daictoy"
+        },
+        {
+          "folio": "f1r",
+          "locus": "P",
+          "eva": "dlocto",
+          "paleo": "dlocto"
+        },
+        {
+          "folio": "f2r",
+          "locus": "P",
+          "eva": "cto",
+          "paleo": "cto"
+        },
+        {
+          "folio": "f2r",
+          "locus": "P",
+          "eva": "coaiidy",
+          "paleo": "coaIdy"
+        },
+        {
+          "folio": "f2v",
+          "locus": "P",
+          "eva": "chckom",
+          "paleo": "Cckom"
+        },
+        {
+          "folio": "f4v",
+          "locus": "P",
+          "eva": "cto",
+          "paleo": "cto"
+        }
+      ],
+      "g": [
+        {
+          "folio": "f3r",
+          "locus": "P",
+          "eva": "daimg",
+          "paleo": "daimg"
+        },
+        {
+          "folio": "f3r",
+          "locus": "P",
+          "eva": "chag",
+          "paleo": "Cag"
+        },
+        {
+          "folio": "f3r",
+          "locus": "P",
+          "eva": "dago",
+          "paleo": "dago"
+        },
+        {
+          "folio": "f3r",
+          "locus": "P",
+          "eva": "soleeg",
+          "paleo": "solEg"
+        },
+        {
+          "folio": "f4v",
+          "locus": "P",
+          "eva": "cheog",
+          "paleo": "Ceog"
+        },
+        {
+          "folio": "f5v",
+          "locus": "P",
+          "eva": "ychopordg",
+          "paleo": "yCopordg"
+        },
+        {
+          "folio": "f5v",
+          "locus": "P",
+          "eva": "dairodg",
+          "paleo": "dairodg"
+        },
+        {
+          "folio": "f8r",
+          "locus": "P",
+          "eva": "dairg",
+          "paleo": "dairg"
+        }
+      ],
+      "v": [
+        {
+          "folio": "f3r",
+          "locus": "P",
+          "eva": "vor",
+          "paleo": "vor"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "v",
+          "paleo": "v"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "vs",
+          "paleo": "vs"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "v",
+          "paleo": "v"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "v",
+          "paleo": "v"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "v",
+          "paleo": "v"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "v",
+          "paleo": "v"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "v",
+          "paleo": "v"
+        }
+      ],
+      "b": [
+        {
+          "folio": "f4v",
+          "locus": "P",
+          "eva": "oleeeb",
+          "paleo": "olEeb"
+        },
+        {
+          "folio": "f5r",
+          "locus": "P",
+          "eva": "oteeeb",
+          "paleo": "otEeb"
+        },
+        {
+          "folio": "f7v",
+          "locus": "P",
+          "eva": "choteeeb",
+          "paleo": "CotEeb"
+        },
+        {
+          "folio": "f7v",
+          "locus": "P",
+          "eva": "okshodeeeb",
+          "paleo": "okSodEeb"
+        },
+        {
+          "folio": "f14r",
+          "locus": "P",
+          "eva": "oeeeb",
+          "paleo": "oEeb"
+        },
+        {
+          "folio": "f20r",
+          "locus": "P",
+          "eva": "cheeeb",
+          "paleo": "CEeb"
+        },
+        {
+          "folio": "f22r",
+          "locus": "P",
+          "eva": "ctheeb",
+          "paleo": "TEb"
+        },
+        {
+          "folio": "f23v",
+          "locus": "P",
+          "eva": "cheeb",
+          "paleo": "CEb"
+        }
+      ],
+      "h": [
+        {
+          "folio": "f6r",
+          "locus": "P",
+          "eva": "choithy",
+          "paleo": "Coithy"
+        },
+        {
+          "folio": "f6v",
+          "locus": "P",
+          "eva": "chocthhy",
+          "paleo": "CoThy"
+        },
+        {
+          "folio": "f6v",
+          "locus": "P",
+          "eva": "ithor",
+          "paleo": "ithor"
+        },
+        {
+          "folio": "f7v",
+          "locus": "P",
+          "eva": "chcphhy",
+          "paleo": "CPhy"
+        },
+        {
+          "folio": "f8r",
+          "locus": "P",
+          "eva": "daiiirihy",
+          "paleo": "daIirihy"
+        },
+        {
+          "folio": "f8r",
+          "locus": "P",
+          "eva": "cthaiihar",
+          "paleo": "TaIhar"
+        },
+        {
+          "folio": "f10v",
+          "locus": "P",
+          "eva": "shcthhy",
+          "paleo": "SThy"
+        },
+        {
+          "folio": "f11r",
+          "locus": "P",
+          "eva": "chhy",
+          "paleo": "Chy"
+        }
+      ],
+      "j": [
+        {
+          "folio": "f6r",
+          "locus": "P",
+          "eva": "olchaj",
+          "paleo": "olCaj"
+        },
+        {
+          "folio": "f6v",
+          "locus": "P",
+          "eva": "jajy",
+          "paleo": "jajy"
+        },
+        {
+          "folio": "f6v",
+          "locus": "P",
+          "eva": "jajy",
+          "paleo": "jajy"
+        },
+        {
+          "folio": "f24r",
+          "locus": "P",
+          "eva": "cthoj",
+          "paleo": "Toj"
+        },
+        {
+          "folio": "f67r1",
+          "locus": "C",
+          "eva": "chetejy",
+          "paleo": "Cetejy"
+        },
+        {
+          "folio": "f73r",
+          "locus": "C",
+          "eva": "jeiii",
+          "paleo": "jeIi"
+        },
+        {
+          "folio": "f75r",
+          "locus": "P",
+          "eva": "ajy",
+          "paleo": "ajy"
+        },
+        {
+          "folio": "f88r",
+          "locus": "P",
+          "eva": "cheojam",
+          "paleo": "Ceojam"
+        }
+      ],
+      "u": [
+        {
+          "folio": "f11v",
+          "locus": "P",
+          "eva": "tu",
+          "paleo": "tu"
+        },
+        {
+          "folio": "f35v",
+          "locus": "P",
+          "eva": "chkcheeu",
+          "paleo": "CkCEu"
+        },
+        {
+          "folio": "f77v",
+          "locus": "L",
+          "eva": "oeoedu",
+          "paleo": "oeoedu"
+        },
+        {
+          "folio": "f89v1",
+          "locus": "P",
+          "eva": "du",
+          "paleo": "du"
+        },
+        {
+          "folio": "f100r",
+          "locus": "P",
+          "eva": "dareu",
+          "paleo": "dareu"
+        },
+        {
+          "folio": "f100v",
+          "locus": "P",
+          "eva": "du",
+          "paleo": "du"
+        },
+        {
+          "folio": "f105v",
+          "locus": "P",
+          "eva": "chckhodu",
+          "paleo": "CKodu"
+        },
+        {
+          "folio": "f108v",
+          "locus": "P",
+          "eva": "teedu",
+          "paleo": "tEdu"
+        }
+      ],
+      "z": [
+        {
+          "folio": "f17r",
+          "locus": "P",
+          "eva": "zepchy",
+          "paleo": "zepCy"
+        },
+        {
+          "folio": "f58r",
+          "locus": "P",
+          "eva": "tazain",
+          "paleo": "tazain"
+        },
+        {
+          "folio": "f68r2",
+          "locus": "C",
+          "eva": "okozy",
+          "paleo": "okozy"
+        },
+        {
+          "folio": "f69v",
+          "locus": "C",
+          "eva": "otaza",
+          "paleo": "otaza"
+        },
+        {
+          "folio": "f70v1",
+          "locus": "C",
+          "eva": "zar",
+          "paleo": "zar"
+        },
+        {
+          "folio": "f70v1",
+          "locus": "L",
+          "eva": "otakaizan",
+          "paleo": "otakaizan"
+        },
+        {
+          "folio": "f85r2",
+          "locus": "P",
+          "eva": "chzs",
+          "paleo": "Czs"
+        },
+        {
+          "folio": "f102r2",
+          "locus": "P",
+          "eva": "azg",
+          "paleo": "azg"
+        }
+      ],
+      "x": [
+        {
+          "folio": "f46r",
+          "locus": "P",
+          "eva": "chepchx",
+          "paleo": "CepCx"
+        },
+        {
+          "folio": "f46r",
+          "locus": "P",
+          "eva": "xor",
+          "paleo": "xor"
+        },
+        {
+          "folio": "f46r",
+          "locus": "P",
+          "eva": "xol",
+          "paleo": "xol"
+        },
+        {
+          "folio": "f55r",
+          "locus": "P",
+          "eva": "xar",
+          "paleo": "xar"
+        },
+        {
+          "folio": "f55r",
+          "locus": "P",
+          "eva": "xaloeees",
+          "paleo": "xaloEes"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "x",
+          "paleo": "x"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "x",
+          "paleo": "x"
+        },
+        {
+          "folio": "f57v",
+          "locus": "C",
+          "eva": "x",
+          "paleo": "x"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "clean_n_folios_scanned": 226,
+    "clean_total_alien_tokens": 827,
+    "clean_total_alien_glyphs": 870,
+    "clean_nonP_rate_per_1k": 31.807,
+    "clean_P_rate_per_1k": 20.674,
+    "clean_nonP_vs_P_OR": 1.556,
+    "clean_nonP_vs_P_fisher_p": 3.894118163769515e-05,
+    "clean_f57v_4glyph_OR": 2.746,
+    "clean_scribe_stratified_z": 2.135,
+    "clean_scribe_stratified_p": 0.022396,
+    "clean_alien_standalone_1g_pct": 4.37,
+    "clean_std_standalone_1g_pct": 0.85,
+    "clean_standalone_1g_OR": 5.315,
+    "clean_n_folios_sharing_ge2_f57v": 53,
+    "top5_genealogy_folios": [
+      "f57v",
+      "f66r",
+      "f55r",
+      "f111r",
+      "f8r"
+    ],
+    "verdict": "NON_DFA_ALIEN_GLYPHS_DIFFUSE_OR_SCRIBE_CONFOUNDED"
+  },
+  "historical_plaintext_words_claimed": 0
+}

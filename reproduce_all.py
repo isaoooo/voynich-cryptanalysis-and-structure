@@ -1151,6 +1151,9 @@ from exp1132_15c_pen_and_paper_dfa104_reverse_engineering import run_exp1132
 from exp1133_pen_and_paper_v5_10gate_final_verdict import run_exp1133
 from exp1134_stroke_decomposition_vogt_cipher_and_de_eva_rechunk import run_exp1134
 from exp1135_f116v_concordance_and_f57v_4ring_dfa104_mapping import run_exp1135
+from exp1136_f57v_alien_glyphs_and_non_dfa_meta_alphabet_atlas import run_exp1136
+from exp1137_raw_image_connected_component_skeleton_zero_transcription_dfa import run_exp1137
+from exp1138_cross_section_minimal_dfa_graph_diff_and_rewiring import run_exp1138
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2313,6 +2316,9 @@ def main():
     r1133 = run_exp1133()
     r1134 = run_exp1134()
     r1135 = run_exp1135()
+    r1136 = run_exp1136()
+    r1137 = run_exp1137()
+    r1138 = run_exp1138()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3658,6 +3664,9 @@ def main():
             "exp1133_pen_paper_v5_max_10gate_score": r1133["v5_5seed_summary"]["max_score"],
             "exp1134_vogt_forward_fp8_passers": r1134["summary"]["forward_fp8_passers"],
             "exp1135_f57v_dfa104_bijection_perm_p": r1135["part2_f57v_vs_dfa104"]["optimal_4x4_bijection"]["perm_p_5000x"],
+            "exp1136_nonP_vs_P_alien_or": r1136["summary"]["clean_nonP_vs_P_OR"],
+            "exp1137_q20_zero_trans_k22_dfa_q": r1137["summary"]["q20_K22_min_dfa_Q"],
+            "exp1138_q20_into_herbalA_k10_rewire_pct": r1138["summary"]["Q20_into_HerbalA_after_k10_rewire_pct"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
