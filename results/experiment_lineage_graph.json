@@ -1,16 +1,16 @@
 {
-  "version": "15.238.0",
+  "version": "15.239.0",
   "is_dag_verified": true,
-  "n_nodes": 1117,
-  "n_edges": 1688,
+  "n_nodes": 1120,
+  "n_edges": 1692,
   "status_counts": {
     "refuted": 48,
-    "supported": 965,
+    "supported": 968,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1301,
+    "derived_from": 1305,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -38174,6 +38174,21 @@
           "exp_id": "Exp1117",
           "exp_num": 1117,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1118",
+          "exp_num": 1118,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1119",
+          "exp_num": 1119,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1120",
+          "exp_num": 1120,
+          "relation": "derived_from"
         }
       ]
     },
@@ -38203,7 +38218,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1118",
+          "exp_num": 1118,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1117",
@@ -38219,6 +38240,81 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "figure": "Fig. 358",
       "script": "src/exp1117_cross_section_7sections_window_matched_fp8_and_hapax_h2_map.py",
+      "parents": [
+        {
+          "exp_id": "Exp1115",
+          "exp_num": 1115,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1118",
+      "exp_num": 1118,
+      "title": "Two-Tier (Core Low h2 x Hapax High h2) 8/8 Final Boundary Test: Calibrated Zero-Plaintext WFSA vs High-Hapax Real-Corpus Meaningful Hybrids",
+      "headline": "Exp1118: Two-Tier (Core Low h2 x Hapax High h2) 8/8 Final Boundary Test Calibrated Zero-Plaintext WFSA vs High-Hapax Real-Corpus Meaningful Hybrids.",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 359",
+      "script": "src/exp1118_twotier_core_hapax_8of8_calibrated_wfsa_vs_high_hapax_hybrids.py",
+      "parents": [
+        {
+          "exp_id": "Exp1115",
+          "exp_num": 1115,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1116",
+          "exp_num": 1116,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1119",
+      "exp_num": 1119,
+      "title": "Minimal DFA (DAWG) Lattice & MDL Description Length of MS 408 Core (f>=5, n=332) vs Exact Length-Histogram-Matched Natural-Language & Synthetic Cores",
+      "headline": "Exp1119: Minimal Deterministic Finite Automaton (Minimal DFA / DAWG) Lattice & MDL Description Length of MS 408 Core (f>=5, n=332 types) vs Strict Type-Count & Word-Length-Histogram-Matched",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 359",
+      "script": "src/exp1119_ms408_core_minimal_dfa_dawg_mdl_vs_natural_languages.py",
+      "parents": [
+        {
+          "exp_id": "Exp1115",
+          "exp_num": 1115,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1120",
+      "exp_num": 1120,
+      "title": "Multilingual Core vs Hapax Length-Matched h2 Cliff (W=10,291) & Origin Anatomy of MS 408 Q20's 837 Novel Character 3-Grams",
+      "headline": "Exp1120: Multilingual Direct Comparison of the Core vs Hapax Length-Matched h2 Cliff (W=10,291 Unified Window) + Direct Origin Anatomy of MS 408 Q20's 837 Novel Hapax 3-Grams.",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 359",
+      "script": "src/exp1120_multilingual_core_hapax_cliff_and_q20_novel_trigram_origins.py",
       "parents": [
         {
           "exp_id": "Exp1115",
@@ -53420,6 +53516,42 @@
       "target_num": 1117,
       "relation": "derived_from",
       "note": "[Cross-Manuscript 7-Section & Currier A/B Window-Matched FP8 + Hapax h2 Map (W=2,500 & W=5,000)] Across all 7 major sections at W=2,500, Exp1115's Core-pinning law is codex-universal: EVERY section shows ultra-low Core h2=1.11-1.41 (LM 0.55-0.69) vs normal Hapax h2=1.96-2.14 (Hapax=67.7-78.6%). 5 prose/main regimes pass FP8 at W=2,500 (Herbal_A 1.82/0.815/73.1%, Herbal_B 1.79/0.839/71.0%, Stars_Q20 1.77/0.812/74.4%, Pharma_P 1.75/0.804/71.8%, Pharma_All 1.83/0.819/74.5%), with 3 clean branch regimes: Balneo_Q13 hyper-repetitive Core (h2=1.52, Core=1.11, End=0.81, beta=0.724) and label-heavy Astro_Zodiac (1.94/0.907/78.6%) & Cosmo (1.96/0.946/73.3%). Non-overlapping W=2,500 blocks pass FP8 in BOTH Currier A (3/4, h2=1.824+/-0.024) and Currier B (8/9, h2=1.680+/-0.090)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1115",
+      "target": "Exp1118",
+      "source_num": 1115,
+      "target_num": 1118,
+      "relation": "derived_from",
+      "note": "Cited in Exp1118 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1115",
+      "target": "Exp1119",
+      "source_num": 1115,
+      "target_num": 1119,
+      "relation": "derived_from",
+      "note": "[Minimal DFA (DAWG) Lattice & MDL of MS 408 Core (f>=5, n=332) vs Exact Length-Histogram-Matched Natural Languages] At exact n=332 types and exact word-length histogram (1,662 chars), MS 408 Q20 Core folds into |Q|=119 Minimal DFA states (|E|=332, Comp=5.64x, MDL=12.9 b/type, 2.59 b/ch) — 2.79x smaller than the 11-language mean (331.9 states, 30.0 b/type; alphabetic/abjad natural languages 309-403 states, 26.7-36.5 b/type) and 1.29x smaller than Romanized Chinese Bencao Pinyin (154 states, 16.7 b/type), sitting right next to Synth_Core3Gram_WFSA_Core (105 states, 11.6 b/type). Replicated cross-section in Herbal-A (|Q|=103, 2.26-2.50x smaller than Latin/Italian/German) and Balneo Q13 (|Q|=72, 2.93-3.25x smaller)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1115",
+      "target": "Exp1120",
+      "source_num": 1115,
+      "target_num": 1120,
+      "relation": "derived_from",
+      "note": "[Multilingual Core vs Hapax h2 Cliff (W=10,291) & Origin Anatomy of MS 408 Q20's 837 Novel 3-Grams] Part 1 proves the Core-vs-Hapax h2 cliff itself is UNIVERSAL across all 12 natural languages (raw gap +0.50 to +0.96 vs MS408 +0.80; LM gap +0.71 to +1.58 vs MS408 +1.10; zero-bias global surprisal gap +0.48 to +1.12 vs MS408 +0.87) — MS 408's unique signature is a -0.5 to -0.8 bit downward shift of the absolute floor in EVERY band (Core 1.39 vs 1.79-2.20, Hapax 2.19 vs 2.47-3.00). Part 2 traces all 837 novel Q20 3-grams: boundaries (P0/W0/Wlast) drive 68.3% of occurrences (boundary_only 58.6% + boundary_and_ambig 9.7%) vs ambiguous_only 4.8% and pure_clean_midline 26.9% (364/837 types); removing boundaries+ambiguity drops h2 from 1.76 to 1.55 while preserving the two-tier cliff (Core 1.21 vs Hapax 1.97, LM 0.81->1.72, C3=79.8%)",
+      "evidence_source": "curated"
+    },
+    {
+      "source": "Exp1116",
+      "target": "Exp1118",
+      "source_num": 1116,
+      "target_num": 1118,
+      "relation": "derived_from",
+      "note": "[Two-Tier (Core Low h2 x Hapax High h2) 8/8 Final Boundary Test: Calibrated Zero-Plaintext WFSA vs High-Hapax Real-Corpus Hybrids] Explicitly logs Exp1116 WFSA_Free failures (FP1 afZ=0.78<=0.85, FP3 c2=0.11<1.25, FP5 std=2.41>2.20) and tests 3 calibrated zero-plaintext WFSA + 8 high-hapax real-language surface-form hybrids (Finnish, Turkish, Ancient Greek, Old Slavonic). 0/11 pass FP8, 0/11 pass 8/8, and 0/11 pass 8/8+TwoTier (Core<=1.45, Hapax>=2.00, Gap>=+0.60); 3/11 pass Two-Tier (WFSA_OpenTail 1.42/2.31, WFSA_TightCore 1.41/2.30, Hybrid_AncGreek_TwoTier 1.45/2.33 with OpenRec=99.6%/MI=99.9%), and Hybrid_OldSlav_TwoTier reaches 6/7 [FPPPPPP] (h2=1.84, C3=81.0%, OpenRec=99.5%, MI=99.9%)",
       "evidence_source": "curated"
     }
   ]

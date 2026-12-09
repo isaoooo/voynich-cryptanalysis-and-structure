@@ -1,6 +1,6 @@
 {
-  "version": "15.238.0",
-  "n_experiments_indexed": 1117,
+  "version": "15.239.0",
+  "n_experiments_indexed": 1120,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31308,6 +31308,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Cross-Manuscript 7-Section & Currier A/B Window-Matched FP8 + Hapax h2 3-Factor Anatomy Map (W=2,500 & W=5,000)",
       "headline": "Exp1117: Cross-Manuscript 7-Section & Currier A/B Window-Matched FP8 + Hapax h2 3-Factor Anatomy Map (W=2,500 & W=5,000).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1118,
+      "exp_id": "Exp1118",
+      "script": "src/exp1118_twotier_core_hapax_8of8_calibrated_wfsa_vs_high_hapax_hybrids.py",
+      "result_json": "results/exp1118_twotier_core_hapax_8of8_calibrated_wfsa_vs_high_hapax_hybrids.json",
+      "figure": "Fig. 359",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Two-Tier (Core Low h2 x Hapax High h2) 8/8 Final Boundary Test: Calibrated Zero-Plaintext WFSA vs High-Hapax Real-Corpus Meaningful Hybrids",
+      "headline": "Exp1118: Two-Tier (Core Low h2 x Hapax High h2) 8/8 Final Boundary Test Calibrated Zero-Plaintext WFSA vs High-Hapax Real-Corpus Meaningful Hybrids.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1119,
+      "exp_id": "Exp1119",
+      "script": "src/exp1119_ms408_core_minimal_dfa_dawg_mdl_vs_natural_languages.py",
+      "result_json": "results/exp1119_ms408_core_minimal_dfa_dawg_mdl_vs_natural_languages.json",
+      "figure": "Fig. 359",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Minimal DFA (DAWG) Lattice & MDL Description Length of MS 408 Core (f>=5, n=332) vs Exact Length-Histogram-Matched Natural-Language & Synthetic Cores",
+      "headline": "Exp1119: Minimal Deterministic Finite Automaton (Minimal DFA / DAWG) Lattice & MDL Description Length of MS 408 Core (f>=5, n=332 types) vs Strict Type-Count & Word-Length-Histogram-Matched",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1120,
+      "exp_id": "Exp1120",
+      "script": "src/exp1120_multilingual_core_hapax_cliff_and_q20_novel_trigram_origins.py",
+      "result_json": "results/exp1120_multilingual_core_hapax_cliff_and_q20_novel_trigram_origins.json",
+      "figure": "Fig. 359",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Multilingual Core vs Hapax Length-Matched h2 Cliff (W=10,291) & Origin Anatomy of MS 408 Q20's 837 Novel Character 3-Grams",
+      "headline": "Exp1120: Multilingual Direct Comparison of the Core vs Hapax Length-Matched h2 Cliff (W=10,291 Unified Window) + Direct Origin Anatomy of MS 408 Q20's 837 Novel Hapax 3-Grams.",
       "fdr_tests": []
     }
   ]

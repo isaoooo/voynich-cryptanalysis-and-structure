@@ -30840,6 +30840,10 @@ def build_fig358_exp1115_1117(r1115: dict, r1116: dict, r1117: dict) -> str:
     return (FIGURES_DIR / "fig358_exp1115_1117_hapax_h2_pinning_trigram_showdown_and_7sec_map.svg").read_text(encoding="utf-8")
 
 
+def build_fig359_exp1118_1120(r1118: dict, r1119: dict, r1120: dict) -> str:
+    return (FIGURES_DIR / "fig359_exp1118_1120_twotier_showdown_minimal_dfa_and_multilingual_cliff.svg").read_text(encoding="utf-8")
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -31946,6 +31950,9 @@ def generate_figures() -> list[Path]:
     r1115 = json.loads((RESULTS_DIR / "exp1115_ms408_hapax_h2_pinning_3factor_anatomy.json").read_text(encoding="utf-8"))
     r1116 = json.loads((RESULTS_DIR / "exp1116_trigram_closed_automaton_vs_hybrid_8of8_showdown.json").read_text(encoding="utf-8"))
     r1117 = json.loads((RESULTS_DIR / "exp1117_cross_section_7sections_window_matched_fp8_and_hapax_h2_map.json").read_text(encoding="utf-8"))
+    r1118 = json.loads((RESULTS_DIR / "exp1118_twotier_core_hapax_8of8_calibrated_wfsa_vs_high_hapax_hybrids.json").read_text(encoding="utf-8"))
+    r1119 = json.loads((RESULTS_DIR / "exp1119_ms408_core_minimal_dfa_dawg_mdl_vs_natural_languages.json").read_text(encoding="utf-8"))
+    r1120 = json.loads((RESULTS_DIR / "exp1120_multilingual_core_hapax_cliff_and_q20_novel_trigram_origins.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -32306,6 +32313,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig356_exp1109_1111_visual_ink_bifolium_5dial_atomic_and_hmax_fp8.svg", build_fig356_exp1109_1111(r1109, r1110, r1111)),
         (FIGURES_DIR / "fig357_exp1112_1114_multilingual_fp8_hybrid_and_productive_showdown.svg", build_fig357_exp1112_1114(r1112, r1113, r1114)),
         (FIGURES_DIR / "fig358_exp1115_1117_hapax_h2_pinning_trigram_showdown_and_7sec_map.svg", build_fig358_exp1115_1117(r1115, r1116, r1117)),
+        (FIGURES_DIR / "fig359_exp1118_1120_twotier_showdown_minimal_dfa_and_multilingual_cliff.svg", build_fig359_exp1118_1120(r1118, r1119, r1120)),
     ]
     written = []
     for path, content in outputs:

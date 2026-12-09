@@ -529,7 +529,7 @@ def build_ledger() -> dict:
         })
 
     ledger = {
-        "version": "15.238.0",
+        "version": "15.239.0",
         "n_experiments_indexed": len(exp_records),
         "historical_plaintext_words_claimed": 0,
         "unsolved_decipherment_walls": UNSOLVED_DECIPHERMENT_WALLS,
