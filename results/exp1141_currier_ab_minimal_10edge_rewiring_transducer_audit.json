@@ -1,0 +1,449 @@
+{
+  "experiment": "Exp1141",
+  "title": "Currier A <-> B Minimal 10-Edge Rewiring Transducer — Bidirectional Dialect Translation & Preservation Audit",
+  "rules_CurB_to_CurA": [
+    [
+      "Edy$",
+      "ol"
+    ],
+    [
+      "edy$",
+      "ol"
+    ],
+    [
+      "Ed$",
+      "or"
+    ],
+    [
+      "ed$",
+      "or"
+    ],
+    [
+      "^qo",
+      "o"
+    ],
+    [
+      "ey$",
+      "y"
+    ],
+    [
+      "Ey$",
+      "y"
+    ],
+    [
+      "lk",
+      "ok"
+    ],
+    [
+      "Eo",
+      "Co"
+    ],
+    [
+      "lC",
+      "oC"
+    ]
+  ],
+  "rules_CurA_to_CurB": [
+    [
+      "ol$",
+      "edy"
+    ],
+    [
+      "or$",
+      "edy"
+    ],
+    [
+      "^K",
+      "k"
+    ],
+    [
+      "^T",
+      "t"
+    ],
+    [
+      "oT",
+      "ot"
+    ],
+    [
+      "dS",
+      "dC"
+    ],
+    [
+      "kS",
+      "kC"
+    ],
+    [
+      "an$",
+      "ain"
+    ],
+    [
+      "Ko",
+      "ko"
+    ],
+    [
+      "To",
+      "to"
+    ]
+  ],
+  "Q20_to_HerbalA": {
+    "by_k": {
+      "k=0": {
+        "k_rules": 0,
+        "n_translated_core_types": 332,
+        "core_jaccard_pct": 26.34,
+        "token_coverage_in_tgt_core_pct": 36.36,
+        "exact_tgt_dfa_acceptance_pct": 37.05,
+        "lexical_cosine": 0.4063,
+        "top50_spearman_r": 0.2368,
+        "boundary_bigram_jsd_bits": 0.1301,
+        "translated_min_dfa_Q": 104,
+        "translated_forb_bigram_pct": 78.93,
+        "translated_stream_h2": 2.174
+      },
+      "k=1": {
+        "k_rules": 1,
+        "n_translated_core_types": 325,
+        "core_jaccard_pct": 27.85,
+        "token_coverage_in_tgt_core_pct": 40.06,
+        "exact_tgt_dfa_acceptance_pct": 39.08,
+        "lexical_cosine": 0.4385,
+        "top50_spearman_r": 0.1786,
+        "boundary_bigram_jsd_bits": 0.1153,
+        "translated_min_dfa_Q": 103,
+        "translated_forb_bigram_pct": 78.72,
+        "translated_stream_h2": 2.206
+      },
+      "k=3": {
+        "k_rules": 3,
+        "n_translated_core_types": 327,
+        "core_jaccard_pct": 30.29,
+        "token_coverage_in_tgt_core_pct": 46.49,
+        "exact_tgt_dfa_acceptance_pct": 41.59,
+        "lexical_cosine": 0.5384,
+        "top50_spearman_r": 0.1537,
+        "boundary_bigram_jsd_bits": 0.0969,
+        "translated_min_dfa_Q": 105,
+        "translated_forb_bigram_pct": 77.89,
+        "translated_stream_h2": 2.244
+      },
+      "k=5": {
+        "k_rules": 5,
+        "n_translated_core_types": 317,
+        "core_jaccard_pct": 28.06,
+        "token_coverage_in_tgt_core_pct": 48.49,
+        "exact_tgt_dfa_acceptance_pct": 39.75,
+        "lexical_cosine": 0.4837,
+        "top50_spearman_r": 0.1185,
+        "boundary_bigram_jsd_bits": 0.1164,
+        "translated_min_dfa_Q": 104,
+        "translated_forb_bigram_pct": 76.65,
+        "translated_stream_h2": 2.24
+      },
+      "k=10": {
+        "k_rules": 10,
+        "n_translated_core_types": 296,
+        "core_jaccard_pct": 30.05,
+        "token_coverage_in_tgt_core_pct": 53.36,
+        "exact_tgt_dfa_acceptance_pct": 43.24,
+        "lexical_cosine": 0.4782,
+        "top50_spearman_r": 0.1359,
+        "boundary_bigram_jsd_bits": 0.1141,
+        "translated_min_dfa_Q": 101,
+        "translated_forb_bigram_pct": 79.02,
+        "translated_stream_h2": 2.21
+      }
+    },
+    "random_10rule_ctrl_200x": {
+      "mean_lexical_cosine": 0.3484,
+      "mean_core_jaccard_pct": 19.26,
+      "mean_jsd_bits": 0.2447,
+      "perm_p_cosine_gt_random": 0.00498,
+      "perm_p_jacc_gt_random": 0.00498,
+      "perm_p_jsd_lt_random": 0.00498
+    }
+  },
+  "HerbalA_to_Q20": {
+    "by_k": {
+      "k=0": {
+        "k_rules": 0,
+        "n_translated_core_types": 258,
+        "core_jaccard_pct": 26.34,
+        "token_coverage_in_tgt_core_pct": 47.35,
+        "exact_tgt_dfa_acceptance_pct": 47.67,
+        "lexical_cosine": 0.4063,
+        "top50_spearman_r": 0.0732,
+        "boundary_bigram_jsd_bits": 0.1301,
+        "translated_min_dfa_Q": 81,
+        "translated_forb_bigram_pct": 84.8,
+        "translated_stream_h2": 2.359
+      },
+      "k=1": {
+        "k_rules": 1,
+        "n_translated_core_types": 258,
+        "core_jaccard_pct": 26.61,
+        "token_coverage_in_tgt_core_pct": 47.46,
+        "exact_tgt_dfa_acceptance_pct": 48.06,
+        "lexical_cosine": 0.5046,
+        "top50_spearman_r": 0.2423,
+        "boundary_bigram_jsd_bits": 0.1071,
+        "translated_min_dfa_Q": 80,
+        "translated_forb_bigram_pct": 84.16,
+        "translated_stream_h2": 2.343
+      },
+      "k=3": {
+        "k_rules": 3,
+        "n_translated_core_types": 246,
+        "core_jaccard_pct": 25.65,
+        "token_coverage_in_tgt_core_pct": 49.32,
+        "exact_tgt_dfa_acceptance_pct": 47.97,
+        "lexical_cosine": 0.5318,
+        "top50_spearman_r": 0.2406,
+        "boundary_bigram_jsd_bits": 0.1087,
+        "translated_min_dfa_Q": 77,
+        "translated_forb_bigram_pct": 83.84,
+        "translated_stream_h2": 2.264
+      },
+      "k=5": {
+        "k_rules": 5,
+        "n_translated_core_types": 241,
+        "core_jaccard_pct": 26.49,
+        "token_coverage_in_tgt_core_pct": 51.17,
+        "exact_tgt_dfa_acceptance_pct": 49.79,
+        "lexical_cosine": 0.5303,
+        "top50_spearman_r": 0.2424,
+        "boundary_bigram_jsd_bits": 0.1057,
+        "translated_min_dfa_Q": 76,
+        "translated_forb_bigram_pct": 84.64,
+        "translated_stream_h2": 2.248
+      },
+      "k=10": {
+        "k_rules": 10,
+        "n_translated_core_types": 239,
+        "core_jaccard_pct": 27.46,
+        "token_coverage_in_tgt_core_pct": 51.86,
+        "exact_tgt_dfa_acceptance_pct": 51.46,
+        "lexical_cosine": 0.5298,
+        "top50_spearman_r": 0.2428,
+        "boundary_bigram_jsd_bits": 0.106,
+        "translated_min_dfa_Q": 77,
+        "translated_forb_bigram_pct": 85.12,
+        "translated_stream_h2": 2.228
+      }
+    },
+    "random_10rule_ctrl_200x": {
+      "mean_lexical_cosine": 0.3456,
+      "mean_core_jaccard_pct": 20.81,
+      "mean_jsd_bits": 0.1748,
+      "perm_p_cosine_gt_random": 0.00498,
+      "perm_p_jacc_gt_random": 0.00498,
+      "perm_p_jsd_lt_random": 0.00498
+    }
+  },
+  "SameGenre_HerbalB_to_HerbalA": {
+    "by_k": {
+      "k=0": {
+        "k_rules": 0,
+        "n_translated_core_types": 135,
+        "core_jaccard_pct": 22.81,
+        "token_coverage_in_tgt_core_pct": 40.35,
+        "exact_tgt_dfa_acceptance_pct": 54.07,
+        "lexical_cosine": 0.5259,
+        "top50_spearman_r": 0.3822,
+        "boundary_bigram_jsd_bits": 0.1114,
+        "translated_min_dfa_Q": 55,
+        "translated_forb_bigram_pct": 84.81,
+        "translated_stream_h2": 2.224
+      },
+      "k=1": {
+        "k_rules": 1,
+        "n_translated_core_types": 135,
+        "core_jaccard_pct": 25.16,
+        "token_coverage_in_tgt_core_pct": 42.46,
+        "exact_tgt_dfa_acceptance_pct": 58.52,
+        "lexical_cosine": 0.539,
+        "top50_spearman_r": 0.3493,
+        "boundary_bigram_jsd_bits": 0.1031,
+        "translated_min_dfa_Q": 55,
+        "translated_forb_bigram_pct": 85.03,
+        "translated_stream_h2": 2.236
+      },
+      "k=3": {
+        "k_rules": 3,
+        "n_translated_core_types": 127,
+        "core_jaccard_pct": 27.48,
+        "token_coverage_in_tgt_core_pct": 50.64,
+        "exact_tgt_dfa_acceptance_pct": 65.35,
+        "lexical_cosine": 0.6445,
+        "top50_spearman_r": 0.3428,
+        "boundary_bigram_jsd_bits": 0.0742,
+        "translated_min_dfa_Q": 55,
+        "translated_forb_bigram_pct": 85.26,
+        "translated_stream_h2": 2.283
+      },
+      "k=5": {
+        "k_rules": 5,
+        "n_translated_core_types": 123,
+        "core_jaccard_pct": 26.58,
+        "token_coverage_in_tgt_core_pct": 52.31,
+        "exact_tgt_dfa_acceptance_pct": 65.04,
+        "lexical_cosine": 0.5978,
+        "top50_spearman_r": 0.3155,
+        "boundary_bigram_jsd_bits": 0.095,
+        "translated_min_dfa_Q": 54,
+        "translated_forb_bigram_pct": 83.5,
+        "translated_stream_h2": 2.265
+      },
+      "k=10": {
+        "k_rules": 10,
+        "n_translated_core_types": 122,
+        "core_jaccard_pct": 25.83,
+        "token_coverage_in_tgt_core_pct": 54.13,
+        "exact_tgt_dfa_acceptance_pct": 63.93,
+        "lexical_cosine": 0.5994,
+        "top50_spearman_r": 0.3288,
+        "boundary_bigram_jsd_bits": 0.1024,
+        "translated_min_dfa_Q": 56,
+        "translated_forb_bigram_pct": 84.25,
+        "translated_stream_h2": 2.249
+      }
+    },
+    "random_10rule_ctrl_200x": {
+      "mean_lexical_cosine": 0.4991,
+      "mean_core_jaccard_pct": 18.08,
+      "mean_jsd_bits": 0.1948,
+      "perm_p_cosine_gt_random": 0.00498,
+      "perm_p_jacc_gt_random": 0.00498,
+      "perm_p_jsd_lt_random": 0.00498
+    }
+  },
+  "SameGenre_HerbalA_to_HerbalB": {
+    "by_k": {
+      "k=0": {
+        "k_rules": 0,
+        "n_translated_core_types": 258,
+        "core_jaccard_pct": 22.81,
+        "token_coverage_in_tgt_core_pct": 36.22,
+        "exact_tgt_dfa_acceptance_pct": 28.29,
+        "lexical_cosine": 0.5259,
+        "top50_spearman_r": 0.3413,
+        "boundary_bigram_jsd_bits": 0.1114,
+        "translated_min_dfa_Q": 81,
+        "translated_forb_bigram_pct": 84.8,
+        "translated_stream_h2": 2.359
+      },
+      "k=1": {
+        "k_rules": 1,
+        "n_translated_core_types": 258,
+        "core_jaccard_pct": 25.96,
+        "token_coverage_in_tgt_core_pct": 38.11,
+        "exact_tgt_dfa_acceptance_pct": 31.4,
+        "lexical_cosine": 0.6401,
+        "top50_spearman_r": 0.5674,
+        "boundary_bigram_jsd_bits": 0.0784,
+        "translated_min_dfa_Q": 80,
+        "translated_forb_bigram_pct": 84.16,
+        "translated_stream_h2": 2.343
+      },
+      "k=3": {
+        "k_rules": 3,
+        "n_translated_core_types": 246,
+        "core_jaccard_pct": 25.33,
+        "token_coverage_in_tgt_core_pct": 39.01,
+        "exact_tgt_dfa_acceptance_pct": 31.3,
+        "lexical_cosine": 0.6489,
+        "top50_spearman_r": 0.5431,
+        "boundary_bigram_jsd_bits": 0.0792,
+        "translated_min_dfa_Q": 77,
+        "translated_forb_bigram_pct": 83.84,
+        "translated_stream_h2": 2.264
+      },
+      "k=5": {
+        "k_rules": 5,
+        "n_translated_core_types": 241,
+        "core_jaccard_pct": 25.75,
+        "token_coverage_in_tgt_core_pct": 40.02,
+        "exact_tgt_dfa_acceptance_pct": 31.95,
+        "lexical_cosine": 0.648,
+        "top50_spearman_r": 0.5411,
+        "boundary_bigram_jsd_bits": 0.0775,
+        "translated_min_dfa_Q": 76,
+        "translated_forb_bigram_pct": 84.64,
+        "translated_stream_h2": 2.248
+      },
+      "k=10": {
+        "k_rules": 10,
+        "n_translated_core_types": 239,
+        "core_jaccard_pct": 25.5,
+        "token_coverage_in_tgt_core_pct": 40.32,
+        "exact_tgt_dfa_acceptance_pct": 31.8,
+        "lexical_cosine": 0.6458,
+        "top50_spearman_r": 0.5411,
+        "boundary_bigram_jsd_bits": 0.079,
+        "translated_min_dfa_Q": 77,
+        "translated_forb_bigram_pct": 85.12,
+        "translated_stream_h2": 2.228
+      }
+    },
+    "random_10rule_ctrl_200x": {
+      "mean_lexical_cosine": 0.4783,
+      "mean_core_jaccard_pct": 18.35,
+      "mean_jsd_bits": 0.1571,
+      "perm_p_cosine_gt_random": 0.00498,
+      "perm_p_jacc_gt_random": 0.00498,
+      "perm_p_jsd_lt_random": 0.00498
+    }
+  },
+  "summary": {
+    "Q20_to_HerbalA_cos_k0_to_k10": [
+      0.4063,
+      0.4782
+    ],
+    "Q20_to_HerbalA_jacc_k0_to_k10": [
+      26.34,
+      30.05
+    ],
+    "Q20_to_HerbalA_jsd_k0_to_k10": [
+      0.1301,
+      0.1141
+    ],
+    "Q20_to_HerbalA_dfa_acc_k0_to_k10": [
+      37.05,
+      43.24
+    ],
+    "Q20_to_HerbalA_perm_p_vs_rand10": 0.00498,
+    "HerbalA_to_Q20_cos_k0_to_k10": [
+      0.4063,
+      0.5298
+    ],
+    "HerbalA_to_Q20_jacc_k0_to_k10": [
+      26.34,
+      27.46
+    ],
+    "HerbalA_to_Q20_jsd_k0_to_k10": [
+      0.1301,
+      0.106
+    ],
+    "HerbalB_to_HerbalA_cos_k0_to_k10": [
+      0.5259,
+      0.5994
+    ],
+    "HerbalB_to_HerbalA_jacc_k0_to_k10": [
+      22.81,
+      25.83
+    ],
+    "HerbalB_to_HerbalA_jsd_k0_to_k10": [
+      0.1114,
+      0.1024
+    ],
+    "HerbalB_to_HerbalA_top50_r_k0_to_k10": [
+      0.3822,
+      0.3288
+    ],
+    "Q20_translated_min_dfa_Q_k0_to_k10": [
+      104,
+      101
+    ],
+    "verdict": "MINIMAL_10EDGE_TRANSDUCER_PARTIAL_ALIGNMENT"
+  },
+  "historical_plaintext_words_claimed": 0
+}

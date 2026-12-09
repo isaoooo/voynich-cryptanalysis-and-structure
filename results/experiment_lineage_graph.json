@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1138,
-  "n_edges": 1718,
+  "n_nodes": 1141,
+  "n_edges": 1723,
   "status_counts": {
     "refuted": 48,
-    "supported": 986,
+    "supported": 989,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1331,
+    "derived_from": 1336,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -38871,6 +38871,11 @@
           "exp_id": "Exp1137",
           "exp_num": 1137,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1139",
+          "exp_num": 1139,
+          "relation": "derived_from"
         }
       ]
     },
@@ -38896,7 +38901,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1139",
+          "exp_num": 1139,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1140",
+          "exp_num": 1140,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1138",
@@ -38916,6 +38932,96 @@
         {
           "exp_id": "Exp1129",
           "exp_num": 1129,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1140",
+          "exp_num": 1140,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1141",
+          "exp_num": 1141,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1139",
+      "exp_num": 1139,
+      "title": "f57v & f66r Alien Glyphs Raw 150-dpi Physical Stroke-Skeleton Cluster Audit",
+      "headline": "Exp1139 (v15.246.0): f57v & f66r Alien Glyphs ({v, x, c, g}) Raw 150-dpi Physical Stroke-Skeleton Cluster Audit — Distinct Physical Symbols vs. Scribal Allographs?",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 366",
+      "script": "src/exp1139_f57v_f66r_raw_image_physical_skeleton_alien_glyph_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1136",
+          "exp_num": 1136,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1137",
+          "exp_num": 1137,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1140",
+      "exp_num": 1140,
+      "title": "Full 3-Section Raw-Image Zero-Transcription Physical Ink Skeleton DFA & Cross-Section Rewiring",
+      "headline": "Exp1140 (v15.246.0): Full 3-Section Raw-Image Zero-Transcription Physical Ink Skeleton DFA & Cross-Section Transition Rewiring (Q20 23 Folios + Herbal A 40 Folios + Balneo Q13 19 Folios).",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 366",
+      "script": "src/exp1140_raw_image_zero_transcription_3section_83folio_rewiring.py",
+      "parents": [
+        {
+          "exp_id": "Exp1137",
+          "exp_num": 1137,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1138",
+          "exp_num": 1138,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1141",
+      "exp_num": 1141,
+      "title": "Currier A <-> B Minimal 10-Edge Rewiring Transducer — Bidirectional Dialect Translation & Preservation Audit",
+      "headline": "Exp1141 (v15.246.0): Currier A <-> B Minimal 10-Edge Rewiring Transducer — Bidirectional Dialect Translation & Lexical/Topic Preservation Audit.",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 366",
+      "script": "src/exp1141_currier_ab_minimal_10edge_rewiring_transducer_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1138",
+          "exp_num": 1138,
           "relation": "derived_from"
         }
       ],
@@ -54384,6 +54490,51 @@
       "relation": "derived_from",
       "note": "Sequential progression in F_Illustrations_and_Anchors",
       "evidence_source": "theme_chain"
+    },
+    {
+      "source": "Exp1136",
+      "target": "Exp1139",
+      "source_num": 1136,
+      "target_num": 1139,
+      "relation": "derived_from",
+      "note": "Cited in Exp1139 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1137",
+      "target": "Exp1139",
+      "source_num": 1137,
+      "target_num": 1139,
+      "relation": "derived_from",
+      "note": "Cited in Exp1139 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1137",
+      "target": "Exp1140",
+      "source_num": 1137,
+      "target_num": 1140,
+      "relation": "derived_from",
+      "note": "Cited in Exp1140 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1138",
+      "target": "Exp1140",
+      "source_num": 1138,
+      "target_num": 1140,
+      "relation": "derived_from",
+      "note": "Cited in Exp1140 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1138",
+      "target": "Exp1141",
+      "source_num": 1138,
+      "target_num": 1141,
+      "relation": "derived_from",
+      "note": "Cited in Exp1141 docstring",
+      "evidence_source": "docstring"
     }
   ]
 }

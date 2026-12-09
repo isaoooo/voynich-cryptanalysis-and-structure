@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1138,
+  "n_experiments_indexed": 1141,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31647,6 +31647,54 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Cross-Section Minimal DFA Graph-Edit Diff & State-Transition Rewiring Anatomy (Currier A vs B & Scribe 1-5)",
       "headline": "Exp1138 (v15.245.0): Cross-Section Minimal DFA Graph-Edit Diff & State-Transition Rewiring Anatomy (Currier A Herbal A vs Currier B Q20 / Balneo Q13 / Herbal B + Scribe 1-5).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1139,
+      "exp_id": "Exp1139",
+      "script": "src/exp1139_f57v_f66r_raw_image_physical_skeleton_alien_glyph_audit.py",
+      "result_json": "results/exp1139_f57v_f66r_raw_image_physical_skeleton_alien_glyph_audit.json",
+      "figure": "Fig. 366",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "f57v & f66r Alien Glyphs Raw 150-dpi Physical Stroke-Skeleton Cluster Audit",
+      "headline": "Exp1139 (v15.246.0): f57v & f66r Alien Glyphs ({v, x, c, g}) Raw 150-dpi Physical Stroke-Skeleton Cluster Audit — Distinct Physical Symbols vs. Scribal Allographs?",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1140,
+      "exp_id": "Exp1140",
+      "script": "src/exp1140_raw_image_zero_transcription_3section_83folio_rewiring.py",
+      "result_json": "results/exp1140_raw_image_zero_transcription_3section_83folio_rewiring.json",
+      "figure": "Fig. 366",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Full 3-Section Raw-Image Zero-Transcription Physical Ink Skeleton DFA & Cross-Section Rewiring",
+      "headline": "Exp1140 (v15.246.0): Full 3-Section Raw-Image Zero-Transcription Physical Ink Skeleton DFA & Cross-Section Transition Rewiring (Q20 23 Folios + Herbal A 40 Folios + Balneo Q13 19 Folios).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1141,
+      "exp_id": "Exp1141",
+      "script": "src/exp1141_currier_ab_minimal_10edge_rewiring_transducer_audit.py",
+      "result_json": "results/exp1141_currier_ab_minimal_10edge_rewiring_transducer_audit.json",
+      "figure": "Fig. 366",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Currier A <-> B Minimal 10-Edge Rewiring Transducer — Bidirectional Dialect Translation & Preservation Audit",
+      "headline": "Exp1141 (v15.246.0): Currier A <-> B Minimal 10-Edge Rewiring Transducer — Bidirectional Dialect Translation & Lexical/Topic Preservation Audit.",
       "fdr_tests": []
     }
   ]

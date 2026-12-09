@@ -1,0 +1,216 @@
+{
+  "experiment": "Exp1139",
+  "title": "f57v & f66r Alien Glyphs Raw 150-dpi Physical Stroke-Skeleton Cluster Audit",
+  "reference_Q20_Odd_6pages": {
+    "n_components": 10995,
+    "rotinv_6d_maha_p95": 4.1064,
+    "rotinv_6d_nn_p95": 1.4747,
+    "full_10d_maha_p95": 4.8475,
+    "full_10d_nn_p95": 2.3924
+  },
+  "rotinv_6d_scores": {
+    "Q20_BlindEven_Ctrl": {
+      "n_components": 10820,
+      "mean_mahalanobis": 2.318,
+      "median_mahalanobis": 2.0319,
+      "maha_gt_p95_pct": 6.33,
+      "maha_gt_p99_pct": 1.65,
+      "mean_nn_cluster_dist": 0.7511,
+      "nn_gt_p95_pct": 6.52,
+      "nn_gt_p99_pct": 1.77,
+      "mean_skel_len_norm": 1.801,
+      "mean_endpoints": 1.941,
+      "mean_junctions": 13.064,
+      "mean_holes": 0.829,
+      "pct_with_hole": 56.18,
+      "pct_with_junction": 89.49
+    },
+    "f57v_All4Rings": {
+      "n_components": 591,
+      "mean_mahalanobis": 2.585,
+      "median_mahalanobis": 2.3022,
+      "maha_gt_p95_pct": 9.31,
+      "maha_gt_p99_pct": 1.35,
+      "mean_nn_cluster_dist": 0.9001,
+      "nn_gt_p95_pct": 14.04,
+      "nn_gt_p99_pct": 2.54,
+      "mean_skel_len_norm": 1.301,
+      "mean_endpoints": 2.0,
+      "mean_junctions": 9.377,
+      "mean_holes": 0.316,
+      "pct_with_hole": 24.87,
+      "pct_with_junction": 83.76
+    },
+    "f57v_Ring3_KeyAnnulus": {
+      "n_components": 149,
+      "mean_mahalanobis": 2.7811,
+      "median_mahalanobis": 2.5152,
+      "maha_gt_p95_pct": 10.07,
+      "maha_gt_p99_pct": 2.01,
+      "mean_nn_cluster_dist": 0.9971,
+      "nn_gt_p95_pct": 17.45,
+      "nn_gt_p99_pct": 2.68,
+      "mean_skel_len_norm": 1.54,
+      "mean_endpoints": 2.121,
+      "mean_junctions": 11.289,
+      "mean_holes": 0.356,
+      "pct_with_hole": 24.83,
+      "pct_with_junction": 86.58
+    },
+    "f66r_LeftMargin_KeyCol": {
+      "n_components": 62,
+      "mean_mahalanobis": 2.2474,
+      "median_mahalanobis": 1.9346,
+      "maha_gt_p95_pct": 8.06,
+      "maha_gt_p99_pct": 0.0,
+      "mean_nn_cluster_dist": 0.7186,
+      "nn_gt_p95_pct": 6.45,
+      "nn_gt_p99_pct": 0.0,
+      "mean_skel_len_norm": 1.522,
+      "mean_endpoints": 2.0,
+      "mean_junctions": 9.5,
+      "mean_holes": 0.484,
+      "pct_with_hole": 38.71,
+      "pct_with_junction": 85.48
+    },
+    "f66r_SamePage_Prose": {
+      "n_components": 1341,
+      "mean_mahalanobis": 2.13,
+      "median_mahalanobis": 1.8749,
+      "maha_gt_p95_pct": 4.7,
+      "maha_gt_p99_pct": 0.75,
+      "mean_nn_cluster_dist": 0.6896,
+      "nn_gt_p95_pct": 4.77,
+      "nn_gt_p99_pct": 0.82,
+      "mean_skel_len_norm": 1.376,
+      "mean_endpoints": 1.974,
+      "mean_junctions": 8.946,
+      "mean_holes": 0.499,
+      "pct_with_hole": 37.51,
+      "pct_with_junction": 83.67
+    }
+  },
+  "full_10d_scores": {
+    "Q20_BlindEven_Ctrl": {
+      "n_components": 10820,
+      "mean_mahalanobis": 2.9116,
+      "median_mahalanobis": 2.5927,
+      "maha_gt_p95_pct": 6.67,
+      "maha_gt_p99_pct": 1.89,
+      "mean_nn_cluster_dist": 1.3735,
+      "nn_gt_p95_pct": 7.31,
+      "nn_gt_p99_pct": 2.14,
+      "mean_skel_len_norm": 1.801,
+      "mean_endpoints": 1.941,
+      "mean_junctions": 13.064,
+      "mean_holes": 0.829,
+      "pct_with_hole": 56.18,
+      "pct_with_junction": 89.49
+    },
+    "f66r_LeftMargin_KeyCol": {
+      "n_components": 62,
+      "mean_mahalanobis": 2.5885,
+      "median_mahalanobis": 2.335,
+      "maha_gt_p95_pct": 3.23,
+      "maha_gt_p99_pct": 1.61,
+      "mean_nn_cluster_dist": 1.3869,
+      "nn_gt_p95_pct": 8.06,
+      "nn_gt_p99_pct": 1.61,
+      "mean_skel_len_norm": 1.522,
+      "mean_endpoints": 2.0,
+      "mean_junctions": 9.5,
+      "mean_holes": 0.484,
+      "pct_with_hole": 38.71,
+      "pct_with_junction": 85.48
+    },
+    "f66r_SamePage_Prose": {
+      "n_components": 1341,
+      "mean_mahalanobis": 2.6083,
+      "median_mahalanobis": 2.3823,
+      "maha_gt_p95_pct": 3.06,
+      "maha_gt_p99_pct": 0.37,
+      "mean_nn_cluster_dist": 1.3819,
+      "nn_gt_p95_pct": 5.82,
+      "nn_gt_p99_pct": 0.45,
+      "mean_skel_len_norm": 1.376,
+      "mean_endpoints": 1.974,
+      "mean_junctions": 8.946,
+      "mean_holes": 0.499,
+      "pct_with_hole": 37.51,
+      "pct_with_junction": 83.67
+    }
+  },
+  "rotinv_6d_tests": {
+    "f57v_All4Rings_vs_Q20Even_maha": {
+      "mean_diff_target_minus_ctrl": 0.267,
+      "mw_p_greater": 3.817547245448843e-11,
+      "perm_5000x_z": 5.307,
+      "perm_5000x_p": 0.0002
+    },
+    "f57v_All4Rings_vs_Q20Even_nn": {
+      "mean_diff_target_minus_ctrl": 0.149,
+      "mw_p_greater": 1.159718765733357e-15,
+      "perm_5000x_z": 6.909,
+      "perm_5000x_p": 0.0002
+    },
+    "f57v_Ring3_vs_Q20Even_maha": {
+      "mean_diff_target_minus_ctrl": 0.4631,
+      "mw_p_greater": 4.876238851131328e-09,
+      "perm_5000x_z": 4.639,
+      "perm_5000x_p": 0.0002
+    },
+    "f57v_Ring3_vs_Q20Even_nn": {
+      "mean_diff_target_minus_ctrl": 0.2459,
+      "mw_p_greater": 1.6483120077984502e-12,
+      "perm_5000x_z": 5.746,
+      "perm_5000x_p": 0.0004
+    },
+    "f66r_KeyCol_vs_f66r_Prose_maha": {
+      "mean_diff_target_minus_ctrl": 0.1174,
+      "mw_p_greater": 0.21838032215000408,
+      "perm_5000x_z": 0.929,
+      "perm_5000x_p": 0.178764
+    },
+    "f66r_KeyCol_vs_f66r_Prose_nn": {
+      "mean_diff_target_minus_ctrl": 0.029,
+      "mw_p_greater": 0.13631696062752652,
+      "perm_5000x_z": 0.549,
+      "perm_5000x_p": 0.279744
+    }
+  },
+  "full_10d_tests": {
+    "f66r_KeyCol_vs_f66r_Prose_10D_maha": {
+      "mean_diff_target_minus_ctrl": -0.0198,
+      "mw_p_greater": 0.6687740218170588,
+      "perm_5000x_z": -0.182,
+      "perm_5000x_p": 0.557289
+    },
+    "f66r_KeyCol_vs_f66r_Prose_10D_nn": {
+      "mean_diff_target_minus_ctrl": 0.005,
+      "mw_p_greater": 0.5406688637856625,
+      "perm_5000x_z": 0.074,
+      "perm_5000x_p": 0.468706
+    }
+  },
+  "summary": {
+    "q20_odd_ref_n": 10995,
+    "q20_even_ctrl_6d_nn": 0.7511,
+    "q20_even_ctrl_6d_nn_p95_pct": 6.52,
+    "f57v_allrings_n": 591,
+    "f57v_allrings_6d_nn": 0.9001,
+    "f57v_allrings_6d_nn_p95_pct": 14.04,
+    "f57v_allrings_vs_q20even_nn_z": 6.909,
+    "f57v_allrings_vs_q20even_nn_p": 0.0002,
+    "f57v_ring3_n": 149,
+    "f57v_ring3_6d_nn": 0.9971,
+    "f57v_ring3_vs_q20even_nn_z": 5.746,
+    "f57v_ring3_vs_q20even_nn_p": 0.0004,
+    "f66r_key_n": 62,
+    "f66r_key_10d_nn": 1.3869,
+    "f66r_prose_10d_nn": 1.3819,
+    "f66r_key_vs_prose_10d_nn_z": 0.074,
+    "f66r_key_vs_prose_10d_nn_p": 0.468706,
+    "verdict": "F57V_RINGS_PHYSICALLY_DISTINCT_WHILE_F66R_KEY_IS_PROSE_ALLOGRAPH"
+  },
+  "historical_plaintext_words_claimed": 0
+}
