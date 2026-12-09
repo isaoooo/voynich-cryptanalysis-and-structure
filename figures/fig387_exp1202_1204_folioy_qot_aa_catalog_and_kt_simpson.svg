@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 440" width="1040" height="440" role="img" aria-label="Fig. 387 — Cross-Codex folio_y qot/ot Drop (Exp1202), Immediate A-A Repeat Audit (Exp1203) &amp; Simpson-Controlled k-&gt;t (Exp1204)">
+  <title>Fig. 387 — Cross-Codex folio_y qot/ot Drop (Exp1202), Immediate A-A Repeat Audit (Exp1203) &amp; Simpson-Controlled k-&gt;t (Exp1204)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="1038" height="438" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="24" y="32" class="title">Fig. 387 — Cross-Codex folio_y qot/ot Drop (Exp1202), A-A Repeat Audit (Exp1203) &amp; Simpson-Controlled k-&gt;t (Exp1204)</text>
+  <text x="24" y="50" class="note">Zero synthetic expansion: qot/ot folio_y drop spans Q20/Q13/Herbal_A; A-A is real (low comma, high IT2a-n); k-&gt;t survives Folio/Para shuffle.</text>
+  <rect x="20" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="34" y="86" class="subtitle">A. Exp1202: Cross-Codex folio_y Drift</text>
+  <text x="34" y="102" class="axis" style="font-size:9.3px">Body-only qot+ot vs folio_y Spearman r (BH-FDR)</text>
+  <line x1="196.0" y1="112" x2="196.0" y2="278" stroke="#94a3b8" stroke-dasharray="2,2"/>
+  <text x="34" y="129" class="axis" style="font-size:8.9px">Stars Q20</text>
+  <rect x="134.6" y="118" width="61.4" height="13" rx="2" fill="#dc2626"/>
+  <text x="201.0" y="128" class="axis" style="font-size:8.4px">-0.143 (q=1.8e-5*)</text>
+  <text x="34" y="155" class="axis" style="font-size:8.9px">Balneo Q13</text>
+  <rect x="143.5" y="144" width="52.5" height="13" rx="2" fill="#ea580c"/>
+  <text x="201.0" y="154" class="axis" style="font-size:8.4px">-0.122 (q=0.0034*)</text>
+  <text x="34" y="181" class="axis" style="font-size:8.9px">Herbal A</text>
+  <rect x="156.7" y="170" width="39.3" height="13" rx="2" fill="#d97706"/>
+  <text x="201.0" y="180" class="axis" style="font-size:8.4px">-0.091 (q=0.0043*)</text>
+  <text x="34" y="207" class="axis" style="font-size:8.9px">Herbal B</text>
+  <rect x="179.6" y="196" width="16.4" height="13" rx="2" fill="#94a3b8"/>
+  <text x="201.0" y="206" class="axis" style="font-size:8.4px">-0.038 (NS)</text>
+  <text x="34" y="233" class="axis" style="font-size:8.9px">Pharma A</text>
+  <rect x="181.0" y="222" width="15.0" height="13" rx="2" fill="#94a3b8"/>
+  <text x="201.0" y="232" class="axis" style="font-size:8.4px">-0.035 (NS)</text>
+  <text x="34" y="259" class="axis" style="font-size:8.9px">TxtPhar B</text>
+  <rect x="196.0" y="248" width="40.2" height="13" rx="2" fill="#64748b"/>
+  <text x="241.2" y="258" class="axis" style="font-size:8.4px">+0.094 (NS)</text>
+  <line x1="34" y1="286" x2="328" y2="286" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="34" y="304" class="axis" style="font-size:9.1px;font-weight:700">Stars Q20 Universality &amp; Controls:</text>
+  <text x="34" y="322" class="axis" style="font-size:8.8px;fill:#0f766e">Per-folio: 18/23 (78.3%) neg, med -0.144 (p=9.8e-4)</text>
+  <text x="34" y="339" class="axis" style="font-size:8.8px">Recto r=-0.125 vs Verso r=-0.163 (MW p=0.60 NS)</text>
+  <text x="34" y="356" class="axis" style="font-size:8.8px">Excl top 20% folio_y: r=-0.072 (p=0.036)</text>
+  <text x="34" y="373" class="axis" style="font-size:8.8px">Within-para r=-0.157 (3e-7); Herbal_A 60.3% neg</text>
+  <text x="34" y="392" class="axis" style="font-size:8.8px;font-weight:700">Codex-wide vertical drift (H1/H2/H3 shared).</text>
+  <rect x="358" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="372" y="86" class="subtitle">B. Exp1203: Immediate A-A vs 15c Latin</text>
+  <text x="372" y="102" class="axis" style="font-size:9.3px">Lag=1 exact repeat rate (/1k adjacent pairs)</text>
+  <text x="372" y="125" class="axis" style="font-size:8.7px">Balneo Q13</text>
+  <rect x="444" y="114" width="130.7" height="12" rx="2" fill="#2563eb"/>
+  <text x="580.7" y="124" class="axis" style="font-size:8.3px">12.13/1k (z=-1.2)</text>
+  <text x="372" y="148" class="axis" style="font-size:8.7px">Herbal A</text>
+  <rect x="444" y="137" width="118.0" height="12" rx="2" fill="#3b82f6"/>
+  <text x="568.0" y="147" class="axis" style="font-size:8.3px">10.95/1k (z=+1.0)</text>
+  <text x="372" y="171" class="axis" style="font-size:8.7px">ZL==IT</text>
+  <rect x="444" y="160" width="111.6" height="12" rx="2" fill="#0d9488"/>
+  <text x="561.6" y="170" class="axis" style="font-size:8.3px">10.36/1k (z=+0.4)</text>
+  <text x="372" y="194" class="axis" style="font-size:8.7px">MS408 All</text>
+  <rect x="444" y="183" width="104.5" height="12" rx="2" fill="#1d4ed8"/>
+  <text x="554.5" y="193" class="axis" style="font-size:8.3px">9.70/1k (z=+0.3)</text>
+  <text x="372" y="217" class="axis" style="font-size:8.7px">Stars Q20</text>
+  <rect x="444" y="206" width="92.8" height="12" rx="2" fill="#60a5fa"/>
+  <text x="542.8" y="216" class="axis" style="font-size:8.3px">8.62/1k (z=+1.8)</text>
+  <text x="372" y="240" class="axis" style="font-size:8.7px">CREMMA 15c</text>
+  <rect x="444" y="229" width="9.7" height="12" rx="2" fill="#dc2626"/>
+  <text x="459.7" y="239" class="axis" style="font-size:8.3px">0.90/1k (z=-14.1)</text>
+  <text x="372" y="263" class="axis" style="font-size:8.7px">Alphita 15c</text>
+  <rect x="444" y="252" width="9.6" height="12" rx="2" fill="#b91c1c"/>
+  <text x="459.6" y="262" class="axis" style="font-size:8.3px">0.89/1k (z=-14.7)</text>
+  <line x1="372" y1="282" x2="666" y2="282" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="372" y="300" class="axis" style="font-size:9.1px;font-weight:700">Artifact Controls Reverse Error Hypothesis:</text>
+  <text x="372" y="318" class="axis" style="font-size:8.8px;fill:#0f766e">IVTFF comma: A-A 3.41% vs A-B 8.10% (p=0.0017)</text>
+  <text x="372" y="335" class="axis" style="font-size:8.8px;fill:#0f766e">IT2a-n agree: A-A 87.3% vs A-B 78.7% (p=2.3e-4)</text>
+  <text x="372" y="352" class="axis" style="font-size:8.8px">Strict non-comma rate rises to 10.19/1k (n=283)</text>
+  <text x="372" y="369" class="axis" style="font-size:8.8px">Interior 85.3% (bg 73.0%); W0 depleted (OR=0.37)</text>
+  <text x="372" y="388" class="axis" style="font-size:8.8px;font-weight:700">293 A-A across 110 types; ~11x above 15c Latin.</text>
+  <rect x="696" y="64" width="324" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="710" y="86" class="subtitle">C. Exp1204: Simpson Control &amp; R1 LOO</text>
+  <text x="710" y="102" class="axis" style="font-size:9.3px">Residual k-&gt;t (+pp) under hierarchical shuffles</text>
+  <text x="710" y="125" class="axis" style="font-size:8.5px">Full Global</text>
+  <rect x="782" y="114" width="74.5" height="12" rx="2" fill="#2563eb"/>
+  <text x="861.5" y="124" class="axis" style="font-size:8.1px">+1.62pp (z=+4.1 m99.7%)</text>
+  <text x="710" y="148" class="axis" style="font-size:8.5px">Full SecLi</text>
+  <rect x="782" y="137" width="61.2" height="12" rx="2" fill="#3b82f6"/>
+  <text x="848.2" y="147" class="axis" style="font-size:8.1px">+1.33pp (z=+3.4 m99.1%)</text>
+  <text x="710" y="171" class="axis" style="font-size:8.5px">Full Fol5B</text>
+  <rect x="782" y="160" width="65.3" height="12" rx="2" fill="#0d9488"/>
+  <text x="852.3" y="170" class="axis" style="font-size:8.1px">+1.42pp (z=+3.4 m100%)</text>
+  <text x="710" y="194" class="axis" style="font-size:8.5px">Full Para3B</text>
+  <rect x="782" y="183" width="81.0" height="12" rx="2" fill="#0f766e"/>
+  <text x="868.0" y="193" class="axis" style="font-size:8.1px">+1.76pp (z=+3.8 m99.9%)</text>
+  <text x="710" y="217" class="axis" style="font-size:8.5px">Full FolLi*</text>
+  <rect x="782" y="206" width="29.4" height="12" rx="2" fill="#94a3b8"/>
+  <text x="816.4" y="216" class="axis" style="font-size:8.1px">+0.64pp (z=+1.9 m87.6%)</text>
+  <text x="710" y="240" class="axis" style="font-size:8.5px">CurB Para3B</text>
+  <rect x="782" y="229" width="87.4" height="12" rx="2" fill="#7c3aed"/>
+  <text x="874.4" y="239" class="axis" style="font-size:8.1px">+1.90pp (z=+3.7 m99.9%)</text>
+  <text x="710" y="263" class="axis" style="font-size:8.5px">ZL==IT Par3</text>
+  <rect x="782" y="252" width="100.7" height="12" rx="2" fill="#6d28d9"/>
+  <text x="887.7" y="262" class="axis" style="font-size:8.1px">+2.19pp (z=+3.0 m99.6%)</text>
+  <line x1="710" y1="282" x2="1006" y2="282" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="710" y="300" class="axis" style="font-size:9.1px;font-weight:700">R1 Prefix-Pair LOO (Diffuse, Currier B):</text>
+  <text x="710" y="318" class="axis" style="font-size:8.7px">Top excess: qok-&gt;ot (+23.4), ok-&gt;ot (+19.7)</text>
+  <text x="710" y="335" class="axis" style="font-size:8.7px">Drop Top-1: +1.48pp (Glob) / +1.43pp (Fol5)</text>
+  <text x="710" y="352" class="axis" style="font-size:8.7px;fill:#0f766e">Drop Top-3: +1.07pp (Glob) / +1.25pp (Fol5)</text>
+  <text x="710" y="369" class="axis" style="font-size:8.7px">Currier A all-lags NS (+1.12pp, z=+1.15)</text>
+  <text x="710" y="388" class="axis" style="font-size:8.7px;font-weight:700">Genuine local B coupling (not Simpson).</text>
+  <text x="24" y="428" class="note">Sources: results/exp1202_*.json, exp1203_*.json, exp1204_*.json (v15.267.0). *Folio_Exact_Li freezes 12.4% of tokens in small strata.</text>
+</svg>

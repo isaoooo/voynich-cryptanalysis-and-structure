@@ -1217,6 +1217,9 @@ from exp1198_long_currierB_paragraph_progression_drift_burst_kt_and_ttr import r
 from exp1199_kt_same_line_marginal_position_control_and_150dpi_x_matched_ink import run_exp1199
 from exp1200_aba_internal_morphology_and_repeat_lag_curve_vs_15c_latin import run_exp1200
 from exp1201_stars_q20_h3_vertical_kt_drift_and_all18_r1_progression import run_exp1201
+from exp1202_stars_q20_h3_folio_y_qot_ot_drop_recto_verso_and_cross_section import run_exp1202
+from exp1203_ms408_lag1_immediate_repeat_aa_catalog_position_comma_it2an_vs_latin import run_exp1203
+from exp1204_kt_residual_coupling_simpson_stratified_shuffle_and_r1_pair_decomposition import run_exp1204
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2445,6 +2448,9 @@ def main():
     r1199 = run_exp1199()
     r1200 = run_exp1200()
     r1201 = run_exp1201()
+    r1202 = run_exp1202()
+    r1203 = run_exp1203()
+    r1204 = run_exp1204()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3901,6 +3907,12 @@ def main():
             "exp1200_cremma_lag1_z": r1200["part2_repeat_lag_curves_vs_15c_latin"]["CREMMA_15c_Physical_Lines"]["lag1"]["within_line_z"],
             "exp1201_stars_q20_t_rate_r": r1201["part1_2_body_only_progression"]["Stars_Q20_Long_ExclP0"]["core_kt_rates"]["t_word_per100"]["spearman_r"],
             "exp1201_stars_q20_partial_yrel_p": r1201["part1_2_body_only_progression"]["Stars_Q20_Long_ExclP0"]["partial_yrel_controlling_folio_y"]["partial_p"],
+            "exp1202_stars_q20_body_qot_ot_r": r1202["part1_stars_q20_h3_overall_and_recto_verso"]["Stars_Q20_BodyOnly"]["qot_ot_per100"]["spearman_r"],
+            "exp1202_herbal_a_qot_ot_fdr_q": r1202["part3_cross_section_folio_y_comparison"]["Herbal_A"]["qot_ot_per100"]["spearman_q_fdr"],
+            "exp1203_aa_strict_noncomma_rate_1k": r1203["part2_artifact_controls"]["comma_boundary_audit"]["strict_noncomma_certain_dot_aa_rate_per_1k"],
+            "exp1203_aa_it2an_agree_pct": r1203["part2_artifact_controls"]["it2an_agreement_audit"]["aa_it_exact_pair_match_pct"],
+            "exp1204_para_relpos3_res_z": r1204["part1_hierarchical_simpson_control"]["Full_Prose"]["Para_RelPos3Bin"]["all_lags"]["residual_z"],
+            "exp1204_loo_drop_top3_folio5_pp": r1204["part2_r1_pair_decomposition"]["leave_one_out_sensitivity"]["drop_top3_r1_pairs"]["res_vs_folio5_pp"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

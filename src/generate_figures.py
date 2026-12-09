@@ -33529,6 +33529,121 @@ def build_fig386_exp1199_1201(r1199: dict, r1200: dict, r1201: dict) -> str:
     lines.append('</svg>')
     return "\n".join(lines) + "\n"
 
+
+def build_fig387_exp1202_1204(r1202: dict, r1203: dict, r1204: dict) -> str:
+    w, h = 1040, 440
+    lines = _svg_header(
+        w,
+        h,
+        "Fig. 387 — Cross-Codex folio_y qot/ot Drop (Exp1202), Immediate A-A Repeat Audit (Exp1203) & Simpson-Controlled k->t (Exp1204)",
+    )
+    lines.append('  <text x="24" y="32" class="title">Fig. 387 — Cross-Codex folio_y qot/ot Drop (Exp1202), A-A Repeat Audit (Exp1203) &amp; Simpson-Controlled k-&gt;t (Exp1204)</text>')
+    lines.append('  <text x="24" y="50" class="note">Zero synthetic expansion: qot/ot folio_y drop spans Q20/Q13/Herbal_A; A-A is real (low comma, high IT2a-n); k-&gt;t survives Folio/Para shuffle.</text>')
+
+    # Panel A: Exp1202 Cross-Section folio_y qot+ot Spearman r & Q20 universality
+    lines.append('  <rect x="20" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="34" y="86" class="subtitle">A. Exp1202: Cross-Codex folio_y Drift</text>')
+    lines.append('  <text x="34" y="102" class="axis" style="font-size:9.3px">Body-only qot+ot vs folio_y Spearman r (BH-FDR)</text>')
+
+    p3 = r1202["part3_cross_section_folio_y_comparison"]
+    sec_rows = [
+        ("Stars Q20", p3["Stars_Q20"]["qot_ot_per100"]["spearman_r"], "q=1.8e-5*", "#dc2626"),
+        ("Balneo Q13", p3["Balneo_Q13"]["qot_ot_per100"]["spearman_r"], "q=0.0034*", "#ea580c"),
+        ("Herbal A", p3["Herbal_A"]["qot_ot_per100"]["spearman_r"], "q=0.0043*", "#d97706"),
+        ("Herbal B", p3["Herbal_B"]["qot_ot_per100"]["spearman_r"], "NS", "#94a3b8"),
+        ("Pharma A", p3["Pharma_A"]["qot_ot_per100"]["spearman_r"], "NS", "#94a3b8"),
+        ("TxtPhar B", p3["Text_Pharma_B"]["qot_ot_per100"]["spearman_r"], "NS", "#64748b"),
+    ]
+    zero_x = 196.0
+    scale_r = 430.0
+    lines.append(f'  <line x1="{zero_x:.1f}" y1="112" x2="{zero_x:.1f}" y2="278" stroke="#94a3b8" stroke-dasharray="2,2"/>')
+    y0 = 118
+    for lbl, rval, qtag, col in sec_rows:
+        bw = abs(rval) * scale_r
+        bx = zero_x - bw if rval < 0 else zero_x
+        lines.append(f'  <text x="34" y="{y0+11}" class="axis" style="font-size:8.9px">{lbl}</text>')
+        lines.append(f'  <rect x="{bx:.1f}" y="{y0}" width="{max(2.0, bw):.1f}" height="13" rx="2" fill="{col}"/>')
+        tx = zero_x + 5 if rval < 0 else zero_x + bw + 5
+        lines.append(f'  <text x="{tx:.1f}" y="{y0+10}" class="axis" style="font-size:8.4px">{rval:+.3f} ({qtag})</text>')
+        y0 += 26
+
+    lines.append('  <line x1="34" y1="286" x2="328" y2="286" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="34" y="304" class="axis" style="font-size:9.1px;font-weight:700">Stars Q20 Universality &amp; Controls:</text>')
+    lines.append('  <text x="34" y="322" class="axis" style="font-size:8.8px;fill:#0f766e">Per-folio: 18/23 (78.3%) neg, med -0.144 (p=9.8e-4)</text>')
+    lines.append('  <text x="34" y="339" class="axis" style="font-size:8.8px">Recto r=-0.125 vs Verso r=-0.163 (MW p=0.60 NS)</text>')
+    lines.append('  <text x="34" y="356" class="axis" style="font-size:8.8px">Excl top 20% folio_y: r=-0.072 (p=0.036)</text>')
+    lines.append('  <text x="34" y="373" class="axis" style="font-size:8.8px">Within-para r=-0.157 (3e-7); Herbal_A 60.3% neg</text>')
+    lines.append('  <text x="34" y="392" class="axis" style="font-size:8.8px;font-weight:700">Codex-wide vertical drift (H1/H2/H3 shared).</text>')
+
+    # Panel B: Exp1203 Immediate A-A Repeat Artifact Controls & MS408 vs 15c Latin
+    lines.append('  <rect x="358" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="372" y="86" class="subtitle">B. Exp1203: Immediate A-A vs 15c Latin</text>')
+    lines.append('  <text x="372" y="102" class="axis" style="font-size:9.3px">Lag=1 exact repeat rate (/1k adjacent pairs)</text>')
+
+    p3b = r1203["part3B_stratified_lag1_vs_15c_latin"]
+    aa_rows = [
+        ("Balneo Q13", p3b["Sec_Balneo_Q13"]["rate_per_1k"], "z=-1.2", "#2563eb"),
+        ("Herbal A", p3b["Sec_Herbal_A"]["rate_per_1k"], "z=+1.0", "#3b82f6"),
+        ("ZL==IT", p3b["ZL_IT_Unanimous"]["rate_per_1k"], "z=+0.4", "#0d9488"),
+        ("MS408 All", p3b["MS408_Full_Prose"]["rate_per_1k"], "z=+0.3", "#1d4ed8"),
+        ("Stars Q20", p3b["Sec_Stars_Q20"]["rate_per_1k"], "z=+1.8", "#60a5fa"),
+        ("CREMMA 15c", p3b["CREMMA_15c_Physical_Lines"]["rate_per_1k"], "z=-14.1", "#dc2626"),
+        ("Alphita 15c", p3b["Alphita_15c_Physical_Lines"]["rate_per_1k"], "z=-14.7", "#b91c1c"),
+    ]
+    y0 = 114
+    for lbl, rate, ztag, col in aa_rows:
+        bw = max(3.0, (rate / 13.0) * 140.0)
+        lines.append(f'  <text x="372" y="{y0+11}" class="axis" style="font-size:8.7px">{lbl}</text>')
+        lines.append(f'  <rect x="444" y="{y0}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{450+bw:.1f}" y="{y0+10}" class="axis" style="font-size:8.3px">{rate:.2f}/1k ({ztag})</text>')
+        y0 += 23
+
+    lines.append('  <line x1="372" y1="282" x2="666" y2="282" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="372" y="300" class="axis" style="font-size:9.1px;font-weight:700">Artifact Controls Reverse Error Hypothesis:</text>')
+    lines.append('  <text x="372" y="318" class="axis" style="font-size:8.8px;fill:#0f766e">IVTFF comma: A-A 3.41% vs A-B 8.10% (p=0.0017)</text>')
+    lines.append('  <text x="372" y="335" class="axis" style="font-size:8.8px;fill:#0f766e">IT2a-n agree: A-A 87.3% vs A-B 78.7% (p=2.3e-4)</text>')
+    lines.append('  <text x="372" y="352" class="axis" style="font-size:8.8px">Strict non-comma rate rises to 10.19/1k (n=283)</text>')
+    lines.append('  <text x="372" y="369" class="axis" style="font-size:8.8px">Interior 85.3% (bg 73.0%); W0 depleted (OR=0.37)</text>')
+    lines.append('  <text x="372" y="388" class="axis" style="font-size:8.8px;font-weight:700">293 A-A across 110 types; ~11x above 15c Latin.</text>')
+
+    # Panel C: Exp1204 Simpson-Controlled Stratified Shuffle Ladder & R1 LOO
+    lines.append('  <rect x="696" y="64" width="324" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="710" y="86" class="subtitle">C. Exp1204: Simpson Control &amp; R1 LOO</text>')
+    lines.append('  <text x="710" y="102" class="axis" style="font-size:9.3px">Residual k-&gt;t (+pp) under hierarchical shuffles</text>')
+
+    fp = r1204["part1_hierarchical_simpson_control"]["Full_Prose"]
+    cb = r1204["part1_hierarchical_simpson_control"]["Currier_B"]
+    zi = r1204["part1_hierarchical_simpson_control"]["ZL_IT_Unanimous"]
+    sh_rows = [
+        ("Full Global", fp["Global_Li"]["all_lags"]["residual_pp"], "z=+4.1 m99.7%", "#2563eb"),
+        ("Full SecLi", fp["Section_Li"]["all_lags"]["residual_pp"], "z=+3.4 m99.1%", "#3b82f6"),
+        ("Full Fol5B", fp["Folio_RelPos5Bin"]["all_lags"]["residual_pp"], "z=+3.4 m100%", "#0d9488"),
+        ("Full Para3B", fp["Para_RelPos3Bin"]["all_lags"]["residual_pp"], "z=+3.8 m99.9%", "#0f766e"),
+        ("Full FolLi*", fp["Folio_Exact_Li"]["all_lags"]["residual_pp"], "z=+1.9 m87.6%", "#94a3b8"),
+        ("CurB Para3B", cb["Para_RelPos3Bin"]["all_lags"]["residual_pp"], "z=+3.7 m99.9%", "#7c3aed"),
+        ("ZL==IT Par3", zi["Para_RelPos3Bin"]["all_lags"]["residual_pp"], "z=+3.0 m99.6%", "#6d28d9"),
+    ]
+    y0 = 114
+    for lbl, rpp, tag, col in sh_rows:
+        bw = max(3.0, (rpp / 2.5) * 115.0)
+        lines.append(f'  <text x="710" y="{y0+11}" class="axis" style="font-size:8.5px">{lbl}</text>')
+        lines.append(f'  <rect x="782" y="{y0}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        lines.append(f'  <text x="{787+bw:.1f}" y="{y0+10}" class="axis" style="font-size:8.1px">+{rpp:.2f}pp ({tag})</text>')
+        y0 += 23
+
+    lines.append('  <line x1="710" y1="282" x2="1006" y2="282" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="710" y="300" class="axis" style="font-size:9.1px;font-weight:700">R1 Prefix-Pair LOO (Diffuse, Currier B):</text>')
+    lines.append('  <text x="710" y="318" class="axis" style="font-size:8.7px">Top excess: qok-&gt;ot (+23.4), ok-&gt;ot (+19.7)</text>')
+    lines.append('  <text x="710" y="335" class="axis" style="font-size:8.7px">Drop Top-1: +1.48pp (Glob) / +1.43pp (Fol5)</text>')
+    lines.append('  <text x="710" y="352" class="axis" style="font-size:8.7px;fill:#0f766e">Drop Top-3: +1.07pp (Glob) / +1.25pp (Fol5)</text>')
+    lines.append('  <text x="710" y="369" class="axis" style="font-size:8.7px">Currier A all-lags NS (+1.12pp, z=+1.15)</text>')
+    lines.append('  <text x="710" y="388" class="axis" style="font-size:8.7px;font-weight:700">Genuine local B coupling (not Simpson).</text>')
+
+    lines.append('  <text x="24" y="428" class="note">Sources: results/exp1202_*.json, exp1203_*.json, exp1204_*.json (v15.267.0). *Folio_Exact_Li freezes 12.4% of tokens in small strata.</text>')
+    lines.append('</svg>')
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -34719,6 +34834,9 @@ def generate_figures() -> list[Path]:
     r1199 = json.loads((RESULTS_DIR / "exp1199_kt_same_line_marginal_position_control_and_150dpi_x_matched_ink.json").read_text(encoding="utf-8"))
     r1200 = json.loads((RESULTS_DIR / "exp1200_aba_internal_morphology_and_repeat_lag_curve_vs_15c_latin.json").read_text(encoding="utf-8"))
     r1201 = json.loads((RESULTS_DIR / "exp1201_stars_q20_h3_vertical_kt_drift_and_all18_r1_progression.json").read_text(encoding="utf-8"))
+    r1202 = json.loads((RESULTS_DIR / "exp1202_stars_q20_h3_folio_y_qot_ot_drop_recto_verso_and_cross_section.json").read_text(encoding="utf-8"))
+    r1203 = json.loads((RESULTS_DIR / "exp1203_ms408_lag1_immediate_repeat_aa_catalog_position_comma_it2an_vs_latin.json").read_text(encoding="utf-8"))
+    r1204 = json.loads((RESULTS_DIR / "exp1204_kt_residual_coupling_simpson_stratified_shuffle_and_r1_pair_decomposition.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -35107,6 +35225,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig384_exp1193_1195_kt_minpairs_aba_osc_and_long_para_burst.svg", build_fig384_exp1193_1195(r1193, r1194, r1195)),
         (FIGURES_DIR / "fig385_exp1196_1198_kt_order_aba_latin_and_long_para_stationarity.svg", build_fig385_exp1196_1198(r1196, r1197, r1198)),
         (FIGURES_DIR / "fig386_exp1199_1201_kt_marginal_xink_lagcurve_and_q20_folioy.svg", build_fig386_exp1199_1201(r1199, r1200, r1201)),
+        (FIGURES_DIR / "fig387_exp1202_1204_folioy_qot_aa_catalog_and_kt_simpson.svg", build_fig387_exp1202_1204(r1202, r1203, r1204)),
     ]
     written = []
     for path, content in outputs:

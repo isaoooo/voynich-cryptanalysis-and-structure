@@ -1,0 +1,661 @@
+{
+  "experiment": "Exp1203",
+  "title": "Full Anatomy of MS 408 Immediate Exact Repeats (A-A, lag=1) vs 15th-Century Latin: Catalog, Comma/IT2a-n Controls & Spatial Position",
+  "delta_vs_prior_exp1156_1160": "Exp1156-Exp1160 audited lag-1 delta_ring=1 morphological transitions and repeat-rate baselines; Exp1203 adds the exhaustive A-A exact-repeat vocabulary catalog, raw IVTFF comma vs certain-dot boundary control, IT2a-n pair-level agreement test, spatial line placement (W0/interior/Wlast/P0), and direct 400x within-line shuffle contrast against 15th-century Latin (CREMMA 0.90/1k, Alphita 0.89/1k).",
+  "part1_aa_catalog_and_morphology": {
+    "total_aa_occurrences": 293,
+    "total_adj_pairs": 30200,
+    "aa_rate_per_1k": 9.702,
+    "unique_aa_word_types": 110,
+    "hapax_aa_types_once_only": 69,
+    "triple_aaa_occurrences": 11,
+    "top5_share_pct": 28.33,
+    "top10_share_pct": 42.66,
+    "top20_share_pct": 60.07,
+    "mean_len_aa": 4.768,
+    "mean_len_bg": 4.959,
+    "len_aa_vs_bg_mw_p": 0.0906053183316683,
+    "top25_aa_words": [
+      {
+        "word": "chol",
+        "count": 25,
+        "share_pct": 8.53
+      },
+      {
+        "word": "qokeedy",
+        "count": 18,
+        "share_pct": 6.14
+      },
+      {
+        "word": "qokedy",
+        "count": 17,
+        "share_pct": 5.8
+      },
+      {
+        "word": "qokeey",
+        "count": 12,
+        "share_pct": 4.1
+      },
+      {
+        "word": "daiin",
+        "count": 11,
+        "share_pct": 3.75
+      },
+      {
+        "word": "shedy",
+        "count": 9,
+        "share_pct": 3.07
+      },
+      {
+        "word": "chedy",
+        "count": 9,
+        "share_pct": 3.07
+      },
+      {
+        "word": "dy",
+        "count": 8,
+        "share_pct": 2.73
+      },
+      {
+        "word": "ol",
+        "count": 8,
+        "share_pct": 2.73
+      },
+      {
+        "word": "ar",
+        "count": 8,
+        "share_pct": 2.73
+      },
+      {
+        "word": "chor",
+        "count": 7,
+        "share_pct": 2.39
+      },
+      {
+        "word": "or",
+        "count": 7,
+        "share_pct": 2.39
+      },
+      {
+        "word": "shol",
+        "count": 6,
+        "share_pct": 2.05
+      },
+      {
+        "word": "okaiin",
+        "count": 6,
+        "share_pct": 2.05
+      },
+      {
+        "word": "okeey",
+        "count": 5,
+        "share_pct": 1.71
+      },
+      {
+        "word": "qotedy",
+        "count": 4,
+        "share_pct": 1.37
+      },
+      {
+        "word": "okedy",
+        "count": 4,
+        "share_pct": 1.37
+      },
+      {
+        "word": "chdy",
+        "count": 4,
+        "share_pct": 1.37
+      },
+      {
+        "word": "otaiin",
+        "count": 4,
+        "share_pct": 1.37
+      },
+      {
+        "word": "qol",
+        "count": 4,
+        "share_pct": 1.37
+      },
+      {
+        "word": "shor",
+        "count": 3,
+        "share_pct": 1.02
+      },
+      {
+        "word": "qoteedy",
+        "count": 3,
+        "share_pct": 1.02
+      },
+      {
+        "word": "qokain",
+        "count": 3,
+        "share_pct": 1.02
+      },
+      {
+        "word": "qokal",
+        "count": 3,
+        "share_pct": 1.02
+      },
+      {
+        "word": "otain",
+        "count": 3,
+        "share_pct": 1.02
+      }
+    ],
+    "top10_r1_vs_bg": [
+      {
+        "r1": "qok",
+        "aa_n": 64,
+        "aa_pct": 21.84,
+        "bg_pct": 8.8,
+        "ratio": 2.48
+      },
+      {
+        "r1": "cho",
+        "aa_n": 33,
+        "aa_pct": 11.26,
+        "bg_pct": 4.25,
+        "ratio": 2.65
+      },
+      {
+        "r1": "ok",
+        "aa_n": 24,
+        "aa_pct": 8.19,
+        "bg_pct": 5.82,
+        "ratio": 1.41
+      },
+      {
+        "r1": "ot",
+        "aa_n": 19,
+        "aa_pct": 6.48,
+        "bg_pct": 5.31,
+        "ratio": 1.22
+      },
+      {
+        "r1": "da",
+        "aa_n": 18,
+        "aa_pct": 6.14,
+        "bg_pct": 6.06,
+        "ratio": 1.01
+      },
+      {
+        "r1": "o",
+        "aa_n": 18,
+        "aa_pct": 6.14,
+        "bg_pct": 9.06,
+        "ratio": 0.68
+      },
+      {
+        "r1": "qo",
+        "aa_n": 17,
+        "aa_pct": 5.8,
+        "bg_pct": 5.96,
+        "ratio": 0.97
+      },
+      {
+        "r1": "che",
+        "aa_n": 16,
+        "aa_pct": 5.46,
+        "bg_pct": 7.52,
+        "ratio": 0.73
+      },
+      {
+        "r1": "sh",
+        "aa_n": 14,
+        "aa_pct": 4.78,
+        "bg_pct": 3.71,
+        "ratio": 1.29
+      },
+      {
+        "r1": "she",
+        "aa_n": 14,
+        "aa_pct": 4.78,
+        "bg_pct": 5.04,
+        "ratio": 0.95
+      }
+    ],
+    "top10_r3_vs_bg": [
+      {
+        "r3": "NONE",
+        "aa_n": 86,
+        "aa_pct": 29.35,
+        "bg_pct": 26.43,
+        "ratio": 1.11
+      },
+      {
+        "r3": "edy",
+        "aa_n": 40,
+        "aa_pct": 13.65,
+        "bg_pct": 7.0,
+        "ratio": 1.95
+      },
+      {
+        "r3": "y",
+        "aa_n": 29,
+        "aa_pct": 9.9,
+        "bg_pct": 9.68,
+        "ratio": 1.02
+      },
+      {
+        "r3": "dy",
+        "aa_n": 26,
+        "aa_pct": 8.87,
+        "bg_pct": 6.76,
+        "ratio": 1.31
+      },
+      {
+        "r3": "l",
+        "aa_n": 21,
+        "aa_pct": 7.17,
+        "bg_pct": 4.49,
+        "ratio": 1.6
+      },
+      {
+        "r3": "iin",
+        "aa_n": 19,
+        "aa_pct": 6.48,
+        "bg_pct": 7.59,
+        "ratio": 0.85
+      },
+      {
+        "r3": "in",
+        "aa_n": 19,
+        "aa_pct": 6.48,
+        "bg_pct": 5.73,
+        "ratio": 1.13
+      },
+      {
+        "r3": "ey",
+        "aa_n": 18,
+        "aa_pct": 6.14,
+        "bg_pct": 2.4,
+        "ratio": 2.56
+      },
+      {
+        "r3": "r",
+        "aa_n": 9,
+        "aa_pct": 3.07,
+        "bg_pct": 4.86,
+        "ratio": 0.63
+      },
+      {
+        "r3": "ol",
+        "aa_n": 6,
+        "aa_pct": 2.05,
+        "bg_pct": 3.94,
+        "ratio": 0.52
+      }
+    ]
+  },
+  "part2_artifact_controls": {
+    "comma_boundary_audit": {
+      "aa_comma_n": 10,
+      "aa_dot_n": 283,
+      "aa_comma_pct": 3.41,
+      "ab_comma_n": 2422,
+      "ab_dot_n": 27485,
+      "ab_comma_pct": 8.1,
+      "comma_odds_ratio": 0.401,
+      "comma_fisher_p": 0.001660952397929072,
+      "strict_noncomma_certain_dot_aa_rate_per_1k": 10.192,
+      "strict_noncomma_top10_aa": [
+        [
+          "chol",
+          25
+        ],
+        [
+          "qokeedy",
+          18
+        ],
+        [
+          "qokedy",
+          17
+        ],
+        [
+          "qokeey",
+          12
+        ],
+        [
+          "daiin",
+          11
+        ],
+        [
+          "shedy",
+          9
+        ],
+        [
+          "chedy",
+          9
+        ],
+        [
+          "ol",
+          8
+        ],
+        [
+          "chor",
+          7
+        ],
+        [
+          "shol",
+          6
+        ]
+      ]
+    },
+    "it2an_agreement_audit": {
+      "aa_in_it_matched_lines_n": 292,
+      "aa_it_exact_pair_match_n": 255,
+      "aa_it_exact_pair_match_pct": 87.33,
+      "ab_it_exact_pair_match_pct": 78.73,
+      "it_agreement_or": 1.862,
+      "it_agreement_fisher_p": 0.000224932678263061,
+      "aa_on_strict_zl_it_unanimous_lines_n": 110,
+      "unanimous_top10_aa": [
+        [
+          "qokeedy",
+          11
+        ],
+        [
+          "qokedy",
+          10
+        ],
+        [
+          "chol",
+          8
+        ],
+        [
+          "qokeey",
+          6
+        ],
+        [
+          "chor",
+          4
+        ],
+        [
+          "daiin",
+          4
+        ],
+        [
+          "shol",
+          3
+        ],
+        [
+          "okaiin",
+          3
+        ],
+        [
+          "shedy",
+          3
+        ],
+        [
+          "ol",
+          3
+        ]
+      ]
+    }
+  },
+  "part3_spatial_placement": {
+    "starts_at_W0_pct": 5.46,
+    "bg_starts_at_W0_pct": 13.66,
+    "W0_or": 0.365,
+    "W0_fisher_p": 1.0055012594603475e-05,
+    "ends_at_Wlast_pct": 9.22,
+    "bg_ends_at_Wlast_pct": 13.62,
+    "Wlast_or": 0.644,
+    "Wlast_fisher_p": 0.02587632108243612,
+    "strict_interior_pct": 85.32,
+    "bg_strict_interior_pct": 72.95,
+    "mean_rel_pos_aa": 0.5101,
+    "mean_rel_pos_bg": 0.4999,
+    "rel_pos_mw_p": 0.553154,
+    "p0_rate_per_1k": 2.962,
+    "body_rate_per_1k": 10.187,
+    "p0_vs_body_or": 0.289,
+    "p0_vs_body_fisher_p": 0.00038291991149228845
+  },
+  "part3B_stratified_lag1_vs_15c_latin": {
+    "MS408_Full_Prose": {
+      "n_lines": 4128,
+      "n_adj_pairs": 30200,
+      "obs_aa": 293,
+      "rate_per_1k": 9.702,
+      "within_line_null_mean": 288.18,
+      "oe": 1.017,
+      "z": 0.34,
+      "p_two_sided": 0.71322
+    },
+    "ZL_IT_Unanimous": {
+      "n_lines": 1614,
+      "n_adj_pairs": 10615,
+      "obs_aa": 110,
+      "rate_per_1k": 10.363,
+      "within_line_null_mean": 106.38,
+      "oe": 1.034,
+      "z": 0.43,
+      "p_two_sided": 0.68329
+    },
+    "Currier_A": {
+      "n_lines": 1556,
+      "n_adj_pairs": 9472,
+      "obs_aa": 96,
+      "rate_per_1k": 10.135,
+      "within_line_null_mean": 91.79,
+      "oe": 1.046,
+      "z": 0.54,
+      "p_two_sided": 0.61347
+    },
+    "Currier_B": {
+      "n_lines": 2467,
+      "n_adj_pairs": 20267,
+      "obs_aa": 193,
+      "rate_per_1k": 9.523,
+      "within_line_null_mean": 191.91,
+      "oe": 1.006,
+      "z": 0.09,
+      "p_two_sided": 0.95262
+    },
+    "Sec_Herbal_A": {
+      "n_lines": 1224,
+      "n_adj_pairs": 6573,
+      "obs_aa": 72,
+      "rate_per_1k": 10.954,
+      "within_line_null_mean": 65.63,
+      "oe": 1.097,
+      "z": 0.96,
+      "p_two_sided": 0.41397
+    },
+    "Sec_Pharma_A": {
+      "n_lines": 224,
+      "n_adj_pairs": 2067,
+      "obs_aa": 18,
+      "rate_per_1k": 8.708,
+      "within_line_null_mean": 21.82,
+      "oe": 0.825,
+      "z": -0.87,
+      "p_two_sided": 0.46384
+    },
+    "Sec_Herbal_B": {
+      "n_lines": 377,
+      "n_adj_pairs": 2983,
+      "obs_aa": 24,
+      "rate_per_1k": 8.046,
+      "within_line_null_mean": 23.64,
+      "oe": 1.015,
+      "z": 0.08,
+      "p_two_sided": 0.99751
+    },
+    "Sec_Balneo_Q13": {
+      "n_lines": 745,
+      "n_adj_pairs": 5439,
+      "obs_aa": 66,
+      "rate_per_1k": 12.135,
+      "within_line_null_mean": 75.28,
+      "oe": 0.877,
+      "z": -1.23,
+      "p_two_sided": 0.25436
+    },
+    "Sec_Stars_Q20": {
+      "n_lines": 1084,
+      "n_adj_pairs": 9629,
+      "obs_aa": 83,
+      "rate_per_1k": 8.62,
+      "within_line_null_mean": 70.36,
+      "oe": 1.18,
+      "z": 1.75,
+      "p_two_sided": 0.11471
+    },
+    "Scribe_H1": {
+      "n_lines": 1476,
+      "n_adj_pairs": 8817,
+      "obs_aa": 93,
+      "rate_per_1k": 10.548,
+      "within_line_null_mean": 89.7,
+      "oe": 1.037,
+      "z": 0.4,
+      "p_two_sided": 0.76309
+    },
+    "Scribe_H2": {
+      "n_lines": 1228,
+      "n_adj_pairs": 9423,
+      "obs_aa": 99,
+      "rate_per_1k": 10.506,
+      "within_line_null_mean": 110.75,
+      "oe": 0.894,
+      "z": -1.3,
+      "p_two_sided": 0.24439
+    },
+    "Scribe_H3": {
+      "n_lines": 1186,
+      "n_adj_pairs": 10378,
+      "obs_aa": 86,
+      "rate_per_1k": 8.287,
+      "within_line_null_mean": 73.4,
+      "oe": 1.172,
+      "z": 1.71,
+      "p_two_sided": 0.10973
+    },
+    "Scribe_H4": {
+      "n_lines": 88,
+      "n_adj_pairs": 404,
+      "obs_aa": 3,
+      "rate_per_1k": 7.426,
+      "within_line_null_mean": 3.37,
+      "oe": 0.892,
+      "z": -0.22,
+      "p_two_sided": 1.0
+    },
+    "Scribe_H5": {
+      "n_lines": 94,
+      "n_adj_pairs": 744,
+      "obs_aa": 8,
+      "rate_per_1k": 10.753,
+      "within_line_null_mean": 5.13,
+      "oe": 1.559,
+      "z": 1.47,
+      "p_two_sided": 0.2394
+    },
+    "CREMMA_15c_Physical_Lines": {
+      "n_lines": 6692,
+      "n_adj_pairs": 44246,
+      "obs_aa": 40,
+      "rate_per_1k": 0.904,
+      "within_line_null_mean": 230.31,
+      "oe": 0.174,
+      "z": -14.12,
+      "p_two_sided": 0.00499
+    },
+    "Alphita_15c_Physical_Lines": {
+      "n_lines": 3961,
+      "n_adj_pairs": 29101,
+      "obs_aa": 26,
+      "rate_per_1k": 0.893,
+      "within_line_null_mean": 221.28,
+      "oe": 0.118,
+      "z": -14.67,
+      "p_two_sided": 0.00499
+    }
+  },
+  "summary": {
+    "total_aa_and_rate_1k": [
+      293,
+      9.702,
+      110
+    ],
+    "top5_aa_words": [
+      [
+        "chol",
+        25
+      ],
+      [
+        "qokeedy",
+        18
+      ],
+      [
+        "qokedy",
+        17
+      ],
+      [
+        "qokeey",
+        12
+      ],
+      [
+        "daiin",
+        11
+      ]
+    ],
+    "top10_share_pct": 42.66,
+    "mean_len_aa_vs_bg_p": [
+      4.768,
+      4.959,
+      0.09060532
+    ],
+    "comma_aa_vs_ab_pct_or_p": [
+      3.41,
+      8.1,
+      0.401,
+      0.001660952397929072
+    ],
+    "strict_noncomma_rate_1k": 10.192,
+    "it2an_exact_pair_match_aa_vs_ab_pct": [
+      87.33,
+      78.73,
+      0.000224932678263061
+    ],
+    "spatial_w0_wlast_interior_pct": [
+      5.46,
+      9.22,
+      85.32
+    ],
+    "ms408_vs_cremma_alphita_rate_z": {
+      "MS408_Full_Prose": [
+        9.702,
+        0.34
+      ],
+      "ZL_IT_Unanimous": [
+        10.363,
+        0.43
+      ],
+      "Currier_A": [
+        10.135,
+        0.54
+      ],
+      "Currier_B": [
+        9.523,
+        0.09
+      ],
+      "Sec_Balneo_Q13": [
+        12.135,
+        -1.23
+      ],
+      "CREMMA_15c_Physical_Lines": [
+        0.904,
+        -14.12
+      ],
+      "Alphita_15c_Physical_Lines": [
+        0.893,
+        -14.67
+      ]
+    },
+    "verdict": "MS408_AA_GENUINE_NONARTIFACT_VS_LATIN_STRONG_SUPPRESSION"
+  },
+  "historical_plaintext_words_claimed": 0
+}

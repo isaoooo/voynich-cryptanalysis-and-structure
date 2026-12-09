@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1201,
+  "n_experiments_indexed": 1204,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32675,6 +32675,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Dissection of the Stars Q20 / H3 Vertical Paragraph k/(k+t) Rise & All-18 R1 Prefix Vertical Progression",
       "headline": "Exp1201 — Dissection of the Stars Q20 / H3 Vertical Paragraph k/(k+t) Rise & All-18 R1 Prefix Vertical Progression. Directly dissects the sole localized vertical drift found in Exp1198 (Stars Q20 k/(k+t) rising",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1202,
+      "exp_id": "Exp1202",
+      "script": "src/exp1202_stars_q20_h3_folio_y_qot_ot_drop_recto_verso_and_cross_section.py",
+      "result_json": "results/exp1202_stars_q20_h3_folio_y_qot_ot_drop_recto_verso_and_cross_section.json",
+      "figure": "Fig. 387",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Stars Q20 / H3 Physical Folio-y Vertical qot-/ot- Drop: Folio-by-Folio, Recto/Verso, Top-Paragraph & Cross-Section Audit",
+      "headline": "Exp1202 — Dissection of Stars Q20 / H3 Physical Folio-y Vertical qot-/ot- Drop Folio-by-Folio, Recto vs Verso, Top-of-Page Paragraph / Star-Marker Proximity, & Cross-Section Audit.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1203,
+      "exp_id": "Exp1203",
+      "script": "src/exp1203_ms408_lag1_immediate_repeat_aa_catalog_position_comma_it2an_vs_latin.py",
+      "result_json": "results/exp1203_ms408_lag1_immediate_repeat_aa_catalog_position_comma_it2an_vs_latin.json",
+      "figure": "Fig. 387",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Full Anatomy of MS 408 Immediate Exact Repeats (A-A, lag=1) vs 15th-Century Latin: Catalog, Comma/IT2a-n Controls & Spatial Position",
+      "headline": "Exp1203 — Full Anatomy of MS 408 Immediate Exact Repeats (A-A, lag=1: 9.70/1k, z=+0.47) vs 15th-Century Latin Strong Suppression (0.90/1k, z=-14.7/-16.2)",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1204,
+      "exp_id": "Exp1204",
+      "script": "src/exp1204_kt_residual_coupling_simpson_stratified_shuffle_and_r1_pair_decomposition.py",
+      "result_json": "results/exp1204_kt_residual_coupling_simpson_stratified_shuffle_and_r1_pair_decomposition.json",
+      "figure": "Fig. 387",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Source of Residual Same-Line k->t Coupling: Folio/Paragraph Stratified Shuffles (Simpson Control) & R1 Pair Decomposition",
+      "headline": "Exp1204 — Pinpointing the Source of the Residual Same-Line k->t Coupling (+1.64 pp, z=+4.11) Folio/Paragraph-Stratified Slot Shuffles (Simpson's Paradox Control) & R1 Prefix-Pair Decomposition.",
       "fdr_tests": []
     }
   ]

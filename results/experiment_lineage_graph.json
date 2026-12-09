@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1201,
-  "n_edges": 1815,
+  "n_nodes": 1204,
+  "n_edges": 1821,
   "status_counts": {
     "refuted": 48,
-    "supported": 1049,
+    "supported": 1052,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1425,
+    "derived_from": 1431,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -39691,6 +39691,11 @@
           "exp_id": "Exp1168",
           "exp_num": 1168,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1203",
+          "exp_num": 1203,
+          "relation": "derived_from"
         }
       ]
     },
@@ -39720,6 +39725,11 @@
         {
           "exp_id": "Exp1161",
           "exp_num": 1161,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1203",
+          "exp_num": 1203,
           "relation": "derived_from"
         }
       ]
@@ -39755,6 +39765,11 @@
           "exp_id": "Exp1164",
           "exp_num": 1164,
           "relation": "synthesizes"
+        },
+        {
+          "exp_id": "Exp1203",
+          "exp_num": 1203,
+          "relation": "derived_from"
         }
       ]
     },
@@ -41051,7 +41066,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1204",
+          "exp_num": 1204,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1200",
@@ -41079,7 +41100,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1203",
+          "exp_num": 1203,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1201",
@@ -41099,6 +41126,97 @@
         {
           "exp_id": "Exp1198",
           "exp_num": 1198,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1202",
+          "exp_num": 1202,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1202",
+      "exp_num": 1202,
+      "title": "Stars Q20 / H3 Physical Folio-y Vertical qot-/ot- Drop: Folio-by-Folio, Recto/Verso, Top-Paragraph & Cross-Section Audit",
+      "headline": "Exp1202 — Dissection of Stars Q20 / H3 Physical Folio-y Vertical qot-/ot- Drop Folio-by-Folio, Recto vs Verso, Top-of-Page Paragraph / Star-Marker Proximity, & Cross-Section Audit.",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 387",
+      "script": "src/exp1202_stars_q20_h3_folio_y_qot_ot_drop_recto_verso_and_cross_section.py",
+      "parents": [
+        {
+          "exp_id": "Exp1201",
+          "exp_num": 1201,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1203",
+      "exp_num": 1203,
+      "title": "Full Anatomy of MS 408 Immediate Exact Repeats (A-A, lag=1) vs 15th-Century Latin: Catalog, Comma/IT2a-n Controls & Spatial Position",
+      "headline": "Exp1203 — Full Anatomy of MS 408 Immediate Exact Repeats (A-A, lag=1: 9.70/1k, z=+0.47) vs 15th-Century Latin Strong Suppression (0.90/1k, z=-14.7/-16.2)",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "E_Codicology_and_Materiality"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 387",
+      "script": "src/exp1203_ms408_lag1_immediate_repeat_aa_catalog_position_comma_it2an_vs_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp1158",
+          "exp_num": 1158,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1159",
+          "exp_num": 1159,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1160",
+          "exp_num": 1160,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1200",
+          "exp_num": 1200,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1204",
+      "exp_num": 1204,
+      "title": "Source of Residual Same-Line k->t Coupling: Folio/Paragraph Stratified Shuffles (Simpson Control) & R1 Pair Decomposition",
+      "headline": "Exp1204 — Pinpointing the Source of the Residual Same-Line k->t Coupling (+1.64 pp, z=+4.11) Folio/Paragraph-Stratified Slot Shuffles (Simpson's Paradox Control) & R1 Prefix-Pair Decomposition.",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 387",
+      "script": "src/exp1204_kt_residual_coupling_simpson_stratified_shuffle_and_r1_pair_decomposition.py",
+      "parents": [
+        {
+          "exp_id": "Exp1199",
+          "exp_num": 1199,
           "relation": "derived_from"
         }
       ],
@@ -56974,12 +57092,30 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1158",
+      "target": "Exp1203",
+      "source_num": 1158,
+      "target_num": 1203,
+      "relation": "derived_from",
+      "note": "Cited in Exp1203 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1159",
       "target": "Exp1161",
       "source_num": 1159,
       "target_num": 1161,
       "relation": "derived_from",
       "note": "Cited in Exp1161 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1159",
+      "target": "Exp1203",
+      "source_num": 1159,
+      "target_num": 1203,
+      "relation": "derived_from",
+      "note": "Cited in Exp1203 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -56998,6 +57134,15 @@
       "target_num": 1164,
       "relation": "synthesizes",
       "note": "Cited in Exp1164 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1160",
+      "target": "Exp1203",
+      "source_num": 1160,
+      "target_num": 1203,
+      "relation": "derived_from",
+      "note": "Cited in Exp1203 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -57439,6 +57584,33 @@
       "target_num": 1201,
       "relation": "derived_from",
       "note": "Cited in Exp1201 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1199",
+      "target": "Exp1204",
+      "source_num": 1199,
+      "target_num": 1204,
+      "relation": "derived_from",
+      "note": "Cited in Exp1204 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1200",
+      "target": "Exp1203",
+      "source_num": 1200,
+      "target_num": 1203,
+      "relation": "derived_from",
+      "note": "Cited in Exp1203 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1201",
+      "target": "Exp1202",
+      "source_num": 1201,
+      "target_num": 1202,
+      "relation": "derived_from",
+      "note": "Cited in Exp1202 docstring",
       "evidence_source": "docstring"
     }
   ]
