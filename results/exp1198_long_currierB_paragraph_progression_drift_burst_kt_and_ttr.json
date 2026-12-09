@@ -1,0 +1,726 @@
+{
+  "experiment": "Exp1198",
+  "title": "Within-Paragraph Progression Drift Audit of Long Currier B Paragraphs (>80 Words): Early / Mid / Late Thirds Trajectory of Bigram Burstiness, k/(k+t) Ratio & MATTR-25",
+  "part1_body_only_excluding_P0": {
+    "Currier_B_Long_All_BodyOnly": {
+      "n_long_paragraphs": 79,
+      "n_lines_evaluated": 2201,
+      "pure66_density_per100bg": {
+        "n": 79,
+        "early": 2.3829,
+        "mid": 2.6363,
+        "late": 2.4578,
+        "delta_late_minus_early": 0.0749,
+        "wilcoxon_p": 0.96087
+      },
+      "repeated_pure66_arrival_per100bg": {
+        "n": 79,
+        "early": 0.1402,
+        "mid": 0.469,
+        "late": 0.6206,
+        "delta_late_minus_early": 0.4803,
+        "wilcoxon_p": 1e-06
+      },
+      "k_over_kt_char_ratio": {
+        "n": 79,
+        "early": 0.6585,
+        "mid": 0.6781,
+        "late": 0.6705,
+        "delta_late_minus_early": 0.0119,
+        "wilcoxon_p": 0.469503
+      },
+      "k_over_kt_interior_word_ratio": {
+        "n": 79,
+        "early": 0.6789,
+        "mid": 0.7061,
+        "late": 0.6915,
+        "delta_late_minus_early": 0.0126,
+        "wilcoxon_p": 0.466505
+      },
+      "local_mattr25": {
+        "n": 79,
+        "early": 0.905,
+        "mid": 0.9234,
+        "late": 0.9143,
+        "delta_late_minus_early": 0.0094,
+        "wilcoxon_p": 0.478557
+      },
+      "local_raw_ttr": {
+        "n": 79,
+        "early": 0.8018,
+        "mid": 0.8281,
+        "late": 0.8135,
+        "delta_late_minus_early": 0.0118,
+        "wilcoxon_p": 0.264124
+      },
+      "new_word_arrival_rate": {
+        "n": 79,
+        "early": 0.8018,
+        "mid": 0.6689,
+        "late": 0.5827,
+        "delta_late_minus_early": -0.219,
+        "wilcoxon_p": 0.0
+      },
+      "line_level_spearman_vs_yrel": {
+        "pure66_density_r_p": [
+          -0.0041,
+          0.8471
+        ],
+        "k_over_kt_char_r_p": [
+          0.0495,
+          0.02141
+        ],
+        "new_word_rate_r_p": [
+          -0.4572,
+          3.862e-114
+        ]
+      }
+    },
+    "Balneo_Q13_Long_BodyOnly": {
+      "n_long_paragraphs": 21,
+      "n_lines_evaluated": 640,
+      "pure66_density_per100bg": {
+        "n": 21,
+        "early": 5.364,
+        "mid": 4.4166,
+        "late": 4.7134,
+        "delta_late_minus_early": -0.6507,
+        "wilcoxon_p": 0.473334
+      },
+      "repeated_pure66_arrival_per100bg": {
+        "n": 21,
+        "early": 0.465,
+        "mid": 1.1361,
+        "late": 1.3135,
+        "delta_late_minus_early": 0.8486,
+        "wilcoxon_p": 0.001465
+      },
+      "k_over_kt_char_ratio": {
+        "n": 21,
+        "early": 0.7326,
+        "mid": 0.7371,
+        "late": 0.6686,
+        "delta_late_minus_early": -0.064,
+        "wilcoxon_p": 0.167807
+      },
+      "k_over_kt_interior_word_ratio": {
+        "n": 21,
+        "early": 0.7461,
+        "mid": 0.7469,
+        "late": 0.6441,
+        "delta_late_minus_early": -0.102,
+        "wilcoxon_p": 0.059507
+      },
+      "local_mattr25": {
+        "n": 21,
+        "early": 0.8394,
+        "mid": 0.8948,
+        "late": 0.8798,
+        "delta_late_minus_early": 0.0404,
+        "wilcoxon_p": 0.095799
+      },
+      "local_raw_ttr": {
+        "n": 21,
+        "early": 0.6973,
+        "mid": 0.757,
+        "late": 0.7417,
+        "delta_late_minus_early": 0.0444,
+        "wilcoxon_p": 0.0559
+      },
+      "new_word_arrival_rate": {
+        "n": 21,
+        "early": 0.6973,
+        "mid": 0.5616,
+        "late": 0.4791,
+        "delta_late_minus_early": -0.2182,
+        "wilcoxon_p": 3e-06
+      },
+      "line_level_spearman_vs_yrel": {
+        "pure66_density_r_p": [
+          -0.0123,
+          0.7561
+        ],
+        "k_over_kt_char_r_p": [
+          -0.0193,
+          0.6295
+        ],
+        "new_word_rate_r_p": [
+          -0.4727,
+          6.086e-37
+        ]
+      }
+    },
+    "Stars_Q20_Long_BodyOnly": {
+      "n_long_paragraphs": 25,
+      "n_lines_evaluated": 1058,
+      "pure66_density_per100bg": {
+        "n": 25,
+        "early": 1.4889,
+        "mid": 1.8563,
+        "late": 1.9052,
+        "delta_late_minus_early": 0.4163,
+        "wilcoxon_p": 0.431911
+      },
+      "repeated_pure66_arrival_per100bg": {
+        "n": 25,
+        "early": 0.0526,
+        "mid": 0.1693,
+        "late": 0.6126,
+        "delta_late_minus_early": 0.56,
+        "wilcoxon_p": 0.003906
+      },
+      "k_over_kt_char_ratio": {
+        "n": 25,
+        "early": 0.5991,
+        "mid": 0.6475,
+        "late": 0.6625,
+        "delta_late_minus_early": 0.0634,
+        "wilcoxon_p": 0.034174
+      },
+      "k_over_kt_interior_word_ratio": {
+        "n": 25,
+        "early": 0.6105,
+        "mid": 0.6566,
+        "late": 0.688,
+        "delta_late_minus_early": 0.0775,
+        "wilcoxon_p": 0.013555
+      },
+      "local_mattr25": {
+        "n": 25,
+        "early": 0.9405,
+        "mid": 0.9433,
+        "late": 0.9324,
+        "delta_late_minus_early": -0.0081,
+        "wilcoxon_p": 0.172959
+      },
+      "local_raw_ttr": {
+        "n": 25,
+        "early": 0.7949,
+        "mid": 0.8071,
+        "late": 0.7746,
+        "delta_late_minus_early": -0.0202,
+        "wilcoxon_p": 0.066702
+      },
+      "new_word_arrival_rate": {
+        "n": 25,
+        "early": 0.7949,
+        "mid": 0.6317,
+        "late": 0.5388,
+        "delta_late_minus_early": -0.2561,
+        "wilcoxon_p": 0.0
+      },
+      "line_level_spearman_vs_yrel": {
+        "pure66_density_r_p": [
+          0.0123,
+          0.69
+        ],
+        "k_over_kt_char_r_p": [
+          0.1229,
+          7.347e-05
+        ],
+        "new_word_rate_r_p": [
+          -0.52,
+          2.38e-74
+        ]
+      }
+    },
+    "Scribe_H2_Long_BodyOnly": {
+      "n_long_paragraphs": 45,
+      "n_lines_evaluated": 1029,
+      "pure66_density_per100bg": {
+        "n": 45,
+        "early": 3.2866,
+        "mid": 3.3142,
+        "late": 3.0394,
+        "delta_late_minus_early": -0.2472,
+        "wilcoxon_p": 0.501866
+      },
+      "repeated_pure66_arrival_per100bg": {
+        "n": 45,
+        "early": 0.217,
+        "mid": 0.7293,
+        "late": 0.7491,
+        "delta_late_minus_early": 0.5322,
+        "wilcoxon_p": 0.000183
+      },
+      "k_over_kt_char_ratio": {
+        "n": 45,
+        "early": 0.706,
+        "mid": 0.7158,
+        "late": 0.6838,
+        "delta_late_minus_early": -0.0222,
+        "wilcoxon_p": 0.369523
+      },
+      "k_over_kt_interior_word_ratio": {
+        "n": 45,
+        "early": 0.7333,
+        "mid": 0.7549,
+        "late": 0.6903,
+        "delta_late_minus_early": -0.043,
+        "wilcoxon_p": 0.172
+      },
+      "local_mattr25": {
+        "n": 45,
+        "early": 0.8808,
+        "mid": 0.9067,
+        "late": 0.9001,
+        "delta_late_minus_early": 0.0193,
+        "wilcoxon_p": 0.220889
+      },
+      "local_raw_ttr": {
+        "n": 45,
+        "early": 0.7853,
+        "mid": 0.8201,
+        "late": 0.8128,
+        "delta_late_minus_early": 0.0275,
+        "wilcoxon_p": 0.046964
+      },
+      "new_word_arrival_rate": {
+        "n": 45,
+        "early": 0.7853,
+        "mid": 0.6514,
+        "late": 0.5694,
+        "delta_late_minus_early": -0.2159,
+        "wilcoxon_p": 0.0
+      },
+      "line_level_spearman_vs_yrel": {
+        "pure66_density_r_p": [
+          -0.0191,
+          0.5399
+        ],
+        "k_over_kt_char_r_p": [
+          -0.0165,
+          0.6003
+        ],
+        "new_word_rate_r_p": [
+          -0.4243,
+          3.161e-46
+        ]
+      }
+    },
+    "Scribe_H3_Long_BodyOnly": {
+      "n_long_paragraphs": 27,
+      "n_lines_evaluated": 1047,
+      "pure66_density_per100bg": {
+        "n": 27,
+        "early": 1.3517,
+        "mid": 1.7188,
+        "late": 1.9579,
+        "delta_late_minus_early": 0.6062,
+        "wilcoxon_p": 0.287734
+      },
+      "repeated_pure66_arrival_per100bg": {
+        "n": 27,
+        "early": 0.0487,
+        "mid": 0.1568,
+        "late": 0.5672,
+        "delta_late_minus_early": 0.5185,
+        "wilcoxon_p": 0.003906
+      },
+      "k_over_kt_char_ratio": {
+        "n": 27,
+        "early": 0.5963,
+        "mid": 0.636,
+        "late": 0.6541,
+        "delta_late_minus_early": 0.0578,
+        "wilcoxon_p": 0.046263
+      },
+      "k_over_kt_interior_word_ratio": {
+        "n": 27,
+        "early": 0.6103,
+        "mid": 0.6478,
+        "late": 0.6788,
+        "delta_late_minus_early": 0.0685,
+        "wilcoxon_p": 0.029905
+      },
+      "local_mattr25": {
+        "n": 27,
+        "early": 0.9378,
+        "mid": 0.9455,
+        "late": 0.9287,
+        "delta_late_minus_early": -0.0091,
+        "wilcoxon_p": 0.116685
+      },
+      "local_raw_ttr": {
+        "n": 27,
+        "early": 0.8052,
+        "mid": 0.8233,
+        "late": 0.7888,
+        "delta_late_minus_early": -0.0164,
+        "wilcoxon_p": 0.122534
+      },
+      "new_word_arrival_rate": {
+        "n": 27,
+        "early": 0.8052,
+        "mid": 0.6597,
+        "late": 0.5649,
+        "delta_late_minus_early": -0.2402,
+        "wilcoxon_p": 0.0
+      },
+      "line_level_spearman_vs_yrel": {
+        "pure66_density_r_p": [
+          0.0174,
+          0.5732
+        ],
+        "k_over_kt_char_r_p": [
+          0.1181,
+          0.0001498
+        ],
+        "new_word_rate_r_p": [
+          -0.5108,
+          1.169e-70
+        ]
+      }
+    },
+    "ZL_IT_Unanimous_Long_BodyOnly": {
+      "n_long_paragraphs": 70,
+      "n_lines_evaluated": 851,
+      "pure66_density_per100bg": {
+        "n": 70,
+        "early": 3.2346,
+        "mid": 3.0859,
+        "late": 2.3768,
+        "delta_late_minus_early": -0.8578,
+        "wilcoxon_p": 0.041536
+      },
+      "repeated_pure66_arrival_per100bg": {
+        "n": 70,
+        "early": 0.1206,
+        "mid": 0.4799,
+        "late": 0.3965,
+        "delta_late_minus_early": 0.276,
+        "wilcoxon_p": 0.054688
+      },
+      "k_over_kt_char_ratio": {
+        "n": 70,
+        "early": 0.6608,
+        "mid": 0.6352,
+        "late": 0.6589,
+        "delta_late_minus_early": -0.0018,
+        "wilcoxon_p": 0.799396
+      },
+      "k_over_kt_interior_word_ratio": {
+        "n": 64,
+        "early": 0.6715,
+        "mid": 0.6677,
+        "late": 0.6755,
+        "delta_late_minus_early": 0.004,
+        "wilcoxon_p": 0.993978
+      },
+      "local_mattr25": {
+        "n": 57,
+        "early": 0.9111,
+        "mid": 0.9186,
+        "late": 0.9094,
+        "delta_late_minus_early": -0.0017,
+        "wilcoxon_p": 0.975282
+      },
+      "local_raw_ttr": {
+        "n": 57,
+        "early": 0.8723,
+        "mid": 0.8725,
+        "late": 0.8634,
+        "delta_late_minus_early": -0.0089,
+        "wilcoxon_p": 0.826988
+      },
+      "new_word_arrival_rate": {
+        "n": 57,
+        "early": 0.8723,
+        "mid": 0.7318,
+        "late": 0.656,
+        "delta_late_minus_early": -0.2163,
+        "wilcoxon_p": 0.0
+      },
+      "line_level_spearman_vs_yrel": {
+        "pure66_density_r_p": [
+          -0.0427,
+          0.2137
+        ],
+        "k_over_kt_char_r_p": [
+          0.0493,
+          0.1534
+        ],
+        "new_word_rate_r_p": [
+          -0.4314,
+          6.945e-40
+        ]
+      }
+    }
+  },
+  "part2_full_paragraph_including_P0": {
+    "Currier_B_Long_All_WithP0": {
+      "n_long_paragraphs": 79,
+      "n_lines_evaluated": 2280,
+      "pure66_density_per100bg": {
+        "n": 79,
+        "early": 2.3297,
+        "mid": 2.5901,
+        "late": 2.4156,
+        "delta_late_minus_early": 0.0859,
+        "wilcoxon_p": 0.506547
+      },
+      "repeated_pure66_arrival_per100bg": {
+        "n": 79,
+        "early": 0.1425,
+        "mid": 0.4319,
+        "late": 0.6082,
+        "delta_late_minus_early": 0.4657,
+        "wilcoxon_p": 1e-06
+      },
+      "k_over_kt_char_ratio": {
+        "n": 79,
+        "early": 0.6514,
+        "mid": 0.6703,
+        "late": 0.6745,
+        "delta_late_minus_early": 0.0231,
+        "wilcoxon_p": 0.197911
+      },
+      "k_over_kt_interior_word_ratio": {
+        "n": 79,
+        "early": 0.6714,
+        "mid": 0.6977,
+        "late": 0.6969,
+        "delta_late_minus_early": 0.0255,
+        "wilcoxon_p": 0.171958
+      },
+      "local_mattr25": {
+        "n": 79,
+        "early": 0.9066,
+        "mid": 0.9224,
+        "late": 0.9133,
+        "delta_late_minus_early": 0.0067,
+        "wilcoxon_p": 0.887118
+      },
+      "local_raw_ttr": {
+        "n": 79,
+        "early": 0.8095,
+        "mid": 0.8216,
+        "late": 0.808,
+        "delta_late_minus_early": -0.0016,
+        "wilcoxon_p": 0.408852
+      },
+      "new_word_arrival_rate": {
+        "n": 79,
+        "early": 0.8095,
+        "mid": 0.6628,
+        "late": 0.5781,
+        "delta_late_minus_early": -0.2314,
+        "wilcoxon_p": 0.0
+      },
+      "line_level_spearman_vs_yrel": {
+        "pure66_density_r_p": [
+          0.0025,
+          0.905
+        ],
+        "k_over_kt_char_r_p": [
+          0.0698,
+          0.000942
+        ],
+        "new_word_rate_r_p": [
+          -0.475,
+          1.1e-128
+        ]
+      }
+    },
+    "Balneo_Q13_Long_WithP0": {
+      "n_long_paragraphs": 21,
+      "n_lines_evaluated": 661,
+      "pure66_density_per100bg": {
+        "n": 21,
+        "early": 5.6656,
+        "mid": 4.375,
+        "late": 4.6979,
+        "delta_late_minus_early": -0.9677,
+        "wilcoxon_p": 0.452368
+      },
+      "repeated_pure66_arrival_per100bg": {
+        "n": 21,
+        "early": 0.4755,
+        "mid": 1.1121,
+        "late": 1.2751,
+        "delta_late_minus_early": 0.7996,
+        "wilcoxon_p": 0.001465
+      },
+      "k_over_kt_char_ratio": {
+        "n": 21,
+        "early": 0.7231,
+        "mid": 0.7308,
+        "late": 0.672,
+        "delta_late_minus_early": -0.0511,
+        "wilcoxon_p": 0.355416
+      },
+      "k_over_kt_interior_word_ratio": {
+        "n": 21,
+        "early": 0.7455,
+        "mid": 0.7459,
+        "late": 0.6473,
+        "delta_late_minus_early": -0.0982,
+        "wilcoxon_p": 0.082195
+      },
+      "local_mattr25": {
+        "n": 21,
+        "early": 0.8438,
+        "mid": 0.8975,
+        "late": 0.88,
+        "delta_late_minus_early": 0.0362,
+        "wilcoxon_p": 0.082195
+      },
+      "local_raw_ttr": {
+        "n": 21,
+        "early": 0.706,
+        "mid": 0.7485,
+        "late": 0.7383,
+        "delta_late_minus_early": 0.0323,
+        "wilcoxon_p": 0.320457
+      },
+      "new_word_arrival_rate": {
+        "n": 21,
+        "early": 0.706,
+        "mid": 0.5578,
+        "late": 0.4685,
+        "delta_late_minus_early": -0.2374,
+        "wilcoxon_p": 3e-06
+      },
+      "line_level_spearman_vs_yrel": {
+        "pure66_density_r_p": [
+          -0.015,
+          0.6994
+        ],
+        "k_over_kt_char_r_p": [
+          -0.007,
+          0.8586
+        ],
+        "new_word_rate_r_p": [
+          -0.4953,
+          3.226e-42
+        ]
+      }
+    },
+    "Stars_Q20_Long_WithP0": {
+      "n_long_paragraphs": 25,
+      "n_lines_evaluated": 1083,
+      "pure66_density_per100bg": {
+        "n": 25,
+        "early": 1.3858,
+        "mid": 1.8584,
+        "late": 1.8495,
+        "delta_late_minus_early": 0.4637,
+        "wilcoxon_p": 0.153646
+      },
+      "repeated_pure66_arrival_per100bg": {
+        "n": 25,
+        "early": 0.0508,
+        "mid": 0.1565,
+        "late": 0.6663,
+        "delta_late_minus_early": 0.6155,
+        "wilcoxon_p": 0.001953
+      },
+      "k_over_kt_char_ratio": {
+        "n": 25,
+        "early": 0.5866,
+        "mid": 0.6431,
+        "late": 0.6677,
+        "delta_late_minus_early": 0.0811,
+        "wilcoxon_p": 0.010511
+      },
+      "k_over_kt_interior_word_ratio": {
+        "n": 25,
+        "early": 0.595,
+        "mid": 0.6495,
+        "late": 0.6938,
+        "delta_late_minus_early": 0.0988,
+        "wilcoxon_p": 0.003088
+      },
+      "local_mattr25": {
+        "n": 25,
+        "early": 0.94,
+        "mid": 0.9451,
+        "late": 0.9313,
+        "delta_late_minus_early": -0.0086,
+        "wilcoxon_p": 0.13364
+      },
+      "local_raw_ttr": {
+        "n": 25,
+        "early": 0.8013,
+        "mid": 0.8031,
+        "late": 0.77,
+        "delta_late_minus_early": -0.0313,
+        "wilcoxon_p": 0.012466
+      },
+      "new_word_arrival_rate": {
+        "n": 25,
+        "early": 0.8013,
+        "mid": 0.6234,
+        "late": 0.5353,
+        "delta_late_minus_early": -0.266,
+        "wilcoxon_p": 0.0
+      },
+      "line_level_spearman_vs_yrel": {
+        "pure66_density_r_p": [
+          0.0171,
+          0.5749
+        ],
+        "k_over_kt_char_r_p": [
+          0.1392,
+          5.365e-06
+        ],
+        "new_word_rate_r_p": [
+          -0.5267,
+          2.535e-78
+        ]
+      }
+    }
+  },
+  "summary": {
+    "body_only_n_paras_all_balneo_stars_unan": [
+      79,
+      21,
+      25,
+      70
+    ],
+    "body_only_pure66_early_mid_late_p": [
+      2.3829,
+      2.6363,
+      2.4578,
+      0.96087
+    ],
+    "body_only_kt_char_early_mid_late_p": [
+      0.6585,
+      0.6781,
+      0.6705,
+      0.469503
+    ],
+    "body_only_mattr25_early_mid_late_p": [
+      0.905,
+      0.9234,
+      0.9143,
+      0.478557
+    ],
+    "body_only_new_word_rate_early_mid_late_p": [
+      0.8018,
+      0.6689,
+      0.5827,
+      0.0
+    ],
+    "body_only_spearman_vs_yrel_p66_kt_new": {
+      "pure66_density_r_p": [
+        -0.0041,
+        0.8471
+      ],
+      "k_over_kt_char_r_p": [
+        0.0495,
+        0.02141
+      ],
+      "new_word_rate_r_p": [
+        -0.4572,
+        3.862e-114
+      ]
+    },
+    "with_p0_vs_body_only_mattr25_p": [
+      0.887118,
+      0.478557
+    ],
+    "verdict": "STATIONARY_CONSTANT_MODE_LONG_PARAGRAPH_BODY_AFTER_P0"
+  },
+  "historical_plaintext_words_claimed": 0
+}

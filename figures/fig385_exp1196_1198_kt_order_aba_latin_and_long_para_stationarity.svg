@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 440" width="1040" height="440" role="img" aria-label="Fig. 385 — Universal k-&gt;t Line Order &amp; 150-dpi Ink (Exp1196), A-B-A vs 15c Latin (Exp1197) &amp; Long-Para Stationarity (Exp1198)">
+  <title>Fig. 385 — Universal k-&gt;t Line Order &amp; 150-dpi Ink (Exp1196), A-B-A vs 15c Latin (Exp1197) &amp; Long-Para Stationarity (Exp1198)</title>
+  <style>
+    text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #0f172a; }
+    .title { font-size: 16px; font-weight: 700; }
+    .subtitle { font-size: 12.5px; font-weight: 600; fill: #1e293b; }
+    .axis { font-size: 11px; fill: #475569; }
+    .label { font-size: 11.5px; font-weight: 500; fill: #1e293b; }
+    .val { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+    .note { font-size: 10.5px; fill: #475569; }
+    .badge { font-size: 10.5px; font-weight: 600; }
+  </style>
+  <rect x="1" y="1" width="1038" height="438" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="24" y="32" class="title">Fig. 385 — k-&gt;t Order &amp; 150-dpi Ink (Exp1196), A-B-A vs 15c Latin (Exp1197) &amp; Long-Para Stationarity (Exp1198)</text>
+  <text x="24" y="50" class="note">Zero synthetic expansion: k-&gt;t is position/context-independent (lag2+ 60.4%, exact-pair 50.0%); MS408 A-B-A beats 15c Latin; &gt;80w body is stationary.</text>
+  <rect x="20" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="34" y="86" class="subtitle">A. Exp1196: k-&gt;t Order &amp; 150-dpi Ink</text>
+  <text x="34" y="102" class="axis" style="font-size:9.3px">k-&gt;t concordance / same-line k-before-t (%)</text>
+  <text x="34" y="130" class="axis" style="font-size:9.0px">Init (22)</text>
+  <rect x="98" y="118" width="100.5" height="15" rx="3" fill="#0d9488"/>
+  <text x="204.5" y="130" class="axis" style="font-size:8.6px">77.3% (p=.008)</text>
+  <text x="34" y="155" class="axis" style="font-size:9.0px">Med (91)</text>
+  <rect x="98" y="143" width="97.1" height="15" rx="3" fill="#14b8a6"/>
+  <text x="201.1" y="155" class="axis" style="font-size:8.6px">74.7% (p=3e-6)</text>
+  <text x="34" y="180" class="axis" style="font-size:9.0px">Lag2+ Ord</text>
+  <rect x="98" y="168" width="78.5" height="15" rx="3" fill="#2563eb"/>
+  <text x="182.5" y="180" class="axis" style="font-size:8.6px">60.4% (p=7e-56)</text>
+  <text x="34" y="205" class="axis" style="font-size:9.0px">ZL==IT Ord</text>
+  <rect x="98" y="193" width="79.9" height="15" rx="3" fill="#1d4ed8"/>
+  <text x="183.9" y="205" class="axis" style="font-size:8.6px">61.5% (p=4e-34)</text>
+  <text x="34" y="230" class="axis" style="font-size:9.0px">Lag1 Ord</text>
+  <rect x="98" y="218" width="70.1" height="15" rx="3" fill="#60a5fa"/>
+  <text x="174.1" y="230" class="axis" style="font-size:8.6px">53.9% (p=.0007)</text>
+  <text x="34" y="255" class="axis" style="font-size:9.0px">ExactPair</text>
+  <rect x="98" y="243" width="65.0" height="15" rx="3" fill="#94a3b8"/>
+  <text x="169.0" y="255" class="axis" style="font-size:8.6px">50.0% (92:92)</text>
+  <line x1="34" y1="274" x2="328" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="34" y="292" class="axis" style="font-size:9.2px;font-weight:700">150-dpi Verified Ink (136 mapped folios):</text>
+  <text x="34" y="310" class="axis" style="font-size:9.0px">Width span: 106.5 vs 106.5 px (p=0.21 NS)</text>
+  <text x="34" y="328" class="axis" style="font-size:9.0px">Sharpness: 20.4 vs 20.8 (p=0.77 NS)</text>
+  <text x="34" y="348" class="axis" style="font-size:9.0px;fill:#0f766e">t-darkness: 59.9 vs k 50.6 (+9.4, p=1.5e-4)</text>
+  <text x="34" y="366" class="axis" style="font-size:9.0px;fill:#0f766e">Same-line len-matched (453): +4.4 (p=.025)</text>
+  <text x="34" y="388" class="axis" style="font-size:9.0px">Init vs Med p=0.88 (NS); universal across ctx</text>
+  <rect x="358" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="372" y="86" class="subtitle">B. Exp1197: A-B-A vs 15c Latin Controls</text>
+  <text x="372" y="102" class="axis" style="font-size:9.3px">A-B-A rate per 1k 3-word windows (line z)</text>
+  <text x="372" y="130" class="axis" style="font-size:9.0px">Balneo Q13</text>
+  <rect x="438" y="118" width="108.3" height="15" rx="3" fill="#dc2626"/>
+  <text x="552.3" y="130" class="axis" style="font-size:8.6px">18.1/1k (z=+3.1)</text>
+  <text x="372" y="155" class="axis" style="font-size:9.0px">Currier B</text>
+  <rect x="438" y="143" width="68.7" height="15" rx="3" fill="#ef4444"/>
+  <text x="512.7" y="155" class="axis" style="font-size:8.6px">11.5/1k (z=+3.6)</text>
+  <text x="372" y="180" class="axis" style="font-size:9.0px">MS408 All</text>
+  <rect x="438" y="168" width="67.4" height="15" rx="3" fill="#f97316"/>
+  <text x="511.4" y="180" class="axis" style="font-size:8.6px">11.2/1k (z=+3.7)</text>
+  <text x="372" y="205" class="axis" style="font-size:9.0px">Stars Q20</text>
+  <rect x="438" y="193" width="54.8" height="15" rx="3" fill="#fb923c"/>
+  <text x="498.8" y="205" class="axis" style="font-size:8.6px">9.1/1k (z=+2.3)</text>
+  <text x="372" y="230" class="axis" style="font-size:9.0px">Alphita L</text>
+  <rect x="438" y="218" width="52.1" height="15" rx="3" fill="#64748b"/>
+  <text x="496.1" y="230" class="axis" style="font-size:8.6px">8.7/1k (z=+2.4)</text>
+  <text x="372" y="255" class="axis" style="font-size:9.0px">CREMMA L</text>
+  <rect x="438" y="243" width="31.6" height="15" rx="3" fill="#94a3b8"/>
+  <text x="475.6" y="255" class="axis" style="font-size:8.6px">5.3/1k (z=+0.1)</text>
+  <line x1="372" y1="274" x2="666" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="372" y="292" class="axis" style="font-size:9.2px;font-weight:700">Non-Overlap A-B/B-A (32 A-B-A Excluded):</text>
+  <text x="372" y="310" class="axis" style="font-size:9.0px;fill:#b91c1c">Survives: 29.0% vs null 13.6% (z=+4.88)</text>
+  <text x="372" y="328" class="axis" style="font-size:9.0px">d0=3.3% (z=+0.6), d1=8.7% (z=+1.8), d3+=82.6%</text>
+  <text x="372" y="348" class="axis" style="font-size:9.0px">Pure paragraph-wide uniform diffusion!</text>
+  <text x="372" y="366" class="axis" style="font-size:9.0px">CREMMA Sent 6.0/1k (NS); Alphita Ent 9.1/1k</text>
+  <text x="372" y="388" class="axis" style="font-size:9.0px">Top ABA: chol daiin chol, qokedy qokeedy qokedy</text>
+  <rect x="696" y="64" width="324" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="710" y="86" class="subtitle">C. Exp1198: &gt;80w Currier B Progression</text>
+  <text x="710" y="102" class="axis" style="font-size:9.3px">Body-Only (P0 excl.) Early / Mid / Late tertiles</text>
+  <text x="710" y="134" class="axis" style="font-size:9.0px">All MATTR</text>
+  <rect x="780" y="118" width="103.2" height="8" rx="2" fill="#93c5fd"/>
+  <rect x="780" y="128" width="105.3" height="8" rx="2" fill="#3b82f6"/>
+  <rect x="780" y="138" width="104.2" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="900" y="134" class="axis" style="font-size:8.5px">0.91-&gt;0.91 p=.48 NS</text>
+  <text x="710" y="172" class="axis" style="font-size:9.0px">All k/(k+t)</text>
+  <rect x="780" y="156" width="75.1" height="8" rx="2" fill="#93c5fd"/>
+  <rect x="780" y="166" width="77.3" height="8" rx="2" fill="#3b82f6"/>
+  <rect x="780" y="176" width="76.4" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="900" y="172" class="axis" style="font-size:8.5px">0.66-&gt;0.67 p=.47 NS</text>
+  <text x="710" y="210" class="axis" style="font-size:9.0px">Q20 k/(k+t)</text>
+  <rect x="780" y="194" width="68.3" height="8" rx="2" fill="#93c5fd"/>
+  <rect x="780" y="204" width="73.8" height="8" rx="2" fill="#3b82f6"/>
+  <rect x="780" y="214" width="75.5" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="900" y="210" class="axis" style="font-size:8.5px">0.60-&gt;0.66 p=.034*</text>
+  <text x="710" y="248" class="axis" style="font-size:9.0px">All P66/100</text>
+  <rect x="780" y="232" width="45.3" height="8" rx="2" fill="#93c5fd"/>
+  <rect x="780" y="242" width="50.1" height="8" rx="2" fill="#3b82f6"/>
+  <rect x="780" y="252" width="46.7" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="900" y="248" class="axis" style="font-size:8.5px">2.38-&gt;2.46 p=.96 NS</text>
+  <line x1="710" y1="274" x2="1006" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>
+  <text x="710" y="292" class="axis" style="font-size:9.2px;font-weight:700">Constant-Mode Stationary Body (n=79):</text>
+  <text x="710" y="310" class="axis" style="font-size:9.0px">P66 density: 2.38 -&gt; 2.64 -&gt; 2.46 (p=0.96 NS)</text>
+  <text x="710" y="328" class="axis" style="font-size:9.0px">MATTR-25: 0.905 -&gt; 0.923 -&gt; 0.914 (p=0.48 NS)</text>
+  <text x="710" y="348" class="axis" style="font-size:9.0px;fill:#1d4ed8">Exception: Stars Q20 / H3 k/(k+t) rises</text>
+  <text x="710" y="366" class="axis" style="font-size:9.0px">Q20 0.599-&gt;0.663 (r=+0.123, p=7.3e-5)</text>
+  <text x="710" y="388" class="axis" style="font-size:9.0px">Balneo Q13 &amp; H2: all 3 flat (p&gt;0.09 NS)</text>
+  <text x="24" y="428" class="note">Voynich MS 408 (v15.265.0 / Exp1196-Exp1198) — Zero synthetic model expansion; 0 historical plaintext words claimed.</text>
+</svg>

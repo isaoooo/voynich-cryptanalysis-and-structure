@@ -1,0 +1,801 @@
+{
+  "experiment": "Exp1197",
+  "title": "Full-Codex A-B-A 3-Word Palindrome Catalog, Real 15th-Century Latin Controls (CREMMA & Alphita) & Residual Non-Overlapping Same-Paragraph A-B / B-A Oscillation Test",
+  "part1_ms408_aba_catalog": {
+    "MS408_Full_Prose": {
+      "n_lines_ge3": 4032,
+      "n_trigrams": 26099,
+      "n_aba": 293,
+      "unique_aba_types": 279,
+      "aba_per_1k_trigrams": 11.226,
+      "within_line_null_mean": 242.25,
+      "within_line_oe": 1.21,
+      "within_line_z": 3.73,
+      "within_line_p": 0.00249,
+      "top10_aba": [
+        [
+          "chol daiin chol",
+          2
+        ],
+        [
+          "aiin or aiin",
+          2
+        ],
+        [
+          "d aiin d",
+          2
+        ],
+        [
+          "qol chedy qol",
+          2
+        ],
+        [
+          "qokain olshey qokain",
+          2
+        ],
+        [
+          "ar aiin ar",
+          2
+        ],
+        [
+          "qokedy qokeedy qokedy",
+          2
+        ],
+        [
+          "qokedy lchedy qokedy",
+          2
+        ],
+        [
+          "shedy qol shedy",
+          2
+        ],
+        [
+          "shedy qokedy shedy",
+          2
+        ]
+      ],
+      "within_para_null_mean": 190.93,
+      "within_para_oe": 1.535,
+      "within_para_z": 7.77,
+      "within_para_p": 0.00249
+    },
+    "Currier_A": {
+      "n_lines_ge3": 1507,
+      "n_trigrams": 7923,
+      "n_aba": 86,
+      "unique_aba_types": 84,
+      "aba_per_1k_trigrams": 10.854,
+      "within_line_null_mean": 76.64,
+      "within_line_oe": 1.122,
+      "within_line_z": 1.18,
+      "within_line_p": 0.13466,
+      "top10_aba": [
+        [
+          "chol daiin chol",
+          2
+        ],
+        [
+          "d aiin d",
+          2
+        ],
+        [
+          "chol ky chol",
+          1
+        ],
+        [
+          "dan ytchaiin dan",
+          1
+        ],
+        [
+          "chol chor chol",
+          1
+        ],
+        [
+          "chol odaiin chol",
+          1
+        ],
+        [
+          "daiin otchor daiin",
+          1
+        ],
+        [
+          "od she od",
+          1
+        ],
+        [
+          "shol kaiin shol",
+          1
+        ],
+        [
+          "kaiin shol kaiin",
+          1
+        ]
+      ],
+      "within_para_null_mean": 65.54,
+      "within_para_oe": 1.312,
+      "within_para_z": 2.53,
+      "within_para_p": 0.00998
+    },
+    "Currier_B": {
+      "n_lines_ge3": 2437,
+      "n_trigrams": 17815,
+      "n_aba": 204,
+      "unique_aba_types": 193,
+      "aba_per_1k_trigrams": 11.451,
+      "within_line_null_mean": 163.03,
+      "within_line_oe": 1.251,
+      "within_line_z": 3.61,
+      "within_line_p": 0.00249,
+      "top10_aba": [
+        [
+          "aiin or aiin",
+          2
+        ],
+        [
+          "qol chedy qol",
+          2
+        ],
+        [
+          "qokain olshey qokain",
+          2
+        ],
+        [
+          "ar aiin ar",
+          2
+        ],
+        [
+          "qokedy qokeedy qokedy",
+          2
+        ],
+        [
+          "qokedy lchedy qokedy",
+          2
+        ],
+        [
+          "shedy qol shedy",
+          2
+        ],
+        [
+          "shedy qokedy shedy",
+          2
+        ],
+        [
+          "qokeey qokeedy qokeey",
+          2
+        ],
+        [
+          "ar al ar",
+          2
+        ]
+      ],
+      "within_para_null_mean": 123.9,
+      "within_para_oe": 1.647,
+      "within_para_z": 7.48,
+      "within_para_p": 0.00249
+    },
+    "Balneo_Q13": {
+      "n_lines_ge3": 724,
+      "n_trigrams": 4707,
+      "n_aba": 85,
+      "unique_aba_types": 81,
+      "aba_per_1k_trigrams": 18.058,
+      "within_line_null_mean": 63.08,
+      "within_line_oe": 1.348,
+      "within_line_z": 3.1,
+      "within_line_p": 0.00998,
+      "top10_aba": [
+        [
+          "qol chedy qol",
+          2
+        ],
+        [
+          "qokain olshey qokain",
+          2
+        ],
+        [
+          "shedy qol shedy",
+          2
+        ],
+        [
+          "shedy qokedy shedy",
+          2
+        ],
+        [
+          "shey ok shey",
+          1
+        ],
+        [
+          "qokain chckhy qokain",
+          1
+        ],
+        [
+          "qol shedy qol",
+          1
+        ],
+        [
+          "shey qoky shey",
+          1
+        ],
+        [
+          "shedy qotar shedy",
+          1
+        ],
+        [
+          "qokain sheety qokain",
+          1
+        ]
+      ],
+      "within_para_null_mean": 50.86,
+      "within_para_oe": 1.671,
+      "within_para_z": 4.9,
+      "within_para_p": 0.00249
+    },
+    "Stars_Q20": {
+      "n_lines_ge3": 1080,
+      "n_trigrams": 8546,
+      "n_aba": 78,
+      "unique_aba_types": 75,
+      "aba_per_1k_trigrams": 9.127,
+      "within_line_null_mean": 61.34,
+      "within_line_oe": 1.272,
+      "within_line_z": 2.31,
+      "within_line_p": 0.01496,
+      "top10_aba": [
+        [
+          "qokeey qokeedy qokeey",
+          2
+        ],
+        [
+          "ar al ar",
+          2
+        ],
+        [
+          "chedy chol chedy",
+          2
+        ],
+        [
+          "okey chedy okey",
+          1
+        ],
+        [
+          "shey lkaiin shey",
+          1
+        ],
+        [
+          "shedy otaiin shedy",
+          1
+        ],
+        [
+          "qokaiin shey qokaiin",
+          1
+        ],
+        [
+          "shey olcheedar shey",
+          1
+        ],
+        [
+          "qokeey chedy qokeey",
+          1
+        ],
+        [
+          "qokeey o qokeey",
+          1
+        ]
+      ],
+      "within_para_null_mean": 43.3,
+      "within_para_oe": 1.801,
+      "within_para_z": 5.46,
+      "within_para_p": 0.00249
+    },
+    "Herbal_B": {
+      "n_lines_ge3": 373,
+      "n_trigrams": 2606,
+      "n_aba": 17,
+      "unique_aba_types": 17,
+      "aba_per_1k_trigrams": 6.523,
+      "within_line_null_mean": 19.72,
+      "within_line_oe": 0.862,
+      "within_line_z": -0.65,
+      "within_line_p": 0.76559,
+      "top10_aba": [
+        [
+          "s aiin s",
+          1
+        ],
+        [
+          "ytedy qokedy ytedy",
+          1
+        ],
+        [
+          "aiin or aiin",
+          1
+        ],
+        [
+          "dy kam dy",
+          1
+        ],
+        [
+          "dy ty dy",
+          1
+        ],
+        [
+          "okar am okar",
+          1
+        ],
+        [
+          "o kaiin o",
+          1
+        ],
+        [
+          "shedy okedal shedy",
+          1
+        ],
+        [
+          "chdam chcthy chdam",
+          1
+        ],
+        [
+          "chky okar chky",
+          1
+        ]
+      ],
+      "within_para_null_mean": 15.96,
+      "within_para_oe": 1.065,
+      "within_para_z": 0.27,
+      "within_para_p": 0.44638
+    },
+    "Herbal_A": {
+      "n_lines_ge3": 1180,
+      "n_trigrams": 5354,
+      "n_aba": 60,
+      "unique_aba_types": 59,
+      "aba_per_1k_trigrams": 11.207,
+      "within_line_null_mean": 54.05,
+      "within_line_oe": 1.11,
+      "within_line_z": 0.9,
+      "within_line_p": 0.1995,
+      "top10_aba": [
+        [
+          "d aiin d",
+          2
+        ],
+        [
+          "chol ky chol",
+          1
+        ],
+        [
+          "dan ytchaiin dan",
+          1
+        ],
+        [
+          "chol chor chol",
+          1
+        ],
+        [
+          "chol odaiin chol",
+          1
+        ],
+        [
+          "daiin otchor daiin",
+          1
+        ],
+        [
+          "od she od",
+          1
+        ],
+        [
+          "shol kaiin shol",
+          1
+        ],
+        [
+          "kaiin shol kaiin",
+          1
+        ],
+        [
+          "chol cholor chol",
+          1
+        ]
+      ],
+      "within_para_null_mean": 47.76,
+      "within_para_oe": 1.256,
+      "within_para_z": 1.93,
+      "within_para_p": 0.0399
+    },
+    "ZL_IT_Unanimous": {
+      "n_lines_ge3": 1555,
+      "n_trigrams": 9021,
+      "n_aba": 103,
+      "unique_aba_types": 100,
+      "aba_per_1k_trigrams": 11.418,
+      "within_line_null_mean": 88.48,
+      "within_line_oe": 1.164,
+      "within_line_z": 1.65,
+      "within_line_p": 0.05736,
+      "top10_aba": [
+        [
+          "qol chedy qol",
+          2
+        ],
+        [
+          "qokedy lchedy qokedy",
+          2
+        ],
+        [
+          "shedy qokedy shedy",
+          2
+        ],
+        [
+          "dan ytchaiin dan",
+          1
+        ],
+        [
+          "chol cholor chol",
+          1
+        ],
+        [
+          "daiin okshody daiin",
+          1
+        ],
+        [
+          "cthy daiin cthy",
+          1
+        ],
+        [
+          "or okaiin or",
+          1
+        ],
+        [
+          "qokol daiin qokol",
+          1
+        ],
+        [
+          "shol chol shol",
+          1
+        ]
+      ],
+      "within_para_null_mean": 77.53,
+      "within_para_oe": 1.329,
+      "within_para_z": 3.02,
+      "within_para_p": 0.00499
+    }
+  },
+  "part2_15c_latin_aba_controls": {
+    "CREMMA_15c_Physical_Lines": {
+      "n_lines_ge3": 6365,
+      "n_trigrams": 37755,
+      "n_aba": 199,
+      "unique_aba_types": 192,
+      "aba_per_1k_trigrams": 5.271,
+      "within_line_null_mean": 198.15,
+      "within_line_oe": 1.004,
+      "within_line_z": 0.07,
+      "within_line_p": 0.45885,
+      "top10_aba": [
+        [
+          "et filio et",
+          4
+        ],
+        [
+          "et filius et",
+          4
+        ],
+        [
+          "in statu in",
+          2
+        ],
+        [
+          "ai\u0303al nescit ai\u0303al",
+          1
+        ],
+        [
+          "alia infanti alia",
+          1
+        ],
+        [
+          "ea\u0303 tuetur.in ea\u0303",
+          1
+        ],
+        [
+          "alia atq\uf1ac alia",
+          1
+        ],
+        [
+          "min\ua770 cupia\u0303 min\ua770",
+          1
+        ],
+        [
+          "aut salutaris aut",
+          1
+        ],
+        [
+          "q\u0363re pauone\u0303 q\u0363re",
+          1
+        ]
+      ]
+    },
+    "CREMMA_15c_Sentence_Units": {
+      "n_lines_ge3": 2891,
+      "n_trigrams": 24493,
+      "n_aba": 148,
+      "unique_aba_types": 135,
+      "aba_per_1k_trigrams": 6.043,
+      "within_line_null_mean": 144.48,
+      "within_line_oe": 1.024,
+      "within_line_z": 0.33,
+      "within_line_p": 0.37656,
+      "top10_aba": [
+        [
+          "medea iason medea",
+          5
+        ],
+        [
+          "iason medea iason",
+          4
+        ],
+        [
+          "et filio et",
+          3
+        ],
+        [
+          "et filius et",
+          3
+        ],
+        [
+          "creon medea creon",
+          2
+        ],
+        [
+          "chor\ua770 nu\u0303ti\ua770 chor\ua770",
+          2
+        ],
+        [
+          "ea\u0303 tuetur.in ea\u0303",
+          1
+        ],
+        [
+          "alia atq\uf1ac alia",
+          1
+        ],
+        [
+          "min\ua770 cupia\u0303 min\ua770",
+          1
+        ],
+        [
+          "aut salutaris aut",
+          1
+        ]
+      ]
+    },
+    "Alphita_15c_Physical_Lines": {
+      "n_lines_ge3": 3833,
+      "n_trigrams": 25211,
+      "n_aba": 219,
+      "unique_aba_types": 205,
+      "aba_per_1k_trigrams": 8.687,
+      "within_line_null_mean": 188.61,
+      "within_line_oe": 1.161,
+      "within_line_z": 2.42,
+      "within_line_p": 0.01247,
+      "top10_aba": [
+        [
+          "diosc iii diosc",
+          3
+        ],
+        [
+          "et pinguia et",
+          3
+        ],
+        [
+          "diosc ii diosc",
+          2
+        ],
+        [
+          "iii diosc iii",
+          2
+        ],
+        [
+          "et tenera et",
+          2
+        ],
+        [
+          "wyrt hzl wyrt",
+          2
+        ],
+        [
+          "nec florem nec",
+          2
+        ],
+        [
+          "et molliora et",
+          2
+        ],
+        [
+          "et aspera et",
+          2
+        ],
+        [
+          "lapis pirites lapis",
+          2
+        ]
+      ]
+    },
+    "Alphita_15c_Entry_Units": {
+      "n_lines_ge3": 1048,
+      "n_trigrams": 14580,
+      "n_aba": 133,
+      "unique_aba_types": 132,
+      "aba_per_1k_trigrams": 9.122,
+      "within_line_null_mean": 113.03,
+      "within_line_oe": 1.177,
+      "within_line_z": 1.98,
+      "within_line_p": 0.03491,
+      "top10_aba": [
+        [
+          "et folia et",
+          2
+        ],
+        [
+          "uel anapelion uel",
+          1
+        ],
+        [
+          "to be to",
+          1
+        ],
+        [
+          "aloes lignum aloes",
+          1
+        ],
+        [
+          "quod artis quod",
+          1
+        ],
+        [
+          "pro ydromelle pro",
+          1
+        ],
+        [
+          "siue masticacio siue",
+          1
+        ],
+        [
+          "lingua agni lingua",
+          1
+        ],
+        [
+          "est species est",
+          1
+        ],
+        [
+          "uel cestros uel",
+          1
+        ]
+      ]
+    }
+  },
+  "part3_nonoverlap_ab_ba_residual": {
+    "total_currierB_rev_occurrences": 321,
+    "co_para_including_aba": 119,
+    "co_para_excluding_aba": 93,
+    "aba_overlap_events_removed": 32,
+    "nonoverlap_event_pairs_remaining": 92,
+    "rev_co_para_including_aba_vs_unigram_null": {
+      "obs_pct": 37.07,
+      "null_mean_pct": 16.73,
+      "z": 5.96,
+      "p_emp": 0.00249
+    },
+    "rev_co_para_excluding_aba_vs_unigram_null": {
+      "obs_pct": 28.97,
+      "null_mean_pct": 13.55,
+      "z": 4.88,
+      "p_emp": 0.00249
+    },
+    "nonoverlap_line_distance_geometry": {
+      "n_event_pairs": 92,
+      "mean_delta_line_obs": 12.663,
+      "mean_delta_line_null": 14.124,
+      "mean_delta_line_z": -1.39,
+      "mean_delta_line_p_shorter": 0.08782,
+      "delta_line_bins": {
+        "d0_same_line": {
+          "obs_pct": 3.26,
+          "null_pct": 2.3,
+          "oe_ratio": 1.42,
+          "z": 0.59,
+          "p_emp_high": 0.36327
+        },
+        "d1_adj_line": {
+          "obs_pct": 8.7,
+          "null_pct": 4.74,
+          "oe_ratio": 1.834,
+          "z": 1.8,
+          "p_emp_high": 0.06387
+        },
+        "d2_lag2": {
+          "obs_pct": 5.43,
+          "null_pct": 4.79,
+          "oe_ratio": 1.135,
+          "z": 0.28,
+          "p_emp_high": 0.44311
+        },
+        "d3p_far": {
+          "obs_pct": 82.61,
+          "null_pct": 88.17,
+          "oe_ratio": 0.937,
+          "z": -1.6,
+          "p_emp_high": 0.96008
+        }
+      },
+      "vertical_alignment_adj_line": {
+        "n": 8,
+        "obs_abs_dpos": 0.3534,
+        "null_abs_dpos": 0.3329,
+        "z": 0.17,
+        "p_aligned": 0.60808
+      },
+      "vertical_alignment_cross_line": {
+        "n": 89,
+        "obs_abs_dpos": 0.2811,
+        "null_abs_dpos": 0.329,
+        "z": -2.02,
+        "p_aligned": 0.02395
+      }
+    }
+  },
+  "summary": {
+    "ms408_aba_rate_1k_full_A_B_balneo_stars_unan": [
+      11.226,
+      10.854,
+      11.451,
+      18.058,
+      9.127,
+      11.418
+    ],
+    "ms408_full_aba_n_lineOE_lineZ_paraOE_paraZ": [
+      293,
+      1.21,
+      3.73,
+      1.535,
+      7.77
+    ],
+    "latin_15c_aba_rate_1k_cremma_phys_sent_alphita_phys_entry": [
+      5.271,
+      6.043,
+      8.687,
+      9.122
+    ],
+    "latin_15c_within_line_z": [
+      0.07,
+      0.33,
+      2.42,
+      1.98
+    ],
+    "nonoverlap_rev_co_obs_null_z_p": [
+      28.97,
+      13.55,
+      4.88,
+      0.00249
+    ],
+    "nonoverlap_d0_d1_d3p_obs_vs_null_z": {
+      "n": 92,
+      "d0": [
+        3.26,
+        2.3,
+        0.59
+      ],
+      "d1": [
+        8.7,
+        4.74,
+        1.8
+      ],
+      "d3p": [
+        82.61,
+        88.17,
+        -1.6
+      ]
+    },
+    "verdict": "MS408_ABA_PALINDROME_SURPASSES_15C_LATIN_AND_NONOVERLAP_AB_BA_SURVIVES_AS_PARAGRAPH_WIDE_DIFFUSION"
+  },
+  "historical_plaintext_words_claimed": 0
+}

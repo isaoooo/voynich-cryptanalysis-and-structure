@@ -1211,6 +1211,9 @@ from exp1192_pure98_reversible_bidirectional_pairs_position_shift_and_r1_audit i
 from exp1193_ke_vs_tr_whole_word_3slot_gradient_and_kt_minimal_pairs import run_exp1193
 from exp1194_currierB_ab_ba_oscillation_line_distance_and_vertical_alignment import run_exp1194
 from exp1195_currierB_vs_A_burstiness_length_ttr_scribe_and_morphology_control import run_exp1195
+from exp1196_kt_minimal_pair_position_context_same_line_order_and_150dpi_ink import run_exp1196
+from exp1197_aba_3word_palindrome_catalog_15c_latin_and_nonoverlap_ab_ba_audit import run_exp1197
+from exp1198_long_currierB_paragraph_progression_drift_burst_kt_and_ttr import run_exp1198
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2433,6 +2436,9 @@ def main():
     r1193 = run_exp1193()
     r1194 = run_exp1194()
     r1195 = run_exp1195()
+    r1196 = run_exp1196()
+    r1197 = run_exp1197()
+    r1198 = run_exp1198()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3877,6 +3883,12 @@ def main():
             "exp1194_osc_d0_aba_overlap": r1194["summary"]["osc_d0_aba_overlap_vs_nonoverlap"][0],
             "exp1195_len_gt80_B_repeat_z": r1195["summary"]["len_gt80_B_obs_null_z_p"][2],
             "exp1195_len20_80_B_repeat_pct": r1195["summary"]["len20_80_unigram_ctrl_A_vs_B_obs_null_z_p"][1][0],
+            "exp1196_general_sameline_kt_pct": r1196["part3_same_line_cooccurrence_order"]["general_kt_interior_full"]["all_lags"]["k_before_t_pct"],
+            "exp1196_exact_minpair_sameline_kt_pct": r1196["part3_same_line_cooccurrence_order"]["exact_minimal_pairs_same_line_interior"]["k_before_t_pct"],
+            "exp1197_ms408_aba_per_1k": r1197["part1_ms408_aba_catalog"]["MS408_Full_Prose"]["aba_per_1k_trigrams"],
+            "exp1197_nonoverlap_ab_ba_z": r1197["part3_nonoverlap_ab_ba_residual"]["rev_co_para_excluding_aba_vs_unigram_null"]["z"],
+            "exp1198_body_pure66_p": r1198["part1_body_only_excluding_P0"]["Currier_B_Long_All_BodyOnly"]["pure66_density_per100bg"]["wilcoxon_p"],
+            "exp1198_body_mattr25_p": r1198["part1_body_only_excluding_P0"]["Currier_B_Long_All_BodyOnly"]["local_mattr25"]["wilcoxon_p"],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }

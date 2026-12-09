@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1195,
-  "n_edges": 1805,
+  "n_nodes": 1198,
+  "n_edges": 1811,
   "status_counts": {
     "refuted": 48,
-    "supported": 1043,
+    "supported": 1046,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1415,
+    "derived_from": 1421,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -40410,6 +40410,11 @@
           "exp_id": "Exp1183",
           "exp_num": 1183,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1198",
+          "exp_num": 1198,
+          "relation": "derived_from"
         }
       ]
     },
@@ -40512,6 +40517,11 @@
         {
           "exp_id": "Exp1186",
           "exp_num": 1186,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1198",
+          "exp_num": 1198,
           "relation": "derived_from"
         }
       ]
@@ -40804,6 +40814,11 @@
           "exp_id": "Exp1194",
           "exp_num": 1194,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1197",
+          "exp_num": 1197,
+          "relation": "derived_from"
         }
       ]
     },
@@ -40828,7 +40843,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1196",
+          "exp_num": 1196,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1194",
@@ -40856,7 +40877,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1197",
+          "exp_num": 1197,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1195",
@@ -40883,6 +40910,97 @@
         {
           "exp_id": "Exp1191",
           "exp_num": 1191,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1198",
+          "exp_num": 1198,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1196",
+      "exp_num": 1196,
+      "title": "Fine-Grained Anatomy of 1-Char k<->t Rightward Shift: Word-Position, Following-Glyph, Same-Line Co-occurrence Order Asymmetry & Verified-Folio 150-dpi Ink Audit",
+      "headline": "Exp1196 (v15.265.0): Fine-Grained Anatomy of the 1-Char k<->t Rightward Shift (75.22%, p=8.79e-8) Word-Position (Initial vs Medial), Following-Glyph Context, Same-Line Co-occurrence Order Asymmetry",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "primary_theme_ja": "テーマE：書記・物理特徴",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 385",
+      "script": "src/exp1196_kt_minimal_pair_position_context_same_line_order_and_150dpi_ink.py",
+      "parents": [
+        {
+          "exp_id": "Exp1193",
+          "exp_num": 1193,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1197",
+      "exp_num": 1197,
+      "title": "Full-Codex A-B-A 3-Word Palindrome Catalog, Real 15th-Century Latin Controls (CREMMA & Alphita) & Residual Non-Overlapping Same-Paragraph A-B / B-A Oscillation Test",
+      "headline": "Exp1197 (v15.265.0): Full-Codex A-B-A 3-Word Palindrome Catalog, Real 15th-Century Latin Controls (CREMMA & Alphita) & Residual Non-Overlapping Same-Paragraph A-B / B-A Oscillation Test.",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 385",
+      "script": "src/exp1197_aba_3word_palindrome_catalog_15c_latin_and_nonoverlap_ab_ba_audit.py",
+      "parents": [
+        {
+          "exp_id": "Exp1192",
+          "exp_num": 1192,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1194",
+          "exp_num": 1194,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1198",
+      "exp_num": 1198,
+      "title": "Within-Paragraph Progression Drift Audit of Long Currier B Paragraphs (>80 Words): Early / Mid / Late Thirds Trajectory of Bigram Burstiness, k/(k+t) Ratio & MATTR-25",
+      "headline": "Exp1198 (v15.265.0): Within-Paragraph Progression Drift Audit of Long Currier B Paragraphs (>80 Words): Early / Mid / Late Thirds Trajectory of Bigram Burstiness Density, k/(k+t) Ratio",
+      "primary_theme": "C_Paragraph_Structure",
+      "primary_theme_ja": "テーマC：段落の仕組み",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 385",
+      "script": "src/exp1198_long_currierB_paragraph_progression_drift_burst_kt_and_ttr.py",
+      "parents": [
+        {
+          "exp_id": "Exp1180",
+          "exp_num": 1180,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1183",
+          "exp_num": 1183,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1195",
+          "exp_num": 1195,
           "relation": "derived_from"
         }
       ],
@@ -57001,6 +57119,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1180",
+      "target": "Exp1198",
+      "source_num": 1180,
+      "target_num": 1198,
+      "relation": "derived_from",
+      "note": "Cited in Exp1198 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1181",
       "target": "Exp1184",
       "source_num": 1181,
@@ -57034,6 +57161,15 @@
       "target_num": 1186,
       "relation": "derived_from",
       "note": "Cited in Exp1186 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1183",
+      "target": "Exp1198",
+      "source_num": 1183,
+      "target_num": 1198,
+      "relation": "derived_from",
+      "note": "Cited in Exp1198 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -57133,6 +57269,42 @@
       "target_num": 1194,
       "relation": "derived_from",
       "note": "Cited in Exp1194 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1192",
+      "target": "Exp1197",
+      "source_num": 1192,
+      "target_num": 1197,
+      "relation": "derived_from",
+      "note": "Cited in Exp1197 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1193",
+      "target": "Exp1196",
+      "source_num": 1193,
+      "target_num": 1196,
+      "relation": "derived_from",
+      "note": "Cited in Exp1196 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1194",
+      "target": "Exp1197",
+      "source_num": 1194,
+      "target_num": 1197,
+      "relation": "derived_from",
+      "note": "Cited in Exp1197 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1195",
+      "target": "Exp1198",
+      "source_num": 1195,
+      "target_num": 1198,
+      "relation": "derived_from",
+      "note": "Cited in Exp1198 docstring",
       "evidence_source": "docstring"
     }
   ]

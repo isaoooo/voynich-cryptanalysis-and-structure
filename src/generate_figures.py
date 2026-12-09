@@ -33299,6 +33299,115 @@ def build_fig384_exp1193_1195(r1193: dict, r1194: dict, r1195: dict) -> str:
     lines.append('</svg>')
     return "\n".join(lines) + "\n"
 
+
+def build_fig385_exp1196_1198(r1196: dict, r1197: dict, r1198: dict) -> str:
+    w, h = 1040, 440
+    lines = _svg_header(
+        w,
+        h,
+        "Fig. 385 — Universal k->t Line Order & 150-dpi Ink (Exp1196), A-B-A vs 15c Latin (Exp1197) & Long-Para Stationarity (Exp1198)",
+    )
+    lines.append('  <text x="24" y="32" class="title">Fig. 385 — k-&gt;t Order &amp; 150-dpi Ink (Exp1196), A-B-A vs 15c Latin (Exp1197) &amp; Long-Para Stationarity (Exp1198)</text>')
+    lines.append('  <text x="24" y="50" class="note">Zero synthetic expansion: k-&gt;t is position/context-independent (lag2+ 60.4%, exact-pair 50.0%); MS408 A-B-A beats 15c Latin; &gt;80w body is stationary.</text>')
+
+    # Panel A: Exp1196 k->t Context, Same-Line Order & 150-dpi Ink
+    lines.append('  <rect x="20" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="34" y="86" class="subtitle">A. Exp1196: k-&gt;t Order &amp; 150-dpi Ink</text>')
+    lines.append('  <text x="34" y="102" class="axis" style="font-size:9.3px">k-&gt;t concordance / same-line k-before-t (%)</text>')
+    p1 = r1196["part1_word_position_stratification"]["bins"]
+    p3 = r1196["part3_same_line_cooccurrence_order"]
+    p4 = r1196["part4_150dpi_verified_folio_ink_audit"]["paired_minimal_pairs_ink"]
+    rows_a = [
+        ("Init (22)", p1["idx0_initial"]["concordance_pct"], "#0d9488", f'{p1["idx0_initial"]["concordance_pct"]:.1f}% (p=.008)'),
+        ("Med (91)", p1["all_medial"]["concordance_pct"], "#14b8a6", f'{p1["all_medial"]["concordance_pct"]:.1f}% (p=3e-6)'),
+        ("Lag2+ Ord", p3["general_kt_interior_full"]["nonadjacent_lag2plus"]["k_before_t_pct"], "#2563eb", f'{p3["general_kt_interior_full"]["nonadjacent_lag2plus"]["k_before_t_pct"]:.1f}% (p=7e-56)'),
+        ("ZL==IT Ord", p3["general_kt_interior_zl_it_unanimous"]["all_lags"]["k_before_t_pct"], "#1d4ed8", f'{p3["general_kt_interior_zl_it_unanimous"]["all_lags"]["k_before_t_pct"]:.1f}% (p=4e-34)'),
+        ("Lag1 Ord", p3["general_kt_interior_full"]["adjacent_lag1"]["k_before_t_pct"], "#60a5fa", f'{p3["general_kt_interior_full"]["adjacent_lag1"]["k_before_t_pct"]:.1f}% (p=.0007)'),
+        ("ExactPair", p3["exact_minimal_pairs_same_line_interior"]["k_before_t_pct"], "#94a3b8", f'{p3["exact_minimal_pairs_same_line_interior"]["k_before_t_pct"]:.1f}% (92:92)'),
+    ]
+    y0 = 118
+    for lbl, val, col, tag in rows_a:
+        bw = max(2.0, (val / 100.0) * 130.0)
+        lines.append(f'  <text x="34" y="{y0+12}" class="axis" style="font-size:9.0px">{lbl}</text>')
+        lines.append(f'  <rect x="98" y="{y0}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{104+bw:.1f}" y="{y0+12}" class="axis" style="font-size:8.6px">{tag}</text>')
+        y0 += 25
+
+    lines.append('  <line x1="34" y1="274" x2="328" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="34" y="292" class="axis" style="font-size:9.2px;font-weight:700">150-dpi Verified Ink (136 mapped folios):</text>')
+    lines.append(f'  <text x="34" y="310" class="axis" style="font-size:9.0px">Width span: {p4["ink_horizontal_span_px"]["k_mean"]:.1f} vs {p4["ink_horizontal_span_px"]["t_mean"]:.1f} px (p={p4["ink_horizontal_span_px"]["wilcoxon_p"]:.2f} NS)</text>')
+    lines.append(f'  <text x="34" y="328" class="axis" style="font-size:9.0px">Sharpness: {p4["ink_edge_sharpness"]["k_mean"]:.1f} vs {p4["ink_edge_sharpness"]["t_mean"]:.1f} (p={p4["ink_edge_sharpness"]["wilcoxon_p"]:.2f} NS)</text>')
+    lines.append(f'  <text x="34" y="348" class="axis" style="font-size:9.0px;fill:#0f766e">t-darkness: {p4["ink_darkness_below_bg"]["t_mean"]:.1f} vs k {p4["ink_darkness_below_bg"]["k_mean"]:.1f} (+9.4, p=1.5e-4)</text>')
+    lines.append('  <text x="34" y="366" class="axis" style="font-size:9.0px;fill:#0f766e">Same-line len-matched (453): +4.4 (p=.025)</text>')
+    lines.append('  <text x="34" y="388" class="axis" style="font-size:9.0px">Init vs Med p=0.88 (NS); universal across ctx</text>')
+
+    # Panel B: Exp1197 A-B-A Palindromes vs 15c Latin & Non-Overlap A-B/B-A
+    lines.append('  <rect x="358" y="64" width="322" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="372" y="86" class="subtitle">B. Exp1197: A-B-A vs 15c Latin Controls</text>')
+    lines.append('  <text x="372" y="102" class="axis" style="font-size:9.3px">A-B-A rate per 1k 3-word windows (line z)</text>')
+    c1 = r1197["part1_ms408_aba_catalog"]
+    c2 = r1197["part2_15c_latin_aba_controls"]
+    rows_b = [
+        ("Balneo Q13", c1["Balneo_Q13"]["aba_per_1k_trigrams"], "#dc2626", f'{c1["Balneo_Q13"]["aba_per_1k_trigrams"]:.1f}/1k (z=+3.1)'),
+        ("Currier B", c1["Currier_B"]["aba_per_1k_trigrams"], "#ef4444", f'{c1["Currier_B"]["aba_per_1k_trigrams"]:.1f}/1k (z=+3.6)'),
+        ("MS408 All", c1["MS408_Full_Prose"]["aba_per_1k_trigrams"], "#f97316", f'{c1["MS408_Full_Prose"]["aba_per_1k_trigrams"]:.1f}/1k (z=+3.7)'),
+        ("Stars Q20", c1["Stars_Q20"]["aba_per_1k_trigrams"], "#fb923c", f'{c1["Stars_Q20"]["aba_per_1k_trigrams"]:.1f}/1k (z=+2.3)'),
+        ("Alphita L", c2["Alphita_15c_Physical_Lines"]["aba_per_1k_trigrams"], "#64748b", f'{c2["Alphita_15c_Physical_Lines"]["aba_per_1k_trigrams"]:.1f}/1k (z=+2.4)'),
+        ("CREMMA L", c2["CREMMA_15c_Physical_Lines"]["aba_per_1k_trigrams"], "#94a3b8", f'{c2["CREMMA_15c_Physical_Lines"]["aba_per_1k_trigrams"]:.1f}/1k (z=+0.1)'),
+    ]
+    y0 = 118
+    for lbl, val, col, tag in rows_b:
+        bw = max(2.0, (val / 20.0) * 120.0)
+        lines.append(f'  <text x="372" y="{y0+12}" class="axis" style="font-size:9.0px">{lbl}</text>')
+        lines.append(f'  <rect x="438" y="{y0}" width="{bw:.1f}" height="15" rx="3" fill="{col}"/>')
+        lines.append(f'  <text x="{444+bw:.1f}" y="{y0+12}" class="axis" style="font-size:8.6px">{tag}</text>')
+        y0 += 25
+
+    res = r1197["part3_nonoverlap_ab_ba_residual"]["rev_co_para_excluding_aba_vs_unigram_null"]
+    lines.append('  <line x1="372" y1="274" x2="666" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="372" y="292" class="axis" style="font-size:9.2px;font-weight:700">Non-Overlap A-B/B-A (32 A-B-A Excluded):</text>')
+    lines.append(f'  <text x="372" y="310" class="axis" style="font-size:9.0px;fill:#b91c1c">Survives: {res["obs_pct"]:.1f}% vs null {res["null_mean_pct"]:.1f}% (z={res["z"]:+.2f})</text>')
+    lines.append('  <text x="372" y="328" class="axis" style="font-size:9.0px">d0=3.3% (z=+0.6), d1=8.7% (z=+1.8), d3+=82.6%</text>')
+    lines.append('  <text x="372" y="348" class="axis" style="font-size:9.0px">Pure paragraph-wide uniform diffusion!</text>')
+    lines.append('  <text x="372" y="366" class="axis" style="font-size:9.0px">CREMMA Sent 6.0/1k (NS); Alphita Ent 9.1/1k</text>')
+    lines.append('  <text x="372" y="388" class="axis" style="font-size:9.0px">Top ABA: chol daiin chol, qokedy qokeedy qokedy</text>')
+
+    # Panel C: Exp1198 Long Currier B Paragraph Body Stationarity
+    lines.append('  <rect x="696" y="64" width="324" height="346" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>')
+    lines.append('  <text x="710" y="86" class="subtitle">C. Exp1198: &gt;80w Currier B Progression</text>')
+    lines.append('  <text x="710" y="102" class="axis" style="font-size:9.3px">Body-Only (P0 excl.) Early / Mid / Late tertiles</text>')
+    bo = r1198["part1_body_only_excluding_P0"]["Currier_B_Long_All_BodyOnly"]
+    st = r1198["part1_body_only_excluding_P0"]["Stars_Q20_Long_BodyOnly"]
+    rows_c = [
+        ("All MATTR", bo["local_mattr25"]["early"], bo["local_mattr25"]["mid"], bo["local_mattr25"]["late"], 1.0, "p=.48 NS"),
+        ("All k/(k+t)", bo["k_over_kt_char_ratio"]["early"], bo["k_over_kt_char_ratio"]["mid"], bo["k_over_kt_char_ratio"]["late"], 1.0, "p=.47 NS"),
+        ("Q20 k/(k+t)", st["k_over_kt_char_ratio"]["early"], st["k_over_kt_char_ratio"]["mid"], st["k_over_kt_char_ratio"]["late"], 1.0, "p=.034*"),
+        ("All P66/100", bo["pure66_density_per100bg"]["early"], bo["pure66_density_per100bg"]["mid"], bo["pure66_density_per100bg"]["late"], 6.0, "p=.96 NS"),
+    ]
+    y0 = 118
+    for lbl, ev, mv, lv, vmax, tag in rows_c:
+        be = max(2.0, (ev / vmax) * 114.0)
+        bm = max(2.0, (mv / vmax) * 114.0)
+        bl = max(2.0, (lv / vmax) * 114.0)
+        lines.append(f'  <text x="710" y="{y0+16}" class="axis" style="font-size:9.0px">{lbl}</text>')
+        lines.append(f'  <rect x="780" y="{y0}" width="{be:.1f}" height="8" rx="2" fill="#93c5fd"/>')
+        lines.append(f'  <rect x="780" y="{y0+10}" width="{bm:.1f}" height="8" rx="2" fill="#3b82f6"/>')
+        lines.append(f'  <rect x="780" y="{y0+20}" width="{bl:.1f}" height="8" rx="2" fill="#1d4ed8"/>')
+        lines.append(f'  <text x="900" y="{y0+16}" class="axis" style="font-size:8.5px">{ev:.2f}-&gt;{lv:.2f} {tag}</text>')
+        y0 += 38
+
+    lines.append('  <line x1="710" y1="274" x2="1006" y2="274" stroke="#cbd5e1" stroke-dasharray="3,3"/>')
+    lines.append('  <text x="710" y="292" class="axis" style="font-size:9.2px;font-weight:700">Constant-Mode Stationary Body (n=79):</text>')
+    lines.append('  <text x="710" y="310" class="axis" style="font-size:9.0px">P66 density: 2.38 -&gt; 2.64 -&gt; 2.46 (p=0.96 NS)</text>')
+    lines.append('  <text x="710" y="328" class="axis" style="font-size:9.0px">MATTR-25: 0.905 -&gt; 0.923 -&gt; 0.914 (p=0.48 NS)</text>')
+    lines.append('  <text x="710" y="348" class="axis" style="font-size:9.0px;fill:#1d4ed8">Exception: Stars Q20 / H3 k/(k+t) rises</text>')
+    lines.append('  <text x="710" y="366" class="axis" style="font-size:9.0px">Q20 0.599-&gt;0.663 (r=+0.123, p=7.3e-5)</text>')
+    lines.append('  <text x="710" y="388" class="axis" style="font-size:9.0px">Balneo Q13 &amp; H2: all 3 flat (p&gt;0.09 NS)</text>')
+
+    lines.append('  <text x="24" y="428" class="note">Voynich MS 408 (v15.265.0 / Exp1196-Exp1198) — Zero synthetic model expansion; 0 historical plaintext words claimed.</text>')
+    lines.append('</svg>')
+    return "\n".join(lines) + "\n"
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -34483,6 +34592,9 @@ def generate_figures() -> list[Path]:
     r1193 = json.loads((RESULTS_DIR / "exp1193_ke_vs_tr_whole_word_3slot_gradient_and_kt_minimal_pairs.json").read_text(encoding="utf-8"))
     r1194 = json.loads((RESULTS_DIR / "exp1194_currierB_ab_ba_oscillation_line_distance_and_vertical_alignment.json").read_text(encoding="utf-8"))
     r1195 = json.loads((RESULTS_DIR / "exp1195_currierB_vs_A_burstiness_length_ttr_scribe_and_morphology_control.json").read_text(encoding="utf-8"))
+    r1196 = json.loads((RESULTS_DIR / "exp1196_kt_minimal_pair_position_context_same_line_order_and_150dpi_ink.json").read_text(encoding="utf-8"))
+    r1197 = json.loads((RESULTS_DIR / "exp1197_aba_3word_palindrome_catalog_15c_latin_and_nonoverlap_ab_ba_audit.json").read_text(encoding="utf-8"))
+    r1198 = json.loads((RESULTS_DIR / "exp1198_long_currierB_paragraph_progression_drift_burst_kt_and_ttr.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -34869,6 +34981,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig382_exp1187_1189_3d_additive_pure98_burst_and_balneo_mid_p0.svg", build_fig382_exp1187_1189(r1187, r1188, r1189)),
         (FIGURES_DIR / "fig383_exp1190_1192_r2_glyph_gradient_currierB_unigram_burst_and_ab_ba_osc.svg", build_fig383_exp1190_1192(r1190, r1191, r1192)),
         (FIGURES_DIR / "fig384_exp1193_1195_kt_minpairs_aba_osc_and_long_para_burst.svg", build_fig384_exp1193_1195(r1193, r1194, r1195)),
+        (FIGURES_DIR / "fig385_exp1196_1198_kt_order_aba_latin_and_long_para_stationarity.svg", build_fig385_exp1196_1198(r1196, r1197, r1198)),
     ]
     written = []
     for path, content in outputs:

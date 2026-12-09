@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1195,
+  "n_experiments_indexed": 1198,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32577,6 +32577,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Currier B vs Currier A Bigram Burstiness Dissociation: Paragraph-Length Control, TTR Control, Scribe H2 vs H3 Split & Bursty-Chain Morphology",
       "headline": "Exp1195 (v15.264.0): Why Does Currier B Exhibit Bigram-Specific Paragraph Burstiness While Currier A Is Null? — Paragraph-Length Control, Lexical-Diversity (TTR) Control, Scribe H2 vs H3",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1196,
+      "exp_id": "Exp1196",
+      "script": "src/exp1196_kt_minimal_pair_position_context_same_line_order_and_150dpi_ink.py",
+      "result_json": "results/exp1196_kt_minimal_pair_position_context_same_line_order_and_150dpi_ink.json",
+      "figure": "Fig. 385",
+      "primary_theme": "E_Codicology_and_Materiality",
+      "themes": [
+        "E_Codicology_and_Materiality",
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Fine-Grained Anatomy of 1-Char k<->t Rightward Shift: Word-Position, Following-Glyph, Same-Line Co-occurrence Order Asymmetry & Verified-Folio 150-dpi Ink Audit",
+      "headline": "Exp1196 (v15.265.0): Fine-Grained Anatomy of the 1-Char k<->t Rightward Shift (75.22%, p=8.79e-8) Word-Position (Initial vs Medial), Following-Glyph Context, Same-Line Co-occurrence Order Asymmetry",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1197,
+      "exp_id": "Exp1197",
+      "script": "src/exp1197_aba_3word_palindrome_catalog_15c_latin_and_nonoverlap_ab_ba_audit.py",
+      "result_json": "results/exp1197_aba_3word_palindrome_catalog_15c_latin_and_nonoverlap_ab_ba_audit.json",
+      "figure": "Fig. 385",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Full-Codex A-B-A 3-Word Palindrome Catalog, Real 15th-Century Latin Controls (CREMMA & Alphita) & Residual Non-Overlapping Same-Paragraph A-B / B-A Oscillation Test",
+      "headline": "Exp1197 (v15.265.0): Full-Codex A-B-A 3-Word Palindrome Catalog, Real 15th-Century Latin Controls (CREMMA & Alphita) & Residual Non-Overlapping Same-Paragraph A-B / B-A Oscillation Test.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1198,
+      "exp_id": "Exp1198",
+      "script": "src/exp1198_long_currierB_paragraph_progression_drift_burst_kt_and_ttr.py",
+      "result_json": "results/exp1198_long_currierB_paragraph_progression_drift_burst_kt_and_ttr.json",
+      "figure": "Fig. 385",
+      "primary_theme": "C_Paragraph_Structure",
+      "themes": [
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Within-Paragraph Progression Drift Audit of Long Currier B Paragraphs (>80 Words): Early / Mid / Late Thirds Trajectory of Bigram Burstiness, k/(k+t) Ratio & MATTR-25",
+      "headline": "Exp1198 (v15.265.0): Within-Paragraph Progression Drift Audit of Long Currier B Paragraphs (>80 Words): Early / Mid / Late Thirds Trajectory of Bigram Burstiness Density, k/(k+t) Ratio",
       "fdr_tests": []
     }
   ]
