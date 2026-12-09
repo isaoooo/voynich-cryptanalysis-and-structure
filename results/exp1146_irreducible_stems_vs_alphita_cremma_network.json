@@ -1,0 +1,301 @@
+{
+  "experiment": "Exp1146",
+  "title": "MS 408 Irreducible Stems vs Real 15th-Century Medical Lexica (Alphita & CREMMA-Medieval-LAT): Burstiness, Co-Occurrence Network & Levenshtein Density",
+  "data_provenance": {
+    "ms408_irreducible": "REAL_HISTORICAL_MANUSCRIPT (ZL3b-n.txt, Exp1145 catalog)",
+    "alphita_glossary": "REAL_15C_MEDICAL_GLOSSARY (local_data/external_15c/alphita_glossary.txt)",
+    "cremma_medieval_lat": "REAL_15C_DIPLOMATIC_MANUSCRIPTS (local_data/external_15c/cremma_medieval_lat/*.chocomufin.xml)"
+  },
+  "ms408_sections": {
+    "HerbalA": {
+      "n_units": 95,
+      "mean_unit_tokens": 83.9,
+      "n_vocab_types": 50,
+      "mean_vocab_freq": 10.18,
+      "per_unit_new_noun_intro_rate": 0.1457,
+      "single_unit_max_share": 0.1963,
+      "single_unit_max_share_null": 0.1689,
+      "single_unit_max_share_excess": 0.0274,
+      "unit_gini": 0.9162,
+      "within_unit_repeat_rate": 0.0849,
+      "within_unit_repeat_null": 0.0481,
+      "burst_ratio_obs_over_null": 1.765,
+      "coocc_graph": {
+        "nodes": 50,
+        "edges": 249,
+        "density": 0.2033,
+        "mean_clustering": 0.6822,
+        "transitivity": 0.4022
+      },
+      "coocc_clustering_null": 0.6648,
+      "coocc_clustering_excess": 0.0174,
+      "lev_neighborhood": {
+        "n_types": 50,
+        "mean_word_len": 3.66,
+        "lev1_has_nb_pct": 78.0,
+        "lev1_mean_deg": 2.0,
+        "lev2_has_nb_pct": 100.0,
+        "lev2_mean_deg": 10.2,
+        "lev1_giant_comp_pct": 24.0
+      }
+    },
+    "Q20": {
+      "n_units": 22,
+      "mean_unit_tokens": 467.8,
+      "n_vocab_types": 97,
+      "mean_vocab_freq": 9.41,
+      "per_unit_new_noun_intro_rate": 0.1639,
+      "single_unit_max_share": 0.264,
+      "single_unit_max_share_null": 0.2379,
+      "single_unit_max_share_excess": 0.0261,
+      "unit_gini": 0.7459,
+      "within_unit_repeat_rate": 0.2001,
+      "within_unit_repeat_null": 0.158,
+      "burst_ratio_obs_over_null": 1.267,
+      "coocc_graph": {
+        "nodes": 97,
+        "edges": 2710,
+        "density": 0.582,
+        "mean_clustering": 0.7533,
+        "transitivity": 0.7018
+      },
+      "coocc_clustering_null": 0.7747,
+      "coocc_clustering_excess": -0.0214,
+      "lev_neighborhood": {
+        "n_types": 97,
+        "mean_word_len": 4.784,
+        "lev1_has_nb_pct": 79.38,
+        "lev1_mean_deg": 1.526,
+        "lev2_has_nb_pct": 100.0,
+        "lev2_mean_deg": 6.845,
+        "lev1_giant_comp_pct": 12.37
+      }
+    },
+    "BalneoQ13": {
+      "n_units": 19,
+      "mean_unit_tokens": 328.4,
+      "n_vocab_types": 41,
+      "mean_vocab_freq": 13.98,
+      "per_unit_new_noun_intro_rate": 0.1171,
+      "single_unit_max_share": 0.2915,
+      "single_unit_max_share_null": 0.2353,
+      "single_unit_max_share_excess": 0.0562,
+      "unit_gini": 0.7129,
+      "within_unit_repeat_rate": 0.2949,
+      "within_unit_repeat_null": 0.2172,
+      "burst_ratio_obs_over_null": 1.358,
+      "coocc_graph": {
+        "nodes": 41,
+        "edges": 553,
+        "density": 0.6744,
+        "mean_clustering": 0.8292,
+        "transitivity": 0.7815
+      },
+      "coocc_clustering_null": 0.8508,
+      "coocc_clustering_excess": -0.0216,
+      "lev_neighborhood": {
+        "n_types": 41,
+        "mean_word_len": 4.707,
+        "lev1_has_nb_pct": 65.85,
+        "lev1_mean_deg": 1.073,
+        "lev2_has_nb_pct": 100.0,
+        "lev2_mean_deg": 4.537,
+        "lev1_giant_comp_pct": 19.51
+      }
+    }
+  },
+  "ms408_eva_surface_lev_controls": {
+    "HerbalA_EVA": {
+      "n_types": 50,
+      "mean_word_len": 4.36,
+      "lev1_has_nb_pct": 70.0,
+      "lev1_mean_deg": 1.12,
+      "lev2_has_nb_pct": 94.0,
+      "lev2_mean_deg": 6.52,
+      "lev1_giant_comp_pct": 12.0
+    },
+    "Q20_EVA": {
+      "n_types": 97,
+      "mean_word_len": 5.66,
+      "lev1_has_nb_pct": 76.29,
+      "lev1_mean_deg": 1.34,
+      "lev2_has_nb_pct": 98.97,
+      "lev2_mean_deg": 5.711,
+      "lev1_giant_comp_pct": 13.4
+    }
+  },
+  "external_15c_benchmarks": {
+    "Alphita_Matched_to_HerbalA": {
+      "n_units": 95,
+      "mean_unit_tokens": 83.9,
+      "n_vocab_types": 50,
+      "mean_vocab_freq": 10.3,
+      "per_unit_new_noun_intro_rate": 0.0804,
+      "single_unit_max_share": 0.222,
+      "single_unit_max_share_null": 0.1696,
+      "single_unit_max_share_excess": 0.0523,
+      "unit_gini": 0.9199,
+      "within_unit_repeat_rate": 0.1307,
+      "within_unit_repeat_null": 0.049,
+      "burst_ratio_obs_over_null": 2.669,
+      "coocc_graph": {
+        "nodes": 50,
+        "edges": 247,
+        "density": 0.2016,
+        "mean_clustering": 0.6225,
+        "transitivity": 0.3993
+      },
+      "coocc_clustering_null": 0.6655,
+      "coocc_clustering_excess": -0.043,
+      "lev_neighborhood": {
+        "n_types": 50,
+        "mean_word_len": 5.98,
+        "lev1_has_nb_pct": 12.0,
+        "lev1_mean_deg": 0.12,
+        "lev2_has_nb_pct": 32.0,
+        "lev2_mean_deg": 0.4,
+        "lev1_giant_comp_pct": 4.0
+      }
+    },
+    "Alphita_Matched_to_Q20": {
+      "n_units": 22,
+      "mean_unit_tokens": 467.8,
+      "n_vocab_types": 97,
+      "mean_vocab_freq": 9.39,
+      "per_unit_new_noun_intro_rate": 0.1282,
+      "single_unit_max_share": 0.3266,
+      "single_unit_max_share_null": 0.2397,
+      "single_unit_max_share_excess": 0.0869,
+      "unit_gini": 0.768,
+      "within_unit_repeat_rate": 0.2777,
+      "within_unit_repeat_null": 0.1601,
+      "burst_ratio_obs_over_null": 1.735,
+      "coocc_graph": {
+        "nodes": 97,
+        "edges": 2272,
+        "density": 0.488,
+        "mean_clustering": 0.7253,
+        "transitivity": 0.6557
+      },
+      "coocc_clustering_null": 0.7736,
+      "coocc_clustering_excess": -0.0483,
+      "lev_neighborhood": {
+        "n_types": 97,
+        "mean_word_len": 5.866,
+        "lev1_has_nb_pct": 12.37,
+        "lev1_mean_deg": 0.124,
+        "lev2_has_nb_pct": 44.33,
+        "lev2_mean_deg": 0.804,
+        "lev1_giant_comp_pct": 2.06
+      }
+    },
+    "CREMMA_Raw_Matched_to_HerbalA": {
+      "n_units": 95,
+      "mean_unit_tokens": 458.5,
+      "n_vocab_types": 50,
+      "mean_vocab_freq": 10.16,
+      "per_unit_new_noun_intro_rate": 0.0329,
+      "single_unit_max_share": 0.292,
+      "single_unit_max_share_null": 0.1898,
+      "single_unit_max_share_excess": 0.1022,
+      "unit_gini": 0.9397,
+      "within_unit_repeat_rate": 0.2377,
+      "within_unit_repeat_null": 0.0812,
+      "burst_ratio_obs_over_null": 2.928,
+      "coocc_graph": {
+        "nodes": 50,
+        "edges": 347,
+        "density": 0.2833,
+        "mean_clustering": 0.5567,
+        "transitivity": 0.4691
+      },
+      "coocc_clustering_null": 0.7162,
+      "coocc_clustering_excess": -0.1595,
+      "lev_neighborhood": {
+        "n_types": 50,
+        "mean_word_len": 4.52,
+        "lev1_has_nb_pct": 18.0,
+        "lev1_mean_deg": 0.36,
+        "lev2_has_nb_pct": 72.0,
+        "lev2_mean_deg": 2.04,
+        "lev1_giant_comp_pct": 14.0
+      }
+    },
+    "CREMMA_Atomic1G_Matched_to_HerbalA": {
+      "n_units": 95,
+      "mean_unit_tokens": 458.5,
+      "n_vocab_types": 50,
+      "mean_vocab_freq": 10.18,
+      "per_unit_new_noun_intro_rate": 0.0283,
+      "single_unit_max_share": 0.2906,
+      "single_unit_max_share_null": 0.1896,
+      "single_unit_max_share_excess": 0.101,
+      "unit_gini": 0.94,
+      "within_unit_repeat_rate": 0.2429,
+      "within_unit_repeat_null": 0.0829,
+      "burst_ratio_obs_over_null": 2.931,
+      "coocc_graph": {
+        "nodes": 50,
+        "edges": 322,
+        "density": 0.2629,
+        "mean_clustering": 0.5633,
+        "transitivity": 0.4565
+      },
+      "coocc_clustering_null": 0.7157,
+      "coocc_clustering_excess": -0.1524,
+      "lev_neighborhood": {
+        "n_types": 50,
+        "mean_word_len": 4.18,
+        "lev1_has_nb_pct": 22.0,
+        "lev1_mean_deg": 0.32,
+        "lev2_has_nb_pct": 72.0,
+        "lev2_mean_deg": 2.0,
+        "lev1_giant_comp_pct": 10.0
+      }
+    }
+  },
+  "summary": {
+    "HerbalA_MS408_vs_Alphita_vs_CREMMA_newNounRate": [
+      0.1457,
+      0.0804,
+      0.0329
+    ],
+    "HerbalA_MS408_vs_Alphita_vs_CREMMA_burstRatio": [
+      1.765,
+      2.669,
+      2.928
+    ],
+    "HerbalA_MS408_vs_Alphita_vs_CREMMA_maxShare": [
+      0.1963,
+      0.222,
+      0.292
+    ],
+    "HerbalA_MS408_vs_Alphita_vs_CREMMA_cooccClustering": [
+      0.6822,
+      0.6225,
+      0.5567
+    ],
+    "HerbalA_MS408_Paleo_vs_EVA_vs_Alphita_vs_CREMMA_Lev1_hasNb_pct": [
+      78.0,
+      70.0,
+      12.0,
+      18.0,
+      22.0
+    ],
+    "HerbalA_MS408_Paleo_vs_Alphita_vs_CREMMA_Lev2_hasNb_pct": [
+      100.0,
+      32.0,
+      72.0
+    ],
+    "Q20_MS408_vs_Alphita_burstRatio": [
+      1.267,
+      1.735
+    ],
+    "Q20_MS408_Paleo_vs_Alphita_Lev1_hasNb_pct": [
+      79.38,
+      12.37
+    ],
+    "verdict": "CONTENT_LIKE_BURSTINESS_WITH_HIGH_ORTHOGRAPHIC_CLUSTERING"
+  },
+  "historical_plaintext_words_claimed": 0
+}

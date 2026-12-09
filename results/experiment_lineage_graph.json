@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1144,
-  "n_edges": 1726,
+  "n_nodes": 1147,
+  "n_edges": 1730,
   "status_counts": {
     "refuted": 48,
-    "supported": 992,
+    "supported": 995,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1339,
+    "derived_from": 1343,
     "refutes": 25,
     "synthesizes": 297,
     "narrows": 65
@@ -39091,7 +39091,13 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1147",
+          "exp_num": 1147,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1144",
@@ -39111,6 +39117,98 @@
         {
           "exp_id": "Exp1141",
           "exp_num": 1141,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1145",
+          "exp_num": 1145,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1145",
+      "exp_num": 1145,
+      "title": "Complete Irreducible Stem Catalog (4 Sections) & Frequency-Matched Folio-Specificity / Content-Wordness Audit",
+      "headline": "Exp1145 (v15.248.0): Complete Catalog of Section-Specific Irreducible Stems (24.5-41.5% from Exp1144) & Rigorous Folio-Specificity / Content-Wordness Audit.",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 368",
+      "script": "src/exp1145_irreducible_stem_catalog_and_folio_specificity.py",
+      "parents": [
+        {
+          "exp_id": "Exp1144",
+          "exp_num": 1144,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1146",
+          "exp_num": 1146,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1147",
+          "exp_num": 1147,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1146",
+      "exp_num": 1146,
+      "title": "MS 408 Irreducible Stems vs Real 15th-Century Medical Lexica (Alphita & CREMMA-Medieval-LAT): Burstiness, Co-Occurrence Network & Levenshtein Density",
+      "headline": "Exp1146 (v15.248.0): MS 408 Irreducible Stems vs Real 15th-Century Medical Lexica (Alphita Medical Glossary & CREMMA-Medieval-LAT Alto-XML Folios) — Content-Word",
+      "primary_theme": "D_Word_Anatomy",
+      "primary_theme_ja": "テーマD：単語の解体図",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 368",
+      "script": "src/exp1146_irreducible_stems_vs_alphita_cremma_network.py",
+      "parents": [
+        {
+          "exp_id": "Exp1145",
+          "exp_num": 1145,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1147",
+      "exp_num": 1147,
+      "title": "Herbal A Irreducible Stems (Exp1145) vs 150-dpi Raw-Image Botanical Illustration Features (All 87 Folios, Mantel & CCA)",
+      "headline": "Exp1147 (v15.248.0): Herbal A Irreducible Stems (Exp1145) vs 150-dpi Raw-Image Botanical Illustration Features Across All 87 Mapped Herbal A Folios (Mantel & CCA Permutation Audit).",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 368",
+      "script": "src/exp1147_herbalA_irreducible_stems_vs_raw_botanical_illustrations.py",
+      "parents": [
+        {
+          "exp_id": "Exp1143",
+          "exp_num": 1143,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1145",
+          "exp_num": 1145,
           "relation": "derived_from"
         }
       ],
@@ -54650,6 +54748,42 @@
       "target_num": 1144,
       "relation": "derived_from",
       "note": "Cited in Exp1144 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1143",
+      "target": "Exp1147",
+      "source_num": 1143,
+      "target_num": 1147,
+      "relation": "derived_from",
+      "note": "Cited in Exp1147 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1144",
+      "target": "Exp1145",
+      "source_num": 1144,
+      "target_num": 1145,
+      "relation": "derived_from",
+      "note": "Cited in Exp1145 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1145",
+      "target": "Exp1146",
+      "source_num": 1145,
+      "target_num": 1146,
+      "relation": "derived_from",
+      "note": "Cited in Exp1146 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1145",
+      "target": "Exp1147",
+      "source_num": 1145,
+      "target_num": 1147,
+      "relation": "derived_from",
+      "note": "Cited in Exp1147 docstring",
       "evidence_source": "docstring"
     }
   ]

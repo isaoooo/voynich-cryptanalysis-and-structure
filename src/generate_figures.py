@@ -31461,6 +31461,139 @@ def build_fig367_exp1142_1144(r1142: dict, r1143: dict, r1144: dict) -> str:
     return "\n".join(parts)
 
 
+def build_fig368_exp1145_1147(r1145: dict, r1146: dict, r1147: dict) -> str:
+    """Fig. 368 (Exp1145-1147, v15.248.0): Irreducible Stem Folio Specificity, 15c Alphita/CREMMA Network & Botanical Mantel."""
+    s45 = r1145["summary"]
+    s46 = r1146["summary"]
+    s47 = r1147["summary"]
+    ct47 = r1147["coupling_tests"]
+
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500">',
+        '<rect x="0" y="0" width="920" height="500" fill="#fbfbfa"/>',
+        '<text x="24" y="28" font-family="Helvetica,Arial,sans-serif" font-size="13.2" font-weight="bold" fill="#18222f">Fig. 368 (v15.248.0): Irreducible Stem Catalog (Exp1145), 15c Alphita/CREMMA (Exp1146), Botanical Mantel (Exp1147)</text>',
+        '<text x="24" y="45" font-family="Helvetica,Arial,sans-serif" font-size="10.0" fill="#4c5b6b">201 irreducible stems across 4 sections | Real 15c Latin noun network contrast | 87-folio Herbal A pigment-masked illustration coupling</text>',
+    ]
+
+    # Panel A (Left): Exp1145 Single-Folio Max Share (Irreducible vs Freq-Matched Shared)
+    parts.append('<rect x="20" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="32" y="78" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="bold" fill="#18222f">A. Folio Specificity (Exp1145)</text>')
+    parts.append('<text x="32" y="94" font-family="Helvetica,Arial,sans-serif" font-size="9.0" fill="#4c5b6b">Max Single-Folio Share: Irred (dark) vs Shared (gray)</text>')
+    parts.append('<text x="32" y="108" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#4c5b6b">3/4 sig vs freq-matched | 4/4 sig vs shuffle (z=2.9-3.9)</text>')
+
+    a_rows = [
+        ("HerbalA (n=50)", s45["HerbalA_irred_vs_fmShared_maxShare"][0], s45["HerbalA_irred_vs_fmShared_maxShare"][1], "p=0.050", "#b9770e"),
+        ("HerbalB (n=13)", s45["HerbalB_irred_vs_fmShared_maxShare"][0], s45["HerbalB_irred_vs_fmShared_maxShare"][1], "p=0.005*", "#c0392b"),
+        ("Stars Q20 (n=97)", s45["Q20_irred_vs_fmShared_maxShare"][0], s45["Q20_irred_vs_fmShared_maxShare"][1], "p=0.433", "#1f618d"),
+        ("Balneo Q13 (n=41)", s45["BalneoQ13_irred_vs_fmShared_maxShare"][0], s45["BalneoQ13_irred_vs_fmShared_maxShare"][1], "p=0.005*", "#117a65"),
+    ]
+    ay0 = 128
+    max_sh = 0.38
+    for idx, (lbl, irr, shr, ptxt, col) in enumerate(a_rows):
+        y = ay0 + idx * 66
+        bw_i = min(155.0, (irr / max_sh) * 155.0)
+        bw_s = min(155.0, (shr / max_sh) * 155.0)
+        parts.append(f'<text x="32" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="9.0" font-weight="bold" fill="#18222f">{lbl} <tspan font-weight="normal" fill="#566573">({ptxt})</tspan></text>')
+        parts.append(f'<rect x="32" y="{y+16}" width="{bw_i:.1f}" height="12" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{37+bw_i:.1f}" y="{y+26}" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#18222f">Irred {irr:.3f}</text>')
+        parts.append(f'<rect x="32" y="{y+32}" width="{bw_s:.1f}" height="12" rx="2" fill="#aab7b8"/>')
+        parts.append(f'<text x="{37+bw_s:.1f}" y="{y+42}" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#566573">Shared {shr:.3f}</text>')
+
+    parts.append('<rect x="30" y="402" width="266" height="66" rx="4" fill="#fef9e7" stroke="#f9e79f" stroke-width="1"/>')
+    parts.append('<text x="38" y="418" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#7d6608">Slot Bias: Line-Medial, Not Labels</text>')
+    parts.append('<text x="38" y="433" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">Medial share: 87.3% (HA) to 96.3% (HB)</text>')
+    parts.append('<text x="38" y="448" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">Labels @L &lt;=1.1% | W0 depleted in Q20/Q13</text>')
+    parts.append('<text x="38" y="462" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">HA &gt;=50% single-folio spike: only 1/50 (2.0%)</text>')
+
+    # Panel B (Center): Exp1146 MS 408 vs Alphita & CREMMA (Burstiness & Lev=1 Density)
+    parts.append('<rect x="316" y="58" width="288" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="328" y="78" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="bold" fill="#18222f">B. 15c Latin Network (Exp1146)</text>')
+    parts.append('<text x="328" y="94" font-family="Helvetica,Arial,sans-serif" font-size="9.0" fill="#4c5b6b">Freq- &amp; Length-Matched Open-Class Nouns (n=50)</text>')
+    parts.append('<text x="328" y="112" font-family="Helvetica,Arial,sans-serif" font-size="9.0" font-weight="bold" fill="#18222f">1) Lev=1 Neighbor Density (% with &gt;=1 nb)</text>')
+
+    lev_vals = s46["HerbalA_MS408_Paleo_vs_EVA_vs_Alphita_vs_CREMMA_Lev1_hasNb_pct"]
+    b1_rows = [
+        ("MS 408 HA (Paleo)", lev_vals[0], "#c0392b"),
+        ("MS 408 HA (EVA)", lev_vals[1], "#e67e22"),
+        ("CREMMA 15c (Atomic)", lev_vals[4], "#2980b9"),
+        ("CREMMA 15c (Raw)", lev_vals[3], "#5dade2"),
+        ("Alphita 15c Glossary", lev_vals[2], "#117a65"),
+    ]
+    by0 = 122
+    for idx, (lbl, pct, col) in enumerate(b1_rows):
+        y = by0 + idx * 25
+        bw = (pct / 100.0) * 125.0
+        parts.append(f'<text x="328" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#18222f">{lbl}</text>')
+        parts.append(f'<rect x="438" y="{y}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{442+bw:.1f}" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.3" font-weight="bold" fill="{col}">{pct:.1f}%</text>')
+
+    parts.append('<text x="328" y="264" font-family="Helvetica,Arial,sans-serif" font-size="9.0" font-weight="bold" fill="#18222f">2) Repeat Burstiness Ratio (Real / Shuf)</text>')
+    b_vals = s46["HerbalA_MS408_vs_Alphita_vs_CREMMA_burstRatio"]
+    b2_rows = [
+        ("CREMMA 15c Latin", b_vals[2], "#2980b9"),
+        ("Alphita 15c Herbal", b_vals[1], "#117a65"),
+        ("MS 408 HA Irred", b_vals[0], "#c0392b"),
+        ("MS 408 Q20 Irred", s46["Q20_MS408_vs_Alphita_burstRatio"][0], "#7f8c8d"),
+    ]
+    for idx, (lbl, br, col) in enumerate(b2_rows):
+        y = 276 + idx * 28
+        bw = min(125.0, (br / 3.2) * 125.0)
+        parts.append(f'<text x="328" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#18222f">{lbl}</text>')
+        parts.append(f'<rect x="438" y="{y}" width="{bw:.1f}" height="12" rx="2" fill="{col}"/>')
+        parts.append(f'<text x="{442+bw:.1f}" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.3" font-weight="bold" fill="{col}">{br:.2f}x</text>')
+
+    parts.append('<rect x="326" y="402" width="268" height="66" rx="4" fill="#fdedec" stroke="#f5b7b1" stroke-width="1"/>')
+    parts.append('<text x="334" y="418" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#922b21">6.5x Higher Lev=1 Clustering than 15c</text>')
+    parts.append('<text x="334" y="433" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">MS 408 Lev&lt;=2 reaches 100% (Alphita 32%)</text>')
+    parts.append('<text x="334" y="448" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">Burstiness weaker (1.77x vs 2.67-2.93x)</text>')
+    parts.append('<text x="334" y="462" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">Template-variant family, not open nouns</text>')
+
+    # Panel C (Right): Exp1147 Botanical Illustration Coupling (87 Herbal A Folios)
+    parts.append('<rect x="614" y="58" width="286" height="422" rx="6" fill="#ffffff" stroke="#d5dce2" stroke-width="1"/>')
+    parts.append('<text x="626" y="78" font-family="Helvetica,Arial,sans-serif" font-size="11.0" font-weight="bold" fill="#18222f">C. Botanical Coupling (Exp1147)</text>')
+    parts.append(f'<text x="626" y="94" font-family="Helvetica,Arial,sans-serif" font-size="9.0" fill="#4c5b6b">87 Herbal A Folios | 10D Pigment-Masked Features</text>')
+    parts.append('<text x="626" y="108" font-family="Helvetica,Arial,sans-serif" font-size="8.8" fill="#4c5b6b">Mean Illus 20.4% (G 7.1%, B 6.9%, R 1.5%)</text>')
+
+    # Mantel & Partial Mantel bar chart centered at 0
+    parts.append('<text x="626" y="130" font-family="Helvetica,Arial,sans-serif" font-size="9.0" font-weight="bold" fill="#18222f">Partial Mantel r (Folio-Order Controlled)</text>')
+    x0 = 755.0
+    parts.append(f'<line x1="{x0:.1f}" y1="138" x2="{x0:.1f}" y2="250" stroke="#7f8c8d" stroke-width="1" stroke-dasharray="3,2"/>')
+    c_rows = [
+        ("Irred All (n=50)", s47["irred_all_partial_mantel_r_p"][0], s47["irred_all_partial_mantel_r_p"][1], "#c0392b"),
+        ("Irred HighSpec (12)", s47["irred_highspec_partial_mantel_r_p"][0], s47["irred_highspec_partial_mantel_r_p"][1], "#e67e22"),
+        ("Shared Core (196)", s47["shared_ctrl_partial_mantel_r_p"][0], s47["shared_ctrl_partial_mantel_r_p"][1], "#2980b9"),
+    ]
+    for idx, (lbl, rv, pv, col) in enumerate(c_rows):
+        y = 148 + idx * 34
+        bw = abs(rv) * 520.0
+        bx = x0 - bw if rv < 0 else x0
+        parts.append(f'<text x="626" y="{y+10}" font-family="Helvetica,Arial,sans-serif" font-size="8.3" fill="#18222f">{lbl}</text>')
+        parts.append(f'<rect x="{bx:.1f}" y="{y+1}" width="{max(2.0, bw):.1f}" height="12" rx="2" fill="{col}"/>')
+        tx = x0 + 6 if rv < 0 else x0 + bw + 6
+        parts.append(f'<text x="{tx:.1f}" y="{y+11}" font-family="Helvetica,Arial,sans-serif" font-size="8.2" fill="#18222f">r={rv:+.3f} (p={pv:.2f})</text>')
+
+    # CCA & Per-Feature Summary Box
+    cca_ir_r, cca_ir_p = s47["irred_all_cca_r1_p"]
+    cca_sh = ct47["HerbalA_Shared_Core_Control"]["cca_5d"]
+    parts.append('<rect x="624" y="264" width="266" height="126" rx="4" fill="#f4f6f7" stroke="#d5dbdb" stroke-width="1"/>')
+    parts.append('<text x="632" y="282" font-family="Helvetica,Arial,sans-serif" font-size="9.0" font-weight="bold" fill="#18222f">5D CCA &amp; Per-Feature Spearman (5,000x)</text>')
+    parts.append(f'<text x="632" y="300" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#922b21">Irred All CCA r1={cca_ir_r:.3f} (p={cca_ir_p:.3f} NULL)</text>')
+    parts.append(f'<text x="632" y="316" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">Irred All Pillai={s47["irred_all_pillai_p"][0]:.3f} (p={s47["irred_all_pillai_p"][1]:.3f} NULL)</text>')
+    parts.append(f'<text x="632" y="332" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">Irred HighSpec CCA r1=0.518 (p=0.457 NULL)</text>')
+    parts.append(f'<text x="632" y="348" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#1f618d">Shared Core raw CCA r1={cca_sh["cca_r1"]:.3f} (p={cca_sh["cca_r1_perm_p"]:.3f}*)</text>')
+    parts.append('<text x="632" y="364" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#566573">  -&gt; vanishes under folio-order control!</text>')
+    parts.append('<text x="632" y="380" font-family="Helvetica,Arial,sans-serif" font-size="8.4" font-weight="bold" fill="#922b21">Per-Feature Spearman BH-FDR: 0 / 10 sig</text>')
+
+    parts.append('<rect x="624" y="402" width="266" height="66" rx="4" fill="#eaf2f8" stroke="#a9cce3" stroke-width="1"/>')
+    parts.append('<text x="632" y="418" font-family="Helvetica,Arial,sans-serif" font-size="8.8" font-weight="bold" fill="#1b4f72">Verdict: Complete Botanical NULL</text>')
+    parts.append('<text x="632" y="433" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">Irreducible stems do NOT track plant</text>')
+    parts.append('<text x="632" y="448" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">pigment, vertical geometry, or area</text>')
+    parts.append('<text x="632" y="462" font-family="Helvetica,Arial,sans-serif" font-size="8.4" fill="#4c5b6b">(best raw r=-0.145, min BH-FDR q=0.789)</text>')
+
+    parts.append('</svg>')
+    return "\n".join(parts)
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -32594,6 +32727,9 @@ def generate_figures() -> list[Path]:
     r1142 = json.loads((RESULTS_DIR / "exp1142_f57v_polar_autocorr_and_circular_writing_control.json").read_text(encoding="utf-8"))
     r1143 = json.loads((RESULTS_DIR / "exp1143_herbalA_all87_masked_dfa_equalized_and_scribe_pen_geometry.json").read_text(encoding="utf-8"))
     r1144 = json.loads((RESULTS_DIR / "exp1144_currier_ab_residual_wall_and_2stage_transducer.json").read_text(encoding="utf-8"))
+    r1145 = json.loads((RESULTS_DIR / "exp1145_irreducible_stem_catalog.json").read_text(encoding="utf-8"))
+    r1146 = json.loads((RESULTS_DIR / "exp1146_irreducible_stems_vs_alphita_cremma_network.json").read_text(encoding="utf-8"))
+    r1147 = json.loads((RESULTS_DIR / "exp1147_herbalA_irreducible_stems_vs_raw_botanical_illustrations.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -32963,6 +33099,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig365_exp1136_1138_alien_glyphs_zero_trans_dfa_and_rewiring.svg", build_fig365_exp1136_1138(r1136, r1137, r1138)),
         (FIGURES_DIR / "fig366_exp1139_1141_f57v_f66r_ink_3sec_dfa_and_transducer.svg", build_fig366_exp1139_1141(r1139, r1140, r1141)),
         (FIGURES_DIR / "fig367_exp1142_1144_circular_ctrl_87herbal_and_2stage_wall.svg", build_fig367_exp1142_1144(r1142, r1143, r1144)),
+        (FIGURES_DIR / "fig368_exp1145_1147_irreducible_stems_alphita_and_botanical_mantel.svg", build_fig368_exp1145_1147(r1145, r1146, r1147)),
     ]
     written = []
     for path, content in outputs:

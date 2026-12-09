@@ -1,0 +1,204 @@
+{
+  "experiment": "Exp1147",
+  "title": "Herbal A Irreducible Stems (Exp1145) vs 150-dpi Raw-Image Botanical Illustration Features (All 87 Folios, Mantel & CCA)",
+  "data_provenance": {
+    "text": "REAL_HISTORICAL_MANUSCRIPT (ZL3b-n.txt, Exp1145 Herbal A irreducible stems)",
+    "images": "REAL_150DPI_SCANS (local_data/pages_150dpi/ mapped via local_data/folio_pdf_map.json, N=87 Herbal A folios)"
+  },
+  "botanical_feature_summary_and_spearman": {
+    "illus_area_frac": {
+      "mean_across_87_folios": 0.2038,
+      "std_across_87_folios": 0.0485,
+      "spearman_r_with_irred_share": -0.1449,
+      "spearman_p": 0.18045,
+      "bh_fdr_q": 0.78891
+    },
+    "green_ratio": {
+      "mean_across_87_folios": 0.0709,
+      "std_across_87_folios": 0.0342,
+      "spearman_r_with_irred_share": -0.0848,
+      "spearman_p": 0.43498,
+      "bh_fdr_q": 0.78891
+    },
+    "blue_ratio": {
+      "mean_across_87_folios": 0.0687,
+      "std_across_87_folios": 0.033,
+      "spearman_r_with_irred_share": -0.0316,
+      "spearman_p": 0.77116,
+      "bh_fdr_q": 0.78891
+    },
+    "red_ratio": {
+      "mean_across_87_folios": 0.0148,
+      "std_across_87_folios": 0.0151,
+      "spearman_r_with_irred_share": -0.0925,
+      "spearman_p": 0.39389,
+      "bh_fdr_q": 0.78891
+    },
+    "q1_top_share": {
+      "mean_across_87_folios": 0.2367,
+      "std_across_87_folios": 0.0688,
+      "spearman_r_with_irred_share": 0.037,
+      "spearman_p": 0.73373,
+      "bh_fdr_q": 0.78891
+    },
+    "q2_upper_share": {
+      "mean_across_87_folios": 0.2578,
+      "std_across_87_folios": 0.0913,
+      "spearman_r_with_irred_share": -0.0618,
+      "spearman_p": 0.56955,
+      "bh_fdr_q": 0.78891
+    },
+    "q3_lower_share": {
+      "mean_across_87_folios": 0.3163,
+      "std_across_87_folios": 0.0998,
+      "spearman_r_with_irred_share": 0.0291,
+      "spearman_p": 0.78891,
+      "bh_fdr_q": 0.78891
+    },
+    "q4_bottom_share": {
+      "mean_across_87_folios": 0.1891,
+      "std_across_87_folios": 0.0668,
+      "spearman_r_with_irred_share": -0.0664,
+      "spearman_p": 0.54099,
+      "bh_fdr_q": 0.78891
+    },
+    "edge_complexity": {
+      "mean_across_87_folios": 66.4749,
+      "std_across_87_folios": 11.7932,
+      "spearman_r_with_irred_share": -0.123,
+      "spearman_p": 0.25629,
+      "bh_fdr_q": 0.78891
+    },
+    "aspect_h_over_w": {
+      "mean_across_87_folios": 1.4175,
+      "std_across_87_folios": 0.0316,
+      "spearman_r_with_irred_share": -0.0415,
+      "spearman_p": 0.70291,
+      "bh_fdr_q": 0.78891
+    }
+  },
+  "coupling_tests": {
+    "HerbalA_Irreducible_All": {
+      "subset": "HerbalA_Irreducible_All",
+      "n_stems": 50,
+      "n_valid_folios": 84,
+      "mantel": {
+        "n_folios": 84,
+        "mantel_r": -0.0851,
+        "mantel_z": -2.364,
+        "mantel_perm_p_ge": 0.9916,
+        "partial_mantel_r_ctrl_order": -0.0709,
+        "partial_mantel_z": -2.056,
+        "partial_mantel_perm_p_ge": 0.9798,
+        "n_perm": 5000
+      },
+      "cca_5d": {
+        "k_pca_dims": [
+          5,
+          5
+        ],
+        "cca_r1": 0.3215,
+        "cca_r1_null_mean": 0.3976,
+        "cca_r1_perm_p": 0.88482,
+        "pillai_trace": 0.2405,
+        "pillai_null_mean": 0.2995,
+        "pillai_perm_p": 0.73565,
+        "n_perm": 5000
+      }
+    },
+    "HerbalA_Irreducible_HighSpec": {
+      "subset": "HerbalA_Irreducible_HighSpec_ge25pct",
+      "n_stems": 12,
+      "n_valid_folios": 50,
+      "mantel": {
+        "n_folios": 50,
+        "mantel_r": -0.0348,
+        "mantel_z": -0.992,
+        "mantel_perm_p_ge": 0.83103,
+        "partial_mantel_r_ctrl_order": -0.0432,
+        "partial_mantel_z": -1.255,
+        "partial_mantel_perm_p_ge": 0.89342,
+        "n_perm": 5000
+      },
+      "cca_5d": {
+        "k_pca_dims": [
+          5,
+          5
+        ],
+        "cca_r1": 0.5181,
+        "cca_r1_null_mean": 0.5103,
+        "cca_r1_perm_p": 0.45671,
+        "pillai_trace": 0.4862,
+        "pillai_null_mean": 0.5118,
+        "pillai_perm_p": 0.55549,
+        "n_perm": 5000
+      }
+    },
+    "HerbalA_Shared_Core_Control": {
+      "subset": "HerbalA_Shared_Core_Control",
+      "n_stems": 196,
+      "n_valid_folios": 87,
+      "mantel": {
+        "n_folios": 87,
+        "mantel_r": 0.0446,
+        "mantel_z": 0.657,
+        "mantel_perm_p_ge": 0.25615,
+        "partial_mantel_r_ctrl_order": 0.0042,
+        "partial_mantel_z": 0.034,
+        "partial_mantel_perm_p_ge": 0.47351,
+        "n_perm": 5000
+      },
+      "cca_5d": {
+        "k_pca_dims": [
+          5,
+          5
+        ],
+        "cca_r1": 0.6351,
+        "cca_r1_null_mean": 0.3903,
+        "cca_r1_perm_p": 0.003,
+        "pillai_trace": 0.6178,
+        "pillai_null_mean": 0.2898,
+        "pillai_perm_p": 0.0038,
+        "n_perm": 5000
+      }
+    }
+  },
+  "summary": {
+    "n_herbalA_folios": 87,
+    "mean_botanical_illus_area_pct": 20.38,
+    "mean_green_blue_red_pct": [
+      7.09,
+      6.87,
+      1.48
+    ],
+    "irred_all_n_stems": 50,
+    "irred_all_mantel_r_p": [
+      -0.0851,
+      0.9916
+    ],
+    "irred_all_partial_mantel_r_p": [
+      -0.0709,
+      0.9798
+    ],
+    "irred_all_cca_r1_p": [
+      0.3215,
+      0.88482
+    ],
+    "irred_all_pillai_p": [
+      0.2405,
+      0.73565
+    ],
+    "irred_highspec_n_stems": 12,
+    "irred_highspec_partial_mantel_r_p": [
+      -0.0432,
+      0.89342
+    ],
+    "shared_ctrl_partial_mantel_r_p": [
+      0.0042,
+      0.47351
+    ],
+    "per_feature_bh_fdr_sig_count": 0,
+    "verdict": "NO_STATISTICAL_COUPLING_BETWEEN_IRREDUCIBLE_STEMS_AND_BOTANICAL_FEATURES"
+  },
+  "historical_plaintext_words_claimed": 0
+}

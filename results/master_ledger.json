@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1144,
+  "n_experiments_indexed": 1147,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -31745,6 +31745,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Currier A<->B Post-k=3 Residual Lexical Wall Anatomy & 2-Stage Slot-Aware Transducer Ceiling",
       "headline": "Exp1144 (v15.247.0): Currier A <-> B Post-k=3 Residual Lexical Wall Anatomy & 2-Stage Zero-Dictionary Slot-Aware Transducer Ceiling Audit.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1145,
+      "exp_id": "Exp1145",
+      "script": "src/exp1145_irreducible_stem_catalog_and_folio_specificity.py",
+      "result_json": "results/exp1145_irreducible_stem_catalog.json",
+      "figure": "Fig. 368",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Complete Irreducible Stem Catalog (4 Sections) & Frequency-Matched Folio-Specificity / Content-Wordness Audit",
+      "headline": "Exp1145 (v15.248.0): Complete Catalog of Section-Specific Irreducible Stems (24.5-41.5% from Exp1144) & Rigorous Folio-Specificity / Content-Wordness Audit.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1146,
+      "exp_id": "Exp1146",
+      "script": "src/exp1146_irreducible_stems_vs_alphita_cremma_network.py",
+      "result_json": "results/exp1146_irreducible_stems_vs_alphita_cremma_network.json",
+      "figure": "Fig. 368",
+      "primary_theme": "D_Word_Anatomy",
+      "themes": [
+        "D_Word_Anatomy",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "MS 408 Irreducible Stems vs Real 15th-Century Medical Lexica (Alphita & CREMMA-Medieval-LAT): Burstiness, Co-Occurrence Network & Levenshtein Density",
+      "headline": "Exp1146 (v15.248.0): MS 408 Irreducible Stems vs Real 15th-Century Medical Lexica (Alphita Medical Glossary & CREMMA-Medieval-LAT Alto-XML Folios) — Content-Word",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1147,
+      "exp_id": "Exp1147",
+      "script": "src/exp1147_herbalA_irreducible_stems_vs_raw_botanical_illustrations.py",
+      "result_json": "results/exp1147_herbalA_irreducible_stems_vs_raw_botanical_illustrations.json",
+      "figure": "Fig. 368",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Herbal A Irreducible Stems (Exp1145) vs 150-dpi Raw-Image Botanical Illustration Features (All 87 Folios, Mantel & CCA)",
+      "headline": "Exp1147 (v15.248.0): Herbal A Irreducible Stems (Exp1145) vs 150-dpi Raw-Image Botanical Illustration Features Across All 87 Mapped Herbal A Folios (Mantel & CCA Permutation Audit).",
       "fdr_tests": []
     }
   ]

@@ -1160,6 +1160,9 @@ from exp1141_currier_ab_minimal_10edge_rewiring_transducer_audit import run_exp1
 from exp1142_f57v_polar_autocorr_and_circular_writing_control import run_exp1142
 from exp1143_herbalA_all87_masked_dfa_equalized_and_scribe_pen_geometry import run_exp1143
 from exp1144_currier_ab_residual_wall_and_2stage_transducer import run_exp1144
+from exp1145_irreducible_stem_catalog_and_folio_specificity import run_exp1145
+from exp1146_irreducible_stems_vs_alphita_cremma_network import run_exp1146
+from exp1147_herbalA_irreducible_stems_vs_raw_botanical_illustrations import run_exp1147
 from audit_fdr_and_checksums import run_fdr_and_integrity_audit
 from build_github_pages_viewer import build_viewer
 from exp1_official_naibbe_cryptanalysis import run_exp1
@@ -2331,6 +2334,9 @@ def main():
     r1142 = run_exp1142()
     r1143 = run_exp1143()
     r1144 = run_exp1144()
+    r1145 = run_exp1145()
+    r1146 = run_exp1146()
+    r1147 = run_exp1147()
 
     if args.fast_structural_only or args.ci_fast:
         r1 = _cached("exp1_official_naibbe.json")["results"]
@@ -3685,6 +3691,9 @@ def main():
             "exp1142_f57v_all_vs_zodiac_circ_nn_p": r1142["summary"]["f57v_all_vs_zodiac_circ_nn_p"],
             "exp1143_herbalA_87p_masked_dfa_p": r1143["summary"]["herbalA_full_p"],
             "exp1144_hb_to_ha_2stage_best_cos": r1144["SameGenre_HerbalB_to_HerbalA"]["best_cosine"],
+            "exp1145_total_irreducible_types": r1145["summary"]["total_irreducible_types_4sections"],
+            "exp1146_herbalA_paleo_lev1_hasNb_pct": r1146["summary"]["HerbalA_MS408_Paleo_vs_EVA_vs_Alphita_vs_CREMMA_Lev1_hasNb_pct"][0],
+            "exp1147_irred_all_partial_mantel_p": r1147["summary"]["irred_all_partial_mantel_r_p"][1],
             "audit_positive_claims_surviving_bh_fdr_005": fdr_audit["multiple_testing_summary"]["n_positive_claims_surviving_bh_fdr_005"],
         },
     }
