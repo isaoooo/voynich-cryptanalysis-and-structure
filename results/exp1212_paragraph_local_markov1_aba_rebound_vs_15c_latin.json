@@ -1,0 +1,685 @@
+{
+  "experiment": "Exp1212",
+  "title": "Paragraph-Local & Folio-Local 1st-Order Markov Audit of MS 408's 2.01x A-B-A Rebound (Exact Bigram-Preserving Eulerian Shuffle & LOTO Markov-1 vs 15c Latin)",
+  "delta_vs_prior_exp1197_1206_1208": "Exp1208 tested only corpus-wide 1st-order Markov (293 vs 146.09, 2.006x); Exp1212 newly applies exact bigram-preserving Eulerian shuffles, LOTO folio/paragraph Markov-1, and matched-unit 15c Latin controls to separate local vocabulary burstiness from genuine 2-step non-Markov oscillatory memory.",
+  "corpora": {
+    "MS408_Full_Prose": {
+      "n_lines": 4128,
+      "n_folios": 207,
+      "n_paras": 285,
+      "obs_aba": 293,
+      "corpus_markov1_analytical": {
+        "exp": 146.09,
+        "oe": 2.0056
+      },
+      "folio_markov1_analytical": {
+        "plugin_exp": 290.53,
+        "loto_exp": 252.81,
+        "loto_oe": 1.159
+      },
+      "para_markov1_analytical": {
+        "plugin_exp": 298.65,
+        "loto_exp": 254.79,
+        "loto_oe": 1.15
+      },
+      "para_unigram_shuffle": {
+        "obs": 293,
+        "null_mean": 192.82,
+        "null_sd": 13.03,
+        "oe": 1.5196,
+        "z": 7.686,
+        "p_emp_ge": 0.00498
+      },
+      "folio_markov1_mc": {
+        "obs": 293,
+        "null_mean": 280.65,
+        "null_sd": 23.11,
+        "oe": 1.044,
+        "z": 0.534,
+        "p_emp_ge": 0.28358
+      },
+      "para_markov1_mc": {
+        "obs": 293,
+        "null_mean": 290.24,
+        "null_sd": 23.7,
+        "oe": 1.0095,
+        "z": 0.117,
+        "p_emp_ge": 0.47761
+      },
+      "corpus_exact_bigram_eulerian": {
+        "obs": 293,
+        "null_mean": 154.38,
+        "null_sd": 10.74,
+        "oe": 1.8979,
+        "z": 12.904,
+        "p_emp_ge": 0.00498,
+        "branch_mobility": 0.7722
+      },
+      "folio_exact_bigram_eulerian": {
+        "obs": 293,
+        "null_mean": 273.9,
+        "null_sd": 8.5,
+        "oe": 1.0697,
+        "z": 2.247,
+        "p_emp_ge": 0.0199,
+        "branch_mobility": 0.3994
+      },
+      "para_exact_bigram_eulerian": {
+        "obs": 293,
+        "null_mean": 277.93,
+        "null_sd": 8.84,
+        "oe": 1.0542,
+        "z": 1.705,
+        "p_emp_ge": 0.0398,
+        "branch_mobility": 0.3809
+      }
+    },
+    "ZL_IT_Unanimous": {
+      "n_lines": 1614,
+      "n_folios": 196,
+      "n_paras": 250,
+      "obs_aba": 103,
+      "corpus_markov1_analytical": {
+        "exp": 62.68,
+        "oe": 1.6433
+      },
+      "folio_markov1_analytical": {
+        "plugin_exp": 112.27,
+        "loto_exp": 85.82,
+        "loto_oe": 1.2002
+      },
+      "para_markov1_analytical": {
+        "plugin_exp": 114.05,
+        "loto_exp": 85.66,
+        "loto_oe": 1.2024
+      },
+      "para_unigram_shuffle": {
+        "obs": 103,
+        "null_mean": 78.11,
+        "null_sd": 8.16,
+        "oe": 1.3186,
+        "z": 3.05,
+        "p_emp_ge": 0.00995
+      },
+      "folio_markov1_mc": {
+        "obs": 103,
+        "null_mean": 115.6,
+        "null_sd": 17.49,
+        "oe": 0.891,
+        "z": -0.72,
+        "p_emp_ge": 0.75622
+      },
+      "para_markov1_mc": {
+        "obs": 103,
+        "null_mean": 112.92,
+        "null_sd": 15.92,
+        "oe": 0.9122,
+        "z": -0.623,
+        "p_emp_ge": 0.74129
+      },
+      "corpus_exact_bigram_eulerian": {
+        "obs": 103,
+        "null_mean": 67.98,
+        "null_sd": 7.81,
+        "oe": 1.515,
+        "z": 4.485,
+        "p_emp_ge": 0.00498,
+        "branch_mobility": 0.7278
+      },
+      "folio_exact_bigram_eulerian": {
+        "obs": 103,
+        "null_mean": 101.33,
+        "null_sd": 4.2,
+        "oe": 1.0165,
+        "z": 0.398,
+        "p_emp_ge": 0.36318,
+        "branch_mobility": 0.3014
+      },
+      "para_exact_bigram_eulerian": {
+        "obs": 103,
+        "null_mean": 101.97,
+        "null_sd": 4.33,
+        "oe": 1.0102,
+        "z": 0.239,
+        "p_emp_ge": 0.46766,
+        "branch_mobility": 0.2862
+      }
+    },
+    "Currier_A": {
+      "n_lines": 1556,
+      "n_folios": 114,
+      "n_paras": 142,
+      "obs_aba": 86,
+      "corpus_markov1_analytical": {
+        "exp": 56.58,
+        "oe": 1.52
+      },
+      "folio_markov1_analytical": {
+        "plugin_exp": 91.1,
+        "loto_exp": 73.89,
+        "loto_oe": 1.1639
+      },
+      "para_markov1_analytical": {
+        "plugin_exp": 94.82,
+        "loto_exp": 75.58,
+        "loto_oe": 1.1379
+      },
+      "para_unigram_shuffle": {
+        "obs": 86,
+        "null_mean": 65.01,
+        "null_sd": 8.15,
+        "oe": 1.3229,
+        "z": 2.576,
+        "p_emp_ge": 0.00498
+      },
+      "folio_markov1_mc": {
+        "obs": 86,
+        "null_mean": 87.54,
+        "null_sd": 13.16,
+        "oe": 0.9824,
+        "z": -0.117,
+        "p_emp_ge": 0.56716
+      },
+      "para_markov1_mc": {
+        "obs": 86,
+        "null_mean": 93.57,
+        "null_sd": 14.84,
+        "oe": 0.9191,
+        "z": -0.51,
+        "p_emp_ge": 0.68159
+      },
+      "corpus_exact_bigram_eulerian": {
+        "obs": 86,
+        "null_mean": 61.4,
+        "null_sd": 6.42,
+        "oe": 1.4007,
+        "z": 3.83,
+        "p_emp_ge": 0.00498,
+        "branch_mobility": 0.7098
+      },
+      "folio_exact_bigram_eulerian": {
+        "obs": 86,
+        "null_mean": 83.19,
+        "null_sd": 4.1,
+        "oe": 1.0337,
+        "z": 0.684,
+        "p_emp_ge": 0.28358,
+        "branch_mobility": 0.2916
+      },
+      "para_exact_bigram_eulerian": {
+        "obs": 86,
+        "null_mean": 85.55,
+        "null_sd": 3.73,
+        "oe": 1.0053,
+        "z": 0.122,
+        "p_emp_ge": 0.53731,
+        "branch_mobility": 0.2686
+      }
+    },
+    "Currier_B": {
+      "n_lines": 2467,
+      "n_folios": 82,
+      "n_paras": 111,
+      "obs_aba": 204,
+      "corpus_markov1_analytical": {
+        "exp": 105.5,
+        "oe": 1.9336
+      },
+      "folio_markov1_analytical": {
+        "plugin_exp": 195.6,
+        "loto_exp": 176.25,
+        "loto_oe": 1.1574
+      },
+      "para_markov1_analytical": {
+        "plugin_exp": 200.0,
+        "loto_exp": 176.55,
+        "loto_oe": 1.1555
+      },
+      "para_unigram_shuffle": {
+        "obs": 204,
+        "null_mean": 122.77,
+        "null_sd": 9.88,
+        "oe": 1.6616,
+        "z": 8.219,
+        "p_emp_ge": 0.00498
+      },
+      "folio_markov1_mc": {
+        "obs": 204,
+        "null_mean": 190.83,
+        "null_sd": 18.95,
+        "oe": 1.069,
+        "z": 0.695,
+        "p_emp_ge": 0.22388
+      },
+      "para_markov1_mc": {
+        "obs": 204,
+        "null_mean": 192.79,
+        "null_sd": 23.15,
+        "oe": 1.0581,
+        "z": 0.484,
+        "p_emp_ge": 0.25871
+      },
+      "corpus_exact_bigram_eulerian": {
+        "obs": 204,
+        "null_mean": 112.33,
+        "null_sd": 8.98,
+        "oe": 1.816,
+        "z": 10.203,
+        "p_emp_ge": 0.00498,
+        "branch_mobility": 0.7728
+      },
+      "folio_exact_bigram_eulerian": {
+        "obs": 204,
+        "null_mean": 186.66,
+        "null_sd": 7.31,
+        "oe": 1.0929,
+        "z": 2.372,
+        "p_emp_ge": 0.00995,
+        "branch_mobility": 0.4593
+      },
+      "para_exact_bigram_eulerian": {
+        "obs": 204,
+        "null_mean": 189.08,
+        "null_sd": 8.29,
+        "oe": 1.0789,
+        "z": 1.801,
+        "p_emp_ge": 0.04975,
+        "branch_mobility": 0.4435
+      }
+    },
+    "Balneo_Q13": {
+      "n_lines": 745,
+      "n_folios": 19,
+      "n_paras": 38,
+      "obs_aba": 85,
+      "corpus_markov1_analytical": {
+        "exp": 53.66,
+        "oe": 1.5841
+      },
+      "folio_markov1_analytical": {
+        "plugin_exp": 76.48,
+        "loto_exp": 70.34,
+        "loto_oe": 1.2084
+      },
+      "para_markov1_analytical": {
+        "plugin_exp": 80.05,
+        "loto_exp": 70.98,
+        "loto_oe": 1.1975
+      },
+      "para_unigram_shuffle": {
+        "obs": 85,
+        "null_mean": 51.07,
+        "null_sd": 7.03,
+        "oe": 1.6644,
+        "z": 4.826,
+        "p_emp_ge": 0.00498
+      },
+      "folio_markov1_mc": {
+        "obs": 85,
+        "null_mean": 71.57,
+        "null_sd": 10.74,
+        "oe": 1.1876,
+        "z": 1.251,
+        "p_emp_ge": 0.11443
+      },
+      "para_markov1_mc": {
+        "obs": 85,
+        "null_mean": 73.17,
+        "null_sd": 10.42,
+        "oe": 1.1616,
+        "z": 1.135,
+        "p_emp_ge": 0.12935
+      },
+      "corpus_exact_bigram_eulerian": {
+        "obs": 85,
+        "null_mean": 55.31,
+        "null_sd": 6.42,
+        "oe": 1.5367,
+        "z": 4.624,
+        "p_emp_ge": 0.00498,
+        "branch_mobility": 0.7578
+      },
+      "folio_exact_bigram_eulerian": {
+        "obs": 85,
+        "null_mean": 76.03,
+        "null_sd": 5.52,
+        "oe": 1.118,
+        "z": 1.624,
+        "p_emp_ge": 0.06965,
+        "branch_mobility": 0.5364
+      },
+      "para_exact_bigram_eulerian": {
+        "obs": 85,
+        "null_mean": 77.59,
+        "null_sd": 5.26,
+        "oe": 1.0955,
+        "z": 1.408,
+        "p_emp_ge": 0.09453,
+        "branch_mobility": 0.5051
+      }
+    },
+    "Stars_Q20": {
+      "n_lines": 1084,
+      "n_folios": 23,
+      "n_paras": 25,
+      "obs_aba": 78,
+      "corpus_markov1_analytical": {
+        "exp": 46.64,
+        "oe": 1.6725
+      },
+      "folio_markov1_analytical": {
+        "plugin_exp": 76.1,
+        "loto_exp": 69.12,
+        "loto_oe": 1.1285
+      },
+      "para_markov1_analytical": {
+        "plugin_exp": 76.1,
+        "loto_exp": 69.12,
+        "loto_oe": 1.1285
+      },
+      "para_unigram_shuffle": {
+        "obs": 78,
+        "null_mean": 43.28,
+        "null_sd": 5.69,
+        "oe": 1.802,
+        "z": 6.101,
+        "p_emp_ge": 0.00498
+      },
+      "folio_markov1_mc": {
+        "obs": 78,
+        "null_mean": 76.42,
+        "null_sd": 13.02,
+        "oe": 1.0207,
+        "z": 0.122,
+        "p_emp_ge": 0.43284
+      },
+      "para_markov1_mc": {
+        "obs": 78,
+        "null_mean": 75.93,
+        "null_sd": 14.45,
+        "oe": 1.0273,
+        "z": 0.143,
+        "p_emp_ge": 0.39801
+      },
+      "corpus_exact_bigram_eulerian": {
+        "obs": 78,
+        "null_mean": 49.94,
+        "null_sd": 6.17,
+        "oe": 1.5619,
+        "z": 4.549,
+        "p_emp_ge": 0.00498,
+        "branch_mobility": 0.7271
+      },
+      "folio_exact_bigram_eulerian": {
+        "obs": 78,
+        "null_mean": 72.05,
+        "null_sd": 4.73,
+        "oe": 1.0827,
+        "z": 1.259,
+        "p_emp_ge": 0.12438,
+        "branch_mobility": 0.4671
+      },
+      "para_exact_bigram_eulerian": {
+        "obs": 78,
+        "null_mean": 72.11,
+        "null_sd": 5.3,
+        "oe": 1.0818,
+        "z": 1.113,
+        "p_emp_ge": 0.14925,
+        "branch_mobility": 0.4609
+      }
+    },
+    "Herbal_A": {
+      "n_lines": 1224,
+      "n_folios": 95,
+      "n_paras": 99,
+      "obs_aba": 60,
+      "corpus_markov1_analytical": {
+        "exp": 45.36,
+        "oe": 1.3226
+      },
+      "folio_markov1_analytical": {
+        "plugin_exp": 65.46,
+        "loto_exp": 51.85,
+        "loto_oe": 1.1572
+      },
+      "para_markov1_analytical": {
+        "plugin_exp": 65.63,
+        "loto_exp": 52.02,
+        "loto_oe": 1.1534
+      },
+      "para_unigram_shuffle": {
+        "obs": 60,
+        "null_mean": 47.85,
+        "null_sd": 5.97,
+        "oe": 1.2539,
+        "z": 2.034,
+        "p_emp_ge": 0.02985
+      },
+      "folio_markov1_mc": {
+        "obs": 60,
+        "null_mean": 63.68,
+        "null_sd": 10.67,
+        "oe": 0.9422,
+        "z": -0.345,
+        "p_emp_ge": 0.65672
+      },
+      "para_markov1_mc": {
+        "obs": 60,
+        "null_mean": 64.44,
+        "null_sd": 10.62,
+        "oe": 0.9311,
+        "z": -0.418,
+        "p_emp_ge": 0.67164
+      },
+      "corpus_exact_bigram_eulerian": {
+        "obs": 60,
+        "null_mean": 51.11,
+        "null_sd": 5.43,
+        "oe": 1.1739,
+        "z": 1.636,
+        "p_emp_ge": 0.08458,
+        "branch_mobility": 0.6857
+      },
+      "folio_exact_bigram_eulerian": {
+        "obs": 60,
+        "null_mean": 61.23,
+        "null_sd": 3.55,
+        "oe": 0.98,
+        "z": -0.345,
+        "p_emp_ge": 0.68159,
+        "branch_mobility": 0.2669
+      },
+      "para_exact_bigram_eulerian": {
+        "obs": 60,
+        "null_mean": 61.67,
+        "null_sd": 3.55,
+        "oe": 0.9728,
+        "z": -0.472,
+        "p_emp_ge": 0.74129,
+        "branch_mobility": 0.2639
+      }
+    },
+    "CREMMA_15c_Physical": {
+      "n_lines": 6692,
+      "n_folios": 192,
+      "n_paras": 558,
+      "obs_aba": 199,
+      "corpus_markov1_analytical": {
+        "exp": 182.79,
+        "oe": 1.0887
+      },
+      "folio_markov1_analytical": {
+        "plugin_exp": 255.64,
+        "loto_exp": 211.93,
+        "loto_oe": 0.939
+      },
+      "para_markov1_analytical": {
+        "plugin_exp": 262.39,
+        "loto_exp": 195.57,
+        "loto_oe": 1.0175
+      },
+      "para_unigram_shuffle": {
+        "obs": 199,
+        "null_mean": 184.04,
+        "null_sd": 13.55,
+        "oe": 1.0813,
+        "z": 1.104,
+        "p_emp_ge": 0.1592
+      },
+      "folio_markov1_mc": {
+        "obs": 199,
+        "null_mean": 241.79,
+        "null_sd": 20.79,
+        "oe": 0.823,
+        "z": -2.058,
+        "p_emp_ge": 0.99502
+      },
+      "para_markov1_mc": {
+        "obs": 199,
+        "null_mean": 268.9,
+        "null_sd": 25.39,
+        "oe": 0.74,
+        "z": -2.754,
+        "p_emp_ge": 1.0
+      },
+      "corpus_exact_bigram_eulerian": {
+        "obs": 199,
+        "null_mean": 187.15,
+        "null_sd": 8.75,
+        "oe": 1.0633,
+        "z": 1.355,
+        "p_emp_ge": 0.10945,
+        "branch_mobility": 0.6031
+      },
+      "folio_exact_bigram_eulerian": {
+        "obs": 199,
+        "null_mean": 229.56,
+        "null_sd": 6.05,
+        "oe": 0.8669,
+        "z": -5.052,
+        "p_emp_ge": 1.0,
+        "branch_mobility": 0.305
+      },
+      "para_exact_bigram_eulerian": {
+        "obs": 199,
+        "null_mean": 220.41,
+        "null_sd": 4.91,
+        "oe": 0.9028,
+        "z": -4.361,
+        "p_emp_ge": 1.0,
+        "branch_mobility": 0.2141
+      }
+    },
+    "Alphita_15c_Physical": {
+      "n_lines": 3961,
+      "n_folios": 114,
+      "n_paras": 331,
+      "obs_aba": 219,
+      "corpus_markov1_analytical": {
+        "exp": 295.16,
+        "oe": 0.742
+      },
+      "folio_markov1_analytical": {
+        "plugin_exp": 268.39,
+        "loto_exp": 223.9,
+        "loto_oe": 0.9781
+      },
+      "para_markov1_analytical": {
+        "plugin_exp": 265.98,
+        "loto_exp": 200.6,
+        "loto_oe": 1.0917
+      },
+      "para_unigram_shuffle": {
+        "obs": 219,
+        "null_mean": 146.69,
+        "null_sd": 12.03,
+        "oe": 1.493,
+        "z": 6.011,
+        "p_emp_ge": 0.00498
+      },
+      "folio_markov1_mc": {
+        "obs": 219,
+        "null_mean": 267.18,
+        "null_sd": 26.01,
+        "oe": 0.8197,
+        "z": -1.852,
+        "p_emp_ge": 0.97512
+      },
+      "para_markov1_mc": {
+        "obs": 219,
+        "null_mean": 268.63,
+        "null_sd": 26.17,
+        "oe": 0.8152,
+        "z": -1.896,
+        "p_emp_ge": 0.9602
+      },
+      "corpus_exact_bigram_eulerian": {
+        "obs": 219,
+        "null_mean": 313.96,
+        "null_sd": 11.47,
+        "oe": 0.6975,
+        "z": -8.281,
+        "p_emp_ge": 1.0,
+        "branch_mobility": 0.6375
+      },
+      "folio_exact_bigram_eulerian": {
+        "obs": 219,
+        "null_mean": 252.91,
+        "null_sd": 5.36,
+        "oe": 0.8659,
+        "z": -6.324,
+        "p_emp_ge": 1.0,
+        "branch_mobility": 0.2999
+      },
+      "para_exact_bigram_eulerian": {
+        "obs": 219,
+        "null_mean": 234.24,
+        "null_sd": 3.85,
+        "oe": 0.9349,
+        "z": -3.954,
+        "p_emp_ge": 1.0,
+        "branch_mobility": 0.2184
+      }
+    }
+  },
+  "summary": {
+    "ms408_obs_aba": 293,
+    "ms408_corpus_markov1_exp_oe": [
+      146.09,
+      2.0056
+    ],
+    "ms408_corpus_exact_bigram_eulerian_mean_oe_z": [
+      154.38,
+      1.8979,
+      12.904
+    ],
+    "ms408_folio_exact_bigram_eulerian_mean_oe_z": [
+      273.9,
+      1.0697,
+      2.247
+    ],
+    "ms408_para_exact_bigram_eulerian_mean_oe_z": [
+      277.93,
+      1.0542,
+      1.705
+    ],
+    "ms408_para_unigram_oe_z": [
+      1.5196,
+      7.686
+    ],
+    "cremma_corpus_and_folio_eulerian_oe_z": [
+      1.0633,
+      1.355,
+      0.8669,
+      -5.052
+    ],
+    "alphita_corpus_and_folio_eulerian_oe_z": [
+      0.6975,
+      -8.281,
+      0.8659,
+      -6.324
+    ]
+  },
+  "historical_plaintext_words_claimed": 0
+}

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="440" viewBox="0 0 1260 440" font-family="Helvetica, Arial, sans-serif">
+<rect width="1260" height="440" fill="#ffffff"/>
+<text x="630" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">Fig. 390 — Exp1211 A-B-A&apos; vs A-A&apos; Split, Exp1212 Local Markov-1 Close (CLOSED) &amp; Exp1213 Heaps Slot Saturation</text>
+<rect x="30" y="50" width="380" height="355" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="220" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">A. Exp1211: Lag-1 A-A&apos; vs Lag-2 A-B-A&apos; (z)</text>
+<line x1="215" y1="92" x2="215" y2="295" stroke="#475569" stroke-dasharray="3,3"/>
+<text x="42" y="119" font-size="11" fill="#1e293b">Herbal_A lag1 A-A&apos;</text>
+<rect x="215.0" y="105" width="147.0" height="20" rx="3" fill="#dc2626"/>
+<text x="367.0" y="119" text-anchor="start" font-size="11" font-weight="bold" fill="#dc2626">+6.12</text>
+<text x="42" y="156" font-size="11" fill="#1e293b">Herbal_A lag2 A-B-A&apos;</text>
+<rect x="201.2" y="142" width="13.8" height="20" rx="3" fill="#94a3b8"/>
+<text x="196.2" y="156" text-anchor="end" font-size="11" font-weight="bold" fill="#94a3b8">-0.58</text>
+<text x="42" y="193" font-size="11" fill="#1e293b">Balneo lag1 A-A&apos;</text>
+<rect x="178.2" y="179" width="36.8" height="20" rx="3" fill="#94a3b8"/>
+<text x="173.2" y="193" text-anchor="end" font-size="11" font-weight="bold" fill="#94a3b8">-1.53</text>
+<text x="42" y="230" font-size="11" fill="#1e293b">Balneo lag2 A-B-A&apos;</text>
+<rect x="215.0" y="216" width="63.0" height="20" rx="3" fill="#2563eb"/>
+<text x="283.0" y="230" text-anchor="start" font-size="11" font-weight="bold" fill="#2563eb">+2.62</text>
+<text x="42" y="267" font-size="11" fill="#1e293b">ZL==IT lag2 A-B-A&apos;</text>
+<rect x="215.0" y="253" width="88.5" height="20" rx="3" fill="#0891b2"/>
+<text x="308.5" y="267" text-anchor="start" font-size="11" font-weight="bold" fill="#0891b2">+3.69</text>
+<text x="44" y="325" font-size="11" fill="#334155">Balneo A-B-A&apos; vs exact A-B-A: OR=23.0 (p=2.2e-4)</text>
+<text x="44" y="345" font-size="11" fill="#334155">Balneo A-B-A&apos; vs Herbal A-A&apos; slots: chi2=28.8 (p=2.5e-6)</text>
+<text x="44" y="365" font-size="11" fill="#334155">Balneo B symmetry: 64 front vs 62 back (she&lt;-&gt;qok)</text>
+<text x="44" y="385" font-size="11" fill="#0f766e">Herbal A-A&apos;: 69.6% final-char jitter vs Balneo 46.4%</text>
+<rect x="440" y="50" width="380" height="355" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="630" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">B. Exp1212: A-B-A Local Markov Close (O/E)</text>
+<line x1="685.0" y1="90" x2="685.0" y2="315" stroke="#475569" stroke-dasharray="3,3"/>
+<text x="450" y="112" font-size="11" fill="#1e293b">MS408 Corpus Eul</text>
+<rect x="585" y="98" width="189.8" height="19" rx="3" fill="#dc2626"/>
+<text x="778.8" y="112" font-size="10" font-weight="bold" fill="#dc2626">1.90x (+12.9)</text>
+<text x="450" y="147" font-size="11" fill="#1e293b">MS408 Folio Eul</text>
+<rect x="585" y="133" width="107.0" height="19" rx="3" fill="#f59e0b"/>
+<text x="696.0" y="147" font-size="10" font-weight="bold" fill="#f59e0b">1.07x (+2.2)</text>
+<text x="450" y="182" font-size="11" fill="#1e293b">MS408 Para Eul</text>
+<rect x="585" y="168" width="105.4" height="19" rx="3" fill="#16a34a"/>
+<text x="694.4" y="182" font-size="10" font-weight="bold" fill="#16a34a">1.05x (+1.7)</text>
+<text x="450" y="217" font-size="11" fill="#1e293b">MS408 Para MC</text>
+<rect x="585" y="203" width="101.0" height="19" rx="3" fill="#16a34a"/>
+<text x="690.0" y="217" font-size="10" font-weight="bold" fill="#16a34a">1.01x (+0.1)</text>
+<text x="450" y="252" font-size="11" fill="#1e293b">CREMMA Folio Eul</text>
+<rect x="585" y="238" width="86.7" height="19" rx="3" fill="#2563eb"/>
+<text x="675.7" y="252" font-size="10" font-weight="bold" fill="#2563eb">0.87x (-5.1)</text>
+<text x="450" y="287" font-size="11" fill="#1e293b">Alphita Folio Eul</text>
+<rect x="585" y="273" width="86.6" height="19" rx="3" fill="#1d4ed8"/>
+<text x="675.6" y="287" font-size="10" font-weight="bold" fill="#1d4ed8">0.87x (-6.3)</text>
+<text x="454" y="342" font-size="11" fill="#15803d" font-weight="bold">MS408 Para-Local Markov-1: 293 vs 277.9 (NS)</text>
+<text x="454" y="362" font-size="11" fill="#1d4ed8">15c Latin actively suppresses A-B-A (z=-5.1 to -6.3)</text>
+<text x="454" y="382" font-size="11" fill="#0f172a">Status: A-A / A-B-A Local-Repeat Series CLOSED</text>
+<rect x="850" y="50" width="380" height="355" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="1040" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">C. Exp1213: Heaps beta &amp; Hapax Anatomy</text>
+<text x="860" y="108" font-size="11" fill="#1e293b">CREMMA 15c (5k)</text>
+<rect x="985" y="95" width="177.9" height="18" rx="3" fill="#1d4ed8"/>
+<text x="1167.9" y="108" font-size="11" font-weight="bold" fill="#1d4ed8">0.889</text>
+<text x="860" y="140" font-size="11" fill="#1e293b">Alphita 15c (5k)</text>
+<rect x="985" y="127" width="176.5" height="18" rx="3" fill="#2563eb"/>
+<text x="1166.5" y="140" font-size="11" font-weight="bold" fill="#2563eb">0.882</text>
+<text x="860" y="172" font-size="11" fill="#1e293b">MS408 Full (5k)</text>
+<rect x="985" y="159" width="154.9" height="18" rx="3" fill="#dc2626"/>
+<text x="1144.9" y="172" font-size="11" font-weight="bold" fill="#dc2626">0.774</text>
+<text x="860" y="204" font-size="11" fill="#1e293b">ZL==IT Unan (5k)</text>
+<rect x="985" y="191" width="154.7" height="18" rx="3" fill="#ea580c"/>
+<text x="1144.7" y="204" font-size="11" font-weight="bold" fill="#ea580c">0.774</text>
+<text x="860" y="236" font-size="11" fill="#1e293b">Balneo Q13 (5k)</text>
+<rect x="985" y="223" width="143.5" height="18" rx="3" fill="#f59e0b"/>
+<text x="1133.5" y="236" font-size="11" font-weight="bold" fill="#f59e0b">0.718</text>
+<text x="860" y="268" font-size="11" fill="#1e293b">MS408 R2 Root</text>
+<rect x="985" y="255" width="130.4" height="18" rx="3" fill="#7c3aed"/>
+<text x="1120.4" y="268" font-size="11" font-weight="bold" fill="#7c3aed">0.652</text>
+<text x="860" y="300" font-size="11" fill="#1e293b">Cap200 R2+R1R3</text>
+<rect x="985" y="287" width="135.3" height="18" rx="3" fill="#0d9488"/>
+<text x="1125.3" y="300" font-size="11" font-weight="bold" fill="#0d9488">0.676</text>
+<text x="864" y="342" font-size="11" fill="#0f766e" font-weight="bold">74.1% of MS408 hapaxes = reused R2 + affixes</text>
+<text x="864" y="362" font-size="11" fill="#334155">(ZL==IT: 74.3% reused R2 vs 25.7% novel R2)</text>
+<text x="864" y="382" font-size="11" fill="#334155">R1/R3 saturate instantly (V=18, beta&lt;0.02)</text>
+<text x="630" y="428" text-anchor="middle" font-size="11" fill="#64748b">v15.270.0 | 1,213 Experiments | 390 Figures | Zero historical plaintext words claimed</text>
+</svg>

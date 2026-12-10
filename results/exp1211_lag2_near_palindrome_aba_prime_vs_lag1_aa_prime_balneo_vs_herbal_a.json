@@ -1,0 +1,892 @@
+{
+  "experiment": "Exp1211",
+  "title": "Direct Dissection of Lag=2 Near-Palindromes (A-B-A', Lev(A,A')==1) vs Lag=1 Adjacent Near-Repeats (A-A') Across Balneo_Q13 and Herbal_A",
+  "delta_vs_prior_exp1158_1160_1163_1208_1210": "Exp1158/1160/1163 studied lag=1 adjacent Lev=1 only and Exp1208 studied exact A-B-A only; Exp1211 newly dissects lag=2 near-palindromes A-B-A' (intervening B, R1/R2/R3 edit slots, length/suffix directionality, and paragraph co-occurrence) against Herbal_A lag=1 A-A'.",
+  "part1_lag1_aa_prime_vs_lag2_aba_prime_rates": {
+    "MS408_Full_Prose": {
+      "n_lines": 4128,
+      "lag1_AA_prime": {
+        "obs": 1117,
+        "denom": 30200,
+        "rate_per_1k": 36.987,
+        "null_mean": 959.57,
+        "oe": 1.1641,
+        "z": 6.107
+      },
+      "lag2_ABA_prime": {
+        "obs": 881,
+        "denom": 26099,
+        "rate_per_1k": 33.756,
+        "null_mean": 803.69,
+        "oe": 1.0962,
+        "z": 2.753
+      },
+      "lag2_exact_ABA_obs": 293
+    },
+    "ZL_IT_Unanimous": {
+      "n_lines": 1614,
+      "lag1_AA_prime": {
+        "obs": 386,
+        "denom": 10615,
+        "rate_per_1k": 36.364,
+        "null_mean": 343.11,
+        "oe": 1.125,
+        "z": 2.859
+      },
+      "lag2_ABA_prime": {
+        "obs": 327,
+        "denom": 9021,
+        "rate_per_1k": 36.249,
+        "null_mean": 281.47,
+        "oe": 1.1617,
+        "z": 3.686
+      },
+      "lag2_exact_ABA_obs": 103
+    },
+    "Currier_A": {
+      "n_lines": 1556,
+      "lag1_AA_prime": {
+        "obs": 403,
+        "denom": 9472,
+        "rate_per_1k": 42.546,
+        "null_mean": 318.92,
+        "oe": 1.2636,
+        "z": 5.247
+      },
+      "lag2_ABA_prime": {
+        "obs": 265,
+        "denom": 7923,
+        "rate_per_1k": 33.447,
+        "null_mean": 256.78,
+        "oe": 1.032,
+        "z": 0.541
+      },
+      "lag2_exact_ABA_obs": 86
+    },
+    "Currier_B": {
+      "n_lines": 2467,
+      "lag1_AA_prime": {
+        "obs": 697,
+        "denom": 20267,
+        "rate_per_1k": 34.391,
+        "null_mean": 633.75,
+        "oe": 1.0998,
+        "z": 2.883
+      },
+      "lag2_ABA_prime": {
+        "obs": 609,
+        "denom": 17815,
+        "rate_per_1k": 34.185,
+        "null_mean": 534.62,
+        "oe": 1.1391,
+        "z": 3.79
+      },
+      "lag2_exact_ABA_obs": 204
+    },
+    "Balneo_Q13": {
+      "n_lines": 745,
+      "lag1_AA_prime": {
+        "obs": 193,
+        "denom": 5439,
+        "rate_per_1k": 35.484,
+        "null_mean": 211.02,
+        "oe": 0.9146,
+        "z": -1.535
+      },
+      "lag2_ABA_prime": {
+        "obs": 207,
+        "denom": 4707,
+        "rate_per_1k": 43.977,
+        "null_mean": 174.75,
+        "oe": 1.1845,
+        "z": 2.625
+      },
+      "lag2_exact_ABA_obs": 85
+    },
+    "Herbal_A": {
+      "n_lines": 1224,
+      "lag1_AA_prime": {
+        "obs": 309,
+        "denom": 6573,
+        "rate_per_1k": 47.01,
+        "null_mean": 233.71,
+        "oe": 1.3221,
+        "z": 6.125
+      },
+      "lag2_ABA_prime": {
+        "obs": 181,
+        "denom": 5354,
+        "rate_per_1k": 33.806,
+        "null_mean": 187.63,
+        "oe": 0.9647,
+        "z": -0.577
+      },
+      "lag2_exact_ABA_obs": 60
+    },
+    "Stars_Q20": {
+      "n_lines": 1084,
+      "lag1_AA_prime": {
+        "obs": 324,
+        "denom": 9629,
+        "rate_per_1k": 33.648,
+        "null_mean": 263.41,
+        "oe": 1.23,
+        "z": 4.401
+      },
+      "lag2_ABA_prime": {
+        "obs": 251,
+        "denom": 8546,
+        "rate_per_1k": 29.37,
+        "null_mean": 225.24,
+        "oe": 1.1144,
+        "z": 1.929
+      },
+      "lag2_exact_ABA_obs": 78
+    }
+  },
+  "part2_structural_dissection": {
+    "MS408_Full_Prose": {
+      "n_aba_prime": 881,
+      "n_aa_prime": 1117,
+      "aba_prime_slot_counts": {
+        "R1_prefix_only": 230,
+        "R3_suffix_only": 117,
+        "R2_root_only": 68,
+        "boundary_or_multi": 466
+      },
+      "aba_prime_slot_pct": {
+        "R1_prefix_only": 26.11,
+        "R3_suffix_only": 13.28,
+        "R2_root_only": 7.72,
+        "boundary_or_multi": 52.89
+      },
+      "aa_prime_slot_counts": {
+        "R1_prefix_only": 268,
+        "R3_suffix_only": 157,
+        "R2_root_only": 78,
+        "boundary_or_multi": 614
+      },
+      "aa_prime_slot_pct": {
+        "R1_prefix_only": 23.99,
+        "R3_suffix_only": 14.06,
+        "R2_root_only": 6.98,
+        "boundary_or_multi": 54.97
+      },
+      "intervening_B_symmetry": {
+        "front_A_back_B": 249,
+        "back_A_front_B": 242,
+        "same_r1_AB_pct": 11.58,
+        "mean_len_A": 4.288,
+        "mean_len_B": 4.792,
+        "mean_len_Ap": 4.275,
+        "len_B_vs_outer_mw_p": 2.4077845188673285e-10
+      },
+      "directionality_A_to_Ap": {
+        "mean_dlen_Ap_minus_A": -0.0136,
+        "n_longer_vs_shorter": [
+          228,
+          240
+        ],
+        "longer_pct_of_len_changing": 48.72,
+        "wilcoxon_p": 0.5790997419539188
+      },
+      "para_cooccurrence_with_exact_ABA": {
+        "n_paras": 285,
+        "table_both_abap_ex_neither": [
+          114,
+          96,
+          16,
+          59
+        ],
+        "or": 4.3789,
+        "fisher_p": 7.997822003751458e-07
+      },
+      "para_cooccurrence_with_AA_prime": {
+        "table_both_abap_aa_neither": [
+          189,
+          21,
+          37,
+          38
+        ],
+        "or": 9.2432,
+        "fisher_p": 2.0265953475264864e-12
+      },
+      "top8_r1_triples": [
+        [
+          "NONE->NONE->NONE",
+          25
+        ],
+        [
+          "che->NONE->che",
+          15
+        ],
+        [
+          "she->qok->she",
+          14
+        ],
+        [
+          "qok->che->qok",
+          12
+        ],
+        [
+          "che->qok->che",
+          9
+        ],
+        [
+          "qok->qok->qok",
+          9
+        ],
+        [
+          "che->qo->che",
+          9
+        ],
+        [
+          "NONE->o->NONE",
+          8
+        ]
+      ],
+      "top8_A_to_Ap_pairs": [
+        [
+          "shedy -> chedy",
+          13
+        ],
+        [
+          "chey -> chedy",
+          11
+        ],
+        [
+          "or -> ol",
+          9
+        ],
+        [
+          "chedy -> shedy",
+          9
+        ],
+        [
+          "shey -> shedy",
+          8
+        ],
+        [
+          "dain -> daiin",
+          7
+        ],
+        [
+          "daiin -> dain",
+          7
+        ],
+        [
+          "qokeedy -> qokeey",
+          7
+        ]
+      ]
+    },
+    "ZL_IT_Unanimous": {
+      "n_aba_prime": 327,
+      "n_aa_prime": 386,
+      "aba_prime_slot_counts": {
+        "R1_prefix_only": 86,
+        "R3_suffix_only": 56,
+        "R2_root_only": 25,
+        "boundary_or_multi": 160
+      },
+      "aba_prime_slot_pct": {
+        "R1_prefix_only": 26.3,
+        "R3_suffix_only": 17.13,
+        "R2_root_only": 7.65,
+        "boundary_or_multi": 48.93
+      },
+      "aa_prime_slot_counts": {
+        "R1_prefix_only": 83,
+        "R3_suffix_only": 84,
+        "R2_root_only": 28,
+        "boundary_or_multi": 191
+      },
+      "aa_prime_slot_pct": {
+        "R1_prefix_only": 21.5,
+        "R3_suffix_only": 21.76,
+        "R2_root_only": 7.25,
+        "boundary_or_multi": 49.48
+      },
+      "intervening_B_symmetry": {
+        "front_A_back_B": 101,
+        "back_A_front_B": 83,
+        "same_r1_AB_pct": 8.87,
+        "mean_len_A": 4.694,
+        "mean_len_B": 5.006,
+        "mean_len_Ap": 4.706,
+        "len_B_vs_outer_mw_p": 0.003785354306669978
+      },
+      "directionality_A_to_Ap": {
+        "mean_dlen_Ap_minus_A": 0.0122,
+        "n_longer_vs_shorter": [
+          90,
+          86
+        ],
+        "longer_pct_of_len_changing": 51.14,
+        "wilcoxon_p": 0.763024600552995
+      },
+      "para_cooccurrence_with_exact_ABA": {
+        "n_paras": 250,
+        "table_both_abap_ex_neither": [
+          55,
+          69,
+          19,
+          107
+        ],
+        "or": 4.4889,
+        "fisher_p": 4.281533244273459e-07
+      },
+      "para_cooccurrence_with_AA_prime": {
+        "table_both_abap_aa_neither": [
+          109,
+          15,
+          49,
+          77
+        ],
+        "or": 11.419,
+        "fisher_p": 1.9893960272141487e-16
+      },
+      "top8_r1_triples": [
+        [
+          "she->qok->she",
+          9
+        ],
+        [
+          "qok->che->qok",
+          8
+        ],
+        [
+          "che->qok->che",
+          7
+        ],
+        [
+          "qok->qok->qok",
+          5
+        ],
+        [
+          "che->NONE->che",
+          5
+        ],
+        [
+          "qok->she->qok",
+          5
+        ],
+        [
+          "she->qo->she",
+          4
+        ],
+        [
+          "qok->qo->qok",
+          4
+        ]
+      ],
+      "top8_A_to_Ap_pairs": [
+        [
+          "qokeedy -> qokeey",
+          7
+        ],
+        [
+          "chor -> chol",
+          5
+        ],
+        [
+          "chedy -> shedy",
+          4
+        ],
+        [
+          "shey -> shedy",
+          4
+        ],
+        [
+          "qokaiin -> qokain",
+          4
+        ],
+        [
+          "shedy -> chedy",
+          4
+        ],
+        [
+          "chedy -> chey",
+          4
+        ],
+        [
+          "okaiin -> otaiin",
+          3
+        ]
+      ]
+    },
+    "Balneo_Q13": {
+      "n_aba_prime": 207,
+      "n_aa_prime": 193,
+      "aba_prime_slot_counts": {
+        "R1_prefix_only": 58,
+        "R3_suffix_only": 36,
+        "R2_root_only": 17,
+        "boundary_or_multi": 96
+      },
+      "aba_prime_slot_pct": {
+        "R1_prefix_only": 28.02,
+        "R3_suffix_only": 17.39,
+        "R2_root_only": 8.21,
+        "boundary_or_multi": 46.38
+      },
+      "aa_prime_slot_counts": {
+        "R1_prefix_only": 54,
+        "R3_suffix_only": 40,
+        "R2_root_only": 11,
+        "boundary_or_multi": 88
+      },
+      "aa_prime_slot_pct": {
+        "R1_prefix_only": 27.98,
+        "R3_suffix_only": 20.73,
+        "R2_root_only": 5.7,
+        "boundary_or_multi": 45.6
+      },
+      "intervening_B_symmetry": {
+        "front_A_back_B": 64,
+        "back_A_front_B": 62,
+        "same_r1_AB_pct": 7.73,
+        "mean_len_A": 4.623,
+        "mean_len_B": 4.744,
+        "mean_len_Ap": 4.589,
+        "len_B_vs_outer_mw_p": 0.29984940736535837
+      },
+      "directionality_A_to_Ap": {
+        "mean_dlen_Ap_minus_A": -0.0338,
+        "n_longer_vs_shorter": [
+          56,
+          63
+        ],
+        "longer_pct_of_len_changing": 47.06,
+        "wilcoxon_p": 0.5210751666671833
+      },
+      "para_cooccurrence_with_exact_ABA": {
+        "n_paras": 38,
+        "table_both_abap_ex_neither": [
+          23,
+          3,
+          3,
+          9
+        ],
+        "or": 23.0,
+        "fisher_p": 0.00021930506008101686
+      },
+      "para_cooccurrence_with_AA_prime": {
+        "table_both_abap_aa_neither": [
+          24,
+          2,
+          1,
+          11
+        ],
+        "or": 132.0,
+        "fisher_p": 7.250297390356694e-07
+      },
+      "top8_r1_triples": [
+        [
+          "she->qok->she",
+          8
+        ],
+        [
+          "qok->she->qok",
+          6
+        ],
+        [
+          "qok->che->qok",
+          4
+        ],
+        [
+          "o->che->qo",
+          4
+        ],
+        [
+          "che->NONE->che",
+          4
+        ],
+        [
+          "che->o->che",
+          4
+        ],
+        [
+          "che->qok->che",
+          4
+        ],
+        [
+          "she->qo->che",
+          3
+        ]
+      ],
+      "top8_A_to_Ap_pairs": [
+        [
+          "chedy -> shedy",
+          8
+        ],
+        [
+          "shedy -> chedy",
+          5
+        ],
+        [
+          "ol -> qol",
+          5
+        ],
+        [
+          "chey -> chedy",
+          5
+        ],
+        [
+          "shedy -> shey",
+          4
+        ],
+        [
+          "qokeedy -> qokeey",
+          4
+        ],
+        [
+          "chedy -> chey",
+          4
+        ],
+        [
+          "shey -> chey",
+          3
+        ]
+      ]
+    },
+    "Herbal_A": {
+      "n_aba_prime": 181,
+      "n_aa_prime": 309,
+      "aba_prime_slot_counts": {
+        "R1_prefix_only": 39,
+        "R3_suffix_only": 15,
+        "R2_root_only": 10,
+        "boundary_or_multi": 117
+      },
+      "aba_prime_slot_pct": {
+        "R1_prefix_only": 21.55,
+        "R3_suffix_only": 8.29,
+        "R2_root_only": 5.52,
+        "boundary_or_multi": 64.64
+      },
+      "aa_prime_slot_counts": {
+        "R1_prefix_only": 43,
+        "R3_suffix_only": 34,
+        "R2_root_only": 17,
+        "boundary_or_multi": 215
+      },
+      "aa_prime_slot_pct": {
+        "R1_prefix_only": 13.92,
+        "R3_suffix_only": 11.0,
+        "R2_root_only": 5.5,
+        "boundary_or_multi": 69.58
+      },
+      "intervening_B_symmetry": {
+        "front_A_back_B": 50,
+        "back_A_front_B": 52,
+        "same_r1_AB_pct": 13.26,
+        "mean_len_A": 3.53,
+        "mean_len_B": 4.331,
+        "mean_len_Ap": 3.597,
+        "len_B_vs_outer_mw_p": 2.322922467143275e-05
+      },
+      "directionality_A_to_Ap": {
+        "mean_dlen_Ap_minus_A": 0.0663,
+        "n_longer_vs_shorter": [
+          53,
+          41
+        ],
+        "longer_pct_of_len_changing": 56.38,
+        "wilcoxon_p": 0.21582528071600926
+      },
+      "para_cooccurrence_with_exact_ABA": {
+        "n_paras": 99,
+        "table_both_abap_ex_neither": [
+          37,
+          45,
+          7,
+          10
+        ],
+        "or": 1.1746,
+        "fisher_p": 0.7958341437464886
+      },
+      "para_cooccurrence_with_AA_prime": {
+        "table_both_abap_aa_neither": [
+          79,
+          3,
+          16,
+          1
+        ],
+        "or": 1.6458,
+        "fisher_p": 0.5353652238777423
+      },
+      "top8_r1_triples": [
+        [
+          "NONE->NONE->NONE",
+          8
+        ],
+        [
+          "ch->NONE->cho",
+          4
+        ],
+        [
+          "NONE->o->NONE",
+          4
+        ],
+        [
+          "da->c->da",
+          3
+        ],
+        [
+          "c->cho->cho",
+          3
+        ],
+        [
+          "cho->NONE->cho",
+          3
+        ],
+        [
+          "NONE->cho->NONE",
+          3
+        ],
+        [
+          "cho->che->cho",
+          2
+        ]
+      ],
+      "top8_A_to_Ap_pairs": [
+        [
+          "chor -> chol",
+          5
+        ],
+        [
+          "daiin -> dain",
+          5
+        ],
+        [
+          "sho -> shol",
+          4
+        ],
+        [
+          "dain -> daiin",
+          4
+        ],
+        [
+          "cho -> chol",
+          3
+        ],
+        [
+          "s -> y",
+          3
+        ],
+        [
+          "chy -> chey",
+          3
+        ],
+        [
+          "chol -> cheol",
+          2
+        ]
+      ]
+    },
+    "Stars_Q20": {
+      "n_aba_prime": 251,
+      "n_aa_prime": 324,
+      "aba_prime_slot_counts": {
+        "R1_prefix_only": 66,
+        "R3_suffix_only": 52,
+        "R2_root_only": 18,
+        "boundary_or_multi": 115
+      },
+      "aba_prime_slot_pct": {
+        "R1_prefix_only": 26.29,
+        "R3_suffix_only": 20.72,
+        "R2_root_only": 7.17,
+        "boundary_or_multi": 45.82
+      },
+      "aa_prime_slot_counts": {
+        "R1_prefix_only": 86,
+        "R3_suffix_only": 56,
+        "R2_root_only": 32,
+        "boundary_or_multi": 150
+      },
+      "aa_prime_slot_pct": {
+        "R1_prefix_only": 26.54,
+        "R3_suffix_only": 17.28,
+        "R2_root_only": 9.88,
+        "boundary_or_multi": 46.3
+      },
+      "intervening_B_symmetry": {
+        "front_A_back_B": 69,
+        "back_A_front_B": 61,
+        "same_r1_AB_pct": 11.16,
+        "mean_len_A": 4.749,
+        "mean_len_B": 5.167,
+        "mean_len_Ap": 4.765,
+        "len_B_vs_outer_mw_p": 0.023598828515778398
+      },
+      "directionality_A_to_Ap": {
+        "mean_dlen_Ap_minus_A": 0.0159,
+        "n_longer_vs_shorter": [
+          73,
+          69
+        ],
+        "longer_pct_of_len_changing": 51.41,
+        "wilcoxon_p": 0.7371178128996823
+      },
+      "para_cooccurrence_with_exact_ABA": {
+        "n_paras": 25,
+        "table_both_abap_ex_neither": [
+          21,
+          3,
+          0,
+          1
+        ],
+        "or": null,
+        "fisher_p": 0.16
+      },
+      "para_cooccurrence_with_AA_prime": {
+        "table_both_abap_aa_neither": [
+          24,
+          0,
+          1,
+          0
+        ],
+        "or": null,
+        "fisher_p": 1.0
+      },
+      "top8_r1_triples": [
+        [
+          "NONE->NONE->NONE",
+          9
+        ],
+        [
+          "qok->che->qok",
+          7
+        ],
+        [
+          "che->NONE->che",
+          6
+        ],
+        [
+          "che->qo->che",
+          5
+        ],
+        [
+          "she->qok->she",
+          4
+        ],
+        [
+          "qo->ot->ot",
+          4
+        ],
+        [
+          "qok->qok->qok",
+          4
+        ],
+        [
+          "qok->ok->qok",
+          3
+        ]
+      ],
+      "top8_A_to_Ap_pairs": [
+        [
+          "shedy -> chedy",
+          5
+        ],
+        [
+          "chey -> chedy",
+          5
+        ],
+        [
+          "shey -> shedy",
+          4
+        ],
+        [
+          "chey -> shey",
+          3
+        ],
+        [
+          "qokeey -> qokey",
+          3
+        ],
+        [
+          "l -> ol",
+          3
+        ],
+        [
+          "qotaiin -> otaiin",
+          3
+        ],
+        [
+          "l -> y",
+          3
+        ]
+      ]
+    }
+  },
+  "part3_balneo_abap_vs_herbal_aap_slot_test": {
+    "slot_categories": [
+      "R1_prefix_only",
+      "R3_suffix_only",
+      "R2_root_only",
+      "boundary_or_multi"
+    ],
+    "balneo_q13_aba_prime_counts": [
+      58,
+      36,
+      17,
+      96
+    ],
+    "herbal_a_aa_prime_counts": [
+      43,
+      34,
+      17,
+      215
+    ],
+    "chi2_stat_p": [
+      28.7804,
+      2.4903949237597198e-06
+    ],
+    "r3_suffix_only_balneo_abap_pct_vs_herbal_aap_pct": [
+      17.39,
+      11.0
+    ],
+    "r3_suffix_only_fisher_or_p": [
+      1.7028,
+      0.048591692948471626
+    ]
+  },
+  "summary": {
+    "balneo_q13_lag2_abap_rate_and_z": [
+      43.977,
+      2.625
+    ],
+    "balneo_q13_lag1_aap_rate_and_z": [
+      35.484,
+      -1.535
+    ],
+    "herbal_a_lag1_aap_rate_and_z": [
+      47.01,
+      6.125
+    ],
+    "herbal_a_lag2_abap_rate_and_z": [
+      33.806,
+      -0.577
+    ],
+    "balneo_abap_vs_herbal_aap_slot_chi2_p": [
+      28.7804,
+      2.4903949237597198e-06
+    ],
+    "balneo_abap_r3_pct_vs_herbal_aap_r3_pct_p": [
+      17.39,
+      11.0,
+      0.048591692948471626
+    ],
+    "balneo_abap_front_vs_back_B": [
+      64,
+      62
+    ],
+    "ms408_abap_directionality_longer_pct_p": [
+      48.72,
+      0.5790997419539188
+    ]
+  },
+  "historical_plaintext_words_claimed": 0
+}

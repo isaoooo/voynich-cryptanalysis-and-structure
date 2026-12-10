@@ -1,6 +1,6 @@
 {
   "version": "15.242.0",
-  "n_experiments_indexed": 1210,
+  "n_experiments_indexed": 1213,
   "historical_plaintext_words_claimed": 0,
   "unsolved_decipherment_walls": [
     {
@@ -32822,6 +32822,55 @@
       "status_reason": "Reproducible structural / synthesis experiment",
       "title": "Near-Repeat (Lev == 1) Lag 1..4 Decay Curve vs 15th-Century Latin & 3-Component Morphological Edit Decomposition (R1 vs R3 vs R2)",
       "headline": "Exp1210 — Near-Repeat (Lev == 1) Lag 1..4 Decay Curve vs 15th-Century Latin (CREMMA & Alphita) & 3-Component Morphological Edit Decomposition (R1 Prefix-Swap vs R3 Suffix-Swap vs R2 Root-Edit).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1211,
+      "exp_id": "Exp1211",
+      "script": "src/exp1211_lag2_near_palindrome_aba_prime_vs_lag1_aa_prime_balneo_vs_herbal_a.py",
+      "result_json": "results/exp1211_lag2_near_palindrome_aba_prime_vs_lag1_aa_prime_balneo_vs_herbal_a.json",
+      "figure": "Fig. 390",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Direct Dissection of Lag=2 Near-Palindromes (A-B-A', Lev(A,A')==1) vs Lag=1 Adjacent Near-Repeats (A-A') Across Balneo_Q13 and Herbal_A",
+      "headline": "Exp1211 — Direct Dissection of Lag=2 Near-Palindromes (A-B-A', Lev(A,A')==1) vs Lag=1 Adjacent Near-Repeats (A-A') Across Balneo_Q13 and Herbal_A.",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1212,
+      "exp_id": "Exp1212",
+      "script": "src/exp1212_paragraph_local_markov1_aba_rebound_vs_15c_latin.py",
+      "result_json": "results/exp1212_paragraph_local_markov1_aba_rebound_vs_15c_latin.json",
+      "figure": "Fig. 390",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "Paragraph-Local & Folio-Local 1st-Order Markov Audit of MS 408's 2.01x A-B-A Rebound (Exact Bigram-Preserving Eulerian Shuffle & LOTO Markov-1 vs 15c Latin)",
+      "headline": "Exp1212 — Paragraph-Local & Folio-Local 1st-Order Markov Audit of MS 408's 2.01x A-B-A Rebound (Exact Bigram-Preserving Eulerian/Edge-Swap Shuffle & Leave-One-Out Markov-1 vs 15c Latin).",
+      "fdr_tests": []
+    },
+    {
+      "exp_num": 1213,
+      "exp_id": "Exp1213",
+      "script": "src/exp1213_heaps_law_4scale_vocabulary_growth_and_r1_r2_r3_slot_saturation_vs_15c_latin.py",
+      "result_json": "results/exp1213_heaps_law_4scale_vocabulary_growth_and_r1_r2_r3_slot_saturation_vs_15c_latin.json",
+      "figure": "Fig. 390",
+      "primary_theme": "A_Cipher_and_Language",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "title": "4-Scale Heaps' Law Vocabulary Growth (beta) & Hapax Inflow vs 15th-Century Latin, with R1/R2/R3 Slot-Saturation & Combinatorial-Product Decomposition",
+      "headline": "Exp1213 — 4-Scale Heaps' Law Vocabulary Growth (beta) & Hapax Inflow Audit vs 15th-Century Latin (CREMMA & Alphita), with R1/R2/R3 Morphological Slot-Saturation & Combinatorial-Product",
       "fdr_tests": []
     }
   ]

@@ -33872,6 +33872,105 @@ def build_fig389_exp1208_1210(r1208: dict, r1209: dict, r1210: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+
+
+def build_fig390_exp1211_1213(r1211: dict, r1212: dict, r1213: dict) -> str:
+    """Fig. 390: Exp1211 A-B-A&apos; vs A-A&apos; Split, Exp1212 Local Eulerian Markov Close & Exp1213 Heaps/Slot Saturation."""
+    W, H = 1260, 440
+    lines = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Helvetica, Arial, sans-serif">',
+        f'<rect width="{W}" height="{H}" fill="#ffffff"/>',
+        f'<text x="630" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">Fig. 390 — Exp1211 A-B-A&apos; vs A-A&apos; Split, Exp1212 Local Markov-1 Close (CLOSED) &amp; Exp1213 Heaps Slot Saturation</text>',
+    ]
+
+    px, py, pw, ph = 30, 50, 380, 355
+    lines.append(f'<rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append(f'<text x="{px + 190}" y="{py + 22}" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">A. Exp1211: Lag-1 A-A&apos; vs Lag-2 A-B-A&apos; (z)</text>')
+    p1 = r1211["part1_lag1_aa_prime_vs_lag2_aba_prime_rates"]
+    bars_a = [
+        ("Herbal_A lag1 A-A&apos;", p1["Herbal_A"]["lag1_AA_prime"]["z"], "#dc2626"),
+        ("Herbal_A lag2 A-B-A&apos;", p1["Herbal_A"]["lag2_ABA_prime"]["z"], "#94a3b8"),
+        ("Balneo lag1 A-A&apos;", p1["Balneo_Q13"]["lag1_AA_prime"]["z"], "#94a3b8"),
+        ("Balneo lag2 A-B-A&apos;", p1["Balneo_Q13"]["lag2_ABA_prime"]["z"], "#2563eb"),
+        ("ZL==IT lag2 A-B-A&apos;", p1["ZL_IT_Unanimous"]["lag2_ABA_prime"]["z"], "#0891b2"),
+    ]
+    z0_x = px + 185
+    scale_a = 24.0
+    lines.append(f'<line x1="{z0_x}" y1="{py + 42}" x2="{z0_x}" y2="{py + 245}" stroke="#475569" stroke-dasharray="3,3"/>')
+    for idx, (lbl, zv, col) in enumerate(bars_a):
+        by = py + 55 + idx * 37
+        lines.append(f'<text x="{px + 12}" y="{by + 14}" font-size="11" fill="#1e293b">{lbl}</text>')
+        bw = abs(zv) * scale_a
+        bx = z0_x if zv >= 0 else z0_x - bw
+        lines.append(f'<rect x="{bx:.1f}" y="{by}" width="{bw:.1f}" height="20" rx="3" fill="{col}"/>')
+        tx = (bx + bw + 5) if zv >= 0 else (bx - 5)
+        anc = "start" if zv >= 0 else "end"
+        lines.append(f'<text x="{tx:.1f}" y="{by + 14}" text-anchor="{anc}" font-size="11" font-weight="bold" fill="{col}">{zv:+.2f}</text>')
+    chi_p = r1211["part3_balneo_abap_vs_herbal_aap_slot_test"]["chi2_stat_p"]
+    lines.append(f'<text x="{px + 14}" y="{py + 275}" font-size="11" fill="#334155">Balneo A-B-A&apos; vs exact A-B-A: OR=23.0 (p=2.2e-4)</text>')
+    lines.append(f'<text x="{px + 14}" y="{py + 295}" font-size="11" fill="#334155">Balneo A-B-A&apos; vs Herbal A-A&apos; slots: chi2={chi_p[0]:.1f} (p=2.5e-6)</text>')
+    lines.append(f'<text x="{px + 14}" y="{py + 315}" font-size="11" fill="#334155">Balneo B symmetry: 64 front vs 62 back (she&lt;-&gt;qok)</text>')
+    lines.append(f'<text x="{px + 14}" y="{py + 335}" font-size="11" fill="#0f766e">Herbal A-A&apos;: 69.6% final-char jitter vs Balneo 46.4%</text>')
+
+    px2, py2, pw2, ph2 = 440, 50, 380, 355
+    lines.append(f'<rect x="{px2}" y="{py2}" width="{pw2}" height="{ph2}" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append(f'<text x="{px2 + 190}" y="{py2 + 22}" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">B. Exp1212: A-B-A Local Markov Close (O/E)</text>')
+    c_ms = r1212["corpora"]["MS408_Full_Prose"]
+    c_cr = r1212["corpora"]["CREMMA_15c_Physical"]
+    c_al = r1212["corpora"]["Alphita_15c_Physical"]
+    bars_b = [
+        ("MS408 Corpus Eul", c_ms["corpus_exact_bigram_eulerian"]["oe"], c_ms["corpus_exact_bigram_eulerian"]["z"], "#dc2626"),
+        ("MS408 Folio Eul", c_ms["folio_exact_bigram_eulerian"]["oe"], c_ms["folio_exact_bigram_eulerian"]["z"], "#f59e0b"),
+        ("MS408 Para Eul", c_ms["para_exact_bigram_eulerian"]["oe"], c_ms["para_exact_bigram_eulerian"]["z"], "#16a34a"),
+        ("MS408 Para MC", c_ms["para_markov1_mc"]["oe"], c_ms["para_markov1_mc"]["z"], "#16a34a"),
+        ("CREMMA Folio Eul", c_cr["folio_exact_bigram_eulerian"]["oe"], c_cr["folio_exact_bigram_eulerian"]["z"], "#2563eb"),
+        ("Alphita Folio Eul", c_al["folio_exact_bigram_eulerian"]["oe"], c_al["folio_exact_bigram_eulerian"]["z"], "#1d4ed8"),
+    ]
+    x_base = px2 + 145
+    scale_b = 100.0
+    x_one = x_base + 1.0 * scale_b
+    lines.append(f'<line x1="{x_one:.1f}" y1="{py2 + 40}" x2="{x_one:.1f}" y2="{py2 + 265}" stroke="#475569" stroke-dasharray="3,3"/>')
+    for idx, (lbl, oe, zv, col) in enumerate(bars_b):
+        by = py2 + 48 + idx * 35
+        lines.append(f'<text x="{px2 + 10}" y="{by + 14}" font-size="11" fill="#1e293b">{lbl}</text>')
+        bw = oe * scale_b
+        lines.append(f'<rect x="{x_base}" y="{by}" width="{bw:.1f}" height="19" rx="3" fill="{col}"/>')
+        lines.append(f'<text x="{x_base + bw + 4:.1f}" y="{by + 14}" font-size="10" font-weight="bold" fill="{col}">{oe:.2f}x ({zv:+.1f})</text>')
+    lines.append(f'<text x="{px2 + 14}" y="{py2 + 292}" font-size="11" fill="#15803d" font-weight="bold">MS408 Para-Local Markov-1: 293 vs 277.9 (NS)</text>')
+    lines.append(f'<text x="{px2 + 14}" y="{py2 + 312}" font-size="11" fill="#1d4ed8">15c Latin actively suppresses A-B-A (z=-5.1 to -6.3)</text>')
+    lines.append(f'<text x="{px2 + 14}" y="{py2 + 332}" font-size="11" fill="#0f172a">Status: A-A / A-B-A Local-Repeat Series CLOSED</text>')
+
+    px3, py3, pw3, ph3 = 850, 50, 380, 355
+    lines.append(f'<rect x="{px3}" y="{py3}" width="{pw3}" height="{ph3}" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>')
+    lines.append(f'<text x="{px3 + 190}" y="{py3 + 22}" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">C. Exp1213: Heaps beta &amp; Hapax Anatomy</text>')
+    m5 = r1213["summary"]["matched_5k_heaps_beta_ms_vs_zlit_vs_latin"]
+    sl = r1213["part2_r1_r2_r3_slot_saturation_and_counterfactuals"]["MS408_Full_Prose"]
+    bars_c = [
+        ("CREMMA 15c (5k)", m5["CREMMA_15c"], "#1d4ed8"),
+        ("Alphita 15c (5k)", m5["Alphita_15c"], "#2563eb"),
+        ("MS408 Full (5k)", m5["MS408_Full"], "#dc2626"),
+        ("ZL==IT Unan (5k)", m5["ZL_IT_Unanimous"], "#ea580c"),
+        ("Balneo Q13 (5k)", m5["Balneo_Q13"], "#f59e0b"),
+        ("MS408 R2 Root", sl["R2_root_slot"]["heaps_beta"], "#7c3aed"),
+        ("Cap200 R2+R1R3", sl["counterfactual_capped_top200_R2_real_R1R3"]["heaps_beta"], "#0d9488"),
+    ]
+    xc = px3 + 135
+    sc_c = 200.0
+    for idx, (lbl, bv, col) in enumerate(bars_c):
+        by = py3 + 45 + idx * 32
+        lines.append(f'<text x="{px3 + 10}" y="{by + 13}" font-size="11" fill="#1e293b">{lbl}</text>')
+        bw = bv * sc_c
+        lines.append(f'<rect x="{xc}" y="{by}" width="{bw:.1f}" height="18" rx="3" fill="{col}"/>')
+        lines.append(f'<text x="{xc + bw + 5:.1f}" y="{by + 13}" font-size="11" font-weight="bold" fill="{col}">{bv:.3f}</text>')
+    lines.append(f'<text x="{px3 + 14}" y="{py3 + 292}" font-size="11" fill="#0f766e" font-weight="bold">74.1% of MS408 hapaxes = reused R2 + affixes</text>')
+    lines.append(f'<text x="{px3 + 14}" y="{py3 + 312}" font-size="11" fill="#334155">(ZL==IT: 74.3% reused R2 vs 25.7% novel R2)</text>')
+    lines.append(f'<text x="{px3 + 14}" y="{py3 + 332}" font-size="11" fill="#334155">R1/R3 saturate instantly (V=18, beta&lt;0.02)</text>')
+
+    lines.append(f'<text x="630" y="428" text-anchor="middle" font-size="11" fill="#64748b">v15.270.0 | 1,213 Experiments | 390 Figures | Zero historical plaintext words claimed</text>')
+    lines.append('</svg>')
+    return "\n".join(lines) + "\n"
+
+
 def generate_figures() -> list[Path]:
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     r13 = json.loads((RESULTS_DIR / "exp13_line_break_and_layout.json").read_text(encoding="utf-8"))
@@ -35071,6 +35170,9 @@ def generate_figures() -> list[Path]:
     r1208 = json.loads((RESULTS_DIR / "exp1208_aa_vs_aba_lexical_divergence_markov_intervening_b_and_15c_latin.json").read_text(encoding="utf-8"))
     r1209 = json.loads((RESULTS_DIR / "exp1209_folio_y_independent_drifts_150dpi_ink_pitch_and_bifolio_continuity.json").read_text(encoding="utf-8"))
     r1210 = json.loads((RESULTS_DIR / "exp1210_lev1_near_repeat_lag1_to_4_curve_and_r1_r2_r3_edit_decomposition_vs_15c_latin.json").read_text(encoding="utf-8"))
+    r1211 = json.loads((RESULTS_DIR / "exp1211_lag2_near_palindrome_aba_prime_vs_lag1_aa_prime_balneo_vs_herbal_a.json").read_text(encoding="utf-8"))
+    r1212 = json.loads((RESULTS_DIR / "exp1212_paragraph_local_markov1_aba_rebound_vs_15c_latin.json").read_text(encoding="utf-8"))
+    r1213 = json.loads((RESULTS_DIR / "exp1213_heaps_law_4scale_vocabulary_growth_and_r1_r2_r3_slot_saturation_vs_15c_latin.json").read_text(encoding="utf-8"))
 
     outputs = [
         (FIGURES_DIR / "fig1_exp13_line_break_reset.svg", build_fig1_exp13(r13)),
@@ -35462,6 +35564,7 @@ def generate_figures() -> list[Path]:
         (FIGURES_DIR / "fig387_exp1202_1204_folioy_qot_aa_catalog_and_kt_simpson.svg", build_fig387_exp1202_1204(r1202, r1203, r1204)),
         (FIGURES_DIR / "fig388_exp1205_1207_folioy_sawtooth_aa_vs_aba_and_kt_close.svg", build_fig388_exp1205_1207(r1205, r1206, r1207)),
         (FIGURES_DIR / "fig389_exp1208_1210_aba_markov_folioy_close_and_lev1_lag.svg", build_fig389_exp1208_1210(r1208, r1209, r1210)),
+        (FIGURES_DIR / "fig390_exp1211_1213_abap_eulerian_markov_and_heaps_slots.svg", build_fig390_exp1211_1213(r1211, r1212, r1213)),
     ]
     written = []
     for path, content in outputs:

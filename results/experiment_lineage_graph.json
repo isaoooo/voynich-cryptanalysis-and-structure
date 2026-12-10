@@ -1,16 +1,16 @@
 {
   "version": "15.242.0",
   "is_dag_verified": true,
-  "n_nodes": 1210,
-  "n_edges": 1837,
+  "n_nodes": 1213,
+  "n_edges": 1845,
   "status_counts": {
     "refuted": 48,
-    "supported": 1058,
+    "supported": 1061,
     "null": 85,
     "partial": 19
   },
   "edge_relation_counts": {
-    "derived_from": 1447,
+    "derived_from": 1455,
     "refutes": 25,
     "synthesizes": 300,
     "narrows": 65
@@ -15762,6 +15762,11 @@
         {
           "exp_id": "Exp477",
           "exp_num": 477,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1213",
+          "exp_num": 1213,
           "relation": "derived_from"
         }
       ]
@@ -39736,6 +39741,11 @@
           "exp_id": "Exp1210",
           "exp_num": 1210,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1211",
+          "exp_num": 1211,
+          "relation": "derived_from"
         }
       ]
     },
@@ -39970,6 +39980,11 @@
         {
           "exp_id": "Exp1168",
           "exp_num": 1168,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1213",
+          "exp_num": 1213,
           "relation": "derived_from"
         }
       ]
@@ -40365,6 +40380,11 @@
         {
           "exp_id": "Exp1180",
           "exp_num": 1180,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1213",
+          "exp_num": 1213,
           "relation": "derived_from"
         }
       ]
@@ -41067,6 +41087,11 @@
           "exp_id": "Exp1208",
           "exp_num": 1208,
           "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1212",
+          "exp_num": 1212,
+          "relation": "derived_from"
         }
       ]
     },
@@ -41425,7 +41450,18 @@
           "relation": "derived_from"
         }
       ],
-      "children": []
+      "children": [
+        {
+          "exp_id": "Exp1211",
+          "exp_num": 1211,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1212",
+          "exp_num": 1212,
+          "relation": "derived_from"
+        }
+      ]
     },
     {
       "id": "Exp1209",
@@ -41489,6 +41525,107 @@
         {
           "exp_id": "Exp1200",
           "exp_num": 1200,
+          "relation": "derived_from"
+        }
+      ],
+      "children": [
+        {
+          "exp_id": "Exp1211",
+          "exp_num": 1211,
+          "relation": "derived_from"
+        }
+      ]
+    },
+    {
+      "id": "Exp1211",
+      "exp_num": 1211,
+      "title": "Direct Dissection of Lag=2 Near-Palindromes (A-B-A', Lev(A,A')==1) vs Lag=1 Adjacent Near-Repeats (A-A') Across Balneo_Q13 and Herbal_A",
+      "headline": "Exp1211 — Direct Dissection of Lag=2 Near-Palindromes (A-B-A', Lev(A,A')==1) vs Lag=1 Adjacent Near-Repeats (A-A') Across Balneo_Q13 and Herbal_A.",
+      "primary_theme": "F_Illustrations_and_Anchors",
+      "primary_theme_ja": "テーマF：挿絵・ラベル・アンカー",
+      "themes": [
+        "F_Illustrations_and_Anchors"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 390",
+      "script": "src/exp1211_lag2_near_palindrome_aba_prime_vs_lag1_aa_prime_balneo_vs_herbal_a.py",
+      "parents": [
+        {
+          "exp_id": "Exp1158",
+          "exp_num": 1158,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1208",
+          "exp_num": 1208,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1210",
+          "exp_num": 1210,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1212",
+      "exp_num": 1212,
+      "title": "Paragraph-Local & Folio-Local 1st-Order Markov Audit of MS 408's 2.01x A-B-A Rebound (Exact Bigram-Preserving Eulerian Shuffle & LOTO Markov-1 vs 15c Latin)",
+      "headline": "Exp1212 — Paragraph-Local & Folio-Local 1st-Order Markov Audit of MS 408's 2.01x A-B-A Rebound (Exact Bigram-Preserving Eulerian/Edge-Swap Shuffle & Leave-One-Out Markov-1 vs 15c Latin).",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language",
+        "C_Paragraph_Structure"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 390",
+      "script": "src/exp1212_paragraph_local_markov1_aba_rebound_vs_15c_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp1197",
+          "exp_num": 1197,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1208",
+          "exp_num": 1208,
+          "relation": "derived_from"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "Exp1213",
+      "exp_num": 1213,
+      "title": "4-Scale Heaps' Law Vocabulary Growth (beta) & Hapax Inflow vs 15th-Century Latin, with R1/R2/R3 Slot-Saturation & Combinatorial-Product Decomposition",
+      "headline": "Exp1213 — 4-Scale Heaps' Law Vocabulary Growth (beta) & Hapax Inflow Audit vs 15th-Century Latin (CREMMA & Alphita), with R1/R2/R3 Morphological Slot-Saturation & Combinatorial-Product",
+      "primary_theme": "A_Cipher_and_Language",
+      "primary_theme_ja": "テーマA：暗号・言語の正体",
+      "themes": [
+        "A_Cipher_and_Language"
+      ],
+      "status": "supported",
+      "status_reason": "Reproducible structural / synthesis experiment",
+      "figure": "Fig. 390",
+      "script": "src/exp1213_heaps_law_4scale_vocabulary_growth_and_r1_r2_r3_slot_saturation_vs_15c_latin.py",
+      "parents": [
+        {
+          "exp_id": "Exp473",
+          "exp_num": 473,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1165",
+          "exp_num": 1165,
+          "relation": "derived_from"
+        },
+        {
+          "exp_id": "Exp1177",
+          "exp_num": 1177,
           "relation": "derived_from"
         }
       ],
@@ -47849,6 +47986,15 @@
       "relation": "derived_from",
       "note": "Sequential progression in D_Word_Anatomy",
       "evidence_source": "theme_chain"
+    },
+    {
+      "source": "Exp473",
+      "target": "Exp1213",
+      "source_num": 473,
+      "target_num": 1213,
+      "relation": "derived_from",
+      "note": "Cited in Exp1213 docstring",
+      "evidence_source": "docstring"
     },
     {
       "source": "Exp474",
@@ -57445,6 +57591,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1158",
+      "target": "Exp1211",
+      "source_num": 1158,
+      "target_num": 1211,
+      "relation": "derived_from",
+      "note": "Cited in Exp1211 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1159",
       "target": "Exp1161",
       "source_num": 1159,
@@ -57532,6 +57687,15 @@
       "target_num": 1168,
       "relation": "derived_from",
       "note": "Cited in Exp1168 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1165",
+      "target": "Exp1213",
+      "source_num": 1165,
+      "target_num": 1213,
+      "relation": "derived_from",
+      "note": "Cited in Exp1213 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -57667,6 +57831,15 @@
       "target_num": 1180,
       "relation": "derived_from",
       "note": "Cited in Exp1180 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1177",
+      "target": "Exp1213",
+      "source_num": 1177,
+      "target_num": 1213,
+      "relation": "derived_from",
+      "note": "Cited in Exp1213 docstring",
       "evidence_source": "docstring"
     },
     {
@@ -57967,6 +58140,15 @@
       "evidence_source": "docstring"
     },
     {
+      "source": "Exp1197",
+      "target": "Exp1212",
+      "source_num": 1197,
+      "target_num": 1212,
+      "relation": "derived_from",
+      "note": "Cited in Exp1212 docstring",
+      "evidence_source": "docstring"
+    },
+    {
       "source": "Exp1198",
       "target": "Exp1201",
       "source_num": 1198,
@@ -58027,6 +58209,33 @@
       "target_num": 1208,
       "relation": "derived_from",
       "note": "Cited in Exp1208 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1208",
+      "target": "Exp1211",
+      "source_num": 1208,
+      "target_num": 1211,
+      "relation": "derived_from",
+      "note": "Cited in Exp1211 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1208",
+      "target": "Exp1212",
+      "source_num": 1208,
+      "target_num": 1212,
+      "relation": "derived_from",
+      "note": "Cited in Exp1212 docstring",
+      "evidence_source": "docstring"
+    },
+    {
+      "source": "Exp1210",
+      "target": "Exp1211",
+      "source_num": 1210,
+      "target_num": 1211,
+      "relation": "derived_from",
+      "note": "Cited in Exp1211 docstring",
       "evidence_source": "docstring"
     }
   ]
